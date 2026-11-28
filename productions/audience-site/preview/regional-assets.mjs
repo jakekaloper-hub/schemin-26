@@ -5,6 +5,9 @@
 export function buildRegionalAssets(THREE, bindings, height) {
   const root=new THREE.Group(); root.name='Southern Wetlands · candidate environment';
   const locations=[],water=[],ambientMotion=[],materials=new Map(),geometries=new Set(),textures=new Set(); let disposed=false;
+  // Shared illumination for the four unlit, animated Wetlands plant materials.
+  // Keep this independent of the ordinary motion clock and explicit pause.
+  const ambientLight={value:1};
   function texture(kind){const n=128,a=new Uint8Array(n*n*4);for(let y=0;y<n;y++)for(let x=0;x<n;x++){const noise=(Math.sin(x*31.71+y*17.19)*437.3)%1;let v=220+noise*16;if(kind==='stone'){const row=Math.floor(y/32),xx=(x+(row%2)*32)%64;if(y%32<2||xx<2)v=128+noise*10;}else if(kind==='wood')v-=Math.pow(.5+.5*Math.sin(x*.9+Math.sin(y*.1)*1.2),7)*48;const i=(y*n+x)*4;a[i]=a[i+1]=a[i+2]=Math.max(0,Math.min(255,v));a[i+3]=255;}const t=new THREE.DataTexture(a,n,n);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(2,2);t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearMipmapLinearFilter;t.generateMipmaps=true;t.colorSpace=THREE.SRGBColorSpace;t.needsUpdate=true;textures.add(t);return t;}
   const stoneTexture=texture('stone'),woodTexture=texture('wood');
   const mat=(color,roughness=.88)=>{const key=color+':'+roughness;if(!materials.has(key)){const stoneColors=['#b4ad89','#ddd2a6','#e4d8b3','#997856'];const woody=['#6b4c33','#665340'];const t=stoneColors.includes(color)?stoneTexture:woody.includes(color)?woodTexture:null;materials.set(key,new THREE.MeshStandardMaterial({color,roughness,metalness:0,map:t,bumpMap:t,bumpScale:t?.08:0}));}return materials.get(key);};
@@ -1225,14 +1228,15 @@ export function buildRegionalAssets(THREE, bindings, height) {
     // Preserve the culling envelope for the inherited shader displacement.
     geo.boundingSphere.radius+=.24;
     const m=new THREE.ShaderMaterial({
-      uniforms:{uTime:{value:0}},side:THREE.DoubleSide,depthWrite:true,
+      uniforms:{uTime:{value:0},uLightLevel:ambientLight},side:THREE.DoubleSide,depthWrite:true,
       vertexShader:`uniform float uTime;attribute vec2 aSway;attribute vec3 aTint;varying vec3 vTint;varying float vHeight;
       void main(){vTint=aTint;vHeight=aSway.y;
       float flutter=sin(uTime*.77+aSway.x)+.32*sin(uTime*1.29+aSway.x*1.41);
       vec3 p=position;p.x+=flutter*aSway.y*.16;p.z+=flutter*aSway.y*.07;
       gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
-      fragmentShader:`varying vec3 vTint;varying float vHeight;
+      fragmentShader:`uniform float uLightLevel;varying vec3 vTint;varying float vHeight;
       void main(){gl_FragColor=vec4(vTint*(.78+.16*vHeight),1.);
+          gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
       #include <tonemapping_fragment>
       #include <colorspace_fragment>
       }`
@@ -1400,7 +1404,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
     // The former static foliage batch remains unchanged; this adds exactly one
     // deliberately budgeted draw instead of reauthoring the 14 tree crowns.
     const fringeMaterial=new THREE.ShaderMaterial({
-      uniforms:{uTime:{value:0},uFoliage:{value:new THREE.Color('#607b54')}},
+      uniforms:{uTime:{value:0},uLightLevel:ambientLight,uFoliage:{value:new THREE.Color('#607b54')}},
       side:THREE.DoubleSide,transparent:false,depthWrite:true,
       vertexShader:`uniform float uTime;attribute vec2 aSway;varying float vLower;
         void main(){
@@ -1414,8 +1418,9 @@ export function buildRegionalAssets(THREE, bindings, height) {
           p.z+=oscillation*tipWeight*.62;
           gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);
         }`,
-      fragmentShader:`uniform vec3 uFoliage;varying float vLower;
+      fragmentShader:`uniform float uLightLevel;uniform vec3 uFoliage;varying float vLower;
         void main(){gl_FragColor=vec4(uFoliage*(.94-.10*vLower),1.);
+          gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
         }`
@@ -1460,7 +1465,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
     // Maximum tip sway < .091 local units, so retain a .10 culling envelope.
     geo.boundingSphere.radius+=.10;
     const m=new THREE.ShaderMaterial({
-      uniforms:{uTime:{value:0},uStem:{value:new THREE.Color('#77944b')}},
+      uniforms:{uTime:{value:0},uLightLevel:ambientLight,uStem:{value:new THREE.Color('#77944b')}},
       transparent:false,depthWrite:true,side:THREE.DoubleSide,
       vertexShader:`uniform float uTime;attribute vec2 aSway;varying float vTip;
         void main(){
@@ -1470,8 +1475,9 @@ export function buildRegionalAssets(THREE, bindings, height) {
           p.x+=bend*rooted;p.z+=bend*rooted*.58;
           gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);
         }`,
-      fragmentShader:`uniform vec3 uStem;varying float vTip;
+      fragmentShader:`uniform float uLightLevel;uniform vec3 uStem;varying float vTip;
         void main(){gl_FragColor=vec4(uStem*(.90+.08*vTip),1.);
+          gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
         }`
@@ -1532,7 +1538,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
     // Max horizontal drift <= .1, vertical relief <= .019 in local units.
     geo.boundingSphere.radius+=.12;
     const m=new THREE.ShaderMaterial({
-      uniforms:{uTime:{value:0}},side:THREE.DoubleSide,transparent:false,depthWrite:true,
+      uniforms:{uTime:{value:0},uLightLevel:ambientLight},side:THREE.DoubleSide,transparent:false,depthWrite:true,
       vertexShader:`uniform float uTime;attribute float aPhase;attribute float aEdge;attribute vec3 aTint;
         varying vec3 vTint;varying float vEdge;
         void main(){
@@ -1543,8 +1549,9 @@ export function buildRegionalAssets(THREE, bindings, height) {
           p.y+=.010*sin(uTime*.90+aPhase)+.009*aEdge*sin(uTime*.52+aPhase*1.30);
           gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);
         }`,
-      fragmentShader:`varying vec3 vTint;varying float vEdge;
+      fragmentShader:`uniform float uLightLevel;varying vec3 vTint;varying float vEdge;
         void main(){gl_FragColor=vec4(vTint*(.94-.08*vEdge),1.);
+          gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
         }`
@@ -2295,6 +2302,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
   const builders={'LOC-TDS-WATERFALL-TEMPLE':temple,'LOC-MUD-DOGS-SWAMP':swamp,'LOC-COUNTRY-CLUB-JACKSON':estate};
   for(const p of bindings){if(!builders[p.id])continue;const g=new THREE.Group();g.name=p.id;g.userData={locationId:p.id,visualAuthority:'CANDIDATE_NOT_APPROVED',stateResolution:'UNRESOLVED_NOT_CURRENT_STATE',principalCharacters:[]};g.position.set(p.anchor[0],Math.max(.65,height(p.anchor[0],p.anchor[2])),p.anchor[2]);builders[p.id](g);root.add(g);locations.push({id:p.id,group:g,sourceStatus:p.canonStatus});}
   return {root,locations,water,worldMutationAllowed:false,principalCharacters:[],
+    setAmbientLight(strength){if(!disposed)ambientLight.value=strength;},
     tick(time,{paused=false}={}){if(disposed||paused)return;if(!Number.isFinite(time))throw Error('INVALID_ANIMATION_TIME');syncFloatingContactSites(time);for(const w of water)w.material.uniforms.uTime.value=time;for(const m of ambientMotion)m.uniforms.uTime.value=time;},
     dispose(){if(disposed)return;disposed=true;for(const g of geometries)g.dispose();for(const m of materials.values())m.dispose();for(const t of textures)t.dispose();root.clear();}
   };
