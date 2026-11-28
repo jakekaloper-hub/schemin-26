@@ -27,7 +27,7 @@ test('opaque batching retains every linear vertex-color triple and object-space 
  for(const g of result.geometries)g.dispose();mat.dispose();
 });
 
-test('existing wetland shoreline and raised-ground share one opaque vertex-color material, without source mutation',()=>{
+test('existing wetland landforms retain shared color material but compile with distinct shadow ownership',()=>{
  const before=JSON.stringify(bindings),a=buildRegionalAssets(THREE,bindings,()=>3);
  const swamp=a.locations.find(l=>l.id==='LOC-MUD-DOGS-SWAMP').group;
  const bank=swamp.getObjectByName('Candidate wetland shoreline transition');
@@ -36,11 +36,19 @@ test('existing wetland shoreline and raised-ground share one opaque vertex-color
  assert.equal(bank.material,ground.material,'share a static candidate landform material');
  assert.equal(bank.material.vertexColors,true);
  assert.equal(bank.material.transparent,false,'terrain must be opaque, not painted in the transparency pass');
- const expected=(bank.geometry.index?.count??bank.geometry.getAttribute('position').count)+(ground.geometry.index?.count??ground.geometry.getAttribute('position').count);
+ const expectedBank=bank.geometry.index?.count??bank.geometry.getAttribute('position').count;
+ const expectedGround=ground.geometry.index?.count??ground.geometry.getAttribute('position').count;
+ assert.equal(bank.castShadow,false);assert.equal(ground.castShadow,true);
  const result=batchStaticGeometry(THREE,swamp);
  const batches=swamp.children.filter(x=>x.isMesh&&x.material===ground.material);
- assert.equal(batches.length,1,'two existing landforms should compile to one opaque draw');
- assert.equal(batches[0].geometry.getAttribute('color').count,expected,'candidate landform colors survive compilation');
+ assert.equal(batches.length,2,'different shadow policies must not be collapsed into one draw');
+ const bankBatch=batches.find(b=>b.userData.compiledFrom.includes(bank.name));
+ const groundBatch=batches.find(b=>b.userData.compiledFrom.includes(ground.name));
+ assert.ok(bankBatch&&groundBatch&&bankBatch!==groundBatch);
+ assert.equal(bankBatch.castShadow,false);assert.equal(bankBatch.receiveShadow,bank.receiveShadow);
+ assert.equal(groundBatch.castShadow,true);assert.equal(groundBatch.receiveShadow,ground.receiveShadow);
+ assert.equal(bankBatch.geometry.getAttribute('color').count,expectedBank);
+ assert.equal(groundBatch.geometry.getAttribute('color').count,expectedGround);
  assert.equal(JSON.stringify(bindings),before);
  assert.equal(a.water.find(w=>w.kind==='swamp').material.uniforms.uTime.value,0);
  a.tick(2,{storm:0});assert.equal(a.water.find(w=>w.kind==='swamp').material.uniforms.uTime.value,2);
