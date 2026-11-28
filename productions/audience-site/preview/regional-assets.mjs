@@ -304,12 +304,17 @@ export function buildRegionalAssets(THREE, bindings, height) {
       // Sample upstream so the optical field travels in the existing uFlow direction.
       vec2 wetlandUv = vUv - uFlow * uTime;
       float meander=sin(wetlandUv.y*10.+sin(wetlandUv.x*6.)*.5)*.024;
-      float breakup=.5+.5*sin(wetlandUv.y*17.+sin(wetlandUv.x*13.)*1.2);
+      float currentBreakupPhase=wetlandUv.y*17.+sin(wetlandUv.x*13.)*1.2;
+      float breakup=.5+.5*sin(currentBreakupPhase);
       // Keep narrow optical crests at resolved scales; broader moving relief and
       // sediment remain independent of these screen-footprint filters.
       float currentCoordinate=(wetlandUv.x+meander)*44.+wetlandUv.y*11.+sin(wetlandUv.x*9.)*.8;
       float currentPattern=sin(currentCoordinate);
-      float currentSheen=pow(max(currentPattern,0.),13.)*smoothstep(.45,.9,breakup)
+      float currentMask=smoothstep(.45,.9,breakup);
+      // The advected mask can alias independently of the narrow carrier.
+      // Its phase-mean value preserves resolved carrier energy at coarse mask footprints.
+      currentMask=mix(currentMask,.38313846,smoothstep(.35,1.15,fwidth(currentBreakupPhase)));
+      float currentSheen=pow(max(currentPattern,0.),13.)*currentMask
         *(1.-smoothstep(.35,1.15,fwidth(currentCoordinate)));
       // Local eddy stays within the existing disk; only its radial phase advances.
       // Unlimited current advection would eventually carry its entire envelope off-screen.
