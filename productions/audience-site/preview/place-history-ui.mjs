@@ -36,7 +36,9 @@ function enterHistory(){
     appendLine(card,'Source receipt paths (not public links)',event.sourceReceipts);
     historyEntries.append(card);
   }
-  document.body.classList.add('history-open');historyDialog.showModal();$('#historyBack').focus();
+  document.body.classList.add('history-open');historyDialog.showModal();
+  // A new place-history session starts at its provenance, not the previous reader offset.
+  historyDialog.scrollTop=0;$('#historyBack').focus({preventScroll:true});
 }
 function exitHistory(){
   if(!historySession)return;
