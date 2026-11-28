@@ -35,7 +35,7 @@ test('same material but four shadow policies form distinct batches, retaining fl
   assert.equal(matching.length,1);const batch=matching[0];
   assert.equal(batch.material,material);
   const expected=policies.flatMap((p,i)=>p[0]===cast&&p[1]===receive?[i+1]:[]);
-  assert.deepEqual(batch.geometry.attributes.position.array.filter((_,i)=>i%3===0),expected);
+  assert.deepEqual(Array.from(batch.geometry.attributes.position.array).filter((_,i)=>i%3===0),expected);
  }
  // Original geometry stays owned by its existing asset disposer.
  assert.ok(children.every(o=>!o.geometry.disposed&&!root.children.includes(o)));
