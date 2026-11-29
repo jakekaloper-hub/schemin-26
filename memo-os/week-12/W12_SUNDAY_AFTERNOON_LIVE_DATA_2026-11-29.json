@@ -306,7 +306,7 @@
         "status": "pending"
       }
     ],
-    "transaction_interpretation": "Flaim normalized records match its morning snapshot. The direct feed has 56 raw IDs, 34 direct-only, and lacks two pending Flaim waiver IDs. Raw events and normalized activity have different coverage. No reconciled transaction count or new completed moves inferred from direct-only rows."
+    "transaction_interpretation": "Flaim normalized rows match the morning snapshot. Unfiltered direct ESPN returned 56 raw Week 12 event IDs, with 22 matching normalized Flaim IDs. Thirty-four direct-only IDs and two Flaim-only pending waiver IDs require source-level reconciliation. The source representations and coverage differ, so no final transaction count is certified."
   },
   "bullpen_advisory": {
     "runtime": "local Bullpen ConsultEngine via Ollama",
@@ -3869,5 +3869,127 @@
       }
     }
   },
-  "production": "Use for live Sports Desk copy only. All six payoffs await final scores and Data Release Steward acceptance."
+  "production": "Use for live Sports Desk copy only. All six payoffs await final scores and Data Release Steward acceptance.",
+  "trace_id": "TRACE-S26-MEMO-20261129-1417621",
+  "work_key": "2026_W12_20261129T201107Z_LIVE_SCORE_OBSERVATION_1417621_V1",
+  "request_contract": {
+    "run_id": "TRACE-S26-MEMO-20261129-1417621",
+    "owner_intent": "Continue the official Week 12 memo through Sunday's live league-data refresh",
+    "assignment_class": "GOVERNED_PROVIDER_OBSERVATION",
+    "deliverables": [
+      "memo-os/week-12/W12_SUNDAY_AFTERNOON_LIVE_DATA_2026-11-29.json",
+      "memo-os/week-12/_INDEX.md"
+    ],
+    "constraints": [
+      "Reuse existing Issue #268, PR #313 and W12-08",
+      "No final winner inference from live scores",
+      "No Fact Lock or release promotion",
+      "Mercer excluded"
+    ],
+    "source_policy": "Direct ESPN public mMatchupScore and mTeam source summaries crosschecked with authenticated Flaim ESPN normalization; mTransactions2 raw ID comparison has differing coverage",
+    "benchmark_policy": "none",
+    "required_evidence": [
+      "Six current score pairs and winner flags",
+      "Twelve-team standings",
+      "Six paired player details",
+      "Week 12 typed transactions",
+      "Monday NFL schedule",
+      "Morning source baseline"
+    ],
+    "required_domains": [
+      "League Data Platform / Scout",
+      "independent Data Release Steward",
+      "Umpire"
+    ],
+    "staffing": "Host collection and Bullpen Scout/Umpire advisory via local runtime. No authenticated ECS worker dispatch claimed.",
+    "dependencies": [
+      "W12-01 completed",
+      "Morning November 29 observation",
+      "Existing Steward assignment"
+    ],
+    "qa_gates": [
+      "League and team identity",
+      "Paired score and winner parity",
+      "Twelve lineup sums",
+      "Standing record and seed parity",
+      "Transaction diff and raw coverage exception",
+      "Independent Steward ACK and Fact Lock for finality"
+    ],
+    "release_criteria": "Six accepted final receipts and independent acceptance required",
+    "owner_decisions_required": []
+  },
+  "workflow_graph": {
+    "control": "W12-08 provider observation active under the existing Week 12 production plan",
+    "truth_plane": {
+      "score_observation": "PROVISIONAL_VERIFIED_BY_PRODUCER",
+      "standings": "PROVISIONAL_VERIFIED_BY_PRODUCER",
+      "transactions": "QA_RETURNED_COVERAGE_MISMATCH",
+      "final_results": "WAITING"
+    },
+    "governance": {
+      "steward": "ASSIGNED_UNACKNOWLEDGED",
+      "fact_lock": "BLOCKED",
+      "publication": "HOLD"
+    },
+    "production": {
+      "conditional_outcomes": "WAITING",
+      "result_copy": "WAITING",
+      "unaffected_preproduction": "CONTINUE"
+    }
+  },
+  "handoff": {
+    "run_id": "S26-MEMO-W12-20261125",
+    "assignment_id": "ECS-DATA-STEWARD-1417621-20261125",
+    "from": "ECS/LEAGUE_DATA_PLATFORM",
+    "to": "DATA_RELEASE_STEWARD",
+    "artifact": "memo-os/week-12/W12_SUNDAY_AFTERNOON_LIVE_DATA_2026-11-29.json",
+    "artifact_version": 1,
+    "source_authority": "Public ESPN score/standings HTTP 200 plus Flaim ESPN normalized roster/transaction reads",
+    "source_snapshot": "ESPN score 2026-11-29T20:11:07.404675+00:00; baseline W12_TRUTH_PLANE_OBSERVATION_2026-11-29.json blob 321617a8c9c2be1181eee32e3f7b962c3fbb59ee",
+    "status": "PRODUCER_PACKET_READY_RECEIVER_UNACKNOWLEDGED",
+    "verified_facts": [
+      "Six paired scores and winner flags agree with direct ESPN",
+      "Twelve starter sums agree with corresponding team scores",
+      "Twelve standing records and seeds match direct ESPN",
+      "All six winner flags UNDECIDED"
+    ],
+    "interpretations": [
+      "Live scores can inform provisional Sports Desk copy",
+      "Week 12 transactions need deeper source reconciliation"
+    ],
+    "assumptions": [
+      "Existing November 25 Steward assignment continues as recipient"
+    ],
+    "unavailable": [
+      "Original raw ESPN HTTP response bytes and headers stored in repo",
+      "Authenticated Steward acknowledgement and signed validation",
+      "Final results and Fact Lock"
+    ],
+    "unresolved": [
+      "MISSING_PROVENANCE",
+      "MISSING_DEPENDENCY",
+      "QA_NOT_PERFORMED"
+    ],
+    "confidence": "provisional_producer_crosscheck",
+    "qa_already_performed": [
+      "12 direct score parity checks",
+      "12 starter arithmetic checks",
+      "12 record and seed checks",
+      "24 Flaim transaction rows compared to morning normalized snapshot"
+    ],
+    "prohibited_inferences": [
+      "PROVISIONAL_IS_FACT_LOCK",
+      "UNDECIDED_IS_FINAL",
+      "BULLPEN_ADVISORY_IS_STEWARD_APPROVAL",
+      "MERCER_AS_SOURCE"
+    ],
+    "dependencies": [
+      "Source lineage completion",
+      "Independent Steward receiver and ACK",
+      "Six final matchups after Monday game",
+      "Signed validation receipt"
+    ],
+    "next_required_action": "ECS route this supplemental packet through existing Steward assignment; reconcile raw transaction event coverage and direct-source provenance; rerun after Monday final.",
+    "next_gate": "INDEPENDENT_DATA_RELEASE_STEWARD"
+  }
 }
