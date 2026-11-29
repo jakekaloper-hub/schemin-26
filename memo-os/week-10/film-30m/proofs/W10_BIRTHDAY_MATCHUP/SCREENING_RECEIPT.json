@@ -1,0 +1,99 @@
+{
+  "reviewed_commit": "008f7fb345f564a875255e9b72a0d953dc212412",
+  "reviewed_file_sha256": "7aa938d0300b4842911b4c5c22826a94e90a7a4d21a8907490f8caadf5d58ea0",
+  "director_calls": [
+    {
+      "type": "director_consult",
+      "source": "bullpen/runtime/consultEngine",
+      "director": "the_umpire",
+      "messageLength": 212,
+      "responseLength": 2192,
+      "model": "ChatGPT Work Mode delegated reviewer",
+      "latencyMs": 31592
+    },
+    {
+      "type": "director_consult",
+      "source": "bullpen/runtime/consultEngine",
+      "director": "the_pitching_coach",
+      "messageLength": 212,
+      "responseLength": 5578,
+      "model": "ChatGPT Work Mode delegated reviewer",
+      "latencyMs": 55176
+    },
+    {
+      "type": "director_consult",
+      "source": "bullpen/runtime/consultEngine",
+      "director": "the_architect",
+      "messageLength": 212,
+      "responseLength": 5167,
+      "model": "ChatGPT Work Mode delegated reviewer",
+      "latencyMs": 97819
+    },
+    {
+      "type": "director_consult",
+      "source": "bullpen/runtime/consultEngine",
+      "director": "the_closer",
+      "messageLength": 15800,
+      "responseLength": 1820,
+      "model": "ChatGPT Work Mode delegated reviewer",
+      "latencyMs": 22568
+    }
+  ],
+  "closer_decision": "**The Closer accepts the 42.5-second short.** Duckhook’s open-armed welcome makes HMB’s returning gesture sting. Preserve the uninterrupted five-second burger reveal, the host’s delayed glance, one soft cake contact followed by the room’s laugh, and the 5.375-second score hold. The Umpire verified the exported result and duration. The 172-second board remains a separate production ambition.\n\n**If there is one picture retake, spend it at 26.5–29 seconds.** At 28.7 the cake rises above its stand with a dark rectangular underside and only fingertips visible. At 29 it has turned onto its side in a different grip. The Pitching Coach and Architect each identified part of this same problem across the twelve production disciplines. Enter the shot as HMB reaches, show his cuff and grip carrying the cake through the turn, then match the existing single press. Try the Inklings’ one-second pennant insert to recover 1.5 seconds for the gesture. At phone size, a new viewer watching muted should be able to say who picked up which dessert and where the burger stayed. Compare which cut lands the surprise better before choosing.\n\n**Preserve the dissent.** The Umpire puts the gold bow’s disappearance at 14 seconds first. Ordinary editing can elide unwrapping. If first-time viewers think the gift changed or miss who opened it, the ribbon insert takes priority. For the longer film, give Duckhook’s eyes and bill the frame after contact. His final line at 34.10–35.62 currently plays over his vest and competing laughter. Compare a 4–6 dB crowd dip on a phone speaker before choosing whether the host or the room gets the last word.\n\nThese are review decisions and proposed tests. The production and author references supplied craft methods. The review produced no audience-test results, alternate mix or revised film.",
+  "workshop": {
+    "status": "CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+    "authority": "ADVISORY_ONLY",
+    "assignment_id": "W10-M05-DUCKHOOK-PROOF-REVIEW-20261129",
+    "production": "memo-os",
+    "evidence_sha": "7aa938d0300b4842911b4c5c22826a94e90a7a4d21a8907490f8caadf5d58ea0",
+    "decision_question": "Which part of the 42.5-second proof earns expansion, and what one pickup improves the story?",
+    "selected_advisors": [
+      "cs_lewis",
+      "john_grisham",
+      "ursula_k_le_guin"
+    ],
+    "synthesis": "Preserve the welcome and original reveal. Let the cake enter on movement, then give Duckhook the final reaction after the glove clears. Test how much of the repeat flag and crowd the joke needs.",
+    "accepted": [
+      {
+        "id": "I1",
+        "advisor": "cs_lewis",
+        "observation": "At 5–9s Duckhook opens his arms to HMB. At 29–33.5s HMB answers with a separate cake. The opening gesture gives the joke a recognizable social cost.",
+        "source_anchor": "00:05.0–00:09.0, 00:26.5–00:33.5",
+        "proposal": "Keep the welcome. Enter the separate cake shot as the glove starts moving.",
+        "decision": "ACCEPT",
+        "rationale": "A new viewer can infer a breach of hospitality directly from the two gestures."
+      },
+      {
+        "id": "I2",
+        "advisor": "john_grisham",
+        "observation": "At 24–26.5s the second pennant insert repeats what the reveal has shown. The next open question is what the champion will do.",
+        "source_anchor": "00:14.0–00:19.0, 00:24.0–00:29.0",
+        "proposal": "Test a one-second return to the pennant and spend the recovered 1.5s on the actual lift.",
+        "decision": "ADAPT",
+        "rationale": "Give the audience a legible prop transfer while preserving surprise on the approach."
+      },
+      {
+        "id": "I3",
+        "advisor": "ursula_k_le_guin",
+        "observation": "Duckhook says “Happy birthday to me” over a shot of his vest with most of his face cropped. Room laughter continues through the line.",
+        "source_anchor": "00:33.5–00:36.5, last spoken line 00:34.10–00:35.62",
+        "proposal": "Shoot the cleared face beneath the cap. Allow Duckhook one blink and breath on “me.” Audition a small dip in the laughter.",
+        "decision": "ACCEPT",
+        "rationale": "His last line lets the host decide how he will wear the joke. The new reaction would let the audience see that choice."
+      }
+    ],
+    "dissent": [
+      {
+        "id": "I4",
+        "advisor": "ursula_k_le_guin",
+        "observation": "The laughter can also support a bleaker reading in which the room claims the final beat.",
+        "source_anchor": "00:31.68–00:38.0",
+        "proposal": "Retain the current crowd level as the comparison version.",
+        "decision": "HOLD",
+        "rationale": "Only a listening comparison with the new performance can resolve whether the line lands as agency or public humiliation."
+      }
+    ],
+    "canon_promoted": false,
+    "umpire": "PENDING"
+  }
+}
