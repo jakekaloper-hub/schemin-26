@@ -22,7 +22,7 @@ test('all regional water and landing ripples use native atmospheric depth on the
    assert.match(m.vertexShader,/^\s*#include <fog_pars_vertex>\s*$/m);
    assert.match(m.vertexShader,/vec4 mvPosition=modelViewMatrix\*vec4\(p,1\.\);\s*gl_Position=projectionMatrix\*mvPosition;\s*#include <fog_vertex>/);
    assert.match(m.fragmentShader,/^\s*#include <fog_pars_fragment>\s*$/m);
-   assert.match(m.fragmentShader,/gl_FragColor\.rgb\*=\s*\.45\+\.55\*clamp\(uLightLevel,0\.,1\.\);\s*#include <fog_fragment>/);
+   assert.match(m.fragmentShader,/gl_FragColor\.rgb\*=\s*\.45\+\.55\*clamp\(uLightLevel,0\.,1\.\);\s*#include <tonemapping_fragment>\s*#include <colorspace_fragment>\s*#include <fog_fragment>/);
    assert.doesNotMatch(m.vertexShader+m.fragmentShader,/\buStorm\b|\buWeather\b/);
   }
  }finally{a.dispose();}

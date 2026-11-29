@@ -27,7 +27,7 @@ test('existing Temple spray participates in native atmospheric depth using the d
   assert.match(m.vertexShader,/p\.z\+=aDrift\.z\*age\*\(\.10\+\.32\*age\);[\s\S]*vec4 mvPosition=modelViewMatrix\*vec4\(p,1\.\);\s*vec4 view=mvPosition;/);
   assert.match(m.vertexShader,/gl_Position=projectionMatrix\*view;\s*#include <fog_vertex>/);
   assert.match(m.fragmentShader,/^\s*#include <fog_pars_fragment>\s*$/m);
-  assert.match(m.fragmentShader,/gl_FragColor=vec4\(scatter\*clamp\(uLightLevel,\.30,1\.\),alpha\);\s*#include <fog_fragment>/);
+  assert.match(m.fragmentShader,/gl_FragColor=vec4\(scatter\*clamp\(uLightLevel,\.30,1\.\),alpha\);\s*#include <tonemapping_fragment>\s*#include <colorspace_fragment>\s*#include <fog_fragment>/);
   assert.match(m.vertexShader,/vViewFade=1\.-\.25\*smoothstep\(7\.,85\.,-view\.z\)/);
   assert.match(m.fragmentShader,/float alpha=feather\*vOpacity\*\(\.16\+\.07\*core\)\*vViewFade/);
   assert.match(THREE.ShaderChunk.fog_vertex,/vFogDepth = - mvPosition\.z/);

@@ -692,6 +692,8 @@ export function buildRegionalAssets(THREE, bindings, height) {
       }else{float a=sin(vWorld.x*3.+uTime*.6+sin(vWorld.z*2.2))*sin(vWorld.z*3.8-uTime*.34);float rim=pow(clamp(a,0.,1.),6.);gl_FragColor=vec4(uColor+vec3(.25,.34,.24)*rim,.88);}
       // Match the existing base-water light response without changing opacity or motion.
       gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
           #include <fog_fragment>
       }`});
     materials.set('water-'+water.length,m);return m;
@@ -787,6 +789,8 @@ export function buildRegionalAssets(THREE, bindings, height) {
             vec3 tint=vec3(.72,.91,.82)+vec3(.055,.045,.035)*vCrest*vFoam;
             gl_FragColor=vec4(tint,alpha);
             gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
           #include <fog_fragment>
           }`});
       materials.set('landing-ripple-'+i,m);
@@ -877,6 +881,8 @@ export function buildRegionalAssets(THREE, bindings, height) {
           vec3 scatter=mix(vec3(.68,.82,.78),vec3(.91,.96,.88),core*.42);
           float alpha=feather*vOpacity*(.16+.07*core)*vViewFade;
           gl_FragColor=vec4(scatter*clamp(uLightLevel,.30,1.),alpha);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
           #include <fog_fragment>
         }`
     });
