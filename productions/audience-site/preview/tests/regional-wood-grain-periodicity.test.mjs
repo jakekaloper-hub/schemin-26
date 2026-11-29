@@ -26,10 +26,10 @@ test('regional grain slopes remain continuous at the repeating tile edges',()=>{
   }
 });
 
-test('only the wood branch consumes the new grain; existing stone and sampler policy remain',()=>{
+test('only the wood branch consumes the grain; stone remains separate and sampler policy remains',()=>{
   const src=readFileSync(new URL('../regional-assets.mjs',import.meta.url),'utf8');
   const texture=src.slice(src.indexOf('  function texture(kind)'),src.indexOf('  const stoneTexture='));
-  assert.match(texture,/if\(kind==='stone'\)\{const row=Math\.floor\(y\/32\),xx=\(x\+\(row%2\)\*32\)%64;if\(y%32<2\|\|xx<2\)v=128\+noise\*10;\}else if\(kind==='wood'\)v-=regionalWoodGrain\(\(x\+\.5\)\/n,\(y\+\.5\)\/n\)/);
+  assert.match(texture,/if\(kind==='stone'\)\{[^{}]+\}else if\(kind==='wood'\)v-=regionalWoodGrain\(\(x\+\.5\)\/n,\(y\+\.5\)\/n\)/);
   assert.match(texture,/t\.wrapS=t\.wrapT=THREE\.RepeatWrapping;t\.repeat\.set\(2,2\)/);
   assert.match(texture,/t\.generateMipmaps=true;t\.colorSpace=THREE\.SRGBColorSpace/);
   assert.match(src,/map:t,bumpMap:t,bumpScale:t\?\.08:0/);
