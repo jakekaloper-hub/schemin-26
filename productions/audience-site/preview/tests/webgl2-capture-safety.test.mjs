@@ -94,3 +94,32 @@ test('CDP requests release pending entries on reply, timeout and send failure',a
  await assert.rejects(cdp('Page.captureScreenshot'),/socket closed/);
  assert.equal(timers.size,0);assert.equal(pending.size,0);
 });
+
+// The host can honor the OS reduced-motion preference and render just one frame.
+// Resume must be a real control interaction before demanding a second frame.
+test('GPU smoke waits for exploration, resumes paused motion, then requires another frame',async()=>{
+ const {runInNewContext}=await import('node:vm');
+ const source=readFileSync(script,'utf8');
+ const start=source.indexOf('async function waitForExplorationMotion(){');
+ assert.ok(start>=0,'Missing exploration/motion gate');
+ const gate=source.slice(start,source.indexOf('async function main(){',start));
+ for(const initiallyPaused of [true,false]){
+  let paused=initiallyPaused,phase='REVEALING',frames=1;
+  const events=[];
+  const waitForExplorationMotion=runInNewContext(gate+'\nwaitForExplorationMotion',{
+   snapshot:async()=>({state:{phase},stats:{frames}}),
+   until:async(check,label)=>{
+    events.push(label);
+    if(label==='exploration readiness'){
+     assert.equal(await check(),false);phase='EXPLORING';
+    }else{assert.equal(paused,false,'Cannot demand a moving frame while paused');frames=2;}
+    assert.ok(await check());
+   },
+   evaluate:async()=>{assert.equal(phase,'EXPLORING');return String(paused);},
+   click:async selector=>{assert.equal(selector,'#motionToggle');assert.equal(paused,true);paused=false;events.push('resume');}
+  });
+  await waitForExplorationMotion();
+  assert.deepEqual(events,initiallyPaused?['exploration readiness','resume','exploration moving frame']:['exploration readiness','exploration moving frame']);
+ }
+ assert.ok(source.includes('await waitForExplorationMotion();'),'Main must use the tested gate');
+});

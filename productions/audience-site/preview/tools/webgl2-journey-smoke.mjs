@@ -128,6 +128,13 @@ async function captureTemporalFrame(file,waterTime,motionState,placeId='LOC-TDS-
  sink.push({file,placeId,waterTime,motionState,frames:s.stats.frames,bytes,width,height});
 }
 const click=selector=>evaluate('(()=>{const n=document.querySelector('+JSON.stringify(selector)+');if(!n||n.hidden||n.disabled)throw Error("MISSING_CONTROL: "+'+JSON.stringify(selector)+');n.click();return true})()');
+async function waitForExplorationMotion(){
+ // A reduced-motion host may enter exploration after a single paused frame.
+ await until(async()=>{const s=await snapshot();return s?.state?.phase==='EXPLORING'&&s;},'exploration readiness',12000);
+ // Exercise the actual user control before requiring an additional moving frame.
+ if(await evaluate('document.querySelector("#motionToggle").getAttribute("aria-pressed")')==='true')await click('#motionToggle');
+ await until(async()=>{const s=await snapshot();return s?.state?.phase==='EXPLORING'&&s.stats.frames>1&&s;},'exploration moving frame',12000);
+}
 async function main(){
  child=spawn(chrome,[
   '--headless=new','--no-first-run','--no-default-browser-check','--disable-background-networking',
@@ -153,10 +160,8 @@ async function main(){
  assert.notEqual(first.gpu,'UNAVAILABLE','No observed GPU renderer name');
  assert.doesNotMatch(first.gpu,/SwiftShader|Software Rasterizer|llvmpipe/i,'Software rendering is not physical GPU evidence');
  if(first.state.phase==='REVEALING')await click('#skipReveal');
- await until(async()=>{const s=await snapshot();return s?.state?.phase==='EXPLORING'&&s.stats.frames>1&&s;},'exploration readiness',12000);
+ await waitForExplorationMotion();
  if(captureDir){await delay(1450);await captureCandidate('01-unlabeled-world.png',null);}
- // Start with real moving water; the history freeze must not pass trivially on a paused host.
- if(await evaluate('document.querySelector("#motionToggle").getAttribute("aria-pressed")')==='true')await click('#motionToggle');
  const moving=await snapshot();
  await until(async()=>{const s=await snapshot();return s.stats.waterTime>moving.stats.waterTime?s:null;},'ordinary water before history',12000);
  await click('#placesToggle');
