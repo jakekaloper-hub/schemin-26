@@ -2,7 +2,7 @@
 
 Load a locally authored environment, prop, and sound at an existing Atlas place. The optional build runs the pinned Spark renderer and Three GLTFLoader on the same WebGL2 scene and camera used by the observer. Rendered candidates last for the page session. The Atlas catalog and publication state stay read-only.
 
-To open a downloaded GitHub Actions review artifact, extract it into a new folder, run `python -m http.server --bind 127.0.0.1 8000` there, and open `http://127.0.0.1:8000/observer.html`. The archive contains all runtime files.
+To open a downloaded GitHub Actions review artifact, extract it into a new folder, run `python -m http.server --bind 127.0.0.1 8000` there, and open `http://127.0.0.1:8000/observer.html`. The archive contains all runtime files and a samples folder with the three files used by the browser test. Select all three together to try the importer. The synthetic triangle, single Gaussian and short tone are diagnostic fixtures.
 
 To build from source, use the normal observer catalog and pinned Three vendor preparation from the preview build. From the preview directory, install the review dependencies into a scratch directory and package the review:
 

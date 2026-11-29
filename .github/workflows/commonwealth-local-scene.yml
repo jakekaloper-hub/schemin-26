@@ -49,7 +49,7 @@ jobs:
           BROWSER=$(cd "$RUNNER_TEMP/review-browser" && node -e "require('@sparticuz/chromium').executablePath().then(p=>console.log(p))")
           export VK_ICD_FILENAMES="$(dirname "$BROWSER")/vk_swiftshader_icd.json"
           test -r "$VK_ICD_FILENAMES"
-          python productions/audience-site/preview/local-scene/smoke.py "$RUNNER_TEMP/local-review/observer.html" --chromium "$BROWSER" --software-gpu
+          python productions/audience-site/preview/local-scene/smoke.py "$RUNNER_TEMP/local-review/observer.html" --chromium "$BROWSER" --software-gpu --save-fixtures "$RUNNER_TEMP/local-review/samples"
       - uses: actions/upload-artifact@v4
         with:
           name: private-observer-local-review-${{ github.event.pull_request.head.sha || github.sha }}

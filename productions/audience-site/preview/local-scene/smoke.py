@@ -6,6 +6,7 @@ import gzip
 import json
 from pathlib import Path
 import struct
+import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 from threading import Thread
@@ -33,6 +34,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('observer', type=Path)
     parser.add_argument('--chromium')
+    parser.add_argument('--save-fixtures',type=Path,help='Copy the three successfully imported sample files into this directory')
     parser.add_argument('--software-gpu', action='store_true')
     args = parser.parse_args()
     httpd = ThreadingHTTPServer(('127.0.0.1',0), partial(SimpleHTTPRequestHandler,directory=str(args.observer.parent)))
@@ -70,4 +72,8 @@ if __name__ == '__main__':
         assert not errors and not external, (errors,external)
         print('Bridge import, local audio playback, failed replacement, removal and source preservation passed.')
         browser.close()
+        if args.save_fixtures:
+            args.save_fixtures.mkdir(parents=True, exist_ok=True)
+            for sample in files:
+                shutil.copyfile(sample, args.save_fixtures/sample.name)
     httpd.shutdown()
