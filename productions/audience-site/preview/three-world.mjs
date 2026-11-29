@@ -439,7 +439,14 @@ export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeomet
   return best;
  }
  const lost=e=>{e.preventDefault();onContextLost();};canvas.addEventListener('webglcontextlost',lost);
- return {prepare,render,project,pick,height,stats,siteView(id){return framesBySite[id]?structuredClone(framesBySite[id]):null;},
+ // Review objects are ephemeral and anchored at the selected source site's camera target.
+ function localReviewSite(id){
+  const frame=framesBySite[id];
+  if(!frame||disposed)return null;
+  return {scene,renderer,target:[...frame.target],radius:Math.max(2,frame.distance/4),
+   invalidate(){lastSignature='';}};
+ }
+ return {prepare,render,project,pick,height,stats,localReviewSite,siteView(id){return framesBySite[id]?structuredClone(framesBySite[id]):null;},
   loseContext(){renderer.forceContextLoss();},
   dispose(){if(disposed)return;disposed=true;canvas.removeEventListener('webglcontextlost',lost);regional.dispose();atlasSites?.dispose();for(const g of batches)g.dispose();geometry.dispose();terrainMaterial.dispose();terrainTexture.dispose();terrainNormalTexture.dispose();oceanGeo.dispose();oceanMaterial.dispose();shorelineTexture.dispose();if(swampHaze){swampHaze.geometry.dispose();swampHaze.material.dispose();}sky.geometry.dispose();sky.material.dispose();sun.shadow.map?.dispose();renderer.dispose();scene.clear();stats.disposed=true;}
  };
