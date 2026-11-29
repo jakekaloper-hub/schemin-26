@@ -1,0 +1,54 @@
+name: Commonwealth local scene review
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/commonwealth-local-scene.yml'
+      - 'productions/audience-site/preview/local-scene/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: local-scene-review-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare private local review build
+        shell: bash
+        run: |
+          set -euo pipefail
+          SITE=productions/audience-site
+          DEPS="$RUNNER_TEMP/review-deps"
+          OUT="$RUNNER_TEMP/local-review"
+          npm install --prefix "$DEPS" --ignore-scripts --no-audit --no-fund three@0.187.0 @sparkjsdev/spark@2.4.0
+          mkdir -p "$SITE/preview/vendor" "$OUT"
+          cp "$DEPS/node_modules/three/build/"{three.module.js,three.core.js} "$SITE/preview/vendor/"
+          cp "$DEPS/node_modules/three/LICENSE" "$SITE/preview/vendor/THREE-LICENSE.txt"
+          node "$SITE/scripts/build-observer-catalog.mjs" "$RUNNER_TEMP/observer-candidate.json"
+          python "$SITE/preview/build_preview.py" --catalog "$RUNNER_TEMP/observer-candidate.json" --output "$OUT/observer.html" --no-editions --local-review-modules "$DEPS/node_modules" > "$OUT/build-receipt.json"
+          cp "$SITE/preview/local-scene/README.md" "$OUT/README.md"
+      - name: Test local files in mobile-sized Chromium WebGL2
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install 'playwright==1.56.0'
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          python productions/audience-site/preview/local-scene/smoke.py "$RUNNER_TEMP/local-review/observer.html" --chromium "$(command -v google-chrome)" --software-gpu
+      - uses: actions/upload-artifact@v4
+        with:
+          name: private-observer-local-review-${{ github.event.pull_request.head.sha || github.sha }}
+          path: ${{ runner.temp }}/local-review
+          if-no-files-found: error
+          retention-days: 7

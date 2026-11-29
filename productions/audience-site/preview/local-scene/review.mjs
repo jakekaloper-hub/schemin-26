@@ -44,6 +44,27 @@ async function inspectSpz(file,maxPoints) {
   }
 }
 
+async function checkAudio(url) {
+  const player = document.createElement('audio');
+  player.preload = 'metadata';
+  try {
+    await new Promise((resolve, reject) => {
+      const timer = setTimeout(() => reject(Error('Audio metadata timed out.')), 12000);
+      player.onloadedmetadata = () => {
+        clearTimeout(timer);
+        if (Number.isFinite(player.duration) && player.duration > 0) resolve();
+        else reject(Error('MP3 duration is invalid.'));
+      };
+      player.onerror = () => {clearTimeout(timer); reject(Error('The browser could not decode this MP3.'));};
+      player.src = url;
+    });
+  } finally {
+    player.onerror = player.onloadedmetadata = null;
+    player.removeAttribute('src');
+    player.load();
+  }
+}
+
 function disposeProp(prop) {
   const assets = new Set();
   prop?.traverse(object => {
@@ -79,6 +100,8 @@ export async function prepareScene(files,view,mobile) {
     view.invalidate();
   }
   try {
+    audioURL=URL.createObjectURL(byExtension.get('mp3'));
+    await checkAudio(audioURL);
     prop = (await new GLTFLoader(manager).parseAsync(binary,'')).scene;
     let meshes = 0;
     prop.traverse(o=>{if(o.isMesh)meshes++;});
@@ -93,7 +116,6 @@ export async function prepareScene(files,view,mobile) {
     const scale=view.radius/sphere.radius;
     group.add(splats,prop);group.scale.setScalar(scale);
     group.position.fromArray(view.target).addScaledVector(sphere.center,-scale);
-    audioURL=URL.createObjectURL(byExtension.get('mp3'));
     return {audioURL,summary:points+' '+(points===1?'splat':'splats')+' and '+meshes+' GLB '+(meshes===1?'mesh':'meshes'),dispose,
       attach() {
         spark=new SparkRenderer({renderer:view.renderer,enableLod:false,onDirty:view.invalidate});

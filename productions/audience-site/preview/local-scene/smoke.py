@@ -59,6 +59,11 @@ if __name__ == '__main__':
         expect(page.locator('#fallback')).to_be_hidden()
         picker.set_input_files(files[:2])
         expect(panel.locator('[role=status]')).to_contain_text('previous scene is still loaded')
+        broken_audio = Path(tmp)/'broken.mp3'
+        broken_audio.write_bytes(b'invalid audio')
+        picker.set_input_files([*files[:2],broken_audio])
+        expect(panel.locator('[role=status]')).to_contain_text('could not decode',timeout=15000)
+        expect(panel.locator('audio')).to_be_visible()
         panel.locator('button').click()
         expect(panel.locator('audio')).to_be_hidden()
         assert page.evaluate("window.__observerDebug.sourceUnchanged()")
