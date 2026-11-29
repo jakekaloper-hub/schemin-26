@@ -71,3 +71,26 @@ test('DPR image evidence refuses overwrite and incompatible capture options',()=
   }
  }finally{rmSync(dir,{recursive:true,force:true});}
 });
+
+// Exercise the actual transport function without launching a browser. The fake
+// socket and controlled timer test cleanup only, never a rendered-frame claim.
+test('CDP requests release pending entries on reply, timeout and send failure',async()=>{
+ const {runInNewContext}=await import('node:vm');
+ const source=readFileSync(script,'utf8');
+ const transport=source.slice(source.indexOf('function cdp('),source.indexOf('async function evaluate('));
+ const pending=new Map(),timers=new Map(),sent=[];
+ let timerId=0;
+ const ws={send:message=>sent.push(JSON.parse(message))};
+ const cdp=runInNewContext(transport+'\ncdp',{nextId:0,pending,ws,
+  setTimeout:(fn,ms)=>{assert.equal(ms,30000);timers.set(++timerId,fn);return timerId;},
+  clearTimeout:id=>timers.delete(id)});
+ const reply=cdp('Runtime.evaluate',{expression:'1'});
+ assert.deepEqual(sent[0],{id:1,method:'Runtime.evaluate',params:{expression:'1'}});
+ const request=pending.get(1);pending.delete(1);request.ok({result:1});
+ assert.deepEqual(await reply,{result:1});assert.equal(timers.size,0);
+ const timeout=cdp('Page.navigate');const callback=timers.get(2);timers.delete(2);callback();
+ await assert.rejects(timeout,/CDP_RESPONSE_TIMEOUT: Page.navigate/);assert.equal(pending.size,0);
+ ws.send=()=>{throw Error('socket closed');};
+ await assert.rejects(cdp('Page.captureScreenshot'),/socket closed/);
+ assert.equal(timers.size,0);assert.equal(pending.size,0);
+});

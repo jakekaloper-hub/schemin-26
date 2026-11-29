@@ -84,7 +84,14 @@ async function connect(url){
  });
 }
 function cdp(method,params={}){
- return new Promise((ok,fail)=>{const id=++nextId;pending.set(id,{ok,fail});ws.send(JSON.stringify({id,method,params}));});
+ return new Promise((ok,fail)=>{
+  const id=++nextId;
+  const timer=setTimeout(()=>{pending.delete(id);fail(Error('CDP_RESPONSE_TIMEOUT: '+method));},30000);
+  const request={ok:value=>{clearTimeout(timer);ok(value);},fail:error=>{clearTimeout(timer);fail(error);}};
+  pending.set(id,request);
+  try{ws.send(JSON.stringify({id,method,params}));}
+  catch(error){pending.delete(id);request.fail(error);}
+ });
 }
 async function evaluate(expression){
  const r=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true,userGesture:true});
@@ -133,7 +140,8 @@ async function main(){
  const page=await until(async()=>{try{const list=await(await fetch('http://127.0.0.1:'+port+'/json/list')).json();return list.find(x=>x.type==='page'&&x.webSocketDebuggerUrl);}catch{return null;}},'Chrome page target',10000);
  await connect(page.webSocketDebuggerUrl);
  await cdp('Runtime.enable');await cdp('Page.enable');await cdp('Log.enable');await cdp('Network.enable');
- await cdp('Page.navigate',{url:pathToFileURL(observer).href});
+ const navigation=await cdp('Page.navigate',{url:pathToFileURL(observer).href});
+ if(navigation.errorText)throw Error('BROWSER_NAVIGATION_FAILED: '+navigation.errorText);
  const first=await until(async()=>{try{const s=await snapshot();return(s?.stats?.frames>0||s?.fallback)?s:null;}catch{return null;}},'WebGL2 first frame');
  assert.equal(first.fallback,false,'3D renderer fell into fallback');
  assert.equal(first.stats.renderer,'three-webgl2','Canvas fallback is not WebGL2 evidence');
