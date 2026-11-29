@@ -409,6 +409,7 @@ export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeomet
   if(!paused)lastTime=time;regional.tick(lastTime,{paused});atlasSites?.tick(lastTime,{paused});oceanMaterial.uniforms.uTime.value=lastTime;if(swampHaze){swampHaze.material.uniforms.uTime.value=lastTime;swampHaze.material.uniforms.uLightLevel.value=strength;}oceanMaterial.uniforms.uStrength.value=strength;oceanMaterial.uniforms.uStorm.value=storm;
   if(templeMist)templeMist.material.uniforms.uLightLevel.value=strength;
   regional.setAmbientLight?.(strength);
+  atlasSites?.setAmbientLight?.(strength);
   for(const w of regional.water)w.material.uniforms.uLightLevel.value=strength;
   for(const w of atlasSites?.water||[])w.material.uniforms.uLightLevel.value=strength;
   const {span,key:shadowKey}=shadowCoverage(c);

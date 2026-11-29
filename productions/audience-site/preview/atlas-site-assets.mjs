@@ -19,6 +19,9 @@ export function buildAtlasSiteAssets(THREE,bindings,height){
  const seen=new Set();for(const b of bindings){if(!b||seen.has(b.id))throw Error('DUPLICATE_LOCATION');seen.add(b.id);if(!Array.isArray(b.anchor)||b.anchor.length!==3||!b.anchor.every(Number.isFinite))throw Error('INVALID_SITE_ANCHOR');}
  const root=new THREE.Group();root.name='Current Atlas sites · candidate visualizations';
  const locations=[],water=[],motion=[],geometries=new Set(),materials=new Set(),textures=new Set();let disposed=false;
+ // Shared visual illumination only; ordinary motion and weather remain separate.
+ const ambientLight={value:1};
+ const movingUniforms=()=>({...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:ambientLight});
  function texture(kind){
   // Small, tileable illustration-only reflectance. Unlike per-pixel white noise,
   // periodic low-frequency stone weathering and longitudinal wood fibres retain
@@ -103,9 +106,10 @@ export function buildAtlasSiteAssets(THREE,bindings,height){
   const p=cyl(g,x,y,z,.055,.075,3.8,M.timber,6,'Banner mast');
   if(!animateCloth){box(g,x+.55,y+2.25,z,1.05,1.35,.035,color,'Stationary authored banner');return p;}
   if(!ruinBannerMaterial){
-   ruinBannerMaterial=new THREE.ShaderMaterial({uniforms:{uTime:{value:0}},side:THREE.DoubleSide,
+   ruinBannerMaterial=new THREE.ShaderMaterial({fog:true,uniforms:movingUniforms(),side:THREE.DoubleSide,
     vertexShader:`uniform float uTime;varying vec2 vUv;varying float vFold;
-     void main(){
+     #include <fog_pars_vertex>
+void main(){
       vUv=uv;vec3 p=position;
       float reach=clamp((position.x+.525)/1.05,0.,1.);
       float low=sin(uTime*.87+position.y*2.2+reach*6.4);
@@ -113,16 +117,22 @@ export function buildAtlasSiteAssets(THREE,bindings,height){
       p.z+=reach*reach*(.085*low+.035*high);
       p.y+=.024*reach*sin(uTime*.89+reach*4.8);
       vFold=.5+.5*high;
-      gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);
+      vec4 mvPosition=modelViewMatrix*vec4(p,1.);
+gl_Position=projectionMatrix*mvPosition;
+#include <fog_vertex>
      }`,
-    fragmentShader:`varying vec2 vUv;varying float vFold;
+    fragmentShader:`uniform float uLightLevel;
+#include <fog_pars_fragment>
+varying vec2 vUv;varying float vFold;
      void main(){
       float light=.77+.23*vFold;
       float hem=1.-.16*smoothstep(0.,1.,vUv.y);
       vec3 color=vec3(.68,.14,.18)*light*hem;
       gl_FragColor=vec4(color,1.);
-      #include <tonemapping_fragment>
+      gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
+#include <tonemapping_fragment>
       #include <colorspace_fragment>
+#include <fog_fragment>
      }`});
    materials.add(ruinBannerMaterial);motion.push(ruinBannerMaterial);
   }
@@ -645,7 +655,7 @@ export function buildAtlasSiteAssets(THREE,bindings,height){
  // Only the source-exact Chili Stable pit uses layered, time-advected wisps.
  // Other existing smoke sites retain their prior shader. Candidate art only;
  // no new geometry/materials, atmospheric authority or world state.
- function smoke(g,x,y,z,layered=false){const material=new THREE.ShaderMaterial({uniforms:{uTime:{value:0}},transparent:true,depthWrite:false,side:THREE.DoubleSide,vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:layered?'uniform float uTime;varying vec2 vUv;float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),f.x),mix(hash(i+vec2(0.,1.)),hash(i+vec2(1.,1.)),f.x),f.y);}void main(){float rise=clamp(vUv.y,0.,1.);vec2 adv=vec2(vUv.x*4.2,vUv.y*3.9-uTime*.39);float coarse=noise(adv*1.8),fine=noise(adv*4.1+vec2(11.7,-uTime*.12));float drift=.075*sin(rise*5.7-uTime*.61)+.034*sin(rise*13.1-uTime*.27);float spread=mix(.11,.36,rise);float across=abs(vUv.x-.5-drift);float body=1.-smoothstep(spread*.52,spread,across);float breakup=clamp(.64+.52*(coarse-.5)+.36*(fine-.5),0.,1.);float birth=smoothstep(0.,.12,rise);float fade=1.-smoothstep(.72,1.,rise);float a=min(.22,.22*body*breakup*birth*fade);float grey=mix(.46,.7,rise);gl_FragColor=vec4(vec3(grey*.99,grey*.995,grey),a);}':'uniform float uTime;varying vec2 vUv;void main(){float x=vUv.x-.5-sin(vUv.y*8.-uTime*.65)*.08;float a=exp(-x*x*36.)*sin(vUv.y*3.14159)*(.65+.35*sin(vUv.y*22.-uTime*1.4));gl_FragColor=vec4(.64,.64,.58,a*.2);}'});materials.add(material);for(const yaw of [0,Math.PI/2]){const o=mesh(g,new THREE.PlaneGeometry(2,5),material,x,y+2.5,z,'Authored pit smoke');o.rotation.y=yaw;o.castShadow=false;}motion.push(material);}
+ function smoke(g,x,y,z,layered=false){const material=new THREE.ShaderMaterial({fog:true,uniforms:movingUniforms(),transparent:true,depthWrite:false,side:THREE.DoubleSide,vertexShader:"varying vec2 vUv;\n#include <fog_pars_vertex>\nvoid main(){vUv=uv;vec4 mvPosition=modelViewMatrix*vec4(position,1.);\ngl_Position=projectionMatrix*mvPosition;\n#include <fog_vertex>\n}",fragmentShader:layered?"uniform float uLightLevel;\n#include <fog_pars_fragment>\nuniform float uTime;varying vec2 vUv;float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),f.x),mix(hash(i+vec2(0.,1.)),hash(i+vec2(1.,1.)),f.x),f.y);}void main(){float rise=clamp(vUv.y,0.,1.);vec2 adv=vec2(vUv.x*4.2,vUv.y*3.9-uTime*.39);float coarse=noise(adv*1.8),fine=noise(adv*4.1+vec2(11.7,-uTime*.12));float drift=.075*sin(rise*5.7-uTime*.61)+.034*sin(rise*13.1-uTime*.27);float spread=mix(.11,.36,rise);float across=abs(vUv.x-.5-drift);float body=1.-smoothstep(spread*.52,spread,across);float breakup=clamp(.64+.52*(coarse-.5)+.36*(fine-.5),0.,1.);float birth=smoothstep(0.,.12,rise);float fade=1.-smoothstep(.72,1.,rise);float a=min(.22,.22*body*breakup*birth*fade);float grey=mix(.46,.7,rise);gl_FragColor=vec4(vec3(grey*.99,grey*.995,grey),a);\ngl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n#include <fog_fragment>\n}":"uniform float uLightLevel;\n#include <fog_pars_fragment>\nuniform float uTime;varying vec2 vUv;void main(){float x=vUv.x-.5-sin(vUv.y*8.-uTime*.65)*.08;float a=exp(-x*x*36.)*sin(vUv.y*3.14159)*(.65+.35*sin(vUv.y*22.-uTime*1.4));gl_FragColor=vec4(.64,.64,.58,a*.2);\ngl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n#include <fog_fragment>\n}"});materials.add(material);for(const yaw of [0,Math.PI/2]){const o=mesh(g,new THREE.PlaneGeometry(2,5),material,x,y+2.5,z,'Authored pit smoke');o.rotation.y=yaw;o.castShadow=false;}motion.push(material);}
 
  // Shared March's existing source watercourse crossing receives a physically
  // separated plank deck with two low stringers, inside the SAME 2.3×.3×4.3
@@ -708,20 +718,27 @@ export function buildAtlasSiteAssets(THREE,bindings,height){
   geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
   geo.setAttribute('aPhase',new THREE.Float32BufferAttribute(phases,1));
   geo.setIndex(indices);geo.computeVertexNormals();geo.computeBoundingSphere();
-  const material=new THREE.ShaderMaterial({uniforms:{uTime:{value:0}},
+  const material=new THREE.ShaderMaterial({fog:true,uniforms:movingUniforms(),
    vertexShader:`uniform float uTime;attribute float aPhase;varying float vRise;varying float vShade;
+#include <fog_pars_vertex>
 void main(){float rise=clamp(uv.y,0.,1.);vec3 p=position;
 float bend=sin(uTime*.73+aPhase)+.3*sin(uTime*1.21+aPhase*1.73);
 p.x+=pow(rise,1.7)*.16*bend;
 p.z+=pow(rise,1.6)*.035*sin(uTime*.51+aPhase*1.31);
 vRise=rise;vShade=.7+.3*(.5+.5*sin(aPhase+uTime*.18));
-gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);
+vec4 mvPosition=modelViewMatrix*vec4(p,1.);
+gl_Position=projectionMatrix*mvPosition;
+#include <fog_vertex>
 }`,
-   fragmentShader:`varying float vRise;varying float vShade;
+    fragmentShader:`uniform float uLightLevel;
+#include <fog_pars_fragment>
+varying float vRise;varying float vShade;
 void main(){vec3 base=mix(vec3(.18,.24,.12),vec3(.39,.49,.21),vRise);
 gl_FragColor=vec4(base*vShade,1.);
+gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
 #include <tonemapping_fragment>
 #include <colorspace_fragment>
+#include <fog_fragment>
 }`,
    side:THREE.DoubleSide,depthWrite:true});
   materials.add(material);motion.push(material);
@@ -1146,5 +1163,5 @@ gl_FragColor=vec4(base*vShade,1.);
  }
  function tick(time,{paused=false}={}){if(disposed||paused)return;if(!Number.isFinite(time))throw Error('INVALID_ANIMATION_TIME');for(const w of water)w.material.uniforms.uTime.value=time;for(const m of motion)m.uniforms.uTime.value=time;}
  function dispose(){if(disposed)return;disposed=true;for(const g of geometries)g.dispose();for(const m of materials)m.dispose();for(const t of textures)t.dispose();root.clear();}
- return {root,locations,water,tick,dispose,worldMutationAllowed:false,weatherMutationAllowed:false,principalCharacters:[]};
+ return {root,locations,water,tick,dispose,setAmbientLight(strength){if(!disposed)ambientLight.value=strength;},worldMutationAllowed:false,weatherMutationAllowed:false,principalCharacters:[]};
 }
