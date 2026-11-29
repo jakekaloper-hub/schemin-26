@@ -261,7 +261,20 @@
       "depends_on": [
         "W12-01"
       ],
-      "status": "WAITING_EXTERNAL"
+      "status": "WAITING_EXTERNAL",
+      "latest_evidence": {
+        "ref": "memo-os/week-12/W12_SUNDAY_AFTERNOON_LIVE_DATA_2026-11-29.json",
+        "observed_at": "2026-11-29T20:11:07Z",
+        "status": "PROVISIONAL_LIVE",
+        "score_parity": "12/12 ESPN and Flaim",
+        "starter_sums": "12/12",
+        "standing_parity": "12/12",
+        "week12_flaim_transactions": 24,
+        "raw_transaction_coverage": "QA_RETURNED",
+        "final_outcomes": 0,
+        "steward_ack": "UNAVAILABLE"
+      },
+      "next_action": "Maintain Sunday/Monday provider observations; reconcile raw transactions, preserve source lineage and route the supplemental handoff to the existing independent Steward. Promote outcomes only after final provider evidence and signed Fact Lock."
     },
     {
       "id": "W12-09",
