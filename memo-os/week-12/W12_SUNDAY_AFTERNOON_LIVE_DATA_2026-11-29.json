@@ -3946,7 +3946,7 @@
     "artifact_version": 1,
     "source_authority": "Public ESPN score/standings HTTP 200 plus Flaim ESPN normalized roster/transaction reads",
     "source_snapshot": "ESPN score 2026-11-29T20:11:07.404675+00:00; baseline W12_TRUTH_PLANE_OBSERVATION_2026-11-29.json blob 321617a8c9c2be1181eee32e3f7b962c3fbb59ee",
-    "status": "PRODUCER_PACKET_READY_RECEIVER_UNACKNOWLEDGED",
+    "status": "ASSIGNED",
     "verified_facts": [
       "Six paired scores and winner flags agree with direct ESPN",
       "Twelve starter sums agree with corresponding team scores",
@@ -3990,6 +3990,10 @@
       "Signed validation receipt"
     ],
     "next_required_action": "ECS route this supplemental packet through existing Steward assignment; reconcile raw transaction event coverage and direct-source provenance; rerun after Monday final.",
-    "next_gate": "INDEPENDENT_DATA_RELEASE_STEWARD"
+    "next_gate": "INDEPENDENT_DATA_RELEASE_STEWARD",
+    "ack_state": "ASSIGNED",
+    "receiver_identity": null,
+    "receiver_validated_at": null,
+    "producer_packet_ready": true
   }
 }
