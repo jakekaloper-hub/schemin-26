@@ -111,6 +111,8 @@ function select(id){
  $('#placeStatus').textContent=selected.canonStatus.replaceAll('_',' ')+' · '+catalog.stateAsOf.replaceAll('_',' ');
  $('#inspector').hidden=false;
  updateMemoryEntry();updateHistoryEntry();
+ // A new place starts at its identity, not the previous inspector scroll position.
+ $('#inspector').scrollTop=0;
  if(fromIndex){const heading=$('#placeName');heading.tabIndex=-1;heading.focus({preventScroll:true});}
 }
 // Restore the initial source-bound candidate framing without another visit.
