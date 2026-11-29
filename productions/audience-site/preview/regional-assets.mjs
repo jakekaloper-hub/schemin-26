@@ -377,6 +377,9 @@ export function buildRegionalAssets(THREE, bindings, height) {
         *(1.-smoothstep(.35,1.15,fwidth(eddyCoordinate)));
       float eddyFade=1.-smoothstep(.12,.42,length(vUv-vec2(.52,.44)));
       float sediment=.5+.5*sin((wetlandUv.x-wetlandUv.y)*10.+sin(wetlandUv.y*6.)*.6);
+      // Advected sediment retains its mean tint when the phase is unresolved.
+      float sedimentPhase=(wetlandUv.x-wetlandUv.y)*10.+sin(wetlandUv.y*6.)*.6;
+      sediment=mix(sediment,.5,smoothstep(.35,1.15,fwidth(sedimentPhase)));
       vec3 waterTint=mix(uColor,uColor*vec3(.84,.92,.80),sediment*.13);
       vec3 lowSheen=vec3(.13,.16,.14)*(currentSheen * uSheenGain);
       vec3 quietEddy=vec3(.04,.06,.05)*(eddy*eddyFade*.5*uSheenGain);
@@ -403,11 +406,15 @@ export function buildRegionalAssets(THREE, bindings, height) {
         float canopyFade=1.-smoothstep(1.05,2.50,rootDistance);
         float wateryBreakup=.5+.5*sin(delta.x*3.8-uTime*.27)
                            *sin(delta.y*4.4+uTime*.21);
-        // The product has sum/difference frequencies; preserve mean shade when unresolved.
+        // Filter the two diagonal frequencies independently; oblique views can
+        // still resolve one diagonal when the other has become undersampled.
         float canopyPhaseX=delta.x*3.8-uTime*.27;
         float canopyPhaseY=delta.y*4.4+uTime*.21;
-        float canopyFootprint=max(fwidth(canopyPhaseX+canopyPhaseY),fwidth(canopyPhaseX-canopyPhaseY));
-        wateryBreakup=mix(wateryBreakup,.5,smoothstep(.35,1.15,canopyFootprint));
+        float canopySum=canopyPhaseX+canopyPhaseY;
+        float canopyDifference=canopyPhaseX-canopyPhaseY;
+        float canopySumBlend=smoothstep(.35,1.15,fwidth(canopySum));
+        float canopyDifferenceBlend=smoothstep(.35,1.15,fwidth(canopyDifference));
+        wateryBreakup+=.25*(cos(canopySum)*canopySumBlend-cos(canopyDifference)*canopyDifferenceBlend);
         canopyShade=max(canopyShade,canopyFade*(.66+.34*wateryBreakup));
          // The inherited tree locations, not invented mirror anchors, drive
          // slender reflections broken by ordinary local water time.
