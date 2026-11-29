@@ -21,7 +21,7 @@ All six Week 12 matchups were live. Direct ESPN and Flaim agreed on all twelve s
 
 Seven Deadly Chins led El Niño by 3.86 with Emeka Egbuka in the Chins lineup for Monday. ObiWan Jacoby trailed by 40.39 with Chase McLaughlin in his kicker slot. Carolina visits Tampa Bay on Monday, November 30 at 8:15 p.m. Eastern. [Official NFL schedule](https://www.nfl.com/news/week-12-schedule-change)
 
-The Bullpen Scout and Umpire reviewed the intake requirements. The Closer kept final acceptance pending. Flaim returned the same 24 Week 12 transaction rows as this morning. The direct feed and Flaim have different event coverage, including two pending waiver IDs seen only in Flaim. All six story endings remain open. [Afternoon scoreboard, player lines, Monday starters and source comparisons](W12_SUNDAY_AFTERNOON_LIVE_DATA_2026-11-29.json)
+The Bullpen Scout and Umpire reviewed the intake requirements. The Closer kept final acceptance pending. Flaim returned the same 24 Week 12 transaction rows as this morning. The unfiltered direct feed returned 56 raw Week 12 event IDs; 22 match Flaim's normalized IDs. Source-level reconciliation remains open for 34 direct-only IDs and two pending waiver IDs recorded only by Flaim. The existing Steward assignment remains unacknowledged. W12-08 holds the producer-verified live observation, while six final receipts and Fact Lock await completion. All six story endings remain open. [Afternoon scoreboard, player lines, Monday starters and source comparisons](W12_SUNDAY_AFTERNOON_LIVE_DATA_2026-11-29.json)
 
 ## Source and recovery order
 1. [Memo OS authority](../_INDEX.md) and [Project Control Registry](../../PROJECT_CONTROL_REGISTRY.md).
