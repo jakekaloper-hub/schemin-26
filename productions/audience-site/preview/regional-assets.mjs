@@ -1565,7 +1565,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
         const y=p.getY(j),weight=Math.max(0,Math.min(1,(y+h/2)/h));
         positions.push(p.getX(j)+x,base+h/2+y,p.getZ(j)+z);
         normals.push(n.getX(j),n.getY(j),n.getZ(j));
-        sway.push(phase,weight);
+        sway.push(phase,weight,h);
       }
       for(let j=0;j<idx.count;j++)faces.push(start+idx.getX(j));
       original.dispose();
@@ -1573,7 +1573,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
     const geo=new THREE.BufferGeometry();
     geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
     geo.setAttribute('normal',new THREE.Float32BufferAttribute(normals,3));
-    geo.setAttribute('aSway',new THREE.Float32BufferAttribute(sway,2));
+    geo.setAttribute('aSway',new THREE.Float32BufferAttribute(sway,3));
     geo.setIndex(faces);geo.computeBoundingSphere();
     // Maximum tip sway < .091 local units, so retain a .10 culling envelope.
     geo.boundingSphere.radius+=.10;
@@ -1582,12 +1582,18 @@ export function buildRegionalAssets(THREE, bindings, height) {
       transparent:false,depthWrite:true,side:THREE.DoubleSide,
       vertexShader:`
         #include <fog_pars_vertex>
-        uniform float uTime;attribute vec2 aSway;varying float vTip;
+        uniform float uTime;attribute vec3 aSway;varying float vTip;varying vec3 vStemNormal;
         void main(){
           vTip=aSway.y;vec3 p=position;
           float bend=.060*sin(uTime*.65+aSway.x)+.018*sin(uTime*1.17+aSway.x*1.33);
           float rooted=aSway.y*aSway.y;
           p.x+=bend*rooted;p.z+=bend*rooted*.58;
+          // Inverse-transpose of the local quadratic shear preserves the cylinder normals.
+          // Height travels with each existing stem; no change to its positions or motion.
+          float stemSlope=2.*bend*aSway.y/aSway.z;
+          vec3 n=normal;
+          n.y-=stemSlope*(n.x+.58*n.z);
+          vStemNormal=normalize(n);
           vec4 mvPosition=modelViewMatrix*vec4(p,1.);
           gl_Position=projectionMatrix*mvPosition;
           #include <fog_vertex>
@@ -1595,8 +1601,11 @@ export function buildRegionalAssets(THREE, bindings, height) {
         }`,
       fragmentShader:`
         #include <fog_pars_fragment>
-        uniform float uLightLevel;uniform vec3 uStem;varying float vTip;
-        void main(){gl_FragColor=vec4(uStem*(.90+.08*vTip),1.);
+        uniform float uLightLevel;uniform vec3 uStem;varying float vTip;varying vec3 vStemNormal;
+        void main(){
+          // Bounded local shape relief; shared Eastern illumination still owns brightness.
+          float stemRelief=.82+.18*max(dot(normalize(vStemNormal),normalize(vec3(.55,.78,.30))),0.);
+          gl_FragColor=vec4(uStem*(.90+.08*vTip)*stemRelief,1.);
           gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
