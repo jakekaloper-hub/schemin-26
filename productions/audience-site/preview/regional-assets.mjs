@@ -316,6 +316,10 @@ export function buildRegionalAssets(THREE, bindings, height) {
         float threadCoordinate=vUv.x*47.+sin(vUv.y*13.-uTime*1.17)*1.1;
         float foamThread=pow(max(sin(threadCoordinate),0.),10.);
         float brokenThread=.5+.5*sin(vUv.y*25.-uTime*3.6+vUv.x*8.);
+        // The longitudinal mask has a distinct footprint from the narrow thread.
+        // Preserve mean mask energy when unresolved, without reviving the carrier.
+        float threadBreakPhase=vUv.y*25.-uTime*3.6+vUv.x*8.;
+        brokenThread=mix(brokenThread,.5,smoothstep(.35,1.15,fwidth(threadBreakPhase)));
         float sideFade=smoothstep(.02,.13,vUv.x)*(1.-smoothstep(.87,.98,vUv.x));
         float endFade=smoothstep(.025,.16,vUv.y)*(1.-smoothstep(.86,.985,vUv.y));
         // Suppress unresolved narrow threads at distance; the displaced
@@ -574,6 +578,10 @@ export function buildRegionalAssets(THREE, bindings, height) {
         float riverFoamLine=pow(max(sin(riverFoamCoordinate),0.),14.)
           *(1.-smoothstep(.35,1.15,fwidth(riverFoamCoordinate)));
         float riverFoamBreak=smoothstep(.47,.86,.5+.5*sin(runningUv.y*29.+vUv.x*6.-uTime*.72));
+        // Retain resolved foam lines when their independent breakup is subpixel.
+        // Periodic mean of smoothstep(.47,.86,(1+sin(phase))/2).
+        float riverFoamBreakPhase=runningUv.y*29.+vUv.x*6.-uTime*.72;
+        riverFoamBreak=mix(riverFoamBreak,.3909107415,smoothstep(.35,1.15,fwidth(riverFoamBreakPhase)));
         float riverFoam=riverFoamLine*riverFoamBreak*riverInterior;
         vec3 riverOptics=vec3(.06,.085,.07)*riverFoam
           +vec3(.055,.075,.062)*(riverSlope*(.45+.55*riverGrazing)*riverInterior);
