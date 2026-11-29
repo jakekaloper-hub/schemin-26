@@ -284,7 +284,12 @@ export function buildRegionalAssets(THREE, bindings, height) {
         }`,
       fragmentShader:`uniform float uTime;uniform float uLightLevel;uniform vec3 uColor;uniform float uFall;uniform float uRiver;uniform float uWetland;uniform float uChannel;uniform float uPond;uniform float uPlunge;uniform vec2 uFlow;uniform float uSheenGain;uniform float uBankContact;uniform float uRootSiteCount;uniform vec2 uRootSites[5];uniform float uPadSiteCount;uniform vec2 uPadSites[12];uniform float uIslandSiteCount;uniform vec4 uIslandSites[4];uniform float uTimberContact;uniform vec4 uTimberSegment;varying vec2 vUv;varying vec3 vWorld;
           #include <fog_pars_fragment>
-          void main(){float stripe;if(uFall>.5){
+          void main(){
+        // Condition the derivative cross products by their tangent lengths.
+        // The degeneracy threshold is angular, not a world-area-per-pixel cutoff;
+        // close inspection and higher pixel density retain physical wave normals.
+        float waterDerivativeArea=max(length(dFdx(vWorld))*length(dFdy(vWorld)),1e-24);
+        float stripe;if(uFall>.5){
         stripe=pow(.5+.5*sin(vUv.x*21.+sin(vUv.y*9.-uTime*3.8)*1.9),3.);
         float foam=pow(.5+.5*sin(vUv.y*35.+uTime*9.+sin(vUv.x*13.)),4.);
         // The broad falling-sheet bands retain their original periodic energy
@@ -298,6 +303,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
         // geometry. No new lighting or climate authority: only a restrained candidate
         // view response to folding, with no added geometry or transparency layers.
         vec3 faceCross=cross(dFdx(vWorld),dFdy(vWorld));
+        faceCross/=waterDerivativeArea;
         float faceSize=length(faceCross);
         vec3 sheetNormal=faceSize>.00001?faceCross/faceSize:vec3(0.,0.,1.);
         vec3 eyeRay=normalize(cameraPosition-vWorld);
@@ -510,6 +516,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
       // Share the actual displaced two-sided surface normal between reflectance
       // and relief. Flat water keeps its original world-up incidence response.
       vec3 wetlandFace=cross(dFdx(vWorld),dFdy(vWorld));
+        wetlandFace/=waterDerivativeArea;
       float wetlandFaceSize=length(wetlandFace);
       vec3 wetlandNormal=wetlandFaceSize>.00001?wetlandFace/wetlandFaceSize:vec3(0.,1.,0.);
       vec3 viewToEye=normalize(cameraPosition-vWorld);
@@ -555,6 +562,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
        // Geometry-informed, two-sided glints follow the EXISTING displaced water.
         // This changes no river boundary or authoritative physical flow.
         vec3 riverFace=cross(dFdx(vWorld),dFdy(vWorld));
+        riverFace/=waterDerivativeArea;
         float riverFaceSize=length(riverFace);
         vec3 riverNormal=riverFaceSize>.00001?riverFace/riverFaceSize:vec3(0.,1.,0.);
         float riverSlope=clamp((1.-clamp(abs(riverNormal.y),0.,1.))*12.,0.,.32);
@@ -599,6 +607,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
       // Low-intensity view response derives from the SAME displaced pond surface.
       // No new light source, current, shoreline or second water body.
       vec3 pondCross=cross(dFdx(vWorld),dFdy(vWorld));
+        pondCross/=waterDerivativeArea;
       float pondCrossSize=length(pondCross);
       vec3 pondNormal=pondCrossSize>.00001?pondCross/pondCrossSize:vec3(0.,1.,0.);
       float pondRelief=clamp((1.-clamp(abs(pondNormal.y),0.,1.))*18.,0.,.34);
@@ -698,6 +707,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
         +vec3(.10,.15,.13)*impactFoam*boundary;
       // Optics follow the existing physically displaced receiving pool, not climate.
       vec3 plungeFace=cross(dFdx(vWorld),dFdy(vWorld));
+        plungeFace/=waterDerivativeArea;
       float plungeFaceSize=length(plungeFace);
       vec3 plungeNormal=plungeFaceSize>.00001?plungeFace/plungeFaceSize:vec3(0.,1.,0.);
       float plungeSlope=clamp((1.-clamp(abs(plungeNormal.y),0.,1.))*15.,0.,.34);
