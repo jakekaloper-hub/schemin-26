@@ -27,13 +27,24 @@ export function regionalStoneFace(u,v){
   return bevel(distance(x+Math.abs(course%2)*32-1,64))
     *bevel(distance(y-1,32));
 }
+/** Periodic multiscale reflectance for the existing regional repeat tile.
+ * Coherent broad variation survives mip filtering; fine variation is bounded.
+ * This is optical candidate detail, not a record of weathering or history.
+ */
+export function regionalSurfaceVariation(u,v){
+  const turn=2*Math.PI;
+  const broad=Math.sin(turn*(3*u+2*v)+.35)*Math.cos(turn*(u-3*v)+.8);
+  const mid=Math.sin(turn*(7*u-5*v)+.1)*Math.cos(turn*(5*u+4*v)+.7);
+  const fine=Math.sin(turn*(23*u+17*v)+.4)*Math.cos(turn*(19*u-21*v)+.2);
+  return .60*broad+.25*mid+.15*fine;
+}
 export function buildRegionalAssets(THREE, bindings, height) {
   const root=new THREE.Group(); root.name='Southern Wetlands · candidate environment';
   const locations=[],water=[],ambientMotion=[],materials=new Map(),geometries=new Set(),textures=new Set(); let disposed=false;
   // Shared illumination for the four unlit, animated Wetlands plant materials.
   // Keep this independent of the ordinary motion clock and explicit pause.
   const ambientLight={value:1};
-  function texture(kind){const n=128,a=new Uint8Array(n*n*4);for(let y=0;y<n;y++)for(let x=0;x<n;x++){const noise=(Math.sin(x*31.71+y*17.19)*437.3)%1;let v=220+noise*16;if(kind==='stone'){const face=regionalStoneFace((x+.5)/n,(y+.5)/n);v=128+92*face+noise*(10+6*face);}else if(kind==='wood')v-=regionalWoodGrain((x+.5)/n,(y+.5)/n);const i=(y*n+x)*4;a[i]=a[i+1]=a[i+2]=Math.max(0,Math.min(255,v));a[i+3]=255;}const t=new THREE.DataTexture(a,n,n);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(2,2);t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearMipmapLinearFilter;t.generateMipmaps=true;t.colorSpace=THREE.SRGBColorSpace;t.needsUpdate=true;textures.add(t);return t;}
+  function texture(kind){const n=128,a=new Uint8Array(n*n*4);for(let y=0;y<n;y++)for(let x=0;x<n;x++){const noise=regionalSurfaceVariation((x+.5)/n,(y+.5)/n);let v=220+noise*16;if(kind==='stone'){const face=regionalStoneFace((x+.5)/n,(y+.5)/n);v=128+92*face+noise*(10+6*face);}else if(kind==='wood')v-=regionalWoodGrain((x+.5)/n,(y+.5)/n);const i=(y*n+x)*4;a[i]=a[i+1]=a[i+2]=Math.max(0,Math.min(255,v));a[i+3]=255;}const t=new THREE.DataTexture(a,n,n);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(2,2);t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearMipmapLinearFilter;t.generateMipmaps=true;t.colorSpace=THREE.SRGBColorSpace;t.needsUpdate=true;textures.add(t);return t;}
   const stoneTexture=texture('stone'),woodTexture=texture('wood');
   const mat=(color,roughness=.88)=>{const key=color+':'+roughness;if(!materials.has(key)){const stoneColors=['#b4ad89','#ddd2a6','#e4d8b3','#997856'];const woody=['#6b4c33','#665340'];const t=stoneColors.includes(color)?stoneTexture:woody.includes(color)?woodTexture:null;materials.set(key,new THREE.MeshStandardMaterial({color,roughness,metalness:0,map:t,bumpMap:t,bumpScale:t?.08:0}));}return materials.get(key);};
   const stone=mat('#b4ad89'),edge=mat('#ddd2a6'),moss=mat('#4d6d3b'),dark=mat('#54604a'),wood=mat('#6b4c33'),trunk=mat('#665340'),leaf=mat('#35684a'),leafLight=mat('#77944b'),leafDark=mat('#234d43');
