@@ -1487,7 +1487,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
             const yy=top-length*t;
             positions.push(bx-dx*width,yy,bz-dz*width,bx+dx*width,yy,bz+dz*width);
             uv.push(0,1-t,1,1-t);
-            sway.push(phase,t,phase,t);
+            sway.push(phase,t,length,phase,t,length);
           }
           for(let row=0;row<3;row++){
             const p=start+row*2,q=p+2;
@@ -1501,7 +1501,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
     const geo=new THREE.BufferGeometry();
     geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
     geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
-    geo.setAttribute('aSway',new THREE.Float32BufferAttribute(sway,2));
+    geo.setAttribute('aSway',new THREE.Float32BufferAttribute(sway,3));
     geo.setIndex(indices);geo.computeVertexNormals();geo.computeBoundingSphere();
     // Preserve GPU culling even as hanging tips lean within their inherited crown area.
     geo.boundingSphere.radius+=.22;
@@ -1513,7 +1513,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
       side:THREE.DoubleSide,transparent:false,depthWrite:true,
       vertexShader:`
         #include <fog_pars_vertex>
-        uniform float uTime;attribute vec2 aSway;varying float vLower;
+        uniform float uTime;attribute vec3 aSway;varying float vLower;varying vec3 vFringeNormal;
         void main(){
           vLower=aSway.y;
           vec3 p=position;
@@ -1523,6 +1523,12 @@ export function buildRegionalAssets(THREE, bindings, height) {
                            +.04*sin(uTime*1.07+aSway.x*1.57);
           p.x+=oscillation*tipWeight;
           p.z+=oscillation*tipWeight*.62;
+          // Downward strand weight has derivative -1/length along local Y.
+          // Correct the existing two-sided ribbon normals for the quadratic shear.
+          float slope=2.*oscillation*aSway.y/aSway.z;
+          vec3 n=normal;
+          n.y+=slope*(n.x+.62*n.z);
+          vFringeNormal=normalize(n);
           vec4 mvPosition=modelViewMatrix*vec4(p,1.);
           gl_Position=projectionMatrix*mvPosition;
           #include <fog_vertex>
@@ -1530,8 +1536,11 @@ export function buildRegionalAssets(THREE, bindings, height) {
         }`,
       fragmentShader:`
         #include <fog_pars_fragment>
-        uniform float uLightLevel;uniform vec3 uFoliage;varying float vLower;
-        void main(){gl_FragColor=vec4(uFoliage*(.94-.10*vLower),1.);
+        uniform float uLightLevel;uniform vec3 uFoliage;varying float vLower;varying vec3 vFringeNormal;
+        void main(){
+          // Both ribbon faces receive the same bounded local relief, without a new light.
+          float fringeRelief=.80+.20*abs(dot(normalize(vFringeNormal),normalize(vec3(.55,.78,.30))));
+          gl_FragColor=vec4(uFoliage*(.94-.10*vLower)*fringeRelief,1.);
           gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
