@@ -50,5 +50,5 @@ test('night and dawn update illumination even while explicit pause freezes ordin
 test('enhanced renderer updates vegetation from the shared light independently of pause or weather',()=>{
  const source=readFileSync(new URL('../three-world.mjs',import.meta.url),'utf8');
  assert.match(source,/if\(!paused\)lastTime=time;regional\.tick\(lastTime,\{paused\}\);/);
- assert.match(source,/regional\.setAmbientLight\?\.\(strength\);\s*for\(const w of regional\.water\)w\.material\.uniforms\.uLightLevel\.value=strength;/);
+ assert.match(source,/regional\.setAmbientLight\?\.\(strength\);\s*atlasSites\?\.setAmbientLight\?\.\(strength\);\s*for\(const w of regional\.water\)w\.material\.uniforms\.uLightLevel\.value=strength;/);
 });
