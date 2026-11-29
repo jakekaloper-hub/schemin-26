@@ -1,5 +1,7 @@
 # Many Unhappy Returns
 
+[Director’s cut and local render code](./directors-cut/README.md) · [Screening review](./SCREENING_REVIEW.md)
+
 A 42.5-second Week 10 cut of His Majesty’s Blood visiting Dr. Duckhook at Jackson Country Club. The closing score is 208.76–127.67. Both teams finish the week at 6–4.
 
 [Play or download the MP4](./Duckhook-HMB-200-Burger.mp4) · [Full 2:52 storyboard](../../DUCKHOOK_HMB_MATCHUP_STORYBOARD.md) · [Sound credits](./SOUND-CREDITS.txt)
