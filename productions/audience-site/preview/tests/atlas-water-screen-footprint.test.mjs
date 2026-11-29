@@ -22,7 +22,7 @@ test('existing four source-bound moving water disks retain geometry, uniforms an
   assert.equal(water.mesh.geometry.getAttribute('position').count,393);
   assert.equal(water.mesh.geometry.index.count,2184);
   assert.equal(water.mesh.children.length,0);
-  assert.deepEqual(Object.keys(water.material.uniforms).sort(),['uAmplitude','uBarrier','uBridge','uColor','uCrossing','uLakeGlint','uLightLevel','uMire','uTime','uViewSheen']);
+  assert.deepEqual(Object.keys(water.material.uniforms).sort(),['fogColor','fogDensity','fogFar','fogNear','uAmplitude','uBarrier','uBridge','uColor','uCrossing','uLakeGlint','uLightLevel','uMire','uTime','uViewSheen']);
   assert.equal(water.material.depthWrite,false);
   assert.equal(water.material.transparent,true);
  }
