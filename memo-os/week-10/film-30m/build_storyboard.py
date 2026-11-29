@@ -104,9 +104,17 @@ for row in source_rows:
     p, request, beats, act = row["page"],row["packet"],row["beats"],row["act"]
     vis, env = request["scene"]["visual_storytelling"],request["scene"]
     scene_duration = row["duration"]
+    opening_camera = env["camera_and_composition"]
+    if p["page_id"] == "W10-P20":
+        # The folio's dominant composition depicts V02, after the lid clears.
+        opening_camera = (
+            "Table-height three-quarter view of the closed gift between Dr. Duckhook "
+            "and His Majesty’s Blood. Hold the gift-opening axis, window mullion and "
+            "sideboard cake. The opaque lid conceals the contents."
+        )
     shot_plan = [
        {"kind":"opening","role":"establishing_anchor","source_id":beats[0]["id"],
-        "camera":env["camera_and_composition"],
+        "camera":opening_camera,
         "action":"Orient the audience in the already described location: "+env["background"],
         "point":"Establish correct time, weather, light and landmark; no new event."},
     ]
