@@ -1,0 +1,62 @@
+{
+  "shot": "W10F-P20-S03",
+  "purpose": "pilot end-frame reference only",
+  "source": "Duckhook’s 200 Burger Birthday(3).png",
+  "source_library_id": "libfile_fde3_f-fb7e24648528819191f0d1788166110d_2eee84e7ff348191b640e7e89e21c377",
+  "version_id": "0",
+  "source_size_px": [
+    916,
+    1717
+  ],
+  "source_sha256": "03dad67803184a70fa94aa154e429c00ed062f4b4866e22459f42abc71826563",
+  "crop_ltrb": [
+    212,
+    542,
+    916,
+    938
+  ],
+  "output": "end-state.png",
+  "output_size_px": [
+    704,
+    396
+  ],
+  "output_sha256": "80d34c4cd3f43a13e3282845b278e26cc95cff75c028ab9b655e1f6a1c5e3a80",
+  "method": "Integer pixel crop, RGB PNG; no resizing, generative fill or source mixing.",
+  "verified_reference_files": [
+    {
+      "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+      "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+      "matches_register": true
+    },
+    {
+      "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png",
+      "sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade",
+      "matches_register": true
+    },
+    {
+      "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+      "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+      "matches_register": true
+    },
+    {
+      "path": "memo-os/week-10/production-evidence/recovery-20261116/precedent-w09-p05.jpg",
+      "sha256": "99f519f5871c7a478bd258bae497ef0626b5f78ecd0664445d3a5653bae7f3e4",
+      "matches_register": true
+    },
+    {
+      "path": "memo-os/week-10/production-evidence/recovery-20261116/precedent-w09-p19.jpg",
+      "sha256": "1b45e975ffcfaee69cbbcc6976c9d0d587a715e80159ba8a692eaef842c79875",
+      "matches_register": true
+    },
+    {
+      "path": "memo-os/week-10/production-evidence/recovery-20261116/precedent-w09-p13.jpg",
+      "sha256": "3ac9b64f4a63a76526d4b6aa8a0884302daa53879a7a6cf9d1cceb01e4636a3f",
+      "matches_register": true
+    },
+    {
+      "path": "memo-os/week-10/production-evidence/recovery-20261116/precedent-w09-p24.jpg",
+      "sha256": "18356812c319a90a87f66f311c59559f6eb04bf29e84816ee984a8ce8a05d22b",
+      "matches_register": true
+    }
+  ]
+}
