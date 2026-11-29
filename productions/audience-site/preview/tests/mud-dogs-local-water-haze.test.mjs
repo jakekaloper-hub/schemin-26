@@ -28,11 +28,11 @@ test('Mud Dogs water-haze is one deterministic, source-identified bounded non-ac
  }
  assert.equal(a.material.uniforms.uTime.value,0);
  assert.equal(a.material.uniforms.uPixelRatio.value,1);
- assert.equal(Object.keys(a.material.uniforms).join(','),'uTime,uLightLevel,uPixelRatio');
+ assert.equal(Object.keys(a.material.uniforms).sort().join(','),'fogColor,fogDensity,fogFar,fogNear,uLightLevel,uPixelRatio,uTime');
  assert.equal(a.material.transparent,true);
  assert.equal(a.material.depthWrite,false);
  assert.equal(a.material.depthTest,true);
- assert.equal(a.material.fog,false);
+ assert.equal(a.material.fog,true);
  assert.equal(a.material.map,undefined);
  assert.doesNotMatch(a.material.vertexShader+a.material.fragmentShader,/uStorm|uStrength|uGlobalCalm|uWeather|fetch\(|Math\.random/);
  assert.match(a.material.fragmentShader,/gl_PointCoord/);
@@ -69,4 +69,20 @@ test('optical drift is small compared with the existing swamp disc and has no ge
  assert.equal(haze.renderOrder,3);
  assert.equal(haze.frustumCulled,false);
  haze.geometry.dispose();haze.material.dispose();
+});
+
+test('local haze shares native scene fog at its displaced position without altering optical alpha',()=>{
+ const a=createWetlandWaterHaze(THREE),b=createWetlandWaterHaze(THREE);
+ try{
+  const m=a.material;
+  for(const k of Object.keys(THREE.UniformsLib.fog))assert.ok(m.uniforms[k],k);
+  assert.notStrictEqual(m.uniforms.fogColor.value,b.material.uniforms.fogColor.value);
+  assert.match(m.vertexShader,/#include <fog_pars_vertex>/);
+  assert.match(m.vertexShader,/p\.y\+=\.035\*sin\(uTime\*\.29\+aPhase\);\s*vec4 mvPosition=modelViewMatrix\*vec4\(p,1\.\);\s*gl_Position=projectionMatrix\*mvPosition;\s*#include <fog_vertex>/);
+  assert.match(m.fragmentShader,/#include <fog_pars_fragment>/);
+  assert.match(m.fragmentShader,/gl_FragColor=vec4\(radiance,vOpacity\*halo\);\s*#include <tonemapping_fragment>\s*#include <colorspace_fragment>\s*#include <fog_fragment>/);
+  assert.match(THREE.ShaderChunk.fog_vertex,/vFogDepth = - mvPosition\.z/);
+  assert.match(THREE.ShaderChunk.fog_fragment,/gl_FragColor\.rgb\s*=\s*mix/);
+  assert.doesNotMatch(THREE.ShaderChunk.fog_fragment,/gl_FragColor\.a\s*=/);
+ }finally{for(const o of [a,b]){o.geometry.dispose();o.material.dispose();}}
 });

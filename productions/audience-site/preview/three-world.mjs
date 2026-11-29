@@ -294,9 +294,10 @@ export function createWetlandWaterHaze(THREE){
  geometry.setAttribute('aPhase',new THREE.BufferAttribute(phases,1));
  geometry.computeBoundingSphere();
  const material=new THREE.ShaderMaterial({
-  uniforms:{uTime:{value:0},uLightLevel:{value:1},uPixelRatio:{value:1}},
-  transparent:true,depthTest:true,depthWrite:false,fog:false,
+  uniforms:{...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:{value:1},uPixelRatio:{value:1}},
+  transparent:true,depthTest:true,depthWrite:false,fog:true,
   vertexShader:`uniform float uTime;uniform float uPixelRatio;attribute float aPhase;varying float vOpacity;
+   #include <fog_pars_vertex>
    void main(){
     vec3 p=position;
     // Small bounded optical drift on ordinary independent animation time.
@@ -305,6 +306,7 @@ export function createWetlandWaterHaze(THREE){
     p.y+=.035*sin(uTime*.29+aPhase);
     vec4 mvPosition=modelViewMatrix*vec4(p,1.);
     gl_Position=projectionMatrix*mvPosition;
+    #include <fog_vertex>
     // Preserve the existing CSS-space halo size at the effective renderer DPR.
     gl_PointSize=clamp(2600./max(1.,-mvPosition.z),2.,64.)*uPixelRatio;
     // Optical extinction: avoid near-camera sprites and distant world-view fog.
@@ -315,6 +317,7 @@ export function createWetlandWaterHaze(THREE){
     vOpacity=(.13+.055*(.5+.5*sin(uTime*.21+aPhase)))*nearVisibility*farVisibility;
    }`,
   fragmentShader:`uniform float uLightLevel;varying float vOpacity;
+   #include <fog_pars_fragment>
    void main(){
     vec2 p=(gl_PointCoord*2.-1.)*vec2(1.,2.1);
     float r=length(p);
@@ -325,6 +328,7 @@ export function createWetlandWaterHaze(THREE){
     gl_FragColor=vec4(radiance,vOpacity*halo);
     #include <tonemapping_fragment>
     #include <colorspace_fragment>
+    #include <fog_fragment>
    }`
  });
  const points=new THREE.Points(geometry,material);
