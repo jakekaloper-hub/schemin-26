@@ -601,6 +601,9 @@ export function buildRegionalAssets(THREE, bindings, height) {
       float bank=1.-smoothstep(.68,.95,length(p));
       float ripple=(wave1*.6+wave2*.4)*bank;
       float micro=.5+.5*sin(p.x*7.3+sin(p.y*8.2+uTime*.17));
+      // Preserve mean brightness when the ordinary-time micro phase is unresolved.
+      float pondMicroPhase=p.x*7.3+sin(p.y*8.2+uTime*.17);
+      micro=mix(micro,.5,smoothstep(.35,1.15,fwidth(pondMicroPhase)));
       // Scenic deep-center to bank-tone transition on the ORIGINAL pond disc.
       // This does not assert pond bathymetry, a new waterline or repaired history.
       // Subtle variation uses the ordinary water clock, not regional climate.
@@ -608,6 +611,15 @@ export function buildRegionalAssets(THREE, bindings, height) {
       float shoreBand=smoothstep(.43,.96,shoreRadius);
       float shoreGrain=.5+.5*sin(p.x*17.3+uTime*.14)
         *sin(p.y*15.1-uTime*.11);
+      // The product contains independent sum/difference frequencies. Filter each
+      // component separately, retaining a resolved diagonal band at oblique views.
+      float shorePhaseX=p.x*17.3+uTime*.14;
+      float shorePhaseY=p.y*15.1-uTime*.11;
+      float shoreSum=shorePhaseX+shorePhaseY;
+      float shoreDifference=shorePhaseX-shorePhaseY;
+      float shoreSumBlend=smoothstep(.35,1.15,fwidth(shoreSum));
+      float shoreDifferenceBlend=smoothstep(.35,1.15,fwidth(shoreDifference));
+      shoreGrain+=.25*(cos(shoreSum)*shoreSumBlend-cos(shoreDifference)*shoreDifferenceBlend);
       float shoreMix=clamp(shoreBand*(.91+.09*shoreGrain),0.,1.);
       vec3 pondTint=mix(uColor*vec3(.80,.86,.90),
         uColor*vec3(1.17,1.12,.91),shoreMix);
