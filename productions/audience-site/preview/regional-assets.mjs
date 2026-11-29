@@ -816,9 +816,11 @@ export function buildRegionalAssets(THREE, bindings, height) {
     geo.setAttribute('aPhase',new THREE.Float32BufferAttribute(phase,1));
     geo.setAttribute('aDrift',new THREE.Float32BufferAttribute(drift,3));
     geo.computeBoundingSphere();geometries.add(geo);
-    const m=new THREE.ShaderMaterial({
-      uniforms:{uTime:{value:0},uLightLevel:{value:1},uPixelRatio:{value:1}},transparent:true,depthWrite:false,blending:THREE.NormalBlending,
-      vertexShader:`uniform float uTime;uniform float uPixelRatio;attribute float aPhase;attribute vec3 aDrift;varying float vOpacity;varying float vViewFade;varying vec2 vSprayAxis;
+    const m=new THREE.ShaderMaterial({fog:true,
+      uniforms:{...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:{value:1},uPixelRatio:{value:1}},transparent:true,depthWrite:false,blending:THREE.NormalBlending,
+      vertexShader:`
+        #include <fog_pars_vertex>
+        uniform float uTime;uniform float uPixelRatio;attribute float aPhase;attribute vec3 aDrift;varying float vOpacity;varying float vViewFade;varying vec2 vSprayAxis;
         void main(){
           float age=fract(aPhase+uTime*(.105+.048*aDrift.y));
           vec3 p=position;
@@ -840,7 +842,8 @@ export function buildRegionalAssets(THREE, bindings, height) {
             +.08*sin(oscillation)+.08*age*.31*cos(oscillation)/ageRate,
             (.95+.35*aDrift.y)-2.*age*(.90+.20*aDrift.y),
             aDrift.z*(.10+.64*age));
-          vec4 view=modelViewMatrix*vec4(p,1.);
+          vec4 mvPosition=modelViewMatrix*vec4(p,1.);
+          vec4 view=mvPosition;
           vec3 viewTangent=(modelViewMatrix*vec4(tangent,0.)).xyz;
           // Perspective derivative in square-pixel units. gl_PointCoord has
           // an upper-left origin, unlike the camera's upward-positive Y.
@@ -850,11 +853,14 @@ export function buildRegionalAssets(THREE, bindings, height) {
           // Point sizes are framebuffer pixels; preserve the original CSS footprint.
           gl_PointSize=clamp(650./max(12.,-view.z),2.4,25.)*(1.-age*.22)*uPixelRatio;
           gl_Position=projectionMatrix*view;
+          #include <fog_vertex>
           vOpacity=pow(max(sin(age*3.14159265),0.),.75)*(.50+.38*aDrift.y);
           // Mist stays locally animated; modest camera-depth extinction is optical only.
           vViewFade=1.-.25*smoothstep(7.,85.,-view.z);
         }`,
-      fragmentShader:`uniform float uLightLevel;varying float vOpacity;varying float vViewFade;varying vec2 vSprayAxis;
+      fragmentShader:`
+        #include <fog_pars_fragment>
+        uniform float uLightLevel;varying float vOpacity;varying float vViewFade;varying vec2 vSprayAxis;
         void main(){
           // Feather a restrained, velocity-oriented droplet within the SAME
           // original point square. The .98 longitudinal scale guarantees
@@ -871,6 +877,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
           vec3 scatter=mix(vec3(.68,.82,.78),vec3(.91,.96,.88),core*.42);
           float alpha=feather*vOpacity*(.16+.07*core)*vViewFade;
           gl_FragColor=vec4(scatter*clamp(uLightLevel,.30,1.),alpha);
+          #include <fog_fragment>
         }`
     });
     materials.set('candidate-temple-plunge-mist',m);ambientMotion.push(m);
