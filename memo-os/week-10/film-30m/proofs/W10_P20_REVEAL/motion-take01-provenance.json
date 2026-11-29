@@ -1,0 +1,39 @@
+{
+  "shot": "W10F-P20-S03",
+  "take": 1,
+  "state": "RENDERED_REVIEW_CANDIDATE",
+  "provider_space": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+  "method": "wan2_2_fp8da_aoti_faster_generate_video",
+  "authorized_inputs": [
+    "Single 704x396 ending crop",
+    "Motion prompt and sampling settings"
+  ],
+  "source_sha256": "80d34c4cd3f43a13e3282845b278e26cc95cff75c028ab9b655e1f6a1c5e3a80",
+  "motion_prompt": "Single continuous fixed-camera cinematic shot. Duckhook, the duck-headed country-club golfer with white gloves at right, grips the green gold-edged gift box lid with both hands. In one smooth deliberate movement he lifts the lid from its position leaning at the right, moves it left across the double-decker hamburger, then lowers it onto its matching gift box, hiding the burger and triangular gold 200 BURGER flag entirely. The dark armored figure at left stays still. Warm dinner lighting, coherent physical occlusion, no camera movement or cut. No new actor or object. Keep the identical framing and original illustrated materials.",
+  "negative_prompt": "camera pan zoom, slow push, morph, crossfade, additional characters, additional labels, title cards, dissolving burger, static hands, deformed beak",
+  "seed": 34720,
+  "steps": 6,
+  "requested_duration_seconds": 5,
+  "raw_output": {
+    "sha256": "52af592b1d92da1b2ff6a503dbcfaee7a1a8df79fe1ad070d847adfaae85ccb6",
+    "codec": "H.264",
+    "width": 832,
+    "height": 480,
+    "frames": 81,
+    "fps": 16,
+    "duration_seconds": 5.0625
+  },
+  "edit": "Reverse the closing performance. Drop the first frame of the reversed 81-frame sample to retain the reference-matched ending. Center crop 832x480 to 832x468 then scale to 704x396. Encode H.264, square pixels, 16 fps CFR, no audio.",
+  "output": {
+    "filename": "W10F-P20-S03-reveal-take01.mp4",
+    "width": 704,
+    "height": 396,
+    "frames": 80,
+    "fps": 16,
+    "duration_seconds": 5,
+    "bytes": 1745287,
+    "sha256": "4e7b2cfbedb5f495669c590284a8d321c53d12f248998c21e1bc1e480f12dfe4"
+  },
+  "observed": "At opening the gloved golfer is poised at a closed lid. Hands and forearms lift it; the burger and 200 BURGER pennant emerge behind it. At the ending the lid rests to the right and the golfer looks down. The background and the golfer’s head vary across frames. HMB is only partly visible. This is one silent take. Recreated opener PNG was not an input.",
+  "review": "Pending independent motion and continuity acceptance."
+}
