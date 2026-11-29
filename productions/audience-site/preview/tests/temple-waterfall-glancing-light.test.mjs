@@ -48,10 +48,11 @@ test('Real imported Waterfall Temple shader adds one bounded camera-dependent gl
  assert.equal(w.mesh.material.transparent,true);
  assert.equal(w.mesh.material.depthWrite,false);
  assert.deepEqual(Object.keys(w.material.uniforms).sort(),[
+  'fogColor','fogDensity','fogFar','fogNear',
   'uBankContact','uChannel','uColor','uFall','uFlow','uIslandSiteCount','uIslandSites','uLightLevel',
   'uPadSiteCount','uPadSites','uPlunge','uPond','uRiver','uRootSiteCount','uRootSites',
   'uSheenGain','uTime','uTimberContact','uTimberSegment','uWetland'
- ].sort(),'Exact shared-water inputs, including the inert swamp-only timber controls');
+ ].sort(),'Exact shared-water inputs, including native fog and the inert swamp-only timber controls');
  // The shared water shader and the separate landing-ripple shader have
  // different contracts. Require the controls on every shared surface;
  // require their absence on all four independent landing rings.
