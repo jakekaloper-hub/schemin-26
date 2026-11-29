@@ -8,17 +8,22 @@ const end=source.indexOf('}else if(uRiver>.5){',begin);
 const wetland=source.slice(begin,end);
 const smooth=x=>{const t=Math.max(0,Math.min(1,(x-.35)/.8));return t*t*(3-2*t);};
 const mix=(a,b,t)=>a+(b-a)*t;
+const canopy=(a,b,sumSpan,differenceSpan)=>.5+.25*((1-smooth(differenceSpan))*Math.cos(a-b)-(1-smooth(sumSpan))*Math.cos(a+b));
 
 test('canopy product is filtered at sum and difference footprints, retaining its root envelope',()=>{
  assert.ok(begin>=0&&end>begin);
  for(const term of [
   'float canopyPhaseX=delta.x*3.8-uTime*.27;',
   'float canopyPhaseY=delta.y*4.4+uTime*.21;',
-  'max(fwidth(canopyPhaseX+canopyPhaseY),fwidth(canopyPhaseX-canopyPhaseY))',
-  'wateryBreakup=mix(wateryBreakup,.5,smoothstep(.35,1.15,canopyFootprint));',
+  'float canopySum=canopyPhaseX+canopyPhaseY;',
+  'float canopyDifference=canopyPhaseX-canopyPhaseY;',
+  'float canopySumBlend=smoothstep(.35,1.15,fwidth(canopySum));',
+  'float canopyDifferenceBlend=smoothstep(.35,1.15,fwidth(canopyDifference));',
+  'wateryBreakup+=.25*(cos(canopySum)*canopySumBlend-cos(canopyDifference)*canopyDifferenceBlend);',
   'canopyShade=max(canopyShade,canopyFade*(.66+.34*wateryBreakup));'
  ])assert.ok(wetland.includes(term),term);
- assert.ok(wetland.indexOf('wateryBreakup=mix')<wetland.indexOf('canopyShade=max'));
+ assert.ok(wetland.indexOf('wateryBreakup+=')<wetland.indexOf('canopyShade=max'));
+ assert.ok(!wetland.includes('max(fwidth(canopyPhaseX+canopyPhaseY),fwidth(canopyPhaseX-canopyPhaseY))'));
 });
 test('trunk mirror retains the existing envelope and independently filters its moving breakup',()=>{
  for(const term of [
@@ -37,7 +42,7 @@ test('analytic footprint model retains resolved motion, coarse means and origina
   let sumC=0,sumM=0,count=0,maxC=0,maxM=0;
   for(let x=0;x<64;x++)for(let y=0;y<64;y++){
    const a=x*Math.PI/32,b=y*Math.PI/32;
-   const c=t=>mix(.5+.5*Math.sin(a-t*.27)*Math.sin(b+t*.21),.5,smooth(canopySpan));
+   const c=t=>canopy(a-t*.27,b+t*.21,canopySpan,canopySpan);
    const m=t=>mix(.55+.45*Math.sin(a+b+t*.51),.55,smooth(mirrorSpan));
    const cv=c(0),mv=m(0);
    assert.ok(cv>=0&&cv<=1&&mv>=.1-1e-12&&mv<=1);
@@ -49,5 +54,18 @@ test('analytic footprint model retains resolved motion, coarse means and origina
   assert.ok(Math.abs(sumC/count-.5)<1e-12);
   assert.ok(Math.abs(sumM/count-.55)<1e-12);
   if(step===.001){assert.equal(smooth(canopySpan),0);assert.equal(smooth(mirrorSpan),0);assert.ok(maxC>.1&&maxM>.1);}
+ }
+});
+
+test('independent diagonal footprints preserve oblique detail and bounded partial filtering',()=>{
+ for(let i=0;i<64;i++)for(let j=0;j<64;j++){
+  const a=(i+.5)*Math.PI/32,b=(j+.5)*Math.PI/32;
+  assert.ok(Math.abs(canopy(a,b,.1,.1)-(.5+.5*Math.sin(a)*Math.sin(b)))<1e-12);
+  assert.ok(Math.abs(canopy(a,b,2,.1)-(.5+.25*Math.cos(a-b)))<1e-12);
+  assert.ok(Math.abs(canopy(a,b,.1,2)-(.5-.25*Math.cos(a+b)))<1e-12);
+  for(const s of [.1,.6,.9,2])for(const d of [.1,.6,.9,2]){
+   const v=canopy(a,b,s,d);
+   assert.ok(v>=0&&v<=1);
+  }
  }
 });
