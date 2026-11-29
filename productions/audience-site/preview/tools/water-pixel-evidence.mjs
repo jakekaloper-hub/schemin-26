@@ -84,23 +84,43 @@ export function encodeRegionDifference(a,b,rect){
  const ihdr=Buffer.alloc(13);ihdr.writeUInt32BE(w,0);ihdr.writeUInt32BE(h,4);ihdr[8]=8;ihdr[9]=6;
  return Buffer.concat([sig,pngChunk('IHDR',ihdr),pngChunk('IDAT',deflateSync(raw,{level:9})),pngChunk('IEND',Buffer.alloc(0))]);
 }
+// Only these repository-reviewed physical capture manifests may generate evidence.
+const pinnedCaptures=Object.freeze({
+ '471c743460b53c912fe6c066f31edc696ccde7b9e6eeeff51aaefc6e6d3af2e8':{
+  revision:'0736e071e4fcd3c70deea60e565293ccfde2230b',folder:'gpu-wetlands-exact-0736e071-20261123',legacy:true
+ },
+ '27f377ed531feb03d2604988ed7756a7b4d7c20b63a6830fda300d9dd6b41cd5':{
+  revision:'f31d5ed9238466b75efcb1b5931f32da3434bd1d',folder:'gpu-wetlands-temporal-f31d5ed-20261129'
+ }
+});
 export function produceWaterEvidence(captureDir,outputDir){
  if(fs.existsSync(outputDir))throw Error('EVIDENCE_FOLDER_ALREADY_EXISTS');
- const original=JSON.parse(fs.readFileSync(captureDir+'/manifest.json','utf8'));
- if(original.sourceRevision!=='0736e071e4fcd3c70deea60e565293ccfde2230b'||
+ const manifestBytes=fs.readFileSync(captureDir+'/manifest.json');
+ const manifestSha256=createHash('sha256').update(manifestBytes).digest('hex');
+ const pin=pinnedCaptures[manifestSha256];
+ if(!pin)throw Error('UNVERIFIED_PHYSICAL_CAPTURE_MANIFEST');
+ const original=JSON.parse(manifestBytes);
+ if(original.sourceRevision!==pin.revision||
  original.status!=='CANDIDATE_NOT_APPROVED'||original.publicationAuthorized!==false||
  original.renderer!=='three-webgl2'||original.weatherStatus!=='GLOBAL_CALM'||
  original.ordinaryWaterAdvanced!==true||original.pausedSceneHashesEqual!==true||
+ original.cameraViewHeld!==true||original.sourceUnchanged!==true||
  original.captures.length!==12)throw Error('UNVERIFIED_PHYSICAL_CAPTURE_MANIFEST');
  const records=[];
  for(const [slug,region] of Object.entries(reviewRegions)){
   const files=['01-moving','02-moving','03-paused-a','04-paused-b'].map(s=>slug+'-'+s+'.png');
   const captures=files.map(f=>original.captures.find(c=>c.file===f&&c.placeId===region.placeId));
   if(captures.some(c=>!c||c.width!==1440||c.height!==813))throw Error('INVALID_CAPTURE_MAPPING');
-  const frames=files.map((f,i)=>{const frame=decodePng(captureDir+'/'+f);if(frame.sha256!==captures[i].sha256)throw Error('CAPTURE_HASH_MISMATCH');return frame;});
+  const frames=files.map((f,i)=>{
+   const path=captureDir+'/'+f,frame=decodePng(path),expected=captures[i];
+   if(frame.sha256!==expected.sha256||fs.statSync(path).size!==expected.bytes)throw Error('CAPTURE_HASH_MISMATCH');
+   if(frame.width!==expected.width||frame.height!==expected.height)throw Error('INVALID_CAPTURE_MAPPING');
+   return frame;
+  });
   const moving=roiDifference(frames[0],frames[1],region.water);
-  const staticControl=roiDifference(frames[0],frames[1],region.static);
-  const paused=roiDifference(frames[2],frames[3],region.water);
+  // A stable control means exactly unchanged, not just below the motion threshold.
+  const staticControl=roiDifference(frames[0],frames[1],region.static,0);
+  const paused=roiDifference(frames[2],frames[3],region.water,0);
   if(!(moving.changed>0&&staticControl.changed===0&&paused.changed===0&&
   captures[1].waterTime>captures[0].waterTime&&captures[2].waterTime===captures[3].waterTime))throw Error('WATER_REGION_MOTION_EVIDENCE_INCOMPLETE');
   const diff=encodeRegionDifference(frames[0],frames[1],region.water);
@@ -116,7 +136,8 @@ export function produceWaterEvidence(captureDir,outputDir){
  const manifest={
   status:'CANDIDATE_NOT_APPROVED',publicationAuthorized:false,
   purpose:'PHYSICAL_GPU_FIXED_CAMERA_WATER_FOCUSED_REGION_RGB_DIFFERENCES_NOT_WATER_ONLY_SEGMENTATION',
-  sourceRevision:original.sourceRevision,captureManifest:'../gpu-wetlands-exact-0736e071-20261123/manifest.json',
+  sourceRevision:original.sourceRevision,captureManifest:'../'+pin.folder+'/manifest.json',
+  ...(!pin.legacy?{captureManifestSha256:manifestSha256,motionThreshold:12,controlThreshold:0}:{}),
   renderer:original.renderer,gpu:original.gpu,syntheticScenario:original.syntheticScenario,
   weatherStatus:original.weatherStatus,ordinaryWaterAdvanced:original.ordinaryWaterAdvanced,
   notes:'Fixed-camera physical-GPU moving frames show color changes in preselected water-focused regions while nearby control terrain/masonry samples remain pixel-identical; explicit pause is pixel-identical. Motion is bounded evidence of the displayed water-area optics, not exclusive water-pixel attribution, independent art approval, or real weather.',
