@@ -1238,18 +1238,26 @@ export function buildRegionalAssets(THREE, bindings, height) {
     geo.setIndex(faces);geo.computeVertexNormals();geo.computeBoundingSphere();
     // Preserve the culling envelope for the inherited shader displacement.
     geo.boundingSphere.radius+=.24;
-    const m=new THREE.ShaderMaterial({
-      uniforms:{uTime:{value:0},uLightLevel:ambientLight},side:THREE.DoubleSide,depthWrite:true,
-      vertexShader:`uniform float uTime;attribute vec2 aSway;attribute vec3 aTint;varying vec3 vTint;varying float vHeight;
+    const m=new THREE.ShaderMaterial({fog:true,
+      uniforms:{...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:ambientLight},side:THREE.DoubleSide,depthWrite:true,
+      vertexShader:`
+        #include <fog_pars_vertex>
+        uniform float uTime;attribute vec2 aSway;attribute vec3 aTint;varying vec3 vTint;varying float vHeight;
       void main(){vTint=aTint;vHeight=aSway.y;
       float flutter=sin(uTime*.77+aSway.x)+.32*sin(uTime*1.29+aSway.x*1.41);
       vec3 p=position;p.x+=flutter*aSway.y*.16;p.z+=flutter*aSway.y*.07;
-      gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
-      fragmentShader:`uniform float uLightLevel;varying vec3 vTint;varying float vHeight;
+      vec4 mvPosition=modelViewMatrix*vec4(p,1.);
+          gl_Position=projectionMatrix*mvPosition;
+          #include <fog_vertex>
+          }`,
+      fragmentShader:`
+        #include <fog_pars_fragment>
+        uniform float uLightLevel;varying vec3 vTint;varying float vHeight;
       void main(){gl_FragColor=vec4(vTint*(.78+.16*vHeight),1.);
           gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
       #include <tonemapping_fragment>
       #include <colorspace_fragment>
+          #include <fog_fragment>
       }`
     });
     materials.set('candidate-wetland-emergent',m);ambientMotion.push(m);
@@ -1414,10 +1422,12 @@ export function buildRegionalAssets(THREE, bindings, height) {
     // One independent GPU animated mesh for the PRE-EXISTING 56 strands.
     // The former static foliage batch remains unchanged; this adds exactly one
     // deliberately budgeted draw instead of reauthoring the 14 tree crowns.
-    const fringeMaterial=new THREE.ShaderMaterial({
-      uniforms:{uTime:{value:0},uLightLevel:ambientLight,uFoliage:{value:new THREE.Color('#607b54')}},
+    const fringeMaterial=new THREE.ShaderMaterial({fog:true,
+      uniforms:{...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:ambientLight,uFoliage:{value:new THREE.Color('#607b54')}},
       side:THREE.DoubleSide,transparent:false,depthWrite:true,
-      vertexShader:`uniform float uTime;attribute vec2 aSway;varying float vLower;
+      vertexShader:`
+        #include <fog_pars_vertex>
+        uniform float uTime;attribute vec2 aSway;varying float vLower;
         void main(){
           vLower=aSway.y;
           vec3 p=position;
@@ -1427,13 +1437,19 @@ export function buildRegionalAssets(THREE, bindings, height) {
                            +.04*sin(uTime*1.07+aSway.x*1.57);
           p.x+=oscillation*tipWeight;
           p.z+=oscillation*tipWeight*.62;
-          gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);
+          vec4 mvPosition=modelViewMatrix*vec4(p,1.);
+          gl_Position=projectionMatrix*mvPosition;
+          #include <fog_vertex>
+          
         }`,
-      fragmentShader:`uniform float uLightLevel;uniform vec3 uFoliage;varying float vLower;
+      fragmentShader:`
+        #include <fog_pars_fragment>
+        uniform float uLightLevel;uniform vec3 uFoliage;varying float vLower;
         void main(){gl_FragColor=vec4(uFoliage*(.94-.10*vLower),1.);
           gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
+          #include <fog_fragment>
         }`
     });
     materials.set('candidate-wetland-canopy-fringe',fringeMaterial);
@@ -1475,22 +1491,30 @@ export function buildRegionalAssets(THREE, bindings, height) {
     geo.setIndex(faces);geo.computeBoundingSphere();
     // Maximum tip sway < .091 local units, so retain a .10 culling envelope.
     geo.boundingSphere.radius+=.10;
-    const m=new THREE.ShaderMaterial({
-      uniforms:{uTime:{value:0},uLightLevel:ambientLight,uStem:{value:new THREE.Color('#77944b')}},
+    const m=new THREE.ShaderMaterial({fog:true,
+      uniforms:{...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:ambientLight,uStem:{value:new THREE.Color('#77944b')}},
       transparent:false,depthWrite:true,side:THREE.DoubleSide,
-      vertexShader:`uniform float uTime;attribute vec2 aSway;varying float vTip;
+      vertexShader:`
+        #include <fog_pars_vertex>
+        uniform float uTime;attribute vec2 aSway;varying float vTip;
         void main(){
           vTip=aSway.y;vec3 p=position;
           float bend=.060*sin(uTime*.65+aSway.x)+.018*sin(uTime*1.17+aSway.x*1.33);
           float rooted=aSway.y*aSway.y;
           p.x+=bend*rooted;p.z+=bend*rooted*.58;
-          gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);
+          vec4 mvPosition=modelViewMatrix*vec4(p,1.);
+          gl_Position=projectionMatrix*mvPosition;
+          #include <fog_vertex>
+          
         }`,
-      fragmentShader:`uniform float uLightLevel;uniform vec3 uStem;varying float vTip;
+      fragmentShader:`
+        #include <fog_pars_fragment>
+        uniform float uLightLevel;uniform vec3 uStem;varying float vTip;
         void main(){gl_FragColor=vec4(uStem*(.90+.08*vTip),1.);
           gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
+          #include <fog_fragment>
         }`
     });
     materials.set('candidate-wetland-waterline-stems',m);ambientMotion.push(m);
@@ -1548,9 +1572,11 @@ export function buildRegionalAssets(THREE, bindings, height) {
     geo.setIndex(indices);geo.computeVertexNormals();geo.computeBoundingSphere();
     // Max horizontal drift <= .1, vertical relief <= .019 in local units.
     geo.boundingSphere.radius+=.12;
-    const m=new THREE.ShaderMaterial({
-      uniforms:{uTime:{value:0},uLightLevel:ambientLight},side:THREE.DoubleSide,transparent:false,depthWrite:true,
-      vertexShader:`uniform float uTime;attribute float aPhase;attribute float aEdge;attribute vec3 aTint;
+    const m=new THREE.ShaderMaterial({fog:true,
+      uniforms:{...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:ambientLight},side:THREE.DoubleSide,transparent:false,depthWrite:true,
+      vertexShader:`
+        #include <fog_pars_vertex>
+        uniform float uTime;attribute float aPhase;attribute float aEdge;attribute vec3 aTint;
         varying vec3 vTint;varying float vEdge;
         void main(){
           vTint=aTint;vEdge=aEdge;
@@ -1558,13 +1584,19 @@ export function buildRegionalAssets(THREE, bindings, height) {
           vec3 p=position;
           p.x+=drift;p.z+=drift*.57;
           p.y+=.010*sin(uTime*.90+aPhase)+.009*aEdge*sin(uTime*.52+aPhase*1.30);
-          gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);
+          vec4 mvPosition=modelViewMatrix*vec4(p,1.);
+          gl_Position=projectionMatrix*mvPosition;
+          #include <fog_vertex>
+          
         }`,
-      fragmentShader:`uniform float uLightLevel;varying vec3 vTint;varying float vEdge;
+      fragmentShader:`
+        #include <fog_pars_fragment>
+        uniform float uLightLevel;varying vec3 vTint;varying float vEdge;
         void main(){gl_FragColor=vec4(vTint*(.94-.08*vEdge),1.);
           gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
+          #include <fog_fragment>
         }`
     });
     materials.set('candidate-wetland-floating-foliage',m);ambientMotion.push(m);
