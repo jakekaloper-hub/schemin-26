@@ -45,7 +45,11 @@ jobs:
           set -euo pipefail
           python -m pip install 'playwright==1.56.0'
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
-          python productions/audience-site/preview/local-scene/smoke.py "$RUNNER_TEMP/local-review/observer.html" --chromium "$(command -v google-chrome)" --software-gpu
+          npm install --prefix "$RUNNER_TEMP/review-browser" --ignore-scripts --no-audit --no-fund @sparticuz/chromium@141.0.0
+          BROWSER=$(cd "$RUNNER_TEMP/review-browser" && node -e "require('@sparticuz/chromium').executablePath().then(p=>console.log(p))")
+          export VK_ICD_FILENAMES="$(dirname "$BROWSER")/vk_swiftshader_icd.json"
+          test -r "$VK_ICD_FILENAMES"
+          python productions/audience-site/preview/local-scene/smoke.py "$RUNNER_TEMP/local-review/observer.html" --chromium "$BROWSER" --software-gpu
       - uses: actions/upload-artifact@v4
         with:
           name: private-observer-local-review-${{ github.event.pull_request.head.sha || github.sha }}
