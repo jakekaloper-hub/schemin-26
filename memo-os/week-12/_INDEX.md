@@ -6,6 +6,23 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## Sunday Sports Desk · November 29, 3:11 p.m. Eastern
+
+All six Week 12 matchups were live. Direct ESPN and Flaim agreed on all twelve scores and winner flags. All twelve starting lineups summed to their team scores. Records and seeds matched the morning snapshot.
+
+| Away | Points | Home | Points |
+|---|---:|---|---:|
+| ObiWan Jacoby | 51.50 | D0nkey K0ng | 91.89 |
+| Three Dreaded Snake | 103.50 | Mud Dogs | 67.72 |
+| Dr. Duckhook | 132.18 | Red Leopards | 143.30 |
+| The Chili Cheesers | 93.24 | Slob on my Dobb | 60.94 |
+| His Majesty's Blood | 104.30 | The LLC | 70.66 |
+| Seven Deadly Chins | 103.56 | El Niño | 99.70 |
+
+Seven Deadly Chins led El Niño by 3.86 with Emeka Egbuka in the Chins lineup for Monday. ObiWan Jacoby trailed by 40.39 with Chase McLaughlin in his kicker slot. Carolina visits Tampa Bay on Monday, November 30 at 8:15 p.m. Eastern. [Official NFL schedule](https://www.nfl.com/news/week-12-schedule-change)
+
+The Bullpen Scout and Umpire reviewed the intake requirements. The Closer kept final acceptance pending. Flaim returned the same 24 Week 12 transaction rows as this morning. The direct feed and Flaim have different event coverage, including two pending waiver IDs seen only in Flaim. All six story endings remain open. [Afternoon scoreboard, player lines, Monday starters and source comparisons](W12_SUNDAY_AFTERNOON_LIVE_DATA_2026-11-29.json)
+
 ## Source and recovery order
 1. [Memo OS authority](../_INDEX.md) and [Project Control Registry](../../PROJECT_CONTROL_REGISTRY.md).
 2. [Nov 25 provisional provider evidence](../week-9/WEEK_12_PROVIDER_EVIDENCE_2026-11-25.json), blob 14bd0ffdf2f4f49d55e08585ed0cf987b931b168 at bc9ec97d5d573f719b9033bb149146eefe613499.
