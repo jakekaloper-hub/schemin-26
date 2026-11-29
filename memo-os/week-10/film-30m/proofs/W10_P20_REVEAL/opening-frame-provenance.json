@@ -1,0 +1,30 @@
+{
+  "shot": "W10F-P20-S03",
+  "status": "OPENING_FRAME_CANDIDATE_ONLY",
+  "filename": "opening-frame-candidate.png",
+  "dimensions": [
+    704,
+    396
+  ],
+  "sha256": "9a7f15be4052b15e58db7a9483fa12d490d45be339ffca59911c5afa0b98d019",
+  "art_direction": "Use the verified end-frame crop as the visual reference. Show the duck golfer with both white-gloved hands at a closed opaque green-and-gold gift box. Maintain fixed camera, costume, dinner lighting and partial armored figure. Conceal the hamburger and pennant.",
+  "method": "First-party image edit conditioned on the finished-art end crop. RGB Lanczos resize from 1672x941 to exact 704x396.",
+  "first_party_output_sha256": "791529ed72992f0c3a6b2ff00534678b03b5ada0637854d5bc655b112b6f766c",
+  "reference": {
+    "title": "Duckhook’s 200 Burger Birthday(3).png",
+    "source_sha256": "03dad67803184a70fa94aa154e429c00ed062f4b4866e22459f42abc71826563",
+    "original_dimensions": [
+      916,
+      1717
+    ],
+    "end_crop_ltrb": [
+      212,
+      542,
+      916,
+      938
+    ],
+    "end_frame_sha256": "80d34c4cd3f43a13e3282845b278e26cc95cff75c028ab9b655e1f6a1c5e3a80"
+  },
+  "visual_check": "Closed opaque lid, two white-gloved hands, orange bill, green vest, armor at left, concealed hamburger and flag. Box proportions, trim and background details were synthesized. Partial armor is insufficient for full HMB identity verification.",
+  "acceptance": "Pending paired-frame continuity review and actual independently checked motion take."
+}
