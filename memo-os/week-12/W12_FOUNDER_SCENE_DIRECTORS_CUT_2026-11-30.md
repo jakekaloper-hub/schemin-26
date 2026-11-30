@@ -2,15 +2,7 @@
 
 Working cut for PR #313. Both endings remain available in every chapter. [Manuscript](W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json) · [Page packets](W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json) · [Review receipts](W12_SCENE_REVISION_REVIEWS_2026-11-30.json)
 
-## Founder addendum for the next dialogue and layout pass
-
-**G05 · HMB names his price.** In the hidden office, Babb asks HMB to eliminate Duckhook if the two ever draw each other on Playoff Island. Give HMB the counteroffer. In exchange for accepting the job, he wants the right to expose the LLC’s fictional fraud to the league. Let him lift the invented HOUSE VICTORY caption off the verified Week 4 scorecard and tell Babb exactly what he means to show. Give Babb a credible reason to entertain that price. Draft Babb’s answer in each result branch. The league can learn about the fraud while the two men keep the Duckhook arrangement between them. Leave the timing of any public disclosure open.
-
-**Page count and collages.** Treat the three-page plans for G02, G03 and G05 as the starting point. Continue using multi-shot image collages when a sequence gains meaning from showing an action and its consequence together. In G05, try the false caption lifting, HMB naming his fee and Babb’s reaction. Give a reaction or reveal its own page turn if the reader would otherwise miss it at phone size. For an accepted insertion, preserve the existing folio IDs and update the reading order, page count, neighboring packets and branch-specific shot plans on PR #313.
-
-Route the counteroffer through the Inklings and both character authorities, the historical evidence through the desk, and the revised layouts through production and Atlas. Preserve both result branches through ESPN finals, Steward acceptance and Fact Lock. Inspect the authorized native PNGs at full size and phone size.
-
-This direction arrived after the dialogue and visual reviews recorded below. The signatures and envelope in the reviewed G05 draft are provisional until its revised compensation exchange receives a readback.
+**Monday production pass.** G05 now carries HMB’s price through both possible endings. The right to disclose changes hands here. The evidence and the private playoff job stay in the room at the cut. [Phone storyboard](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Shared-page proofs](production-evidence/mobile-storyboard-2026-11-30/common-folios.jpg) · [Ending proofs](production-evidence/mobile-storyboard-2026-11-30/ending-proofs.jpg) · [Source and review receipts](W12_SCENE_REVISION_REVIEWS_2026-11-30.json)
 
 ## G02 · The bank knows its own · P12–P14
 
@@ -122,52 +114,36 @@ In Week 10 HMB beat Duckhook 208.76–127.67. In Week 4 Red beat Duckhook 164.08
 
 ## G05 · The other office · P21–P23
 
-**Opening**
+### P21 · The visitor’s chair
 
-Babb had placed a visitor’s chair in front of the best-lit frame in his underground office. Austin stayed on his feet, the Belt at his hip. In the frame was a handsome certificate: THE CHAIRMAN’S GUARANTEE. Austin read the signature and then the date. “You signed this after the Jackson vote.” Babb adjusted the visitor’s chair by an inch. “I’ve still got an office.” Austin looked up. “That wasn’t my question.”
+Babb had set a chair under the lamp in his underground office. From that seat a visitor could read THE CHAIRMAN’S GUARANTEE. From where Austin stood, Belt at his hip, he could read the small date under Babb’s signature, too. “The LLC board had already named Duckhook when you signed this.” Babb drew out the chair. “Sit down. You can see it better.” Austin stayed where he was. “I can see it fine.”
 
-**Character perspectives**
+### Character perspectives
 
-**David Babb** · David had kept the room because it was the one place nobody could vote him out of his chair. He had expected Austin to sit where the framed guarantee would catch his eye. He had even angled the lamp himself. He hadn’t counted on the champion reading the date.
+**David Babb** · David had chosen that seat for a reason. From the chair the seal looked splendid, and the date was too small to bother with. Austin kept standing. When he eased the strip off the score, David found himself wishing he had used glue. The last thing he wanted was to look frightened of a piece of paper in his own office.
 
-**Austin Byars** · Austin remembered the margin less clearly than he remembered Babb after that Week 4 loss. But he knew whose number was larger. One crooked paper caption had done a lot of work on this page. He wanted Babb to lift it himself. When Babb chose to cover the score with an envelope, Austin finally understood the price of the envelope.
+**Austin Byars** · Austin knew the two numbers as soon as the strip moved. He had earned the larger one. Babb could have bragged straight to his face and bought him a drink afterward. This took a pair of scissors. With the caption set beneath the card, anyone in the league could see exactly what had been done. He wanted to be the one to show them.
 
-**Pressure**
+### P22 · Name your fee
 
-Babb opened the pitch book. A strip marked HOUSE VICTORY was clipped over the Week 4 scorecard. Austin lifted the strip. His own 177.32 stood beside the LLC’s 138.87. “I was there for this one.” Babb slid a sealed retainer across the open page, covering the score. “Fine. You want an honest job? If Zach draws you on Playoff Island, I want you to knock him out.” Austin looked at the seal. Same chairman’s stamp.
+HOUSE VICTORY covered the Week 4 card. Austin slid the caption below the scores. Babb set a sealed envelope beside the pitch book. “If you draw Duckhook on Playoff Island, put him out of the playoffs for me.” Austin never touched the envelope. “My fee is this page. I show the league your caption and the score you covered. I choose when.”
 
-**Home win, pending lock**
+### P23 · The LLC wins, pending lock
 
-“I’ll take the job if the draw gives me Zach,” Austin said. “But I sign as myself.” Babb produced a pen before the champion finished speaking. Austin turned the retainer sideways and made Babb sign his own name, too. For the first time since Austin had come in, the paper between them carried two signatures a man could stand behind. Babb leaned back in his chair. This time it fitted.
+Babb uncapped his pen. “You can show them. Let them see who gave it to you.” On the back of the false caption he signed his name and dated it. He handed Austin the page. “Good,” Austin said. “If I draw Zach, you’ve got me.” The page went inside Austin’s coat. Babb capped his pen. At least they’d recognize the signature.
 
-**Away win, pending lock**
+### P23 · HMB wins, pending lock
 
-Austin slid the guarantee from its frame and pocketed it with the sealed retainer. Babb smiled until the champion took the false caption as well. “That comes with the job?” “That *is* the job.” Austin left the old score uncovered. From the threshold he could see Babb alone inside the stone room, the visitor’s chair still pulled out. On its seat lay the decorative Losers Beach ticket that had been tucked in the pitch book. Babb shut the door himself.
-
-HMB keeps the Belt. Babb controls this private dungeon office; Duckhook holds the fictional Jackson chairmanship. The guarantee, false caption, retainer and ticket are invented scene props. The hire is a conditional sporting contract; the bracket remains open. Neither room learns the other room’s private exchange.
+“Give me till morning,” Babb said. Austin slid the book back. “Then ask somebody else.” His hand was on the doorknob when Babb pulled the page free. “Take it. Show them whenever you please. I still want you if you draw Duckhook.” Austin came back for the page. “If we draw each other, I’ll take the job.” He folded it face-in. The sealed envelope stayed on Babb’s desk.
 
 ### Three-page shot plan
 
-**P21** · Frame the visitor’s empty chair low. Hold the old stone office and desk as a single interior.
+**P21** · Wide low on the visitor’s chair; cut to the framed guarantee from the standing champion’s eyeline. The chair catches the light. Hold the certificate, date and signature in the same frame. Austin stands with his Belt. Babb draws out the chair and waits. Warm lamp, stone wall and a closed door distinguish the private office.
 
-Framed guarantee angled toward the chair. Its date and signature need deterministic lettering. Austin stands beside the lamp, hood intact, Belt at hip. Babb adjusts the chair. Undated archive shelves and Duckhook’s image on the rivalry board.
+**P22** · Over Austin’s shoulder: the caption lifts, historical scores appear, then cut to Babb listening to Austin name his fee. HOUSE VICTORY now sits below the historical Week 4 card. Letter HMB 177.32 and LLC 138.87 on the data layer. Stage the closed envelope beside the pitch book. Austin keeps his hands on the evidence. Keep the same desk edge, lamp and room. Nobody else hears them.
 
-Image: Austin declines the sightline Babb prepared. Copy: The guarantee was signed after Babb lost the chairmanship.
-
-**P22** · Cut to an over-desk insert from Austin’s side. Keep the same lamp on the same edge of the page.
-
-A real clip holds the invented victory strip over the Week 4 scorecard. Show it lifted before the retainer slides over the card. Babb’s hand and Austin’s armored hand share the page. Distinguish guarantee frame from pitch book. Blur the old shelves and the same visitor’s chair. Keep the cabin storyline out of this room.
-
-Image: Babb hides the score a second time in front of the man who beat him. Copy: The offer turns on a possible future playoff draw; only the recorded Week 4 score carries sports authority.
-
-**P23** · Home branch: close over the two signatures. Away branch: frame Babb and the visitor’s chair through the existing threshold while Austin departs.
-
-LLC win: pen and two signatures. HMB win: strip removed, score exposed, decorative ticket on empty chair. LLC win: Austin and Babb share the open book. HMB win: Austin carries the sealed envelope and removed guarantee; Babb pulls his own door shut. The frame is empty only in the HMB branch. No view through to Jackson or Playoff Island.
-
-Image: Babb either earns a conditional agreement or loses control of his evidence. Copy: A sporting retainer earns a consequence here; any future playoff encounter requires its own fixture.
+**P23** · LLC win: push in as Babb signs the reverse. HMB win: cut wide as Austin reaches the door, then close on the page folded face-in. LLC: one name on the reverse of the false caption. HMB: Austin folds the page face-in. LLC: Austin pockets the page. HMB: Babb abandons his request for a delay and Austin returns for the page. Private office, lamp and closed envelope on the desk. Keep the framed guarantee in place.
 
 ### Source notes
 
-HMB beat LLC 177.32–138.87 in Week 4. Duckhook beat LLC 173.01–127.60 in Week 11. The chairmanship changed in the Week 11 story.  The post-ouster guarantee and false victory strip are two fictional discoveries. The concealed ledger score and prior ouster provide different kinds of evidence. The conditional offer concerns a sporting elimination only.
-
-[Founder intake](W12_G05_FOUNDER_INTAKE_2026-11-25.md) · [ESPN record 1](https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=4&seasonId=2026) · [ESPN record 2](https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=11&seasonId=2026) · [League archive 3](../week-11/preproduction/W11_RESULT_LOCKED_SIX_STORYLINES_DIRECTORS_CUT_2026-11-24.md)
+HMB beat the LLC 177.32–138.87 in Week 4. Duckhook beat the LLC 173.01–127.60 in Week 11. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as corporate CEO and chairman. Jackson hosted the meeting. The club was never sold. The guarantee and false caption are invented office evidence. [Week 4 box score](https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=4&seasonId=2026) · [Week 11, F22](../week-11/preproduction/W11_RESULT_LOCKED_SIX_STORYLINES_DIRECTORS_CUT_2026-11-24.md)

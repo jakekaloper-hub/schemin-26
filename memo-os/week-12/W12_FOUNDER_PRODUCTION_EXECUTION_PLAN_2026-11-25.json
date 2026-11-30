@@ -62,7 +62,8 @@
       "continuation": "CONTINUE",
       "next_task": "W12-02",
       "provider_gate": "BLOCKED_NO_PROVIDER_RECEIPT",
-      "parallel_work": "Reconciled stale 18 matchup page packets to current Founder/Atlas sources; 16 support folios retained; prior 36 reference links matched; no active venue or result lock."
+      "parallel_work": "Reconciled stale 18 matchup page packets to current Founder/Atlas sources; 16 support folios retained; prior 36 reference links matched; no active venue or result lock.",
+      "nov30_live_execution": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/bullpen"
     }
   },
   "tasks": [
@@ -179,7 +180,12 @@
         "previous_pov_gate_positive_pass": 12,
         "current_revision_gate": "NOT_RUN_REMOTE_COMMAND_REJECTED",
         "host_field_check": true
-      }
+      },
+      "latest_editorial_evidence": [
+        "W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
+        "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+        "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+      ]
     },
     {
       "id": "W12-04",
@@ -241,7 +247,12 @@
         "prior_character_reference_links": 36,
         "active_venue_resolutions": 0
       },
-      "next_action": "After W12-02/03/05 acceptance, validate current page contracts, exact reference mounts and semantic venue gates. Existing 18 candidate-aligned packets and 16 reviewed support packets ready for formal review, not render."
+      "next_action": "After W12-02/03/05 acceptance, validate current page contracts, exact reference mounts and semantic venue gates. Existing 18 candidate-aligned packets and 16 reviewed support packets ready for formal review, not render.",
+      "latest_layout_evidence": [
+        "W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json",
+        "W12_MOBILE_STORYBOARD_2026-11-30.html",
+        "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+      ]
     },
     {
       "id": "W12-07",
@@ -273,7 +284,13 @@
         "steward_ack": "UNAVAILABLE",
         "editorial_delta": "memo-os/week-12/W12_MONDAY_EDITORIAL_PRODUCTION_DELTA_2026-11-30.md"
       },
-      "next_action": "Continue Monday provider intake and independent preproduction tasks. Refresh after Carolina–Tampa Bay; obtain direct result parity, transaction resolution and Steward validation before Fact Lock and W12-09 outcome changes."
+      "next_action": "Continue Monday provider intake and independent preproduction tasks. Refresh after Carolina–Tampa Bay; obtain direct result parity, transaction resolution and Steward validation before Fact Lock and W12-09 outcome changes.",
+      "latest_capture": {
+        "when": "2026-11-30T11:28:03-05:00",
+        "winner_flags": "6 UNDECIDED",
+        "raw_readback": "8b72cb60a29f0bfa1e7840ea5fc95fcf30819a21f2b07ff729822d00cf998b48",
+        "steward": "PENDING"
+      }
     },
     {
       "id": "W12-09",
@@ -339,14 +356,40 @@
       "G05"
     ],
     "first_layout": "Nine baseline page packets. An insert may be proposed when it improves readability.",
-    "next_dialogue_pass": "HMB names the right to expose the LLC’s fictional fraud as compensation. Carry the secret Duckhook offer across both branches.",
     "gate": {
-      "provider": "All six ESPN winner flags were undecided at the Monday-morning check. See W12_MONDAY_TRUTH_PLANE_OBSERVATION_2026-11-30.json.",
+      "provider": "All six ESPN and Flaim outcomes undecided on refreshed capture. See settlement_and_layout.sports.observation.",
       "selected_results": 0,
       "steward_fact_lock": "PENDING",
       "formal_render_approval": false,
       "native_candidates_inspected": 0,
       "next": "Reconcile final ESPN data with Flaim, retain the independent Steward acceptance/Fact Lock receipt, select supported branches and secure the required reference and page approvals before inspecting authorized native PNGs at full and phone size."
-    }
+    },
+    "compensation_pass": "Exact text of both G05 endings reviewed. Public exposure deferred. The offer remains conditional on a future sporting draw.",
+    "composition_pass": {
+      "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html",
+      "folios": [
+        "W12-P12",
+        "W12-P13",
+        "W12-P14",
+        "W12-P15",
+        "W12-P16",
+        "W12-P17",
+        "W12-P21",
+        "W12-P22",
+        "W12-P23"
+      ],
+      "count": 34,
+      "new_folios": 0
+    },
+    "receiver": "DATA_RELEASE_STEWARD",
+    "sports": {
+      "assignment_id": "ECS-DATA-STEWARD-1417621-20261125",
+      "recipient": "DATA_RELEASE_STEWARD",
+      "state": "STAGED_HOST_ONLY",
+      "ack_state": "ASSIGNED",
+      "receiver_identity": null,
+      "receiver_validated_at": null
+    },
+    "follow_up": "The existing Weekly Memo Production Cycle carries the Week 12 follow-up on PR #313. Next scheduled check December 1 at 9 a.m. America/New_York."
   }
 }

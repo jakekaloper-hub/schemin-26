@@ -5,11 +5,11 @@
     "previs": "a1e3b597ba7c060cdb0409e273da4bdbf8514345",
     "bindings": "4b8f9aa3db5982ae0b744f2723d0e35d229a5ff0",
     "manuscript": "9853b4523990acc6f3a1c514d0a658c786d46870",
-    "current_founder_manuscript": "489b9d2c06ebadd0948a97d2685563fa49d1264e",
+    "current_founder_manuscript": "1ad091da7e2796449b739f66700154348f2f5671",
     "current_atlas_manifest": "c0e46419926ab98dc76cb1e74b463378307580a0",
     "prior_page_snapshot": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
     "prior_character_byte_receipt": "46f73e2b171a7ebea95f1d58cc0c331745ba1816",
-    "production_review": "d18f5c95fc7acf53257b8ba66370e680d3cf4eef"
+    "production_review": "a8c6b368cc0fb6a0554d1f118892d61a37ecdd89"
   },
   "pages": [
     {
@@ -1353,7 +1353,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -1433,7 +1433,32 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P12",
+        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P12",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 71,
+            "panels": [
+              {
+                "id": "arrive",
+                "shot": "The last six feet",
+                "direction": "Water-level wide. The new boat holds frame left, Bobby stands on the pale dock plank, and the tied wreck lies below the higher cabin."
+              },
+              {
+                "id": "rig",
+                "shot": "Built for three",
+                "direction": "Prop detail. Three scallops, one brass plate and the fitted crossbow case distinguish the commission from the old skiff."
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -1577,7 +1602,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -1657,7 +1682,32 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P13",
+        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P13",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 84,
+            "panels": [
+              {
+                "id": "wake",
+                "shot": "The wreck takes the wake",
+                "direction": "Tight overhead. The tether draws taut. The old dock goes under while Bobby’s replacement board stays dry."
+              },
+              {
+                "id": "perspective",
+                "shot": "I put that board in",
+                "direction": "Reverse from Phillip’s side. Three heads turn together toward the hound on the bank and the cabin bell beyond."
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -1778,7 +1828,8 @@
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "editorial_note": "Working reader copy. Choose one payoff only after signed result acceptance; score labels use the deterministic layer.",
-        "conditional_elimination_coda": "Only with a verified Snake win and mathematical elimination, replace the final sentence with this coda: Bobby waited for the last note. Then he took his towel from the nail beside the cabin door and followed the bank toward Losers Beach. Sand shook from the old towel as he went."
+        "conditional_elimination_coda": "Only with a verified Snake win and mathematical elimination, replace the final sentence with this coda: Bobby waited for the last note. Then he took his towel from the nail beside the cabin door and followed the bank toward Losers Beach. Sand shook from the old towel as he went.",
+        "display_away_if_eliminated": "While Bobby watched the launch drift clear, Phillip took the pale plank to the cabin. The supper bell rang. All three of Phillip’s chins were muddy. “All that money,” Bobby said, “and you came up dirty.” “Worth it.” Bobby waited for the last note. Then he took his towel from the nail beside the door and followed the bank toward Losers Beach. Sand shook from the old towel as he went."
       },
       "rhythm_function": "matchup_payoff",
       "failure_conditions": [
@@ -1808,7 +1859,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -1888,7 +1939,64 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P14",
+        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P14",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "home": {
+            "copy_field": "manuscript.home",
+            "display_words": 62,
+            "panels": [
+              {
+                "id": "bellhound",
+                "shot": "Bobby’s route",
+                "direction": "Wide along the bank. The hound has reached the bell while the visitor is still aboard."
+              },
+              {
+                "id": "bellhome",
+                "shot": "The host waits",
+                "direction": "Closer on Bobby beneath the bell, holding time for the guest to get ashore."
+              }
+            ]
+          },
+          "away": {
+            "copy_field": "manuscript.away",
+            "display_words": 61,
+            "panels": [
+              {
+                "id": "bellsnake",
+                "shot": "Phillip goes on foot",
+                "direction": "Keep the launch on the left. The three heads reach the cabin on the same dry route Bobby used."
+              },
+              {
+                "id": "bellaway",
+                "shot": "Three muddy chins",
+                "direction": "Close on Phillip after the bell. His expensive upholstery stays immaculate out of frame."
+              }
+            ]
+          },
+          "elimination": {
+            "copy_field": "manuscript.display_away_if_eliminated",
+            "display_words": 71,
+            "panels": [
+              {
+                "id": "bellsnake",
+                "shot": "Phillip goes on foot",
+                "direction": "Keep the launch on the left. The three heads reach the cabin on the same dry route Bobby used."
+              },
+              {
+                "id": "towel",
+                "shot": "The old towel",
+                "direction": "Conditional coda. Bobby takes his towel and follows the bank toward Losers Beach. Keep the cut on the bank."
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -2001,7 +2109,8 @@
         "away": null,
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working reader copy. Choose one payoff only after signed result acceptance; score labels use the deterministic layer."
+        "editorial_note": "Working reader copy. Choose one payoff only after signed result acceptance; score labels use the deterministic layer.",
+        "display_shared": "There were two glasses on Kevin’s birthday table. Zach had brought a third place setting, a burger dome tied with a birthday ribbon. A yellow gift tag lay face down against it. His six-iron, identifiable by a green grip wrap, leaned beside Kevin’s monogrammed golf bag. “To the chairman,” Kevin said, raising his glass. Kevin passed him the glass with the warmer stem. Zach touched rims. “Birthday boy gets the first look.” Outside, wind rattled a shutter. Inside, Kevin took his time untying the bow."
       },
       "rhythm_function": "matchup_setup",
       "failure_conditions": [
@@ -2030,7 +2139,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -2094,7 +2203,32 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P15",
+        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P15",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.display_shared",
+            "display_words": 85,
+            "panels": [
+              {
+                "id": "door",
+                "shot": "The birthday invitation",
+                "direction": "Fire left, table center, dark window right. Two glasses and a covered dish greet the visitor; the bag and loose club are on the window side."
+              },
+              {
+                "id": "markers",
+                "shot": "Two owners",
+                "direction": "Prop insert. Kevin’s KZ monogram stays on the bag; Zach’s single loose iron has a green grip. The yellow tag belongs to the gift."
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -2240,7 +2374,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -2304,7 +2438,32 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P16",
+        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P16",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 64,
+            "panels": [
+              {
+                "id": "gift",
+                "shot": "Under the dome",
+                "direction": "Table-height reveal. The birthday host sees the burger before he unfolds Zach’s old receipt."
+              },
+              {
+                "id": "receipt",
+                "shot": "A blank line",
+                "direction": "Paper insert. The printed W10 scores stay large. The empty next-recipient line carries the sting."
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -2425,7 +2584,8 @@
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "editorial_note": "Working reader copy. Choose one payoff only after signed result acceptance; score labels use the deterministic layer.",
-        "duckhook_win_below_200": "Duckhook win below 200 after correction: use the historical Week 10 card as a failed gift returned by Kevin. Replace the 200-point taunt with “You brought me your leftovers?” Retain the cabin clash and equipment consequence without attributing 200 to Duckhook."
+        "duckhook_win_below_200": "Duckhook win below 200 after correction: use the historical Week 10 card as a failed gift returned by Kevin. Replace the 200-point taunt with “You brought me your leftovers?” Retain the cabin clash and equipment consequence without attributing 200 to Duckhook.",
+        "display_away_if_below_200": "Kevin put the burger back in Zach’s hands. “You brought me your leftovers?” Zach smiled. Kevin caught his lapel. The table slid, the candle went out, and Zach shoved him back into the clubs. The custom bag buckled with a costly crack. When Kevin rose, sore and furious, the green grip of Zach’s six-iron stuck out behind his backside. He saw it in the dark window. “You’re paying for the bag.” Zach’s smile went first."
       },
       "rhythm_function": "matchup_payoff",
       "failure_conditions": [
@@ -2455,7 +2615,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -2519,7 +2679,64 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P17",
+        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P17",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "home": {
+            "copy_field": "manuscript.home",
+            "display_words": 57,
+            "panels": [
+              {
+                "id": "parcel",
+                "shot": "Return to sender",
+                "direction": "Middle distance. Kevin passes the closed parcel to Zach. Keep the undamaged bag on the window side."
+              },
+              {
+                "id": "returntip",
+                "shot": "You forgot the tip",
+                "direction": "Floor-level view. Kevin slides the loose iron back to Zach across the floor and keeps his intact custom bag."
+              }
+            ]
+          },
+          "away": {
+            "copy_field": "manuscript.away",
+            "display_words": 78,
+            "panels": [
+              {
+                "id": "knock",
+                "shot": "The bag takes the fall",
+                "direction": "Wide. The push displaces Kevin into the window-side bag. Cut on the buckling equipment."
+              },
+              {
+                "id": "reflection",
+                "shot": "The green grip in the glass",
+                "direction": "Later beat. Kevin rises and sees the grip behind him reflected in the dark window; hold on his reaction and the ruined bag."
+              }
+            ]
+          },
+          "under200": {
+            "copy_field": "manuscript.display_away_if_below_200",
+            "display_words": 75,
+            "panels": [
+              {
+                "id": "knock",
+                "shot": "The bag takes the fall",
+                "direction": "Wide. The push displaces Kevin into the window-side bag. Cut on the buckling equipment."
+              },
+              {
+                "id": "reflection",
+                "shot": "The green grip in the glass",
+                "direction": "Later beat. Kevin rises and sees the grip behind him reflected in the dark window; hold on his reaction and the ruined bag."
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -3118,7 +3335,7 @@
       "page_id": "W12-P21",
       "page_role": "matchup_setup",
       "title": "The other office — Arrival",
-      "narrative_job": "Babb had placed a visitor’s chair in front of the best-lit frame in his underground office. Austin stayed on his feet, the Belt at his hip. In the frame was a handsome certificate: THE CHAIRMAN’S GUARANTEE. Austin read the signature and then the date. “You signed this after the Jackson vote.” Babb adjusted the visitor’s chair by an inch. “I’ve still got an office.” Austin looked up. “That wasn’t my question.”",
+      "narrative_job": "Duckhook already held the LLC chairmanship when Babb signed.",
       "lead_discipline": "environment design",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -3175,17 +3392,17 @@
         "planning_packet": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
         "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
       },
-      "camera_and_composition": "Frame the visitor’s empty chair low. Hold the old stone office and desk as a single interior.",
-      "foreground": "Framed guarantee angled toward the chair. Its date and signature need deterministic lettering.",
-      "midground": "Austin stands beside the lamp, hood intact, Belt at hip. Babb adjusts the chair.",
-      "background": "Undated archive shelves and Duckhook’s image on the rivalry board.",
-      "image_tells": "Austin declines the sightline Babb prepared.",
-      "prose_tells": "The guarantee was signed after Babb lost the chairmanship.",
+      "camera_and_composition": "Wide low on the visitor’s chair; cut to the framed guarantee from the standing champion’s eyeline.",
+      "foreground": "The chair catches the light. Hold the certificate, date and signature in the same frame.",
+      "midground": "Austin stands with his Belt. Babb draws out the chair and waits.",
+      "background": "Warm lamp, stone wall and a closed door distinguish the private office.",
+      "image_tells": "The seated angle makes the seal easy to read. Standing gives Austin the date.",
+      "prose_tells": "Duckhook already held the LLC chairmanship when Babb signed.",
       "copy_budget_words": 85,
       "art_text_ratio": "75:25 candidate",
       "mobile_risk": "two distinct silhouettes; concise integrated text",
-      "continuity_in": "HMB keeps the Belt. Babb controls this private dungeon office; Duckhook holds the fictional Jackson chairmanship. The guarantee, false caption, retainer and ticket are invented scene props. The hire is a conditional sporting contract; the bracket remains open. Neither room learns the other room’s private exchange.",
-      "continuity_out": "Carry this room or dock layout and the established props into the next beat.",
+      "continuity_in": "Both branches pay Austin with the right to show the league the false caption and the Week 4 card it misrepresented. His timing is his own. On an LLC win Babb signs the false caption to take credit for his admission. On an HMB win Babb gives up his requested embargo to keep Austin’s contingent sporting commitment. The page is private at each cut. Public exposure, if any, belongs to a later scene. The sealed envelope and the retainer stay private. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. No monetary amount or bracket result is established.",
+      "continuity_out": "Keep the chair unoccupied, Austin standing and the framed guarantee intact as Babb opens the book.",
       "deterministic_data_fields": [],
       "forbidden_mutations": [
         "unapproved geography",
@@ -3212,13 +3429,13 @@
         }
       ],
       "temporal_canon_receipts": [],
-      "reader_takeaway": "The guarantee was signed after Babb lost the chairmanship.",
+      "reader_takeaway": "Duckhook already held the LLC chairmanship when Babb signed.",
       "copy_budget": {
         "words": 85,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "Babb had placed a visitor’s chair in front of the best-lit frame in his underground office. Austin stayed on his feet, the Belt at his hip. In the frame was a handsome certificate: THE CHAIRMAN’S GUARANTEE. Austin read the signature and then the date. “You signed this after the Jackson vote.” Babb adjusted the visitor’s chair by an inch. “I’ve still got an office.” Austin looked up. “That wasn’t my question.”",
+        "shared": "Babb had set a chair under the lamp in his underground office. From that seat a visitor could read THE CHAIRMAN’S GUARANTEE. From where Austin stood, Belt at his hip, he could read the small date under Babb’s signature, too. “The LLC board had already named Duckhook when you signed this.” Babb drew out the chair. “Sit down. You can see it better.” Austin stayed where he was. “I can see it fine.”",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
@@ -3243,7 +3460,7 @@
         "SPATIAL_CONTINUITY",
         "FINAL_EDITORIAL_ACCEPTANCE"
       ],
-      "action_treatment": "Babb had placed a visitor’s chair in front of the best-lit frame in his underground office. Austin stayed on his feet, the Belt at his hip. In the frame was a handsome certificate: THE CHAIRMAN’S GUARANTEE. Austin read the signature and then the date. “You signed this after the Jackson vote.” Babb adjusted the visitor’s chair by an inch. “I’ve still got an office.” Austin looked up. “That wasn’t my question.”",
+      "action_treatment": "Babb had set a chair under the lamp in his underground office. From that seat a visitor could read THE CHAIRMAN’S GUARANTEE. From where Austin stood, Belt at his hip, he could read the small date under Babb’s signature, too. “The LLC board had already named Duckhook when you signed this.” Babb drew out the chair. “Sit down. You can see it better.” Austin stayed where he was. “I can see it fine.”",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "REVISED_FOUNDER_DRAFT_PENDING_GATES",
       "action_prop_approval": "HOLD",
@@ -3252,7 +3469,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -3262,45 +3479,57 @@
           "opening": [
             [
               "CHAR-AUSTIN-BYARS",
-              "You signed this after the Jackson vote."
+              "The LLC board had already named Duckhook when you signed this."
             ],
             [
               "CHAR-DAVID-BABB",
-              "I’ve still got an office."
+              "Sit down. You can see it better."
             ],
             [
               "CHAR-AUSTIN-BYARS",
-              "That wasn’t my question."
+              "I can see it fine."
             ]
           ],
           "pressure": [
             [
-              "CHAR-AUSTIN-BYARS",
-              "I was there for this one."
+              "CHAR-DAVID-BABB",
+              "If you draw Duckhook on Playoff Island, put him out of the playoffs for me."
             ],
             [
-              "CHAR-DAVID-BABB",
-              "Fine. You want an honest job? If Zach draws you on Playoff Island, I want you to knock him out."
+              "CHAR-AUSTIN-BYARS",
+              "My fee is this page. I show the league your caption and the score you covered. I choose when."
             ]
           ],
           "home": [
             [
-              "CHAR-AUSTIN-BYARS",
-              "I’ll take the job if the draw gives me Zach,"
+              "CHAR-DAVID-BABB",
+              "You can show them. Let them see who gave it to you."
             ],
             [
               "CHAR-AUSTIN-BYARS",
-              "But I sign as myself."
+              "Good."
+            ],
+            [
+              "CHAR-AUSTIN-BYARS",
+              "If I draw Zach, you’ve got me."
             ]
           ],
           "away": [
             [
               "CHAR-DAVID-BABB",
-              "That comes with the job?"
+              "Give me till morning."
             ],
             [
               "CHAR-AUSTIN-BYARS",
-              "That *is* the job."
+              "Then ask somebody else."
+            ],
+            [
+              "CHAR-DAVID-BABB",
+              "Take it. Show them whenever you please. I still want you if you draw Duckhook."
+            ],
+            [
+              "CHAR-AUSTIN-BYARS",
+              "If we draw each other, I’ll take the job."
             ]
           ]
         },
@@ -3320,14 +3549,39 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P21",
+        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P21",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 73,
+            "panels": [
+              {
+                "id": "offerchair",
+                "shot": "An offered seat",
+                "direction": "Private master. Babb pulls out a chair in the light. Austin stays standing under his hood, Belt on his hip."
+              },
+              {
+                "id": "guarantee",
+                "shot": "What the chair conceals",
+                "direction": "Look from Austin’s standing height. The invented guarantee is signed after the LLC board installed Duckhook; no exact date is fabricated."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P22",
       "page_role": "matchup_setup",
       "title": "The other office — Pressure",
-      "narrative_job": "Babb opened the pitch book. A strip marked HOUSE VICTORY was clipped over the Week 4 scorecard. Austin lifted the strip. His own 177.32 stood beside the LLC’s 138.87. “I was there for this one.” Babb slid a sealed retainer across the open page, covering the score. “Fine. You want an honest job? If Zach draws you on Playoff Island, I want you to knock him out.” Austin looked at the seal. Same chairman’s stamp.",
+      "narrative_job": "Babb wants Duckhook knocked out if he draws Austin. Austin wants control over showing the league what Babb covered.",
       "lead_discipline": "performance",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -3386,17 +3640,17 @@
         "planning_packet": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
         "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
       },
-      "camera_and_composition": "Cut to an over-desk insert from Austin’s side. Keep the same lamp on the same edge of the page.",
-      "foreground": "A real clip holds the invented victory strip over the Week 4 scorecard. Show it lifted before the retainer slides over the card.",
-      "midground": "Babb’s hand and Austin’s armored hand share the page. Distinguish guarantee frame from pitch book.",
-      "background": "Blur the old shelves and the same visitor’s chair. Keep the cabin storyline out of this room.",
-      "image_tells": "Babb hides the score a second time in front of the man who beat him.",
-      "prose_tells": "The offer turns on a possible future playoff draw; only the recorded Week 4 score carries sports authority.",
+      "camera_and_composition": "Over Austin’s shoulder: the caption lifts, historical scores appear, then cut to Babb listening to Austin name his fee.",
+      "foreground": "HOUSE VICTORY now sits below the historical Week 4 card. Letter HMB 177.32 and LLC 138.87 on the data layer.",
+      "midground": "Stage the closed envelope beside the pitch book. Austin keeps his hands on the evidence.",
+      "background": "Keep the same desk edge, lamp and room. Nobody else hears them.",
+      "image_tells": "The caption and real score can be seen together. The envelope remains sealed.",
+      "prose_tells": "Babb wants Duckhook knocked out if he draws Austin. Austin wants control over showing the league what Babb covered.",
       "copy_budget_words": 85,
       "art_text_ratio": "75:25 candidate",
       "mobile_risk": "two distinct silhouettes; concise integrated text",
-      "continuity_in": "HMB keeps the Belt. Babb controls this private dungeon office; Duckhook holds the fictional Jackson chairmanship. The guarantee, false caption, retainer and ticket are invented scene props. The hire is a conditional sporting contract; the bracket remains open. Neither room learns the other room’s private exchange.",
-      "continuity_out": "Carry this room or dock layout and the established props into the next beat.",
+      "continuity_in": "Both branches pay Austin with the right to show the league the false caption and the Week 4 card it misrepresented. His timing is his own. On an LLC win Babb signs the false caption to take credit for his admission. On an HMB win Babb gives up his requested embargo to keep Austin’s contingent sporting commitment. The page is private at each cut. Public exposure, if any, belongs to a later scene. The sealed envelope and the retainer stay private. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. No monetary amount or bracket result is established.",
+      "continuity_out": "The caption sits below the card. The envelope is still closed by the book. Carry the same arrangement into either ending.",
       "deterministic_data_fields": [
         "2026_W04_HMB_LLC_VERIFIED_SCORES"
       ],
@@ -3425,13 +3679,13 @@
         }
       ],
       "temporal_canon_receipts": [],
-      "reader_takeaway": "The offer turns on a possible future playoff draw; only the recorded Week 4 score carries sports authority.",
+      "reader_takeaway": "Babb wants Duckhook knocked out if he draws Austin. Austin wants control over showing the league what Babb covered.",
       "copy_budget": {
         "words": 85,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "Babb opened the pitch book. A strip marked HOUSE VICTORY was clipped over the Week 4 scorecard. Austin lifted the strip. His own 177.32 stood beside the LLC’s 138.87. “I was there for this one.” Babb slid a sealed retainer across the open page, covering the score. “Fine. You want an honest job? If Zach draws you on Playoff Island, I want you to knock him out.” Austin looked at the seal. Same chairman’s stamp.",
+        "shared": "HOUSE VICTORY covered the Week 4 card. Austin slid the caption below the scores. Babb set a sealed envelope beside the pitch book. “If you draw Duckhook on Playoff Island, put him out of the playoffs for me.” Austin never touched the envelope. “My fee is this page. I show the league your caption and the score you covered. I choose when.”",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
@@ -3456,7 +3710,7 @@
         "SPATIAL_CONTINUITY",
         "FINAL_EDITORIAL_ACCEPTANCE"
       ],
-      "action_treatment": "Babb opened the pitch book. A strip marked HOUSE VICTORY was clipped over the Week 4 scorecard. Austin lifted the strip. His own 177.32 stood beside the LLC’s 138.87. “I was there for this one.” Babb slid a sealed retainer across the open page, covering the score. “Fine. You want an honest job? If Zach draws you on Playoff Island, I want you to knock him out.” Austin looked at the seal. Same chairman’s stamp.",
+      "action_treatment": "HOUSE VICTORY covered the Week 4 card. Austin slid the caption below the scores. Babb set a sealed envelope beside the pitch book. “If you draw Duckhook on Playoff Island, put him out of the playoffs for me.” Austin never touched the envelope. “My fee is this page. I show the league your caption and the score you covered. I choose when.”",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "REVISED_FOUNDER_DRAFT_PENDING_GATES",
       "action_prop_approval": "HOLD",
@@ -3465,7 +3719,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -3475,45 +3729,57 @@
           "opening": [
             [
               "CHAR-AUSTIN-BYARS",
-              "You signed this after the Jackson vote."
+              "The LLC board had already named Duckhook when you signed this."
             ],
             [
               "CHAR-DAVID-BABB",
-              "I’ve still got an office."
+              "Sit down. You can see it better."
             ],
             [
               "CHAR-AUSTIN-BYARS",
-              "That wasn’t my question."
+              "I can see it fine."
             ]
           ],
           "pressure": [
             [
-              "CHAR-AUSTIN-BYARS",
-              "I was there for this one."
+              "CHAR-DAVID-BABB",
+              "If you draw Duckhook on Playoff Island, put him out of the playoffs for me."
             ],
             [
-              "CHAR-DAVID-BABB",
-              "Fine. You want an honest job? If Zach draws you on Playoff Island, I want you to knock him out."
+              "CHAR-AUSTIN-BYARS",
+              "My fee is this page. I show the league your caption and the score you covered. I choose when."
             ]
           ],
           "home": [
             [
-              "CHAR-AUSTIN-BYARS",
-              "I’ll take the job if the draw gives me Zach,"
+              "CHAR-DAVID-BABB",
+              "You can show them. Let them see who gave it to you."
             ],
             [
               "CHAR-AUSTIN-BYARS",
-              "But I sign as myself."
+              "Good."
+            ],
+            [
+              "CHAR-AUSTIN-BYARS",
+              "If I draw Zach, you’ve got me."
             ]
           ],
           "away": [
             [
               "CHAR-DAVID-BABB",
-              "That comes with the job?"
+              "Give me till morning."
             ],
             [
               "CHAR-AUSTIN-BYARS",
-              "That *is* the job."
+              "Then ask somebody else."
+            ],
+            [
+              "CHAR-DAVID-BABB",
+              "Take it. Show them whenever you please. I still want you if you draw Duckhook."
+            ],
+            [
+              "CHAR-AUSTIN-BYARS",
+              "If we draw each other, I’ll take the job."
             ]
           ]
         },
@@ -3533,14 +3799,44 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P22",
+        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P22",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 62,
+            "panels": [
+              {
+                "id": "strip",
+                "shot": "A caption and the score",
+                "direction": "Overhead. Austin slides HOUSE VICTORY below the score. Hold both on screen at once and keep the still-sealed envelope beside the book."
+              },
+              {
+                "id": "price",
+                "shot": "Austin names the fee",
+                "direction": "Standing Austin claims the right to exhibit the page on his own timing. The sealed envelope stays beyond his hands."
+              },
+              {
+                "id": "reaction",
+                "shot": "Babb lets the silence sit",
+                "direction": "Reaction close-up. Babb’s hands settle at the edge of his desk. Hold the silence before the counteroffer."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P23",
       "page_role": "matchup_payoff",
       "title": "The other office — Conditional answer",
-      "narrative_job": "“I’ll take the job if the draw gives me Zach,” Austin said. “But I sign as myself.” Babb produced a pen before the champion finished speaking. Austin turned the retainer sideways and made Babb sign his own name, too. For the first time since Austin had come in, the paper between them carried two signatures a man could stand behind. Babb leaned back in his chair. This time it fitted.\n\nAustin slid the guarantee from its frame and pocketed it with the sealed retainer. Babb smiled until the champion took the false caption as well. “That comes with the job?” “That *is* the job.” Austin left the old score uncovered. From the threshold he could see Babb alone inside the stone room, the visitor’s chair still pulled out. On its seat lay the decorative Losers Beach ticket that had been tucked in the pitch book. Babb shut the door himself.",
+      "narrative_job": "Both endings give Austin the right to disclose the fraud. The evidence and playoff agreement stay private at the cut.",
       "lead_discipline": "editing",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -3599,17 +3895,17 @@
         "planning_packet": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
         "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
       },
-      "camera_and_composition": "Home branch: close over the two signatures. Away branch: frame Babb and the visitor’s chair through the existing threshold while Austin departs.",
-      "foreground": "LLC win: pen and two signatures. HMB win: strip removed, score exposed, decorative ticket on empty chair.",
-      "midground": "LLC win: Austin and Babb share the open book. HMB win: Austin carries the sealed envelope and removed guarantee; Babb pulls his own door shut.",
-      "background": "The frame is empty only in the HMB branch. No view through to Jackson or Playoff Island.",
-      "image_tells": "Babb either earns a conditional agreement or loses control of his evidence.",
-      "prose_tells": "A sporting retainer earns a consequence here; any future playoff encounter requires its own fixture.",
+      "camera_and_composition": "LLC win: push in as Babb signs the reverse. HMB win: cut wide as Austin reaches the door, then close on the page folded face-in.",
+      "foreground": "LLC: one name on the reverse of the false caption. HMB: Austin folds the page face-in.",
+      "midground": "LLC: Austin pockets the page. HMB: Babb abandons his request for a delay and Austin returns for the page.",
+      "background": "Private office, lamp and closed envelope on the desk. Keep the framed guarantee in place.",
+      "image_tells": "One Babb tries to own the admission. The other gives up control of the clock.",
+      "prose_tells": "Both endings give Austin the right to disclose the fraud. The evidence and playoff agreement stay private at the cut.",
       "copy_budget_words": 85,
       "art_text_ratio": "75:25 candidate",
       "mobile_risk": "two distinct silhouettes; concise integrated text",
-      "continuity_in": "HMB keeps the Belt. Babb controls this private dungeon office; Duckhook holds the fictional Jackson chairmanship. The guarantee, false caption, retainer and ticket are invented scene props. The hire is a conditional sporting contract; the bracket remains open. Neither room learns the other room’s private exchange.",
-      "continuity_out": "Preserve the accepted branch and its props for continuity after Fact Lock.",
+      "continuity_in": "Both branches pay Austin with the right to show the league the false caption and the Week 4 card it misrepresented. His timing is his own. On an LLC win Babb signs the false caption to take credit for his admission. On an HMB win Babb gives up his requested embargo to keep Austin’s contingent sporting commitment. The page is private at each cut. Public exposure, if any, belongs to a later scene. The sealed envelope and the retainer stay private. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. No monetary amount or bracket result is established.",
+      "continuity_out": "Austin carries the page privately. Babb keeps the sealed envelope in the office. Record disclosure only in a later approved scene.",
       "deterministic_data_fields": [
         "home_score",
         "away_score",
@@ -3640,15 +3936,15 @@
         }
       ],
       "temporal_canon_receipts": [],
-      "reader_takeaway": "A sporting retainer earns a consequence here; any future playoff encounter requires its own fixture.",
+      "reader_takeaway": "Both endings give Austin the right to disclose the fraud. The evidence and playoff agreement stay private at the cut.",
       "copy_budget": {
         "words": 85,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
         "shared": null,
-        "home": "“I’ll take the job if the draw gives me Zach,” Austin said. “But I sign as myself.” Babb produced a pen before the champion finished speaking. Austin turned the retainer sideways and made Babb sign his own name, too. For the first time since Austin had come in, the paper between them carried two signatures a man could stand behind. Babb leaned back in his chair. This time it fitted.",
-        "away": "Austin slid the guarantee from its frame and pocketed it with the sealed retainer. Babb smiled until the champion took the false caption as well. “That comes with the job?” “That *is* the job.” Austin left the old score uncovered. From the threshold he could see Babb alone inside the stone room, the visitor’s chair still pulled out. On its seat lay the decorative Losers Beach ticket that had been tucked in the pitch book. Babb shut the door himself.",
+        "home": "Babb uncapped his pen. “You can show them. Let them see who gave it to you.” On the back of the false caption he signed his name and dated it. He handed Austin the page. “Good,” Austin said. “If I draw Zach, you’ve got me.” The page went inside Austin’s coat. Babb capped his pen. At least they’d recognize the signature.",
+        "away": "“Give me till morning,” Babb said. Austin slid the book back. “Then ask somebody else.” His hand was on the doorknob when Babb pulled the page free. “Take it. Show them whenever you please. I still want you if you draw Duckhook.” Austin came back for the page. “If we draw each other, I’ll take the job.” He folded it face-in. The sealed envelope stayed on Babb’s desk.",
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "editorial_note": "Working reader copy. Choose one payoff only after signed result acceptance; score labels use the deterministic layer."
@@ -3672,7 +3968,7 @@
         "SPATIAL_CONTINUITY",
         "FINAL_EDITORIAL_ACCEPTANCE"
       ],
-      "action_treatment": "“I’ll take the job if the draw gives me Zach,” Austin said. “But I sign as myself.” Babb produced a pen before the champion finished speaking. Austin turned the retainer sideways and made Babb sign his own name, too. For the first time since Austin had come in, the paper between them carried two signatures a man could stand behind. Babb leaned back in his chair. This time it fitted.\n\nAustin slid the guarantee from its frame and pocketed it with the sealed retainer. Babb smiled until the champion took the false caption as well. “That comes with the job?” “That *is* the job.” Austin left the old score uncovered. From the threshold he could see Babb alone inside the stone room, the visitor’s chair still pulled out. On its seat lay the decorative Losers Beach ticket that had been tucked in the pitch book. Babb shut the door himself.",
+      "action_treatment": "Babb uncapped his pen. “You can show them. Let them see who gave it to you.” On the back of the false caption he signed his name and dated it. He handed Austin the page. “Good,” Austin said. “If I draw Zach, you’ve got me.” The page went inside Austin’s coat. Babb capped his pen. At least they’d recognize the signature.\n\n“Give me till morning,” Babb said. Austin slid the book back. “Then ask somebody else.” His hand was on the doorknob when Babb pulled the page free. “Take it. Show them whenever you please. I still want you if you draw Duckhook.” Austin came back for the page. “If we draw each other, I’ll take the job.” He folded it face-in. The sealed envelope stayed on Babb’s desk.",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "REVISED_FOUNDER_DRAFT_PENDING_GATES",
       "action_prop_approval": "HOLD",
@@ -3681,7 +3977,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -3691,45 +3987,57 @@
           "opening": [
             [
               "CHAR-AUSTIN-BYARS",
-              "You signed this after the Jackson vote."
+              "The LLC board had already named Duckhook when you signed this."
             ],
             [
               "CHAR-DAVID-BABB",
-              "I’ve still got an office."
+              "Sit down. You can see it better."
             ],
             [
               "CHAR-AUSTIN-BYARS",
-              "That wasn’t my question."
+              "I can see it fine."
             ]
           ],
           "pressure": [
             [
-              "CHAR-AUSTIN-BYARS",
-              "I was there for this one."
+              "CHAR-DAVID-BABB",
+              "If you draw Duckhook on Playoff Island, put him out of the playoffs for me."
             ],
             [
-              "CHAR-DAVID-BABB",
-              "Fine. You want an honest job? If Zach draws you on Playoff Island, I want you to knock him out."
+              "CHAR-AUSTIN-BYARS",
+              "My fee is this page. I show the league your caption and the score you covered. I choose when."
             ]
           ],
           "home": [
             [
-              "CHAR-AUSTIN-BYARS",
-              "I’ll take the job if the draw gives me Zach,"
+              "CHAR-DAVID-BABB",
+              "You can show them. Let them see who gave it to you."
             ],
             [
               "CHAR-AUSTIN-BYARS",
-              "But I sign as myself."
+              "Good."
+            ],
+            [
+              "CHAR-AUSTIN-BYARS",
+              "If I draw Zach, you’ve got me."
             ]
           ],
           "away": [
             [
               "CHAR-DAVID-BABB",
-              "That comes with the job?"
+              "Give me till morning."
             ],
             [
               "CHAR-AUSTIN-BYARS",
-              "That *is* the job."
+              "Then ask somebody else."
+            ],
+            [
+              "CHAR-DAVID-BABB",
+              "Take it. Show them whenever you please. I still want you if you draw Duckhook."
+            ],
+            [
+              "CHAR-AUSTIN-BYARS",
+              "If we draw each other, I’ll take the job."
             ]
           ]
         },
@@ -3749,7 +4057,48 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P23",
+        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P23",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "home": {
+            "copy_field": "manuscript.home",
+            "display_words": 61,
+            "panels": [
+              {
+                "id": "sign",
+                "shot": "A signed admission",
+                "direction": "Extreme close on the reverse of the false caption. Babb adds his signature and date. The envelope remains sealed."
+              },
+              {
+                "id": "pocket",
+                "shot": "Private handover",
+                "direction": "Babb holds the rear desk while the champion takes the page inside his coat. Nobody else has seen the exchange."
+              }
+            ]
+          },
+          "away": {
+            "copy_field": "manuscript.away",
+            "display_words": 68,
+            "panels": [
+              {
+                "id": "threshold",
+                "shot": "Till morning?",
+                "direction": "Threshold wide. Austin has a hand on the knob, with Babb and the page receding behind him. Babb gives up the delay."
+              },
+              {
+                "id": "fold",
+                "shot": "Face-in",
+                "direction": "Austin returns for the page and folds it privately. The sealed envelope remains on Babb’s desk. Cut inside the room."
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -5164,6 +5513,14 @@
     "receipt": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
     "selected_results": 0,
     "native_candidates_inspected": 0,
-    "pending_founder_direction": "The director’s cut carries the new G05 compensation direction and optional continuation-folio instructions for the next dialogue and layout pass."
+    "g05_settlement": {
+      "status": "IN_MANUSCRIPT_AND_BOTH_BRANCHES",
+      "prior_reviewed_cut": "1a718b50a0006fbf5487547b557fb75e3e0cb93a",
+      "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html",
+      "disclosure": "Reserved for later approved scene."
+    },
+    "page_count_after_phone_review": 34,
+    "inserted_folios": [],
+    "layout_receipt": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/mobile_layout"
   }
 }

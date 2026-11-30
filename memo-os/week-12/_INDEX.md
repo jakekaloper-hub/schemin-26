@@ -6,10 +6,11 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
-## November 30 Founder scene additions
+## November 30 · HMB names his fee
 
-[Director’s cut and latest Founder direction](W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md) · [Review receipts](W12_SCENE_REVISION_REVIEWS_2026-11-30.json) · [34-page working register](W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json). Nine packets and six perspectives have revised drafts. Both G03 endings supersede the old trap. Both outcomes remain open in all three scenes. G05’s new price for the private playoff job and any folio expansion are next-pass directions.
+In both G05 endings, Babb grants HMB the right to show the league the false caption alongside the genuine Week 4 card. Both conditional cuts keep the evidence and playoff deal private. The nine phone storyboards cover the swamp, birthday cabin and hidden office. The reading order fits the existing 34 folios. The refreshed ESPN and Flaim checks left all six outcomes undecided.
 
+[Read the three scenes](W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md) · [Open the 390 px storyboard](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Shared-page proofs](production-evidence/mobile-storyboard-2026-11-30/common-folios.jpg) · [Ending proofs](production-evidence/mobile-storyboard-2026-11-30/ending-proofs.jpg) · [Folio and shot register](W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json) · [Sources and exact review receipts](W12_SCENE_REVISION_REVIEWS_2026-11-30.json)
 
 ## Monday morning Sports Desk · November 30, 10:45 a.m. Eastern
 

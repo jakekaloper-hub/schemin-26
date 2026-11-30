@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "scope": "G02 G03 G05. The workshop and structural receipts apply to the draft printed after the Founder addendum. The new G05 compensation dialogue and any extra folios require fresh review before use.",
+  "scope": "See settlement_and_layout for current G05 dialogue, shared and alternate page layouts and fresh league evidence. Earlier reviews remain attached to the earlier cut.",
   "source_head": "9f08e98cf9d58a1bb5341bcdde569c9c509f0a9c",
   "director_cut": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
   "source_notes": {
@@ -500,14 +500,1254 @@
   },
   "latest_prompt_review": {
     "inklings": "HMB names the right to expose the fraud as his price. Separate demand, Babb’s answer, and any public evidence disclosure. The retainer remains private.",
-    "production": "Use readable action-to-reaction collages. If a beat needs a page turn, give the insert a stable ID and update the count, adjacent pages and branch plans."
+    "production": "Use readable action-to-reaction collages. If a beat needs a page turn, give the insert a stable ID and update the count, adjacent pages and branch plans.",
+    "disposition": "Implemented and reviewed in settlement_and_layout."
   },
   "gate": {
-    "provider": "All six ESPN winner flags were undecided at the Monday-morning check. See W12_MONDAY_TRUTH_PLANE_OBSERVATION_2026-11-30.json.",
+    "provider": "All six ESPN and Flaim outcomes undecided on refreshed capture. See settlement_and_layout.sports.observation.",
     "selected_results": 0,
     "steward_fact_lock": "PENDING",
     "formal_render_approval": false,
     "native_candidates_inspected": 0,
     "next": "Reconcile final ESPN data with Flaim, retain the independent Steward acceptance/Fact Lock receipt, select supported branches and secure the required reference and page approvals before inspecting authorized native PNGs at full and phone size."
+  },
+  "settlement_and_layout": {
+    "parent": "1a718b50a0006fbf5487547b557fb75e3e0cb93a",
+    "manuscript_blob": "1ad091da7e2796449b739f66700154348f2f5671",
+    "register_blob": "c907ea19292c5835f7e112e86d1eb35d2284c257",
+    "storyboard_blob": "0a119c310c98dadaf01ad7894167e7c76f742883",
+    "scope": "Current exact G05 manuscript and both private endings. Nine tested pages across G02, G03 and G05. Independent sports, art and release permissions remain pending.",
+    "bullpen": {
+      "at_utc": "2026-11-30T16:27:59.474Z",
+      "runtime_version": "2.3",
+      "private_runtime_head": "9fea7bd815e2caaefab5e2258f28f54b3cdf267d",
+      "source_head": "1a718b50a0006fbf5487547b557fb75e3e0cb93a",
+      "source_plan_blob": "6db5a9aa46de592d971b43092bbf9629e9747f06",
+      "registry_projection": {
+        "ids": [
+          "W12-01",
+          "W12-02",
+          "W12-03",
+          "W12-04",
+          "W12-05",
+          "W12-06",
+          "W12-07",
+          "W12-08",
+          "W12-09",
+          "W12-10",
+          "W12-11"
+        ],
+        "sha256": "491ffcee800a61ede2010dea2aae5209dc67335d00e9d2437e832f15575adf15",
+        "validation": {
+          "valid": true,
+          "errors": []
+        },
+        "provenance": "Projected eleven existing plan IDs, owners, statuses, dependencies, work and acceptance onto private Bullpen execution-control schema; no change to global registry."
+      },
+      "actual_command": "/bullpen resume W12-02 Week 12 Memo. Continue prior Atlas preflight alongside G05 settlement readback, independent POV and G02 G03 G05 phone storyboard work on PR 313.",
+      "compile": "resume",
+      "task_resolution": "W12-02",
+      "next": "W12-02",
+      "continuation": "CONTINUE",
+      "lifecycle_steps": [
+        "resume"
+      ],
+      "closer": {
+        "slug": "the_closer",
+        "model": "qwen2.5-coder:7b",
+        "engine": "Bullpen ConsultEngine / local Ollama",
+        "input": "Week 12 provisional director's cut on PR #313, 34 folios. All ESPN winner flags UNDECIDED; independent Steward Fact Lock absent. We have dispatched independent sports, history/character, Inklings, production and POV reviews. G05: HMB demands the right to expose the false HOUSE VICTORY caption and real Week 4 score as his fee for taking Babb's conditional fantasy playoff job. Their private retainer stays private. W11 named Duckhook the LLC corporate CEO and chairman; Jackson only hosted the negotiation. Test G02/03/05 boards in both branches at 390 px. In under 100 words give the Closer's release disposition, one proof of story readiness and one test for the layout. Do not sign Fact Lock, canon, or PNG QA. No new gate or source invention.",
+        "response": "The ESPN winner flags for PR #313 remain UNDECIDED.\n\n**Story Readiness Proof:**\n- HMB's conditional fantasy playoff demand has been formally acknowledged.\n- Duckhook has been clearly identified as the LLC's CEO and chairman.\n\n**Layout Test:**\n- Test G02/03/05 boards in both branches at 390 px.\n\nDecision: We proceed without Fact Lock or canon approval at this time. Lay out the branches for visual confirmation and revisit the ESPN flags once additional information is available.",
+        "usage": {
+          "prompt_tokens": 1107,
+          "prompt_tokens_details": {
+            "cached_tokens": 14
+          },
+          "completion_tokens": 111,
+          "total_tokens": 1218
+        }
+      },
+      "scope": "Runtime compiled and resolved scoped command, selected next task and consulted modeled Closer. Parallel staff dispatch and substantive review receipts are separate from scheduler and from independent Steward approval.",
+      "host_reconciliation": {
+        "accepted": [
+          "Parallel branch layout and source-linked story review may proceed now.",
+          "Keep both conditional branches open and inspect nine folios at a 390 px viewport."
+        ],
+        "declined": [
+          "The model's phrase ‘formally acknowledged’ overstates the authority of this call. The revised text needs the exact manuscript readback and its own receipt.",
+          "Preproduction continuation grants no final result, canon, art or native PNG release authority."
+        ],
+        "handoffs": [
+          [
+            "W12-02",
+            "Atlas / production, verify local references and 390 px geometry"
+          ],
+          [
+            "W12-03",
+            "Inklings and character authority, integrate G05 fee and corporate-title correction"
+          ],
+          [
+            "W12-04",
+            "Historical desk, distinguish Week 4 evidence and fictional caption"
+          ],
+          [
+            "W12-07",
+            "Independent reviewer, rerun exact 12-POV gate and branch readback"
+          ],
+          [
+            "W12-08",
+            "Sports Desk, preserve ESPN evidence; independent Steward accepts finals"
+          ],
+          [
+            "W12-09/W12-10",
+            "Release only supported branch and QA authorized native/phone-size outputs after prerequisites pass"
+          ]
+        ]
+      }
+    },
+    "inklings": {
+      "schema": "schemin.memo_os.inklings_g05_exact_bargain_review.v1",
+      "stage": "PRE_FACT_LOCK_ADVISORY",
+      "source": {
+        "pr": 313,
+        "head": "1a718b50a0006fbf5487547b557fb75e3e0cb93a",
+        "previous_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
+        "previous_manuscript_blob": "489b9d2c06ebadd0948a97d2685563fa49d1264e",
+        "checks": [
+          "Week 11 F22: LLC corporate board removal and appointments. Jackson is the location. No purchase is implied.",
+          "Week 4 HMB 177.32 vs LLC 138.87. The wrong HOUSE VICTORY caption and wall certificate are fictional evidence.",
+          "Founder permission to show the page is the fee. Actual public exposure is deferred."
+        ]
+      },
+      "draft_sha256": "d394d784427430b9932e8497dac59ca803961bee1dd6eaba99346cb7571c111a",
+      "digest_definition": "UTF-8, unescaped Unicode, two-space indentation, final LF over the G05 draft object.",
+      "display_words": {
+        "opening": 73,
+        "pressure": 62,
+        "home": 61,
+        "away": 68
+      },
+      "runtime": {
+        "source": "Bullpen local authenticatedChat model adapter and consultDirector(the_closer) on loopback",
+        "model": "qwen2.5-coder:7b",
+        "methodology": [
+          "Registered clue/plant and payoff method",
+          "Registered limited-POV method"
+        ],
+        "workshop_blob": "b528f757719699682bb7e56114a564483cbda7b0",
+        "registry_blob": "1d88bb20c9f31d22e94db24520c14d5a0d3abcc6",
+        "bench_blob": "10bcad1d357a34ae5c721b8a9262752288b34b52",
+        "dossier_blobs": {
+          "ursula_k_le_guin": "9748e35cd03c476874853fb1e97e01486bb6fa24",
+          "jk_rowling": "bbdb34a2a2b18126cdf70ea3d7a6cf0b164bd26f"
+        }
+      },
+      "model_reads": [
+        {
+          "face": "jk_rowling",
+          "at": "2026-11-30T16:27:38.711Z",
+          "response": {
+            "text": "**Line:** \"With the caption set beneath the card, anyone in the league could see exactly what had been done.\"\n\n**Payoff:** This line sets up the physical evidence (the modified caption) that will be crucial in a later scene, creating a payoff that feels surprising and prepared due to the earlier setup by Babb.",
+            "model": "qwen2.5-coder:7b",
+            "usage": {
+              "prompt_tokens": 722,
+              "prompt_tokens_details": {
+                "cached_tokens": 2
+              },
+              "completion_tokens": 67,
+              "total_tokens": 789
+            }
+          }
+        },
+        {
+          "face": "ursula_k_le_guin",
+          "at": "2026-11-30T16:27:44.982Z",
+          "response": {
+            "text": "**POV Analysis:**\n\n**David-Babb** \n- **Language:** David uses formal and composed language, focusing on strategy and control.\n- **Knowledge:** He has intimate knowledge of the company's dynamics but lacks understanding of external forces or threats.\n- **Distance:** He operates from a position of power and control, maintaining a sense of superiority.\n- **Attention:** He's focused on the immediate threat to his leadership and the potential fallout.\n- **Interpretation:** He reads the situation through a pragmatic lens, prioritizing current conflicts and",
+            "model": "qwen2.5-coder:7b",
+            "usage": {
+              "prompt_tokens": 721,
+              "prompt_tokens_details": {
+                "cached_tokens": 26
+              },
+              "completion_tokens": 110,
+              "total_tokens": 831
+            }
+          }
+        },
+        {
+          "face": "the_closer",
+          "at": "2026-11-30T16:27:51.740Z",
+          "response": "**Assessment**: The snippet depicts two mutually exclusive bargaining scenarios (Branches): one where Babb wins, and another where Austin wins. Each branch presents a different motive and obstacle. \n\n**Evidence**: \n- **Branch 1 (Babb wins)**: \"You can show them. Let them see who gave it to you.\" – Babb gives Austin the falsely signed page, implying if Austin draws Zach, Babb (likely a preferred bidder or partner) still gets the deal.\n- **Branch 2 (Austin wins)**: \"Take it. Show them whenever you please. I"
+        },
+        {
+          "face": "ursula_k_le_guin_followup",
+          "at": "2026-11-30T16:28:14.890Z",
+          "response": {
+            "text": "Austin wants to demonstrate control and skill through precise action. Babb fears vulnerability and potential ridicule for his decision-making.",
+            "model": "qwen2.5-coder:7b",
+            "usage": {
+              "prompt_tokens": 198,
+              "prompt_tokens_details": {
+                "cached_tokens": 2
+              },
+              "completion_tokens": 24,
+              "total_tokens": 222
+            }
+          }
+        },
+        {
+          "face": "the_closer_followup",
+          "at": "2026-11-30T16:28:16.645Z",
+          "response": "Austin retains the page with a signed confession.\nNo one outside the room sees it.\n\nDoes anyone outside the room see it?"
+        }
+      ],
+      "producer_disposition": {
+        "clue_reader": "Accepted the placement of caption under scorecard to prepare possible later disclosure.",
+        "pov_reader": "Accepted Babb’s fear of ridicule; the follow-up’s generic reading of Austin understates his stated wish to show the league Babb’s change to his own earned result. The distinct written POV supplies that motive.",
+        "closer": "Accepted the identification of different motives and the right to show the page. The initial answer truncated before the full away read. The follow-up confirms no outside witness and collapses the two prop endings. Exact readback distinguishes the LLC-branch signature from the unsigned page in the HMB branch; no signed confession is claimed for the away cut."
+      },
+      "producer_readback": {
+        "P21": "After W11 LLC vote; Babb’s dated signature, Austin standing, Belt on hip.",
+        "P22": "Caption moves below authentic Week 4 card. Sealed envelope sits beside the book. Austin’s price names both objects and his own timing.",
+        "P23_LLC": "Babb writes his authentic name on the back of the fictional caption, then grants the page. Austin accepts if he draws Zach. Page goes into coat. Nobody outside sees it.",
+        "P23_HMB": "Austin rejects delay. Babb drops embargo and hands over the page, Austin explicitly accepts if paired. Austin folds it face-in, envelope stays on desk. Nobody outside sees it.",
+        "separate_povs": "Babb wanted visitors seated where they could not read dates and wishes he had used glue. Austin recognizes his earned score, sees the deliberate cut of the false strip and wants to make that evidence legible to the league.",
+        "art": "Deterministic scorecard carries the verified scores. No currently verified result branch selected."
+      },
+      "authority": "Evidence of a model-assisted creative workshop and bounded producer readback. Independent scene QA, evidence acceptance, Fact Lock and native-inspection authority remain with the designated reviewers.",
+      "reconciliation": {
+        "status": "CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+        "authority": "ADVISORY_ONLY",
+        "assignment_id": "W12-G05-NOV30-BARGAIN-EXACT",
+        "production": "memo-os",
+        "evidence_sha": "d394d784427430b9932e8497dac59ca803961bee1dd6eaba99346cb7571c111a",
+        "decision_question": "Does each G05 settlement earn Austin the right to show both pieces of office evidence and keep the possible playoff retainer private? Does public exposure remain for a later scene?",
+        "selected_advisors": [
+          "jk_rowling",
+          "ursula_k_le_guin"
+        ],
+        "synthesis": "Keep the payoff private in both cuts: a page inside Austin’s coat or folded face-in. Austin alone chooses whether and when the league sees the evidence later. Each branch permits a future disclosure and keeps the sealed envelope and possible playoff assignment out of public view.",
+        "accepted": [
+          {
+            "id": "G05-CAPTION",
+            "advisor": "jk_rowling",
+            "observation": "The clue reader identified the loose caption beneath the card as the visual setup for a future disclosure.",
+            "source_anchor": "Austin POV and pressure: Austin sets Babb’s false HOUSE VICTORY strip below the authentic W4 card.",
+            "proposal": "Carry the two related pieces together in the same page in both branch endpoints.",
+            "decision": "ACCEPT",
+            "rationale": "Both evidentiary objects will appear when the page is eventually seen. Private possession at this cut makes later exposure optional."
+          },
+          {
+            "id": "G05-TWO-VOICES",
+            "advisor": "ursula_k_le_guin",
+            "observation": "The initial model identified Babb’s desire for control and did not complete Austin’s reading. Exact editorial readback supplies the second side.",
+            "source_anchor": "Babb wishes he had used glue; Austin distinguishes barroom bragging from a falsification that took scissors.",
+            "proposal": "Retain these distinct memories and judgments in the separate POVs. Anchor the home motive to Babb signing and the away concession to Austin reaching the door.",
+            "decision": "ADAPT",
+            "rationale": "Babb can present himself as owning his admission in the home cut. He loses control of the timing in the away cut to keep Austin committed to the contingent playoff task."
+          }
+        ],
+        "dissent": [],
+        "canon_promoted": false,
+        "umpire": "PENDING"
+      }
+    },
+    "final_pov_readback": {
+      "at_utc": "2026-11-30T16:27:34.446852+00:00",
+      "manuscript_file_git_blob": "1373853ff0d34cd25ce4513a60f0973b91ac9fb0",
+      "tested_scenes_sha256": "01b84c7c4f17174ce340f0313e65f8cd5981f98afe3a6785dd395663436e9c50",
+      "scene_serialization": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+      "gate_git_blob": "1f84d07fede1e5e4dba8eb3dc085c8b73e8743c7",
+      "registry_git_blob": "30b490eece6bfcb7edafcb7d2a59c391d1a621d7",
+      "all_twelve_registered_owners": true,
+      "scene_errors": {
+        "W12-G01-CHAR-WILSON-LOOK": [],
+        "W12-G01-CHAR-JAKE-KALOPER": [],
+        "W12-G02-CHAR-BOBBY-MITCHELL": [],
+        "W12-G02-CHAR-PHILLIP-PITTS": [],
+        "W12-G03-CHAR-KEVIN-ZEEK": [],
+        "W12-G03-CHAR-ZACH-WILSON": [],
+        "W12-G04-CHAR-JORDAN-HOLLINGSHEAD": [],
+        "W12-G04-CHAR-BRANDON-PRYOR": [],
+        "W12-G05-CHAR-DAVID-BABB": [],
+        "W12-G05-CHAR-AUSTIN-BYARS": [],
+        "W12-G06-CHAR-BEN-WHIPPLE": [],
+        "W12-G06-CHAR-MANNING-WELTY": []
+      },
+      "negative_cases": {
+        "NON_OWNER_POV_FORBIDDEN": true,
+        "INSTITUTIONAL_OR_WITNESS_POV_FORBIDDEN": true,
+        "SHARED_WORLD_CONTEXT_REQUIRED": true,
+        "VERIFIED_EVENT_PROVENANCE_REQUIRED": true,
+        "RETIRED_INSTITUTIONAL_CHARACTER_IN_MANUSCRIPT": true
+      },
+      "passed": true,
+      "scope": "Schema and owner-role checks on actual manuscript fields. Literature, sports-fact acceptance, render and release have separate owners.",
+      "g05_sha256_including_dialogue_track": "46dd4f40859827b2ef5a55b2611dc38f257229d9d21cc802221ade0416853b0d",
+      "g05_dialogue_quote_words_and_order_match": true,
+      "dialogue_comparison": "Normalized trailing period/comma for speech continued by a narrative tag.",
+      "two_povs_match_principal_fields": true,
+      "editorial_review": {
+        "opening": "Babb hosts the sealed office offer. Austin reads the false guarantee and retains his Belt.",
+        "price": "HMB demands authority to show the false caption and score together at a later time of his choosing. Week 4 confirmed in chronology blob b54449a07c7534dae24b9d53c9311cd2e9a5fa0e, HMB away 177.32 to LLC home 138.87.",
+        "home": "Babb signs strip, implicitly backing his public admission. Austin pockets the page with no disclosure. The retainer stays private and future draw-dependent.",
+        "away": "Babb asks for an embargo, then grants Austin the right to choose. Austin folds the page face-in and leaves the sealed envelope on the desk. Nothing is disclosed in this branch either.",
+        "point_of_view": "Babb and Austin have distinct motives. Neither retells Duckhook or Red’s private scene. The permission to expose the fictional overlabel never extends to the retainer. Four dialogue tracks match all speakers’ words and order."
+      }
+    },
+    "character_and_history": {
+      "review": "Historical desk and character/Atlas reference check, producer evidence",
+      "reviewed_at": "2026-11-30T16:26:02.814Z",
+      "head": "1a718b50a0006fbf5487547b557fb75e3e0cb93a",
+      "history": {
+        "losers_beach": [
+          {
+            "year": 2024,
+            "week": 15,
+            "source": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=15&seasonId=2024",
+            "a": "Seven Deadly Chins 122.28–82.48 Three Dreaded Snake",
+            "b": "Mud Dogs 152.28–103.36 Looks Don’t Lose",
+            "provider_bracket": "LOSERS_CONSOLATION_LADDER",
+            "regular_season": "Snake 6–8 seed 9 and Mud 4–10 seed 10, both missed playoffs"
+          },
+          {
+            "year": 2019,
+            "week": 14,
+            "scope": "Earlier names for slots 6 and 10, both losers consolation. Personal owner attribution unverified.",
+            "source": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=14&seasonId=2019"
+          }
+        ],
+        "owner_lineage": "Direct public ESPN mTeam returned equal nonempty historical owner-account sets for each of teams 6 and 10 in 2023–26. 2019 public read returned HTTP 401. Identifiers omitted.",
+        "G03": "2026 W10 His Majesty's Blood 208.76–127.67 Dr. Duckhook. 2026 W4 Red 164.08–128.36 Duckhook.",
+        "G05": "2026 W4 HMB 177.32–138.87 LLC. W11 Duckhook 173.01–127.60 LLC. Fresh historical Flaim matchup read used for all scores.",
+        "score_sources": [
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=4",
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=10",
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=11"
+        ],
+        "elimination_math": "Pre-W12 Mud 3–8. An accepted W12 loss permits at best 5–9 after 14 regular season games. Seven rivals already have 6+ wins, including Burgers leader DK. 7 playoff spots. Conditional only pending W12 final/Steward.",
+        "settings": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mSettings&view=mTeam"
+      },
+      "G05_story_authority": {
+        "path": "memo-os/week-11/preproduction/W11_RESULT_LOCKED_SIX_STORYLINES_DIRECTORS_CUT_2026-11-24.md",
+        "sha": "94e38656f2cb1b33958f1fc60da77923828cf8c5",
+        "location": "F22 The second sheet",
+        "finding": "The LLC board removed Babb as corporate CEO and installed Duckhook as corporate CEO and chairman. Jackson Executive Office is Week 11's location. Jackson was never sold. Babb remains the LLC fantasy manager. Use a dated fictional board notice and no named/legal vote, vote tally, new ownership or sale.",
+        "voice": "Editorial interpretation: Babb tries to retain authority with a visitor's chair, signature or retainer. Austin asks which office issued it, keeps the Belt, lets the contradictory dates speak."
+      },
+      "character_presentations": [
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-AUSTIN-BYARS.json",
+          "source_blob": "86e32646ef9149ae7791010f0fb4a643e9a414d0",
+          "appearance": {
+            "subject_morphology": "Towering concealed dark armored champion; hooded head in shadow, glowing red eyes",
+            "head_face": "Fully shadowed hooded face with two glowing red eyes; NOT an exposed generic human face",
+            "silhouette": "Black segmented armor, sweeping ragged crimson-black cloak, gold circular chest ornament, sword pointed downward",
+            "palette": [
+              "black iron",
+              "crimson",
+              "deep burgundy",
+              "antique gold",
+              "red eye glow"
+            ],
+            "recognizable_props": [
+              "downward-held ornate sword",
+              "large circular gold chest ornament",
+              "tattered crimson-black cloak"
+            ],
+            "negative_rules": [
+              "unhooded bearded king",
+              "vampire mascot",
+              "crown as head replacement",
+              "removing red eyes",
+              "assigning championship belt to ObiWan"
+            ]
+          }
+        },
+        {
+          "id": "CHAR-DAVID-BABB",
+          "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-DAVID-BABB.json",
+          "source_blob": "de7449b04540c522223b63afcb61a4c8694ff757",
+          "appearance": {
+            "subject_morphology": "Well-groomed seated human corporate executive in dark tailored suit",
+            "head_face": "Human head with short dark hair and dark sunglasses",
+            "silhouette": "Dark tailored suit, bright red tie, seated leather chair, cigar",
+            "palette": [
+              "black suit",
+              "white shirt",
+              "red tie",
+              "gold accessories"
+            ],
+            "recognizable_props": [
+              "cigar",
+              "executive leather chair",
+              "briefcase",
+              "wealth/financial desk accents"
+            ],
+            "negative_rules": [
+              "gorilla centaur",
+              "monster body",
+              "leopard head"
+            ]
+          }
+        }
+      ],
+      "character_crops": [
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "expected_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "observed_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "bytes": 324719,
+          "width": 362,
+          "height": 391,
+          "is_png": true,
+          "matches": true
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "expected_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "observed_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "bytes": 331140,
+          "width": 362,
+          "height": 405,
+          "is_png": true,
+          "matches": true
+        },
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "expected_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "observed_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "bytes": 245679,
+          "width": 362,
+          "height": 290,
+          "is_png": true,
+          "matches": true
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "expected_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "observed_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "bytes": 225523,
+          "width": 362,
+          "height": 290,
+          "is_png": true,
+          "matches": true
+        },
+        {
+          "id": "CHAR-DAVID-BABB",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "expected_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "observed_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "bytes": 280004,
+          "width": 362,
+          "height": 391,
+          "is_png": true,
+          "matches": true
+        },
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "expected_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "observed_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "bytes": 328843,
+          "width": 362,
+          "height": 405,
+          "is_png": true,
+          "matches": true
+        }
+      ],
+      "source_lineup": "canon/characters/APPROVED_LINEUP_2026_10_18.json",
+      "source_lineup_blob": "d445249cfd2a52bd1da83a1795cf73bcae220dbc",
+      "venues": [
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+          "source_blob": "16f7dec8cc6e5c739b3029b50370f630e6e889da",
+          "candidate_id": "CAND-W12-MUD-HUNTING-CABIN",
+          "approved_reference_uris": [],
+          "candidate_reference_paths": [
+            "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/STRUCTURAL_PREVIS.svg"
+          ]
+        },
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+          "source_blob": "6af718099a976d8502f1600e9e7aa9593f8f62db",
+          "candidate_id": "CAND-W12-RED-SPECIAL-CABIN",
+          "approved_reference_uris": [],
+          "candidate_reference_paths": [
+            "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/STRUCTURAL_PREVIS.svg"
+          ]
+        },
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+          "source_blob": "0e07e5744666ea5bdb9483cb5ab7d2d479c6394c",
+          "candidate_id": "CAND-W12-LLC-HIDDEN-DUNGEON",
+          "approved_reference_uris": [],
+          "candidate_reference_paths": [
+            "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/STRUCTURAL_PREVIS.svg"
+          ]
+        }
+      ],
+      "provider_attachment": {
+        "source": "memo-os/week-12/W12_ISOLATED_REFERENCE_MOUNT_PREFLIGHT_2026-11-28.json",
+        "source_blob": "da9edbbad55484350145323cd4cdacdaed1bcdd5",
+        "intents": [
+          {
+            "scene": "G02",
+            "expected_reference_ids": [
+              "G02-WORKING-SOURCE"
+            ],
+            "expected_reference_hashes": [
+              "ad3dc39dea3482ebf0e9ef4749c51d257c64c5eef2968c44daf886c10b3e25a8"
+            ],
+            "mounted_reference_ids": [],
+            "mount_status": "BLOCKED"
+          },
+          {
+            "scene": "G03",
+            "expected_reference_ids": [
+              "G03-WORKING-SOURCE"
+            ],
+            "expected_reference_hashes": [
+              "7122f9bc66521f2986805ac1c3e8c2280ea2c7284eacf81fdf8a125f44ba0dbb"
+            ],
+            "mounted_reference_ids": [],
+            "mount_status": "BLOCKED"
+          },
+          {
+            "scene": "G05",
+            "expected_reference_ids": [
+              "G05-WORKING-SOURCE"
+            ],
+            "expected_reference_hashes": [
+              "2964fa45fea865525979da46dd4f26d522887cb54452f430de0d9c2ce48d913c"
+            ],
+            "mounted_reference_ids": [],
+            "mount_status": "BLOCKED"
+          }
+        ],
+        "assessment": "Six branch-pinned crop PNGs freshly downloaded and SHA-256 verified. Three venue packets have empty approved-reference URI lists. Current page packets list missing provider attachment, geometry and environment review plus render_authorized=false. None of the crops or candidate rooms confers final raster or independent approvals."
+      },
+      "exact_g05_readback": {
+        "at": "2026-11-30T16:34:03.150004+00:00",
+        "scene": "G05",
+        "folios": [
+          21,
+          22,
+          23
+        ],
+        "draft_file_sha256": "d394d784427430b9932e8497dac59ca803961bee1dd6eaba99346cb7571c111a",
+        "result": "REVIEWED_SOURCE_AND_CHARACTER_CONSISTENCY",
+        "observations": [
+          "Week 11 authority is the LLC board. Jackson is correctly identified solely as the meeting location. This encounter occurs in Babb’s separate underground office.",
+          "W4 deterministic card correctly assigns 177.32 to HMB and 138.87 to LLC. The false caption and guarantee are explicit fictional props.",
+          "Austin remains the Belt Keeper. His standing viewpoint reveals the date. Babb’s seated sightline, pen and signature convey his executive self-presentation. The two perspectives stay within their shared encounter.",
+          "On an LLC win Babb signs and hands over the false caption as an admission; on HMB’s win Babb gives up the requested until-morning embargo. Both branches leave possession and timing of potential disclosure with Austin. Both pages remain private at their cuts.",
+          "The future Playoff Island game is contingent. This source/character read does not select a winner or establish actual public disclosure, real fraud, payment or official competition outcome."
+        ],
+        "source_paths": [
+          "memo-os/week-11/preproduction/W11_RESULT_LOCKED_SIX_STORYLINES_DIRECTORS_CUT_2026-11-24.md",
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=4",
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=10",
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=11",
+          "canon/characters/lineup_2026_10_18/CHAR-AUSTIN-BYARS.json",
+          "canon/characters/lineup_2026_10_18/CHAR-DAVID-BABB.json"
+        ],
+        "scope": "Text-only historical and character review on the supplied exact draft. Independent Umpire, rendering, venue and result gates remain separate."
+      }
+    },
+    "mobile_layout": {
+      "issue": "memo.2026.week-12",
+      "type": "Monday mobile storyboard and page-composition proof",
+      "at_utc": "2026-11-30T16:34:48.825991+00:00",
+      "state": "PRE_FACT_LOCK_BRANCH_DEVELOPMENT",
+      "source_head": "1a718b50a0006fbf5487547b557fb75e3e0cb93a",
+      "source_packet_register_path": "memo-os/week-12/W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json",
+      "source_packet_register_blob": "48488483eb1c1b20ccbd69e87ff585cd6ac45a7d",
+      "G05_manuscript_sha256": "d394d784427430b9932e8497dac59ca803961bee1dd6eaba99346cb7571c111a",
+      "implementation": "Self-contained mobile HTML/SVG process drawings, prose and branch switches; no external loads. The glyphs indicate composition and ownership. They are not final character illustrations.",
+      "browser": {
+        "engine": "Google Chrome",
+        "version": "Chrome/158.0.8127.37",
+        "css_viewport": [
+          390,
+          844
+        ],
+        "device_scale_factor": 1,
+        "mode": "Headless Google Chrome via the DevTools protocol on the production Mac",
+        "sizes": "390 CSS px by 693.328125 CSS px nominal 9:16; captured at device scale 1",
+        "branch_combinations": [
+          {
+            "G02": "home",
+            "G03": "home",
+            "G05": "home",
+            "pages_checked": 9
+          },
+          {
+            "G02": "home",
+            "G03": "home",
+            "G05": "away",
+            "pages_checked": 9
+          },
+          {
+            "G02": "home",
+            "G03": "away",
+            "G05": "home",
+            "pages_checked": 9
+          },
+          {
+            "G02": "home",
+            "G03": "away",
+            "G05": "away",
+            "pages_checked": 9
+          },
+          {
+            "G02": "home",
+            "G03": "under200",
+            "G05": "home",
+            "pages_checked": 9
+          },
+          {
+            "G02": "home",
+            "G03": "under200",
+            "G05": "away",
+            "pages_checked": 9
+          },
+          {
+            "G02": "away",
+            "G03": "home",
+            "G05": "home",
+            "pages_checked": 9
+          },
+          {
+            "G02": "away",
+            "G03": "home",
+            "G05": "away",
+            "pages_checked": 9
+          },
+          {
+            "G02": "away",
+            "G03": "away",
+            "G05": "home",
+            "pages_checked": 9
+          },
+          {
+            "G02": "away",
+            "G03": "away",
+            "G05": "away",
+            "pages_checked": 9
+          },
+          {
+            "G02": "away",
+            "G03": "under200",
+            "G05": "home",
+            "pages_checked": 9
+          },
+          {
+            "G02": "away",
+            "G03": "under200",
+            "G05": "away",
+            "pages_checked": 9
+          },
+          {
+            "G02": "elimination",
+            "G03": "home",
+            "G05": "home",
+            "pages_checked": 9
+          },
+          {
+            "G02": "elimination",
+            "G03": "home",
+            "G05": "away",
+            "pages_checked": 9
+          },
+          {
+            "G02": "elimination",
+            "G03": "away",
+            "G05": "home",
+            "pages_checked": 9
+          },
+          {
+            "G02": "elimination",
+            "G03": "away",
+            "G05": "away",
+            "pages_checked": 9
+          },
+          {
+            "G02": "elimination",
+            "G03": "under200",
+            "G05": "home",
+            "pages_checked": 9
+          },
+          {
+            "G02": "elimination",
+            "G03": "under200",
+            "G05": "away",
+            "pages_checked": 9
+          }
+        ],
+        "distinct_folio_variants": 14,
+        "word_counts_and_blocking": "shots.json",
+        "distinct_uploaded_images": "Each of the 14 visible folio variants was captured at 390px; all 14 have unique pixel SHA-256 hashes. Shared shots are reused across mutually exclusive thresholds only when their narrative action is identical.",
+        "sample_geometry": [
+          {
+            "page": "W12-P12",
+            "visible": "shared",
+            "shots": [
+              "arrive",
+              "rig"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              200.8,
+              161.1
+            ],
+            "copy_height": 178.5,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P13",
+            "visible": "shared",
+            "shots": [
+              "wake",
+              "perspective"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              178.4,
+              142.8
+            ],
+            "copy_height": 219.1,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P14",
+            "visible": "home",
+            "shots": [
+              "bellhound",
+              "bellhome"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              211.9,
+              170.3
+            ],
+            "copy_height": 158.2,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P15",
+            "visible": "shared",
+            "shots": [
+              "door",
+              "markers"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              167.3,
+              133.6
+            ],
+            "copy_height": 239.4,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P16",
+            "visible": "shared",
+            "shots": [
+              "gift",
+              "receipt"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              200.8,
+              161.1
+            ],
+            "copy_height": 178.5,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P17",
+            "visible": "home",
+            "shots": [
+              "parcel",
+              "returntip"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              211.9,
+              170.3
+            ],
+            "copy_height": 158.2,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P21",
+            "visible": "shared",
+            "shots": [
+              "offerchair",
+              "guarantee"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              189.6,
+              151.9
+            ],
+            "copy_height": 198.8,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P22",
+            "visible": "shared",
+            "shots": [
+              "strip",
+              "price",
+              "reaction"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              217,
+              144.8,
+              144.8
+            ],
+            "copy_height": 178.5,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P23",
+            "visible": "home",
+            "shots": [
+              "sign",
+              "pocket"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              211.9,
+              170.3
+            ],
+            "copy_height": 158.2,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P23",
+            "visible": "away",
+            "shots": [
+              "threshold",
+              "fold"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              200.8,
+              161.1
+            ],
+            "copy_height": 178.5,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P17",
+            "visible": "away",
+            "shots": [
+              "knock",
+              "reflection"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              189.6,
+              151.9
+            ],
+            "copy_height": 198.8,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P17",
+            "visible": "under200",
+            "shots": [
+              "knock",
+              "reflection"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              189.6,
+              151.9
+            ],
+            "copy_height": 198.8,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P14",
+            "visible": "away",
+            "shots": [
+              "bellsnake",
+              "bellaway"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              200.8,
+              161.1
+            ],
+            "copy_height": 178.5,
+            "body_px": 16,
+            "gutter_px": 0
+          },
+          {
+            "page": "W12-P14",
+            "visible": "elimination",
+            "shots": [
+              "bellsnake",
+              "towel"
+            ],
+            "folio_size": [
+              390,
+              693.328125
+            ],
+            "art_heights": [
+              200.8,
+              161.1
+            ],
+            "copy_height": 178.5,
+            "body_px": 16,
+            "gutter_px": 0
+          }
+        ],
+        "checks": [
+          "All 18 combinations of three G02, three G03 and two G05 previews; one visible variant per folio for all nine pages",
+          "Nine fixed 9:16 frames at exactly 390px width; body type 16 CSS px, actual text ranges fit without clipping",
+          "Horizontal viewport overflow, page and caption bounds, header/art/copy/footer overlaps, minimum visible art size, and duplicate shot IDs per active folio",
+          "All 9 HTML folio anchors and restored result controls from a deep link",
+          "Eight payoff variants checked, including Snake + elimination and corrected Duckhook below 200. Six common folios are captured once."
+        ],
+        "rendered_source_sha256": "82addbbe0665ff73fa3c998be3a66d1e0e1fd9c0d0592394b7dd698d5ad742c9",
+        "observed_raster_sizes": [
+          [
+            390,
+            693
+          ]
+        ]
+      },
+      "modifiers": {
+        "G02": "P14 Losers Beach appears only on the distinct Snake-win-plus-mathematical-elimination display cut; the ordinary Snake win retains the bell ending.",
+        "G03": "P17 below-200 variant returns the W10 burger and removes any new 200-point taunt. The collision and green-grip reflection remain.",
+        "P15": "The P15 display omits the single adjective silver to fit its 85-word allocation; the art still uses the silver dome."
+      },
+      "atlas": [
+        {
+          "chapter": "G02",
+          "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+          "packet": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+          "stage": "Provisional spatial continuity; candidate status and external route hold remain in force."
+        },
+        {
+          "chapter": "G03",
+          "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+          "packet": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+          "stage": "Provisional spatial continuity; candidate status and external route hold remain in force."
+        },
+        {
+          "chapter": "G05",
+          "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+          "packet": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+          "stage": "Provisional spatial continuity; candidate status and external route hold remain in force."
+        }
+      ],
+      "characters": [
+        {
+          "identity": "CHAR-BOBBY-MITCHELL",
+          "manifest_blob": "860f76ff09c78ca5d089f55ae5c1423beec02bf1",
+          "delta_blob": "364ea0d76928d3a37f7de3b7a6aefe55736131b9",
+          "primary_status": "SOURCE_BYTES_REQUIRED",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-PHILLIP-PITTS",
+          "manifest_blob": "549752edafea0b995faa975968e8b0fe02f9ffc0",
+          "delta_blob": "cc04dfd0126dfacc06a5a9bed376ea3b4f00651b",
+          "primary_status": "SOURCE_BYTES_VERIFIED_CANONICAL_MAIN",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-KEVIN-ZEEK",
+          "manifest_blob": "a8d6f5b4489ea491caffc767bbcc70278e8846a8",
+          "delta_blob": "c2a45d3e2f36ee01c0a077eecb171092f56871a3",
+          "primary_status": "SOURCE_BYTES_REQUIRED",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-ZACH-WILSON",
+          "manifest_blob": "b51fcdd6998bec820003b18808588541ca7a97cd",
+          "delta_blob": "c7f0f900646c03bb3fe7dbbdd84e1a78a2fb7fbf",
+          "primary_status": "SOURCE_BYTES_REQUIRED",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-DAVID-BABB",
+          "manifest_blob": "e0be3e4ee544b95429a2328deaa66a5c2ac096d2",
+          "delta_blob": "de7449b04540c522223b63afcb61a4c8694ff757",
+          "primary_status": "SOURCE_BYTES_REQUIRED",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-AUSTIN-BYARS",
+          "manifest_blob": "5f5a7311b68248b21b4a6eb7d4d1e30ae7cb3e10",
+          "delta_blob": "86e32646ef9149ae7791010f0fb4a643e9a414d0",
+          "primary_status": "SOURCE_BYTES_VERIFIED_CANONICAL_MAIN",
+          "renderer_mount": "NOT_PROVEN"
+        }
+      ],
+      "provider_mount": "Unproven for all six characters; within-page production proof uses schematic stand-ins. Native page render, Steward result acceptance, independent Fact Lock, final page QA and locks not claimed.",
+      "insert_decisions": [
+        {
+          "page": "P13",
+          "decision": "Two shots on original folio. Keep the causal cut from wake and tether to the host on the dry board."
+        },
+        {
+          "page": "P17",
+          "decision": "Both home and away use two panels within the existing folio. The window separates collision from aftermath; a new folio would repeat the same joke."
+        },
+        {
+          "page": "P22",
+          "decision": "Three panels on original folio. The evidence takes the full width; the lower two panels separate Austin naming his fee and Babb hearing it. All lettering and copy fit at 390px."
+        },
+        {
+          "page": "P23",
+          "decision": "Two panels on each branch. Signature then coat pocket isolates the home payoff. Door then face-in fold gives the away payoff a different physical route. No additional page is required."
+        }
+      ],
+      "office_continuity": "The W11 board installed Duckhook as LLC CEO and chairman; Jackson hosted. The W4 caption and actual score are simultaneously visible. Austin keeps his own disclosure timing in both branches. The closed envelope stays beside the pitch book and nobody else is present.",
+      "advisory": {
+        "utc": "2026-11-30T16:26:20.807Z",
+        "responses": [
+          {
+            "slug": "the_pitching_coach",
+            "response": "**Assessment:** The layout plan presents varying complexity in its composition and lettering, primarily across pages W12 through W23. Each chapter seems to introduce a distinct theme or interaction, which is good for maintaining reader engagement. However, the implementation varies from page to page, sometimes resulting in inconsistencies or redundancy.\n\n**Recommendations:**\n\n1. **Page 12:** The three heads and hound layout is well-executed but lacks a clear focal point. Consider introducing a central element that ties the heads together, enhancing visual cohesion.\n\n2. **Page 13:** The wake/plank layout seems a bit too complex for the message. Simplify the design to focus on the core elements, keeping the user's focus on the key elements without overwhelming them.\n\n3. **Page 14:** The conditional victory layout could use more white space to emphasize the bell. Ensure that the text flows well and avoids clutter, guiding the reader through the conditional logic clearly.\n\n4. **Page 15:** The Red birthday layout featuring the green-grip iron requires careful composition. Ensure that the green-grip iron is legible and integrates smoothly with the Red bag to maintain a cohesive and professional look.\n\n5. **Page 16:** The birthday burger and archived receipt layout should focus on readability and clarity. Use larger text and ensure that the burger and receipt details stand out without being overwhelming.\n\n6. **Page 17:** The return gift layout seems a bit repetitive. Incorporate a unique element or perspective that adds value without overcrowding the page.\n\n7. **Page 21:** The Babb offers chair with Austin standing and the lamp guarantee needs a clear visual separation. Ensure that the text and elements are legible and guide the viewer smoothly through the action.\n\n8. **Page 22:** The ledger false caption layout could use a cleaner presentation, especially to distinguish the fake caption from the real score. Use consistent fonts and sizes for easier readability.\n\n9",
+            "error": null
+          },
+          {
+            "slug": "the_architect",
+            "response": "**Architecture Critique: 390px Layout Plan for 9 Pages**\n\n**Issue Identification:**\n1. **Logical Coupling:** Page transitions between P12 launch and P13 wake involve tethers and hounds, suggesting overly complex interactions.\n2. **Visual Hierarchy:** Page P15 Red birthday's red-bag green-grip design is unclear, lacking visual cohesion.\n3. **Content Integrity:** Ledger on Page P22 caption discrepancy with Week4 score.\n4. **Readability:** HMB and Babb's interactions require detailed posture and depth, suggesting high cognitive load.\n5. **Layout Flexibility:** Limited room for text expansion without affecting legibility.\n\n** Recommendations:**\n1. **Page P12:** Simplify layout by reducing visual clutter using cleaner tethers and simpler hound imagery.\n2. **Page P13:** Clarify content with a cleaner, more focused image, possibly removing the wake scenario for clarity.\n3. **Page P15:** Standardize color scheme to improve readability and maintain brand consistency.\n4. **Page P22:** Correct ledger caption discrepancy to match Week4 score.\n5. **Page P21 & P23:** Ensure readability and consistency in posture and depth with a simpler, more approachable design.\n\n*Each change should be tested to ensure it maintains causality and legibility.*",
+            "error": null
+          }
+        ],
+        "synthesis": "### Synthesis and Recommendations\n\nBased on the assessments from The Pitching Coach and The Architect, the 390px layout plan faces challenges in visual cohesion, content integrity, and readability across various pages. Here are the synthesized recommendations:\n\n1. **Page 12:**\n   - **Suggestion:** Simplify the tethers and hound imagery to reduce visual clutter, ensuring a clearer focal point.\n   - **Action:** Replace the hound with a simpler icon and align the tethers more symmetrically.\n\n2. **Page 13:**\n   - **Suggestion:** Clarify the content without the wake scenario, focusing on the core elements.\n   - **Action:** Remove the wake and streamline the layout to keep the information clear and concise.\n\n3. **Page 15:**\n   - **Suggestion:** Standardize the color scheme and improve visual cohesion.\n   - **Action:** Use a neutral color palette and reposition the green-grip iron to ensure legibility and smooth integration with the Red bag.\n\n4. **Page 16:**\n   - **Suggestion:** Focus on readability and ensure clear distinction between the burger and archived receipt.\n   - **Action:** Increase font size for both elements and improve spacing to avoid overwhelming users.\n\n5. **Page 17:**\n   - **Suggestion:** Introduce a unique element to add value without overcrowding the page.\n   - **Action:** Insert a relevant graphic or a smaller, additional text element that helps contextualize the return gift scenario.\n\n6. **Page 21:**\n   - **Suggestion:** Enhance visual separation and readability in the offer and guarantee sections.\n   - **Action:** Clear the text elements and provide clear, logical separation between the chair offer and the standing figure.\n\n7. **Page 22:**\n   - **Suggestion:** Correct the ledger caption discrepancy and ensure consistency.\n   - **Action:** Update the ledger caption to match the Week4 score and use consistent font sizes and styles.\n\n8. **Page 23:**\n   - **Suggestion:** Ensure readability and consistency in posture and depth with a simpler design.\n   - **Action:** Simplify the layout, reduce text size, and ensure a uniform appearance to maintain causality and legibility.\n\n### Evidence\n- **Visual Cohesion:** The Architect's concern about logical coupling and visual hierarchy needs to be addressed for better reading clarity.\n- **Content Integrity:** The Architect's observation of the ledger discrepancy highlights the importance of consistency and accuracy.\n- **Readability:** The Pitching Coach advises on simplification and clarity, which are crucial for maintaining user engagement.\n\n### Next Steps\n- Conduct a pilot test for each recommendation across the affected pages.\n- Monitor user feedback and make adjustments as needed to ensure the layout meets the objectives and is user-friendly.\n\n---\n\n**Final Note:** The Closer retains the authority to finalize the layout changes after receiving any necessary feedback or further revisions from the relevant teams."
+      },
+      "accepted_consult_notes": [
+        "Use a single wake/tether detail, then the dry bank reverse. Keep the commissioned hull and old wreck distinct.",
+        "Give the archived card a dedicated legible insert. Stage the club with its green grip separate from the red monogrammed bag.",
+        "Separate chair and standing figure at different depths. Give the W4 document one full-width shot and Babb his own reaction."
+      ],
+      "declined_consult_notes": [
+        "Removing the wake would remove the cause of the flooding.",
+        "Correcting the fictional HOUSE VICTORY text would erase the central fraud discovery. The numerals come from the actual Week 4 scorecard.",
+        "The Closer consultation supplies staging advice. Steward acceptance and independent gates retain result authority."
+      ],
+      "files": {
+        "storyboard.html": "82addbbe0665ff73fa3c998be3a66d1e0e1fd9c0d0592394b7dd698d5ad742c9",
+        "shots.json": "6454e667da6a4d071eafa87a9e157596eb0bfe10ccb0df0678bb92f7228e891c",
+        "common-folios.jpg": "dc0d351fc02f24efaeba85102f2c494cb47089d8b110f10d5d4fae1ee1be4339",
+        "ending-proofs.jpg": "1c26e1a05f2fa2f07d67927de07417fb6f8f654f0e16a53925a790478dc111b2"
+      },
+      "inspection": {
+        "status": "MOBILE_PROGRESS_PROOF_VISUALLY_INSPECTED",
+        "contact_sheets": [
+          "common-folios.jpg",
+          "ending-proofs.jpg"
+        ],
+        "observed": [
+          "G02 reads from left-side launch through dock to bank; the towel occupies the terminal panel only in the elimination cut.",
+          "G03 silver dome, owners’ prop marks and the green grip read in separate cuts; the away aftermath and reflected reaction remain oblique.",
+          "G05 false caption and numeric card occupy a single full-width shot. Austin names his price before Babb’s isolated reaction. The signed/pocketed home page and doorway/folded away page resolve in visibly different views.",
+          "All nine folios preserve complete headings, reading copy and outcome label in the phone captures."
+        ],
+        "capture_pixels": [
+          390,
+          693
+        ],
+        "asset_scope": "These photographed browser composition proofs establish placement and typography only. Character rendering, material detail, source-reference attachments, native PNG and independent production QA remain open."
+      },
+      "capture_sha256": {
+        "W12-P12_shared.jpg": "08390df0eb7e5a777296938de0363755763de6a7fb574580a0a38528fb1514c9",
+        "W12-P13_shared.jpg": "6bd2585dc14d9872f7012a99b2811b32413df5c33b488b7e0cb790b27200bcb4",
+        "W12-P14_away.jpg": "b82ce6c92c6c18ae16a17f5564326c26cc705d2cd3bf9b878170660d20bfaf46",
+        "W12-P14_elimination.jpg": "a56358a9d5179d62c14f25b640477f73da8533dd69c1d53d7c6b5b1ef09fbc9f",
+        "W12-P14_home.jpg": "9bf4ca4e733b54e702648c3bbb9f60596351737c9ea7a79fd811b6e8dceb88c6",
+        "W12-P15_shared.jpg": "7dc80c23f2eee217a63c55419a45d87ffef88cc00ad560624d6ff66f85461d69",
+        "W12-P16_shared.jpg": "70c834f88683b4ed8d7adc1cab2df9928bad66e0ff6093f6f6f0d737c6574309",
+        "W12-P17_away.jpg": "3937426396a8961f5de06505ef691f864c7481cefb8ce1d300341b1e6d811995",
+        "W12-P17_home.jpg": "6f3b1237539e98f6cf5e6e29f8547786fdb2a99807f9c6cc83850344e4b4edb1",
+        "W12-P17_under200.jpg": "e4ad4d236353137845d246493b5769236350c2f15019f6fa01670f2314522860",
+        "W12-P21_shared.jpg": "f17a130ca140a138ec2b87eeb30a52f72cad55109ffd892dd3f89e89f8d69c93",
+        "W12-P22_shared.jpg": "58acbabd5fad4b5d99b8a0f0720451606d92b71cb2a0ce49a453032050ffb7bd",
+        "W12-P23_away.jpg": "2a3857b4d36a55505cf2d17ce3998d59d7277e29081113d68143110ba991424a",
+        "W12-P23_home.jpg": "fbdbcc166ba5b6e6bfe7697ead86c1fccaccea031833353311db85d18a54b69f"
+      }
+    },
+    "sports": {
+      "observation": {
+        "captured_at_utc": "2026-11-30T16:28:03.569828+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Mon, 30 Nov 2026 16:28:03 GMT",
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"027b2a50f7ca8da402edb0e1b58b3f3a6\""
+        },
+        "directory_mode": "0700",
+        "file_mode": "0600",
+        "owner_verified": true,
+        "bytes": 383545,
+        "sha256": "8b72cb60a29f0bfa1e7840ea5fc95fcf30819a21f2b07ff729822d00cf998b48",
+        "independent_disk_read_sha256": "8b72cb60a29f0bfa1e7840ea5fc95fcf30819a21f2b07ff729822d00cf998b48",
+        "rows": [
+          {
+            "away": {
+              "id": 1,
+              "score": 97.12
+            },
+            "home": {
+              "id": 5,
+              "score": 117.04
+            },
+            "winner": "UNDECIDED"
+          },
+          {
+            "away": {
+              "id": 6,
+              "score": 168.75
+            },
+            "home": {
+              "id": 10,
+              "score": 118.62
+            },
+            "winner": "UNDECIDED"
+          },
+          {
+            "away": {
+              "id": 12,
+              "score": 208.44
+            },
+            "home": {
+              "id": 2,
+              "score": 167.12
+            },
+            "winner": "UNDECIDED"
+          },
+          {
+            "away": {
+              "id": 7,
+              "score": 131.07
+            },
+            "home": {
+              "id": 3,
+              "score": 107.34
+            },
+            "winner": "UNDECIDED"
+          },
+          {
+            "away": {
+              "id": 8,
+              "score": 175.64
+            },
+            "home": {
+              "id": 4,
+              "score": 124.04
+            },
+            "winner": "UNDECIDED"
+          },
+          {
+            "away": {
+              "id": 11,
+              "score": 123.86
+            },
+            "home": {
+              "id": 9,
+              "score": 130.54
+            },
+            "winner": "UNDECIDED"
+          }
+        ],
+        "captured_at_et": "2026-11-30T11:28:03-05:00",
+        "provider": "ESPN mMatchupScore",
+        "stage": "JAKE_MAC_OWNER_ONLY_TEMPORARY_LOCAL_STAGE",
+        "fresh_flaim_corroboration": {
+          "team_scores_matched": 12,
+          "winner_flags_matched": 6,
+          "undecided_games": 6
+        },
+        "authorized_durable_archive": "unverified",
+        "independent_steward_ack": "pending",
+        "scope": "New capture, separate from 11:25:08 ET digest. Mac /private/tmp may be purged. No publication or authoritative retention."
+      },
+      "steward_handoff": {
+        "assignment_id": "ECS-DATA-STEWARD-1417621-20261125",
+        "recipient": "DATA_RELEASE_STEWARD",
+        "state": "STAGED_HOST_ONLY",
+        "ack_state": "ASSIGNED",
+        "receiver_identity": null,
+        "receiver_validated_at": null
+      },
+      "scope": "Private local staging was read back successfully. Durable archive and independently signed acceptance are outstanding. No branch is selected."
+    },
+    "follow_up": "The existing Weekly Memo Production Cycle carries the Week 12 follow-up on PR #313. Next scheduled check December 1 at 9 a.m. America/New_York.",
+    "proof_files": {
+      "storyboard.html": "W12_MOBILE_STORYBOARD_2026-11-30.html",
+      "common-folios.jpg": "production-evidence/mobile-storyboard-2026-11-30/common-folios.jpg",
+      "ending-proofs.jpg": "production-evidence/mobile-storyboard-2026-11-30/ending-proofs.jpg",
+      "shots.json": "production-evidence/mobile-storyboard-2026-11-30/shots.json",
+      "receipt.json": "production-evidence/mobile-storyboard-2026-11-30/receipt.json"
+    },
+    "mobile_receipt_sha256": "b7125aa063e647ad759ae02a17fef6b3e680ad364728055ad4d042db398175f6"
   }
 }
