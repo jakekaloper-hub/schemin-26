@@ -5,7 +5,7 @@ import {nearestObserverViewYaw} from '../spatial.mjs';
 import {historyForLocation,openPlaceHistory,closePlaceHistory} from '../place-history.mjs';
 const host=readFileSync(new URL('../app.mjs',import.meta.url),'utf8');
 const start=host.indexOf('function select(id,fromIndex=false){');
-const end=host.indexOf('\nfunction wholeWorld(){',start);
+const end=host.indexOf('\nfunction wholeWorld(event){',start);
 assert.ok(start>=0&&end>start,'observer inspection source is present');
 const inspection=host.slice(start,end);
 function setup(fromIndex){

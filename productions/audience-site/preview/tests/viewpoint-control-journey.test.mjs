@@ -5,7 +5,7 @@ import {defaultCamera,locationCamera,modeCamera,nearestObserverViewYaw,regionOve
 const host=readFileSync(new URL('../app.mjs',import.meta.url),'utf8');
 const markup=readFileSync(new URL('../index.template.html',import.meta.url),'utf8');
 const source=host.slice(host.indexOf('function syncViewControls('),host.indexOf('function setPaused('));
-assert.ok(source.includes('function wholeWorld()'));
+assert.ok(source.includes('function wholeWorld(event)'));
 const controlGate=host.match(/^function canControl\(\)\{[^\n]+\}$/m)?.[0];
 assert.ok(controlGate,'reuse actual world input ownership gate');
 function setup(){

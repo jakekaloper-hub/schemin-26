@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {nearestObserverViewYaw} from '../spatial.mjs';
 const host=readFileSync(new URL('../app.mjs',import.meta.url),'utf8');
 const markup=readFileSync(new URL('../index.template.html',import.meta.url),'utf8');
-const start=host.indexOf('function wholeWorld(){');
+const start=host.indexOf('function wholeWorld');
 const end=host.indexOf("\n$('#placesToggle').onclick=",start);
 assert.ok(start>=0&&end>start,'reuse the existing world transition');
 const worldFn=host.slice(start,end);
@@ -52,4 +52,19 @@ test('existing outer whole-world toolbar retains focus and inactive phases do no
  const closed=setup({phase:'REVEALING'}),before=closed.api.snapshot();
  closed.api.wholeWorld();assert.deepEqual(closed.actions,[]);
  assert.deepEqual(closed.api.snapshot(),before);assert.equal(closed.calls.length,0);
+});
+
+test('touch inspector return restores origin even if activation did not transfer DOM focus',()=>{
+ for(const options of [{origin:'index'},{origin:'canvas'},{origin:'index',connected:false}]){
+  const x=setup({...options,active:'toolbar'});
+  x.api.wholeWorld({currentTarget:x.inside});
+  assert.equal(x.document.activeElement,options.origin==='index'&&options.connected!==false?x.index:x.canvas);
+  assert.deepEqual(x.actions,[{type:'world_view'}]);
+  assert.equal(x.api.snapshot().selected,null);
+ }
+ const x=setup({active:'toolbar'});
+ x.api.wholeWorld({currentTarget:x.toolbar});
+ assert.equal(x.document.activeElement,x.toolbar);assert.equal(x.calls.length,0);
+ const blocked=setup({active:'toolbar',phase:'REVEALING'});
+ blocked.api.wholeWorld({currentTarget:blocked.inside});assert.equal(blocked.calls.length,0);assert.deepEqual(blocked.actions,[]);
 });
