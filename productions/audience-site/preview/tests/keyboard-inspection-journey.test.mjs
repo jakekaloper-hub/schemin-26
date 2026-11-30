@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {nearestObserverViewYaw} from '../spatial.mjs';
 import {historyForLocation,openPlaceHistory,closePlaceHistory} from '../place-history.mjs';
 const host=readFileSync(new URL('../app.mjs',import.meta.url),'utf8');
-const start=host.indexOf('function select(id){');
+const start=host.indexOf('function select(id,fromIndex=false){');
 const end=host.indexOf('\nfunction wholeWorld(){',start);
 assert.ok(start>=0&&end>start,'observer inspection source is present');
 const inspection=host.slice(start,end);
@@ -42,7 +42,7 @@ function setup(fromIndex){
 test('index→source place→historical record→exact viewpoint return does not lose focus or mutate canon',()=>{
  const x=setup(true);
  assert.equal(x.bindings.length,23);
- x.app.select('LOC-0');
+ x.app.select('LOC-0',true);
  assert.equal(x.doc.activeElement,x.$('#placeName'));
  assert.equal(x.$('#placeName').tabIndex,-1);
  assert.equal(x.$('#inspector').hidden,false);
@@ -74,7 +74,7 @@ test('canvas picks retain canvas focus and other locations cannot borrow histori
  assert.equal(JSON.stringify(x.catalog),x.before);
 });
 test('disconnected focus return target falls back to canvas',()=>{
- const x=setup(true);x.app.select('LOC-0');
+ const x=setup(true);x.app.select('LOC-0',true);
  x.$('#placesToggle').isConnected=false;
  x.app.closeInspector();
  assert.equal(x.doc.activeElement,x.canvas);

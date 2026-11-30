@@ -25,7 +25,7 @@ function showFallback(reason){
  if(firstLoss&&!historySession&&!memorySession)restoreFallbackPlace(selected?.id);
 }
 function escapePanels(){infoFromInspector=false;for(const id of ['#placesPanel','#infoPanel','#inspector'])$(id).hidden=true;$('#placesToggle').setAttribute('aria-expanded','false');$('#tooltip').hidden=true;}
-function indexButton(p){const b=document.createElement('button');b.type='button';b.textContent=p.name;b.dataset.place=p.id;b.addEventListener('click',()=>select(p.id));return b;}
+function indexButton(p){const b=document.createElement('button');b.type='button';b.textContent=p.name;b.dataset.place=p.id;b.addEventListener('click',()=>select(p.id,true));return b;}
 /* FALLBACK_JOURNEY_START: source-bound read-only navigation when graphics are unavailable. */
 function fallbackNode(tag,text){const n=document.createElement(tag);n.textContent=text;return n;}
 function fallbackRecordList(parent,label,values){
@@ -96,10 +96,9 @@ function syncViewControls(mode){
  for(const b of document.querySelectorAll('[data-view]')){const active=b.dataset.view===mode;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));}
  const wetlands=$('#wetlandsView'),active=mode==='WETLANDS';wetlands.classList.toggle('active',active);wetlands.setAttribute('aria-pressed',String(active));
 }
-function select(id){
+function select(id,fromIndex=false){
  if(!canControl())return;
- // The place index becomes hidden upon selection; never strand keyboard focus there.
- const fromIndex=$('#placeList').contains(document.activeElement);
+ // Explicit click origin: touch activation need not move DOM focus into the list.
  inspectionReturnFocus=fromIndex?$('#placesToggle'):canvas;
  dispatch({type:'inspect',id});
  selected=bindings.find(p=>p.id===id);
