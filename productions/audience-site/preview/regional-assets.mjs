@@ -509,13 +509,22 @@ export function buildRegionalAssets(THREE, bindings, height) {
             *(1.-smoothstep(1.04,1.22,islandRadius));
           float lapPhase=islandRadius*24.-uTime*1.85+wetlandPolarAngle(delta.y,delta.x)*2.;
           // Local phase derivative avoids an artificial footprint spike across
-          // the atan branch cut. Only the existing optical crest is filtered.
+          // the atan branch cut. Filter optical crests without changing vertex motion.
           vec2 lapGradient=24.*delta/max(islandRadius,.00001)
             +2.*vec2(-delta.y,delta.x)/max(dot(delta,delta),.00001);
           float lapFootprint=abs(dot(lapGradient,dFdx(delta)))
             +abs(dot(lapGradient,dFdy(delta)));
-          islandLap=max(islandLap,contactBand*pow(max(sin(lapPhase),0.),4.)
-            *(1.-smoothstep(.35,1.15,lapFootprint)));
+          float fineLap=pow(max(sin(lapPhase),0.),4.)
+            *(1.-smoothstep(.35,1.15,lapFootprint));
+          // The physical broad lap uses the same angular phase and a lower radial
+          // frequency. Filter it independently without widening the contact band.
+          float broadLapPhase=lapPhase-(islandRadius-1.)*16.;
+          vec2 broadLapGradient=lapGradient-16.*delta/max(islandRadius,.00001);
+          float broadLapFootprint=abs(dot(broadLapGradient,dFdx(delta)))
+            +abs(dot(broadLapGradient,dFdy(delta)));
+          float broadLap=pow(max(sin(broadLapPhase),0.),2.)
+            *(1.-smoothstep(.35,1.15,broadLapFootprint));
+          islandLap=max(islandLap,contactBand*max(fineLap,.32*broadLap));
         }
       }
       vec3 islandSheen=vec3(.095,.13,.10)*(islandLap*.30*bankFade);

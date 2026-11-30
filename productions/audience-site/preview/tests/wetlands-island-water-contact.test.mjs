@@ -145,7 +145,8 @@ test('broader physical island crests reach more existing water vertices without 
     const uv=w.mesh.geometry.getAttribute('uv'),sites=w.material.uniforms.uIslandSites.value;
     assert.match(w.material.vertexShader,/broadLap=pow\(max\(sin\(lapPhase-\(islandRadius-1\.\)\*16\.\),0\.\),2\.\)/);
     assert.match(w.material.vertexShader,/islandLap=max\(islandLap,contactBand\*max\(fineLap,\.65\*broadLap\)\)/);
-    assert.doesNotMatch(w.material.fragmentShader,/broadLap/);
+    assert.match(w.material.fragmentShader,/broadLapPhase=lapPhase-\(islandRadius-1\.\)\*16\./);
+    assert.match(w.material.fragmentShader,/islandLap=max\(islandLap,contactBand\*max\(fineLap,\.32\*broadLap\)\)/);
     let baseline=0,candidate=0,samples=0,peak=0;
     for(let i=0;i<24;i++){
       const time=i*.37;a.tick(time,{storm:0});
