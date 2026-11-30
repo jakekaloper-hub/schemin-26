@@ -187,7 +187,11 @@ export function buildRegionalAssets(THREE, bindings, height) {
                 float rootDistance=length((uv-uRootSites[i])*vec2(21.,16.4));
                 float rootFade=1.-smoothstep(.55,3.25,rootDistance);
                 float rootPulse=pow(max(sin(rootDistance*7.1-uTime*1.6),0.),6.);
-                rootRelief=max(rootRelief,rootPulse*rootFade);
+                // A longer physical wavelength reaches the inherited coarse
+                // disk vertices between fine optical crests. Retain the same
+                // root envelope, fine peaks, maximum relief and ordinary clock.
+                float rootBroadCrest=pow(max(sin(rootDistance*2.4-uTime*1.6),0.),2.);
+                rootRelief=max(rootRelief,max(rootPulse,.65*rootBroadCrest)*rootFade);
               }
               p.z+=.006*rootRelief*shoreHold;
             }

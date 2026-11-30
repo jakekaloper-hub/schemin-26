@@ -10,13 +10,14 @@ const bindings=[
 ];
 const build=()=>buildRegionalAssets(THREE,bindings,()=>2);
 const smooth=(a,b,x)=>{const t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t);};
-const rootRelief=(u,v,t,sites)=>{
+const rootRelief=(u,v,t,sites,broad=true)=>{
  let field=0;
  for(const site of sites){
    const d=Math.hypot((u-site.x)*21,(v-site.y)*16.4);
    const fade=1-smooth(.55,3.25,d);
    const pulse=Math.max(0,Math.sin(d*7.1-t*1.6))**6;
-   field=Math.max(field,pulse*fade);
+   const broadCrest=Math.max(0,Math.sin(d*2.4-t*1.6))**2;
+   field=Math.max(field,pulse*fade,broad?.65*broadCrest*fade:0);
  }
  const shoreHold=1-smooth(.65,.96,Math.hypot((u-.5)*2,(v-.5)*2));
  return .006*field*shoreHold;
@@ -64,8 +65,11 @@ test('vertex-stage root contact matches existing fragment ripple phase and is bo
   /rootDistance=length\(\(uv-uRootSites\[i\]\)\*vec2\(21\.,16\.4\)\)/,
   /rootFade=1\.-smoothstep\(\.55,3\.25,rootDistance\)/,
   /rootPulse=pow\(max\(sin\(rootDistance\*7\.1-uTime\*1\.6\),0\.\),6\.\)/,
+  /rootBroadCrest=pow\(max\(sin\(rootDistance\*2\.4-uTime\*1\.6\),0\.\),2\.\)/,
+  /rootRelief=max\(rootRelief,max\(rootPulse,\.65\*rootBroadCrest\)\*rootFade\)/,
   /p\.z\+=\.006\*rootRelief\*shoreHold/
  ])assert.match(vertexBranch,expression);
+ assert.doesNotMatch(fragment,/rootBroadCrest/);
  assert.match(fragment,/rootWake=max\(rootWake,wakeFade\*wakeCrest\)/);
  assert.match(fragment,/rootWakeCoordinate=rootDistance\*7\.1-uTime\*1\.6/);
  assert.match(fragment,/wakeCrest=pow\(max\(sin\(rootWakeCoordinate\),0\.\),6\.\)\s*\*\(1\.-smoothstep\(\.35,1\.15,fwidth\(rootWakeCoordinate\)\)\)/);
@@ -102,4 +106,30 @@ test('swamp-only relief continues during global calm, freezes on explicit pause 
  a.tick(21,{storm:0});assert.equal(swamp.material.uniforms.uTime.value,21);
  assert.equal(JSON.stringify(bindings),before);
  a.dispose();a.dispose();
+});
+
+test('broader rooted-tree wakes reach inherited disk vertices without replacing fine peaks',()=>{
+ const a=build();
+ try{
+  const w=a.water.find(w=>w.kind==='swamp'),uv=w.mesh.geometry.getAttribute('uv');
+  const sites=w.material.uniforms.uRootSites.value;
+  assert.match(w.material.vertexShader,/rootBroadCrest=pow\(max\(sin\(rootDistance\*2\.4-uTime\*1\.6\),0\.\),2\.\)/);
+  let baseline=0,candidate=0,samples=0,peak=0;
+  for(let i=0;i<24;i++){
+   const time=i*.37;a.tick(time,{storm:0});
+   for(let j=0;j<uv.count;j++){
+    const u=uv.getX(j),v=uv.getY(j);
+    const old=rootRelief(u,v,time,sites,false),next=rootRelief(u,v,time,sites);
+    assert.ok(Number.isFinite(next)&&next>=old&&next<=.006000001);
+    if(Math.hypot((u-.5)*2,(v-.5)*2)>=.96)assert.equal(next,0);
+    if(old>.0001)baseline++;if(next>.0001)candidate++;
+    peak=Math.max(peak,next);samples++;
+   }
+  }
+  assert.equal(samples,9240);
+  assert.ok(candidate>=baseline*1.6,'broader root wake must improve real vertex-time coverage by at least 60%');
+  assert.equal(rootRelief(.5,.5,1,[]),0);
+  assert.equal(rootRelief(.5,.5,1,[{x:.5+3.26/21,y:.5}]),0);
+  console.log('ROOT_BROAD_WAKE_CPU',JSON.stringify({samples,baseline,candidate,peak}));
+ }finally{a.dispose();}
 });
