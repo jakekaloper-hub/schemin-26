@@ -5,7 +5,9 @@
   "visual_reference_status": "CANDIDATE_REFERENCE_ONLY",
   "approved_reference_uris": [],
   "candidate_reference_paths": [
-    "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/STRUCTURAL_PREVIS.svg"
+    "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/STRUCTURAL_PREVIS.svg",
+    "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_DOCK_AND_TETHER.png",
+    "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_CABIN_TIMBER.png"
   ],
   "approval_provenance": null,
   "supersedes": "Older generic encounter staging for scene planning only; no active LOC/SUB changes.",
@@ -206,5 +208,42 @@
     "geometry_verification_status": "V3_V4_AUDITION_PAIR_PENDING_EXACT_LANDMARK_REVIEW"
   },
   "render_authorized": false,
-  "canon_promotion": false
+  "canon_promotion": false,
+  "working_anchor_details": {
+    "scene": "G02",
+    "source_version": "V3",
+    "source_zip": "W12_Atlas_Isolated_Render_Inputs.zip",
+    "source_entry": "G02/SOURCE.png",
+    "parent_sha256": "ad3dc39dea3482ebf0e9ef4749c51d257c64c5eef2968c44daf886c10b3e25a8",
+    "method": "Lossless crop in parent pixel coordinates, upper left origin, right/bottom exclusive. Candidate surface details only.",
+    "geometry_use": "The V3 wide and V4 reverse still require independent comparison of post layout, boat tie-off and handedness. The original V1 details remain historical.",
+    "files": [
+      {
+        "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_DOCK_AND_TETHER.png",
+        "role": "DETAIL",
+        "description": "The mooring post, line to the skiff, dock edge and skiff waterline.",
+        "crop_xyxy": [
+          620,
+          510,
+          1440,
+          749
+        ],
+        "sha256": "388cba5f867a6c87b7c56b51d202a8dba51bb4d0ef0c13b8b936da7d2fca2de5",
+        "size_bytes": 345332
+      },
+      {
+        "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_CABIN_TIMBER.png",
+        "role": "MATERIAL",
+        "description": "The porch posts, wall planks and railing at the cabin side.",
+        "crop_xyxy": [
+          322,
+          202,
+          630,
+          466
+        ],
+        "sha256": "b59d0e1876d5a2050d44f418048e2c54a1b6e73a62bc0942513b9a156f3dfb7c",
+        "size_bytes": 141472
+      }
+    ]
+  }
 }

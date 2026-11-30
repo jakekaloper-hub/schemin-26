@@ -276,7 +276,15 @@
         "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P03",
         "requirements": "Founder copy or explicitly approved alternative treatment for this folio; independent copy/phone check.",
         "candidate_word_count": 0,
-        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json",
+        "editorial_alternative": {
+          "source": "production-evidence/support-proof-2026-11-30/owner-review-options.json",
+          "page_id": "W12-P03",
+          "status": "DRAFT_FOR_OWNER_OR_EDITORIAL_REVIEW",
+          "title": "The return fixtures",
+          "words_including_title": 69,
+          "selected": false
+        }
       }
     },
     {
@@ -494,7 +502,13 @@
           "/tables/standings_through_week11"
         ],
         "release_gate": "Accepted postweek standings, all Week 12 results and twelve-team authorized editorial table. Movement also needs an approved like-for-like comparator.",
-        "preview": "No ordered Week 12 rows. Keep all 12 candidate team IDs available for editorial entry, avoid rank arrows and implied current rankings."
+        "preview": "No ordered Week 12 rows. Keep all 12 candidate team IDs available for editorial entry, avoid rank arrows and implied current rankings.",
+        "previous_printed_order": {
+          "source": "production-evidence/memo-os-readiness-2026-11-30/power-ranking-comparator.json",
+          "key": "team_id",
+          "value": "prior_rank",
+          "accepted_as_comparator": false
+        }
       }
     },
     {
@@ -608,7 +622,13 @@
           "/tables/standings_through_week11"
         ],
         "release_gate": "Accepted postweek standings, all Week 12 results and twelve-team authorized editorial table. Movement also needs an approved like-for-like comparator.",
-        "preview": "No ordered Week 12 rows. Keep all 12 candidate team IDs available for editorial entry, avoid rank arrows and implied current rankings."
+        "preview": "No ordered Week 12 rows. Keep all 12 candidate team IDs available for editorial entry, avoid rank arrows and implied current rankings.",
+        "previous_printed_order": {
+          "source": "production-evidence/memo-os-readiness-2026-11-30/power-ranking-comparator.json",
+          "key": "team_id",
+          "value": "prior_rank",
+          "accepted_as_comparator": false
+        }
       }
     },
     {
@@ -1532,7 +1552,12 @@
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P11",
         "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
-        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
+        "founder_continuity_options": {
+          "source": "production-evidence/memo-os-readiness-2026-11-30/story.md",
+          "selection": "EDITORIAL_REVIEW",
+          "active_copy_changed": false
+        }
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P11",
@@ -2044,7 +2069,12 @@
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
         "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P13",
-        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "founder_continuity_options": {
+          "source": "production-evidence/memo-os-readiness-2026-11-30/story.md",
+          "selection": "EDITORIAL_REVIEW",
+          "active_copy_changed": false
+        }
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P13",
@@ -3065,7 +3095,12 @@
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
         "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P17",
-        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "founder_continuity_options": {
+          "source": "production-evidence/memo-os-readiness-2026-11-30/story.md",
+          "selection": "EDITORIAL_REVIEW",
+          "active_copy_changed": false
+        }
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P17",
@@ -6038,7 +6073,15 @@
         "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P33",
         "requirements": "W12-specific House ledger and verified games, arithmetic and approved names. Reserve the page/seek editorial disposition if the owner supplies no ledger.",
         "candidate_word_count": 0,
-        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json",
+        "editorial_alternative": {
+          "source": "production-evidence/support-proof-2026-11-30/owner-review-options.json",
+          "page_id": "W12-P33",
+          "status": "DRAFT_FOR_OWNER_OR_EDITORIAL_REVIEW",
+          "title": "Reading a ticket",
+          "words_including_title": 70,
+          "selected": false
+        }
       },
       "data_binding": {
         "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/10",

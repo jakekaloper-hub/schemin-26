@@ -1,0 +1,38 @@
+{
+  "ran_utc": "2026-11-30T17:45:07.812481+00:00",
+  "checkpoint": "Week 12, pre-Fact Lock only",
+  "command": "python3 memo-os/week-12/production-evidence/memo-os-readiness-2026-11-30/check_pre_fact_lock.py --self-test",
+  "scope": "Cross-check of the current worktree. SHA-256 rebinds saved composition and browser proof receipts to their artifacts. The check reads the recorded twelve-owner editorial gate receipt; it does not conduct a further human review or rerender the issue.",
+  "result": {
+    "folios": 34,
+    "matchup_folios": 18,
+    "support_folios": 16,
+    "checked_copy_and_shot_variants": 26,
+    "owner_povs": 12,
+    "selected_outcomes": 0,
+    "native_pages_authorized": 0,
+    "branch_combinations_in_browser_receipt": 144,
+    "rejected_mutations": [
+      "W12-P23 payoff manuscript",
+      "P22 Week 4 evidence lettering",
+      "W12-P11 branch selection",
+      "W12-P03 unexpected render authority or Fact Lock",
+      "W12-P33 alternative authority",
+      "support board coverage",
+      "12 unique owner POVs",
+      "W12-P17 under200 display copy",
+      "W12-P14 elimination display copy",
+      "P23-HMB-expose.jpg differs from active composition proof"
+    ]
+  },
+  "sha256": {
+    "production-evidence/memo-os-readiness-2026-11-30/check_pre_fact_lock.py": "1f40ba7cbc0c40bcb6a3c4a3177594e0e3249a0668b2ff445445e4285d7285fa",
+    "W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json": "c2f4f0551a358f9ea7ad72f821c79f4c146e1a0c00015d84e109bc05d3db36e5",
+    "W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json": "563af8486f12ffdc87323213eb7832c8d6e30e7b50d9cb983c2ac88bfaf013b5",
+    "W12_MOBILE_STORYBOARD_2026-11-30.html": "39b19f9ed91b8a86230fc4c0941e105e8ef7d57c77eae8a566bf934c3a883110",
+    "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html": "93ac43dee0a467e42ec96dbdc9aeac2e91e5fc4113b8ea401edcb17840a35602",
+    "production-evidence/support-proof-2026-11-30/receipt.json": "0bba0a685b339c9565fb63068e0c0e175818913ea34ba32da2971e8e92669941",
+    "production-evidence/matchup-proof-2026-11-30/receipt.json": "abbd5b0479f5038321bb9b9c3768a80540ddd83298e27bec31d3dee62711b6fb",
+    "production-evidence/g05-investigation/scene-readback.json": "3d58ded19ea688268039f0a71129c6ced282d4f660f18c152138c58bdb0091be"
+  }
+}

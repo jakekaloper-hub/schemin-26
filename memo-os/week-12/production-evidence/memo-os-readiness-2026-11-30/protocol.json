@@ -1,0 +1,78 @@
+{
+  "base": "abbe46f5280b9f522bb15ae1d113a29e72446d59",
+  "environment": "Python 3.12.14",
+  "scope": "Local execution on source blobs for these five established test suites. These results cover the governing logic. Actual issue acceptance is established separately.",
+  "suites": [
+    {
+      "suite": "test_v52*.py",
+      "passed": 23,
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "memo-os/tests",
+        "-p",
+        "test_v52*.py"
+      ]
+    },
+    {
+      "suite": "test_matchup_delta.py",
+      "passed": 8,
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "memo-os/tests",
+        "-p",
+        "test_matchup_delta.py"
+      ]
+    },
+    {
+      "suite": "test_provisional_collaboration_review.py",
+      "passed": 3,
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "memo-os/tests",
+        "-p",
+        "test_provisional_collaboration_review.py"
+      ]
+    },
+    {
+      "suite": "test_scene_direction.py",
+      "passed": 11,
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "memo-os/tests",
+        "-p",
+        "test_scene_direction.py"
+      ]
+    },
+    {
+      "suite": "test_memo_os_story_gate.py",
+      "passed": 7,
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "memo-os",
+        "-p",
+        "test_memo_os_story_gate.py"
+      ]
+    }
+  ],
+  "total": 52
+}

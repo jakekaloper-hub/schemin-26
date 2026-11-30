@@ -52,6 +52,10 @@ jobs:
         run: python -m unittest discover -s memo-os/tests -p 'test_week9_approval_wording.py' -v
       - name: Verify Week9 new-thread PNG inputs and current source routing
         run: python -m unittest discover -s memo-os/tests -p 'test_week9_png_thread_handoff.py' -v
+      - name: Test Week 12 physical inventory and release-index handoff
+        run: |
+          python -m pip install pillow
+          python memo-os/week-12/test_native_inventory.py
       - name: Validate publication manifest
         run: python governance/publication-manifest/validate_publication_manifest.py
       - name: Test deterministic Memo resolver

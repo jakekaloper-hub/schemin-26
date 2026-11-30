@@ -6,6 +6,10 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## November 30 · Current Week 12 production decision
+
+[Readiness against the existing Memo OS](W12_MEMO_OS_READINESS_2026-11-30.md) · [Active task plan](W12_FOUNDER_PRODUCTION_EXECUTION_PLAN_2026-11-25.json) · [Physical inventory check](production-evidence/memo-os-readiness-2026-11-30/physical.json). Preproduction continues. Sports, editorial, reference and native release gates have separate owners. The prior audit below records the earlier checkpoint.
+
 ## November 30 · HMB investigates The LLC
 
 [HMB’s field notebook](W12_G05_HMB_INVESTIGATIVE_NOTEBOOK.md) pairs the published scenes with the keeper sheet, draft board, trade and waiver records and completed box scores. P22 enlarges Jameson Williams’s Week 4 line. On the HMB-win branch P23 shows the league inspecting the evidence. [G05 phone proof](production-evidence/matchup-proof-2026-11-30/P23-HMB-expose.jpg)

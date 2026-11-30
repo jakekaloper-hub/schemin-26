@@ -4,6 +4,8 @@
 
 [Matchup proofs](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Support proofs](W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html) · [Six manuscripts](W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md) · [Operative page register](W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json)
 
+[Current Week 12 decision and subsequent corrections](W12_MEMO_OS_READINESS_2026-11-30.md). The counts and holds below describe the original audit unless a later source is identified.
+
 ## What changed during the audit
 
 The starting register contained thirteen blank support manuscripts, six matchup pressure/payoff pages whose text was production shorthand, and four master openings over their 85-word budget. P15 alone already had a shorter display version. The closing comparison uses the repaired copy and the new proofs.

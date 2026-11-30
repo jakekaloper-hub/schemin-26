@@ -1,0 +1,198 @@
+{
+  "schema": "schemin26.week12.visual_source_readiness.v1",
+  "source_head": "abbe46f5280b9f522bb15ae1d113a29e72446d59",
+  "checked_at_utc": "2026-11-30T17:45:24.017423+00:00",
+  "scope": "Result-neutral byte, source-lineage, page-binding and capability checks. Atlas set approval, live attachment, visual QA, release and native page authorization remain distinct.",
+  "week11_basis": {
+    "workflow": ".github/workflows/week11-render-source-preflight.yml",
+    "source_verifier": "memo-os/week-11/preproduction/verify_week11_render_sources.py",
+    "applicability": "Week 11 checks its own 35-page packet. Week 12 replays actual candidate archive bytes against its six intents, registered set packets and 18 matchup page references."
+  },
+  "replay": "python3 memo-os/week-12/environment-references/verify_atlas_sources.py /path/to/W12_Atlas_Isolated_Render_Inputs.zip /path/to/W12_Atlas_Source_Detail_Reference_Pack.zip",
+  "archive_sources": [
+    {
+      "name": "W12_Atlas_Isolated_Render_Inputs.zip",
+      "version": "0",
+      "library_file_id": "libfile_fde3_f-505a75f33b5c8191971b07e04deb042e_2eee84e7ff348191b640e7e89e21c377",
+      "sha256": "bef55c0ec098fd6045424e851632b5d6c84c18016f2fef92080a12a30fb3a6dc",
+      "bytes": 22650659
+    },
+    {
+      "name": "W12_Atlas_Source_Detail_Reference_Pack.zip",
+      "version": "0",
+      "library_file_id": "libfile_fde3_f-f10419a4d91c81919653ad36021148d6_2eee84e7ff348191b640e7e89e21c377",
+      "sha256": "e6c6a10fbf1bd5aeb8d3ac6dcd7c724452690a9983ff6a47506d307311129697",
+      "bytes": 7416470
+    }
+  ],
+  "environment": {
+    "working_sources_verified": 6,
+    "folio_bindings_verified": 18,
+    "comparison_only_g02_reverse_sha256": "19c8867ce8e7980f40c3b1679424f89d1bb6e18231be0a1d50e8e01d93745c00",
+    "existing_detail_files_verified_by_sha256": 10,
+    "existing_crops_matching_working_parent_pixels": 8,
+    "older_v1_crops_excluded_from_g02_v3": [
+      "G02_MUD-HUNTING-CABIN/DETAIL_dock_and_tether.png",
+      "G02_MUD-HUNTING-CABIN/MATERIAL_weathered_cabin_timbers.png"
+    ],
+    "new_working_v3_crops_verified_by_sha256_and_exact_rgba_pixels": [
+      "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_DOCK_AND_TETHER.png",
+      "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_CABIN_TIMBER.png"
+    ],
+    "candidate_only_source_use": true,
+    "approved_environment_references": 0,
+    "regressions": {
+      "wrong_archive_in_source_slot": "rejected",
+      "v1_swamp_detail_offered_as_v3_parent_crop": "rejected by exact decoded pixels"
+    }
+  },
+  "scenes": [
+    {
+      "id": "G01",
+      "candidate": "CAND-W12-DK-FOREST-TRAINING",
+      "reference_archive_member": "G01/SOURCE.png",
+      "full_source_sha256": "25e60e9f56d9f5e0a26b4ae4121942f934820caf4250050fa8364a27c57664a9",
+      "folios": [
+        "W12-P09",
+        "W12-P10",
+        "W12-P11"
+      ],
+      "subjects": [
+        "CHAR-WILSON-LOOK",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "authority_conflicts": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "approved_environment_references": 0,
+      "provider_receipt_check": "PROVIDER_RECEIPT_REQUIRED",
+      "remaining_visual_work": "Match the stream, boulder and low ruins across an independent reverse; keep the primary identity decision separate."
+    },
+    {
+      "id": "G02",
+      "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+      "reference_archive_member": "G02/SOURCE.png",
+      "full_source_sha256": "ad3dc39dea3482ebf0e9ef4749c51d257c64c5eef2968c44daf886c10b3e25a8",
+      "folios": [
+        "W12-P12",
+        "W12-P13",
+        "W12-P14"
+      ],
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "authority_conflicts": [],
+      "approved_environment_references": 0,
+      "provider_receipt_check": "PROVIDER_RECEIPT_REQUIRED",
+      "remaining_visual_work": "Working V3 contains both dock and skiff. V4 shows a plausible porch reverse with different visible post and tie-off silhouettes. Compare the mooring post, rope endpoint, dock handedness, bank and waterline before accepting continuity. The pale replacement plank remains a scene prop to stage."
+    },
+    {
+      "id": "G03",
+      "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+      "reference_archive_member": "G03/SOURCE.png",
+      "full_source_sha256": "7122f9bc66521f2986805ac1c3e8c2280ea2c7284eacf81fdf8a125f44ba0dbb",
+      "folios": [
+        "W12-P15",
+        "W12-P16",
+        "W12-P17"
+      ],
+      "subjects": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-ZACH-WILSON"
+      ],
+      "authority_conflicts": [],
+      "approved_environment_references": 0,
+      "provider_receipt_check": "PROVIDER_RECEIPT_REQUIRED",
+      "remaining_visual_work": "Current source is the stone cabin exterior. Stage the birthday interior against its access, shutters and light, including both owners’ golf gear; the source does not show this interior."
+    },
+    {
+      "id": "G04",
+      "candidate": "CAND-W12-SLOB-BACKYARD-RETREAT",
+      "reference_archive_member": "G04/SOURCE.png",
+      "full_source_sha256": "09c9a7cd437d7538b2908d3d05425cf4000fcbb16d9c842cb1bf594e4705b272",
+      "folios": [
+        "W12-P18",
+        "W12-P19",
+        "W12-P20"
+      ],
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "authority_conflicts": [],
+      "approved_environment_references": 0,
+      "provider_receipt_check": "PROVIDER_RECEIPT_REQUIRED",
+      "remaining_visual_work": "Check the patio and garden reverse against the covered television, table, cooking area and horse arrival. Current set fixtures have the scoped Founder technology approval."
+    },
+    {
+      "id": "G05",
+      "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+      "reference_archive_member": "G05/SOURCE.png",
+      "full_source_sha256": "2964fa45fea865525979da46dd4f26d522887cb54452f430de0d9c2ce48d913c",
+      "folios": [
+        "W12-P21",
+        "W12-P22",
+        "W12-P23"
+      ],
+      "subjects": [
+        "CHAR-DAVID-BABB",
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "authority_conflicts": [],
+      "approved_environment_references": 0,
+      "provider_receipt_check": "PROVIDER_RECEIPT_REQUIRED",
+      "remaining_visual_work": "The working office photo establishes archive materials and desk lighting. Confirm hidden-room containment and private-to-public scene break; grant no new named location from the public P23 cut."
+    },
+    {
+      "id": "G06",
+      "candidate": "CAND-W12-CHINS-STORM-HIGHWAY",
+      "reference_archive_member": "G06/SOURCE.png",
+      "full_source_sha256": "a4680fe7ac92314678f32338ceac57fa8e103c0a4935846f6adf44f02a1bfc76",
+      "folios": [
+        "W12-P24",
+        "W12-P25",
+        "W12-P26"
+      ],
+      "subjects": [
+        "CHAR-MANNING-WELTY",
+        "CHAR-BEN-WHIPPLE"
+      ],
+      "authority_conflicts": [],
+      "approved_environment_references": 0,
+      "provider_receipt_check": "PROVIDER_RECEIPT_REQUIRED",
+      "remaining_visual_work": "Treat the muddy track as a surface study. Resolve terrain and vehicle access with Atlas; show Manning as weather and keep the track unplaced until the route owner signs."
+    }
+  ],
+  "subjects": {
+    "exact_private_primary_sha256_rechecked": 12,
+    "resolved_primary_authority": 11,
+    "distinct_approved_presentation_crops_rechecked": 12,
+    "registered_route": "CURRENT_CHATGPT_IMAGE_RENDERER",
+    "governed_capability_negotiation": {
+      "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+      "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+    },
+    "alternate_native_route": {
+      "authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+      "signature_required_by_authority": "referenced_image_ids",
+      "current_available_surface": "referenced_image_paths or recent conversation images; exposes no directly bound canonical referenced_image_ids parameter.",
+      "eligible_registered_handles": 11,
+      "actual_provider_invocations": 0,
+      "actual_subject_mount_receipts": 0
+    },
+    "dk_candidate": {
+      "actual_branch_path": "canon/characters/assets/CHAR-WILSON-LOOK/primary/COMMISSIONER_2026-10-12.png",
+      "git_blob": "cce192725a9b7f452072884bc13aa41833ddad0c",
+      "sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+      "actual_dimensions": [
+        952,
+        1074
+      ],
+      "human_visual_recheck": "The rear view shows gorilla upper anatomy, a tail, equine hindquarters and the Arsenal axe. Two legs are prominent; intervening body/cloth obscures a complete four-leg count in this shot. The October 18 approved presentation crop supports the current visual silhouette. Neither source has a recorded per-character primary supersession.",
+      "owner_action": "Commissioner and character authority can designate an exact current primary source or reference set. Umpire/Character QA must verify the four-legged single body before DK native use."
+    },
+    "g06_manifestation": "The El Niño crop is a source identity reference. The approved Week 12 staging uses external weather only."
+  },
+  "native_pages_generated": 0
+}

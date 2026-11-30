@@ -1,0 +1,55 @@
+{
+  "issue": "memo.2026.week-12",
+  "parent": "abbe46f5280b9f522bb15ae1d113a29e72446d59",
+  "authority": "Unselected alternatives proposed for editorial review. The active owner-bound pages and authenticated-copy fields remain held.",
+  "source_search": {
+    "repo": "On the current Week 12 branch no original 2026 Week 12 Commissioner submission or House settlement was found. Relevant controls and previous-week ledgers were read.",
+    "additional": "Search for Pittsy and Week 12 Commissioner in connected file collections returned previous issues and unrelated Week 12 mentions, without an authenticated Week 12 note or House record. Unknown board status has no numeric interpretation."
+  },
+  "pages": [
+    {
+      "page_id": "W12-P03",
+      "title": "The return fixtures",
+      "paragraphs": [
+        "The last time ObiWan Jacoby and D0nkey K0ng met, Jacoby handed an unbeaten team its first loss. Now he comes to Wilson’s clearing after six straight losses of his own.",
+        "Seven Deadly Chins brings a different number into El Niño’s weather. The first meeting slipped away by 64.42. That margin still sits on the books. Ben gets a whole new game in which to answer it."
+      ],
+      "words_including_heading": 69,
+      "word_budget": 110,
+      "type": "UNSIGNED_EDITORIAL_OPTION",
+      "editorial_disposition": "AWAITING_EXPLICIT_APPROVAL",
+      "original_required_input": "Commissioner’s authored or authenticated note",
+      "sources": [
+        "W12_NOVEL_MEMO_CONTINUITY_OVERLAY_2026-11-25.md",
+        "W12_TWELVE_OWNER_W1_W11_SPORTS_CHRONOLOGY_2026-11-25.json",
+        "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md"
+      ],
+      "acceptance": "Commissioner or authorized editorial designee must accept this exact substitute and how it is credited. Reserve the Commissioner’s note and byline until then.",
+      "selected": false,
+      "attribution": null,
+      "native_render_authorized": false
+    },
+    {
+      "page_id": "W12-P33",
+      "title": "Reading a ticket",
+      "paragraphs": [
+        "At Pittsy’s, a ticket answers one question. Did this wager pay? The weekly ledger answers another. How did the bettor finish the week?",
+        "Read the stake beside the amount returned. Subtract the stake to find the net on that ticket. Add the net amounts on the bettor’s settled tickets to get the weekly result. A payout on one slip can sit alongside a loss for the week."
+      ],
+      "words_including_heading": 70,
+      "word_budget": 75,
+      "type": "UNSIGNED_EDITORIAL_OPTION",
+      "editorial_disposition": "AWAITING_EXPLICIT_APPROVAL",
+      "original_required_input": "Dated original Week 12 House market and settlement ledger",
+      "sources": [
+        "../week-11/preproduction/W11_PITTSYS_BOOK_FINAL_OWNER_LEDGER_2026-11-24.json",
+        "production-evidence/pre-png-audit-2026-11-30/data_bindings.json",
+        "W12_FULL_PRE_PNG_AUDIT_2026-11-30.md"
+      ],
+      "acceptance": "If a verified Week 12 House ledger arrives, reconcile it through the existing settlement path. This separate explanatory substitute requires explicit editorial approval. It makes no claim about whether the House opened a Week 12 board.",
+      "selected": false,
+      "attribution": null,
+      "native_render_authorized": false
+    }
+  ]
+}

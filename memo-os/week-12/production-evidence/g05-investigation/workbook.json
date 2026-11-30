@@ -608,7 +608,7 @@
           ]
         }
       ],
-      "thread": "Babb selected London #23 in 2026 and traded him to Slob for Judkins, Slob's round-eight keeper. Three completed matchups after the exchange, London supplied 29.70 starting points and Judkins 24.10. Both sat in Week 11. Judkins gave Babb 17.10 in a 203.96 Week 10 win. Evidence of a roster decision and modest early difference, without any claim that it cost Babb multiple games.",
+      "thread": "Babb selected London #23 in 2026 and traded him to Slob for Judkins, Slob's round-eight keeper, and a 2027 third-round pick as published in Week 9. Three completed matchups after the exchange, London supplied 29.70 starting points and Judkins 24.10. Both sat in Week 11. Judkins gave Babb 17.10 in a 203.96 Week 10 win. Evidence of a roster decision and modest early difference, without any claim that it cost Babb multiple games.",
       "sources": [
         "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/memo-os/week-9/WEEK_8_FINAL_WEEK_9_PROVIDER_EVIDENCE_2026-11-06.json#L1374-L1436",
         "https://docs.google.com/spreadsheets/d/1Gk_BH3B1y1I7yeA7BfrNAtpmhawwfOQcZOkzVNm0xxM/edit#gid=417142761&range=F7:J7",
@@ -618,8 +618,19 @@
         "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=10&scoringPeriodId=10&teamId=3",
         "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=10&scoringPeriodId=10&teamId=4",
         "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=11&scoringPeriodId=11&teamId=3",
-        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=11&scoringPeriodId=11&teamId=4"
-      ]
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=11&scoringPeriodId=11&teamId=4",
+        "https://docs.google.com/spreadsheets/d/1Gk_BH3B1y1I7yeA7BfrNAtpmhawwfOQcZOkzVNm0xxM/edit#gid=0&range=S7:AI9"
+      ],
+      "week9_published_pick_reconciliation": {
+        "primary_source": "../memo-os-readiness-2026-11-30/sports.json",
+        "printed": "Holli sends Judkins and a 2027 3rd to Babb for London.",
+        "provider": "ESPN reports the exchanged players.",
+        "worksheet": {
+          "U9": "JH (Slob row, 2027 round 3)",
+          "U7": "DB (The LLC row, 2027 round 3)"
+        },
+        "status": "Original pick owner and any reciprocal draft pick are unestablished. The published statement confirms the sender, recipient, season and round. The completed provider player rows show no pick. The source sheet does not reflect an identifiable corresponding transfer."
+      }
     },
     {
       "id": "DB-X5",

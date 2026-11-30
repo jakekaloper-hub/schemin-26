@@ -154,14 +154,15 @@
         "W12-01"
       ],
       "status": "IN_PROGRESS",
-      "next_action": "Provider exact source mount receipt needed before exact-grounded generation; validate G02 spatial landmarks and G05/G06 access; continue non-render work in parallel.",
+      "next_action": "Review the six actual source sets, the corrected G02 V3 details and alternate angles. Resolve DK supersession and the real provider attachments.",
       "latest_evidence": {
         "ref": "memo-os/week-12/W12_ISOLATED_REFERENCE_MOUNT_PREFLIGHT_2026-11-28.json",
         "status": "PARTIAL",
         "verified_source_pngs": 7,
         "mount_fixture_tests": 7,
         "provider_mount_passes": 0
-      }
+      },
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/visual.json"
     },
     {
       "id": "W12-03",
@@ -172,7 +173,7 @@
         "W12-01"
       ],
       "status": "IN_PROGRESS",
-      "next_action": "Run existing POV gate on exact corrected passages when permitted; independent literary/branch review remains.",
+      "next_action": "The exact twelve POVs passed readback. Beat Writer and character leads can review the G01 injury, G02 crossbow and G03 club/arm candidate treatments in story.md.",
       "latest_evidence": {
         "ref": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "status": "PARTIAL",
@@ -185,7 +186,8 @@
         "W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
         "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
-      ]
+      ],
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/composition-check.json"
     },
     {
       "id": "W12-04",
@@ -196,7 +198,7 @@
         "W12-01"
       ],
       "status": "IN_PROGRESS",
-      "next_action": "Review precise historical prop claims and verify any quantitative SEC/NCAA copy before insertion; no invented awards.",
+      "next_action": "The G05 desk reconciled the Week 9 published pick leg with provider player legs. Resolve its outstanding pick-register provenance before asserting the originating pick or any reciprocal pick.",
       "latest_evidence": {
         "ref": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "status": "PARTIAL",
@@ -204,7 +206,8 @@
         "owner_lineage": "PARTIAL",
         "unsupported_award_claims": "HELD",
         "cfp_specific_facts": "NOT_REVERIFIED_THIS_PASS"
-      }
+      },
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/sports.json"
     },
     {
       "id": "W12-05",
@@ -225,7 +228,8 @@
         "held": 30,
         "approved": 0
       },
-      "next_action": "Use prepared 72-cell matrix when W12-02/03/04 acceptance allows formal execution; resolve held cells and actual specialist/independent evidence."
+      "next_action": "Individual composition and reference preparation can continue while formal specialist acceptance awaits upstream evidence.",
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/visual.json"
     },
     {
       "id": "W12-06",
@@ -247,12 +251,13 @@
         "prior_character_reference_links": 36,
         "active_venue_resolutions": 0
       },
-      "next_action": "After W12-02/03/05 acceptance, validate current page contracts, exact reference mounts and semantic venue gates. Existing 18 candidate-aligned packets and 16 reviewed support packets ready for formal review, not render.",
+      "next_action": "Use the active register and checked 34-page phone boards. Review the two held-page alternatives, prior ranking comparator and remaining editorial approvals.",
       "latest_layout_evidence": [
         "W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json",
         "W12_MOBILE_STORYBOARD_2026-11-30.html",
         "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
-      ]
+      ],
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/composition-check.json"
     },
     {
       "id": "W12-07",
@@ -262,7 +267,9 @@
       "depends_on": [
         "W12-06"
       ],
-      "status": "NOT_STARTED"
+      "status": "NOT_STARTED",
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/protocol.json",
+      "next_action": "Prior to formal signoff, rerun the current issue and native inventory checks on any changed page or input."
     },
     {
       "id": "W12-08",
@@ -284,13 +291,15 @@
         "steward_ack": "UNAVAILABLE",
         "editorial_delta": "memo-os/week-12/W12_MONDAY_EDITORIAL_PRODUCTION_DELTA_2026-11-30.md"
       },
-      "next_action": "Continue Monday provider intake and independent preproduction tasks. Refresh after Carolina–Tampa Bay; obtain direct result parity, transaction resolution and Steward validation before Fact Lock and W12-09 outcome changes.",
+      "next_action": "Recheck the six final flags, final score and active lineup parity, transactions and stat corrections after Monday night. Deliver the source snapshot to the assigned independent Steward for acceptance and Fact Lock.",
       "latest_capture": {
-        "when": "2026-11-30T11:28:03-05:00",
+        "when": "2026-11-30T12:40:02-05:00",
+        "source": "production-evidence/memo-os-readiness-2026-11-30/sports.json",
         "winner_flags": "6 UNDECIDED",
-        "raw_readback": "8b72cb60a29f0bfa1e7840ea5fc95fcf30819a21f2b07ff729822d00cf998b48",
-        "steward": "PENDING"
-      }
+        "score_parity": "12/12",
+        "steward": "ASSIGNED_UNACKNOWLEDGED"
+      },
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/sports.json"
     },
     {
       "id": "W12-09",
@@ -301,7 +310,9 @@
         "W12-07",
         "W12-08"
       ],
-      "status": "NOT_STARTED"
+      "status": "NOT_STARTED",
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/story.md",
+      "next_action": "After verified outcomes, select only the supported ending or tie/status revision. Check Mud elimination and the Duckhook 200 threshold separately."
     },
     {
       "id": "W12-10",
@@ -311,7 +322,9 @@
       "depends_on": [
         "W12-09"
       ],
-      "status": "NOT_STARTED"
+      "status": "NOT_STARTED",
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/physical.json",
+      "next_action": "Once a page is eligible, render and inspect actual 1080×1920 and phone-size pixels with independent QA and preserve the hash-linked page receipt."
     },
     {
       "id": "W12-11",
@@ -321,7 +334,9 @@
       "depends_on": [
         "W12-10"
       ],
-      "status": "NOT_STARTED"
+      "status": "NOT_STARTED",
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/physical.json",
+      "next_action": "Run python memo-os/week-12/validate_native_inventory.py --inventory <completed-inventory>. Reconcile ordered native files and inspection records before publication approval."
     }
   ],
   "rules": [
@@ -410,5 +425,13 @@
     "prepress": "34 registered. See separate support and matchup previews. Zero final rasters, zero selected outcomes.",
     "source_capture": "2026-11-30T11:40:37-05:00",
     "open_dependencies": "Signed Steward and accepted snapshot, affected page source approvals, venue attachments and subject-bound provider receipts, DK presentation conflict, Commissioner and House evidence, independent page QA. See the per-folio readback and owners in the audit."
+  },
+  "week12_readiness_checkpoint": {
+    "source": "W12_MEMO_OS_READINESS_2026-11-30.md",
+    "controlling_production": "V5.5 integrated with V5.3 and V5.4",
+    "orchestration": "V5.2-RC",
+    "decision": "PROCEED_PREPRODUCTION__HOLD_NATIVE_AND_RELEASE",
+    "final_results_accepted": 0,
+    "native_approvals": 0
   }
 }

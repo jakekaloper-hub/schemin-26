@@ -30,7 +30,7 @@
     "W12-P03",
     "W12-P33"
   ],
-  "hold_rules": "P03 and P33 contain no signature, attributed quote, market or payout. P04 dated live rows omit winners/margins; P05/P06 have no filled editorial rows/arrows. P07/P29 data through W11; P30 historical method and W11 sample only; P31 pregame leverage only.",
+  "hold_rules": "P03/P33 owner pages still open on the original reserved treatment. Their independent unsigned alternative controls may be previewed individually; neither was selected. No authenticated Commissioner note or Week 12 House settlement is displayed. The remaining dated previews keep their original context.",
   "data_bindings_repo_path": "memo-os/week-12/production-evidence/pre-png-audit-2026-11-30/data_bindings.json",
   "data_bindings_sha256": "e055dd8845f72d29946c15c5e2d28f42b9b1da179821782c40cb794a60e5b701",
   "support_copy_sha256": "d74c87862ca274eb1bcc416c27107918d7c6cc19163ca92a93d8d684d157e4d4",
@@ -168,204 +168,269 @@
     }
   ],
   "files": {
-    "support.html": "860fca93701a84655cfe40d3f8efdd61c3f892404df1455475978487d7a56d71",
-    "contact-sheet.jpg": "9ff766ab8f55fb45ce8e5f77734979c8f118c99eb36394a6ebc121a3996a6640",
-    "readable-reference.png": "ef856b590344b3e9a9bbedd7baa0cac8fb460edb08c274f43ea3e40d2d912319"
+    "support.html": "93ac43dee0a467e42ec96dbdc9aeac2e91e5fc4113b8ea401edcb17840a35602",
+    "contact-sheet.jpg": "1be51ac95495bbee5f9517b4c5744f2a0da4ef003d332ec9046c7df5e6b1d33d",
+    "readable-reference.png": "939eafcaf05cdff073d16017411e5e47c0b76aabe30bc76bc614ce8b71721725",
+    "owner-review-options.jpg": "ca942d33900ada87be07ae21056e3ba1ac177c26e93b610982d834d581a3aad2",
+    "owner-review-options.json": "ddd925a458a581fdb52070c9f1551c66370204d3cb4cc78e73257b0f7197a214"
   },
   "layout_metrics": [
     {
       "page_id": "W12-P01",
       "x": 0,
-      "y": 194.5,
+      "y": 214.75,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P02",
       "x": 0,
-      "y": 901.828125,
+      "y": 922.078125,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P03",
       "x": 0,
-      "y": 1609.15625,
+      "y": 1629.40625,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P04",
       "x": 0,
-      "y": 2316.484375,
+      "y": 2336.734375,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P05",
       "x": 0,
-      "y": 3023.8125,
+      "y": 3044.0625,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P06",
       "x": 0,
-      "y": 3731.140625,
+      "y": 3751.390625,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P07",
       "x": 0,
-      "y": 4438.46875,
+      "y": 4458.71875,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P08",
       "x": 0,
-      "y": 5145.796875,
+      "y": 5166.046875,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P27",
       "x": 0,
-      "y": 5853.125,
+      "y": 5873.375,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P28",
       "x": 0,
-      "y": 6560.453125,
+      "y": 6580.703125,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P29",
       "x": 0,
-      "y": 7267.78125,
+      "y": 7288.03125,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P30",
       "x": 0,
-      "y": 7975.109375,
+      "y": 7995.359375,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P31",
       "x": 0,
-      "y": 8682.4375,
+      "y": 8702.6875,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P32",
       "x": 0,
-      "y": 9389.765625,
+      "y": 9410.015625,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P33",
       "x": 0,
-      "y": 10097.09375,
+      "y": 10117.34375,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     },
     {
       "page_id": "W12-P34",
       "x": 0,
-      "y": 10804.421875,
+      "y": 10824.671875,
       "width": 390,
       "height": 693.328125,
       "footer_clear": true,
       "clipped": [],
       "min_label_px": 12,
       "horizontal_overflow": false,
-      "vertical_overflow": false
+      "vertical_overflow": false,
+      "state": "owner page"
     }
   ],
   "overflow_free": true,
-  "body_minimum": "14 px table values, 15–17 px prose, min 12 px secondary labels. Raster count and box fitting are independent of editorial acceptance."
+  "body_minimum": "14 px table values, 15–17 px prose, min 12 px secondary labels. Raster count and box fitting are independent of editorial acceptance.",
+  "owner_review_options": {
+    "prior_proof_receipt_sha256": "750a2912b5bacaa452583f3ebd566ea12f4d7eb5fd8d4f18ba10cabd79de15d3",
+    "copy_source": "owner-review-options.json",
+    "review_pair": "owner-review-options.jpg",
+    "not_selected": true,
+    "accepted_owners": [],
+    "alternate_layout_metrics": [
+      {
+        "page_id": "W12-P03",
+        "x": 0,
+        "y": 1629.40625,
+        "width": 390,
+        "height": 693.328125,
+        "footer_clear": true,
+        "clipped": [],
+        "min_label_px": 12,
+        "horizontal_overflow": false,
+        "vertical_overflow": false,
+        "option_body_px": 17,
+        "option_lines": [
+          "The last time ObiWan Jacoby and D0nkey K0ng met, Jacoby handed an unbeaten team its first loss. Now he comes to Wilson’s clearing after six straight losses of his own.",
+          "Seven Deadly Chins brings a different number into El Niño’s weather. The first meeting slipped away by 64.42. That margin still sits on the books. Ben gets a whole new game in which to answer it."
+        ],
+        "state": "alternate"
+      },
+      {
+        "page_id": "W12-P33",
+        "x": 0,
+        "y": 10117.34375,
+        "width": 390,
+        "height": 693.328125,
+        "footer_clear": true,
+        "clipped": [],
+        "min_label_px": 12,
+        "horizontal_overflow": false,
+        "vertical_overflow": false,
+        "option_body_px": 17,
+        "option_lines": [
+          "At Pittsy’s, a ticket answers one question. Did this wager pay? The weekly ledger answers another. How did the bettor finish the week?",
+          "Read the stake beside the amount returned. Subtract the stake to find the net on that ticket. Add the net amounts on the bettor’s settled tickets to get the weekly result. A payout on one slip can sit alongside a loss for the week."
+        ],
+        "state": "alternate"
+      }
+    ],
+    "inspection": "390px CSS viewport; reserved default and both alternatives rendered. Sixteen folio links resolve. Candidate headings and body are fully visible, body type 17px.",
+    "owner_proof_views_checked": 18
+  }
 }

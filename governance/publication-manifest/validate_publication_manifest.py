@@ -159,6 +159,11 @@ def validate_manifest(doc:dict)->list[str]:
     w4=by_id.get("memo.2026.week-04")
     if w4 and w4.get("release_state")!="BLOCKED":
         errors.append("Week 4 publication cannot be promoted by manifest while release gate is blocked")
+    w12=by_id.get("memo.2026.week-12")
+    if w12 and w12.get("release_state") in {"RELEASED", "CANON_CLOSED"}:
+        from runpy import run_path
+        verify_week12 = run_path(str(ROOT / "memo-os/week-12/validate_native_inventory.py"))["release_errors"]
+        errors.extend(verify_week12(ROOT, w12.get("release_receipt_refs")))
     ch3=by_id.get("novel.2026.chapter-03")
     if ch3:
         required_artifact="living-novel/manuscript/CHAPTER_03_THE_HILL_IS_NOT_THE_KINGDOM.md"

@@ -1,0 +1,112 @@
+{
+  "scope": "P05 and P06 previous editorial ranking comparator only",
+  "issue": "memo.2026.week-12",
+  "verified_date_et": "2026-11-30",
+  "source_page": 5,
+  "previous_issue": "memo.2026.week-11",
+  "witness": "All three PDF byte hashes remeasured on the connected production Mac. PDFKit and accurate Vision OCR read the franchise column in rank order for each. A direct visual inspection of physical page 5 of Schemin-26_W11_TheCrossingNarrows.pdf checked all rank numbers and team associations. Editorial abbreviations are joined by the season-specific team ID.",
+  "source_files": [
+    {
+      "name": "Schemin-26 Wk11.pdf",
+      "sha256": "b401dcedef7988d93d361eea8403a824406085f56ac9e9e11cfa6aa0e2f28bdf"
+    },
+    {
+      "name": "Schemin-26_W11_TheCrossingNarrows.pdf",
+      "sha256": "96fd9edd0dbe42c03a91212015573d2c59da45a6d4a42360b8f2075f57d2f0f8"
+    },
+    {
+      "name": "Schemin-26_Week-11_The-Crossing-Narrows.pdf",
+      "sha256": "1631b9aa01ba33ac5debe3a851e14c096586637a7b3839dec25bc74ecfb59ba0"
+    }
+  ],
+  "draft_comparison": "memo-os/week-11/preproduction/W11_EDITORIAL_POWER_RANKING_DRAFT_2026-11-24.json",
+  "row_order": [
+    {
+      "prior_rank": 1,
+      "team_id": 12,
+      "visible_name": "Dr. Duckhook",
+      "canonical_team_name": "Dr. Duckhook",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 2,
+      "team_id": 3,
+      "visible_name": "Slob on my Dobb",
+      "canonical_team_name": "Slob on my Dobb",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 3,
+      "team_id": 8,
+      "visible_name": "His Majesty’s Blood",
+      "canonical_team_name": "His Majesty's Blood",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 4,
+      "team_id": 5,
+      "visible_name": "Donkey Kong",
+      "canonical_team_name": "D0nkey K0ng",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 5,
+      "team_id": 9,
+      "visible_name": "El Niño",
+      "canonical_team_name": "El Niño",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 6,
+      "team_id": 7,
+      "visible_name": "The Chili Cheesers",
+      "canonical_team_name": "The Chili Cheesers",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 7,
+      "team_id": 11,
+      "visible_name": "Seven Deadly Chins",
+      "canonical_team_name": "Seven Deadly Chins",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 8,
+      "team_id": 6,
+      "visible_name": "Three Dreaded Snake",
+      "canonical_team_name": "Three Dreaded Snake",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 9,
+      "team_id": 2,
+      "visible_name": "Red Leopards",
+      "canonical_team_name": "Red Leopards",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 10,
+      "team_id": 4,
+      "visible_name": "The LLC",
+      "canonical_team_name": "The LLC",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 11,
+      "team_id": 10,
+      "visible_name": "Mud Dogs",
+      "canonical_team_name": "Mud Dogs",
+      "week11_draft_matches": true
+    },
+    {
+      "prior_rank": 12,
+      "team_id": 1,
+      "visible_name": "ObiWan Jacoby",
+      "canonical_team_name": "ObiWan Jacoby",
+      "week11_draft_matches": true
+    }
+  ],
+  "authority": "The rank order printed on all three inspected copies matches the Week 11 editorial draft. The printed movement header references W10 while that draft describes W7. Only the printed rank column is carried into Week 12 planning. Approval of a comparator, a Week 12 order and movement calculation remains with the designated editor.",
+  "approved_for_week12": false,
+  "week12_rows_selected": 0
+}

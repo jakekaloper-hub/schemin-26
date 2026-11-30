@@ -1,0 +1,131 @@
+{
+  "schema": "schemin26.week12.memo_os_eligibility.sports.v1",
+  "provider_observation_et": "2026-11-30T12:40:02-05:00",
+  "flaim_observed_utc": "2026-11-30T17:40:02.877Z",
+  "direct_espn_observed_utc": "2026-11-30T17:40:02.710353+00:00",
+  "scope": "Week 12 pre-final scoreboard parity and independent release status. Separate historical pick reconciliation covers one Week 9 G05 exhibit.",
+  "authority": {
+    "flaim": "get_matchups(football, ESPN, 1417621, 2026, week 12) currentPoints and winner",
+    "direct_espn": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mMatchupScore&view=mTeam&scoringPeriodId=12",
+    "response_sha256": "0de134555b14b4fcc85a3c9dcbe4fe5f52414991fde4787b0d3488400f69d28b",
+    "direct_http_date": "Mon, 30 Nov 2026 17:40:02 GMT",
+    "parity": "Every team ID, current score and winner field matched. Direct scores are pointsByScoringPeriod[12]."
+  },
+  "matchups": [
+    {
+      "chapter": "G01",
+      "provider_matchup_id": 67,
+      "away": "ObiWan Jacoby",
+      "away_points": 97.12,
+      "home": "D0nkey K0ng",
+      "home_points": 117.04,
+      "flaim_winner": "UNDECIDED",
+      "direct_espn_winner": "UNDECIDED"
+    },
+    {
+      "chapter": "G02",
+      "provider_matchup_id": 68,
+      "away": "Three Dreaded Snake",
+      "away_points": 168.75,
+      "home": "Mud Dogs",
+      "home_points": 118.62,
+      "flaim_winner": "UNDECIDED",
+      "direct_espn_winner": "UNDECIDED"
+    },
+    {
+      "chapter": "G03",
+      "provider_matchup_id": 69,
+      "away": "Dr. Duckhook",
+      "away_points": 208.44,
+      "home": "Red Leopards",
+      "home_points": 167.12,
+      "flaim_winner": "UNDECIDED",
+      "direct_espn_winner": "UNDECIDED"
+    },
+    {
+      "chapter": "G04",
+      "provider_matchup_id": 70,
+      "away": "The Chili Cheesers",
+      "away_points": 131.07,
+      "home": "Slob on my Dobb",
+      "home_points": 107.34,
+      "flaim_winner": "UNDECIDED",
+      "direct_espn_winner": "UNDECIDED"
+    },
+    {
+      "chapter": "G05",
+      "provider_matchup_id": 71,
+      "away": "His Majesty's Blood",
+      "away_points": 175.64,
+      "home": "The LLC",
+      "home_points": 124.04,
+      "flaim_winner": "UNDECIDED",
+      "direct_espn_winner": "UNDECIDED"
+    },
+    {
+      "chapter": "G06",
+      "provider_matchup_id": 72,
+      "away": "Seven Deadly Chins",
+      "away_points": 123.86,
+      "home": "El Niño",
+      "home_points": 130.54,
+      "flaim_winner": "UNDECIDED",
+      "direct_espn_winner": "UNDECIDED"
+    }
+  ],
+  "verified_counts": {
+    "matchup_pairs_checked": 6,
+    "matching_team_totals": 12,
+    "matching_winner_fields": 6,
+    "provider_finals": 0,
+    "selected_branches": 0
+  },
+  "steward": {
+    "source_head": "abbe46f5280b9f522bb15ae1d113a29e72446d59",
+    "handoff": "memo-os/week-9/WEEK_12_SCK_STEWARD_HANDOFF_2026-11-25.json",
+    "handoff_git_blob": "19c8128207eabb6db9c9c7b57707826f01578982",
+    "assignment": "ECS-DATA-STEWARD-1417621-20261125",
+    "ack_state": "ASSIGNED",
+    "receiver_identity": null,
+    "receiver_signature": null,
+    "receiver_validated_at": null,
+    "authenticated_fact_lock": false,
+    "decision": "Await completed ESPN results and authenticated independent acceptance before selecting outcomes. Producer parity supplies an observation."
+  },
+  "week9_trade": {
+    "provider_source": "memo-os/week-9/WEEK_8_FINAL_WEEK_9_PROVIDER_EVIDENCE_2026-11-06.json",
+    "provider_event": "7b8c6c8e-b48c-4521-a464-a886d42a4297",
+    "published_terms": {
+      "source": "Schemin_26_Week_9_Memo_Shareable_v2.pdf",
+      "physical_page": 27,
+      "page_title": "Moves That Mattered",
+      "page_count": 34,
+      "pdf_sha256": "6af7cfd3e69310fed6508e678ed0def9baf84b41d1db83776b0b0cd3b7ccef7d",
+      "verification": "Original official-folder PDF rehashed, physical page 27 rasterized using PDFKit, then read using high-resolution Vision text recognition on 2026-11-30.",
+      "excerpt": "Holli sends Judkins and a 2027 3rd to Babb for London.",
+      "published_receivers": {
+        "The LLC": [
+          "Quinshon Judkins",
+          "a 2027 third-round pick from Slob"
+        ],
+        "Slob on my Dobb": [
+          "Drake London"
+        ]
+      }
+    },
+    "register_reconciliation": {
+      "trace": "Original pick owner and any reciprocal draft pick are unestablished. The published statement confirms the sender, recipient, season and round. The completed provider player rows show no pick. The source sheet does not reflect an identifiable corresponding transfer.",
+      "spreadsheet": "https://docs.google.com/spreadsheets/d/1Gk_BH3B1y1I7yeA7BfrNAtpmhawwfOQcZOkzVNm0xxM/edit#gid=0&range=S7:AI9",
+      "tab": "Draft Picks",
+      "header": {
+        "S1": "2027",
+        "U2": "3"
+      },
+      "cells": {
+        "U9": "JH (Slob row, 2027 round 3)",
+        "U7": "DB (The LLC row, 2027 round 3)"
+      },
+      "coverage": "S9:AI9 shows JH in every round. S7:AI7 contains no JH. These observations do not negate the official Week 9 printed terms."
+    }
+  }
+}
