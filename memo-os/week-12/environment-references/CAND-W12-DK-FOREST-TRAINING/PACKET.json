@@ -91,7 +91,7 @@
         "h": 55
       }
     ],
-    "axis": "Stream left, ruins behind clearing, two distinct woodland approaches; relative layout only, no invented map bearing.",
+    "axis": "Stream stays camera-left; ruin wall behind bare clearing, boulders and two separate woodland approaches stable from P09 through P11; no real map bearing inferred. Relative only.",
     "coordinate_space": "illustrative non-metric composition",
     "camera_anchors": [
       {
@@ -138,7 +138,7 @@
       "planning_candidate_id": "CAND-W12-DK-FOREST-TRAINING",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "environment design",
-      "shot_intent": "P09 same stream and ruin silhouette introduce solitude and training.",
+      "shot_intent": "Two distinct approaches, hooded ObiWan with clipped saber, DK four-hoof gorilla-centaur at stream.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -163,7 +163,7 @@
       "planning_candidate_id": "CAND-W12-DK-FOREST-TRAINING",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "performance",
-      "shot_intent": "P10 maintain two approaches and spatial axis; duel framing with established axe/lightsaber.",
+      "shot_intent": "Axe vs unclipped green saber at same ruin wall; no Mountain Lake bridge imported.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -188,7 +188,7 @@
       "planning_candidate_id": "CAND-W12-DK-FOREST-TRAINING",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "editing",
-      "shot_intent": "P11 either outcome uses the same clearing; consequences not built into permanent state.",
+      "shot_intent": "Either ObiWan's left-leg injury or DK's right-hand grip injury, nonfatal and selected only after accepted result.",
       "ending": "BOTH_CONDITIONAL_VARIANTS_HELD",
       "render_authorized": false
     }
@@ -204,5 +204,24 @@
     "geometry_verification_status": "PENDING_COMPARISON_OF_ACTUAL_MULTI_ANGLE_REFERENCES"
   },
   "render_authorized": false,
-  "canon_promotion": false
+  "canon_promotion": false,
+  "director_continuity_2026_11_30": {
+    "source": "memo-os/week-12/W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+    "status": "CANDIDATE_NOT_APPROVED",
+    "geometry": "Stream stays camera-left; ruin wall behind bare clearing, boulders and two separate woodland approaches stable from P09 through P11; no real map bearing inferred.",
+    "folio_shots": {
+      "W12-P09": "Two distinct approaches, hooded ObiWan with clipped saber, DK four-hoof gorilla-centaur at stream.",
+      "W12-P10": "Axe vs unclipped green saber at same ruin wall; no Mountain Lake bridge imported.",
+      "W12-P11": "Either ObiWan's left-leg injury or DK's right-hand grip injury, nonfatal and selected only after accepted result."
+    },
+    "weeks_1_11_memory_fences": [
+      "W11 bridge remains at Mountain Lake",
+      "W11 chili carnival remains elsewhere",
+      "Mire Hill battle scars not transplanted"
+    ],
+    "access_status": "FOOT_NETWORK_TO_PARENT_ONLY; TWO_INTERNAL_APPROACHES_UNVERIFIED",
+    "independent_atlas_approval": false,
+    "reference_approved": false,
+    "render_authorized": false
+  }
 }
