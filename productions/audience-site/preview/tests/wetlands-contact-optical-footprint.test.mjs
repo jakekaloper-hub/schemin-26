@@ -17,7 +17,9 @@ test('root and pad optical crest phases are filtered before any varying branch',
   assert.match(s,/float padWakeCoordinate=padDistance\*12\.-uTime\*2\.05;/);
   assert.match(s,/float padWakeGain=1\.-smoothstep\(\.35,1\.15,fwidth\(padWakeCoordinate\)\);\s*if\(padDistance<1\.05\)/);
   assert.match(s,/padCrest=pow\(max\(sin\(padWakeCoordinate\),0\.\),8\.\)\*padWakeGain/);
-  assert.match(s,/rootWake=max\(rootWake,wakeFade\*wakeCrest\)/);
+  assert.match(s,/float rootBroadCoordinate=rootDistance\*2\.4-uTime\*1\.6;/);
+  assert.match(s,/float rootBroadGain=1\.-smoothstep\(\.35,1\.15,fwidth\(rootBroadCoordinate\)\);/);
+  assert.match(s,/rootWake=max\(rootWake,wakeFade\*max\(wakeCrest,\.32\*rootBroadCrest\)\)/);
   assert.match(s,/padContactWake=max\(padContactWake,padInterior\*padCrest\)/);
   assert.doesNotMatch(swamp.material.vertexShader,/rootWakeCoordinate|padWakeCoordinate/);
   assert.equal(swamp.material.uniforms.uRootSiteCount.value,5);

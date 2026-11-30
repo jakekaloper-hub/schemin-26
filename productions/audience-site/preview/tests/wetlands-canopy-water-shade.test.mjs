@@ -44,7 +44,7 @@ test('one existing swamp shader gains a bounded, position-anchored, water-fragme
   assert.match(shader,/canopyShade=max\(canopyShade,canopyFade\*\(\.66\+\.34\*wateryBreakup\)\)/);
   assert.match(shader,/contactTint\*=1\.-\.072\*canopyShade\*bankFade/);
   assert.match(shader,/if\(float\(i\)>=uRootSiteCount\)break/);
-  assert.match(shader,/rootWake=max\(rootWake,wakeFade\*wakeCrest\)/);
+  assert.match(shader,/rootWake=max\(rootWake,wakeFade\*max\(wakeCrest,\.32\*rootBroadCrest\)\)/);
   assert.doesNotMatch(shader,/uniform float uStorm|uniform float uRain|uniform float uWeather/i);
   assert.equal(a.water.find(w=>w.kind==='channel').material.uniforms.uRootSiteCount.value,0,
     'existing channel must have zero canopy anchors');
