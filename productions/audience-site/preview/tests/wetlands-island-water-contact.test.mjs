@@ -63,7 +63,7 @@ test('existing water vertices carry small phase-synchronized island contact, wit
   for(const shader of [vertex,fragment]){
     assert.match(shader,/for\(int i=0;i<4;i\+\+\)/);
     assert.match(shader,/contactBand=smoothstep\(\.86,\.97,islandRadius\)/);
-    assert.match(shader,/islandRadius\*24\.-uTime\*1\.85\+atan\(delta\.y,delta\.x\)\*2\./);
+    assert.match(shader,/islandRadius\*24\.-uTime\*1\.85\+wetlandPolarAngle\(delta\.y,delta\.x\)\*2\./);
     assert.doesNotMatch(shader,/\buStorm\b|\buWeather\b/i);
   }
   assert.match(vertex,/p\.z\+=\.007\*islandLap\*shoreHold/);
@@ -96,4 +96,42 @@ test('synthetic global calm keeps regular island/water motion; explicit pause an
   assert.equal(a.water.filter(w=>w.kind==='swamp').length,1);
   assert.equal(a.locations[0].group.userData.visualAuthority,'CANDIDATE_NOT_APPROVED');
   a.dispose();a.dispose();
+});
+
+test('Wetlands bank and island phases remain finite at exact polar axes and preserve resolved motion',()=>{
+  const a=create();
+  try {
+    const swamp=a.water.find(w=>w.kind==='swamp');
+    const {vertexShader:v,fragmentShader:f}=swamp.material;
+    const pattern=/float wetlandPolarAngle\(float y,float x\)\{([\s\S]*?)\}/;
+    const vm=v.match(pattern),fm=f.match(pattern);
+    assert.ok(vm&&fm,'both shader stages include the same finite polar helper');
+    assert.equal(vm[1],fm[1]);
+    assert.match(v,/lapAngle=wetlandPolarAngle\(bankPoint\.y,bankPoint\.x\)/);
+    assert.match(f,/bankAngle=wetlandPolarAngle\(vUv\.y-\.5,vUv\.x-\.5\)/);
+    // Execute actual scalar helper with a conservative GLSL undefined-axis model.
+    // This is a numeric regression, not a GPU shader compilation.
+    const angle=new Function('y','x','sign','atan',vm[1]);
+    const strictAtan=(y,x)=>x===0?NaN:Math.atan2(y,x);
+    const resolve=(y,x)=>angle(y,x,Math.sign,strictAtan);
+    for(const [y,x] of [[0,0],[1,0],[-1,0],[0,1],[0,-1]]){
+      assert.ok(Number.isFinite(resolve(y,x)));
+      assert.ok(Math.abs(resolve(y,x)-Math.atan2(y,x))<1e-12);
+    }
+    let moving=0;
+    for(let i=0;i<128;i++)for(const r of [.01,.5,.9,1,1.2]){
+      const theta=i*Math.PI/64,x=r*Math.cos(theta),y=r*Math.sin(theta);
+      const actual=resolve(y,x),expected=Math.atan2(y,x);
+      assert.ok(Math.abs(actual-expected)<1e-12);
+      const wave=t=>Math.max(Math.sin(r*24-t*1.85+actual*2),0)**4;
+      moving=Math.max(moving,Math.abs(wave(0)-wave(.7)));
+    }
+    assert.ok(moving>.5);
+    const uv=swamp.mesh.geometry.getAttribute('uv');
+    assert.equal(uv.getX(0),.5);assert.equal(uv.getY(0),.5);
+    const bankMask=smooth(.76,.84,0)*(1-smooth(.94,.99,0));
+    const islandMask=smooth(.86,.97,0)*(1-smooth(1.04,1.22,0));
+    assert.equal(bankMask*Math.sin(resolve(0,0)),0);
+    assert.equal(islandMask*Math.sin(resolve(0,0)),0);
+  }finally{a.dispose();}
 });

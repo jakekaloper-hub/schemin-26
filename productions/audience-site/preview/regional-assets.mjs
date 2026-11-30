@@ -108,12 +108,19 @@ export function buildRegionalAssets(THREE, bindings, height) {
     }
   }
   function waterMaterial(kind,color){
+    const wetlandPolarGLSL=`float wetlandPolarAngle(float y,float x){
+          // GLSL atan(y,x) is undefined for x=0. Keep cardinal axes finite,
+          // including the exact disk center, before applying existing masks.
+          if(x==0.)return sign(y)*1.5707963267948966;
+          return atan(y,x);
+        }`;
     // Local candidate current direction/speed: visualization only, no new hydrology canon.
     const wetland=kind==='swamp'||kind==='channel';
     const flow=kind==='channel'?new THREE.Vector2(-.034,.013):kind==='swamp'?new THREE.Vector2(.012,-.009):new THREE.Vector2(0,0);
     const m=new THREE.ShaderMaterial({fog:true,uniforms:{...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:{value:1},uColor:{value:new THREE.Color(color)},uFall:{value:kind==='waterfall'?1:0},uRiver:{value:kind==='river'?1:0},uWetland:{value:wetland?1:0},uChannel:{value:kind==='channel'?1:0},uPond:{value:kind==='pond'?1:0},uPlunge:{value:kind==='pool'?1:0},uFlow:{value:flow},uSheenGain:{value:kind==='swamp'?.42:kind==='channel'?.62:0},uBankContact:{value:kind==='swamp'?.76:kind==='channel'?.42:0},uRootSiteCount:{value:0},uRootSites:{value:Array.from({length:5},()=>new THREE.Vector2(0,0))},uPadSiteCount:{value:0},uPadSites:{value:Array.from({length:12},()=>new THREE.Vector2(0,0))},uIslandSiteCount:{value:0},uIslandSites:{value:Array.from({length:4},()=>new THREE.Vector4(0,0,0,0))},uTimberContact:{value:0},uTimberSegment:{value:new THREE.Vector4(0,0,0,0)}},transparent:true,depthWrite:false,side:THREE.DoubleSide,
       vertexShader:`uniform float uTime;uniform float uWetland;uniform float uFall;uniform float uRiver;uniform float uPlunge;uniform float uPond;uniform float uChannel;uniform float uRootSiteCount;uniform vec2 uRootSites[5];uniform float uPadSiteCount;uniform vec2 uPadSites[12];uniform float uIslandSiteCount;uniform vec4 uIslandSites[4];uniform float uTimberContact;uniform vec4 uTimberSegment;uniform vec2 uFlow;varying vec2 vUv;varying vec3 vWorld;
         #include <fog_pars_vertex>
+        ${wetlandPolarGLSL}
           void main(){
           vec3 p=position;
           if(uFall>.5){
@@ -161,7 +168,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
             if(uRootSiteCount>.5){
               vec2 bankPoint=(uv-vec2(.5))*2.;
               float lapRadius=length(bankPoint);
-              float lapAngle=atan(bankPoint.y,bankPoint.x);
+              float lapAngle=wetlandPolarAngle(bankPoint.y,bankPoint.x);
               float lapBand=smoothstep(.76,.84,lapRadius)
                 *(1.-smoothstep(.94,.99,lapRadius));
               float lapPhase=lapRadius*55.-uTime*2.15-1.7
@@ -209,7 +216,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
                 float islandRadius=length(delta);
                 float contactBand=smoothstep(.86,.97,islandRadius)
                   *(1.-smoothstep(1.04,1.22,islandRadius));
-                float lapPhase=islandRadius*24.-uTime*1.85+atan(delta.y,delta.x)*2.;
+                float lapPhase=islandRadius*24.-uTime*1.85+wetlandPolarAngle(delta.y,delta.x)*2.;
                 islandLap=max(islandLap,contactBand*pow(max(sin(lapPhase),0.),4.));
               }
               p.z+=.007*islandLap*shoreHold;
@@ -284,6 +291,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
         }`,
       fragmentShader:`uniform float uTime;uniform float uLightLevel;uniform vec3 uColor;uniform float uFall;uniform float uRiver;uniform float uWetland;uniform float uChannel;uniform float uPond;uniform float uPlunge;uniform vec2 uFlow;uniform float uSheenGain;uniform float uBankContact;uniform float uRootSiteCount;uniform vec2 uRootSites[5];uniform float uPadSiteCount;uniform vec2 uPadSites[12];uniform float uIslandSiteCount;uniform vec4 uIslandSites[4];uniform float uTimberContact;uniform vec4 uTimberSegment;varying vec2 vUv;varying vec3 vWorld;
           #include <fog_pars_fragment>
+          ${wetlandPolarGLSL}
           void main(){
         // Condition the derivative cross products by their tangent lengths.
         // The degeneracy threshold is angular, not a world-area-per-pixel cutoff;
@@ -459,7 +467,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
           float islandRadius=length(delta);
           float contactBand=smoothstep(.86,.97,islandRadius)
             *(1.-smoothstep(1.04,1.22,islandRadius));
-          float lapPhase=islandRadius*24.-uTime*1.85+atan(delta.y,delta.x)*2.;
+          float lapPhase=islandRadius*24.-uTime*1.85+wetlandPolarAngle(delta.y,delta.x)*2.;
           // Local phase derivative avoids an artificial footprint spike across
           // the atan branch cut. Only the existing optical crest is filtered.
           vec2 lapGradient=24.*delta/max(islandRadius,.00001)
@@ -497,7 +505,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
       // Broken near-bank lapping light, confined to the existing wetland disc.
       // This is candidate visual depth, not a new shoreline or current record.
       float bankRadius=length((vUv-vec2(.5))*2.);
-      float bankAngle=atan(vUv.y-.5,vUv.x-.5);
+      float bankAngle=wetlandPolarAngle(vUv.y-.5,vUv.x-.5);
       float bankWobble=sin(bankAngle*9.+uTime*.31)*.009
                      +sin(bankAngle*17.-uTime*.20)*.006;
       // Fade only unresolved contact glints; the signed distance avoids an abs() cusp.
