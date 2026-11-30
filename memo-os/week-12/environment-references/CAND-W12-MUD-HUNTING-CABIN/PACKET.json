@@ -17,7 +17,8 @@
     "No truck/boat operational authorization inferred",
     "Internal trail and boat history unverified; no actual boat or truck access inference.",
     "Independent Atlas validation and approved cinematic reference absent",
-    "V3/V4 exact reference mounting and spatial consistency not verified."
+    "V3/V4 exact reference mounting and spatial consistency not verified.",
+    "Two-craft access and tether/wake geometry requires independent matched reference approval."
   ],
   "parent_context": {
     "id": "LOC-MUD-DOGS-SWAMP",
@@ -38,7 +39,7 @@
   },
   "historical_existence": "Founder directive: existed throughout eleven-year Commonwealth history, revealed/documented in W12; exact build dates/owners/physical events not established",
   "three_layers": {
-    "physical": "Raised cabin bank, narrow dock, partially submerged tethered boat, roots and mud channels; continuous waterline and subdued morning canopy light.",
+    "physical": "High cabin bank, narrow dock, pale plank, custom arriving launch and separate half-sunken tethered old skiff; stable waterline and morning mist. Launch navigability unverified.",
     "civil": "Wetland transport, fishing and causeway maintenance are existing regional texture; propose cabin as longstanding shelter and gear storage, with no new named settlement or inhabitants assigned.",
     "memory": "Contrast old route knowledge with visitors' confidence. Local repairs reflect ordinary survival; Mire Hill scar, Gators & Dawgs sign and W11 deception remain source-specific and are not physically transplanted into cabin."
   },
@@ -93,9 +94,17 @@
         "y": 365,
         "w": 145,
         "h": 64
+      },
+      {
+        "label": "separate custom launch",
+        "x": 170,
+        "y": 97,
+        "w": 215,
+        "h": 70,
+        "design_status": "PROPOSED_NOT_VERIFIED"
       }
     ],
-    "axis": "Cabin on raised bank, dock touches water, boat remains adjacent to dock; relative waterline constant.",
+    "axis": "Raised bank/cabin, dock, single pale plank, old half-sunken skiff tethered on one side and separate costly Snake custom launch approaching the other; rope, wake direction and waterline fixed. Provisional not a mapped boat route.",
     "coordinate_space": "illustrative non-metric composition",
     "camera_anchors": [
       {
@@ -142,7 +151,7 @@
       "planning_candidate_id": "CAND-W12-MUD-HUNTING-CABIN",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "environment design",
-      "shot_intent": "P12 show cabin bank, dock and boat together.",
+      "shot_intent": "New oxblood custom launch with three-scallop windscreen and brass nameplate clearly distinct from the old tethered skiff.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -167,7 +176,7 @@
       "planning_candidate_id": "CAND-W12-MUD-HUNTING-CABIN",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "performance",
-      "shot_intent": "P13 reverse angle preserves waterline and positions; three heads one body, hound quadruped.",
+      "shot_intent": "Pale plank with Bobby's dry paws and launch wake tightening old skiff's tether; Snake one body three heads, crossbow still cased.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -192,7 +201,7 @@
       "planning_candidate_id": "CAND-W12-MUD-HUNTING-CABIN",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "editing",
-      "shot_intent": "P14 same landing supports either result; no permanent water change inferred.",
+      "shot_intent": "Same geometry for both endings; Losers Beach coda only if accepted Snake win and verified mathematical elimination.",
       "ending": "BOTH_CONDITIONAL_VARIANTS_HELD",
       "render_authorized": false
     }
@@ -245,5 +254,24 @@
         "size_bytes": 141472
       }
     ]
+  },
+  "director_continuity_2026_11_30": {
+    "source": "memo-os/week-12/W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+    "status": "CANDIDATE_NOT_APPROVED",
+    "geometry": "Raised bank/cabin, dock, single pale plank, old half-sunken skiff tethered on one side and separate costly Snake custom launch approaching the other; rope, wake direction and waterline fixed.",
+    "folio_shots": {
+      "W12-P12": "New oxblood custom launch with three-scallop windscreen and brass nameplate clearly distinct from the old tethered skiff.",
+      "W12-P13": "Pale plank with Bobby's dry paws and launch wake tightening old skiff's tether; Snake one body three heads, crossbow still cased.",
+      "W12-P14": "Same geometry for both endings; Losers Beach coda only if accepted Snake win and verified mathematical elimination."
+    },
+    "weeks_1_11_memory_fences": [
+      "W11 Gators & Dawgs sign and wrong turn at other swamp subsite",
+      "W4 hunting blind not proof of launch",
+      "No old flood dates inferred"
+    ],
+    "access_status": "FALLS_PATH_CONNECTS_PARENT; CUSTOM_LAUNCH_CHANNEL_AND_DOCK_ACCESS_UNVERIFIED",
+    "independent_atlas_approval": false,
+    "reference_approved": false,
+    "render_authorized": false
   }
 }
