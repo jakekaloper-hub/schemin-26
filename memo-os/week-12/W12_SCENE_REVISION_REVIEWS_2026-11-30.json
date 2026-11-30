@@ -1,0 +1,513 @@
+{
+  "date": "2026-11-30",
+  "scope": "G02 G03 G05. The workshop and structural receipts apply to the draft printed after the Founder addendum. The new G05 compensation dialogue and any extra folios require fresh review before use.",
+  "source_head": "9f08e98cf9d58a1bb5341bcdde569c9c509f0a9c",
+  "director_cut": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+  "source_notes": {
+    "G02": {
+      "intake": "W12_G02_FOUNDER_INTAKE_2026-11-25.md",
+      "fact": "In 2024 Snake and Mud missed the seven-team field and both played Week 15 consolation games, against different opponents. Snake (6–8, seed 9) lost to Chins 122.28–82.48; Mud (4–10, seed 10) beat Looks Don’t Lose 152.28–103.36. Both slots also played in the 2019 consolation ladder under earlier names. Personal attribution for 2019 is unresolved.",
+      "sources": [
+        "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=15&seasonId=2024",
+        "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=14&seasonId=2019",
+        "W12_TWELVE_OWNER_W1_W11_SPORTS_CHRONOLOGY_2026-11-25.json",
+        "../../living-novel/history/OWNER_LINEAGE.md"
+      ],
+      "elimination": "Conditional on an accepted Week 12 loss: 3–9 plus two possible wins yields at most 5–9. Seven clubs have six or more wins, including division rival DK. A verified loss closes both routes. Standings remain provisional until accepted.",
+      "scope": "2024 account continuity corroborated by mTeam. Losers Beach is the fictional location representing the consolation ladder. The lunch conversation is fictional."
+    },
+    "G03": {
+      "intake": "W12_G03_FOUNDER_INTAKE_2026-11-25.md",
+      "fact": "In Week 10 HMB beat Duckhook 208.76–127.67. In Week 4 Red beat Duckhook 164.08–128.36. Birthday is Founder-supplied. Week 12 200-plus lettering and victory branch require accepted score.",
+      "sources": [
+        "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=4&seasonId=2026",
+        "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=10&seasonId=2026"
+      ],
+      "scope": "The original scorecard under the plate is a proposed fictional prop. Both updated outcomes supersede the old trap draft."
+    },
+    "G05": {
+      "intake": "W12_G05_FOUNDER_INTAKE_2026-11-25.md",
+      "fact": "HMB beat LLC 177.32–138.87 in Week 4. Duckhook beat LLC 173.01–127.60 in Week 11. The chairmanship changed in the Week 11 story.",
+      "sources": [
+        "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=4&seasonId=2026",
+        "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=11&seasonId=2026",
+        "../week-11/preproduction/W11_RESULT_LOCKED_SIX_STORYLINES_DIRECTORS_CUT_2026-11-24.md"
+      ],
+      "scope": "The post-ouster guarantee and false victory strip are two fictional discoveries. The concealed ledger score and prior ouster provide different kinds of evidence. The conditional offer concerns a sporting elimination only."
+    }
+  },
+  "inklings_workshop": {
+    "schema": "schemin.inklings.targeted_review.v1",
+    "started_from": "9f08e98cf9d58a1bb5341bcdde569c9c509f0a9c",
+    "scope": "Review of prior six manuscript passages and new Founder directions, before review of rewritten branch copy. Three registered methodology lenses independently called through Bullpen local authenticatedChat adapter. Source-grounded host adjudication followed by existing repository Inklings reconciliation. No author participation or independent signoff.",
+    "model": "qwen2.5-coder:7b",
+    "input_serialization": "UTF-8, JSON.stringify(inputs,null,2), no final newline",
+    "inputs": {
+      "requests": [
+        {
+          "id": "jrr_tolkien",
+          "g": "G02",
+          "method": "A convincing secondary world should appear to exist beyond the current plot. History, language, landscape, custom, loss and material culture should leave traces without requiring the narrator to explain the whole system.",
+          "source": "58030713456565b1033f3cf69b7008bbb0432eb2",
+          "original": [
+            [
+              "CHAR-BOBBY-MITCHELL",
+              "Bobby stood on the raised bank beside the old cabin. His attention followed the visitor from the tree line toward the dock. The tether shifted as water stirred inside the weathered boat. The hound remained on familiar ground."
+            ],
+            [
+              "CHAR-PHILLIP-PITTS",
+              "Phillip had come expecting a shorter encounter than the swamp seemed willing to offer. Three heads surveyed the water, bank and cabin from one body. The newer plank in the weathered dock drew his attention. Bobby's familiarity was visible; what the hound intended was not."
+            ]
+          ],
+          "direction": "Bobby and Phillip: show the home hound's local advantage and the visitor's one body with three heads. The wealthy visitor arrives by his custom watercraft. Keep crossbow stowed. Preserve old dock, repaired plank, tethered flooded boat. No confirmed bracket berth or elimination."
+        },
+        {
+          "id": "ursula_k_le_guin",
+          "g": "G03",
+          "method": "Point of view is not a camera placement. It determines language, knowledge, distance, attention and interpretation. Worldbuilding becomes most convincing when culture is perceived from within rather than explained from above.",
+          "source": "58030713456565b1033f3cf69b7008bbb0432eb2",
+          "original": [
+            [
+              "CHAR-KEVIN-ZEEK",
+              "Kevin had prepared two glasses in a room accustomed to quieter gatherings. Zach's appointment offered a reason for a toast, and the rivalry offered enough to talk about. When the wind struck the shutters, Kevin watched his guest rather than the window. The invitation had another purpose, but nothing in the room yet settled its outcome."
+            ],
+            [
+              "CHAR-ZACH-WILSON",
+              "Zach had accepted a celebration, not another negotiation. The warm windows and old table made the cabin seem welcoming. Kevin's pause caught his attention. A hesitation was not evidence of a particular scheme. Zach watched Kevin over the rim of his glass."
+            ]
+          ],
+          "direction": "Kevin and Zach: birthday warmth plus chairmanship toast; Duckhook's mocking birthday gift alludes to a 200-burger he once received. A verified Duckhook 200+ victory permits fight; damaged custom bag belongs to Red. Six-iron belongs to Duckhook, Red rises hurt; suggest cutaways and non-graphic aftermath, not mechanics. Red-win alternative needed. No trap-based Duckhook-win or private G05 knowledge."
+        },
+        {
+          "id": "jk_rowling",
+          "g": "G05",
+          "method": "A long narrative earns reader investment by planting information before it is fully understood, returning to institutions and motifs with changed meaning, and making later revelations feel both surprising and prepared.",
+          "source": "58030713456565b1033f3cf69b7008bbb0432eb2",
+          "original": [
+            [
+              "CHAR-DAVID-BABB",
+              "Babb looked from the old ledgers to Duckhook's place on the rivalry board. The room offered a setting for a conversation separate from Jackson's executive office. Austin had come at his invitation, and Babb wanted an agreement, not an assurance that another meeting with Zach was inevitable. For now, his attention remained on the man across the desk."
+            ],
+            [
+              "CHAR-AUSTIN-BYARS",
+              "Austin regarded the offered arrangement without surrendering the distinction between an invitation and an agreement. The Belt remained with him. Babb's papers showed only what Babb chose to present. Austin looked from the folder to his host. The champion had not yet committed to the proposed alliance."
+            ]
+          ],
+          "direction": "Austin and Babb: hidden private dungeon office, HMB investigates a fictional discrepancy on LLC corporate display versus records. Prior sports evidence HMB 177.32 over LLC 138.87 W4 and Duckhook ousted Babb as fictional Jackson chairman in W11. The offered paid Playoff Island role is fictional and contingent. No resolved agreement, exposure to public, certain bracket or knowledge of Red's cabin."
+        }
+      ],
+      "referenced_dossiers": {
+        "jrr_tolkien": "7d52317af5e39ee0777241e61aff5bed37296175",
+        "ursula_k_le_guin": "9748e35cd03c476874853fb1e97e01486bb6fa24",
+        "jk_rowling": "bbdb34a2a2b18126cdf70ea3d7a6cf0b164bd26f"
+      },
+      "founder_addendum_blob": "0a9b88913e165bd19a280c184196d5ff7ccc1309",
+      "manuscript_blob": "58030713456565b1033f3cf69b7008bbb0432eb2",
+      "workshop_blob": "b528f757719699682bb7e56114a564483cbda7b0",
+      "registry_blob": "1d88bb20c9f31d22e94db24520c14d5a0d3abcc6",
+      "production_bench_blob": "10bcad1d357a34ae5c721b8a9262752288b34b52"
+    },
+    "unedited_model_output": [
+      {
+        "at": "2026-11-30T16:11:12.362Z",
+        "id": "ursula_k_le_guin",
+        "g": "G03",
+        "response": "**Playable POV Action for Kevin:** A soft smile on his face, he leans in to Zach's toast with a deliberate, contemplative look, inviting a deeper exchange.\n\n**Issue to Reject:** The character interaction should explore deeper motivations and nuanced relationships rather than focusing purely on rivalries and celebrations.",
+        "model": "qwen2.5-coder:7b"
+      },
+      {
+        "at": "2026-11-30T16:11:16.746Z",
+        "id": "jrr_tolkien",
+        "g": "G02",
+        "response": "**Bobby Mitchell:** Throws a pebble into the water, mimicking a nearby child's excitement.\n\n**Phillip Pitts:** Nods to his companions, readying the crossbow behind his back.\n\n**Issue to Reject:**\n- The visitor's arrival is described as expected to be shorter, but no interaction or action is taken that reflects the longer nature of the encounter implied by the setting. The characters' actions should align with the expectation of a prolonged stay or exploration.",
+        "model": "qwen2.5-coder:7b"
+      },
+      {
+        "at": "2026-11-30T16:11:20.537Z",
+        "id": "jk_rowling",
+        "g": "G05",
+        "response": "**David Babb's POV Action:**\nDavid Babb discreetly leans back in his chair, crossing his arms over his chest, his expression unreadable as he analyzes Austin's every move.\n\n**Issue to Reject:**\nThe narrative reveals the presence of fictional elements and conflicts that lack resolution or clear causality, failing to maintain a believable sense of continuity and stakes.",
+        "model": "qwen2.5-coder:7b"
+      }
+    ],
+    "reconciled_workshop": {
+      "status": "CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+      "authority": "ADVISORY_ONLY",
+      "assignment_id": "W12-03-G02-G03-G05-20261130",
+      "production": "memo-os",
+      "evidence_sha": "badd985c04f4790cb5c1bcf7b8dd2b0a1510f69a6118c1eac95da6917ce1eb6a",
+      "decision_question": "What do these six characters notice and do that visibly changes the next folio while the result is still open?",
+      "selected_advisors": [
+        "jk_rowling",
+        "jrr_tolkien",
+        "ursula_k_le_guin"
+      ],
+      "synthesis": "Give each arrival a promise and each middle folio a visible test of it. Preserve one physical choice for each character, the separate knowledge of the cabin and office, and conditional endings until accepted results.",
+      "accepted": [
+        {
+          "id": "G02-SET",
+          "advisor": "jrr_tolkien",
+          "observation": "The quick-visit expectation in Phillip's original passage never costs him time.",
+          "source_anchor": "G02 original principal passages and Founder G02 direction",
+          "proposal": "Let the expensive rig require Phillip to wait for Bobby's local reading of the dock and bank. Let the flooded boat's tether signal changing water to Bobby.",
+          "decision": "ADAPT",
+          "rationale": "The consultation spotted the missing consequence. The dialogue and tether payoff are editorial adaptations."
+        },
+        {
+          "id": "G03-TOAST",
+          "advisor": "ursula_k_le_guin",
+          "observation": "Kevin's welcome can read as sincere before the insult. The local suggestion supplied only Kevin's body language.",
+          "source_anchor": "G03 original principal passages and birthday addendum",
+          "proposal": "Give Kevin a birthday gesture he wants returned. Let Zach observe it and time the presentation of his gift. Each viewpoint follows what that character hears or sees.",
+          "decision": "ADAPT",
+          "rationale": "Warmth gives the insult an object and Kevin a reason to react. The host supplied the omitted Zach lens."
+        },
+        {
+          "id": "G05-CAUSE",
+          "advisor": "jk_rowling",
+          "observation": "Babb's scrutiny of Austin and unresolved offer need a visible causal bridge. The model supplied no action for Austin.",
+          "source_anchor": "G05-Babb/Austin principal passages and Founder office investigation",
+          "proposal": "Place a fictional display beside a sourced record that Austin can compare. Let Austin point out the mismatch; let Babb use the offered job to avoid answering.",
+          "decision": "ADAPT",
+          "rationale": "Babb wants political relevance, and Austin can test a bounded claim. Office evidence remains fictional and private."
+        }
+      ],
+      "dissent": [
+        {
+          "id": "G02-INTRUDERS",
+          "advisor": "jrr_tolkien",
+          "observation": "The local response introduced a child and companions and proposed handling the crossbow.",
+          "source_anchor": "G02-Bobby/Phillip source and canonical one-body/three-head direction",
+          "proposal": "Exclude the extraneous actors. Let the crossbow remain a visible personal prop; the contest turns on the swamp and character decisions.",
+          "decision": "REJECT",
+          "rationale": "Those actors have no basis in the scene; Bobby and Phillip own the encounter."
+        },
+        {
+          "id": "G05-CLOSE",
+          "advisor": "jk_rowling",
+          "observation": "The model criticized unresolved conflicts.",
+          "source_anchor": "The G05 result and future meeting both remain open under the Founder brief.",
+          "proposal": "Retain a clear unanswered decision without turning the offer into a deal or a private plan known to Duckhook.",
+          "decision": "REJECT",
+          "rationale": "Premature resolution would change the authorized result and cross-plot boundaries."
+        }
+      ],
+      "canon_promoted": false,
+      "umpire": "PENDING"
+    }
+  },
+  "inklings_readback": {
+    "schema": "schemin.inklings.exact_scene_review.v1",
+    "review_scope": "Three local methodology requests saw exact first revised openings, both POVs and every branch/variant. Host separately reviewed all subsequent changed passages on the corrected source. The dialogue_track array was excluded because production was synchronizing it verbatim. Review covers literary continuity, not fact lock or physical art.",
+    "method": "Bullpen authenticatedChat via Ollama, qwen2.5-coder:7b, three independent requests. No real author participation. Inklings workshop.py reconciled host-adjudicated findings using the official contributor and production registries.",
+    "methodology_registry_and_workshop": {
+      "workshop_blob": "b528f757719699682bb7e56114a564483cbda7b0",
+      "registry_blob": "1d88bb20c9f31d22e94db24520c14d5a0d3abcc6",
+      "production_bench_blob": "10bcad1d357a34ae5c721b8a9262752288b34b52",
+      "referenced_dossiers": {
+        "jrr_tolkien": "7d52317af5e39ee0777241e61aff5bed37296175",
+        "ursula_k_le_guin": "9748e35cd03c476874853fb1e97e01486bb6fa24",
+        "jk_rowling": "bbdb34a2a2b18126cdf70ea3d7a6cf0b164bd26f"
+      }
+    },
+    "inputs_first_revision_sha256": "121986fd05983502066182908448335a5f697879eb8aa2da566539cef7c8b8a7",
+    "corrected_inputs_sha256": "750c2fcb50c0d4236794c17f7d8dd844b645da0a7a00cefa9500e47bd14f08ad",
+    "hash_definition": "UTF-8 JSON array in order G02, G03, G05, objects {chapter, fields excluding dialogue_track, perspectives [{id, passage}]} using json.dumps(indent=2,ensure_ascii=False) plus newline.",
+    "readback": {
+      "G02": {
+        "perspective_ids": [
+          "CHAR-BOBBY-MITCHELL",
+          "CHAR-PHILLIP-PITTS"
+        ],
+        "fields_reviewed": [
+          "g",
+          "folios",
+          "title",
+          "opening",
+          "povs",
+          "pressure",
+          "home",
+          "away",
+          "continuity",
+          "elimination_coda"
+        ],
+        "both_principal_texts_match_story": true
+      },
+      "G03": {
+        "perspective_ids": [
+          "CHAR-KEVIN-ZEEK",
+          "CHAR-ZACH-WILSON"
+        ],
+        "fields_reviewed": [
+          "g",
+          "folios",
+          "title",
+          "opening",
+          "povs",
+          "pressure",
+          "home",
+          "away",
+          "continuity",
+          "score_correction_branch"
+        ],
+        "both_principal_texts_match_story": true
+      },
+      "G05": {
+        "perspective_ids": [
+          "CHAR-DAVID-BABB",
+          "CHAR-AUSTIN-BYARS"
+        ],
+        "fields_reviewed": [
+          "g",
+          "folios",
+          "title",
+          "opening",
+          "povs",
+          "pressure",
+          "home",
+          "away",
+          "continuity"
+        ],
+        "both_principal_texts_match_story": true
+      }
+    },
+    "advisory_raw": [
+      {
+        "at": "2026-11-30T16:13:25.828Z",
+        "id": "jk_rowling",
+        "chapter": "G05",
+        "response": "No convincing continuity or POV defect. Babb and Austin's exchange is logically coherent and builds on established motifs.",
+        "model": "qwen2.5-coder:7b"
+      },
+      {
+        "at": "2026-11-30T16:13:30.773Z",
+        "id": "jrr_tolkien",
+        "chapter": "G02",
+        "response": "**No convincing defect found.** Both POVs maintain the continuity of the scene, presenting clear visual details and interactions that support the proposed secondary world elements. The dialogue and actions are consistent with the characters' established personalities and the environment described.",
+        "model": "qwen2.5-coder:7b"
+      },
+      {
+        "at": "2026-11-30T16:13:34.317Z",
+        "id": "ursula_k_le_guin",
+        "chapter": "G03",
+        "response": "No POV defects or continuity issues identified.",
+        "model": "qwen2.5-coder:7b"
+      }
+    ],
+    "reconciled": {
+      "status": "CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+      "authority": "ADVISORY_ONLY",
+      "assignment_id": "W12-03-MONDAY-EXACT-G02-G03-G05",
+      "production": "memo-os",
+      "evidence_sha": "750c2fcb50c0d4236794c17f7d8dd844b645da0a7a00cefa9500e47bd14f08ad",
+      "decision_question": "Do the six revised narrative lenses, shared scenes and alternate endings preserve the assigned spatial, prop and knowledge boundaries?",
+      "selected_advisors": [
+        "jk_rowling",
+        "jrr_tolkien",
+        "ursula_k_le_guin"
+      ],
+      "synthesis": "The paired readings and corrective pass localized the fictional discovers to the characters present, planted the identifying gift tag, removed the invented wearable pin and kept the investigation props consistent. The structural and sporting gates remain distinct.",
+      "accepted": [
+        {
+          "id": "G02-PIN",
+          "advisor": "jrr_tolkien",
+          "observation": "The model reported no convincing defect. Host readback found a suddenly wearable brass nameplate at the branch exit.",
+          "source_anchor": "G02 opening and away branch",
+          "proposal": "The corrected exit uses Phillip’s muddy chins. Bobby remains externally observed on the bank.",
+          "decision": "ADAPT",
+          "rationale": "Removes drift between hull plate and wearable pin while retaining comic stakes."
+        },
+        {
+          "id": "G03-TAG",
+          "advisor": "ursula_k_le_guin",
+          "observation": "The model reported no convincing defect. Host identified possible confusion between the blank recipient line on the scorecard and the printed name in the payoff.",
+          "source_anchor": "G03 pressure and away",
+          "proposal": "Plant the yellow gift tag separately on the dome at arrival and identify it again at the payoff.",
+          "decision": "ADAPT",
+          "rationale": "Exact corrected opening and away payoff now name the yellow tag. Kevin’s welcome and Zach’s gift stay within their own perspectives."
+        },
+        {
+          "id": "G05-BOOK",
+          "advisor": "jk_rowling",
+          "observation": "The model reported no convincing defect. Host observed the false score label moved between wall, book and photo, and Austin had appeared to sit after declining the chair.",
+          "source_anchor": "G05 opening, Austin POV, pressure and home",
+          "proposal": "Keep the wall certificate and book caption distinct. Keep Austin standing, including during the signing.",
+          "decision": "ADAPT",
+          "rationale": "Final text places the false caption on a single book page and removes the unsupported sit-down."
+        }
+      ],
+      "dissent": [
+        {
+          "id": "PANEL-SCOPE",
+          "advisor": "jk_rowling",
+          "observation": "Three model outputs omitted arc and prop checks.",
+          "source_anchor": "Full chapter/POV inputs preceding the host corrections",
+          "proposal": "Treat general assurances as disposition of model reads only.",
+          "decision": "REJECT",
+          "rationale": "The human-readable record of specific defects and their corrected text controls this bounded producer review."
+        }
+      ],
+      "canon_promoted": false,
+      "umpire": "PENDING"
+    },
+    "outside_scope": [
+      "Independent Steward, source-history adjudication, character final raster and visual QA",
+      "Bobby remains an external-only portrayal in the supplied Bobby character passage.",
+      "Final branch selection and publication remain open."
+    ]
+  },
+  "production_specialists": {
+    "at": "2026-11-30T16:10:59.953Z",
+    "engine": "Bullpen ConsultEngine, local Ollama qwen2.5-coder:7b",
+    "review_kind": "Preproduction review of a text description. No raster inspected.",
+    "scoped_pages": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      21,
+      22,
+      23
+    ],
+    "advisory": {
+      "utc": "2026-11-30T16:10:59.953Z",
+      "responses": [
+        {
+          "slug": "the_pitching_coach",
+          "response": "**G02 P12–14**: The quadruped Mud/Bobby and one body three heads Snake/Phillip elements seem well-defined but could benefit from clearer visual separation. The expensive custom marsh skiff and inert crossbow need more attention to detail to convey their unique characters effectively. The old cabin, dock plank, tied boat, and waterline require subtle shading and texture enhancements to enhance realism. The footing in these frames is solid.\n\n**G03 P15–17**: Red/Kevin inviting Duckhook/Zach to the cabin for a birthday celebrations looks engaging. The two glasses, table, hearth, windows, and damaged golf bag add authenticity. The presence of distinct Duckhook six-iron in Red's backside provides visual interest. However, the non-graphic aftermath could be more detailed or animated to enhance the scene. The pre-existing owners with visible marks could be more clearly highlighted for emphasis.\n\n**G05 P21–23**: HMB/Austin investigating Babb’s ledger and receiving a contract with Babb could use more interaction dynamics. The frame could show Austin's facial expression and body language more clearly to convey his curiosity and determination. The private office environment at an unresolved LLC location is too generic and needs more detail to make it unique. The presence of Jackson should be referenced more explicitly to provide context. Overall, the framing looks solid with some fine-tuning needed.",
+          "error": null
+        },
+        {
+          "slug": "the_architect",
+          "response": "**G02 P12–14:** Assess framing around the quadruped and biped interactions. Ensure clear boundaries between entities, especially Mud/Bobby and Snake/Phillip. Verify ownership visibility on the custom marsh skiff and dock plank. Validate the conditional state of the old trap branch. \n\n**G03 P15–17:** Confirm the setup of the Red/Keivn cabin and the distinct items present. Ensure clarity in owner markings and hearth setting. Verify the state of the custom golf bag and Duckhook's golf club.\n\n**G05 P21–23:** Review the framing of Austin investigating Babb's ledger. Verify accessibility to the private office and legal status of the LLC. Confirm the resolution of Duckhook's presence and the actual playoff contract status. Ensure all elements are distinct and clearly framed.",
+          "error": null
+        }
+      ],
+      "synthesis": "**G02 P12–14:** Enhance visual separation of quadruped and biped elements, improve detail on custom marsh skiff and boat, add subtle shading to enhance realism.\n\n**G03 P15–17:** Maintain authenticity of setting, ensure clear markings on owned items, animate non-graphic aftermath to enhance scene.\n\n**G05 P21–23:** Show interaction dynamics, add facial expression and body language for Austin, provide explicit context for Jackson and LLC status.\n\n**Decision Needed:** Confirm evidence of visual enhancements and clarity needed, assess trade-offs for realism and engagement before finalizing."
+    },
+    "accepted": [
+      "Separate the three-neck silhouette from the quadruped hound; distinguish the commissioned craft and hull already tied at the dock.",
+      "Establish distinct ownership markers before the birthday confrontation and retain screen direction for bag and six-iron.",
+      "Use the private office ledger as a foreground discovery while holding the archive access unresolved."
+    ],
+    "superseded_or_rejected": [
+      "An exposed facial expression conflicts with HMB's concealed hood. Use his gauntlets, hood tilt and belt silhouette.",
+      "The trap belongs to the earlier G03 narrative, not the G02 swamp.",
+      "Jackson is a prior office and narrative callback only. Keep the G05 room bounded by archive materials, and treat its accusations and playoff offer as fiction.",
+      "No animation or added injury detail is called for. This is a nine-page portrait-PNG plan, with the collision and oblique non-graphic aftermath kept distinct."
+    ],
+    "sources": {
+      "page_register": "c5a8448d4744cc6265b18be53528c3c53f810ebf",
+      "atlas_routes": "980a0b632a3fd08d4ac36271accf5973ee746581",
+      "atlas_effective_controls": "55f7e82cf7e0bde68c90806f59d38e31f858b929",
+      "founder_addendum": "0a9b88913e165bd19a280c184196d5ff7ccc1309",
+      "manifest_template": "canon/characters/{identity}/REFERENCE_MANIFEST.yaml",
+      "presentation_template": "canon/characters/lineup_2026_10_18/{identity}.json",
+      "characters": [
+        {
+          "identity": "CHAR-BOBBY-MITCHELL",
+          "manifest_blob": "860f76ff09c78ca5d089f55ae5c1423beec02bf1",
+          "delta_blob": "364ea0d76928d3a37f7de3b7a6aefe55736131b9",
+          "primary_status": "SOURCE_BYTES_REQUIRED",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-PHILLIP-PITTS",
+          "manifest_blob": "549752edafea0b995faa975968e8b0fe02f9ffc0",
+          "delta_blob": "cc04dfd0126dfacc06a5a9bed376ea3b4f00651b",
+          "primary_status": "SOURCE_BYTES_VERIFIED_CANONICAL_MAIN",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-KEVIN-ZEEK",
+          "manifest_blob": "a8d6f5b4489ea491caffc767bbcc70278e8846a8",
+          "delta_blob": "c2a45d3e2f36ee01c0a077eecb171092f56871a3",
+          "primary_status": "SOURCE_BYTES_REQUIRED",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-ZACH-WILSON",
+          "manifest_blob": "b51fcdd6998bec820003b18808588541ca7a97cd",
+          "delta_blob": "c7f0f900646c03bb3fe7dbbdd84e1a78a2fb7fbf",
+          "primary_status": "SOURCE_BYTES_REQUIRED",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-DAVID-BABB",
+          "manifest_blob": "e0be3e4ee544b95429a2328deaa66a5c2ac096d2",
+          "delta_blob": "de7449b04540c522223b63afcb61a4c8694ff757",
+          "primary_status": "SOURCE_BYTES_REQUIRED",
+          "renderer_mount": "NOT_PROVEN"
+        },
+        {
+          "identity": "CHAR-AUSTIN-BYARS",
+          "manifest_blob": "5f5a7311b68248b21b4a6eb7d4d1e30ae7cb3e10",
+          "delta_blob": "86e32646ef9149ae7791010f0fb4a643e9a414d0",
+          "primary_status": "SOURCE_BYTES_VERIFIED_CANONICAL_MAIN",
+          "renderer_mount": "NOT_PROVEN"
+        }
+      ]
+    }
+  },
+  "final_pov_review": {
+    "at_utc": "2026-11-30T16:14:14.609450+00:00",
+    "manuscript_file_git_blob": "a3bcfd2e895df98c7cb62d55fe72f79ffca50af5",
+    "tested_scenes_sha256": "c24323faf5cf62eb289379647ba9a961d9cc1354c0670716d50507ae8f7d439c",
+    "scene_serialization": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+    "gate_git_blob": "1f84d07fede1e5e4dba8eb3dc085c8b73e8743c7",
+    "registry_git_blob": "30b490eece6bfcb7edafcb7d2a59c391d1a621d7",
+    "all_twelve_registered_owners": true,
+    "scene_errors": {
+      "W12-G01-CHAR-WILSON-LOOK": [],
+      "W12-G01-CHAR-JAKE-KALOPER": [],
+      "W12-G02-CHAR-BOBBY-MITCHELL": [],
+      "W12-G02-CHAR-PHILLIP-PITTS": [],
+      "W12-G03-CHAR-KEVIN-ZEEK": [],
+      "W12-G03-CHAR-ZACH-WILSON": [],
+      "W12-G04-CHAR-JORDAN-HOLLINGSHEAD": [],
+      "W12-G04-CHAR-BRANDON-PRYOR": [],
+      "W12-G05-CHAR-DAVID-BABB": [],
+      "W12-G05-CHAR-AUSTIN-BYARS": [],
+      "W12-G06-CHAR-BEN-WHIPPLE": [],
+      "W12-G06-CHAR-MANNING-WELTY": []
+    },
+    "negative_cases": {
+      "NON_OWNER_POV_FORBIDDEN": true,
+      "INSTITUTIONAL_OR_WITNESS_POV_FORBIDDEN": true,
+      "SHARED_WORLD_CONTEXT_REQUIRED": true,
+      "VERIFIED_EVENT_PROVENANCE_REQUIRED": true,
+      "RETIRED_INSTITUTIONAL_CHARACTER_IN_MANUSCRIPT": true
+    },
+    "passed": true,
+    "scope": "Schema and owner-role checks on actual manuscript fields. Literature, sports-fact acceptance, render and release have separate owners.",
+    "three_reviewed_stories_sha256_excluding_dialogue_track": "c497b7eabe1b2e605fa08287b403a0654d914fde682417b2d31718b2c5b6ebad",
+    "three_reviewed_story_scope": {
+      "order": [
+        "G02",
+        "G03",
+        "G05"
+      ],
+      "excluded_field": "dialogue_track",
+      "serialization": "Array of complete story objects in manuscript order, JSON UTF-8 sorted keys, compact separators, ensure_ascii=false."
+    },
+    "review_findings": {
+      "G02": "Bobby reads through physical action. The dry plank, launch wake, skiff tether and bell produce distinct conditional endings. Qualification and result remain independent gates.",
+      "G03": "Two birthday place settings and a borrowed club establish the props. The separate gift tag explains the reveal. Red owns the damaged set, Duckhook owns the six-iron, and no private office knowledge leaks.",
+      "G05": "Standing character posture and removal of the framed guarantee are consistent. A clipped label visibly falsifies the fictional pitch. Each perspective is confined to the private office and public Jackson history. The contract depends on a future draw."
+    }
+  },
+  "latest_prompt_review": {
+    "inklings": "HMB names the right to expose the fraud as his price. Separate demand, Babb’s answer, and any public evidence disclosure. The retainer remains private.",
+    "production": "Use readable action-to-reaction collages. If a beat needs a page turn, give the insert a stable ID and update the count, adjacent pages and branch plans."
+  },
+  "gate": {
+    "provider": "All six ESPN winner flags were undecided at the Monday-morning check. See W12_MONDAY_TRUTH_PLANE_OBSERVATION_2026-11-30.json.",
+    "selected_results": 0,
+    "steward_fact_lock": "PENDING",
+    "formal_render_approval": false,
+    "native_candidates_inspected": 0,
+    "next": "Reconcile final ESPN data with Flaim, retain the independent Steward acceptance/Fact Lock receipt, select supported branches and secure the required reference and page approvals before inspecting authorized native PNGs at full and phone size."
+  }
+}

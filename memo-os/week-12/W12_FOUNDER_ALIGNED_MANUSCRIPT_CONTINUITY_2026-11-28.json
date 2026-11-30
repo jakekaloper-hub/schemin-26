@@ -1,6 +1,6 @@
 {
   "schema": "schemin26.week12.result_neutral_manuscript_alignment.v1",
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "source_head": "dbe9302aab1fbcb336be6a4e6740c51916e80e2c",
   "status": "HOST_AUTHORED_FOUNDER_ALIGNED_PREPRODUCTION_DRAFT_NOT_STORY_LOCK",
   "source_paths": [
@@ -74,47 +74,82 @@
         14
       ],
       "title": "The bank knows its own",
-      "opening": "Mist covered the water, but it could not hide the old boards of the hunting cabin. One newer plank lay among the dark timber of the dock; the half-sunken boat still pulled gently at its tether. Bobby waited on the raised bank. Phillip approached with three heads watching the cabin, water and ground in turn, all carried by one body. “After last week, you must be feeling dangerous.” Bobby gave him a long look. “You came all this way to ask?” The water moved beneath the dock. Phillip had expected a short visit; the swamp had offered no such promise.",
+      "opening": "The fog gave Phillip back his running lights one by one. Then the cabin showed up, high on the bank. His new launch wore a brass nameplate, oxblood upholstery and a windscreen cut in three scallops. The crossbow rode in its fitted case. Beside the dock, an old skiff lay half full of water. Bobby stood on the single pale plank. “Beautiful boat,” he called. “Shame about the last six feet.”",
       "povs": [
         [
           "CHAR-BOBBY-MITCHELL",
-          "External observable posture and territorial familiarity; no unlicensed interior monologue."
+          "Bobby’s wet ears stood out against the pale plank. He let the launch come all the way in before he called it beautiful. When its wake pulled the skiff against the tether, he glanced down once. Water ran through the gap between the boards. His paws stayed dry."
         ],
         [
           "CHAR-PHILLIP-PITTS",
-          "Confidence and postseason ambition; three viewpoints must coordinate one body's choices."
+          "Phillip had paid extra for the third scallop in the windscreen. He liked seeing the whole bank at once. From the launch he could see a cabin, a bell and a particularly smug pair of dry ears. It took the lap of his own wake against the old skiff to make him look at what the ears were standing on."
         ]
       ],
-      "pressure": "P13 confrontation uses the same bank, dock and waterline; environmental challenge or combat remains subject to exact action review.",
-      "home": "Mud Dogs earns spoiler victory through familiarity and resolve; no new flood or permanent route.",
-      "away": "TDS earns victory by overcoming the challenge without repeating Chins' wrong-turn plot; no invented injury or elimination.",
-      "continuity": "W11 sign/flood/postcard remain separate outpost; boat tie and waterline stable; no historical Losers Beach counts inferred.",
+      "pressure": "“We spent all that time on Losers Beach in ’24 and never settled lunch,” Bobby called. “Last one to the supper bell buys.” Phillip’s wake reached the sunken skiff a moment after he cut the motor. Its tether pulled taut. Water sheeted over the dark boards. The pale plank under Bobby stayed dry. “You knew it would do that.” Bobby stepped onto the raised bank. “I put that board in.” For the first time all morning, all three heads looked at the same thing.",
+      "home": "The bell rang while Phillip was still deciding where to leave the launch. Bobby stood under it, water dripping from one ear. He waited until the boat settled, then came back down the bank to show his guest the good board. “Next time,” Phillip said, “I’m arriving on foot.” Bobby looked all the way along him. “I’d buy a ticket for that.”",
+      "away": "Phillip left the expensive boat where it was. While Bobby watched the launch drift clear of the wreck, Phillip took the pale board to the cabin. The supper bell rang. Bobby turned. All three of Phillip’s chins were muddy. “All that money,” Bobby said, “and you came up dirty.” Three heads considered it. “Worth it.” Bobby let the bell finish ringing.",
+      "continuity": "Oxblood launch and cased crossbow are proposed props. Preserve one Snake body, three heads and quadruped Mud. The new launch and the tethered wreck are two vessels. The bright board and waterline stay on the same side of the dock. G02 is separate from the Week 11 outpost. Losers Beach is conditional.",
       "dialogue_track": {
-        "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+        "status": "FICTIONAL_BRANCHING_DRAFT",
+        "authority": "Fictional dialogue in the two principals’ voices. Both outcomes await Fact Lock.",
         "opening": [
           [
-            "CHAR-PHILLIP-PITTS",
-            "After last week, you must be feeling dangerous."
+            "CHAR-BOBBY-MITCHELL",
+            "Beautiful boat,"
           ],
           [
             "CHAR-BOBBY-MITCHELL",
-            "You came all this way to ask?"
+            "Shame about the last six feet."
           ]
         ],
         "pressure": [
           [
-            "CHAR-PHILLIP-PITTS",
-            "Three weeks. I'm not spending them looking backward."
+            "CHAR-BOBBY-MITCHELL",
+            "We spent all that time on Losers Beach in ’24 and never settled lunch,"
           ],
           [
             "CHAR-BOBBY-MITCHELL",
-            "You're already looking at the wrong thing."
+            "Last one to the supper bell buys."
+          ],
+          [
+            "CHAR-PHILLIP-PITTS",
+            "You knew it would do that."
+          ],
+          [
+            "CHAR-BOBBY-MITCHELL",
+            "I put that board in."
           ]
         ],
-        "nonverbal": null,
-        "payoff": "Held until accepted result; no selected outcome.",
-        "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
-      }
+        "home": [
+          [
+            "CHAR-PHILLIP-PITTS",
+            "Next time,"
+          ],
+          [
+            "CHAR-PHILLIP-PITTS",
+            "I’m arriving on foot."
+          ],
+          [
+            "CHAR-BOBBY-MITCHELL",
+            "I’d buy a ticket for that."
+          ]
+        ],
+        "away": [
+          [
+            "CHAR-BOBBY-MITCHELL",
+            "All that money,"
+          ],
+          [
+            "CHAR-BOBBY-MITCHELL",
+            "and you came up dirty."
+          ],
+          [
+            "CHAR-PHILLIP-PITTS",
+            "Worth it."
+          ]
+        ]
+      },
+      "elimination_coda": "Only with a verified Snake win and mathematical elimination, replace the final sentence with this coda: Bobby waited for the last note. Then he took his towel from the nail beside the cabin door and followed the bank toward Losers Beach. Sand shook from the old towel as he went."
     },
     {
       "g": "G03",
@@ -124,47 +159,66 @@
         17
       ],
       "title": "A toast in the hills",
-      "opening": "The cabin windows were warm against the cold hillside. Zach shook the wind from his shoulders and accepted the invitation without a purchase agreement. Kevin had set two glasses on the old table. “To the chairman,” he said. “And to David, wherever he's found a chair.” Zach laughed. “Preferably one with a view.” They toasted victories and the peculiar trouble of winning an argument with Babb. A gust struck the shutters. Kevin looked toward the room's far side, then back at his guest. Zach noticed the pause, but not its meaning. The evening had begun courteously enough.",
+      "opening": "There were two glasses on Kevin’s birthday table. Zach had brought a third place setting, a silver burger dome tied with a birthday ribbon. A yellow gift tag lay face down against it. His six-iron, identifiable by a green grip wrap, leaned beside Kevin’s monogrammed golf bag. “To the chairman,” Kevin said, raising his glass. Kevin passed him the glass with the warmer stem. Zach touched rims. “Birthday boy gets the first look.” Outside, wind rattled a shutter. Inside, Kevin took his time untying the bow.",
       "povs": [
         [
           "CHAR-KEVIN-ZEEK",
-          "Hosts celebration and conceals his fictional intent; rivalry memory does not establish a historical cabin event."
+          "Kevin had bought the good candles. For one evening he could raise a glass to the new chairman and still expect to be the man everyone sang to. Zach had remembered his birthday. It was the restaurant dome that bothered him. Nobody brought their own place setting to a birthday unless they wanted an audience."
         ],
         [
           "CHAR-ZACH-WILSON",
-          "Accepts invitation in good faith; observes hesitation and remains alert, no knowledge of LLC private meeting."
+          "Zach had kept that Week 10 scorecard long after the grease dried. At first he had kept it because throwing it out felt like losing twice. Walking into the warm cabin, he discovered a second use for it. The laugh he wanted from Kevin was the one laugh his little present could never buy."
         ]
       ],
-      "pressure": "P16 toast becomes uneasy, use table/hearth/windows from stable interior; deceptive intent abstract only.",
-      "home": "Red's fictional deception succeeds, Duckhook confined as requested; no mechanism, durable confinement or future availability lock without later continuity ruling.",
-      "away": "Duckhook recognizes the deception and avoids it; no automatic change in corporate position.",
-      "continuity": "W11 corporate takeover selected fiction; W8 Red loss and prior competitive memories, no unsupported personal quotations; G05 parallel but private.",
+      "pressure": "Under the dome lay a burger on china. Under the china Kevin found a folded Week 10 scorecard. His Majesty’s Blood, 208.76. Dr. Duckhook, 127.67. Zach had saved the grease-stained thing. “You kept the receipt?” Kevin asked. “I’ve been waiting for somewhere to send the plate.” Kevin set his glass down. He turned the scorecard over. The line for the next recipient was blank.",
+      "home": "Kevin folded the card around the burger and put it back in Zach’s hands. “On my birthday I get to send something back.” Zach stood by the door with the parcel against his shirt. Kevin blew out the candle, retrieved his bag and slid the green-gripped iron across the floor to its owner. “You forgot the tip.”",
+      "away": "Kevin found his own name on the yellow gift tag. “A two-hundred burger. On my birthday.” Zach smiled. Kevin caught his lapel. The table slid, the candle went out, and Zach shoved him back into the clubs. The custom bag buckled with a costly crack. When Kevin rose, sore and furious, the green grip of Zach’s six-iron stuck out behind his backside. He saw it in the dark window. “You’re paying for the bag.” Zach’s smile went first.",
+      "continuity": "Double occasion: Kevin’s birthday and Zach’s chairmanship. Kevin owns the monogrammed bag and damaged set. Zach owns the loose green-wrapped six-iron. Red is hurt and upright in the away ending. Carry pain and equipment damage into the next approved beat; longer consequences require review. Birthday provenance is Founder-supplied. The trap draft is superseded in both current branches.",
       "dialogue_track": {
-        "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+        "status": "FICTIONAL_BRANCHING_DRAFT",
+        "authority": "Fictional dialogue in the two principals’ voices. Both outcomes await Fact Lock.",
         "opening": [
           [
             "CHAR-KEVIN-ZEEK",
-            "To the chairman. And to David, wherever he's found a chair."
+            "To the chairman,"
           ],
           [
             "CHAR-ZACH-WILSON",
-            "Preferably one with a view."
+            "Birthday boy gets the first look."
           ]
         ],
         "pressure": [
           [
+            "CHAR-KEVIN-ZEEK",
+            "You kept the receipt?"
+          ],
+          [
             "CHAR-ZACH-WILSON",
-            "You didn't invite me all the way out here just to congratulate me."
+            "I’ve been waiting for somewhere to send the plate."
+          ]
+        ],
+        "home": [
+          [
+            "CHAR-KEVIN-ZEEK",
+            "On my birthday I get to send something back."
           ],
           [
             "CHAR-KEVIN-ZEEK",
-            "Not every invitation needs a purchase agreement."
+            "You forgot the tip."
           ]
         ],
-        "nonverbal": null,
-        "payoff": "Held until accepted result; no selected outcome.",
-        "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
-      }
+        "away": [
+          [
+            "CHAR-KEVIN-ZEEK",
+            "A two-hundred burger. On my birthday."
+          ],
+          [
+            "CHAR-KEVIN-ZEEK",
+            "You’re paying for the bag."
+          ]
+        ]
+      },
+      "score_correction_branch": "Duckhook win below 200 after correction: use the historical Week 10 card as a failed gift returned by Kevin. Replace the 200-point taunt with “You brought me your leftovers?” Retain the cabin clash and equipment consequence without attributing 200 to Duckhook."
     },
     {
       "g": "G04",
@@ -232,50 +286,68 @@
         23
       ],
       "title": "The other office",
-      "opening": "Babb had not brought Austin to Jackson. The old records in this room had outlasted more than one arrangement, and the desk had no new name on it. Duckhook's place on the rival board was unmistakable. The reigning champion regarded it without removing the Belt. “You invited me here to talk about Zach?” Babb opened a folder. “I invited you to talk about the next time one of us sees him.” He let the offer rest between them. Austin looked at the papers, then at Babb. “And what do you expect in return?” Neither had yet agreed to anything.",
+      "opening": "Babb had placed a visitor’s chair in front of the best-lit frame in his underground office. Austin stayed on his feet, the Belt at his hip. In the frame was a handsome certificate: THE CHAIRMAN’S GUARANTEE. Austin read the signature and then the date. “You signed this after the Jackson vote.” Babb adjusted the visitor’s chair by an inch. “I’ve still got an office.” Austin looked up. “That wasn’t my question.”",
       "povs": [
         [
           "CHAR-DAVID-BABB",
-          "Seeks leverage after W11 Jackson ouster; old archive represents agency beyond office title."
+          "David had kept the room because it was the one place nobody could vote him out of his chair. He had expected Austin to sit where the framed guarantee would catch his eye. He had even angled the lamp himself. He hadn’t counted on the champion reading the date."
         ],
         [
           "CHAR-AUSTIN-BYARS",
-          "Weighs fictional alliance while retaining Belt; no knowledge of Red's cabin invitation."
+          "Austin remembered the margin less clearly than he remembered Babb after that Week 4 loss. But he knew whose number was larger. One crooked paper caption had done a lot of work on this page. He wanted Babb to lift it himself. When Babb chose to cover the score with an envelope, Austin finally understood the price of the envelope."
         ]
       ],
-      "pressure": "P22 negotiation and fictional investment offer; no real transaction, detailed confinement plan or claim of postseason matchup.",
-      "home": "LLC wins, both appear pleased with conditional alliance; no guaranteed future opponent or asset transfer in canon.",
-      "away": "HMB wins, symbolic double-cross and proposed confinement/ticket; no operational mechanism, actual elimination, or permanent state without approval.",
-      "continuity": "Archive not Jackson; W2 boardroom damage and W3 Storm City barriers not physically transplanted; G03 private knowledge firewall.",
+      "pressure": "Babb opened the pitch book. A strip marked HOUSE VICTORY was clipped over the Week 4 scorecard. Austin lifted the strip. His own 177.32 stood beside the LLC’s 138.87. “I was there for this one.” Babb slid a sealed retainer across the open page, covering the score. “Fine. You want an honest job? If Zach draws you on Playoff Island, I want you to knock him out.” Austin looked at the seal. Same chairman’s stamp.",
+      "home": "“I’ll take the job if the draw gives me Zach,” Austin said. “But I sign as myself.” Babb produced a pen before the champion finished speaking. Austin turned the retainer sideways and made Babb sign his own name, too. For the first time since Austin had come in, the paper between them carried two signatures a man could stand behind. Babb leaned back in his chair. This time it fitted.",
+      "away": "Austin slid the guarantee from its frame and pocketed it with the sealed retainer. Babb smiled until the champion took the false caption as well. “That comes with the job?” “That *is* the job.” Austin left the old score uncovered. From the threshold he could see Babb alone inside the stone room, the visitor’s chair still pulled out. On its seat lay the decorative Losers Beach ticket that had been tucked in the pitch book. Babb shut the door himself.",
+      "continuity": "HMB keeps the Belt. Babb controls this private dungeon office; Duckhook holds the fictional Jackson chairmanship. The guarantee, false caption, retainer and ticket are invented scene props. The hire is a conditional sporting contract; the bracket remains open. Neither room learns the other room’s private exchange.",
       "dialogue_track": {
-        "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+        "status": "FICTIONAL_BRANCHING_DRAFT",
+        "authority": "Fictional dialogue in the two principals’ voices. Both outcomes await Fact Lock.",
         "opening": [
           [
             "CHAR-AUSTIN-BYARS",
-            "You invited me here to talk about Zach?"
+            "You signed this after the Jackson vote."
           ],
           [
             "CHAR-DAVID-BABB",
-            "I invited you to talk about the next time one of us sees him."
+            "I’ve still got an office."
           ],
           [
             "CHAR-AUSTIN-BYARS",
-            "And what do you expect in return?"
+            "That wasn’t my question."
           ]
         ],
         "pressure": [
           [
+            "CHAR-AUSTIN-BYARS",
+            "I was there for this one."
+          ],
+          [
             "CHAR-DAVID-BABB",
-            "I'm offering you a reason to listen."
+            "Fine. You want an honest job? If Zach draws you on Playoff Island, I want you to knock him out."
+          ]
+        ],
+        "home": [
+          [
+            "CHAR-AUSTIN-BYARS",
+            "I’ll take the job if the draw gives me Zach,"
           ],
           [
             "CHAR-AUSTIN-BYARS",
-            "That isn't the same as giving me a reason to agree."
+            "But I sign as myself."
           ]
         ],
-        "nonverbal": null,
-        "payoff": "Held until accepted result; no selected outcome.",
-        "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+        "away": [
+          [
+            "CHAR-DAVID-BABB",
+            "That comes with the job?"
+          ],
+          [
+            "CHAR-AUSTIN-BYARS",
+            "That *is* the job."
+          ]
+        ]
       }
     },
     {
@@ -336,7 +408,7 @@
         "HMB wins"
       ]
     ],
-    "hold": "Any confinement continuation into W13/14 needs separate continuity bridge; no durable absence inferred."
+    "hold": "Preserve the four independent result combinations. Red's injuries and damaged equipment only carry from the approved away ending. Babb's private retainer concerns a possible playoff fixture. Future appearance changes require a continuity review."
   },
   "checks": {
     "six_openings": 6,
@@ -353,8 +425,10 @@
     "pov_gate_structural_pass": 12,
     "pov_gate_negative_pass": 5,
     "historical_prop_review_locations": 6,
-    "current_revision_pov_gate_executed": false,
-    "literary_revision_count": 4
+    "current_revision_pov_gate_executed": true,
+    "literary_revision_count": 4,
+    "current_pov_pass": 12,
+    "current_negative_pass": 5
   },
   "principal_narrative_candidates": [
     {
@@ -415,7 +489,7 @@
       "world_context_status": "EXISTING_CANDIDATE_NOT_ACTIVE_VENUE",
       "story_time_cutoff": "2026 Week 11 settled narrative / Week 12 pre-encounter; no W12 outcome",
       "real_owner_boundary_note": "Fictional character prose; not real owner statements, private thoughts or verified real-world events.",
-      "manuscript_text": "Bobby stood on the raised bank beside the old cabin. His attention followed the visitor from the tree line toward the dock. The tether shifted as water stirred inside the weathered boat. The hound remained on familiar ground."
+      "manuscript_text": "Bobby’s wet ears stood out against the pale plank. He let the launch come all the way in before he called it beautiful. When its wake pulled the skiff against the tether, he glanced down once. Water ran through the gap between the boards. His paws stayed dry."
     },
     {
       "scene_id": "W12-G02-CHAR-PHILLIP-PITTS",
@@ -435,7 +509,7 @@
       "world_context_status": "EXISTING_CANDIDATE_NOT_ACTIVE_VENUE",
       "story_time_cutoff": "2026 Week 11 settled narrative / Week 12 pre-encounter; no W12 outcome",
       "real_owner_boundary_note": "Fictional character prose; not real owner statements, private thoughts or verified real-world events.",
-      "manuscript_text": "Phillip had come expecting a shorter encounter than the swamp seemed willing to offer. Three heads surveyed the water, bank and cabin from one body. The newer plank in the weathered dock drew his attention. Bobby's familiarity was visible; what the hound intended was not."
+      "manuscript_text": "Phillip had paid extra for the third scallop in the windscreen. He liked seeing the whole bank at once. From the launch he could see a cabin, a bell and a particularly smug pair of dry ears. It took the lap of his own wake against the old skiff to make him look at what the ears were standing on."
     },
     {
       "scene_id": "W12-G03-CHAR-KEVIN-ZEEK",
@@ -455,7 +529,7 @@
       "world_context_status": "EXISTING_CANDIDATE_NOT_ACTIVE_VENUE",
       "story_time_cutoff": "2026 Week 11 settled narrative / Week 12 pre-encounter; no W12 outcome",
       "real_owner_boundary_note": "Fictional character prose; not real owner statements, private thoughts or verified real-world events.",
-      "manuscript_text": "Kevin had prepared two glasses in a room accustomed to quieter gatherings. Zach's appointment offered a reason for a toast, and the rivalry offered enough to talk about. When the wind struck the shutters, Kevin watched his guest rather than the window. The invitation had another purpose, but nothing in the room yet settled its outcome."
+      "manuscript_text": "Kevin had bought the good candles. For one evening he could raise a glass to the new chairman and still expect to be the man everyone sang to. Zach had remembered his birthday. It was the restaurant dome that bothered him. Nobody brought their own place setting to a birthday unless they wanted an audience."
     },
     {
       "scene_id": "W12-G03-CHAR-ZACH-WILSON",
@@ -475,7 +549,7 @@
       "world_context_status": "EXISTING_CANDIDATE_NOT_ACTIVE_VENUE",
       "story_time_cutoff": "2026 Week 11 settled narrative / Week 12 pre-encounter; no W12 outcome",
       "real_owner_boundary_note": "Fictional character prose; not real owner statements, private thoughts or verified real-world events.",
-      "manuscript_text": "Zach had accepted a celebration, not another negotiation. The warm windows and old table made the cabin seem welcoming. Kevin's pause caught his attention. A hesitation was not evidence of a particular scheme. Zach watched Kevin over the rim of his glass."
+      "manuscript_text": "Zach had kept that Week 10 scorecard long after the grease dried. At first he had kept it because throwing it out felt like losing twice. Walking into the warm cabin, he discovered a second use for it. The laugh he wanted from Kevin was the one laugh his little present could never buy."
     },
     {
       "scene_id": "W12-G04-CHAR-JORDAN-HOLLINGSHEAD",
@@ -535,7 +609,7 @@
       "world_context_status": "EXISTING_CANDIDATE_NOT_ACTIVE_VENUE",
       "story_time_cutoff": "2026 Week 11 settled narrative / Week 12 pre-encounter; no W12 outcome",
       "real_owner_boundary_note": "Fictional character prose; not real owner statements, private thoughts or verified real-world events.",
-      "manuscript_text": "Babb looked from the old ledgers to Duckhook's place on the rivalry board. The room offered a setting for a conversation separate from Jackson's executive office. Austin had come at his invitation, and Babb wanted an agreement, not an assurance that another meeting with Zach was inevitable. For now, his attention remained on the man across the desk."
+      "manuscript_text": "David had kept the room because it was the one place nobody could vote him out of his chair. He had expected Austin to sit where the framed guarantee would catch his eye. He had even angled the lamp himself. He hadn’t counted on the champion reading the date."
     },
     {
       "scene_id": "W12-G05-CHAR-AUSTIN-BYARS",
@@ -555,7 +629,7 @@
       "world_context_status": "EXISTING_CANDIDATE_NOT_ACTIVE_VENUE",
       "story_time_cutoff": "2026 Week 11 settled narrative / Week 12 pre-encounter; no W12 outcome",
       "real_owner_boundary_note": "Fictional character prose; not real owner statements, private thoughts or verified real-world events.",
-      "manuscript_text": "Austin regarded the offered arrangement without surrendering the distinction between an invitation and an agreement. The Belt remained with him. Babb's papers showed only what Babb chose to present. Austin looked from the folder to his host. The champion had not yet committed to the proposed alliance."
+      "manuscript_text": "Austin remembered the margin less clearly than he remembered Babb after that Week 4 loss. But he knew whose number was larger. One crooked paper caption had done a lot of work on this page. He wanted Babb to lift it himself. When Babb chose to cover the score with an envelope, Austin finally understood the price of the envelope."
     },
     {
       "scene_id": "W12-G06-CHAR-BEN-WHIPPLE",
@@ -780,7 +854,7 @@
     ]
   },
   "literary_review": {
-    "status": "HOST_REVISED_CANDIDATE_REQUIRES_INDEPENDENT_REVIEW_AND_CURRENT_POV_REGRESSION",
+    "status": "UPDATED_NOV30_SEE_REVISION_AND_RECEIPTS",
     "source_blob": "8cb8987b49a94e691d72f7c4257e79bff5b098d8",
     "actual_local_consultation": {
       "board": "Beat Writer / Pitching Coach 2/2",
@@ -818,9 +892,97 @@
       "twelve_conditional_branches_unchanged": true
     },
     "prior_gate_receipt_applies_to": "Pre-revision passage set; retained as historical evidence",
-    "current_gate_status": "NOT_RUN_REMOTE_COMMAND_REJECTED",
+    "current_gate_status": "NOV30_12_OF_12_STRUCTURAL_PASS",
     "limitations": [
       "The previous 12/12 structural pass is not a certification of the revised text. A remote verification attempt was rejected by the tool; no workaround attempted."
     ]
+  },
+  "revision_2026_11_30": {
+    "prior_blob": "58030713456565b1033f3cf69b7008bbb0432eb2",
+    "founder_direction": "W12_FOUNDER_G02_G03_G05_SCENE_ADDENDUM_2026-11-30.md",
+    "source_notes": {
+      "G02": {
+        "intake": "W12_G02_FOUNDER_INTAKE_2026-11-25.md",
+        "fact": "In 2024 Snake and Mud missed the seven-team field and both played Week 15 consolation games, against different opponents. Snake (6–8, seed 9) lost to Chins 122.28–82.48; Mud (4–10, seed 10) beat Looks Don’t Lose 152.28–103.36. Both slots also played in the 2019 consolation ladder under earlier names. Personal attribution for 2019 is unresolved.",
+        "sources": [
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=15&seasonId=2024",
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=14&seasonId=2019",
+          "W12_TWELVE_OWNER_W1_W11_SPORTS_CHRONOLOGY_2026-11-25.json",
+          "../../living-novel/history/OWNER_LINEAGE.md"
+        ],
+        "elimination": "Conditional on an accepted Week 12 loss: 3–9 plus two possible wins yields at most 5–9. Seven clubs have six or more wins, including division rival DK. A verified loss closes both routes. Standings remain provisional until accepted.",
+        "scope": "2024 account continuity corroborated by mTeam. Losers Beach is the fictional location representing the consolation ladder. The lunch conversation is fictional."
+      },
+      "G03": {
+        "intake": "W12_G03_FOUNDER_INTAKE_2026-11-25.md",
+        "fact": "In Week 10 HMB beat Duckhook 208.76–127.67. In Week 4 Red beat Duckhook 164.08–128.36. Birthday is Founder-supplied. Week 12 200-plus lettering and victory branch require accepted score.",
+        "sources": [
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=4&seasonId=2026",
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=10&seasonId=2026"
+        ],
+        "scope": "The original scorecard under the plate is a proposed fictional prop. Both updated outcomes supersede the old trap draft."
+      },
+      "G05": {
+        "intake": "W12_G05_FOUNDER_INTAKE_2026-11-25.md",
+        "fact": "HMB beat LLC 177.32–138.87 in Week 4. Duckhook beat LLC 173.01–127.60 in Week 11. The chairmanship changed in the Week 11 story.",
+        "sources": [
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=4&seasonId=2026",
+          "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=11&seasonId=2026",
+          "../week-11/preproduction/W11_RESULT_LOCKED_SIX_STORYLINES_DIRECTORS_CUT_2026-11-24.md"
+        ],
+        "scope": "The post-ouster guarantee and false victory strip are two fictional discoveries. The concealed ledger score and prior ouster provide different kinds of evidence. The conditional offer concerns a sporting elimination only."
+      }
+    },
+    "reviews": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+    "selection": "UNSELECTED",
+    "supersession": "The three revised stories and their six perspectives replace the corresponding Nov 28 drafts. P17 now has birthday endings for either result. The trap branch survives in Git history only.",
+    "historical_source_ref": "9f08e98cf9d58a1bb5341bcdde569c9c509f0a9c"
+  },
+  "pov_gate_receipt_nov30": {
+    "at_utc": "2026-11-30T16:14:14.609450+00:00",
+    "manuscript_file_git_blob": "a3bcfd2e895df98c7cb62d55fe72f79ffca50af5",
+    "tested_scenes_sha256": "c24323faf5cf62eb289379647ba9a961d9cc1354c0670716d50507ae8f7d439c",
+    "scene_serialization": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+    "gate_git_blob": "1f84d07fede1e5e4dba8eb3dc085c8b73e8743c7",
+    "registry_git_blob": "30b490eece6bfcb7edafcb7d2a59c391d1a621d7",
+    "all_twelve_registered_owners": true,
+    "scene_errors": {
+      "W12-G01-CHAR-WILSON-LOOK": [],
+      "W12-G01-CHAR-JAKE-KALOPER": [],
+      "W12-G02-CHAR-BOBBY-MITCHELL": [],
+      "W12-G02-CHAR-PHILLIP-PITTS": [],
+      "W12-G03-CHAR-KEVIN-ZEEK": [],
+      "W12-G03-CHAR-ZACH-WILSON": [],
+      "W12-G04-CHAR-JORDAN-HOLLINGSHEAD": [],
+      "W12-G04-CHAR-BRANDON-PRYOR": [],
+      "W12-G05-CHAR-DAVID-BABB": [],
+      "W12-G05-CHAR-AUSTIN-BYARS": [],
+      "W12-G06-CHAR-BEN-WHIPPLE": [],
+      "W12-G06-CHAR-MANNING-WELTY": []
+    },
+    "negative_cases": {
+      "NON_OWNER_POV_FORBIDDEN": true,
+      "INSTITUTIONAL_OR_WITNESS_POV_FORBIDDEN": true,
+      "SHARED_WORLD_CONTEXT_REQUIRED": true,
+      "VERIFIED_EVENT_PROVENANCE_REQUIRED": true,
+      "RETIRED_INSTITUTIONAL_CHARACTER_IN_MANUSCRIPT": true
+    },
+    "passed": true,
+    "scope": "Schema and owner-role checks on actual manuscript fields. Literature, sports-fact acceptance, render and release have separate owners.",
+    "three_reviewed_stories_sha256_excluding_dialogue_track": "c497b7eabe1b2e605fa08287b403a0654d914fde682417b2d31718b2c5b6ebad",
+    "three_reviewed_story_scope": {
+      "order": [
+        "G02",
+        "G03",
+        "G05"
+      ],
+      "excluded_field": "dialogue_track",
+      "serialization": "Array of complete story objects in manuscript order, JSON UTF-8 sorted keys, compact separators, ensure_ascii=false."
+    },
+    "review_findings": {
+      "G02": "Bobby reads through physical action. The dry plank, launch wake, skiff tether and bell produce distinct conditional endings. Qualification and result remain independent gates.",
+      "G03": "Two birthday place settings and a borrowed club establish the props. The separate gift tag explains the reveal. Red owns the damaged set, Duckhook owns the six-iron, and no private office knowledge leaks.",
+      "G05": "Standing character posture and removal of the framed guarantee are consistent. A clipped label visibly falsifies the fictional pitch. Each perspective is confined to the private office and public Jackson history. The contract depends on a future draw."
+    }
   }
 }

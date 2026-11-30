@@ -8,7 +8,8 @@
 
 ## November 30 Founder scene additions
 
-[The G02/G03/G05 Bullpen production addendum](W12_FOUNDER_G02_G03_G05_SCENE_ADDENDUM_2026-11-30.md) records new Founder direction for the swamp confrontation, Red Leopards’ birthday cabin and HMB’s investigation of the LLC’s fictional fraud. It supersedes the provisional trap payoff only after the G03 conditional manuscript and page packets are revised. Outcomes and Mud Dogs’ playoff elimination remain subject to final provider and Steward evidence. Historical owner attribution, Atlas access and character source bindings remain open.
+[Director’s cut and latest Founder direction](W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md) · [Review receipts](W12_SCENE_REVISION_REVIEWS_2026-11-30.json) · [34-page working register](W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json). Nine packets and six perspectives have revised drafts. Both G03 endings supersede the old trap. Both outcomes remain open in all three scenes. G05’s new price for the private playoff job and any folio expansion are next-pass directions.
+
 
 ## Monday morning Sports Desk · November 30, 10:45 a.m. Eastern
 
