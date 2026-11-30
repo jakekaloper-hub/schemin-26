@@ -6,10 +6,6 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
-## November 30 · Reader-facing league names
-
-The six matchup menus now use each team’s complete current league name. The page preview expands short team labels in captions, scoreboard lettering, reader copy and accessible illustration labels. The internal chapter and page identifiers still bind the same packets and outcomes. The prior phone screenshots predate the name change, so visual lettering review remains open. [Current page preview](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Proof state](production-evidence/matchup-proof-2026-11-30/receipt.json)
-
 ## November 30 · Monday Bullpen resume
 
 The working manuscripts now carry the clearing’s two injury endings, the birthday cabin’s under-200 ending and Austin’s losing $14 ticket in Babb’s office. An independent reader checked the revisions. All six Week 12 outcomes remain open. The 12:52 p.m. Eastern check matched all twelve scores across ESPN and Flaim. [Six working chapters](W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md) · [Conditional phone storyboard](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Bullpen receipt](production-evidence/resume-2026-11-30/closer.json) · [Editorial readback](production-evidence/resume-2026-11-30/second-reader.json) · [34-page composition audit](production-evidence/resume-2026-11-30/composition-pass.json) · [Source capture](production-evidence/resume-2026-11-30/sports.json)

@@ -103,14 +103,7 @@ class FolioBoard(HTMLParser):
 def check_files(directory, proof, html_name, html_path):
     for name, expected in proof["files"].items():
         path = html_path if name == html_name else directory / name
-        current = proof.get("reader_name_expansion")
-        if name == html_name and current:
-            require(current["current_html_sha256"] == digest(path),
-                    f"{name} differs from reader name presentation")
-            require(current["status"] == "VISUAL_RECHECK_PENDING",
-                    "reader name presentation needs visual review")
-        else:
-            require(digest(path) == expected, f"{name} differs from active composition proof")
+        require(digest(path) == expected, f"{name} differs from active composition proof")
     require(html_name in proof["files"], f"missing {html_name} proof hash")
 
 
@@ -243,18 +236,14 @@ def check_checkpoint(week):
     require(digest(week / MANUSCRIPT) == reviewed["tested_manuscript_bytes_sha256"], "current manuscript review digest")
     browser = mr[audit.get("current_browser_recheck", "g05_week4_jameson_exhibit_revision")]["browser_recheck"]
     combinations = prod(len(match.pages[page_ids[s["folios"][-1] - 1]]) for s in stories["stories"])
-    current_names = mr.get("reader_name_expansion")
-    active_html_sha = current_names["current_html_sha256"] if current_names else digest(week / MATCHUP_HTML)
-    require(browser["rendered_html_sha256"] == mr["files"]["storyboard.html"]
-            and active_html_sha == digest(week / MATCHUP_HTML) and browser["width"] == 390
+    require(browser["rendered_html_sha256"] == digest(week / MATCHUP_HTML) and browser["width"] == 390
             and browser["branch_combinations"] == combinations
             and browser["verified_frames"] == combinations * len(match.pages), "active 390px matchup QA coverage")
     check_files(mp.parent, mr, "storyboard.html", week / MATCHUP_HTML)
     check_files(sp.parent, sr, "support.html", week / SUPPORT_HTML)
     return {"folios": len(pages), "matchup_folios": len(match.pages), "support_folios": len(support.pages),
             "checked_copy_and_shot_variants": checked_cuts, "owner_povs": len(owners), "selected_outcomes": 0,
-            "native_pages_authorized": 0, "branch_combinations_in_browser_receipt": combinations,
-            "reader_name_visual_recheck": current_names["status"] if current_names else "COMPLETE"}
+            "native_pages_authorized": 0, "branch_combinations_in_browser_receipt": combinations}
 
 
 def reject_mutations(week):
