@@ -161,10 +161,21 @@ export function buildRegionalAssets(THREE, bindings, height) {
               float channelShear=smoothstep(.12,.68,abs(channelCross))
                 *(1.-smoothstep(.75,.98,channelDistance));
               p.z+=.009*sin(channelPhase)*channelShear*shoreHold;
+              // Physical contact at the existing optical bank crest; a wider
+              // ridge reaches the coarse near-bank ring, never the outer rim.
+              float channelBankAngle=wetlandPolarAngle(channelP.y,channelP.x);
+              float channelBankWobble=sin(channelBankAngle*9.+uTime*.31)*.009
+                +sin(channelBankAngle*17.-uTime*.20)*.006;
+              float channelBankDistance=channelDistance-(.90+channelBankWobble);
+              float channelBankRidge=1.-smoothstep(0.,.075,abs(channelBankDistance));
+              float channelBankBreakup=.45+.55*(.5+.5*sin(channelBankAngle*13.+uTime*.63));
+              float channelBankHold=smoothstep(.76,.84,channelDistance)
+                *(1.-smoothstep(.94,.99,channelDistance));
+              p.z+=.006*channelBankRidge*channelBankBreakup*channelBankHold;
             }
             // Mud Dogs bank-contact water physically laps against the EXISTING
             // circular shoreline. Only this swamp has rooted stand sites;
-            // all edge vertices and the separate channel remain stationary.
+            // this separate lap component leaves all outer edge vertices fixed.
             // Ordinary uTime is independent of El Niño's weather calm.
             if(uRootSiteCount>.5){
               vec2 bankPoint=(uv-vec2(.5))*2.;

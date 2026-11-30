@@ -90,3 +90,45 @@ test('calm preserves ordinary channel motion; explicit pause, source isolation a
   assert.equal(JSON.stringify(bindings),before);
   a.dispose();a.dispose();
 });
+
+
+test('channel bank contact follows existing optical phases on the physical near-bank ring',()=>{
+  const a=build();
+  try {
+    const channel=a.water.find(w=>w.kind==='channel');
+    const shader=channel.material.vertexShader,fragment=channel.material.fragmentShader;
+    const branch=shader.indexOf('if(uChannel>.5){');
+    const start=shader.indexOf('float channelBankWobble=');
+    const end=shader.indexOf('p.z+=.006*channelBankRidge*channelBankBreakup*channelBankHold;',start);
+    const close=shader.indexOf('if(uRootSiteCount>.5)',branch);
+    assert.ok(branch>=0&&start>branch&&end>start&&close>end);
+    assert.match(shader,/channelBankAngle=wetlandPolarAngle\(channelP\.y,channelP\.x\)/);
+    assert.match(fragment,/bankWobble=sin\(bankAngle\*9\.\+uTime\*\.31\)\*\.009\s*\+sin\(bankAngle\*17\.-uTime\*\.20\)\*\.006/);
+    assert.match(fragment,/bankBreakup=\.45\+\.55\*\(\.5\+\.5\*sin\(bankAngle\*13\.\+uTime\*\.63\)\)/);
+    // Execute scalar expressions from the actual vertex shader, not a second implementation.
+    const scalar=shader.slice(start,end).replace(/\bfloat\s+/g,'let ');
+    const sample=new Function('channelDistance','channelBankAngle','uTime','sin','abs','smoothstep',
+      scalar+'return .006*channelBankRidge*channelBankBreakup*channelBankHold;');
+    const uv=channel.mesh.geometry.getAttribute('uv');
+    let active=0,peak=0,motion=0;
+    for(let i=0;i<uv.count;i++){
+      const x=(uv.getX(i)-.5)*2,y=(uv.getY(i)-.5)*2,r=Math.hypot(x,y),angle=Math.atan2(y,x);
+      let low=Infinity,high=-Infinity;
+      for(let k=0;k<24;k++){
+        const delta=sample(r,angle,k*.35,Math.sin,Math.abs,smooth);
+        assert.ok(Number.isFinite(delta)&&delta>=0&&delta<=.006000001);
+        if(r>=.99||r<=.76)assert.equal(delta,0);
+        if(delta>.0001)active++;
+        peak=Math.max(peak,delta);low=Math.min(low,delta);high=Math.max(high,delta);
+      }
+      motion=Math.max(motion,high-low);
+    }
+    assert.equal(uv.count,385);
+    assert.ok(active>=1000&&peak>.005&&motion>.003);
+    assert.ok(Math.abs(sample(.9,Math.PI,1.7,Math.sin,Math.abs,smooth)-
+      sample(.9,-Math.PI,1.7,Math.sin,Math.abs,smooth))<1e-12);
+    assert.equal(a.water.find(w=>w.kind==='swamp').material.uniforms.uChannel.value,0);
+    assert.equal(a.worldMutationAllowed,false);
+    console.log(JSON.stringify({samples:uv.count*24,active,peak,motion}));
+  } finally {a.dispose();}
+});
