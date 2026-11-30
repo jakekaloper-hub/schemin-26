@@ -1,0 +1,484 @@
+{
+  "schema": "schemin26.week12.atlas_location_gate.v1",
+  "date": "2026-11-30",
+  "state": "SEMANTIC_CONTINUITY_UPDATED_APPROVAL_HOLD",
+  "authorities": {
+    "locations": "world/data/locations.json",
+    "routes": "world/data/routes.json",
+    "world_state": "world/data/current_world_state.json",
+    "venue": "world/encounters/ENCOUNTER_VENUE_RESOLVER_V1.md",
+    "manuscript": "memo-os/week-12/W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+    "route_history": "memo-os/week-12/W12_ATLAS_ROUTE_STATE_AND_CINEMATIC_READINESS_2026-11-28.json",
+    "environment_standard": "world/location-control-plane/ENVIRONMENT_REFERENCE_PACKET_STANDARD_V1.md"
+  },
+  "world_baseline": {
+    "active_locations": 23,
+    "established_regions": 7,
+    "active_routes": 18,
+    "active_registries_changed": false,
+    "current_world_state_baseline": "end_of_week_3_2026"
+  },
+  "scenes": [
+    {
+      "id": "G01",
+      "matchup": "ObiWan Jacoby at D0nkey K0ng",
+      "folio_ids": [
+        "W12-P09",
+        "W12-P10",
+        "W12-P11"
+      ],
+      "candidate_environment_id": "CAND-W12-DK-FOREST-TRAINING",
+      "parent_location_id": "LOC-DK-HIGHLAND-STRONGHOLD",
+      "registered_parent_region": "REG-UPPER-VALLEYS",
+      "registered_parent_access_route": "ROUTE-DK-HIGHLAND-LINK",
+      "source_packet_path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+      "source_packet_blob_sha": "9fa43b01d23568bb44ea78f11734051884daa66a",
+      "geometry_director": "Stream stays camera-left; ruin wall behind bare clearing, boulders and two separate woodland approaches stable from P09 through P11; no real map bearing inferred.",
+      "arrival_status": "FOOT_NETWORK_TO_PARENT_ONLY; TWO_INTERNAL_APPROACHES_UNVERIFIED",
+      "guest_to_parent_graph_topology": [
+        {
+          "from": "LOC-TRADE-JEDI-MOUNTAIN-BASE",
+          "to": "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "route": "ROUTE-EASTERN-ASCENT",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon"
+          ]
+        },
+        {
+          "from": "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "to": "LOC-SLOB-FOOTHILL-CAMP",
+          "route": "ROUTE-HEARTHROAD",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon"
+          ]
+        },
+        {
+          "from": "LOC-SLOB-FOOTHILL-CAMP",
+          "to": "LOC-ARSENAL-BARBERSHOP",
+          "route": "ROUTE-HEARTHROAD",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon"
+          ]
+        },
+        {
+          "from": "LOC-ARSENAL-BARBERSHOP",
+          "to": "LOC-DK-HIGHLAND-STRONGHOLD",
+          "route": "ROUTE-DK-HIGHLAND-LINK",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon"
+          ]
+        }
+      ],
+      "registered_topology_result": "PARENT_GEOGRAPHY_CHECKED_INTERNAL_ACCESS_UNRESOLVED",
+      "week1_11_memory_exclusions": [
+        "W11 bridge remains at Mountain Lake",
+        "W11 chili carnival remains elsewhere",
+        "Mire Hill battle scars not transplanted"
+      ],
+      "previs_only": true,
+      "exact_internal_access_verified": false,
+      "approved_visual_reference": false,
+      "independent_spatial_acceptance": false,
+      "final_png_authorized": false
+    },
+    {
+      "id": "G02",
+      "matchup": "Three Dreaded Snake at Mud Dogs",
+      "folio_ids": [
+        "W12-P12",
+        "W12-P13",
+        "W12-P14"
+      ],
+      "candidate_environment_id": "CAND-W12-MUD-HUNTING-CABIN",
+      "parent_location_id": "LOC-MUD-DOGS-SWAMP",
+      "registered_parent_region": "REG-SOUTHERN-WETLANDS",
+      "registered_parent_access_route": "ROUTE-DELTA-CAUSEWAY",
+      "source_packet_path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+      "source_packet_blob_sha": "f648cada8d0c3a8950b46083f77a7b74ec625118",
+      "geometry_director": "Raised bank/cabin, dock, single pale plank, old half-sunken skiff tethered on one side and separate costly Snake custom launch approaching the other; rope, wake direction and waterline fixed.",
+      "arrival_status": "FALLS_PATH_CONNECTS_PARENT; CUSTOM_LAUNCH_CHANNEL_AND_DOCK_ACCESS_UNVERIFIED",
+      "guest_to_parent_graph_topology": [
+        {
+          "from": "LOC-TDS-WATERFALL-TEMPLE",
+          "to": "LOC-MUD-DOGS-SWAMP",
+          "route": "ROUTE-FALLS-PATH",
+          "modes": [
+            "foot",
+            "wetland"
+          ]
+        }
+      ],
+      "registered_topology_result": "PARENT_GEOGRAPHY_CHECKED_INTERNAL_ACCESS_UNRESOLVED",
+      "week1_11_memory_exclusions": [
+        "W11 Gators & Dawgs sign and wrong turn at other swamp subsite",
+        "W4 hunting blind not proof of launch",
+        "No old flood dates inferred"
+      ],
+      "previs_only": true,
+      "exact_internal_access_verified": false,
+      "approved_visual_reference": false,
+      "independent_spatial_acceptance": false,
+      "final_png_authorized": false
+    },
+    {
+      "id": "G03",
+      "matchup": "Dr. Duckhook at Red Leopards",
+      "folio_ids": [
+        "W12-P15",
+        "W12-P16",
+        "W12-P17"
+      ],
+      "candidate_environment_id": "CAND-W12-RED-SPECIAL-CABIN",
+      "parent_location_id": "LOC-RED-RUINS",
+      "registered_parent_region": "REG-EASTERN-STORM-COAST",
+      "registered_parent_access_route": "ROUTE-RAIN-ESCARPMENT",
+      "source_packet_path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+      "source_packet_blob_sha": "e1ffb95f9165c1440866ffdab9141bce89d82162",
+      "geometry_director": "Birthday cabin entrance, fixed hearth/table/dark window, Red's monogrammed golf bag and Duckhook's loose green-gripped six-iron; attached driver arm is a different object.",
+      "arrival_status": "PRIVATE_CABIN_SITING_AND_INTERIOR_REVERSE_UNVERIFIED",
+      "guest_to_parent_graph_topology": [
+        {
+          "from": "LOC-COUNTRY-CLUB-JACKSON",
+          "to": "LOC-DK-MUD-HILL",
+          "route": "ROUTE-DELTA-CAUSEWAY",
+          "modes": [
+            "foot",
+            "mount",
+            "wetland"
+          ]
+        },
+        {
+          "from": "LOC-DK-MUD-HILL",
+          "to": "LOC-LEAGUE-CHAMBER",
+          "route": "ROUTE-BASIN-MARKET",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon",
+            "river"
+          ]
+        },
+        {
+          "from": "LOC-LEAGUE-CHAMBER",
+          "to": "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "route": "ROUTE-UPPER-BASIN-CONNECTOR",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon",
+            "river"
+          ]
+        },
+        {
+          "from": "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "to": "LOC-RED-RUINS",
+          "route": "ROUTE-RAIN-ESCARPMENT",
+          "modes": [
+            "foot",
+            "mount"
+          ]
+        }
+      ],
+      "registered_topology_result": "PARENT_GEOGRAPHY_CHECKED_INTERNAL_ACCESS_UNRESOLVED",
+      "week1_11_memory_exclusions": [
+        "W10 Duckhook birthday/208.76–127.67 score is external rivalry memory",
+        "W11 Jackson LLC takeover is not cabin history",
+        "Old W12 trap/captivity candidate retired"
+      ],
+      "previs_only": true,
+      "exact_internal_access_verified": false,
+      "approved_visual_reference": false,
+      "independent_spatial_acceptance": false,
+      "final_png_authorized": false
+    },
+    {
+      "id": "G04",
+      "matchup": "Chili Cheesers at Slob on my Dobb",
+      "folio_ids": [
+        "W12-P18",
+        "W12-P19",
+        "W12-P20"
+      ],
+      "candidate_environment_id": "CAND-W12-SLOB-BACKYARD-RETREAT",
+      "parent_location_id": "LOC-SLOB-FOOTHILL-CAMP",
+      "registered_parent_region": "REG-UPPER-VALLEYS",
+      "registered_parent_access_route": "ROUTE-HEARTHROAD",
+      "source_packet_path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+      "source_packet_blob_sha": "cb401b5bb4ae63b9eea41f514c6d81534616ba04",
+      "geometry_director": "Covered patio football TV, Dutch-oven cook station, Thanksgiving table and open lawn for Dark Horse arrival form one consistent scene; left/right must be established by actual references.",
+      "arrival_status": "YARD_APPROACH_WIDE_REVERSE_UNVERIFIED; EXISTING_SCOPED_TECH_APPROVAL_APPLIES",
+      "guest_to_parent_graph_topology": [
+        {
+          "from": "LOC-CHILI-STABLE",
+          "to": "LOC-CHINS-ROAD-COMMONS",
+          "route": "ROUTE-WESTERN-RANGE",
+          "modes": [
+            "mount",
+            "wagon",
+            "foot"
+          ]
+        },
+        {
+          "from": "LOC-CHINS-ROAD-COMMONS",
+          "to": "LOC-COUNTRY-CLUB-JACKSON",
+          "route": "ROUTE-JACKSON-LEVEE",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon"
+          ]
+        },
+        {
+          "from": "LOC-COUNTRY-CLUB-JACKSON",
+          "to": "LOC-DK-MUD-HILL",
+          "route": "ROUTE-DELTA-CAUSEWAY",
+          "modes": [
+            "foot",
+            "mount",
+            "wetland"
+          ]
+        },
+        {
+          "from": "LOC-DK-MUD-HILL",
+          "to": "LOC-LEAGUE-CHAMBER",
+          "route": "ROUTE-BASIN-MARKET",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon",
+            "river"
+          ]
+        },
+        {
+          "from": "LOC-LEAGUE-CHAMBER",
+          "to": "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "route": "ROUTE-UPPER-BASIN-CONNECTOR",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon",
+            "river"
+          ]
+        },
+        {
+          "from": "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "to": "LOC-SLOB-FOOTHILL-CAMP",
+          "route": "ROUTE-HEARTHROAD",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon"
+          ]
+        }
+      ],
+      "registered_topology_result": "PARENT_GEOGRAPHY_CHECKED_INTERNAL_ACCESS_UNRESOLVED",
+      "week1_11_memory_exclusions": [
+        "W11 beer delivery and rut remain on Hearthroad",
+        "Week 4 cave televisions do not date garden fixtures",
+        "No unsourced championship memorabilia"
+      ],
+      "previs_only": true,
+      "exact_internal_access_verified": false,
+      "approved_visual_reference": false,
+      "independent_spatial_acceptance": false,
+      "final_png_authorized": false
+    },
+    {
+      "id": "G05",
+      "matchup": "His Majesty’s Blood at The LLC",
+      "folio_ids": [
+        "W12-P21",
+        "W12-P22",
+        "W12-P23"
+      ],
+      "candidate_environment_id": "CAND-W12-LLC-HIDDEN-DUNGEON",
+      "parent_location_id": "LOC-LLC-BOARDROOM",
+      "registered_parent_region": "REG-INNER-SEA-LITTORAL",
+      "registered_parent_access_route": "ROUTE-INNER-SEA-QUAY",
+      "source_packet_path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+      "source_packet_blob_sha": "72532a794bbba47773e98a23e76d90a198eaacc4",
+      "geometry_director": "Candidate Babb private old stone archive/office within LLC Mercantile Boardroom property (Inner Sea), NOT Jackson. Chair, lamp, desk, hidden guarantee date, Week 4 score and rival board remain fixed; depth/entrance unverified.",
+      "arrival_status": "PARENT_APPROACH_INNER_SEA_QUAY; PRIVATE_OFFICE_INTERIOR_THRESHOLD_UNVERIFIED",
+      "guest_to_parent_graph_topology": [
+        {
+          "from": "LOC-BELT-KEEPER-KEEP",
+          "to": "LOC-TRADE-JEDI-MOUNTAIN-BASE",
+          "route": "ROUTE-BLACK-CLIFF",
+          "modes": [
+            "foot",
+            "mount"
+          ]
+        },
+        {
+          "from": "LOC-TRADE-JEDI-MOUNTAIN-BASE",
+          "to": "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "route": "ROUTE-EASTERN-ASCENT",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon"
+          ]
+        },
+        {
+          "from": "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "to": "LOC-LEAGUE-CHAMBER",
+          "route": "ROUTE-UPPER-BASIN-CONNECTOR",
+          "modes": [
+            "foot",
+            "mount",
+            "wagon",
+            "river"
+          ]
+        },
+        {
+          "from": "LOC-LEAGUE-CHAMBER",
+          "to": "LOC-LLC-STORM-CITY",
+          "route": "ROUTE-PORT-BASIN-CONNECTOR",
+          "modes": [
+            "wagon",
+            "river",
+            "coastal_vessel"
+          ]
+        },
+        {
+          "from": "LOC-LLC-STORM-CITY",
+          "to": "LOC-LLC-BOARDROOM",
+          "route": "ROUTE-INNER-SEA-QUAY",
+          "modes": [
+            "foot",
+            "wagon",
+            "sea"
+          ]
+        }
+      ],
+      "registered_topology_result": "PARENT_NETWORK_CHECKED_CONTAINMENT_UNRESOLVED",
+      "week1_11_memory_exclusions": [
+        "W2 boardroom repair question remains at original room",
+        "W3 barriers at LLC Storm City",
+        "W11 corporate ouster occurred in Duckhook's Jackson executive office; Babb still fantasy manager"
+      ],
+      "previs_only": true,
+      "exact_internal_access_verified": false,
+      "approved_visual_reference": false,
+      "independent_spatial_acceptance": false,
+      "final_png_authorized": false
+    },
+    {
+      "id": "G06",
+      "matchup": "Seven Deadly Chins at El Niño",
+      "folio_ids": [
+        "W12-P24",
+        "W12-P25",
+        "W12-P26"
+      ],
+      "candidate_environment_id": "CAND-W12-CHINS-STORM-HIGHWAY",
+      "parent_location_id": "LOC-CHINS-ROAD-COMMONS",
+      "registered_parent_region": "REG-CENTRAL-BASIN",
+      "registered_parent_access_route": null,
+      "source_packet_path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+      "source_packet_blob_sha": "15aaf5ff66cd47a98c267d66b406006ec506cc60",
+      "geometry_director": "Unplaced natural earth/gravel corridor and same bend, trees, mirror line P24–P26; Central Basin Basin Market is only preferred research route, NOT chosen; no asphalt or Island horizon.",
+      "arrival_status": "REGION_OF_PARENT_CENTRAL_BASIN; ROUTE_BASIN_MARKET_PREFERRED_UNSELECTED; TRUCK_MODE_UNREGISTERED; HOME_VENUE_EXCEPTION_PENDING",
+      "guest_to_parent_graph_topology": [],
+      "registered_topology_result": "CORRIDOR_REGION_AND_VEHICLE_HOLD",
+      "week1_11_memory_exclusions": [
+        "W11 Mud Dogs swamp misdirection recalled but not transplanted",
+        "No weather phenomenon retrospectively placed at this route",
+        "Vehicle approval is technology only, not a truck route"
+      ],
+      "previs_only": true,
+      "exact_internal_access_verified": false,
+      "approved_visual_reference": false,
+      "independent_spatial_acceptance": false,
+      "final_png_authorized": false
+    }
+  ],
+  "g05": {
+    "parent": "LOC-LLC-BOARDROOM",
+    "parent_route": "ROUTE-INNER-SEA-QUAY",
+    "private_archive_level": "PROPOSED_WITHIN_PROPERTY_NOT_SURVEYED",
+    "exact_internal_entry": null,
+    "not_jackson": "LOC-COUNTRY-CLUB-JACKSON",
+    "public_reveal_candidate": "LOC-LEAGUE-CHAMBER",
+    "public_venue_approved": false,
+    "distinct_time_cut_required": true,
+    "private_contractor_knowledge": "HMB_AND_BABB_ONLY",
+    "authentic_week4_score": {
+      "hmb": 177.32,
+      "llc": 138.87
+    },
+    "false_caption_fictional": true
+  },
+  "g06": {
+    "official_home": "LOC-STORM-BOWL",
+    "proposed_scene_parent": "LOC-CHINS-ROAD-COMMONS",
+    "parent_region": "REG-CENTRAL-BASIN",
+    "preferred_existing_route": "ROUTE-BASIN-MARKET",
+    "exact_segment": null,
+    "selected_route": false,
+    "registered_truck_mode": false,
+    "home_venue_exception_approved": false,
+    "atmospheric_appearance_proposal_only": true,
+    "playoff_island_link_approved": false,
+    "terrain": "UNPAVED_REGION_SPECIFIC"
+  },
+  "checks": {
+    "parent_and_region_correct": 6,
+    "folio_triples_correct": 6,
+    "previously_topologically_supported_parent_journeys": 5,
+    "exact_internal_arrivals_verified": 0,
+    "approved_visual_sets": 0,
+    "independently_verified_three_view_geometry": 0,
+    "world_state_evolution_applied": 0,
+    "new_registered_location_or_route": 0,
+    "final_png_authorized": 0,
+    "producer_semantic_assertions": 62,
+    "independent_certification": false
+  },
+  "source_blobs": [
+    {
+      "path": "world/data/locations.json",
+      "sha": "9c2d30399a092967ec85bfb3431af9b36e06adc3"
+    },
+    {
+      "path": "world/data/routes.json",
+      "sha": "da418245708c1f9d2128775df0ce7d26e7eeaa18"
+    },
+    {
+      "path": "memo-os/week-12/W12_ATLAS_ROUTE_STATE_AND_CINEMATIC_READINESS_2026-11-28.json",
+      "sha": "980a0b632a3fd08d4ac36271accf5973ee746581"
+    },
+    {
+      "path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+      "sha": "9fa43b01d23568bb44ea78f11734051884daa66a"
+    },
+    {
+      "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+      "sha": "f648cada8d0c3a8950b46083f77a7b74ec625118"
+    },
+    {
+      "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+      "sha": "e1ffb95f9165c1440866ffdab9141bce89d82162"
+    },
+    {
+      "path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+      "sha": "cb401b5bb4ae63b9eea41f514c6d81534616ba04"
+    },
+    {
+      "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+      "sha": "72532a794bbba47773e98a23e76d90a198eaacc4"
+    },
+    {
+      "path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+      "sha": "15aaf5ff66cd47a98c267d66b406006ec506cc60"
+    }
+  ]
+}
