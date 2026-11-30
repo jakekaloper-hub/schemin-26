@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import * as THREE from '../vendor/three.module.js';
 import {buildRegionalAssets} from '../regional-assets.mjs';
 
@@ -66,4 +67,49 @@ test('marsh motion follows environmental clock but pauses; ordinary swamp water 
  assets.tick(3,{storm:0});assert.equal(m.uniforms.uTime.value,3);assert.equal(water.material.uniforms.uTime.value,3);
  assets.tick(9,{storm:0,paused:true});assert.equal(m.uniforms.uTime.value,3);assert.equal(water.material.uniforms.uTime.value,3);
  assets.dispose();
+});
+
+// Numerical reconstruction of the inherited five triangles per animated blade.
+function foldedBladeReliefChecks(source, check){
+ const block=source.slice(source.indexOf("  function wetlandEmergentVegetation("),source.indexOf("  function wetlandRaisedGround("));
+ const wired=["vBladePosition=p;","dFdx(vBladePosition),bladeDy=dFdy(vBladePosition)","cross(bladeDx/max(length(bladeDx),1.e-20),bladeDy/max(length(bladeDy),1.e-20))","if(bladeArea>.00001)","bladeRelief=.82+.18*abs(dot(bladeFace/bladeArea,normalize(vec3(.55,.78,.30))))","vTint*(.78+.16*vHeight)*bladeRelief"].every(x=>block.includes(x));
+ check("actual displaced facet wiring",wired);
+ check("inherited geometry, ambient motion and light",["const bladesPerTuft=4,tufts=96;","geo.boundingSphere.radius+=.24;","p.x+=flutter*aSway.y*.16;p.z+=flutter*aSway.y*.07;","ambientMotion.push(m);","gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);","#include <fog_fragment>"].every(x=>block.includes(x))&&!/uStorm|uWeather/.test(block));
+ const dot=(a,b)=>a.reduce((v,x,i)=>v+x*b[i],0),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,k)=>a.map(x=>x*k),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],norm=a=>mul(a,1/Math.max(Math.hypot(...a),1e-20));
+ const light=norm([.55,.78,.30]);
+ function gain(a,b){if(!wired)return 1;const f=cross(norm(a),norm(b)),area=Math.hypot(...f);return area>.00001?.82+.18*Math.abs(dot(mul(f,1/area),light)):1;}
+ let min=1,max=0,dynamic=0,foldContrast=0,scaleError=0,windingError=0,cases=0;
+ for(let i=0;i<96;i++)for(let j=0;j<4;j++){
+  const patch=Math.floor(i/6),within=i%6,a=patch/16*Math.PI*2+(within-2.5)*.033+Math.sin(i*7.17)*.009;
+  const r=1.105+.067*(.5+.5*Math.sin(i*2.19)),x=Math.cos(a)*10.5*r,z=Math.sin(a)*8.2*r,y=.175+.042*(.5+.5*Math.sin(a*9.));
+  const phase=i*2.399+j*2.04,b=a+j*2.094+Math.sin(i*.82)*.25,dx=Math.cos(b),dz=Math.sin(b),h=.38+((i*13+j*7)%19)*.043,width=.047+(i+j*3)%5*.012;
+  const tipX=x+Math.sin(b*2.+i)*.10,tipZ=z+Math.cos(b*2.+i)*.07,mx=(x+tipX)*.5,mz=(z+tipZ)*.5,my=y+h*.5,fold=.018+.004*((i+j)%5),half=width*.5;
+  const p=[[x-dx*width,y,z-dz*width],[x+dx*width,y,z+dz*width],[mx-dx*half,my,mz-dz*half],[mx+dx*half,my,mz+dz*half],[mx-dz*fold,my,mz+dx*fold],[tipX,y+h,tipZ]];
+  const weights=[0,0,.5,.5,.5,1],faces=[[0,2,4],[0,4,1],[1,4,3],[2,5,4],[4,5,3]];
+  let first;
+  for(let t=0;t<12;t++){
+   const flutter=Math.sin(t*.77+phase)+.32*Math.sin(t*1.29+phase*1.41),v=p.map((q,k)=>[q[0]+flutter*weights[k]*.16,q[1],q[2]+flutter*weights[k]*.07]);
+   const values=faces.map(([a,b,c])=>{const e=sub(v[b],v[a]),f=sub(v[c],v[a]),g=gain(e,f);min=Math.min(min,g);max=Math.max(max,g);scaleError=Math.max(scaleError,Math.abs(g-gain(mul(e,1e-5),mul(f,1e5))));windingError=Math.max(windingError,Math.abs(g-gain(f,e)));cases++;return g;});
+   foldContrast=Math.max(foldContrast,Math.abs(values[0]-values[2]));
+   if(!first)first=values;else dynamic=Math.max(dynamic,...values.map((g,k)=>Math.abs(g-first[k])));
+  }
+ }
+ check("bounded relief",min>=.82-1e-12&&max<=1+1e-12&&cases===23040);
+ check("visible modeled fold contrast",foldContrast>.05);
+ check("animated face lighting",dynamic>.02);
+ check("scale and reversed winding invariant",scaleError<1e-11&&windingError<1e-11);
+ check("neutral degenerate fallback",gain([0,0,0],[1,0,0])===1&&gain([1,0,0],[2,0,0])===1);
+ return {cases,min,max,dynamic,foldContrast,scaleError,windingError};
+}
+
+test('folded marsh blades shade actual animated faces with bounded two-sided relief',()=>{
+ const assets=build();
+ try{
+  const m=vegetation(assets).material;
+  // The exact renderer function also contains the retained geometry/clock invariants.
+  const source=readFileSync(new URL('../regional-assets.mjs',import.meta.url),'utf8');
+  assert.match(m.vertexShader,/vBladePosition=p;/);
+  assert.match(m.fragmentShader,/dFdx\(vBladePosition\)/);
+  foldedBladeReliefChecks(source,(name,pass)=>assert.ok(pass,name));
+ }finally{assets.dispose();}
 });

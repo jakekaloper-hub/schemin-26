@@ -1353,18 +1353,28 @@ export function buildRegionalAssets(THREE, bindings, height) {
       uniforms:{...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:ambientLight},side:THREE.DoubleSide,depthWrite:true,
       vertexShader:`
         #include <fog_pars_vertex>
-        uniform float uTime;attribute vec2 aSway;attribute vec3 aTint;varying vec3 vTint;varying float vHeight;
+        uniform float uTime;attribute vec2 aSway;attribute vec3 aTint;varying vec3 vTint;varying float vHeight;varying vec3 vBladePosition;
       void main(){vTint=aTint;vHeight=aSway.y;
       float flutter=sin(uTime*.77+aSway.x)+.32*sin(uTime*1.29+aSway.x*1.41);
       vec3 p=position;p.x+=flutter*aSway.y*.16;p.z+=flutter*aSway.y*.07;
+      vBladePosition=p;
       vec4 mvPosition=modelViewMatrix*vec4(p,1.);
           gl_Position=projectionMatrix*mvPosition;
           #include <fog_vertex>
           }`,
       fragmentShader:`
         #include <fog_pars_fragment>
-        uniform float uLightLevel;varying vec3 vTint;varying float vHeight;
-      void main(){gl_FragColor=vec4(vTint*(.78+.16*vHeight),1.);
+        uniform float uLightLevel;varying vec3 vTint;varying float vHeight;varying vec3 vBladePosition;
+      void main(){
+          // Shade the actual displaced folded faces; never change root or tip motion.
+          vec3 bladeDx=dFdx(vBladePosition),bladeDy=dFdy(vBladePosition);
+          vec3 bladeFace=cross(bladeDx/max(length(bladeDx),1.e-20),bladeDy/max(length(bladeDy),1.e-20));
+          float bladeArea=length(bladeFace);
+          float bladeRelief=1.;
+          if(bladeArea>.00001){
+            bladeRelief=.82+.18*abs(dot(bladeFace/bladeArea,normalize(vec3(.55,.78,.30))));
+          }
+          gl_FragColor=vec4(vTint*(.78+.16*vHeight)*bladeRelief,1.);
           gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
       #include <tonemapping_fragment>
       #include <colorspace_fragment>
