@@ -7,6 +7,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {verifyTemporalSceneSequence,verifyWetlandsTemporalSequences,WETLAND_TEMPORAL_SITES} from './temporal-evidence.mjs';
 import {atlasViewPlan,verifyAtlasCandidateCaptures,atlasContactSheetHtml} from './atlas-view-evidence.mjs';
+import {tapVisibleControl} from './mobile-touch.mjs';
 import {spawn} from 'node:child_process';
 import {existsSync,mkdirSync,mkdtempSync,readFileSync,rmSync,writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
@@ -22,10 +23,13 @@ const lightOption=process.argv.indexOf('--wetlands-light-dir');
 const historyOption=process.argv.indexOf('--history-sweep-dir');
 const dprOption=process.argv.indexOf('--dpr-evidence-dir');
 const dprCheckOnly=process.argv.length===4&&process.argv[3]==='--dpr-check';
+const mobileCheck=process.argv.length===4&&process.argv[3]==='--mobile-check';
+const mobileTaps=[];
+let mobileViewport=null;
 const options=[captureOption,temporalOption,wetlandsOption,closeupOption,atlasOption,lightOption,historyOption,dprOption].filter(index=>index>=0);
-assert.ok((options.length===0&&(process.argv.length===3||dprCheckOnly))
+assert.ok((options.length===0&&(process.argv.length===3||dprCheckOnly||mobileCheck))
  ||(options.length===1&&options[0]===3&&process.argv.length===5&&!process.argv[4].startsWith('--')),
- 'Optional capture argument: --capture-dir, --temporal-dir, --wetlands-temporal-dir, --wetlands-closeup-dir or --atlas-views-dir or --wetlands-light-dir or --history-sweep-dir /new/private/evidence/directory; or --dpr-check or --dpr-evidence-dir /new/private/evidence/directory');
+ 'Optional capture argument: --capture-dir, --temporal-dir, --wetlands-temporal-dir, --wetlands-closeup-dir or --atlas-views-dir or --wetlands-light-dir or --history-sweep-dir /new/private/evidence/directory; or --dpr-check or --mobile-check or --dpr-evidence-dir /new/private/evidence/directory');
 const dprDir=dprOption<0?null:resolve(process.argv[4]);
 const dprCheck=dprCheckOnly||Boolean(dprDir);
 const captureDir=captureOption<0?null:resolve(process.argv[4]);
@@ -127,7 +131,12 @@ async function captureTemporalFrame(file,waterTime,motionState,placeId='LOC-TDS-
  assert.ok(width>=1000&&height>=600,'Unexpected temporal screenshot dimensions');
  sink.push({file,placeId,waterTime,motionState,frames:s.stats.frames,bytes,width,height});
 }
-const click=selector=>evaluate('(()=>{const n=document.querySelector('+JSON.stringify(selector)+');if(!n||n.hidden||n.disabled)throw Error("MISSING_CONTROL: "+'+JSON.stringify(selector)+');n.click();return true})()');
+const domClick=selector=>evaluate('(()=>{const n=document.querySelector('+JSON.stringify(selector)+');if(!n||n.hidden||n.disabled)throw Error("MISSING_CONTROL: "+'+JSON.stringify(selector)+');n.click();return true})()');
+const click=async selector=>{
+ if(!mobileCheck)return domClick(selector);
+ await tapVisibleControl(cdp,evaluate,selector);
+ mobileTaps.push(selector);
+};
 async function waitForExplorationMotion(){
  // A reduced-motion host may enter exploration after a single paused frame.
  await until(async()=>{const s=await snapshot();return s?.state?.phase==='EXPLORING'&&s;},'exploration readiness',12000);
@@ -147,9 +156,17 @@ async function main(){
  const page=await until(async()=>{try{const list=await(await fetch('http://127.0.0.1:'+port+'/json/list')).json();return list.find(x=>x.type==='page'&&x.webSocketDebuggerUrl);}catch{return null;}},'Chrome page target',10000);
  await connect(page.webSocketDebuggerUrl);
  await cdp('Runtime.enable');await cdp('Page.enable');await cdp('Log.enable');await cdp('Network.enable');
+ if(mobileCheck){
+  await cdp('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+  await cdp('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:2});
+ }
  const navigation=await cdp('Page.navigate',{url:pathToFileURL(observer).href});
  if(navigation.errorText)throw Error('BROWSER_NAVIGATION_FAILED: '+navigation.errorText);
  const first=await until(async()=>{try{const s=await snapshot();return(s?.stats?.frames>0||s?.fallback)?s:null;}catch{return null;}},'WebGL2 first frame');
+ if(mobileCheck){
+  mobileViewport=await evaluate('({width:innerWidth,height:innerHeight,touchPoints:navigator.maxTouchPoints,coarse:matchMedia("(pointer:coarse)").matches})');
+  assert.deepEqual(mobileViewport,{width:390,height:844,touchPoints:2,coarse:true},'Mobile viewport or touch emulation not active');
+ }
  assert.equal(first.fallback,false,'3D renderer fell into fallback');
  assert.equal(first.stats.renderer,'three-webgl2','Canvas fallback is not WebGL2 evidence');
  assert.equal(first.stats.prepared,true,'Three.js shader preparation incomplete');
@@ -169,6 +186,7 @@ async function main(){
  await click('[data-place="LOC-COUNTRY-CLUB-JACKSON"]');
  assert.equal(await evaluate('document.querySelector("#placeName").textContent'),'Country Club of Jackson');
  assert.equal(await evaluate('document.querySelector("#openHistory").hidden'),false,'Jackson history unreachable');
+ if(mobileCheck)assert.equal(await evaluate('document.querySelector("#inspector").scrollTop'),0,'New place inspector inherited a stale scroll offset');
  // Let the place-flight camera settle before saving/restoring its historical viewpoint.
  await delay(2300);
  if(captureDir)await captureCandidate('02-country-club-jackson.png','LOC-COUNTRY-CLUB-JACKSON');
@@ -280,6 +298,7 @@ async function main(){
  const calm=await evaluate('__observerDebug.weather()');
  assert.equal(calm.status,'GLOBAL_CALM','Verified loss did not calm the world');
  assert.deepEqual(calm.affectedZoneIds,[],'Global calm retained storm zones');
+ if(mobileCheck)await click('#infoClose');
  // On reduced-motion hosts the default user preference is paused. Resume via the real control.
  if(await evaluate('document.querySelector("#motionToggle").getAttribute("aria-pressed")')==='true')await click('#motionToggle');
  const a=await snapshot();
@@ -630,6 +649,7 @@ async function main(){
   weather:calm.status,ordinaryWaterAdvanced:true,historicalPause:true,explicitPause:true,sourceUnchanged:true,
   historyReaderOwnership:{syntheticFallbackDenied:true,activeReaderReentryDenied:true,triggerFocusRestored:true,privateEditionExercised:false},
   browserExceptions:runtimeExceptions.length,consoleErrors:consoleErrors.length,externalRequests:externalRequests.length,
+  mobileTouchEmulation:mobileCheck?{viewport:mobileViewport,tappedControls:mobileTaps,physicalPhoneTest:false}:null,
   displayDensityObservations:dprObservations,candidateCaptures:captured.map(c=>c.file),temporalCaptures:temporalCaptures.map(c=>c.file),wetlandsTemporalCaptures:wetlandTemporalCaptures.map(c=>c.file),wetlandsCloseupCaptures:wetlandCloseupCaptures.map(c=>c.file),atlasViewCaptures:atlasCaptures.map(c=>c.file)
  }));
 }

@@ -241,3 +241,20 @@ The mode emits a source-revision/observer-hash-pinned JSON manifest only after
 the original calm-weather, explicit-pause, source-integrity and offline browser
 gates pass. It does not generate missing histories or provide artistic acceptance.
 The 2026-11-24 example is in `evidence/gpu-all-place-history-sweep-20261124/`.
+
+## Optional narrow-viewport touch journey
+
+On the same authorized GPU host, run the unpublished source-only observer with:
+
+```sh
+node productions/audience-site/preview/tools/webgl2-journey-smoke.mjs /tmp/commonwealth-preview/observer.html --mobile-check
+```
+
+This mutually exclusive mode emulates a 390×844 CSS viewport and two touch
+points on Chrome. Journey controls use CDP touch start/end after scrolling
+into view and verifying the actual hit target; the existing synchronous
+synthetic reader-denial probes remain DOM calls. The original GPU, all-23
+source bindings, Jackson history/same-camera return, synthetic calm, water
+advance, explicit pause, and offline gates still apply. Output reports the
+observed viewport and completed touch dispatches. This is mobile emulation
+on a GPU host, not a physical phone, a screenshot artifact, or art acceptance.
