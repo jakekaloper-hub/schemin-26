@@ -1,0 +1,756 @@
+{
+  "schema": "schemin.memo_os.w12.six_scene_editorial_audit.v1",
+  "authority": "Independent editorial department audit of candidate manuscripts. No result, location, owner memory, injury persistence, artistic lock or release is conferred.",
+  "base_head": "e03f2356deabe795d9fc171a012d15088e7b8d93",
+  "scope": {
+    "six_original_intakes": 6,
+    "character_passages": 12,
+    "story_folios": 18,
+    "result_slots": 12,
+    "distinct_G03_G05_combinations": 4,
+    "source_evidence": "Reviewed the six original Founder interviews, controlling consolidated foundation and continuity overlay, all six complete story and twelve separate character objects, and the P09–P26 packet entries including text overrides and alternate cuts. Read candidate Atlas control, history and regional layers. The November 30 direct Founder direction supersedes the prior trap and financial endings; checked the specific current mandates and receipts in the cut. The November 30 working copy was also read separately below."
+  },
+  "source_blobs": {
+    "W12_CONSOLIDATED_FOUNDER_FOUNDATIONS_REVIEW_2026-11-25.md": "a3a19f1528d7c19d20c7685c87c0caf8529f4e20",
+    "W12_NOVEL_MEMO_CONTINUITY_OVERLAY_2026-11-25.md": "e68861963e1fbb20005848d3168a1c93b13d2f07",
+    "W12_ATLAS_EFFECTIVE_CONTROLS_2026-11-28.json": "55f7e82cf7e0bde68c90806f59d38e31f858b929",
+    "W12_REGIONAL_INFRASTRUCTURE_AND_HISTORICAL_TEXTURE_2026-11-28.json": "75e501870d70532faed8db0e4e02f900db36e2b5",
+    "W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json": "c17670d9c6d86dcb200c865a2a238dc2309b913c",
+    "W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json": "1ad091da7e2796449b739f66700154348f2f5671",
+    "W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json": "c907ea19292c5835f7e112e86d1eb35d2284c257"
+  },
+  "original_founder_files": [
+    {
+      "path": "memo-os/week-12/W12_G01_FOUNDER_INTAKE_2026-11-25.md",
+      "blob": "a59e98f267d7237837c64ee7c8f95bb0b380e4ad"
+    },
+    {
+      "path": "memo-os/week-12/W12_G02_FOUNDER_INTAKE_2026-11-25.md",
+      "blob": "0f442fd7cd26fe12c534be476340cbff12957388"
+    },
+    {
+      "path": "memo-os/week-12/W12_G03_FOUNDER_INTAKE_2026-11-25.md",
+      "blob": "945c1f29c5c632d0b371688999190a5cb7765c5e"
+    },
+    {
+      "path": "memo-os/week-12/W12_G04_FOUNDER_INTAKE_2026-11-25.md",
+      "blob": "2a4abf90be2d05090366b4793e71b6259629dbda"
+    },
+    {
+      "path": "memo-os/week-12/W12_G05_FOUNDER_INTAKE_2026-11-25.md",
+      "blob": "f35ed7218f7d1f4bfdc9048b8a8df978c51ebdb2"
+    },
+    {
+      "path": "memo-os/week-12/W12_G06_FOUNDER_INTAKE_2026-11-25.md",
+      "blob": "9c176bf69e9b1096d934ba4d53c5abdc5d78914d"
+    }
+  ],
+  "reading_limits": {
+    "method": "Whitespace-delimited words. For revised G02/G03/G05, each phone composition explicitly selects its own display field; do not add mutually exclusive cuts.",
+    "holiday": "P01 The Table Is Set, P02 hospitality vs competition and P18–20 Thanksgiving dinner are the thematic spine. An individual scene need not name Thanksgiving to participate.",
+    "proof": "Storyboards and scorecard/presentation controls are preproduction evidence. Native art and gate findings belong to their own reviewers."
+  },
+  "manuscripts_at_committed_head": [
+    {
+      "matchup": "G01",
+      "title": "The clearing remembers",
+      "source_pointers": {
+        "manuscript": "/stories/0",
+        "characters": [
+          "CHAR-WILSON-LOOK",
+          "CHAR-JAKE-KALOPER"
+        ],
+        "folio_ids": [
+          "W12-P09",
+          "W12-P10",
+          "W12-P11"
+        ]
+      },
+      "founder_intake": [
+        {
+          "request": "Sunrise at forest training site; stream, ancient ruins, boulders, fall cover",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "Spatial vocabulary is consistent; use the existing leaves/ruin details to give the holiday week a lived-in autumn morning."
+        },
+        {
+          "request": "DK trains after losing to HMB; ObiWan seeks solitude; challenge precedes fight",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "Lake and carnival memories are named, but the visible challenge still needs a line or choice distinguishing practice from retaliation."
+        },
+        {
+          "request": "Contrasting rival styles, both survivors, nonfatal major aftermath requested",
+          "disposition": "OPEN",
+          "evidence_or_acceptance": "The opposed axe and saber silhouettes and survival are in the packet. Both endings say injury specifics held. Draft alternate emotional/visible consequences with unresolved severity labeled for continuity; obtain separate approval for any sustained injury."
+        }
+      ],
+      "page_readback": [
+        {
+          "folio": "P09",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 97
+          },
+          "committed_finding": "Opening is in prose, 97/85. Stream, separate approaches, four hooves and voices are distinct.",
+          "next_acceptance": "Trim 12+ words; align POV pause with who breaks silence and show why the duel matters now."
+        },
+        {
+          "folio": "P10",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 17
+          },
+          "committed_finding": "17-word composition instruction. Two pressure lines exist only in the dialogue track.",
+          "next_acceptance": "Write the confrontation as on-page prose plus the established rival exchange. Stage a readable change in initiative with the two silhouettes, no additional combat mechanics."
+        },
+        {
+          "folio": "P11",
+          "copy_budget": 85,
+          "committed_words": {
+            "home": 16,
+            "away": 15
+          },
+          "committed_finding": "Conditional survival is a planning summary in 16/15 words. The continuity hold is honest; major consequences remain unassigned.",
+          "next_acceptance": "Produce two reader-ready nonfatal outcomes. Obtain continuity disposition on recipient/severity; render no lasting injury early."
+        }
+      ],
+      "POV_readback": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "location": "/principal_narrative_candidates/0/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 51,
+          "note": "The old clearing and four-hoof interruption place Wilson’s embarrassment at the lake in this week’s private training. He waits in his POV while the shared scene makes him break the silence. Align who speaks first."
+        },
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "location": "/principal_narrative_candidates/1/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 51,
+          "note": "Jake keeps his saber clipped and seeks quiet after his carnival loss. His POV explicitly disowns inside knowledge of Wilson. Give his later decision a concrete link to their W4 rematch, without inventing a witnessed scene."
+        }
+      ],
+      "atlas_and_continuity": "Upper Valleys clearing at DK’s stronghold, sunrise and a single stream/wall axis. Distant bridge and carnival remain memories. No Belt on Jake or territory transfer.",
+      "historical_callback": "W11 bridge and carnival are mostly named, while W4 Obi beat DK 157.33–139.67. Use an earned reaction to the return match or record an intentional omission.",
+      "thanksgiving_voice": "Quiet fall morning makes a useful contrast to the crowded Thanksgiving yard. An available leaf or a line about escaping the gathering would earn the issue connection."
+    },
+    {
+      "matchup": "G02",
+      "title": "The bank knows its own",
+      "source_pointers": {
+        "manuscript": "/stories/1",
+        "characters": [
+          "CHAR-BOBBY-MITCHELL",
+          "CHAR-PHILLIP-PITTS"
+        ],
+        "folio_ids": [
+          "W12-P12",
+          "W12-P13",
+          "W12-P14"
+        ]
+      },
+      "founder_intake": [
+        {
+          "request": "Expensive custom rig; misty hunting cabin; one-snake/three-head and four-legged hound anatomy",
+          "disposition": "PASS_CANDIDATE",
+          "evidence_or_acceptance": "Brass nameplate, oxblood seats, three scallops and running lights quickly establish the bespoke rig. Retain in both cuts."
+        },
+        {
+          "request": "Bank, dock, pale replacement plank, tethered half-sunken boat influence the encounter",
+          "disposition": "PASS_CANDIDATE",
+          "evidence_or_acceptance": "Wake tightens the tether and floods the dark boards; the dry plank and host’s knowledge determine the shortest route to the supper bell."
+        },
+        {
+          "request": "Use the crossbow as Snake’s requested weapon in the elimination scene",
+          "disposition": "PARTIAL_REPAIR",
+          "evidence_or_acceptance": "At audit head it merely rides in a case. Candidate P13 makes it an actual choice under Bobby’s control. Literal use against the opponent is still absent; obtain editorial disposition or commission a further non-operational fictional beat."
+        },
+        {
+          "request": "Research shared Losers Beach history; verify before showing departure",
+          "disposition": "PASS_CONDITIONAL",
+          "evidence_or_acceptance": "2024 both missed the field and played different W15 consolation opponents. Wager is fictional. The towel departure is independent of an ordinary Snake win and requires verified mathematical elimination; no new route or transport shown."
+        },
+        {
+          "request": "Snake expects an easy contest and wants Island; Mud threatens another contender after W11",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "Setting and dry plank earn the host’s answer. The ordinary lunch bet carries only light playoff pressure. Consider an earned hint at what each risks; never promise qualification."
+        }
+      ],
+      "page_readback": [
+        {
+          "folio": "P12",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 71
+          },
+          "committed_finding": "71/85. Custom luxury, half-sunken vessel and repaired plank are differentiated. The cased crossbow is initially inert.",
+          "next_acceptance": "Preserve first-page geography and specify the case is open or ajar if the P13 repair is selected."
+        },
+        {
+          "folio": "P13",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 84
+          },
+          "committed_finding": "84/85. The prior cut makes its causal geography work but leaves the crossbow out of the contest.",
+          "next_acceptance": "Candidate 80/85 gives Bobby the terms, Phillip the choice and the dry plank the payoff. Verify glance order for both POV and compositions."
+        },
+        {
+          "folio": "P14",
+          "copy_budget": 85,
+          "committed_words": {
+            "home": 62,
+            "away": 61,
+            "display_away_if_eliminated": 71
+          },
+          "committed_finding": "62/61/71 conditional words. Ordinary loss leaves Bobby at the bell. Qualified coda ends on his towel and bank without inventing a route.",
+          "next_acceptance": "Keep the separate loss-plus-elimination selector, mathematical proof, and score acceptance. Ensure away caption/shot distinguishes one long body from a procession of heads."
+        }
+      ],
+      "POV_readback": [
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "location": "/principal_narrative_candidates/2/manuscript_text",
+          "mode": "EXTERNAL_OBSERVATION_ONLY",
+          "words": 48,
+          "note": "Bobby is restricted to external observation. Wet ears, dry paws and the glance at the boards express local skill. He speaks in the shared story as already permitted. Reconcile P13’s new crossing condition with the unchanged POV’s timing."
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "location": "/principal_narrative_candidates/3/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 60,
+          "note": "Phillip’s three-scalloped windshield and delayed reading of the dry board convey both money and hubris; three viewpoints belong to one body. The repair gives that observation a consequential decision."
+        }
+      ],
+      "atlas_and_continuity": "Southern Wetlands. New launch, listing older skiff, dock and higher cabin keep their respective sides; the W11 outpost is elsewhere.",
+      "historical_callback": "2024 shared consolation is canonical sporting context; lunch debt is fiction. Earlier 2019 slots do not establish current owners’ personal memories.",
+      "thanksgiving_voice": "Supper, the shared tab and the host refusing or granting the landing make hospitality an active local custom."
+    },
+    {
+      "matchup": "G03",
+      "title": "A toast in the hills",
+      "source_pointers": {
+        "manuscript": "/stories/2",
+        "characters": [
+          "CHAR-KEVIN-ZEEK",
+          "CHAR-ZACH-WILSON"
+        ],
+        "folio_ids": [
+          "W12-P15",
+          "W12-P16",
+          "W12-P17"
+        ]
+      },
+      "founder_intake": [
+        {
+          "request": "Birthday invitation is the reason for arrival, plus previously established chairman celebration",
+          "disposition": "PARTIAL_REPAIR",
+          "evidence_or_acceptance": "At head both occasions appear but the invitation exists only by implication. P15 candidate gives Kevin explicit invitation text, Zach’s arrival and the toast."
+        },
+        {
+          "request": "Retain previous celebration and supersede trap endings with a recorded replacement",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "The prior trap is explicitly superseded in both current endings; no confidentiality leak. The old Babb-at-sea banter or equivalent shared memory is gone. If still desired, retain a concise clearly fictional line or record deliberate retirement. Do not restore confinement."
+        },
+        {
+          "request": "Insult returns Duckhook’s old 200-burger; a current 200 belongs only to verified correct score",
+          "disposition": "PASS_CONDITIONAL",
+          "evidence_or_acceptance": "P16 preserves W10 HMB 208.76 vs Duckhook 127.67. P17 has separate ≥200 and under-200 Duckhook-win cuts. Preserve the historical score and conditional threshold."
+        },
+        {
+          "request": "Escalation to collision, damaged custom equipment, Red upright and hurt, rear six-iron reveal; ownership and anatomy",
+          "disposition": "PASS_CANDIDATE_WITH_COPY_TIGHTEN",
+          "evidence_or_acceptance": "The tag, green grip, monogram, window and reflected realization are planted. The phrase ‘behind his backside’ repeats the direction; ‘at his back’ alone would lose the requested location. Check the look, injury and damaged bag in the canonical crop; use the same guard in both away variants."
+        }
+      ],
+      "page_readback": [
+        {
+          "folio": "P15",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 86,
+            "display_shared": 85
+          },
+          "committed_finding": "86 manuscript, existing 85/85 visible cut. Tag, club, bag, fire/window and two occasions are established. Reader never sees or hears the invitation.",
+          "next_acceptance": "Candidate 77/85 supplies the actual invite. Keep the letter distinct from the yellow tag. Restore an old celebration joke only if approved and within the phone proof."
+        },
+        {
+          "folio": "P16",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 64
+          },
+          "committed_finding": "64/85. Old grease-stained 208.76–127.67 scorecard and blank next-recipient field explain the insult. The origin of the tag is clear.",
+          "next_acceptance": "Align Zach’s prior preparation with his internal timeline. Keep old W10 event separate from current result labels."
+        },
+        {
+          "folio": "P17",
+          "copy_budget": 85,
+          "committed_words": {
+            "home": 57,
+            "away": 78,
+            "display_away_if_below_200": 75
+          },
+          "committed_finding": "57/78/75. Home sends the burger/iron back, away branches show the damaged bag and upright sore Red with the reflection.",
+          "next_acceptance": "Verify threshold selector and that the reflected grip is attached to the loose Duckhook iron, not one of Red’s clubs. Preserve private knowledge and later equipment/injury review."
+        }
+      ],
+      "POV_readback": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "location": "/principal_narrative_candidates/4/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 55,
+          "note": "Kevin expects birthday recognition while welcoming the new chairman. Good candles and his unease about the dome give the host two compatible motives. The private invitation in the P15 correction establishes that he wanted company."
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "location": "/principal_narrative_candidates/5/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 54,
+          "note": "Zach’s decision to retain a humiliating W10 scorecard makes regifting it a character action. His POV says he discovers its second use walking into the cabin, yet the dome, tag and card are already prepared. Reframe as deciding how publicly to land the joke, or recall deciding while packing."
+        }
+      ],
+      "atlas_and_continuity": "Eastern Storm Coast cabin at dusk with windy shutter and dark window; flame, table, bag and reflection are coherent. Keep it upland and distinct from the G02 marsh.",
+      "historical_callback": "W10 humiliation directly supplies the present gift. W11 chairmanship supplies the reason for the second toast. The original jocular recollection of Babb is absent.",
+      "thanksgiving_voice": "A birthday table and a returned dish work as a personal counterpoint to the league holiday. Preserve Kevin’s sincere welcome before the insult."
+    },
+    {
+      "matchup": "G04",
+      "title": "The good table",
+      "source_pointers": {
+        "manuscript": "/stories/3",
+        "characters": [
+          "CHAR-JORDAN-HOLLINGSHEAD",
+          "CHAR-BRANDON-PRYOR"
+        ],
+        "folio_ids": [
+          "W12-P18",
+          "W12-P19",
+          "W12-P20"
+        ]
+      },
+      "founder_intake": [
+        {
+          "request": "Cold fall midday Thanksgiving yard, maintained garden, covered TV, Dutch oven and Dark Horse arrival",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "Garden, shelter, oven and horse appear. Actual Thanksgiving table specifics, chili as the dish, cold air and meaningful service are barely in the shared reader copy. Other intake decor can remain prop/background candidates."
+        },
+        {
+          "request": "SEC/NCAA debate escalates through sourced stakes without real-owner attribution",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "Dialogue track contains the schedule/opponents/results exchange but P19 is a camera note. Use one validated issue and year if specific. Do not treat the 2027–28 larger format as current 2026 rules."
+        },
+        {
+          "request": "Slob win chili splash or Chili win overturning table and hoof marks; nonfatal slapstick",
+          "disposition": "OPEN",
+          "evidence_or_acceptance": "Both outcomes exist as shorthand. Write the two reactions and return the result through character, table and horse."
+        },
+        {
+          "request": "Historical victory memorabilia",
+          "disposition": "HELD",
+          "evidence_or_acceptance": "Personal ownership and old-slot lineage are unverified. Only depict approved source-bound items or choose ordinary seasonal detail."
+        }
+      ],
+      "page_readback": [
+        {
+          "folio": "P18",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 98
+          },
+          "committed_finding": "98/85. Horse, oven, table, football conversation and opening volley are present.",
+          "next_acceptance": "Remove 13+ words and use the recovered space for a concrete act of Thanksgiving hosting."
+        },
+        {
+          "folio": "P19",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 21
+          },
+          "committed_finding": "21-word production instruction; separate verbal sparring has no on-page meal or scoring turn.",
+          "next_acceptance": "Put the debate at the working table. Bring the two rival values to bear on service and make the escalation readable."
+        },
+        {
+          "folio": "P20",
+          "copy_budget": 85,
+          "committed_words": {
+            "home": 11,
+            "away": 16
+          },
+          "committed_finding": "11/16-word summaries correctly retain two comic alternatives but cannot be printed as scene copy.",
+          "next_acceptance": "Write both branch endings. Keep harmless splash/table/hoof marks in the original footprint, using no practical dangerous stunt."
+        }
+      ],
+      "POV_readback": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "location": "/principal_narrative_candidates/6/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 54,
+          "note": "Jordan’s prepared table and Dutch oven express care. He mostly inventories equipment. Give him a recognizable hospitality decision influenced by his W11 delivery experience."
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "location": "/principal_narrative_candidates/7/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 54,
+          "note": "Brandon arrives on Dark Horse as an invited guest but ‘recent competitive confidence’ and ‘no reason yet to know’ explain little. Let a W11 carnival or W4 rematch memory affect the guest’s choice without giving Jordan that memory."
+        }
+      ],
+      "atlas_and_continuity": "Upper Valleys foothill camp, covered TV and modern cooking fixtures have scoped permission. Existing horse and private yard are preserved. No old-owner trophy fabrication.",
+      "historical_callback": "W11 delivery recovery and carnival confidence remain in supporting descriptions, with little effect on the meal. W4 Slob 190.72–139.96 is a usable record, not a compulsory spoken statistic.",
+      "thanksgiving_voice": "This is the issue’s Thanksgiving anchor. The present scene says ‘meal’ and ‘spread’ but does not make any food service carry the argument or emotional turn."
+    },
+    {
+      "matchup": "G05",
+      "title": "The other office",
+      "source_pointers": {
+        "manuscript": "/stories/4",
+        "characters": [
+          "CHAR-DAVID-BABB",
+          "CHAR-AUSTIN-BYARS"
+        ],
+        "folio_ids": [
+          "W12-P21",
+          "W12-P22",
+          "W12-P23"
+        ]
+      },
+      "founder_intake": [
+        {
+          "request": "Secret invitation and separate dungeon office in LLC domain, investigate Babb’s fictional fraud",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "Underground office and withheld publication are clear. HMB begins already inside the room; invitation is not explicit in shared reader copy. A private summons or an opening prop can establish how he was invited. Physical parent and access remain held."
+        },
+        {
+          "request": "Findings anchored to the W11 board and W4 result; stylized investigator reference only",
+          "disposition": "PASS_CANDIDATE",
+          "evidence_or_acceptance": "Babb’s fictional post-vote guarantee and false HOUSE VICTORY caption contradict the verified card. They are proposed fictional wrongdoing only. W11 replacement was the LLC board’s, not Jackson’s."
+        },
+        {
+          "request": "Secret sporting retainer only on Playoff Island draw; HMB chooses exposure rights as fee; distinct motives; both branches delay disclosure",
+          "disposition": "PASS_CANDIDATE",
+          "evidence_or_acceptance": "Both bids name Duckhook. Babb signs the misleading caption to own up on his branch; he drops the embargo in the other. Austin accepts only if paired. No cash, confirmation, publication or Belt transfer."
+        },
+        {
+          "request": "Historical memorabilia and rival board in original intake",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "The framed guarantee and scorebook have jobs. No established rival-board prop is necessary to understand the revised scene. Record retirement or depict a simple approved, explicitly fictional Duckhook marker if it adds value."
+        }
+      ],
+      "page_readback": [
+        {
+          "folio": "P21",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 73
+          },
+          "committed_finding": "73/85. Chair/standing eyeline exposes post-appointment guarantee; date/seat reveals both characters. Secret invite is absent on the page.",
+          "next_acceptance": "A source-consistent discreet arrival cue could complete original intake. Maintain seated/standing sightlines and Belt."
+        },
+        {
+          "folio": "P22",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 62
+          },
+          "committed_finding": "62/85. Austin physically shows what the false caption covered and sets the price himself.",
+          "next_acceptance": "Keep both authentic W4 figures as deterministic art; do not let the sealed envelope imply unapproved cash or a signed commitment."
+        },
+        {
+          "folio": "P23",
+          "copy_budget": 85,
+          "committed_words": {
+            "home": 61,
+            "away": 68
+          },
+          "committed_finding": "61/68. One signature versus one abandoned embargo; both end privately and reserve any exposure for later.",
+          "next_acceptance": "Retain signature exclusively on LLC branch, folded face-in page on HMB branch, conditional draw in both. Storyboard inspection is not native image approval."
+        }
+      ],
+      "POV_readback": [
+        {
+          "id": "CHAR-DAVID-BABB",
+          "location": "/principal_narrative_candidates/8/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 61,
+          "note": "Babb’s preferred chair angle and wish for glue give his concealment a concrete origin. His signature in the LLC-win branch makes saving face visible; his surrender of the embargo in the HMB-win branch buys the contingent commitment."
+        },
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "location": "/principal_narrative_candidates/9/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 64,
+          "note": "Austin recognizes a score he earned. His judgment that the change took scissors turns the prop into an investigation. He sets the fee and its timing. Keep the Belt and his ownership of the choice across both cuts."
+        }
+      ],
+      "atlas_and_continuity": "Private dungeon office distinct from Jackson golf club and W11 meeting. Crop may show the room; external route remains unapproved.",
+      "historical_callback": "W11 LLC board and W4 HMB 177.32–LLC 138.87 both change present bargaining leverage. No real-world investigator appears.",
+      "thanksgiving_voice": "A seat offered and refused makes this the issue’s deliberately cold version of hospitality; do not force a feast into the office."
+    },
+    {
+      "matchup": "G06",
+      "title": "What the road remembers",
+      "source_pointers": {
+        "manuscript": "/stories/5",
+        "characters": [
+          "CHAR-BEN-WHIPPLE",
+          "CHAR-MANNING-WELTY"
+        ],
+        "folio_ids": [
+          "W12-P24",
+          "W12-P25",
+          "W12-P26"
+        ]
+      },
+      "founder_intake": [
+        {
+          "request": "Weather, fog and leaves on an early-morning unpaved track, established truck, confident Ben, W11 correction",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "Weather, road, truck and correction are present. Confidence is stated, not exercised. Exact vehicle access, geographic segment and region remain held. W11 was a loss; use W10 only with its source."
+        },
+        {
+          "request": "Adapting to conditions; weather manifests externally, not a character’s hidden thoughts",
+          "disposition": "PARTIAL",
+          "evidence_or_acceptance": "The external weather rule holds but no choice follows Ben’s observation in reader-facing copy. No crash is required."
+        },
+        {
+          "request": "El Niño victory halts or turns Ben back; Chins victory clears a stretch; never declares bracket entry",
+          "disposition": "OPEN",
+          "evidence_or_acceptance": "Both outcomes remain valid directions, not scenes. Select one unambiguous action per branch and one previously shown visual landmark. Do not choose a real route, mark a berth or repeat W11 deception."
+        }
+      ],
+      "page_readback": [
+        {
+          "folio": "P24",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 92
+          },
+          "committed_finding": "92/85. Rain, recognizable verge and last week’s memory establish the return. Repeats road/recognition with limited motion.",
+          "next_acceptance": "Trim 7+ words; turn one sentence into a visible choice or changed expectation that sets up P25."
+        },
+        {
+          "folio": "P25",
+          "copy_budget": 85,
+          "committed_words": {
+            "shared": 20
+          },
+          "committed_finding": "20-word staging direction. Ben’s separate ‘Not this road again’ suggests it is the actual W11 road despite the unplaced corridor hold.",
+          "next_acceptance": "Use a location-neutral line about remembering a mistake. Supply an on-page response to a changed weather cue, with Manning entirely external."
+        },
+        {
+          "folio": "P26",
+          "copy_budget": 85,
+          "committed_words": {
+            "home": 16,
+            "away": 11
+          },
+          "committed_finding": "16/11-word summaries. Home still offers two different endings (‘stops or…turns back’); away reaches clear stretch without granting a berth.",
+          "next_acceptance": "Choose a reversible visible halt or turnback for home and a clear stretch for away. Keep route and postseason status unresolved."
+        }
+      ],
+      "POV_readback": [
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "location": "/principal_narrative_candidates/10/manuscript_text",
+          "mode": "BOUNDED_PRINCIPAL_PERSPECTIVE",
+          "words": 58,
+          "note": "Ben uses his W11 wrong turn to question a familiar road. The passage ends with a statement of authorial limits instead of his concrete decision. Give him a visible judgment without establishing a particular route."
+        },
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "location": "/principal_narrative_candidates/11/manuscript_text",
+          "mode": "EXTERNAL_OBSERVATION_ONLY",
+          "words": 41,
+          "note": "Manning’s authorized external weather perspective contains no licensed speech or inner thought. It repeats lost visibility in four near-identical images; use a sequence of distinct effects on canopy, track and truck to make the pressure legible."
+        }
+      ],
+      "atlas_and_continuity": "Unplaced, natural unpaved track; generic road cues only until approved route/region, access, and exact lifted truck. No paved highway, invented link to Playoff Island or copied W11 swamp.",
+      "historical_callback": "W11 loss and wrong turn shape the driver’s caution. W10 win can support initial confidence after verification. The weather opponent has no access to Ben’s memory.",
+      "thanksgiving_voice": "Quiet morning after a packed meal can work through texture; the current weather-as-question ending feels general. Preserve storm genre and keep holiday framing proportionate."
+    }
+  ],
+  "interlocking_stories": [
+    {
+      "thread": "G03/G05",
+      "rule": "Shared prior LLC board appointment is available through approved knowledge. Neither knows the other room’s current conversation. The guest does not know about the possible job against him. Babb has no knowledge of Kevin’s injury; in either branch nobody outside the office sees the page or knows the retainer."
+    },
+    {
+      "thread": "G01/G05",
+      "rule": "Wilson retains a private memory of his encounter with Austin. Austin holds the Belt on both G05 branches; Jake neither wears nor acquires it. No W11 scene is relocated."
+    },
+    {
+      "thread": "G02/G06",
+      "rule": "Ben may recall his own earlier wrong turn; neither he nor Phillip inherits Bobby’s private motive. Do not select or identify G06’s road by reusing the G02/G06 cross-reference."
+    },
+    {
+      "thread": "G04/G01 and G04/G06",
+      "rule": "Brandon and Jake may remember their carnival. Jordan was not automatically a witness. Jordan’s delivery memory does not grant Manning hidden intent."
+    }
+  ],
+  "four_G03_G05_combinations": [
+    {
+      "results": "Red / LLC",
+      "continuity": "Intact set and returned loose iron; Babb signs the caption, Austin keeps page private.",
+      "knowledge_transfer": "none",
+      "future_draw": "unconfirmed",
+      "Belt": "Austin"
+    },
+    {
+      "results": "Red / HMB",
+      "continuity": "Intact set and returned iron; Babb gives up embargo, unsigned page folded privately.",
+      "knowledge_transfer": "none",
+      "future_draw": "unconfirmed",
+      "Belt": "Austin"
+    },
+    {
+      "results": "Duckhook / LLC",
+      "continuity": "Kevin rises injured and his bag is ruined; separately, Babb signs and Austin keeps the page private.",
+      "knowledge_transfer": "none",
+      "future_draw": "unconfirmed",
+      "Belt": "Austin"
+    },
+    {
+      "results": "Duckhook / HMB",
+      "continuity": "Injury and broken bag remain in the cabin story; separately, Babb relinquishes timing and the folded page stays private.",
+      "knowledge_transfer": "none",
+      "future_draw": "unconfirmed",
+      "Belt": "Austin"
+    }
+  ],
+  "conditional_selectors": [
+    "G02 ordinary HOME or AWAY; separately mathematical elimination plus accepted AWAY required for departure; any tie or correction routes to reconciliation.",
+    "G03 HOME; AWAY at or above 200 and AWAY below 200 separately gated. W10 scores prove the historical joke only, not W12 threshold. Ties or provider corrections require editorial review.",
+    "G05 home and away preserve the private contingent bargain. Receipt of exposure rights never forces public exposure, a later draw or victory."
+  ],
+  "judgments_on_literal_intake": [
+    "G01 nonfatal major injury remains unassigned and unfulfilled in final prose. No hidden acceptance of that consequence.",
+    "G02 the revised crossbow now affects the contest. The original literal request that Snake use it as a weapon against Mud is only partially realized; report the creative handling honestly.",
+    "G03 older trap is deliberately superseded; older Babb banter has not been retained in the double celebration. Distinguish a deliberate omission from historic fact.",
+    "G05 the superseded old cash/ticket/confinement is not proposed for restoration. The later commission price is Austin’s own right to expose the caption and card. Secret invitation is still implied rather than shown."
+  ],
+  "workshop": {
+    "runtime": "Bullpen local loopback qwen2.5-coder:7b; six independent advisory reads of original intakes and committed scenes plus a cross-story revised-cut read. The final byte-specific producer readback below is separate.",
+    "registered_methods": "Limited point of view and clue/payoff. No personal participation by named authors is claimed.",
+    "committed_reads": [
+      {
+        "g": "G01",
+        "at": "2026-11-30T16:43:10.693Z",
+        "text": "There is no description of Jake's emotional or physical response to being interrupted by Wilson in the text.",
+        "disposition": "PARTIAL: Defeat and desire for quiet are explicit in Jake’s POV, but the pressure needed a new choice in the reader scene."
+      },
+      {
+        "g": "G02",
+        "at": "2026-11-30T16:43:48.201Z",
+        "text": " Phillip does not mention Bobby's historical ownership of Losers Beach or the exact counts of their Losers Beach experiences.",
+        "disposition": "REJECT: Bobby does not own Losers Beach. Shared 2024 consolation is sourced; exact lifetime ownership/counts are not."
+      },
+      {
+        "g": "G03",
+        "at": "2026-11-30T16:44:26.318Z",
+        "text": "**Omission: Zach's motive for keeping the Week 10 scorecard is not clarified.**",
+        "disposition": "REJECT: Zach explicitly retained the scorecard because discarding it felt like losing twice. Actual conflict was where/when he decided to reuse it; this was corrected in final POV."
+      },
+      {
+        "g": "G04",
+        "at": "2026-11-30T16:45:05.150Z",
+        "text": "No specific text omission identified.",
+        "disposition": "INSUFFICIENT: P19–20 were production notes, despite model reporting no omission; checked manually and replaced in new cut."
+      },
+      {
+        "g": "G05",
+        "at": "2026-11-30T16:45:37.792Z",
+        "text": "No mention of the hidden archive or achievement wall in Babb's secret office.",
+        "disposition": "PARTIAL: The framing and pitch book show a wall/working office. An old Duckhook rival board and explicit invitation are not shown. Any further prop needs purpose and authority."
+      },
+      {
+        "g": "G06",
+        "at": "2026-11-30T16:45:41.203Z",
+        "text": "The text does not explicitly mention the presence of fallen leaves or their impact on visibility, which should be a key element due to the described environment.",
+        "disposition": "REJECT: The original opening explicitly said gusts shook leaves from the branches, while new cut gives them a definite role in revealing the bend."
+      }
+    ],
+    "first_revised_read": {
+      "at": "2026-11-30T16:46:32.090Z",
+      "text": "1. **G01:** \"Jake got his feet under him. ‘You invited me to practice. I’d hate to spoil the secret.’ Wilson’s laugh followed him to the trees.\" - The line doesn't provide any concrete action from Jake, focusing solely on his reaction to his friend's invitation. This weakens the reader's emotional payoff.\n\n2. **G02:** \"Phillip left the expensive boat where it was. While Bobby watched the launch drift clear of the wreck, Phillip took the pale board to the cabin.\" - This line is vague and descriptive but lacks direct interaction"
+    },
+    "first_revised_disposition": "G01 already has taking a hand, regaining footing and departure; ironic exchange is earned. G02 has a definite boarding choice and dialogue in the next beat. Retain those actions. Source-specific contradictions were checked separately."
+  },
+  "corrected_candidate": {
+    "sha256": "692a98a3db538594ee04b3553c78738f95866fe2a1eaba74c8105969a87b6261",
+    "state": "UNSELECTED_AWAITING_OTHER_GATES",
+    "locator": "Final working manuscript with source head identified above; byte digest refers to the complete JSON in UTF-8.",
+    "readback": [
+      {
+        "g": "G01",
+        "words_opening_pressure_home_away": [
+          71,
+          74,
+          73,
+          70
+        ],
+        "disposition": "After the carnival is heard and Wilson speaks first, green light accompanies Jake’s decision. Wilson’s grin/second shadow give him an external reaction. Both endings resolve the duel without forced death. Founder’s intended nonfatal major injury is still deferred to its own continuity decision."
+      },
+      {
+        "g": "G02",
+        "words_opening_pressure_home_away": [
+          71,
+          80,
+          62,
+          61
+        ],
+        "disposition": "Bobby’s condition makes the crossbow affect access; Phillip closes the case. The bright plank, wake and two boats retain causal priority. Panel correction restricts the first look to dry feet; the board itself is recognized after the tether goes taut. Elimination remains a separately selected 71-word P14 coda."
+      },
+      {
+        "g": "G03",
+        "words_opening_pressure_home_away": [
+          77,
+          64,
+          57,
+          78
+        ],
+        "disposition": "Kevin’s actual written invitation brings his guest to a dual celebration. G03 Zach’s independent POV now packs the scorecard before he ties the ribbon and waits for Kevin’s laugh. W10 card and yellow tag stay separate. Below-200 alternate remains 75 words. Birthday/board appointment knowledge is local; no future retainer is known."
+      },
+      {
+        "g": "G04",
+        "words_opening_pressure_home_away": [
+          76,
+          76,
+          65,
+          69
+        ],
+        "disposition": "This is now a full Thanksgiving episode: venue, football schedule/résumé dispute, remote and ladle, shirt/napkin or upheaval/hoofprints. ‘Next time, I’m eating at your place’ no longer puts the next host in Jordan’s home. The corrected home branch preserves the muted television while the splash and clean napkin carry the reaction."
+      },
+      {
+        "g": "G05",
+        "words_opening_pressure_home_away": [
+          73,
+          62,
+          61,
+          68
+        ],
+        "disposition": "Distinct chair angles, two pieces of evidence, private conditional assignment, signed-strip versus dropped-embargo responses and deferred publication still read correctly. No dollar payment or automatic future fixture."
+      },
+      {
+        "g": "G06",
+        "words_opening_pressure_home_away": [
+          71,
+          67,
+          60,
+          64
+        ],
+        "disposition": "Ben remembers last week’s mistake without claiming this is the same road. The anonymous bend is briefly visible, the mirror anchors the driver’s choice, the two endings actually halt or clear the affected stretch. Manning is external, and neither claims Island access."
+      }
+    ],
+    "copy_acceptance": "All 24 main scene/branch texts at 85 words or fewer; P14 elimination and P17 below-200 alternate also within cap. Typography, actual phone proofs, deterministic score art and native image QA are separately owned.",
+    "open_editorial_items": [
+      "G01 major nonfatal consequence type, severity and aftermath; G02 literal weapon-use disposition; G03 prior Babb banter’s retention/retirement; G05 invitation/earlier prop treatment. These are visible creative deltas, not claims that scene approval occurred."
+    ],
+    "last_verification": {
+      "sha256": "692a98a3db538594ee04b3553c78738f95866fe2a1eaba74c8105969a87b6261",
+      "verification": "Read exact replacement P20 home alongside P19 muted state. No audio discontinuity remains; all six manuscripts, twelve separate POV and eighteen issue folios covered."
+    }
+  }
+}

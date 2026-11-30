@@ -1,0 +1,2014 @@
+{
+  "schema_version": 1,
+  "purpose": "Week 12 deterministic planning bindings. Each null is intentional and must never default to zero. No final result, release decision, or outgoing publication is encoded.",
+  "league_id": 1417621,
+  "season": 2026,
+  "scoring_week": 12,
+  "as_of_et": "2026-11-30T11:40:37-05:00",
+  "repo_revision": "e03f2356deabe795d9fc171a012d15088e7b8d93",
+  "source_pointer_convention": "RFC 6901 JSON Pointer against the referenced source's JSON response, not the surrounding GitHub connector envelope. Live ESPN array indices apply only to the archived response digest, so reselect by game ID / team ID / period after a refresh and assert identity.",
+  "sources": {
+    "monday": {
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_MONDAY_MORNING_LIVE_DATA_2026-11-30.json",
+      "classification": "10:45 ET provisional producer evidence; key fields confirmed by 11:40 ET fresh reads"
+    },
+    "truth": {
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_MONDAY_TRUTH_PLANE_OBSERVATION_2026-11-30.json"
+    },
+    "register": {
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json"
+    },
+    "history": {
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_TWELVE_OWNER_W1_W11_SPORTS_CHRONOLOGY_2026-11-25.json"
+    },
+    "editorial11": {
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-11/preproduction/W11_EDITORIAL_POWER_RANKING_DRAFT_2026-11-24.json",
+      "status": "DRAFT_SPORTS_DESK_EDITORIAL_NOT_COMMISSIONER_APPROVED"
+    },
+    "form11": {
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-11/preproduction/W11_FINAL_SCORING_FORM_70_30_2026-11-24.json",
+      "status": "SOURCE_DERIVED_READY_FOR_INDEPENDENT_UMPIRE_AND_METHOD_CROSSCHECK"
+    },
+    "odds11": {
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-11/preproduction/W11_FFHUB_POST_WEEK11_ODDS_2026-11-24.json",
+      "through_week": 11,
+      "capture": "2026-11-24T12:55:56.873Z"
+    },
+    "forced12": {
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-11/preproduction/W11_FFHUB_WEEK12_QUALIFICATION_LEVERAGE_2026-11-24.json",
+      "through_week": 11,
+      "capture": "2026-11-24T13:03:26.328264+00:00"
+    },
+    "house11": {
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-11/preproduction/W11_PITTSYS_BOOK_FINAL_OWNER_LEDGER_2026-11-24.json",
+      "scope": "Prior-week schema reference only. No prior customer-level rows copied."
+    },
+    "espn_scores": {
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?scoringPeriodId=12&view=mMatchupScore",
+      "response_sha256": "4ffea1eebe650319ce719c81e7f1aa35e99ef3079d4d43e95f78fa2acc3910e3",
+      "retrieved": "2026-11-30T16:40:36.960963+00:00",
+      "restricted_raw_body_excluded": true
+    },
+    "espn_teams": {
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?scoringPeriodId=12&view=mTeam",
+      "response_sha256": "6b7d0ffb51d8cad18c28a9f484e09478d7ce7acdf8141fd56483de98a30c7264",
+      "retrieved": "2026-11-30T16:40:37.096371+00:00",
+      "restricted_raw_body_excluded": true
+    },
+    "espn_settings": {
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?scoringPeriodId=12&view=mSettings",
+      "response_sha256": "87a76c4811b8b69d064d3d2d410cfa6c5c83dbf0bd1ad2274991d0183a9b7380",
+      "retrieved": "2026-11-30T16:40:37.342696+00:00",
+      "restricted_raw_body_excluded": true
+    },
+    "espn_tx": {
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?scoringPeriodId=12&view=mTransactions2",
+      "response_sha256": "ffae21b9b39907c316b41d45fa4efaedf9da95efe4d7937663c0f2fb08ba2e06",
+      "retrieved": "2026-11-30T16:53:40.501073+00:00",
+      "restricted_raw_body_excluded": true
+    }
+  },
+  "tables": {
+    "scoreboard": [
+      {
+        "game_id": 67,
+        "chapter": "G01",
+        "away_id": 1,
+        "home_id": 5,
+        "away_points": 97.12,
+        "home_points": 117.04,
+        "winner": "UNDECIDED",
+        "final_winner_id": null,
+        "provider": {
+          "source": "espn_scores",
+          "pointer": "/schedule/66"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/matchups/0"
+        }
+      },
+      {
+        "game_id": 68,
+        "chapter": "G02",
+        "away_id": 6,
+        "home_id": 10,
+        "away_points": 168.75,
+        "home_points": 118.62,
+        "winner": "UNDECIDED",
+        "final_winner_id": null,
+        "provider": {
+          "source": "espn_scores",
+          "pointer": "/schedule/67"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/matchups/1"
+        }
+      },
+      {
+        "game_id": 69,
+        "chapter": "G03",
+        "away_id": 12,
+        "home_id": 2,
+        "away_points": 208.44,
+        "home_points": 167.12,
+        "winner": "UNDECIDED",
+        "final_winner_id": null,
+        "provider": {
+          "source": "espn_scores",
+          "pointer": "/schedule/68"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/matchups/2"
+        }
+      },
+      {
+        "game_id": 70,
+        "chapter": "G04",
+        "away_id": 7,
+        "home_id": 3,
+        "away_points": 131.07,
+        "home_points": 107.34,
+        "winner": "UNDECIDED",
+        "final_winner_id": null,
+        "provider": {
+          "source": "espn_scores",
+          "pointer": "/schedule/69"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/matchups/3"
+        }
+      },
+      {
+        "game_id": 71,
+        "chapter": "G05",
+        "away_id": 8,
+        "home_id": 4,
+        "away_points": 175.64,
+        "home_points": 124.04,
+        "winner": "UNDECIDED",
+        "final_winner_id": null,
+        "provider": {
+          "source": "espn_scores",
+          "pointer": "/schedule/70"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/matchups/4"
+        }
+      },
+      {
+        "game_id": 72,
+        "chapter": "G06",
+        "away_id": 11,
+        "home_id": 9,
+        "away_points": 123.86,
+        "home_points": 130.54,
+        "winner": "UNDECIDED",
+        "final_winner_id": null,
+        "provider": {
+          "source": "espn_scores",
+          "pointer": "/schedule/71"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/matchups/5"
+        }
+      }
+    ],
+    "standings_through_week11": [
+      {
+        "team_id": 8,
+        "display_name": "His Majesty's Blood",
+        "division_id": 2,
+        "division": "Pizza",
+        "seed_through_week11": 1,
+        "through_week": 11,
+        "w": 7,
+        "l": 4,
+        "t": 0,
+        "pf": 1620.15,
+        "pa": 1476.36,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/7"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/0"
+        }
+      },
+      {
+        "team_id": 3,
+        "display_name": "Slob on my Dobb",
+        "division_id": 3,
+        "division": "Wings",
+        "seed_through_week11": 2,
+        "through_week": 11,
+        "w": 7,
+        "l": 4,
+        "t": 0,
+        "pf": 1738.85,
+        "pa": 1539.52,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/2"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/1"
+        }
+      },
+      {
+        "team_id": 5,
+        "display_name": "D0nkey K0ng",
+        "division_id": 1,
+        "division": "Burgers",
+        "seed_through_week11": 3,
+        "through_week": 11,
+        "w": 6,
+        "l": 5,
+        "t": 0,
+        "pf": 1541.57,
+        "pa": 1499.99,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/4"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/2"
+        }
+      },
+      {
+        "team_id": 12,
+        "display_name": "Dr. Duckhook",
+        "division_id": 3,
+        "division": "Wings",
+        "seed_through_week11": 4,
+        "through_week": 11,
+        "w": 7,
+        "l": 4,
+        "t": 0,
+        "pf": 1625.16,
+        "pa": 1621.43,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/11"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/3"
+        }
+      },
+      {
+        "team_id": 9,
+        "display_name": "El Niño",
+        "division_id": 2,
+        "division": "Pizza",
+        "seed_through_week11": 5,
+        "through_week": 11,
+        "w": 6,
+        "l": 5,
+        "t": 0,
+        "pf": 1584.63,
+        "pa": 1494.49,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/8"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/4"
+        }
+      },
+      {
+        "team_id": 11,
+        "display_name": "Seven Deadly Chins",
+        "division_id": 2,
+        "division": "Pizza",
+        "seed_through_week11": 6,
+        "through_week": 11,
+        "w": 6,
+        "l": 5,
+        "t": 0,
+        "pf": 1474.28,
+        "pa": 1379.88,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/10"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/5"
+        }
+      },
+      {
+        "team_id": 7,
+        "display_name": "The Chili Cheesers",
+        "division_id": 3,
+        "division": "Wings",
+        "seed_through_week11": 7,
+        "through_week": 11,
+        "w": 6,
+        "l": 5,
+        "t": 0,
+        "pf": 1518.31,
+        "pa": 1540.06,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/6"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/6"
+        }
+      },
+      {
+        "team_id": 6,
+        "display_name": "Three Dreaded Snake",
+        "division_id": 1,
+        "division": "Burgers",
+        "seed_through_week11": 8,
+        "through_week": 11,
+        "w": 5,
+        "l": 6,
+        "t": 0,
+        "pf": 1405.2,
+        "pa": 1496.98,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/5"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/7"
+        }
+      },
+      {
+        "team_id": 2,
+        "display_name": "Red Leopards",
+        "division_id": 3,
+        "division": "Wings",
+        "seed_through_week11": 9,
+        "through_week": 11,
+        "w": 5,
+        "l": 6,
+        "t": 0,
+        "pf": 1499.31,
+        "pa": 1472.46,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/1"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/8"
+        }
+      },
+      {
+        "team_id": 4,
+        "display_name": "The LLC",
+        "division_id": 2,
+        "division": "Pizza",
+        "seed_through_week11": 10,
+        "through_week": 11,
+        "w": 4,
+        "l": 7,
+        "t": 0,
+        "pf": 1576.85,
+        "pa": 1680.43,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/3"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/9"
+        }
+      },
+      {
+        "team_id": 1,
+        "display_name": "ObiWan Jacoby",
+        "division_id": 1,
+        "division": "Burgers",
+        "seed_through_week11": 11,
+        "through_week": 11,
+        "w": 4,
+        "l": 7,
+        "t": 0,
+        "pf": 1468.3,
+        "pa": 1555.41,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/0"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/10"
+        }
+      },
+      {
+        "team_id": 10,
+        "display_name": "Mud Dogs",
+        "division_id": 1,
+        "division": "Burgers",
+        "seed_through_week11": 12,
+        "through_week": 11,
+        "w": 3,
+        "l": 8,
+        "t": 0,
+        "pf": 1332.61,
+        "pa": 1628.21,
+        "provider": {
+          "source": "espn_teams",
+          "pointer": "/teams/9"
+        },
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/standings/11"
+        }
+      }
+    ],
+    "editorial": [
+      {
+        "team_id": 12,
+        "week11_draft_rank": 1,
+        "week7_referenced_editorial_rank": 5,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/0"
+        }
+      },
+      {
+        "team_id": 3,
+        "week11_draft_rank": 2,
+        "week7_referenced_editorial_rank": 1,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/1"
+        }
+      },
+      {
+        "team_id": 8,
+        "week11_draft_rank": 3,
+        "week7_referenced_editorial_rank": 7,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/2"
+        }
+      },
+      {
+        "team_id": 5,
+        "week11_draft_rank": 4,
+        "week7_referenced_editorial_rank": 2,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/3"
+        }
+      },
+      {
+        "team_id": 9,
+        "week11_draft_rank": 5,
+        "week7_referenced_editorial_rank": 9,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/4"
+        }
+      },
+      {
+        "team_id": 7,
+        "week11_draft_rank": 6,
+        "week7_referenced_editorial_rank": 3,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/5"
+        }
+      },
+      {
+        "team_id": 11,
+        "week11_draft_rank": 7,
+        "week7_referenced_editorial_rank": 6,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/6"
+        }
+      },
+      {
+        "team_id": 6,
+        "week11_draft_rank": 8,
+        "week7_referenced_editorial_rank": 11,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/7"
+        }
+      },
+      {
+        "team_id": 2,
+        "week11_draft_rank": 9,
+        "week7_referenced_editorial_rank": 4,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/8"
+        }
+      },
+      {
+        "team_id": 4,
+        "week11_draft_rank": 10,
+        "week7_referenced_editorial_rank": 10,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/9"
+        }
+      },
+      {
+        "team_id": 10,
+        "week11_draft_rank": 11,
+        "week7_referenced_editorial_rank": 12,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/10"
+        }
+      },
+      {
+        "team_id": 1,
+        "week11_draft_rank": 12,
+        "week7_referenced_editorial_rank": 8,
+        "week12_editorial_rank": null,
+        "approved_previous_comparator_rank": null,
+        "week12_rank_movement": null,
+        "prior_candidate_source": {
+          "source": "editorial11",
+          "pointer": "/rankings/11"
+        }
+      }
+    ],
+    "week4_rematches": [
+      {
+        "week": 4,
+        "away_id": 1,
+        "home_id": 5,
+        "away_points": 157.33,
+        "home_points": 139.67,
+        "winner": "AWAY",
+        "source": {
+          "source": "history",
+          "pointer": "/weeks/3/matchups/0"
+        }
+      },
+      {
+        "week": 4,
+        "away_id": 6,
+        "home_id": 10,
+        "away_points": 149.84,
+        "home_points": 126.98,
+        "winner": "AWAY",
+        "source": {
+          "source": "history",
+          "pointer": "/weeks/3/matchups/1"
+        }
+      },
+      {
+        "week": 4,
+        "away_id": 12,
+        "home_id": 2,
+        "away_points": 128.36,
+        "home_points": 164.08,
+        "winner": "HOME",
+        "source": {
+          "source": "history",
+          "pointer": "/weeks/3/matchups/2"
+        }
+      },
+      {
+        "week": 4,
+        "away_id": 7,
+        "home_id": 3,
+        "away_points": 139.96,
+        "home_points": 190.72,
+        "winner": "HOME",
+        "source": {
+          "source": "history",
+          "pointer": "/weeks/3/matchups/3"
+        }
+      },
+      {
+        "week": 4,
+        "away_id": 8,
+        "home_id": 4,
+        "away_points": 177.32,
+        "home_points": 138.87,
+        "winner": "AWAY",
+        "source": {
+          "source": "history",
+          "pointer": "/weeks/3/matchups/4"
+        }
+      },
+      {
+        "week": 4,
+        "away_id": 11,
+        "home_id": 9,
+        "away_points": 106.2,
+        "home_points": 170.62,
+        "winner": "HOME",
+        "source": {
+          "source": "history",
+          "pointer": "/weeks/3/matchups/5"
+        }
+      }
+    ],
+    "weekly_history_inputs": [
+      {
+        "team_id": 1,
+        "week11_value": 83.79,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/0/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 2,
+        "week11_value": 94.8,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/1/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 3,
+        "week11_value": 138.86,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/2/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 4,
+        "week11_value": 127.6,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/3/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 5,
+        "week11_value": 129.75,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/4/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 6,
+        "week11_value": 125.74,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/5/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 7,
+        "week11_value": 133.52,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/6/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 8,
+        "week11_value": 168.2,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/7/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 9,
+        "week11_value": 134.6,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/8/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 10,
+        "week11_value": 151.26,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/9/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 11,
+        "week11_value": 117.66,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/10/chronology"
+        },
+        "week12_final_value": null
+      },
+      {
+        "team_id": 12,
+        "week11_value": 173.01,
+        "history_ref": {
+          "source": "history",
+          "pointer": "/owners/11/chronology"
+        },
+        "week12_final_value": null
+      }
+    ],
+    "top_starter_and_bench_by_team": [
+      {
+        "team_id": 1,
+        "game_id": 67,
+        "starter": true,
+        "slot": "WR",
+        "player_id": "3126486",
+        "name": "Deebo Samuel Sr.",
+        "points": 17.4,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/0/away/players/7"
+        }
+      },
+      {
+        "team_id": 1,
+        "game_id": 67,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "4682648",
+        "name": "Malachi Fields",
+        "points": 25,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/0/away/players/13"
+        }
+      },
+      {
+        "team_id": 5,
+        "game_id": 67,
+        "starter": true,
+        "slot": "RB",
+        "player_id": "4430807",
+        "name": "Bijan Robinson",
+        "points": 30,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/0/home/players/0"
+        }
+      },
+      {
+        "team_id": 5,
+        "game_id": 67,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "-16012",
+        "name": "Chiefs D/ST",
+        "points": 16,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/0/home/players/12"
+        }
+      },
+      {
+        "team_id": 6,
+        "game_id": 68,
+        "starter": true,
+        "slot": "RB",
+        "player_id": "4361579",
+        "name": "Javonte Williams",
+        "points": 37.2,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/1/away/players/1"
+        }
+      },
+      {
+        "team_id": 6,
+        "game_id": 68,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "4870795",
+        "name": "Makai Lemon",
+        "points": 16.1,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/1/away/players/0"
+        }
+      },
+      {
+        "team_id": 10,
+        "game_id": 68,
+        "starter": true,
+        "slot": "QB",
+        "player_id": "3046779",
+        "name": "Jared Goff",
+        "points": 19.12,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/1/home/players/8"
+        }
+      },
+      {
+        "team_id": 10,
+        "game_id": 68,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "-16005",
+        "name": "Browns D/ST",
+        "points": 14.8,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/1/home/players/16"
+        }
+      },
+      {
+        "team_id": 12,
+        "game_id": 69,
+        "starter": true,
+        "slot": "RB",
+        "player_id": "4429795",
+        "name": "Jahmyr Gibbs",
+        "points": 54.3,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/2/away/players/0"
+        }
+      },
+      {
+        "team_id": 12,
+        "game_id": 69,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "3122840",
+        "name": "Deshaun Watson",
+        "points": 19.8,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/2/away/players/18"
+        }
+      },
+      {
+        "team_id": 2,
+        "game_id": 69,
+        "starter": true,
+        "slot": "WR",
+        "player_id": "4241478",
+        "name": "DeVonta Smith",
+        "points": 49,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/2/home/players/1"
+        }
+      },
+      {
+        "team_id": 2,
+        "game_id": 69,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "4569559",
+        "name": "Devaughn Vele",
+        "points": 11.7,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/2/home/players/11"
+        }
+      },
+      {
+        "team_id": 7,
+        "game_id": 70,
+        "starter": true,
+        "slot": "WR",
+        "player_id": "4374302",
+        "name": "Amon-Ra St. Brown",
+        "points": 22.6,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/3/away/players/0"
+        }
+      },
+      {
+        "team_id": 7,
+        "game_id": 70,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "-16023",
+        "name": "Steelers D/ST",
+        "points": 32.9,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/3/away/players/8"
+        }
+      },
+      {
+        "team_id": 3,
+        "game_id": 70,
+        "starter": true,
+        "slot": "WR",
+        "player_id": "4241389",
+        "name": "CeeDee Lamb",
+        "points": 21.4,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/3/home/players/1"
+        }
+      },
+      {
+        "team_id": 3,
+        "game_id": 70,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "4431299",
+        "name": "Rome Odunze",
+        "points": 28.7,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/3/home/players/12"
+        }
+      },
+      {
+        "team_id": 8,
+        "game_id": 71,
+        "starter": true,
+        "slot": "WR/TE",
+        "player_id": "4430878",
+        "name": "Jaxon Smith-Njigba",
+        "points": 29.8,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/4/away/players/0"
+        }
+      },
+      {
+        "team_id": 8,
+        "game_id": 71,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "4038441",
+        "name": "Justice Hill",
+        "points": 15.3,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/4/away/players/17"
+        }
+      },
+      {
+        "team_id": 4,
+        "game_id": 71,
+        "starter": true,
+        "slot": "RB",
+        "player_id": "4242335",
+        "name": "Jonathan Taylor",
+        "points": 36,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/4/home/players/0"
+        }
+      },
+      {
+        "team_id": 4,
+        "game_id": 71,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "4239996",
+        "name": "Travis Etienne Jr.",
+        "points": 13.4,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/4/home/players/2"
+        }
+      },
+      {
+        "team_id": 11,
+        "game_id": 72,
+        "starter": true,
+        "slot": "FLEX",
+        "player_id": "4429096",
+        "name": "Blake Corum",
+        "points": 32.7,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/5/away/players/7"
+        }
+      },
+      {
+        "team_id": 11,
+        "game_id": 72,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "4837248",
+        "name": "Fernando Mendoza",
+        "points": 14.76,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/5/away/players/12"
+        }
+      },
+      {
+        "team_id": 9,
+        "game_id": 72,
+        "starter": true,
+        "slot": "RB",
+        "player_id": "4379399",
+        "name": "James Cook III",
+        "points": 23.7,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/5/home/players/0"
+        }
+      },
+      {
+        "team_id": 9,
+        "game_id": 72,
+        "starter": false,
+        "slot": "Bench",
+        "player_id": "4686612",
+        "name": "Tre' Harris",
+        "points": 11.7,
+        "pin": {
+          "source": "monday",
+          "pointer": "/sources/flaim/paired_player_detail/5/home/players/12"
+        }
+      }
+    ],
+    "week13_fixture": [
+      {
+        "id": 73,
+        "week": 13,
+        "away_id": 1,
+        "home_id": 10,
+        "source": {
+          "source": "espn_scores",
+          "pointer": "/schedule/72"
+        }
+      },
+      {
+        "id": 74,
+        "week": 13,
+        "away_id": 5,
+        "home_id": 6,
+        "source": {
+          "source": "espn_scores",
+          "pointer": "/schedule/73"
+        }
+      },
+      {
+        "id": 75,
+        "week": 13,
+        "away_id": 12,
+        "home_id": 3,
+        "source": {
+          "source": "espn_scores",
+          "pointer": "/schedule/74"
+        }
+      },
+      {
+        "id": 76,
+        "week": 13,
+        "away_id": 2,
+        "home_id": 7,
+        "source": {
+          "source": "espn_scores",
+          "pointer": "/schedule/75"
+        }
+      },
+      {
+        "id": 77,
+        "week": 13,
+        "away_id": 8,
+        "home_id": 9,
+        "source": {
+          "source": "espn_scores",
+          "pointer": "/schedule/76"
+        }
+      },
+      {
+        "id": 78,
+        "week": 13,
+        "away_id": 4,
+        "home_id": 11,
+        "source": {
+          "source": "espn_scores",
+          "pointer": "/schedule/77"
+        }
+      }
+    ],
+    "standings_model_history": [
+      {
+        "team_id": 3,
+        "week11_baseline_playoff_percent": 99.81,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/0"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 12,
+        "week11_baseline_playoff_percent": 99.36,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/1"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 8,
+        "week11_baseline_playoff_percent": 98.97,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/2"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 5,
+        "week11_baseline_playoff_percent": 92.49,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/3"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 9,
+        "week11_baseline_playoff_percent": 87.05,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/4"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 11,
+        "week11_baseline_playoff_percent": 68.87,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/5"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 7,
+        "week11_baseline_playoff_percent": 63.27,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/6"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 6,
+        "week11_baseline_playoff_percent": 30.84,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/7"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 2,
+        "week11_baseline_playoff_percent": 26.84,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/8"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 4,
+        "week11_baseline_playoff_percent": 19.36,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/9"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 1,
+        "week11_baseline_playoff_percent": 12.88,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/10"
+        },
+        "post_week12_percent": null
+      },
+      {
+        "team_id": 10,
+        "week11_baseline_playoff_percent": 0.26,
+        "pin": {
+          "source": "odds11",
+          "pointer": "/results/11"
+        },
+        "post_week12_percent": null
+      }
+    ],
+    "feature_candidate": {
+      "game_id": 72,
+      "through_week": 11,
+      "label": "November 24 pregame forced-winner scenario, 10,000 samples per side",
+      "candidate_only": true,
+      "combined_percentage_point_swing": 67.59,
+      "scenario_source": {
+        "source": "forced12",
+        "pointer": "/ranking/0"
+      },
+      "selection_source": {
+        "source": "forced12",
+        "pointer": "/game_of_week/selection_status"
+      },
+      "matchup_win_probability": null
+    },
+    "form_baseline": [
+      {
+        "team_id": 12,
+        "week11_form_rank": 1,
+        "week11_index": 155.3223,
+        "week11_ppg": 147.7418,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/0"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 8,
+        "week11_form_rank": 2,
+        "week11_index": 153.5605,
+        "week11_ppg": 147.2864,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/1"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 3,
+        "week11_form_rank": 3,
+        "week11_index": 152.3121,
+        "week11_ppg": 158.0773,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/2"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 9,
+        "week11_form_rank": 4,
+        "week11_index": 141.2201,
+        "week11_ppg": 144.0573,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/3"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 4,
+        "week11_form_rank": 5,
+        "week11_index": 138.625,
+        "week11_ppg": 143.35,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/4"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 5,
+        "week11_form_rank": 6,
+        "week11_index": 137.0249,
+        "week11_ppg": 140.1427,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/5"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 7,
+        "week11_form_rank": 7,
+        "week11_index": 136.6757,
+        "week11_ppg": 138.0282,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/6"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 10,
+        "week11_form_rank": 8,
+        "week11_index": 130.1805,
+        "week11_ppg": 121.1464,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/7"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 11,
+        "week11_form_rank": 9,
+        "week11_index": 129.1158,
+        "week11_ppg": 134.0255,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/8"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 6,
+        "week11_form_rank": 10,
+        "week11_index": 127.1438,
+        "week11_ppg": 127.7455,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/9"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 2,
+        "week11_form_rank": 11,
+        "week11_index": 123.8506,
+        "week11_ppg": 136.3009,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/10"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      },
+      {
+        "team_id": 1,
+        "week11_form_rank": 12,
+        "week11_index": 118.5743,
+        "week11_ppg": 133.4818,
+        "prior": {
+          "source": "form11",
+          "pointer": "/rows/11"
+        },
+        "week12_final_index": null,
+        "week12_final_rank": null,
+        "week12_change": null
+      }
+    ],
+    "transactions_scope": {
+      "period": 12,
+      "normalized_total": 24,
+      "normalized_complete": 18,
+      "normalized_failed": 3,
+      "normalized_pending": 2,
+      "normalized_canceled": 1,
+      "direct_count": 56,
+      "shared_event_ids": 22,
+      "direct_only": 34,
+      "normalized_only": 2,
+      "normalized_only_status": "two pending waivers",
+      "normalized_pin": {
+        "source": "truth",
+        "pointer": "/evidence/tx12/data/transactions"
+      },
+      "raw_collection": {
+        "source": "espn_tx",
+        "pointer": "/transactions"
+      },
+      "raw_filter": {
+        "scoringPeriodId": 12
+      },
+      "transactions_for_publication": [],
+      "captured_at_et": "2026-11-30T11:53:40-05:00",
+      "eligible_completed_ids_matched": 18,
+      "eligible_completed_types": {
+        "free_agent_acquisition": 13,
+        "executed_waiver": 3,
+        "standalone_drop": 2
+      },
+      "completed_item_leg_counts": {
+        "ADD": 16,
+        "DROP": 16
+      },
+      "matched_noncomplete_events": 4,
+      "raw_only_lineup_events": 34,
+      "raw_only_lineup_legs": 81,
+      "normalized_only_pending_waivers": 2,
+      "publication_state": "SOURCE_VERIFIED_FOR_EDITORIAL_STAGING_AWAITING_INDEPENDENT_APPROVAL",
+      "aggregate_receipt": "transactions_reconciliation.json",
+      "shared_team_timestamp_player_and_direction_parity": true,
+      "ready_aggregate_rows": [
+        {
+          "event_type": "Free-agent acquisitions",
+          "event_count": 13
+        },
+        {
+          "event_type": "Executed waivers",
+          "event_count": 3
+        },
+        {
+          "event_type": "Standalone drops",
+          "event_count": 2
+        }
+      ]
+    },
+    "house12": {
+      "week": 12,
+      "owner_ledger_source": null,
+      "settlement_receipt": null,
+      "verified_market_rows": null,
+      "handle_cents": null,
+      "house_net_cents": null,
+      "owner_source_status": "awaiting Week 12 owner-issued ledger",
+      "fallback": {
+        "mode": "editorial_placeholder_only",
+        "suggested_label": "Week 12 settlement pending",
+        "amount_fields": "omit"
+      }
+    }
+  },
+  "field_definitions": {
+    "scoreboard": {
+      "key": "game_id = id",
+      "filter": "matchupPeriodId=12; confirm away.teamId and home.teamId",
+      "away_points": "away.totalPointsLive; compare away.pointsByScoringPeriod['12'] and Flaim away.currentPoints",
+      "home_points": "home.totalPointsLive; compare home.pointsByScoringPeriod['12'] and Flaim home.currentPoints",
+      "winner": "winner; preserve UNDECIDED. Map HOME, AWAY or TIE only after independent acceptance; never derive an early official winner from points.",
+      "accepted_final": "status gated; project only accepted directly sourced numeric finals"
+    },
+    "standings_through_week11": {
+      "key": "teamId (Flaim) = id (direct ESPN)",
+      "name": "teamName (trim outer space only)",
+      "seed_through_week11": "playoffSeed",
+      "division_id": "divisionId from ESPN team; /settings/scheduleSettings/divisions by id",
+      "w": "wins in Flaim standings / record.overall.wins direct",
+      "l": "losses / record.overall.losses",
+      "t": "ties / record.overall.ties",
+      "pf": "pointsFor / record.overall.pointsFor",
+      "pa": "pointsAgainst / record.overall.pointsAgainst",
+      "cutoff": "All 12 w+l+t=11. No Week 12 records inferred."
+    },
+    "players": {
+      "filter": "started === true for starters; started === false for bench, exclude null from both. Persist playerId as string; numeric name-alikes must not join.",
+      "columns": {
+        "player_id": "playerId",
+        "name": "name",
+        "slot": "lineupSlot",
+        "points": "points",
+        "starter": "started"
+      },
+      "rounding": "Rank using full-precision numeric points, display two decimals. Do not add reserves to totals."
+    },
+    "fixtures": {
+      "key": "id",
+      "period": "matchupPeriodId",
+      "away_id": "away.teamId",
+      "home_id": "home.teamId",
+      "display_names": "join standings table by team_id",
+      "refresh_rule": "Confirm six disjoint pairs and unchanged home/away on post-final read."
+    },
+    "house": {
+      "future_requirement": "Owner-issued week-12 ledger; validate every posted market vs accepted final and stake math; do not reuse W11 dollar values",
+      "prior_schema_fields": [
+        "week",
+        "status",
+        "bets",
+        "total_staked_cents",
+        "customer_net_cents",
+        "house_net_cents",
+        "market_result_crosschecks",
+        "proof"
+      ],
+      "receiver_input": "null until supplied and identity/week checked; do not infer wagers from fantasy scoreboard"
+    },
+    "form": {
+      "source": {
+        "source": "form11",
+        "pointer": "/method"
+      },
+      "historical_formula": "0.70 × 2026 season fantasy PPG (after 11 completed weeks) + 0.30 × actual Week 11 fantasy score; raw points, no normalization",
+      "week12_if_confirmed": "0.70 * (accepted season points for through Week 12 / completed games) + 0.30 * accepted Week 12 actual fantasy score; full precision, descending index.",
+      "comparator": "previous_week_form_rank - current_week_form_rank; only compare same method and authorized comparator.",
+      "caveat": "No explicit Week 12 method acceptance, tie policy, final scores or rerun bound. Preserve tied values and request adjudication rather than manufacturing an ordering."
+    },
+    "editorial_rank": {
+      "team_id": "Historical candidate joins by exact trimmed team name to a unique current team_id. Future editorial ranks require signed table keyed by team_id.",
+      "approved_previous_comparator_rank": "null pending approved previous publication and matching team",
+      "movement": "previous approved editorial rank minus new authorized editorial rank; blank until both present.",
+      "prohibition": "Do not use seed, points for, 70/30 form rank, model odds, or the W11 draft as approved editorial rank."
+    },
+    "transactions": {
+      "raw_filter": {
+        "scoringPeriodId": 12
+      },
+      "eligible_shared_types": {
+        "FREEAGENT|EXECUTED + ADD or ADD/DROP": "free_agent_acquisition",
+        "WAIVER|EXECUTED + ADD/DROP": "executed_waiver",
+        "ROSTER|EXECUTED + DROP": "standalone_drop"
+      },
+      "exclude": [
+        "ROSTER|EXECUTED with LINEUP-only same-team legs",
+        "failed waivers",
+        "canceled waivers",
+        "pending waivers",
+        "scoringPeriodId != 12"
+      ],
+      "unit": "count distinct source event IDs among the three eligible classifications; one ADD/DROP pair is one transaction",
+      "public_artifact": "transactions_reconciliation.json"
+    }
+  },
+  "page_bindings": [
+    {
+      "id": "P04",
+      "title": "Six results",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/3"
+      },
+      "tables": [
+        "/tables/scoreboard"
+      ],
+      "display_columns": [
+        "game_id",
+        "away_id",
+        "away_points",
+        "home_id",
+        "home_points",
+        "winner"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS",
+        "POSTWEEK_STANDINGS"
+      ],
+      "final_release_gate": "All six accepted Week 12 final provider flags and signed Fact Lock; valid tie treatment.",
+      "preview_fallback": "Use live observation only with 11:40 ET timestamp and explicit provisional label in internal preview. Suppress all six final result cards in release.",
+      "selectors": {
+        "expected_rows": 6,
+        "team_name_join": "/tables/standings_through_week11:team_id"
+      }
+    },
+    {
+      "id": "P05",
+      "title": "Power Rankings 1–6",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/4"
+      },
+      "tables": [
+        "/tables/editorial",
+        "/tables/standings_through_week11"
+      ],
+      "display_columns": [
+        "team_id",
+        "week12_editorial_rank",
+        "approved_previous_comparator_rank",
+        "week12_rank_movement"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS",
+        "POSTWEEK_STANDINGS"
+      ],
+      "final_release_gate": "Accepted postweek standings, all Week 12 results and twelve-team authorized editorial table. Movement also needs an approved like-for-like comparator.",
+      "preview_fallback": "No ordered Week 12 rows. Keep all 12 candidate team IDs available for editorial entry, avoid rank arrows and implied current rankings.",
+      "selectors": {
+        "sort": [
+          {
+            "column": "week12_editorial_rank",
+            "direction": "asc"
+          }
+        ],
+        "range": {
+          "column": "week12_editorial_rank",
+          "min": 1,
+          "max": 6
+        },
+        "exclude_null_sort_key": true,
+        "expected_rows_when_ready": 6
+      }
+    },
+    {
+      "id": "P06",
+      "title": "Power Rankings 7–12",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/5"
+      },
+      "tables": [
+        "/tables/editorial",
+        "/tables/standings_through_week11"
+      ],
+      "display_columns": [
+        "team_id",
+        "week12_editorial_rank",
+        "approved_previous_comparator_rank",
+        "week12_rank_movement"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS",
+        "POSTWEEK_STANDINGS"
+      ],
+      "final_release_gate": "Accepted postweek standings, all Week 12 results and twelve-team authorized editorial table. Movement also needs an approved like-for-like comparator.",
+      "preview_fallback": "No ordered Week 12 rows. Keep all 12 candidate team IDs available for editorial entry, avoid rank arrows and implied current rankings.",
+      "selectors": {
+        "sort": [
+          {
+            "column": "week12_editorial_rank",
+            "direction": "asc"
+          }
+        ],
+        "range": {
+          "column": "week12_editorial_rank",
+          "min": 7,
+          "max": 12
+        },
+        "exclude_null_sort_key": true,
+        "expected_rows_when_ready": 6
+      }
+    },
+    {
+      "id": "P07",
+      "title": "Seven places",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/6"
+      },
+      "tables": [
+        "/tables/standings_through_week11",
+        "/tables/feature_candidate"
+      ],
+      "display_columns": [
+        "seed_through_week11",
+        "team_id",
+        "w",
+        "l",
+        "t"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS",
+        "POSTWEEK_STANDINGS"
+      ],
+      "final_release_gate": "After all final flags, rebuild the field and boundary from official standings. Apply division/league tie rules for exact qualification; dated models remain distinct.",
+      "preview_fallback": "Show «seven playoff spots» and previous standings explicitly dated through Week 11. No Week 12 clinches.",
+      "selectors": {
+        "playoff_count_source": {
+          "source": "espn_settings",
+          "pointer": "/settings/scheduleSettings/playoffTeamCount"
+        },
+        "regular_length_source": {
+          "source": "espn_settings",
+          "pointer": "/settings/scheduleSettings/matchupPeriodCount"
+        },
+        "seed_rule": {
+          "source": "espn_settings",
+          "pointer": "/settings/scheduleSettings/playoffSeedingRule"
+        },
+        "expected_seeds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "preweek_boundary": [
+          {
+            "team_id": 7,
+            "seed": 7,
+            "record": "6–5"
+          },
+          {
+            "team_id": 6,
+            "seed": 8,
+            "record": "5–6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P27",
+      "title": "Sports Desk",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/26"
+      },
+      "tables": [
+        "/tables/top_starter_and_bench_by_team",
+        "/tables/scoreboard"
+      ],
+      "display_columns": [
+        "team_id",
+        "game_id",
+        "starter",
+        "player_id",
+        "name",
+        "slot",
+        "points"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS"
+      ],
+      "final_release_gate": "Rerun full player detail for all 6 games after finality; check 12 starter arithmetic sums against the final provider totals and pass independent validation.",
+      "preview_fallback": "Timestamp the current highlights and keep starter and bench sections distinct. No game-winning or league-record assertion.",
+      "selectors": {
+        "starter_rows": 12,
+        "bench_rows": 12,
+        "top_starter_pool_filter": {
+          "starter": true
+        },
+        "bench_section_filter": {
+          "starter": false
+        }
+      }
+    },
+    {
+      "id": "P28",
+      "title": "Transactions",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/27"
+      },
+      "tables": [
+        "/tables/transactions_scope"
+      ],
+      "display_columns": [
+        "ready_aggregate_rows.event_type",
+        "ready_aggregate_rows.event_count",
+        "eligible_completed_ids_matched",
+        "captured_at_et"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS",
+        "TRANSACTION_SNAPSHOT"
+      ],
+      "final_release_gate": "All 22 shared events semantically matched; 18 completed events are staged. Rerun on settled Week 12, recheck later changes and obtain the independent Steward/Fact Lock and page QA. Do not include two pending waivers as completed.",
+      "preview_fallback": "Use three aggregated groups with as-of timestamp. Completed total 18 exclusive of lineup-only changes, failed/canceled and pending claims.",
+      "selectors": {
+        "normalized_filter": {
+          "week": 12,
+          "status": "complete"
+        },
+        "normalized_identity": [
+          "espn_event_id.kind",
+          "espn_event_id.value"
+        ],
+        "source_id_type": "Preserve raw provider and normalized type explicitly; overlap counts alone do not prove equivalent event semantics.",
+        "group_rows": "/tables/transactions_scope/ready_aggregate_rows",
+        "freeze_requires_signed_lock": true,
+        "validated_at_et": "2026-11-30T11:53:40-05:00"
+      }
+    },
+    {
+      "id": "P29",
+      "title": "Three Divisions",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/28"
+      },
+      "tables": [
+        "/tables/standings_through_week11"
+      ],
+      "display_columns": [
+        "division",
+        "division_id",
+        "team_id",
+        "display_name",
+        "w",
+        "l",
+        "t",
+        "pf",
+        "pa",
+        "seed_through_week11"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS"
+      ],
+      "final_release_gate": "Refresh all W/L/T, PF/PA and seed values from official post-W12 source, validate 12 teams, 3 divisions and 4 per division. Do not manually add live scores.",
+      "preview_fallback": "Show entering-week records only if plainly labeled through Week 11. Suppress postweek division winners.",
+      "selectors": {
+        "group_by": "division_id",
+        "division_rules_source": {
+          "source": "espn_settings",
+          "pointer": "/settings/scheduleSettings/divisions"
+        },
+        "row_order": "ESPN playoffSeed ordering within each four-team group, explicitly labeled; not a separately sourced division-rank metric."
+      }
+    },
+    {
+      "id": "P30",
+      "title": "Scoring Form",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/29"
+      },
+      "tables": [
+        "/tables/form_baseline",
+        "/tables/weekly_history_inputs",
+        "/tables/standings_through_week11",
+        "/tables/scoreboard"
+      ],
+      "display_columns": [
+        "team_id",
+        "week11_form_rank",
+        "week11_index",
+        "week12_final_index",
+        "week12_final_rank",
+        "week12_change"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS"
+      ],
+      "final_release_gate": "Confirm use of the sourced prior 70/30 method; bind accepted Week 12 final and complete PF for all twelve teams, define ties and re-run. The new numbers remain null.",
+      "preview_fallback": "Show method and prior dated source for editorial planning; do not publish partial 70/30 standings or chart trend.",
+      "selectors": {
+        "formula_definition": "/field_definitions/form",
+        "week11_completed_games": 11,
+        "week12_values_when_ready": 12
+      }
+    },
+    {
+      "id": "P31",
+      "title": "Playoff Watch",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/30"
+      },
+      "tables": [
+        "/tables/standings_through_week11",
+        "/tables/standings_model_history",
+        "/tables/feature_candidate",
+        "/tables/scoreboard"
+      ],
+      "display_columns": [
+        "team_id",
+        "week11_baseline_playoff_percent",
+        "post_week12_percent",
+        "candidate_only",
+        "combined_percentage_point_swing"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS"
+      ],
+      "final_release_gate": "Current percentages require a new dated vendor run with contemporaneous inputs; final claims require Fact Lock, exact rules and schedule analysis. GOTW choice requires editorial authority.",
+      "preview_fallback": "Dated pregame odds permitted as historical context. Label 67.59 as combined percentage-point swing across two teams, never as a single team's probability or win chance.",
+      "selectors": {
+        "odds_source_cutoff_week": 11,
+        "range_percent": [
+          0,
+          100
+        ],
+        "feature_game_id": 72,
+        "no_postweek_probability_if_null": true
+      }
+    },
+    {
+      "id": "P32",
+      "title": "Next Six",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/31"
+      },
+      "tables": [
+        "/tables/week13_fixture",
+        "/tables/standings_through_week11"
+      ],
+      "display_columns": [
+        "id",
+        "week",
+        "away_id",
+        "home_id"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS",
+        "W13_FIXTURES"
+      ],
+      "final_release_gate": "Six verified W13 fixtures can be laid out now. Page finalization also inherits ALL_W12_RESULTS and W13_FIXTURES from the official register.",
+      "preview_fallback": "Six plain away-at-home fixtures only. No future odds, starter picks or confirmed outcomes.",
+      "selectors": {
+        "matchup_period": 13,
+        "expected_rows": 6,
+        "unique_team_ids": 12
+      }
+    },
+    {
+      "id": "P33",
+      "title": "Pittsy's Book",
+      "register_source": {
+        "source": "register",
+        "pointer": "/pages/32"
+      },
+      "tables": [
+        "/tables/house12"
+      ],
+      "display_columns": [
+        "week",
+        "owner_ledger_source",
+        "settlement_receipt",
+        "verified_market_rows",
+        "handle_cents",
+        "house_net_cents"
+      ],
+      "register_dependencies": [
+        "ALL_W12_RESULTS",
+        "HOUSE_LEDGER"
+      ],
+      "final_release_gate": "Receive authorized W12 owner market/settlement ledger and accepted results. Reconcile settlement before quoting any wager, position, weekly handle or House profit.",
+      "preview_fallback": "Owner-confirmed missing ledger: use a neutral availability label only. Otherwise suppress numbers and let editorial select approved fallback. Do not equate missing data with zero or no markets.",
+      "selectors": {
+        "require": {
+          "week": 12
+        },
+        "allow_prior_week_values": false
+      },
+      "source_search_status": "No authentic Week 12 Pittsy’s Book owner-issued ledger located in covered sources. Fantasy-platform roster transactions provide no Book evidence."
+    }
+  ],
+  "tests": {
+    "distinct_pages": 11,
+    "distinct_teams": 12,
+    "unique_editorial_team_ids": 12,
+    "duplicate_matchups": 0,
+    "week12_results_accepted": 0,
+    "week13_pairs": 6,
+    "starter_examples": 12,
+    "bench_examples": 12,
+    "post_week12_odds_derived": 0,
+    "settlements_invented": 0,
+    "tx_reconciled_at_et": "2026-11-30T11:53:40-05:00",
+    "tx_aggregate_rows": 3,
+    "tx_completed_event_sum": 18,
+    "tx_shared_semantically_matched": 22,
+    "tx_raw_only_lineup_rows": 34,
+    "tx_raw_only_lineup_legs": 81,
+    "tx_pending_unresolved": 2
+  },
+  "supplemental_tx_as_of_et": "2026-11-30T11:53:40-05:00"
+}

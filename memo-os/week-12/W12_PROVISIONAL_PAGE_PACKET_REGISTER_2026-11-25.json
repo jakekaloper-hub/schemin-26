@@ -5,11 +5,11 @@
     "previs": "a1e3b597ba7c060cdb0409e273da4bdbf8514345",
     "bindings": "4b8f9aa3db5982ae0b744f2723d0e35d229a5ff0",
     "manuscript": "9853b4523990acc6f3a1c514d0a658c786d46870",
-    "current_founder_manuscript": "1ad091da7e2796449b739f66700154348f2f5671",
+    "current_founder_manuscript": "8c2b5406688b711184a1bb29deeff5f87a0c4e81",
     "current_atlas_manifest": "c0e46419926ab98dc76cb1e74b463378307580a0",
     "prior_page_snapshot": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
     "prior_character_byte_receipt": "46f73e2b171a7ebea95f1d58cc0c331745ba1816",
-    "production_review": "a8c6b368cc0fb6a0554d1f118892d61a37ecdd89"
+    "production_review": "211fd966ebf51172bfdb4454b36f7e96efece013"
   },
   "pages": [
     {
@@ -40,7 +40,12 @@
       "art_text_ratio": "candidate; data legibility controls",
       "camera_and_composition": "editorial portrait; deliberate safe zones; no character by default",
       "mobile_risk": "exact text and labels",
-      "deterministic_data_fields": [],
+      "deterministic_data_fields": [
+        "week",
+        "issue identity",
+        "approved cover title",
+        "approved image/credit and any selected feature"
+      ],
       "adjacent_pages": {
         "previous": null,
         "next": "W12-P02"
@@ -53,14 +58,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Issue thesis candidate: The Table Is Set; no winner on cover before selection",
+      "reader_takeaway": "Read the issue thesis before meeting any single matchup.",
       "copy_budget": {
         "words": 65,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
         "draft": "The Table Is Set",
-        "source": "host-authored provisional copy"
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_COMPLETE_HEADLINE"
       },
       "chapter_beat": "cover",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -88,7 +94,13 @@
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
       ],
-      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates."
+      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates.",
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P01",
+        "requirements": "Commissioner issue-level thesis and cover selection after the six payoffs. Any factual subject or team-specific callout needs its final source.",
+        "candidate_word_count": 4,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      }
     },
     {
       "page_id": "W12-P02",
@@ -118,7 +130,12 @@
       "art_text_ratio": "candidate; data legibility controls",
       "camera_and_composition": "editorial portrait; deliberate safe zones; no character by default",
       "mobile_risk": "exact text and labels",
-      "deterministic_data_fields": [],
+      "deterministic_data_fields": [
+        "week",
+        "issue thesis",
+        "named venues/owners if used",
+        "approved callouts and factual evidence"
+      ],
       "adjacent_pages": {
         "previous": "W12-P01",
         "next": "W12-P03"
@@ -131,14 +148,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Divisional return and the difference between hospitality and competition",
+      "reader_takeaway": "Read Thanksgiving hospitality against the divisional race and enter six home encounters.",
       "copy_budget": {
         "words": 65,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": "The Commonwealth has room for twelve at the table. The postseason has room for seven. Thanksgiving offers hospitality, not a suspension of competition.",
-        "source": "host-authored provisional copy"
+        "draft": "The Commonwealth has room for twelve at the table. The postseason has room for seven. At the swamp, Bobby knows which board stays dry. At the birthday cabin, Kevin has set out two glasses. In Jordan’s yard, even the guest who came hungry has an opinion about the football on TV. Pull up a chair. Division play is back.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_COMPLETE_OPENING"
       },
       "chapter_beat": "opening",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -166,7 +184,13 @@
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
       ],
-      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates."
+      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates.",
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P02",
+        "requirements": "Thesis, Opening Drive copy, entry world state and Atlas/visual selections. Result callouts wait for Fact Lock.",
+        "candidate_word_count": 59,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      }
     },
     {
       "page_id": "W12-P03",
@@ -189,12 +213,18 @@
         "NATIVE_PNG",
         "INDEPENDENT_PAGE_LOCK"
       ],
-      "fact_dependencies": [],
+      "fact_dependencies": [
+        "COMMISSIONER_AUTHENTICATED_COPY"
+      ],
       "copy_budget_words": 110,
       "art_text_ratio": "candidate; data legibility controls",
       "camera_and_composition": "editorial portrait; deliberate safe zones; no character by default",
       "mobile_risk": "exact text and labels",
-      "deterministic_data_fields": [],
+      "deterministic_data_fields": [
+        "Commissioner-approved body",
+        "attribution",
+        "optional approved signature treatment"
+      ],
       "adjacent_pages": {
         "previous": "W12-P02",
         "next": "W12-P04"
@@ -207,14 +237,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Founder copy pending; no fabricated quotation",
+      "reader_takeaway": "Hear the Commissioner directly about what this week meant.",
       "copy_budget": {
         "words": 110,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
         "draft": null,
-        "source": null
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "AWAITING_COMMISSIONER"
       },
       "chapter_beat": "editorial",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -240,7 +271,13 @@
       "open_requirements": [
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P03",
+        "requirements": "Founder copy or explicitly approved alternative treatment for this folio; independent copy/phone check.",
+        "candidate_word_count": 0,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      }
     },
     {
       "page_id": "W12-P04",
@@ -272,7 +309,12 @@
       "camera_and_composition": "editorial portrait; deliberate safe zones; no character by default",
       "mobile_risk": "exact text and labels",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "game_id",
+        "away_id",
+        "away_points",
+        "home_id",
+        "home_points",
+        "winner"
       ],
       "adjacent_pages": {
         "previous": "W12-P03",
@@ -286,14 +328,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Final scores/winners only after Fact Lock",
+      "reader_takeaway": "Find each fixture, final score and margin without hunting through the chapters.",
       "copy_budget": {
         "words": 65,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "Week 12 results\nVisitor · Home · Final margin",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_LABELS_ONLY"
       },
       "chapter_beat": "scoreboard",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -320,7 +363,25 @@
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P04",
+        "requirements": "All six accepted ESPN finals, Flaim reconciliation, postweek standings dependency as registered, Steward acceptance and Fact Lock.",
+        "candidate_word_count": 9,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/0",
+        "selectors": {
+          "expected_rows": 6,
+          "team_name_join": "/tables/standings_through_week11:team_id"
+        },
+        "tables": [
+          "/tables/scoreboard"
+        ],
+        "release_gate": "All six accepted Week 12 final provider flags and signed Fact Lock; valid tie treatment.",
+        "preview": "Use live observation only with 11:40 ET timestamp and explicit provisional label in internal preview. Suppress all six final result cards in release."
+      }
     },
     {
       "page_id": "W12-P05",
@@ -352,7 +413,10 @@
       "camera_and_composition": "editorial portrait; deliberate safe zones; no character by default",
       "mobile_risk": "exact text and labels",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "team_id",
+        "week12_editorial_rank",
+        "approved_previous_comparator_rank",
+        "week12_rank_movement"
       ],
       "adjacent_pages": {
         "previous": "W12-P04",
@@ -366,14 +430,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Editorial rankings and prior movement, six rows",
+      "reader_takeaway": "Identify editorial ranks 1–6 and each change from the last published list.",
       "copy_budget": {
         "words": 65,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "The Twelve\nPlaces 1–6\nThe power rankings are the Sports Desk’s call. Each arrow shows how far a team moved from its place in the last published rankings.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_METHOD_CAPTION"
       },
       "chapter_beat": "rankings-a",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -400,7 +465,37 @@
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P05",
+        "requirements": "Postweek results/standings; Commissioner-approved ordered list, authenticated previous publication and copy.",
+        "candidate_word_count": 28,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/1",
+        "selectors": {
+          "sort": [
+            {
+              "column": "week12_editorial_rank",
+              "direction": "asc"
+            }
+          ],
+          "range": {
+            "column": "week12_editorial_rank",
+            "min": 1,
+            "max": 6
+          },
+          "exclude_null_sort_key": true,
+          "expected_rows_when_ready": 6
+        },
+        "tables": [
+          "/tables/editorial",
+          "/tables/standings_through_week11"
+        ],
+        "release_gate": "Accepted postweek standings, all Week 12 results and twelve-team authorized editorial table. Movement also needs an approved like-for-like comparator.",
+        "preview": "No ordered Week 12 rows. Keep all 12 candidate team IDs available for editorial entry, avoid rank arrows and implied current rankings."
+      }
     },
     {
       "page_id": "W12-P06",
@@ -432,7 +527,10 @@
       "camera_and_composition": "editorial portrait; deliberate safe zones; no character by default",
       "mobile_risk": "exact text and labels",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "team_id",
+        "week12_editorial_rank",
+        "approved_previous_comparator_rank",
+        "week12_rank_movement"
       ],
       "adjacent_pages": {
         "previous": "W12-P05",
@@ -446,14 +544,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Remaining six rows and movement",
+      "reader_takeaway": "See places 7–12 on the same editorial scale with an intelligible movement key.",
       "copy_budget": {
         "words": 65,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "The Twelve\nPlaces 7–12\nThe editorial list ends here. Turn the page for the seven places that count toward the championship.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_METHOD_CAPTION"
       },
       "chapter_beat": "rankings-b",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -480,7 +579,37 @@
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P06",
+        "requirements": "Same result, previous-publication and editorial approvals as P05.",
+        "candidate_word_count": 21,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/2",
+        "selectors": {
+          "sort": [
+            {
+              "column": "week12_editorial_rank",
+              "direction": "asc"
+            }
+          ],
+          "range": {
+            "column": "week12_editorial_rank",
+            "min": 7,
+            "max": 12
+          },
+          "exclude_null_sort_key": true,
+          "expected_rows_when_ready": 6
+        },
+        "tables": [
+          "/tables/editorial",
+          "/tables/standings_through_week11"
+        ],
+        "release_gate": "Accepted postweek standings, all Week 12 results and twelve-team authorized editorial table. Movement also needs an approved like-for-like comparator.",
+        "preview": "No ordered Week 12 rows. Keep all 12 candidate team IDs available for editorial entry, avoid rank arrows and implied current rankings."
+      }
     },
     {
       "page_id": "W12-P07",
@@ -512,7 +641,11 @@
       "camera_and_composition": "editorial portrait; deliberate safe zones; no character by default",
       "mobile_risk": "exact text and labels",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "seed_through_week11",
+        "team_id",
+        "w",
+        "l",
+        "t"
       ],
       "adjacent_pages": {
         "previous": "W12-P06",
@@ -526,14 +659,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Playoff field rules and verified boundary; forecasts gated",
+      "reader_takeaway": "Understand where the seventh seed comes from and what crossing the line means.",
       "copy_budget": {
         "words": 65,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "Seven places\nWin Burgers, Pizza or Wings and you take one of the three division berths. The other four places go to the remaining teams with the best winning percentages. After Week 14, seven teams play for the championship. The other five go to Losers Beach.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_RULES_DECK"
       },
       "chapter_beat": "boundary",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -561,7 +695,57 @@
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
       ],
-      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates."
+      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates.",
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P07",
+        "requirements": "Named boundary needs accepted postweek standings and league settings; probability and mathematical elimination need distinct support.",
+        "candidate_word_count": 46,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/3",
+        "selectors": {
+          "playoff_count_source": {
+            "source": "espn_settings",
+            "pointer": "/settings/scheduleSettings/playoffTeamCount"
+          },
+          "regular_length_source": {
+            "source": "espn_settings",
+            "pointer": "/settings/scheduleSettings/matchupPeriodCount"
+          },
+          "seed_rule": {
+            "source": "espn_settings",
+            "pointer": "/settings/scheduleSettings/playoffSeedingRule"
+          },
+          "expected_seeds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "preweek_boundary": [
+            {
+              "team_id": 7,
+              "seed": 7,
+              "record": "6–5"
+            },
+            {
+              "team_id": 6,
+              "seed": 8,
+              "record": "5–6"
+            }
+          ]
+        },
+        "tables": [
+          "/tables/standings_through_week11",
+          "/tables/feature_candidate"
+        ],
+        "release_gate": "After all final flags, rebuild the field and boundary from official standings. Apply division/league tie rules for exact qualification; dated models remain distinct.",
+        "preview": "Show «seven playoff spots» and previous standings explicitly dated through Week 11. No Week 12 clinches."
+      }
     },
     {
       "page_id": "W12-P08",
@@ -584,12 +768,17 @@
         "NATIVE_PNG",
         "INDEPENDENT_PAGE_LOCK"
       ],
-      "fact_dependencies": [],
+      "fact_dependencies": [
+        "ATLAS_CANDIDATE_SITE_AND_ROUTE_ACCEPTANCE"
+      ],
       "copy_budget_words": 65,
       "art_text_ratio": "candidate; data legibility controls",
       "camera_and_composition": "editorial portrait; deliberate safe zones; no character by default",
       "mobile_risk": "exact text and labels",
-      "deterministic_data_fields": [],
+      "deterministic_data_fields": [
+        "six game and stable candidate IDs",
+        "six approved caption–image pairs; no coordinates or outbound routes"
+      ],
       "adjacent_pages": {
         "previous": "W12-P07",
         "next": "W12-P09"
@@ -602,14 +791,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Distinct candidate Atlas locations; no invented connecting itinerary",
+      "reader_takeaway": "Enter six separate places before the first forest scene.",
       "copy_budget": {
         "words": 65,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": "Six encounters, three divisions, one Commonwealth. Each location remains subject to Atlas acceptance.",
-        "source": "host-authored provisional copy"
+        "draft": "Six places to watch\nA stream runs past the old stones. A pale plank stays dry at the swamp dock. Two glasses wait in the birthday cabin. A Dutch oven warms in Jordan’s yard. A lamp lights one chair in Babb’s office. Rain catches Ben’s windshield. Start in the clearing, where Wilson has come to practice alone.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_COMPLETE_TRANSITION"
       },
       "chapter_beat": "geography",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -634,14 +824,21 @@
       "manual_approval_required": true,
       "open_requirements": [
         "EDITORIAL_COPY_ACCEPTANCE",
-        "INDEPENDENT_QA"
-      ]
+        "INDEPENDENT_QA",
+        "ATLAS_CARTOGRAPHY_ACCEPTANCE"
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P08",
+        "requirements": "Atlas/character acceptance for any depicted private space or placed track, actual references and copy review; hold exact G05 containment and G06 segment.",
+        "candidate_word_count": 57,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      }
     },
     {
       "page_id": "W12-P09",
       "page_role": "matchup_setup",
       "title": "The clearing remembers — Arrival",
-      "narrative_job": "The stream kept its own time. Wilson had been at the clearing since the first light reached the old stones, his axe rising and falling over ground worn by years of practice. Jake had come for quiet, not company. He stopped when four hooves turned toward him. The water went on moving. Neither mentioned the lake or the carnival until Wilson broke the silence. “You picked a fine morning to interrupt.” Jake glanced at the space between the boulders. “I was looking for somewhere nobody wanted anything.” Wilson raised his axe. “Then you took the wrong path.”",
+      "narrative_job": "Ground worn bare",
       "lead_discipline": "environment design",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -742,12 +939,12 @@
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "The stream kept its own time. Wilson had been at the clearing since the first light reached the old stones, his axe rising and falling over ground worn by years of practice. Jake had come for quiet, not company. He stopped when four hooves turned toward him. The water went on moving. Neither mentioned the lake or the carnival until Wilson broke the silence. “You picked a fine morning to interrupt.” Jake glanced at the space between the boulders. “I was looking for somewhere nobody wanted anything.” Wilson raised his axe. “Then you took the wrong path.”",
+        "shared": "Wilson’s axe beat time with the stream. The gorilla-centaur had worn a patch bare between the old stones. Under his hood Jake could still hear the crowd at the carnival. All he wanted was somewhere quiet. Four hooves turned toward him. “You picked a fine morning to interrupt.” Jake kept his saber clipped. “I was looking for somewhere nobody wanted anything.” Wilson raised his axe. “Then you took the wrong path.”",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working manuscript and action direction; reader lettering and independent acceptance pending."
+        "editorial_note": "Reader-facing conditional draft for exact copy and visual review. The home and away texts are alternatives pending Fact Lock."
       },
       "rhythm_function": "matchup_setup",
       "failure_conditions": [
@@ -767,7 +964,7 @@
         "SPATIAL_CONTINUITY",
         "CURRENT_MANUSCRIPT_REVIEW"
       ],
-      "action_treatment": "The stream kept its own time. Wilson had been at the clearing since the first light reached the old stones, his axe rising and falling over ground worn by years of practice. Jake had come for quiet, not company. He stopped when four hooves turned toward him. The water went on moving. Neither mentioned the lake or the carnival until Wilson broke the silence. “You picked a fine morning to interrupt.” Jake glanced at the space between the boulders. “I was looking for somewhere nobody wanted anything.” Wilson raised his axe. “Then you took the wrong path.”",
+      "action_treatment": "Wilson’s axe beat time with the stream. The gorilla-centaur had worn a patch bare between the old stones. Under his hood Jake could still hear the crowd at the carnival. All he wanted was somewhere quiet. Four hooves turned toward him. “You picked a fine morning to interrupt.” Jake kept his saber clipped. “I was looking for somewhere nobody wanted anything.” Wilson raised his axe. “Then you took the wrong path.”",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "FOUNDER_ALIGNED_PREPRODUCTION_DRAFT",
       "action_prop_approval": "HOLD",
@@ -776,12 +973,12 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
         "dialogue_track": {
-          "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+          "status": "FICTIONAL_BRANCHING_DRAFT",
           "opening": [
             [
               "CHAR-WILSON-LOOK",
@@ -799,7 +996,7 @@
           "pressure": [
             [
               "CHAR-JAKE-KALOPER",
-              "I didn't come here for another fight."
+              "I didn’t come here for another fight,"
             ],
             [
               "CHAR-WILSON-LOOK",
@@ -807,8 +1004,31 @@
             ]
           ],
           "nonverbal": null,
-          "payoff": "Held until accepted result; no selected outcome.",
-          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim.",
+          "home": [
+            [
+              "CHAR-WILSON-LOOK",
+              "Going to tell anybody?"
+            ],
+            [
+              "CHAR-JAKE-KALOPER",
+              "You invited me to practice. I’d hate to spoil the secret."
+            ]
+          ],
+          "away": [
+            [
+              "CHAR-WILSON-LOOK",
+              "I used to like this spot,"
+            ],
+            [
+              "CHAR-JAKE-KALOPER",
+              "Give me a minute,"
+            ],
+            [
+              "CHAR-JAKE-KALOPER",
+              "and you can have it back."
+            ]
+          ]
         },
         "review_cells": [
           "G01-design",
@@ -824,14 +1044,40 @@
           "G01-sound_cues",
           "G01-continuity"
         ],
-        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P09",
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P09",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 71,
+            "panels": [
+              {
+                "id": "clear",
+                "shot": "Two approaches",
+                "direction": "Dawn wide with stream left, wall behind and two separate arrivals. Wilson has one four-hoof body. Jake arrives hooded with his saber clipped."
+              },
+              {
+                "id": "hoof",
+                "shot": "Ground worn bare",
+                "direction": "Foot-level insert of four hooves and the worn earth beside the stream. Preserve the same bank and wall behind."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P10",
       "page_role": "matchup_setup",
       "title": "The clearing remembers — Pressure",
-      "narrative_job": "P10 opposing silhouettes, axe and lightsaber, clear ground between stream and old ruins; no decisive strike yet.",
+      "narrative_job": "The light on the stones",
       "lead_discipline": "performance",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -932,12 +1178,12 @@
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "P10 opposing silhouettes, axe and lightsaber, clear ground between stream and old ruins; no decisive strike yet.",
+        "shared": "A leaf spun past the ruin wall. The two of them watched it go. “I didn’t come here for another fight,” Jake said. “Then why are you still standing here?” Wilson asked. Jake knew the answer when he heard the little click at his belt. Green light reached the stones. For the first time since Jake had come through the trees, Wilson grinned. The green light cast a second shadow against the ruin wall.",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working manuscript and action direction; reader lettering and independent acceptance pending."
+        "editorial_note": "Reader-facing conditional draft for exact copy and visual review. The home and away texts are alternatives pending Fact Lock."
       },
       "rhythm_function": "matchup_setup",
       "failure_conditions": [
@@ -957,7 +1203,7 @@
         "SPATIAL_CONTINUITY",
         "CURRENT_MANUSCRIPT_REVIEW"
       ],
-      "action_treatment": "P10 opposing silhouettes, axe and lightsaber, clear ground between stream and old ruins; no decisive strike yet.",
+      "action_treatment": "A leaf spun past the ruin wall. The two of them watched it go. “I didn’t come here for another fight,” Jake said. “Then why are you still standing here?” Wilson asked. Jake knew the answer when he heard the little click at his belt. Green light reached the stones. For the first time since Jake had come through the trees, Wilson grinned. The green light cast a second shadow against the ruin wall.",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "FOUNDER_ALIGNED_PREPRODUCTION_DRAFT",
       "action_prop_approval": "HOLD",
@@ -966,12 +1212,12 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
         "dialogue_track": {
-          "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+          "status": "FICTIONAL_BRANCHING_DRAFT",
           "opening": [
             [
               "CHAR-WILSON-LOOK",
@@ -989,7 +1235,7 @@
           "pressure": [
             [
               "CHAR-JAKE-KALOPER",
-              "I didn't come here for another fight."
+              "I didn’t come here for another fight,"
             ],
             [
               "CHAR-WILSON-LOOK",
@@ -997,8 +1243,31 @@
             ]
           ],
           "nonverbal": null,
-          "payoff": "Held until accepted result; no selected outcome.",
-          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim.",
+          "home": [
+            [
+              "CHAR-WILSON-LOOK",
+              "Going to tell anybody?"
+            ],
+            [
+              "CHAR-JAKE-KALOPER",
+              "You invited me to practice. I’d hate to spoil the secret."
+            ]
+          ],
+          "away": [
+            [
+              "CHAR-WILSON-LOOK",
+              "I used to like this spot,"
+            ],
+            [
+              "CHAR-JAKE-KALOPER",
+              "Give me a minute,"
+            ],
+            [
+              "CHAR-JAKE-KALOPER",
+              "and you can have it back."
+            ]
+          ]
         },
         "review_cells": [
           "G01-design",
@@ -1014,14 +1283,40 @@
           "G01-sound_cues",
           "G01-continuity"
         ],
-        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P10",
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P10",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 74,
+            "panels": [
+              {
+                "id": "leaf",
+                "shot": "A pause at the wall",
+                "direction": "A falling leaf divides the two figures. Wilson waits opposite Jake. The stream stays left."
+              },
+              {
+                "id": "saber",
+                "shot": "The light on the stones",
+                "direction": "Jake’s green blade lights the stones. Wilson’s stance opens into a grin. Hold as they face each other."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P11",
       "page_role": "matchup_payoff",
       "title": "The clearing remembers — Conditional answer",
-      "narrative_job": "HOME: DK wins the duel; ObiWan survives. Injury specifics remain held; no belt or permanent state transfer. AWAY: ObiWan wins the duel; DK survives. Injury specifics remain held; no belt or territorial claim.",
+      "narrative_job": "A secret between them / Nobody hurries",
       "lead_discipline": "editing",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -1129,11 +1424,11 @@
       },
       "manuscript": {
         "shared": null,
-        "home": "DK wins the duel; ObiWan survives. Injury specifics remain held; no belt or permanent state transfer.",
-        "away": "ObiWan wins the duel; DK survives. Injury specifics remain held; no belt or territorial claim.",
+        "home": "The green light went out. Jake sat against the ruin wall, drawing breath for a remark that never came. Four hooves stood between him and the sound of the stream. Wilson set the axe down and held out a hand. Jake took it. “Going to tell anybody?” Wilson asked. Jake got his feet under him. “You invited me to practice. I’d hate to spoil the secret.” Wilson’s laugh followed him to the trees.",
+        "away": "The axe lay on the grass. Wilson stared at his empty hands. Across the clearing Jake clipped his saber back in place. For a moment they listened to the stream together. “I used to like this spot,” Wilson said. Jake lowered himself onto a stone. His knees had begun to shake. “Give me a minute,” he said, “and you can have it back.” Wilson sat down too. Neither man hurried.",
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working manuscript and action direction; reader lettering and independent acceptance pending."
+        "editorial_note": "Reader-facing conditional draft for exact copy and visual review. The home and away texts are alternatives pending Fact Lock."
       },
       "rhythm_function": "matchup_payoff",
       "failure_conditions": [
@@ -1154,7 +1449,7 @@
         "SPATIAL_CONTINUITY",
         "CURRENT_MANUSCRIPT_REVIEW"
       ],
-      "action_treatment": "HOME: DK wins the duel; ObiWan survives. Injury specifics remain held; no belt or permanent state transfer. AWAY: ObiWan wins the duel; DK survives. Injury specifics remain held; no belt or territorial claim.",
+      "action_treatment": "The green light went out. Jake sat against the ruin wall, drawing breath for a remark that never came. Four hooves stood between him and the sound of the stream. Wilson set the axe down and held out a hand. Jake took it. “Going to tell anybody?” Wilson asked. Jake got his feet under him. “You invited me to practice. I’d hate to spoil the secret.” Wilson’s laugh followed him to the trees.\n\nThe axe lay on the grass. Wilson stared at his empty hands. Across the clearing Jake clipped his saber back in place. For a moment they listened to the stream together. “I used to like this spot,” Wilson said. Jake lowered himself onto a stone. His knees had begun to shake. “Give me a minute,” he said, “and you can have it back.” Wilson sat down too. Neither man hurried.",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "FOUNDER_ALIGNED_PREPRODUCTION_DRAFT",
       "action_prop_approval": "HOLD",
@@ -1163,12 +1458,12 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
         "dialogue_track": {
-          "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+          "status": "FICTIONAL_BRANCHING_DRAFT",
           "opening": [
             [
               "CHAR-WILSON-LOOK",
@@ -1186,7 +1481,7 @@
           "pressure": [
             [
               "CHAR-JAKE-KALOPER",
-              "I didn't come here for another fight."
+              "I didn’t come here for another fight,"
             ],
             [
               "CHAR-WILSON-LOOK",
@@ -1194,8 +1489,31 @@
             ]
           ],
           "nonverbal": null,
-          "payoff": "Held until accepted result; no selected outcome.",
-          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim.",
+          "home": [
+            [
+              "CHAR-WILSON-LOOK",
+              "Going to tell anybody?"
+            ],
+            [
+              "CHAR-JAKE-KALOPER",
+              "You invited me to practice. I’d hate to spoil the secret."
+            ]
+          ],
+          "away": [
+            [
+              "CHAR-WILSON-LOOK",
+              "I used to like this spot,"
+            ],
+            [
+              "CHAR-JAKE-KALOPER",
+              "Give me a minute,"
+            ],
+            [
+              "CHAR-JAKE-KALOPER",
+              "and you can have it back."
+            ]
+          ]
         },
         "review_cells": [
           "G01-design",
@@ -1211,14 +1529,56 @@
           "G01-sound_cues",
           "G01-continuity"
         ],
-        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P11",
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P11",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "home": {
+            "copy_field": "manuscript.home",
+            "display_words": 73,
+            "panels": [
+              {
+                "id": "hand",
+                "shot": "Wilson offers a hand",
+                "direction": "Jake sits by the wall. The axe is on the ground as Wilson offers his hand."
+              },
+              {
+                "id": "woods",
+                "shot": "A secret between them",
+                "direction": "Farther back, Jake leaves by his wooded approach. Wilson’s laugh carries across the clearing."
+              }
+            ]
+          },
+          "away": {
+            "copy_field": "manuscript.away",
+            "display_words": 70,
+            "panels": [
+              {
+                "id": "empty",
+                "shot": "Empty hands",
+                "direction": "Wilson studies his hands, axe already on the ground. Jake has returned the green saber to his belt."
+              },
+              {
+                "id": "rest",
+                "shot": "Nobody hurries",
+                "direction": "Jake settles on the stone. Wilson lowers himself alongside him, facing the old stream."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P12",
       "page_role": "matchup_setup",
       "title": "The bank knows its own — Arrival",
-      "narrative_job": "The fog gave Phillip back his running lights one by one. Then the cabin showed up, high on the bank. His new launch wore a brass nameplate, oxblood upholstery and a windscreen cut in three scallops. The crossbow rode in its fitted case. Beside the dock, an old skiff lay half full of water. Bobby stood on the single pale plank. “Beautiful boat,” he called. “Shame about the last six feet.”",
+      "narrative_job": "Built for three",
       "lead_discipline": "environment design",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -1353,7 +1713,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -1373,15 +1733,15 @@
           "pressure": [
             [
               "CHAR-BOBBY-MITCHELL",
-              "We spent all that time on Losers Beach in ’24 and never settled lunch,"
-            ],
-            [
-              "CHAR-BOBBY-MITCHELL",
-              "Last one to the supper bell buys."
+              "Bring that and you can swim."
             ],
             [
               "CHAR-PHILLIP-PITTS",
-              "You knew it would do that."
+              "Last one to supper buys."
+            ],
+            [
+              "CHAR-BOBBY-MITCHELL",
+              "You still owe me lunch from Losers Beach in ’24."
             ],
             [
               "CHAR-BOBBY-MITCHELL",
@@ -1433,9 +1793,9 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P12",
-        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P12",
@@ -1454,7 +1814,7 @@
               {
                 "id": "rig",
                 "shot": "Built for three",
-                "direction": "Prop detail. Three scallops, one brass plate and the fitted crossbow case distinguish the commission from the old skiff."
+                "direction": "The fitted case stands open inside the launch. Three scallops and the brass plate identify the commissioned hull."
               }
             ]
           }
@@ -1465,7 +1825,7 @@
       "page_id": "W12-P13",
       "page_role": "matchup_setup",
       "title": "The bank knows its own — Pressure",
-      "narrative_job": "“We spent all that time on Losers Beach in ’24 and never settled lunch,” Bobby called. “Last one to the supper bell buys.” Phillip’s wake reached the sunken skiff a moment after he cut the motor. Its tether pulled taut. Water sheeted over the dark boards. The pale plank under Bobby stayed dry. “You knew it would do that.” Bobby stepped onto the raised bank. “I put that board in.” For the first time all morning, all three heads looked at the same thing.",
+      "narrative_job": "I put that board in",
       "lead_discipline": "performance",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -1529,13 +1889,13 @@
       "foreground": "The tether goes taut and the skiff rolls in the launch’s wake.",
       "midground": "The pale board and four dry paws sit just above the water washing across the other boards. All three heads turn together.",
       "background": "The open cabin doorway frames the small brass bell.",
-      "image_tells": "Bobby’s advantage is visible in one dry plank.",
+      "image_tells": "Overhead on the same landing. Bobby’s paws hold the pale board. The cased crossbow stays in the launch. Two heads look toward it and the third looks only at Bobby’s dry feet. The lid closes before the wake catches the wreck and pulls its tether taut. Reserve Phillip’s first look at the board itself for the next shot. Along the established dock axis, the old boards flood while Bobby steps off his dry repair onto the raised bank. The supper bell remains uphill. Keep one body and three heads.",
       "prose_tells": "The 2024 consolation visit gives the two rivals an old lunch bet worth settling.",
       "copy_budget_words": 85,
       "art_text_ratio": "75:25 candidate",
       "mobile_risk": "two distinct silhouettes; concise integrated text",
       "continuity_in": "Oxblood launch and cased crossbow are proposed props. Preserve one Snake body, three heads and quadruped Mud. The new launch and the tethered wreck are two vessels. The bright board and waterline stay on the same side of the dock. G02 is separate from the Week 11 outpost. Losers Beach is conditional.",
-      "continuity_out": "Carry this room or dock layout and the established props into the next beat.",
+      "continuity_out": "The open case is in the launch on arrival and Phillip closes it after Bobby imposes his landing condition. Crossbow remains aboard thereafter. No additional cast, landing or persistent prop change.",
       "deterministic_data_fields": [],
       "forbidden_mutations": [
         "unapproved geography",
@@ -1562,13 +1922,13 @@
         }
       ],
       "temporal_canon_receipts": [],
-      "reader_takeaway": "The 2024 consolation visit gives the two rivals an old lunch bet worth settling.",
+      "reader_takeaway": "The cost of the landing. I put that board in.",
       "copy_budget": {
         "words": 85,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "“We spent all that time on Losers Beach in ’24 and never settled lunch,” Bobby called. “Last one to the supper bell buys.” Phillip’s wake reached the sunken skiff a moment after he cut the motor. Its tether pulled taut. Water sheeted over the dark boards. The pale plank under Bobby stayed dry. “You knew it would do that.” Bobby stepped onto the raised bank. “I put that board in.” For the first time all morning, all three heads looked at the same thing.",
+        "shared": "Two heads turned toward the crossbow. Bobby planted his paws on the pale plank. “Bring that and you can swim.” The third head looked at Bobby’s dry feet. Phillip shut the case. “Last one to supper buys.” Bobby’s ears rose. “You still owe me lunch from Losers Beach in ’24.” The launch’s wake caught the half-sunken skiff. Its tether drew taut. Water covered the dark boards. Bobby stepped from the dry plank to the bank. “I put that board in.”",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
@@ -1593,7 +1953,7 @@
         "SPATIAL_CONTINUITY",
         "FINAL_EDITORIAL_ACCEPTANCE"
       ],
-      "action_treatment": "“We spent all that time on Losers Beach in ’24 and never settled lunch,” Bobby called. “Last one to the supper bell buys.” Phillip’s wake reached the sunken skiff a moment after he cut the motor. Its tether pulled taut. Water sheeted over the dark boards. The pale plank under Bobby stayed dry. “You knew it would do that.” Bobby stepped onto the raised bank. “I put that board in.” For the first time all morning, all three heads looked at the same thing.",
+      "action_treatment": "Two heads turned toward the crossbow. Bobby planted his paws on the pale plank. “Bring that and you can swim.” The third head looked at Bobby’s dry feet. Phillip shut the case. “Last one to supper buys.” Bobby’s ears rose. “You still owe me lunch from Losers Beach in ’24.” The launch’s wake caught the half-sunken skiff. Its tether drew taut. Water covered the dark boards. Bobby stepped from the dry plank to the bank. “I put that board in.”",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "REVISED_FOUNDER_DRAFT_PENDING_GATES",
       "action_prop_approval": "HOLD",
@@ -1602,7 +1962,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -1622,15 +1982,15 @@
           "pressure": [
             [
               "CHAR-BOBBY-MITCHELL",
-              "We spent all that time on Losers Beach in ’24 and never settled lunch,"
-            ],
-            [
-              "CHAR-BOBBY-MITCHELL",
-              "Last one to the supper bell buys."
+              "Bring that and you can swim."
             ],
             [
               "CHAR-PHILLIP-PITTS",
-              "You knew it would do that."
+              "Last one to supper buys."
+            ],
+            [
+              "CHAR-BOBBY-MITCHELL",
+              "You still owe me lunch from Losers Beach in ’24."
             ],
             [
               "CHAR-BOBBY-MITCHELL",
@@ -1682,9 +2042,9 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P13",
-        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P13",
@@ -1693,17 +2053,17 @@
         "branches": {
           "shared": {
             "copy_field": "manuscript.shared",
-            "display_words": 84,
+            "display_words": 80,
             "panels": [
               {
                 "id": "wake",
-                "shot": "The wreck takes the wake",
-                "direction": "Tight overhead. The tether draws taut. The old dock goes under while Bobby’s replacement board stays dry."
+                "shot": "The cost of the landing",
+                "direction": "Bobby sets the landing condition. Two heads glance at the case and the third at Bobby’s dry feet. Phillip closes the case before the wake arrives."
               },
               {
                 "id": "perspective",
                 "shot": "I put that board in",
-                "direction": "Reverse from Phillip’s side. Three heads turn together toward the hound on the bank and the cabin bell beyond."
+                "direction": "Only after the wake rocks the old skiff and the tether draws taut do we isolate the pale replacement plank. Bobby steps from the dry board onto his bank."
               }
             ]
           }
@@ -1714,7 +2074,7 @@
       "page_id": "W12-P14",
       "page_role": "matchup_payoff",
       "title": "The bank knows its own — Conditional answer",
-      "narrative_job": "The bell rang while Phillip was still deciding where to leave the launch. Bobby stood under it, water dripping from one ear. He waited until the boat settled, then came back down the bank to show his guest the good board. “Next time,” Phillip said, “I’m arriving on foot.” Bobby looked all the way along him. “I’d buy a ticket for that.”\n\nPhillip left the expensive boat where it was. While Bobby watched the launch drift clear of the wreck, Phillip took the pale board to the cabin. The supper bell rang. Bobby turned. All three of Phillip’s chins were muddy. “All that money,” Bobby said, “and you came up dirty.” Three heads considered it. “Worth it.” Bobby let the bell finish ringing.",
+      "narrative_job": "The host waits / Three muddy chins / The old towel",
       "lead_discipline": "editing",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -1859,7 +2219,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -1879,15 +2239,15 @@
           "pressure": [
             [
               "CHAR-BOBBY-MITCHELL",
-              "We spent all that time on Losers Beach in ’24 and never settled lunch,"
-            ],
-            [
-              "CHAR-BOBBY-MITCHELL",
-              "Last one to the supper bell buys."
+              "Bring that and you can swim."
             ],
             [
               "CHAR-PHILLIP-PITTS",
-              "You knew it would do that."
+              "Last one to supper buys."
+            ],
+            [
+              "CHAR-BOBBY-MITCHELL",
+              "You still owe me lunch from Losers Beach in ’24."
             ],
             [
               "CHAR-BOBBY-MITCHELL",
@@ -1939,9 +2299,9 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P14",
-        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P14",
@@ -2003,7 +2363,7 @@
       "page_id": "W12-P15",
       "page_role": "matchup_setup",
       "title": "A toast in the hills — Arrival",
-      "narrative_job": "There were two glasses on Kevin’s birthday table. Zach had brought a third place setting, a silver burger dome tied with a birthday ribbon. A yellow gift tag lay face down against it. His six-iron, identifiable by a green grip wrap, leaned beside Kevin’s monogrammed golf bag. “To the chairman,” Kevin said, raising his glass. Kevin passed him the glass with the warmer stem. Zach touched rims. “Birthday boy gets the first look.” Outside, wind rattled a shutter. Inside, Kevin took his time untying the bow.",
+      "narrative_job": "Two owners",
       "lead_discipline": "environment design",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -2065,13 +2425,13 @@
       "foreground": "Silver dome, yellow tag turned over, birthday candle and two glasses on the worn table.",
       "midground": "Red welcomes Duckhook. Duckhook’s green-wrapped six-iron rests loose beside Red’s monogrammed bag.",
       "background": "Cold window, shutters, warm hearth. Keep the table-to-bag distance consistent through P17.",
-      "image_tells": "The host has made a place at his own birthday for the chairman.",
+      "image_tells": "Open on Zach crossing the cabin threshold with Kevin’s birthday invitation as a private text insert or reader caption. Fire left, table center, dark window right as established. Kevin already has two glasses ready. The covered dish with face-down yellow tag stays on the table. Zach leaves his loose green-gripped iron beside Kevin’s monogrammed bag on the window side. Two glasses touch ahead of the ribbon opening.",
       "prose_tells": "The toast honors both occasions; the wrapped gift introduces the first doubt.",
       "copy_budget_words": 85,
       "art_text_ratio": "75:25 candidate",
       "mobile_risk": "two distinct silhouettes; concise integrated text",
       "continuity_in": "Double occasion: Kevin’s birthday and Zach’s chairmanship. Kevin owns the monogrammed bag and damaged set. Zach owns the loose green-wrapped six-iron. Red is hurt and upright in the away ending. Carry pain and equipment damage into the next approved beat; longer consequences require review. Birthday provenance is Founder-supplied. The trap draft is superseded in both current branches.",
-      "continuity_out": "Carry this room or dock layout and the established props into the next beat.",
+      "continuity_out": "Kevin’s letter explicitly invites Zach for his birthday and a toast to Zach’s LLC chairmanship. The note and the parcel’s yellow tag are separate. Golf-bag/window/table axis is unchanged.",
       "deterministic_data_fields": [],
       "forbidden_mutations": [
         "unapproved geography",
@@ -2098,19 +2458,19 @@
         }
       ],
       "temporal_canon_receipts": [],
-      "reader_takeaway": "The toast honors both occasions; the wrapped gift introduces the first doubt.",
+      "reader_takeaway": "Kevin’s invitation. Two owners.",
       "copy_budget": {
         "words": 85,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "There were two glasses on Kevin’s birthday table. Zach had brought a third place setting, a silver burger dome tied with a birthday ribbon. A yellow gift tag lay face down against it. His six-iron, identifiable by a green grip wrap, leaned beside Kevin’s monogrammed golf bag. “To the chairman,” Kevin said, raising his glass. Kevin passed him the glass with the warmer stem. Zach touched rims. “Birthday boy gets the first look.” Outside, wind rattled a shutter. Inside, Kevin took his time untying the bow.",
+        "shared": "“Come for my birthday,” Kevin had written. “We’ll toast your chairmanship, too.” Zach came through the cabin door with a silver burger dome tied in ribbon. A yellow gift tag lay face down on it. He left his green-gripped six-iron beside Kevin’s monogrammed golf bag. Two glasses waited on the birthday table. “To the chairman,” Kevin said. Zach touched rims. “Birthday boy gets the first look.” Wind rattled a shutter. Kevin took his time with the bow.",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "editorial_note": "Working reader copy. Choose one payoff only after signed result acceptance; score labels use the deterministic layer.",
-        "display_shared": "There were two glasses on Kevin’s birthday table. Zach had brought a third place setting, a burger dome tied with a birthday ribbon. A yellow gift tag lay face down against it. His six-iron, identifiable by a green grip wrap, leaned beside Kevin’s monogrammed golf bag. “To the chairman,” Kevin said, raising his glass. Kevin passed him the glass with the warmer stem. Zach touched rims. “Birthday boy gets the first look.” Outside, wind rattled a shutter. Inside, Kevin took his time untying the bow."
+        "display_shared": "“Come for my birthday,” Kevin had written. “We’ll toast your chairmanship, too.” Zach came through the cabin door with a silver burger dome tied in ribbon. A yellow gift tag lay face down on it. He left his green-gripped six-iron beside Kevin’s monogrammed golf bag. Two glasses waited on the birthday table. “To the chairman,” Kevin said. Zach touched rims. “Birthday boy gets the first look.” Wind rattled a shutter. Kevin took his time with the bow."
       },
       "rhythm_function": "matchup_setup",
       "failure_conditions": [
@@ -2130,7 +2490,7 @@
         "SPATIAL_CONTINUITY",
         "FINAL_EDITORIAL_ACCEPTANCE"
       ],
-      "action_treatment": "There were two glasses on Kevin’s birthday table. Zach had brought a third place setting, a silver burger dome tied with a birthday ribbon. A yellow gift tag lay face down against it. His six-iron, identifiable by a green grip wrap, leaned beside Kevin’s monogrammed golf bag. “To the chairman,” Kevin said, raising his glass. Kevin passed him the glass with the warmer stem. Zach touched rims. “Birthday boy gets the first look.” Outside, wind rattled a shutter. Inside, Kevin took his time untying the bow.",
+      "action_treatment": "“Come for my birthday,” Kevin had written. “We’ll toast your chairmanship, too.” Zach came through the cabin door with a silver burger dome tied in ribbon. A yellow gift tag lay face down on it. He left his green-gripped six-iron beside Kevin’s monogrammed golf bag. Two glasses waited on the birthday table. “To the chairman,” Kevin said. Zach touched rims. “Birthday boy gets the first look.” Wind rattled a shutter. Kevin took his time with the bow.",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "REVISED_FOUNDER_DRAFT_PENDING_GATES",
       "action_prop_approval": "HOLD",
@@ -2139,7 +2499,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -2149,7 +2509,15 @@
           "opening": [
             [
               "CHAR-KEVIN-ZEEK",
-              "To the chairman,"
+              "Come for my birthday."
+            ],
+            [
+              "CHAR-KEVIN-ZEEK",
+              "We’ll toast your chairmanship, too."
+            ],
+            [
+              "CHAR-KEVIN-ZEEK",
+              "To the chairman."
             ],
             [
               "CHAR-ZACH-WILSON",
@@ -2203,9 +2571,9 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P15",
-        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P15",
@@ -2214,17 +2582,17 @@
         "branches": {
           "shared": {
             "copy_field": "manuscript.display_shared",
-            "display_words": 85,
+            "display_words": 77,
             "panels": [
               {
                 "id": "door",
-                "shot": "The birthday invitation",
-                "direction": "Fire left, table center, dark window right. Two glasses and a covered dish greet the visitor; the bag and loose club are on the window side."
+                "shot": "Kevin’s invitation",
+                "direction": "Open on Zach crossing the cabin threshold with Kevin’s birthday invitation as a private text insert or reader caption. Fire left, table center, dark window right as established. Kevin already has two glasses ready."
               },
               {
                 "id": "markers",
                 "shot": "Two owners",
-                "direction": "Prop insert. Kevin’s KZ monogram stays on the bag; Zach’s single loose iron has a green grip. The yellow tag belongs to the gift."
+                "direction": "The covered dish with face-down yellow tag stays on the table. Zach leaves his loose green-gripped iron beside Kevin’s monogrammed bag on the window side. Two glasses touch ahead of the ribbon opening."
               }
             ]
           }
@@ -2235,7 +2603,7 @@
       "page_id": "W12-P16",
       "page_role": "matchup_setup",
       "title": "A toast in the hills — Pressure",
-      "narrative_job": "Under the dome lay a burger on china. Under the china Kevin found a folded Week 10 scorecard. His Majesty’s Blood, 208.76. Dr. Duckhook, 127.67. Zach had saved the grease-stained thing. “You kept the receipt?” Kevin asked. “I’ve been waiting for somewhere to send the plate.” Kevin set his glass down. He turned the scorecard over. The line for the next recipient was blank.",
+      "narrative_job": "A blank line",
       "lead_discipline": "performance",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -2374,7 +2742,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -2384,7 +2752,15 @@
           "opening": [
             [
               "CHAR-KEVIN-ZEEK",
-              "To the chairman,"
+              "Come for my birthday."
+            ],
+            [
+              "CHAR-KEVIN-ZEEK",
+              "We’ll toast your chairmanship, too."
+            ],
+            [
+              "CHAR-KEVIN-ZEEK",
+              "To the chairman."
             ],
             [
               "CHAR-ZACH-WILSON",
@@ -2438,9 +2814,9 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P16",
-        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P16",
@@ -2470,7 +2846,7 @@
       "page_id": "W12-P17",
       "page_role": "matchup_payoff",
       "title": "A toast in the hills — Conditional answer",
-      "narrative_job": "Kevin folded the card around the burger and put it back in Zach’s hands. “On my birthday I get to send something back.” Zach stood by the door with the parcel against his shirt. Kevin blew out the candle, retrieved his bag and slid the green-gripped iron across the floor to its owner. “You forgot the tip.”\n\nKevin found his own name on the yellow gift tag. “A two-hundred burger. On my birthday.” Zach smiled. Kevin caught his lapel. The table slid, the candle went out, and Zach shoved him back into the clubs. The custom bag buckled with a costly crack. When Kevin rose, sore and furious, the green grip of Zach’s six-iron stuck out behind his backside. He saw it in the dark window. “You’re paying for the bag.” Zach’s smile went first.",
+      "narrative_job": "You forgot the tip / The green grip in the glass / The green grip in the glass",
       "lead_discipline": "editing",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -2615,7 +2991,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -2625,7 +3001,15 @@
           "opening": [
             [
               "CHAR-KEVIN-ZEEK",
-              "To the chairman,"
+              "Come for my birthday."
+            ],
+            [
+              "CHAR-KEVIN-ZEEK",
+              "We’ll toast your chairmanship, too."
+            ],
+            [
+              "CHAR-KEVIN-ZEEK",
+              "To the chairman."
             ],
             [
               "CHAR-ZACH-WILSON",
@@ -2679,9 +3063,9 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P17",
-        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P17",
@@ -2743,7 +3127,7 @@
       "page_id": "W12-P18",
       "page_role": "matchup_setup",
       "title": "The good table — Arrival",
-      "narrative_job": "Jordan had set the table long before the guest arrived. The old garden beds were neat, the covered gathering area ready, and the Dutch oven stood near the fire. The television carried the afternoon's football conversation into the yard. Brandon arrived on Dark Horse, greeted his host and looked over the spread. “You expecting the whole conference?” Jordan handed him a drink. “Only the part that knows how football works.” Brandon glanced at the screen. “Then you're going to have to explain why you're on that side of the argument.” The meal was ready. The conversation was not.",
+      "narrative_job": "The host’s work",
       "lead_discipline": "environment design",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -2845,12 +3229,12 @@
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "Jordan had set the table long before the guest arrived. The old garden beds were neat, the covered gathering area ready, and the Dutch oven stood near the fire. The television carried the afternoon's football conversation into the yard. Brandon arrived on Dark Horse, greeted his host and looked over the spread. “You expecting the whole conference?” Jordan handed him a drink. “Only the part that knows how football works.” Brandon glanced at the screen. “Then you're going to have to explain why you're on that side of the argument.” The meal was ready. The conversation was not.",
+        "shared": "Jordan had set the Thanksgiving table before the first football game came on. He gave the Dutch oven one last look. Brandon rode in on Dark Horse and counted the places. “You expecting the whole conference?” Jordan handed him a drink. “Only the part that knows how football works.” From the covered patio came the sound of a crowd. Brandon pulled out a chair where they could both see the television. “Then explain that guest list.”",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working manuscript and action direction; reader lettering and independent acceptance pending."
+        "editorial_note": "Reader-facing conditional draft for exact copy and visual review. The home and away texts are alternatives pending Fact Lock."
       },
       "rhythm_function": "matchup_setup",
       "failure_conditions": [
@@ -2870,7 +3254,7 @@
         "SPATIAL_CONTINUITY",
         "CURRENT_MANUSCRIPT_REVIEW"
       ],
-      "action_treatment": "Jordan had set the table long before the guest arrived. The old garden beds were neat, the covered gathering area ready, and the Dutch oven stood near the fire. The television carried the afternoon's football conversation into the yard. Brandon arrived on Dark Horse, greeted his host and looked over the spread. “You expecting the whole conference?” Jordan handed him a drink. “Only the part that knows how football works.” Brandon glanced at the screen. “Then you're going to have to explain why you're on that side of the argument.” The meal was ready. The conversation was not.",
+      "action_treatment": "Jordan had set the Thanksgiving table before the first football game came on. He gave the Dutch oven one last look. Brandon rode in on Dark Horse and counted the places. “You expecting the whole conference?” Jordan handed him a drink. “Only the part that knows how football works.” From the covered patio came the sound of a crowd. Brandon pulled out a chair where they could both see the television. “Then explain that guest list.”",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "FOUNDER_ALIGNED_PREPRODUCTION_DRAFT",
       "action_prop_approval": "HOLD",
@@ -2879,12 +3263,12 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
         "dialogue_track": {
-          "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+          "status": "FICTIONAL_BRANCHING_DRAFT",
           "opening": [
             [
               "CHAR-BRANDON-PRYOR",
@@ -2896,26 +3280,49 @@
             ],
             [
               "CHAR-BRANDON-PRYOR",
-              "Then you're going to have to explain why you're on that side of the argument."
+              "Then explain that guest list."
             ]
           ],
           "pressure": [
             [
               "CHAR-JORDAN-HOLLINGSHEAD",
-              "You can't talk about the schedule and pretend the opponents don't matter."
+              "Who did they beat?"
             ],
             [
               "CHAR-BRANDON-PRYOR",
-              "You can't talk about the opponents and pretend the results don't matter."
+              "Who did they play? You keep leaving that part out."
             ],
             [
               "CHAR-JORDAN-HOLLINGSHEAD",
-              "That sounds like something a guest would say at somebody else's table."
+              "Pass the chili,"
+            ],
+            [
+              "CHAR-BRANDON-PRYOR",
+              "Say schedule first."
             ]
           ],
           "nonverbal": null,
-          "payoff": "Held until accepted result; no selected outcome.",
-          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim.",
+          "home": [
+            [
+              "CHAR-JORDAN-HOLLINGSHEAD",
+              "You did ask about strength of schedule."
+            ],
+            [
+              "CHAR-BRANDON-PRYOR",
+              "I’m adding laundry to yours."
+            ]
+          ],
+          "away": [
+            [
+              "CHAR-BRANDON-PRYOR",
+              "Still want to talk about the schedule?"
+            ],
+            [
+              "CHAR-JORDAN-HOLLINGSHEAD",
+              "Next time, I’m eating at your place."
+            ]
+          ]
         },
         "review_cells": [
           "G04-design",
@@ -2931,14 +3338,40 @@
           "G04-sound_cues",
           "G04-continuity"
         ],
-        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P18",
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P18",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 76,
+            "panels": [
+              {
+                "id": "hospitality",
+                "shot": "An extra place",
+                "direction": "Wide garden and covered patio. Brandon rides in on Dark Horse. Jordan has dinner waiting."
+              },
+              {
+                "id": "settings",
+                "shot": "The host’s work",
+                "direction": "Dutch oven, laid table and two settings. Keep the television under the existing cover."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P19",
       "page_role": "matchup_setup",
       "title": "The good table — Pressure",
-      "narrative_job": "P19 playful SEC debate becomes an argument, exact sports facts only from previously verified source record; keep cooking and table axis.",
+      "narrative_job": "Say schedule first",
       "lead_discipline": "performance",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -3040,12 +3473,12 @@
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "P19 playful SEC debate becomes an argument, exact sports facts only from previously verified source record; keep cooking and table axis.",
+        "shared": "“Who did they beat?” Jordan asked. Brandon had heard this all through the first helping. “Who did they play? You keep leaving that part out.” Jordan picked up the remote. Brandon picked up the ladle. On the television somebody was drawing circles around the teams still in the playoff argument. Without the sound, the man looked every bit as certain. “Pass the chili,” Jordan said. Brandon held the ladle just beyond the bowl. “Say schedule first.”",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working manuscript and action direction; reader lettering and independent acceptance pending."
+        "editorial_note": "Reader-facing conditional draft for exact copy and visual review. The home and away texts are alternatives pending Fact Lock."
       },
       "rhythm_function": "matchup_setup",
       "failure_conditions": [
@@ -3065,7 +3498,7 @@
         "SPATIAL_CONTINUITY",
         "CURRENT_MANUSCRIPT_REVIEW"
       ],
-      "action_treatment": "P19 playful SEC debate becomes an argument, exact sports facts only from previously verified source record; keep cooking and table axis.",
+      "action_treatment": "“Who did they beat?” Jordan asked. Brandon had heard this all through the first helping. “Who did they play? You keep leaving that part out.” Jordan picked up the remote. Brandon picked up the ladle. On the television somebody was drawing circles around the teams still in the playoff argument. Without the sound, the man looked every bit as certain. “Pass the chili,” Jordan said. Brandon held the ladle just beyond the bowl. “Say schedule first.”",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "FOUNDER_ALIGNED_PREPRODUCTION_DRAFT",
       "action_prop_approval": "HOLD",
@@ -3074,12 +3507,12 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
         "dialogue_track": {
-          "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+          "status": "FICTIONAL_BRANCHING_DRAFT",
           "opening": [
             [
               "CHAR-BRANDON-PRYOR",
@@ -3091,26 +3524,49 @@
             ],
             [
               "CHAR-BRANDON-PRYOR",
-              "Then you're going to have to explain why you're on that side of the argument."
+              "Then explain that guest list."
             ]
           ],
           "pressure": [
             [
               "CHAR-JORDAN-HOLLINGSHEAD",
-              "You can't talk about the schedule and pretend the opponents don't matter."
+              "Who did they beat?"
             ],
             [
               "CHAR-BRANDON-PRYOR",
-              "You can't talk about the opponents and pretend the results don't matter."
+              "Who did they play? You keep leaving that part out."
             ],
             [
               "CHAR-JORDAN-HOLLINGSHEAD",
-              "That sounds like something a guest would say at somebody else's table."
+              "Pass the chili,"
+            ],
+            [
+              "CHAR-BRANDON-PRYOR",
+              "Say schedule first."
             ]
           ],
           "nonverbal": null,
-          "payoff": "Held until accepted result; no selected outcome.",
-          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim.",
+          "home": [
+            [
+              "CHAR-JORDAN-HOLLINGSHEAD",
+              "You did ask about strength of schedule."
+            ],
+            [
+              "CHAR-BRANDON-PRYOR",
+              "I’m adding laundry to yours."
+            ]
+          ],
+          "away": [
+            [
+              "CHAR-BRANDON-PRYOR",
+              "Still want to talk about the schedule?"
+            ],
+            [
+              "CHAR-JORDAN-HOLLINGSHEAD",
+              "Next time, I’m eating at your place."
+            ]
+          ]
         },
         "review_cells": [
           "G04-design",
@@ -3126,14 +3582,40 @@
           "G04-sound_cues",
           "G04-continuity"
         ],
-        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P19",
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P19",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 76,
+            "panels": [
+              {
+                "id": "debatetv",
+                "shot": "The argument on mute",
+                "direction": "Two hosts’ perspectives across the table. The TV is visible without readable names, graphic rankings or invented results."
+              },
+              {
+                "id": "ladle",
+                "shot": "Say schedule first",
+                "direction": "A remote rests on the table. Brandon keeps the ladle just beyond the waiting bowl."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P20",
       "page_role": "matchup_payoff",
       "title": "The good table — Conditional answer",
-      "narrative_job": "HOME: Slob wins, non-graphic chili splash gag; no hot-liquid method or injury. AWAY: Chili wins; table upset and Dark Horse hoof marks as fictional temporary gag, no permanent damage.",
+      "narrative_job": "A clean napkin / One lap of the garden",
       "lead_discipline": "editing",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -3242,11 +3724,11 @@
       },
       "manuscript": {
         "shared": null,
-        "home": "Slob wins, non-graphic chili splash gag; no hot-liquid method or injury.",
-        "away": "Chili wins; table upset and Dark Horse hoof marks as fictional temporary gag, no permanent damage.",
+        "home": "Jordan reached for the ladle. A bright splash of chili landed square in the middle of Brandon’s shirt. On the muted television, the analyst kept talking to himself. Jordan offered his clean Thanksgiving napkin. “You did ask about strength of schedule.” Brandon inspected the stain. “I’m adding laundry to yours.” Jordan left the remote where it was and went to find his guest a shirt.",
+        "away": "Brandon tipped the holiday table. Rolls went one way, paper plates the other. Dark Horse carried him on a single victory lap around the garden, leaving a row of hoofprints in the soft yard. From under the covered patio Jordan watched his best napkin settle over the television. “Still want to talk about the schedule?” Brandon called. Jordan picked up a roll. “Next time, I’m eating at your place.”",
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working manuscript and action direction; reader lettering and independent acceptance pending."
+        "editorial_note": "Reader-facing conditional draft for exact copy and visual review. The home and away texts are alternatives pending Fact Lock."
       },
       "rhythm_function": "matchup_payoff",
       "failure_conditions": [
@@ -3267,7 +3749,7 @@
         "SPATIAL_CONTINUITY",
         "CURRENT_MANUSCRIPT_REVIEW"
       ],
-      "action_treatment": "HOME: Slob wins, non-graphic chili splash gag; no hot-liquid method or injury. AWAY: Chili wins; table upset and Dark Horse hoof marks as fictional temporary gag, no permanent damage.",
+      "action_treatment": "Jordan reached for the ladle. A bright splash of chili landed square in the middle of Brandon’s shirt. On the muted television, the analyst kept talking to himself. Jordan offered his clean Thanksgiving napkin. “You did ask about strength of schedule.” Brandon inspected the stain. “I’m adding laundry to yours.” Jordan left the remote where it was and went to find his guest a shirt.\n\nBrandon tipped the holiday table. Rolls went one way, paper plates the other. Dark Horse carried him on a single victory lap around the garden, leaving a row of hoofprints in the soft yard. From under the covered patio Jordan watched his best napkin settle over the television. “Still want to talk about the schedule?” Brandon called. Jordan picked up a roll. “Next time, I’m eating at your place.”",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "FOUNDER_ALIGNED_PREPRODUCTION_DRAFT",
       "action_prop_approval": "HOLD",
@@ -3276,12 +3758,12 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
         "dialogue_track": {
-          "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+          "status": "FICTIONAL_BRANCHING_DRAFT",
           "opening": [
             [
               "CHAR-BRANDON-PRYOR",
@@ -3293,26 +3775,49 @@
             ],
             [
               "CHAR-BRANDON-PRYOR",
-              "Then you're going to have to explain why you're on that side of the argument."
+              "Then explain that guest list."
             ]
           ],
           "pressure": [
             [
               "CHAR-JORDAN-HOLLINGSHEAD",
-              "You can't talk about the schedule and pretend the opponents don't matter."
+              "Who did they beat?"
             ],
             [
               "CHAR-BRANDON-PRYOR",
-              "You can't talk about the opponents and pretend the results don't matter."
+              "Who did they play? You keep leaving that part out."
             ],
             [
               "CHAR-JORDAN-HOLLINGSHEAD",
-              "That sounds like something a guest would say at somebody else's table."
+              "Pass the chili,"
+            ],
+            [
+              "CHAR-BRANDON-PRYOR",
+              "Say schedule first."
             ]
           ],
           "nonverbal": null,
-          "payoff": "Held until accepted result; no selected outcome.",
-          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim.",
+          "home": [
+            [
+              "CHAR-JORDAN-HOLLINGSHEAD",
+              "You did ask about strength of schedule."
+            ],
+            [
+              "CHAR-BRANDON-PRYOR",
+              "I’m adding laundry to yours."
+            ]
+          ],
+          "away": [
+            [
+              "CHAR-BRANDON-PRYOR",
+              "Still want to talk about the schedule?"
+            ],
+            [
+              "CHAR-JORDAN-HOLLINGSHEAD",
+              "Next time, I’m eating at your place."
+            ]
+          ]
         },
         "review_cells": [
           "G04-design",
@@ -3328,14 +3833,56 @@
           "G04-sound_cues",
           "G04-continuity"
         ],
-        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P20",
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P20",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "home": {
+            "copy_field": "manuscript.home",
+            "display_words": 65,
+            "panels": [
+              {
+                "id": "shirt",
+                "shot": "A costly reach",
+                "direction": "Sudden bright stain on Brandon’s shirt. Keep the splash on cloth and maintain table geography."
+              },
+              {
+                "id": "napkin",
+                "shot": "A clean napkin",
+                "direction": "Jordan hands Brandon the holiday napkin and goes to find a spare shirt. The mounted arrival is over."
+              }
+            ]
+          },
+          "away": {
+            "copy_field": "manuscript.away",
+            "display_words": 69,
+            "panels": [
+              {
+                "id": "upend",
+                "shot": "The table tips",
+                "direction": "Rolls and paper plates scatter from the tipped table on the same lawn."
+              },
+              {
+                "id": "lap",
+                "shot": "One lap of the garden",
+                "direction": "Dark Horse carries Brandon around the garden. The napkin on the TV and hoofprints supply the consequence."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P21",
       "page_role": "matchup_setup",
       "title": "The other office — Arrival",
-      "narrative_job": "Duckhook already held the LLC chairmanship when Babb signed.",
+      "narrative_job": "What the chair conceals",
       "lead_discipline": "environment design",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -3469,7 +4016,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -3549,9 +4096,9 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P21",
-        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P21",
@@ -3581,7 +4128,7 @@
       "page_id": "W12-P22",
       "page_role": "matchup_setup",
       "title": "The other office — Pressure",
-      "narrative_job": "Babb wants Duckhook knocked out if he draws Austin. Austin wants control over showing the league what Babb covered.",
+      "narrative_job": "Babb lets the silence sit",
       "lead_discipline": "performance",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -3719,7 +4266,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -3799,9 +4346,9 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P22",
-        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P22",
@@ -3836,7 +4383,7 @@
       "page_id": "W12-P23",
       "page_role": "matchup_payoff",
       "title": "The other office — Conditional answer",
-      "narrative_job": "Both endings give Austin the right to disclose the fraud. The evidence and playoff agreement stay private at the cut.",
+      "narrative_job": "Private handover / Face-in",
       "lead_discipline": "editing",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -3977,7 +4524,7 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "SIX_SOURCE_CROPS_REREAD_PNG_AND_SHA256_VERIFIED__PROVIDER_MOUNT_PENDING",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": null,
@@ -4057,9 +4604,9 @@
         ],
         "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
         "founder_changes": "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
-        "actual_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json",
         "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P23",
-        "fresh_source_review": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/character_and_history"
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json"
       },
       "composition_proof": {
         "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P23",
@@ -4105,7 +4652,7 @@
       "page_id": "W12-P24",
       "page_role": "matchup_setup",
       "title": "What the road remembers — Arrival",
-      "narrative_job": "The early light had scarcely reached the trees when rain began to darken the track. Ben knew what a familiar road could become in weather. Last week's wrong turn had taught him that recognition was not the same as certainty. From the truck he watched the verge disappear into mist, then glanced back toward the road he could still recognize. A gust shook leaves from the branches. He had started the morning convinced that he had somewhere to be. Now the weather was asking whether the road would let him get there.",
+      "narrative_job": "The edge Ben knows",
       "lead_discipline": "environment design",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -4170,7 +4717,7 @@
       "prose_tells": "W11 wrong turn informs caution; no private Manning interiority, no route or playoff admission.",
       "copy_budget_words": 85,
       "art_text_ratio": "75:25 candidate",
-      "mobile_risk": "two distinct silhouettes; concise integrated text",
+      "mobile_risk": "One visible driver. Give the opposing weather an exterior cue at phone size. Manning has no visible body, silhouette or speaking face.",
       "continuity_in": "Unpaved surface, route/region not chosen; local marker only once place fits; W11 swamp deception is memory, not replay.",
       "continuity_out": "RESULT_NEUTRAL_SETUP; same candidate geography intended, not verified.",
       "deterministic_data_fields": [],
@@ -4178,7 +4725,8 @@
         "unapproved geography",
         "character identity drift",
         "premature outcome",
-        "new permanent canon"
+        "new permanent canon",
+        "humanoid Manning, second body or anthropomorphic storm face"
       ],
       "manual_approval_required": true,
       "adjacent_pages": {
@@ -4205,12 +4753,12 @@
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "The early light had scarcely reached the trees when rain began to darken the track. Ben knew what a familiar road could become in weather. Last week's wrong turn had taught him that recognition was not the same as certainty. From the truck he watched the verge disappear into mist, then glanced back toward the road he could still recognize. A gust shook leaves from the branches. He had started the morning convinced that he had somewhere to be. Now the weather was asking whether the road would let him get there.",
+        "shared": "Rain found the windshield before daylight found the track. Ben remembered the wrong turn from a week ago. That morning he had recognized everything right up to the moment he got lost. Now he could see the leaf line at the edge of the trees and a few yards of familiar earth. Farther on, both disappeared. Rain ran down the glass in two crooked lines. The engine idled beneath his feet.",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working manuscript and action direction; reader lettering and independent acceptance pending."
+        "editorial_note": "Reader-facing conditional draft for exact copy and visual review. The home and away texts are alternatives pending Fact Lock."
       },
       "rhythm_function": "matchup_setup",
       "failure_conditions": [
@@ -4230,7 +4778,7 @@
         "SPATIAL_CONTINUITY",
         "CURRENT_MANUSCRIPT_REVIEW"
       ],
-      "action_treatment": "The early light had scarcely reached the trees when rain began to darken the track. Ben knew what a familiar road could become in weather. Last week's wrong turn had taught him that recognition was not the same as certainty. From the truck he watched the verge disappear into mist, then glanced back toward the road he could still recognize. A gust shook leaves from the branches. He had started the morning convinced that he had somewhere to be. Now the weather was asking whether the road would let him get there.",
+      "action_treatment": "Rain found the windshield before daylight found the track. Ben remembered the wrong turn from a week ago. That morning he had recognized everything right up to the moment he got lost. Now he could see the leaf line at the edge of the trees and a few yards of familiar earth. Farther on, both disappeared. Rain ran down the glass in two crooked lines. The engine idled beneath his feet.",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "FOUNDER_ALIGNED_PREPRODUCTION_DRAFT",
       "action_prop_approval": "HOLD",
@@ -4239,22 +4787,23 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": "ATMOSPHERIC_EXTERNAL_ONLY",
         "dialogue_track": {
-          "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+          "status": "FICTIONAL_BRANCHING_DRAFT",
           "opening": [],
           "pressure": [
             [
               "CHAR-BEN-WHIPPLE",
-              "Not this road again."
+              "Not the same mistake again."
             ]
           ],
           "nonverbal": "Manning's weather manifestation remains externally observed. Wind and rain supply the counterpoint, not invented speech or interiority.",
-          "payoff": "Held until accepted result; no selected outcome.",
-          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim.",
+          "home": [],
+          "away": []
         },
         "review_cells": [
           "G06-design",
@@ -4270,14 +4819,40 @@
           "G06-sound_cues",
           "G06-continuity"
         ],
-        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P24",
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P24",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 71,
+            "panels": [
+              {
+                "id": "glass",
+                "shot": "Rain at first light",
+                "direction": "Inside a schematic vehicle looking out. Keep the unpaved track unnamed and the tree line indistinct. No model, badge or route inferred."
+              },
+              {
+                "id": "earth",
+                "shot": "The edge Ben knows",
+                "direction": "A brief exterior fragment of ordinary wet earth and leaves. No signs, pavement, mapped junction or storm figure."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P25",
       "page_role": "matchup_setup",
       "title": "What the road remembers — Pressure",
-      "narrative_job": "P25 same natural terrain corridor, obscured horizon, weather pressure; exact truck and route held, no collision or unsafe driving sequence.",
+      "narrative_job": "Ground behind him",
       "lead_discipline": "performance",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -4342,7 +4917,7 @@
       "prose_tells": "W11 wrong turn informs caution; no private Manning interiority, no route or playoff admission.",
       "copy_budget_words": 85,
       "art_text_ratio": "75:25 candidate",
-      "mobile_risk": "two distinct silhouettes; concise integrated text",
+      "mobile_risk": "One visible driver. Give the opposing weather an exterior cue at phone size. Manning has no visible body, silhouette or speaking face.",
       "continuity_in": "Unpaved surface, route/region not chosen; local marker only once place fits; W11 swamp deception is memory, not replay.",
       "continuity_out": "RESULT_NEUTRAL_SETUP; same candidate geography intended, not verified.",
       "deterministic_data_fields": [],
@@ -4350,7 +4925,8 @@
         "unapproved geography",
         "character identity drift",
         "premature outcome",
-        "new permanent canon"
+        "new permanent canon",
+        "humanoid Manning, second body or anthropomorphic storm face"
       ],
       "manual_approval_required": true,
       "adjacent_pages": {
@@ -4377,12 +4953,12 @@
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "shared": "P25 same natural terrain corridor, obscured horizon, weather pressure; exact truck and route held, no collision or unsafe driving sequence.",
+        "shared": "“Not the same mistake again.” Ben heard his own voice in the cab. Outside, a gust lifted the wet leaves in a single sheet. For an instant he could make out a bend. Then the leaves fell and rain filled the space beyond them. He looked in the mirror. The stretch behind the truck was still there. He wished the familiar part had been the one ahead.",
         "home": null,
         "away": null,
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working manuscript and action direction; reader lettering and independent acceptance pending."
+        "editorial_note": "Reader-facing conditional draft for exact copy and visual review. The home and away texts are alternatives pending Fact Lock."
       },
       "rhythm_function": "matchup_setup",
       "failure_conditions": [
@@ -4402,7 +4978,7 @@
         "SPATIAL_CONTINUITY",
         "CURRENT_MANUSCRIPT_REVIEW"
       ],
-      "action_treatment": "P25 same natural terrain corridor, obscured horizon, weather pressure; exact truck and route held, no collision or unsafe driving sequence.",
+      "action_treatment": "“Not the same mistake again.” Ben heard his own voice in the cab. Outside, a gust lifted the wet leaves in a single sheet. For an instant he could make out a bend. Then the leaves fell and rain filled the space beyond them. He looked in the mirror. The stretch behind the truck was still there. He wished the familiar part had been the one ahead.",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "FOUNDER_ALIGNED_PREPRODUCTION_DRAFT",
       "action_prop_approval": "HOLD",
@@ -4411,22 +4987,23 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": "ATMOSPHERIC_EXTERNAL_ONLY",
         "dialogue_track": {
-          "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+          "status": "FICTIONAL_BRANCHING_DRAFT",
           "opening": [],
           "pressure": [
             [
               "CHAR-BEN-WHIPPLE",
-              "Not this road again."
+              "Not the same mistake again."
             ]
           ],
           "nonverbal": "Manning's weather manifestation remains externally observed. Wind and rain supply the counterpoint, not invented speech or interiority.",
-          "payoff": "Held until accepted result; no selected outcome.",
-          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim.",
+          "home": [],
+          "away": []
         },
         "review_cells": [
           "G06-design",
@@ -4442,14 +5019,40 @@
           "G06-sound_cues",
           "G06-continuity"
         ],
-        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P25",
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P25",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "shared": {
+            "copy_field": "manuscript.shared",
+            "display_words": 67,
+            "panels": [
+              {
+                "id": "bend",
+                "shot": "The bend returns",
+                "direction": "Lifted leaves briefly reveal the bend through the same windshield. Hold El Niño as exterior weather."
+              },
+              {
+                "id": "mirror",
+                "shot": "Ground behind him",
+                "direction": "Tight on a generic mirror. Ben can read the known stretch behind. The route ahead stays obscured."
+              }
+            ]
+          }
+        }
       }
     },
     {
       "page_id": "W12-P26",
       "page_role": "matchup_payoff",
       "title": "What the road remembers — Conditional answer",
-      "narrative_job": "HOME: El Niño wins; progress stops or Ben turns back, no crash, elimination or permanent road closure. AWAY: Chins wins; truck clears affected stretch, not confirmed Playoff Island admission.",
+      "narrative_job": "A small comfort / Ordinary dirt",
       "lead_discipline": "editing",
       "page_state": "PLANNED",
       "output_format": "PNG",
@@ -4516,7 +5119,7 @@
       "prose_tells": "W11 wrong turn informs caution; no private Manning interiority, no route or playoff admission.",
       "copy_budget_words": 85,
       "art_text_ratio": "75:25 candidate",
-      "mobile_risk": "two distinct silhouettes; concise integrated text",
+      "mobile_risk": "One visible driver. Give the opposing weather an exterior cue at phone size. Manning has no visible body, silhouette or speaking face.",
       "continuity_in": "Unpaved surface, route/region not chosen; local marker only once place fits; W11 swamp deception is memory, not replay.",
       "continuity_out": "BOTH_BRANCHES_HELD; no persistent state or result selected.",
       "deterministic_data_fields": [
@@ -4528,7 +5131,8 @@
         "unapproved geography",
         "character identity drift",
         "premature outcome",
-        "new permanent canon"
+        "new permanent canon",
+        "humanoid Manning, second body or anthropomorphic storm face"
       ],
       "manual_approval_required": true,
       "adjacent_pages": {
@@ -4556,11 +5160,11 @@
       },
       "manuscript": {
         "shared": null,
-        "home": "El Niño wins; progress stops or Ben turns back, no crash, elimination or permanent road closure.",
-        "away": "Chins wins; truck clears affected stretch, not confirmed Playoff Island admission.",
+        "home": "The bend never came back into view. Ben let the engine fall quiet. Rain ticked on the hood, loud now that it had the whole morning to itself. He took his hands off the wheel. His coffee was still warm. It was a small comfort, and he took it. Beyond the windshield the same leaves kept running across the track.",
+        "away": "A break opened in the rain. The bend came back first, then the patch of bare ground beyond it. Ben knew that much road. A little later the trees behind him were bending in weather that no longer drummed on the roof. He looked in the mirror once. Up ahead was another stretch of ordinary dirt. This time he was glad to see it.",
         "selection": "UNSELECTED",
         "source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
-        "editorial_note": "Working manuscript and action direction; reader lettering and independent acceptance pending."
+        "editorial_note": "Reader-facing conditional draft for exact copy and visual review. The home and away texts are alternatives pending Fact Lock."
       },
       "rhythm_function": "matchup_payoff",
       "failure_conditions": [
@@ -4581,7 +5185,7 @@
         "SPATIAL_CONTINUITY",
         "CURRENT_MANUSCRIPT_REVIEW"
       ],
-      "action_treatment": "HOME: El Niño wins; progress stops or Ben turns back, no crash, elimination or permanent road closure. AWAY: Chins wins; truck clears affected stretch, not confirmed Playoff Island admission.",
+      "action_treatment": "The bend never came back into view. Ben let the engine fall quiet. Rain ticked on the hood, loud now that it had the whole morning to itself. He took his hands off the wheel. His coffee was still warm. It was a small comfort, and he took it. Beyond the windshield the same leaves kept running across the track.\n\nA break opened in the rain. The bend came back first, then the patch of bare ground beyond it. Ben knew that much road. A little later the trees behind him were bending in weather that no longer drummed on the roof. He looked in the mirror once. Up ahead was another stretch of ordinary dirt. This time he was glad to see it.",
       "action_source": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
       "action_status": "FOUNDER_ALIGNED_PREPRODUCTION_DRAFT",
       "action_prop_approval": "HOLD",
@@ -4590,22 +5194,23 @@
         "source_manuscript": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
         "source_atlas": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
         "source_character_receipt": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
-        "character_receipt_status": "PRIOR_BYTE_VERIFICATION_RECONCILED_NOT_FRESH_BYTES_OR_MOUNT",
+        "character_receipt_status": "ALL_12_PRIMARY_BYTES_VERIFIED_PRIVATE__SEE_DK_CONFLICT__NO_PROVIDER_MOUNT",
         "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
         "geometry_verified": false,
         "manifestation_mode": "ATMOSPHERIC_EXTERNAL_ONLY",
         "dialogue_track": {
-          "status": "FICTIONAL_RESULT_NEUTRAL_DRAFT",
+          "status": "FICTIONAL_BRANCHING_DRAFT",
           "opening": [],
           "pressure": [
             [
               "CHAR-BEN-WHIPPLE",
-              "Not this road again."
+              "Not the same mistake again."
             ]
           ],
           "nonverbal": "Manning's weather manifestation remains externally observed. Wind and rain supply the counterpoint, not invented speech or interiority.",
-          "payoff": "Held until accepted result; no selected outcome.",
-          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim."
+          "authority": "Separate working dialogue; no real-owner quotations. No new historical fact, venue, outcome or identity claim.",
+          "home": [],
+          "away": []
         },
         "review_cells": [
           "G06-design",
@@ -4621,7 +5226,49 @@
           "G06-sound_cues",
           "G06-continuity"
         ],
-        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+        "legacy_packet_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3",
+        "storyboard": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P26",
+        "fresh_source_review": "production-evidence/pre-png-audit-2026-11-30/assets.json",
+        "actual_review": "production-evidence/pre-png-audit-2026-11-30/pov.json"
+      },
+      "composition_proof": {
+        "source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P26",
+        "stage": "COMPOSITION_ONLY",
+        "selected_result": null,
+        "branches": {
+          "home": {
+            "copy_field": "manuscript.home",
+            "display_words": 60,
+            "panels": [
+              {
+                "id": "quiet",
+                "shot": "The engine falls quiet",
+                "direction": "Still wheel and empty hands in a generic cab study. The track remains obscured."
+              },
+              {
+                "id": "coffee",
+                "shot": "A small comfort",
+                "direction": "The warm cup stays close, leaves moving beyond the windshield. No trip or collision follows."
+              }
+            ]
+          },
+          "away": {
+            "copy_field": "manuscript.away",
+            "display_words": 64,
+            "panels": [
+              {
+                "id": "break",
+                "shot": "A patch of ground",
+                "direction": "Rain breaks locally. Earth beyond the reappearing bend provides enough visibility to move."
+              },
+              {
+                "id": "dirt",
+                "shot": "Ordinary dirt",
+                "direction": "Forward view keeps Ben within the same unplaced track. Weather falls behind him without a mapped destination."
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -4653,7 +5300,13 @@
       "camera_and_composition": "portrait editorial layout; avoid repeating adjacent grammar",
       "mobile_risk": "exact names, numbers and typography",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "team_id",
+        "game_id",
+        "starter",
+        "player_id",
+        "name",
+        "slot",
+        "points"
       ],
       "adjacent_pages": {
         "previous": "W12-P26",
@@ -4667,14 +5320,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Verified starters, high performances and meaningful consequences",
+      "reader_takeaway": "Learn which starters created the scoreline after the six stories.",
       "copy_budget": {
         "words": 75,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "At 10:45 Monday morning, Dr. Duckhook had 99.10 points from two starters. Jahmyr Gibbs scored 54.30 at running back and Rhamondre Stevenson had 44.80 in the flex. On the other side, Red Leopards receiver DeVonta Smith had 49.00.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_DATED_OBSERVATION"
       },
       "chapter_beat": "sports",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -4701,7 +5355,32 @@
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P27",
+        "requirements": "Reconciled final starts, points and game consequences. No published final 200-burger or assumed win from the morning.",
+        "candidate_word_count": 38,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/4",
+        "selectors": {
+          "starter_rows": 12,
+          "bench_rows": 12,
+          "top_starter_pool_filter": {
+            "starter": true
+          },
+          "bench_section_filter": {
+            "starter": false
+          }
+        },
+        "tables": [
+          "/tables/top_starter_and_bench_by_team",
+          "/tables/scoreboard"
+        ],
+        "release_gate": "Rerun full player detail for all 6 games after finality; check 12 starter arithmetic sums against the final provider totals and pass independent validation.",
+        "preview": "Timestamp the current highlights and keep starter and bench sections distinct. No game-winning or league-record assertion."
+      }
     },
     {
       "page_id": "W12-P28",
@@ -4733,7 +5412,10 @@
       "camera_and_composition": "portrait editorial layout; avoid repeating adjacent grammar",
       "mobile_risk": "exact names, numbers and typography",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "ready_aggregate_rows.event_type",
+        "ready_aggregate_rows.event_count",
+        "eligible_completed_ids_matched",
+        "captured_at_et"
       ],
       "adjacent_pages": {
         "previous": "W12-P27",
@@ -4747,14 +5429,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Completed vs pending moves distinguished",
+      "reader_takeaway": "Distinguish completed roster movement from claims still on the wire.",
       "copy_budget": {
         "words": 75,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "The Monday waiver wire\nBy Monday morning, ESPN and Flaim agreed on 18 completed moves. Teams made 13 free-agent pickups, three successful waiver claims and two standalone drops. Three other moves failed and one was canceled. Two waiver claims still showed as pending on Flaim.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_SCOPED_OBSERVATION"
       },
       "chapter_beat": "transactions",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -4781,7 +5464,35 @@
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P28",
+        "requirements": "Resolved producer crosswalk and inclusion rule prepared for independent acceptance; refresh final statuses and capture time. W8/W9 known incompleteness cannot fill W12.",
+        "candidate_word_count": 45,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/5",
+        "selectors": {
+          "normalized_filter": {
+            "week": 12,
+            "status": "complete"
+          },
+          "normalized_identity": [
+            "espn_event_id.kind",
+            "espn_event_id.value"
+          ],
+          "source_id_type": "Preserve raw provider and normalized type explicitly; overlap counts alone do not prove equivalent event semantics.",
+          "group_rows": "/tables/transactions_scope/ready_aggregate_rows",
+          "freeze_requires_signed_lock": true,
+          "validated_at_et": "2026-11-30T11:53:40-05:00"
+        },
+        "tables": [
+          "/tables/transactions_scope"
+        ],
+        "release_gate": "All 22 shared events semantically matched; 18 completed events are staged. Rerun on settled Week 12, recheck later changes and obtain the independent Steward/Fact Lock and page QA. Do not include two pending waivers as completed.",
+        "preview": "Use three aggregated groups with as-of timestamp. Completed total 18 exclusive of lineup-only changes, failed/canceled and pending claims."
+      }
     },
     {
       "page_id": "W12-P29",
@@ -4812,7 +5523,16 @@
       "camera_and_composition": "portrait editorial layout; avoid repeating adjacent grammar",
       "mobile_risk": "exact names, numbers and typography",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "division",
+        "division_id",
+        "team_id",
+        "display_name",
+        "w",
+        "l",
+        "t",
+        "pf",
+        "pa",
+        "seed_through_week11"
       ],
       "adjacent_pages": {
         "previous": "W12-P28",
@@ -4826,14 +5546,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Four teams per division; verified records",
+      "reader_takeaway": "Read the three four-team title races at a glance.",
       "copy_budget": {
         "words": 75,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "Three division races\nBurgers, Pizza and Wings each have four teams. A division title earns a championship berth, so follow the race within each group as well as the race for seventh overall.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_RULES_DECK"
       },
       "chapter_beat": "divisions",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -4860,7 +5581,29 @@
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P29",
+        "requirements": "Accepted W12 records and settings/IDs with as-of time; team-name-only joins fail on spelling/trailing spaces.",
+        "candidate_word_count": 33,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/6",
+        "selectors": {
+          "group_by": "division_id",
+          "division_rules_source": {
+            "source": "espn_settings",
+            "pointer": "/settings/scheduleSettings/divisions"
+          },
+          "row_order": "ESPN playoffSeed ordering within each four-team group, explicitly labeled; not a separately sourced division-rank metric."
+        },
+        "tables": [
+          "/tables/standings_through_week11"
+        ],
+        "release_gate": "Refresh all W/L/T, PF/PA and seed values from official post-W12 source, validate 12 teams, 3 divisions and 4 per division. Do not manually add live scores.",
+        "preview": "Show entering-week records only if plainly labeled through Week 11. Suppress postweek division winners."
+      }
     },
     {
       "page_id": "W12-P30",
@@ -4891,7 +5634,12 @@
       "camera_and_composition": "portrait editorial layout; avoid repeating adjacent grammar",
       "mobile_risk": "exact names, numbers and typography",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "team_id",
+        "week11_form_rank",
+        "week11_index",
+        "week12_final_index",
+        "week12_final_rank",
+        "week12_change"
       ],
       "adjacent_pages": {
         "previous": "W12-P29",
@@ -4905,14 +5653,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Distinct from editorial rankings; source formula gated",
+      "reader_takeaway": "See the scoring measure and why it differs from the opinion ranking.",
       "copy_budget": {
         "words": 75,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "Scoring form\nSeventy percent of this index comes from a team’s season scoring average. The other thirty percent comes from its Week 12 score. A big week can lift a team quickly, but the full season still carries more weight.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_METHOD_CAPTION"
       },
       "chapter_beat": "scoring",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -4939,7 +5688,29 @@
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P30",
+        "requirements": "Approved W12 method/window, accepted team-week and season totals, all twelve values recomputed independently.",
+        "candidate_word_count": 40,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/7",
+        "selectors": {
+          "formula_definition": "/field_definitions/form",
+          "week11_completed_games": 11,
+          "week12_values_when_ready": 12
+        },
+        "tables": [
+          "/tables/form_baseline",
+          "/tables/weekly_history_inputs",
+          "/tables/standings_through_week11",
+          "/tables/scoreboard"
+        ],
+        "release_gate": "Confirm use of the sourced prior 70/30 method; bind accepted Week 12 final and complete PF for all twelve teams, define ties and re-run. The new numbers remain null.",
+        "preview": "Show method and prior dated source for editorial planning; do not publish partial 70/30 standings or chart trend."
+      }
     },
     {
       "page_id": "W12-P31",
@@ -4970,7 +5741,11 @@
       "camera_and_composition": "portrait editorial layout; avoid repeating adjacent grammar",
       "mobile_risk": "exact names, numbers and typography",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "team_id",
+        "week11_baseline_playoff_percent",
+        "post_week12_percent",
+        "candidate_only",
+        "combined_percentage_point_swing"
       ],
       "adjacent_pages": {
         "previous": "W12-P30",
@@ -4984,14 +5759,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "No unsupported probability or elimination",
+      "reader_takeaway": "See what actually changed at the playoff line and what can still happen in Weeks 13–14.",
       "copy_budget": {
         "words": 75,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "Chins and El Niño entered their meeting at 6–5. Of the six divisional games, their matchup had the biggest combined swing in the pregame playoff simulations. With two more division weeks ahead, the next question is who can still catch seventh.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_PREGAME_BASELINE"
       },
       "chapter_beat": "playoffs",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -5019,7 +5795,33 @@
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
       ],
-      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates."
+      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates.",
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P31",
+        "requirements": "Accepted W12 standings plus formal proof for clinch/elimination. Require a fresh dated model for W12 probabilities. No GOTW label without Commissioner selection.",
+        "candidate_word_count": 41,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/8",
+        "selectors": {
+          "odds_source_cutoff_week": 11,
+          "range_percent": [
+            0,
+            100
+          ],
+          "feature_game_id": 72,
+          "no_postweek_probability_if_null": true
+        },
+        "tables": [
+          "/tables/standings_through_week11",
+          "/tables/standings_model_history",
+          "/tables/feature_candidate",
+          "/tables/scoreboard"
+        ],
+        "release_gate": "Current percentages require a new dated vendor run with contemporaneous inputs; final claims require Fact Lock, exact rules and schedule analysis. GOTW choice requires editorial authority.",
+        "preview": "Dated pregame odds permitted as historical context. Label 67.59 as combined percentage-point swing across two teams, never as a single team's probability or win chance."
+      }
     },
     {
       "page_id": "W12-P32",
@@ -5051,7 +5853,10 @@
       "camera_and_composition": "portrait editorial layout; avoid repeating adjacent grammar",
       "mobile_risk": "exact names, numbers and typography",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "id",
+        "week",
+        "away_id",
+        "home_id"
       ],
       "adjacent_pages": {
         "previous": "W12-P31",
@@ -5065,14 +5870,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Week 13 fixtures with verified home/away",
+      "reader_takeaway": "See who visits whom in the next six divisional games.",
       "copy_budget": {
         "words": 75,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "Week 13 · Visitors listed first\nObiWan Jacoby at Mud Dogs\nD0nkey K0ng at Three Dreaded Snake\nDr. Duckhook at Slob on my Dobb\nRed Leopards at The Chili Cheesers\nHis Majesty’s Blood at El Niño\nThe LLC at Seven Deadly Chins",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_FIXTURE_COPY"
       },
       "chapter_beat": "next",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -5099,7 +5905,27 @@
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P32",
+        "requirements": "Current schedule parity/acceptance; any stakes line needs W12 lock. No feature selection inferred from the order.",
+        "candidate_word_count": 42,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/9",
+        "selectors": {
+          "matchup_period": 13,
+          "expected_rows": 6,
+          "unique_team_ids": 12
+        },
+        "tables": [
+          "/tables/week13_fixture",
+          "/tables/standings_through_week11"
+        ],
+        "release_gate": "Six verified W13 fixtures can be laid out now. Page finalization also inherits ALL_W12_RESULTS and W13_FIXTURES from the official register.",
+        "preview": "Six plain away-at-home fixtures only. No future odds, starter picks or confirmed outcomes."
+      }
     },
     {
       "page_id": "W12-P33",
@@ -5131,7 +5957,12 @@
       "camera_and_composition": "portrait editorial layout; avoid repeating adjacent grammar",
       "mobile_risk": "exact names, numbers and typography",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "week",
+        "owner_ledger_source",
+        "settlement_receipt",
+        "verified_market_rows",
+        "handle_cents",
+        "house_net_cents"
       ],
       "adjacent_pages": {
         "previous": "W12-P32",
@@ -5145,14 +5976,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Official owner-supplied ledger and verified settlement only",
+      "reader_takeaway": "Read the House’s own Week 12 posted markets and settlement.",
       "copy_budget": {
         "words": 75,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
         "draft": null,
-        "source": null
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "AWAITING_WEEK12_OWNER_LEDGER"
       },
       "chapter_beat": "book",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -5179,7 +6011,27 @@
         "EDITORIAL_COPY_ACCEPTANCE",
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
-      ]
+      ],
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P33",
+        "requirements": "W12-specific House ledger and verified games, arithmetic and approved names. Reserve the page/seek editorial disposition if the owner supplies no ledger.",
+        "candidate_word_count": 0,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      },
+      "data_binding": {
+        "source": "production-evidence/pre-png-audit-2026-11-30/data_bindings.json#/page_bindings/10",
+        "selectors": {
+          "require": {
+            "week": 12
+          },
+          "allow_prior_week_values": false
+        },
+        "tables": [
+          "/tables/house12"
+        ],
+        "release_gate": "Receive authorized W12 owner market/settlement ledger and accepted results. Reconcile settlement before quoting any wager, position, weekly handle or House profit.",
+        "preview": "Owner-confirmed missing ledger: use a neutral availability label only. Otherwise suppress numbers and let editorial select approved fallback. Do not equate missing data with zero or no markets."
+      }
     },
     {
       "page_id": "W12-P34",
@@ -5211,7 +6063,10 @@
       "camera_and_composition": "portrait editorial layout; avoid repeating adjacent grammar",
       "mobile_risk": "exact names, numbers and typography",
       "deterministic_data_fields": [
-        "verified source fields only"
+        "approved closing thesis",
+        "final consequence evidence",
+        "team and W13 fixture IDs if named",
+        "accepted motif"
       ],
       "adjacent_pages": {
         "previous": "W12-P33",
@@ -5225,14 +6080,15 @@
       "temporal_canon_receipts": [],
       "reference_assets": [],
       "encounter": null,
-      "reader_takeaway": "Issue consequence and next-week continuity",
+      "reader_takeaway": "Close on one earned consequence with one reason to turn to Week 13.",
       "copy_budget": {
         "words": 75,
         "exact_copy_status": "PENDING_EDITORIAL_ACCEPTANCE"
       },
       "manuscript": {
-        "draft": null,
-        "source": null
+        "draft": "At next week’s table, the company changes. Mud Dogs will welcome ObiWan Jacoby. The Chili Cheesers will have Red Leopards coming to them. Two division weeks remain before the seven are settled.",
+        "source": "production-evidence/pre-png-audit-2026-11-30/support_copy.json",
+        "copy_status": "PROPOSED_CLOSING_FRAGMENT"
       },
       "chapter_beat": "close",
       "continuity_in": "prior issue editorial continuity; review pending",
@@ -5260,7 +6116,13 @@
         "INDEPENDENT_QA",
         "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
       ],
-      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates."
+      "postseason_direction": "Founder: seven championship playoff teams; five go to Losers Beach after Week 14. No names or destination geography before verified qualification and canon gates.",
+      "support_composition": {
+        "proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P34",
+        "requirements": "All W12 results and issue thesis selection plus copy, mobile and independent page acceptance. Confirm future names only from W13 schedule.",
+        "candidate_word_count": 32,
+        "source": "production-evidence/pre-png-audit-2026-11-30/support.json"
+      }
     }
   ],
   "current_integration_review": {
@@ -5522,5 +6384,14 @@
     "page_count_after_phone_review": 34,
     "inserted_folios": [],
     "layout_receipt": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/mobile_layout"
+  },
+  "current_full_issue_audit": {
+    "source": "W12_FULL_PRE_PNG_AUDIT_2026-11-30.md",
+    "scope": "All 34 stable folios. The two Thanksgiving special images on PR #349 are separate.",
+    "six_matchup_phone_proof": "production-evidence/matchup-proof-2026-11-30/receipt.json",
+    "support_phone_proof": "production-evidence/support-proof-2026-11-30/receipt.json",
+    "thirty_four_folio_coverage": "production-evidence/pre-png-audit-2026-11-30/physical_inventory.json",
+    "selected_outcomes": 0,
+    "render_authorized": 0
   }
 }

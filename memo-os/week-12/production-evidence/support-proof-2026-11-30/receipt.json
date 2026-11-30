@@ -1,0 +1,371 @@
+{
+  "scope": "390 CSS px internal support-page lettering and data-binding proof. Candidate mockup. No native art, result acceptance, Commissioner approval, House settlement or release.",
+  "browser": "Chrome/158.0.8127.37",
+  "viewport_css_px": [
+    390,
+    844
+  ],
+  "device_scale_factor": 1,
+  "expected_folio_390_height": 693.333,
+  "logical_pages": [
+    "W12-P01",
+    "W12-P02",
+    "W12-P03",
+    "W12-P04",
+    "W12-P05",
+    "W12-P06",
+    "W12-P07",
+    "W12-P08",
+    "W12-P27",
+    "W12-P28",
+    "W12-P29",
+    "W12-P30",
+    "W12-P31",
+    "W12-P32",
+    "W12-P33",
+    "W12-P34"
+  ],
+  "reader_page_id_count": 16,
+  "held_owner_pages": [
+    "W12-P03",
+    "W12-P33"
+  ],
+  "hold_rules": "P03 and P33 contain no signature, attributed quote, market or payout. P04 dated live rows omit winners/margins; P05/P06 have no filled editorial rows/arrows. P07/P29 data through W11; P30 historical method and W11 sample only; P31 pregame leverage only.",
+  "data_bindings_repo_path": "memo-os/week-12/production-evidence/pre-png-audit-2026-11-30/data_bindings.json",
+  "data_bindings_sha256": "e055dd8845f72d29946c15c5e2d28f42b9b1da179821782c40cb794a60e5b701",
+  "support_copy_sha256": "d74c87862ca274eb1bcc416c27107918d7c6cc19163ca92a93d8d684d157e4d4",
+  "sample_scope": [
+    {
+      "page_id": "W12-P04",
+      "data": [
+        "/tables/scoreboard",
+        "/tables/standings_through_week11",
+        "/tables/scoreboard/0/game_id",
+        "/tables/scoreboard/0/away_points",
+        "/tables/scoreboard/0/home_points",
+        "/tables/scoreboard/0/winner",
+        "/tables/scoreboard/0/final_winner_id"
+      ],
+      "fields": "game_id, away_id, away_points, home_id, home_points, winner, final_winner_id; display_name"
+    },
+    {
+      "page_id": "W12-P05",
+      "data": [
+        "/tables/editorial",
+        "/tables/editorial/0/week12_editorial_rank",
+        "/tables/editorial/0/approved_previous_comparator_rank"
+      ],
+      "fields": "week12_editorial_rank, approved_previous_comparator_rank, week12_rank_movement"
+    },
+    {
+      "page_id": "W12-P06",
+      "data": [
+        "/tables/editorial",
+        "/tables/editorial/0/week12_rank_movement"
+      ],
+      "fields": "week12_editorial_rank, approved_previous_comparator_rank, week12_rank_movement"
+    },
+    {
+      "page_id": "W12-P07",
+      "data": [
+        "/tables/standings_through_week11",
+        "/tables/standings_through_week11/6/seed_through_week11",
+        "/tables/standings_through_week11/7/seed_through_week11"
+      ],
+      "fields": "seed_through_week11, team_id, display_name, w, l"
+    },
+    {
+      "page_id": "W12-P27",
+      "data": [
+        "/tables/top_starter_and_bench_by_team",
+        "/tables/scoreboard",
+        "/tables/top_starter_and_bench_by_team/8/player_id",
+        "/tables/top_starter_and_bench_by_team/8/slot",
+        "/tables/top_starter_and_bench_by_team/8/points",
+        "/tables/top_starter_and_bench_by_team/10/player_id",
+        "/tables/top_starter_and_bench_by_team/10/slot",
+        "/tables/top_starter_and_bench_by_team/10/points"
+      ],
+      "fields": "team_id, starter, slot, name, points; paired_player_detail on the linked Monday source supplies the FLEX line"
+    },
+    {
+      "page_id": "W12-P28",
+      "data": [
+        "/tables/transactions_scope",
+        "/tables/transactions_scope/normalized_complete",
+        "/tables/transactions_scope/normalized_failed",
+        "/tables/transactions_scope/normalized_canceled",
+        "/tables/transactions_scope/normalized_pending",
+        "/tables/transactions_scope/direct_only",
+        "/tables/transactions_scope/normalized_only",
+        "/tables/transactions_scope/captured_at_et",
+        "/tables/transactions_scope/ready_aggregate_rows/0/event_type",
+        "/tables/transactions_scope/ready_aggregate_rows/0/event_count",
+        "/tables/transactions_scope/ready_aggregate_rows/1/event_type",
+        "/tables/transactions_scope/ready_aggregate_rows/1/event_count",
+        "/tables/transactions_scope/ready_aggregate_rows/2/event_type",
+        "/tables/transactions_scope/ready_aggregate_rows/2/event_count",
+        "/tables/transactions_scope/eligible_completed_types",
+        "/tables/transactions_scope/raw_only_lineup_events",
+        "/tables/transactions_scope/raw_only_lineup_legs"
+      ],
+      "fields": "normalized_total, normalized_complete, normalized_failed, normalized_pending, normalized_canceled"
+    },
+    {
+      "page_id": "W12-P29",
+      "data": [
+        "/tables/standings_through_week11",
+        "/tables/standings_through_week11/0/division",
+        "/tables/standings_through_week11/0/w",
+        "/tables/standings_through_week11/0/l"
+      ],
+      "fields": "division, team_id, display_name, through_week, w, l"
+    },
+    {
+      "page_id": "W12-P30",
+      "data": [
+        "/tables/form_baseline",
+        "/tables/form_baseline/0/week11_index",
+        "/tables/form_baseline/0/week12_final_index"
+      ],
+      "fields": "week11_form_rank, week11_index, week12_final_index"
+    },
+    {
+      "page_id": "W12-P31",
+      "data": [
+        "/tables/standings_model_history",
+        "/tables/feature_candidate/combined_percentage_point_swing",
+        "/tables/feature_candidate/candidate_only"
+      ],
+      "fields": "combined_percentage_point_swing, candidate_only; post_week12_percent"
+    },
+    {
+      "page_id": "W12-P32",
+      "data": [
+        "/tables/week13_fixture",
+        "/tables/standings_through_week11",
+        "/tables/week13_fixture/0/away_id",
+        "/tables/week13_fixture/0/home_id"
+      ],
+      "fields": "id, week, away_id, home_id; team_id, display_name"
+    },
+    {
+      "page_id": "W12-P33",
+      "data": [
+        "/tables/house12/owner_ledger_source",
+        "/tables/house12/settlement_receipt"
+      ],
+      "fields": "owner_ledger_source, settlement_receipt"
+    },
+    {
+      "page_id": "W12-P34",
+      "data": [
+        "/tables/week13_fixture",
+        "/tables/week13_fixture/0/away_id",
+        "/tables/week13_fixture/0/home_id"
+      ],
+      "fields": "week, away_id, home_id"
+    }
+  ],
+  "files": {
+    "support.html": "860fca93701a84655cfe40d3f8efdd61c3f892404df1455475978487d7a56d71",
+    "contact-sheet.jpg": "9ff766ab8f55fb45ce8e5f77734979c8f118c99eb36394a6ebc121a3996a6640",
+    "readable-reference.png": "ef856b590344b3e9a9bbedd7baa0cac8fb460edb08c274f43ea3e40d2d912319"
+  },
+  "layout_metrics": [
+    {
+      "page_id": "W12-P01",
+      "x": 0,
+      "y": 194.5,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P02",
+      "x": 0,
+      "y": 901.828125,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P03",
+      "x": 0,
+      "y": 1609.15625,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P04",
+      "x": 0,
+      "y": 2316.484375,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P05",
+      "x": 0,
+      "y": 3023.8125,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P06",
+      "x": 0,
+      "y": 3731.140625,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P07",
+      "x": 0,
+      "y": 4438.46875,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P08",
+      "x": 0,
+      "y": 5145.796875,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P27",
+      "x": 0,
+      "y": 5853.125,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P28",
+      "x": 0,
+      "y": 6560.453125,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P29",
+      "x": 0,
+      "y": 7267.78125,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P30",
+      "x": 0,
+      "y": 7975.109375,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P31",
+      "x": 0,
+      "y": 8682.4375,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P32",
+      "x": 0,
+      "y": 9389.765625,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P33",
+      "x": 0,
+      "y": 10097.09375,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    },
+    {
+      "page_id": "W12-P34",
+      "x": 0,
+      "y": 10804.421875,
+      "width": 390,
+      "height": 693.328125,
+      "footer_clear": true,
+      "clipped": [],
+      "min_label_px": 12,
+      "horizontal_overflow": false,
+      "vertical_overflow": false
+    }
+  ],
+  "overflow_free": true,
+  "body_minimum": "14 px table values, 15–17 px prose, min 12 px secondary labels. Raster count and box fitting are independent of editorial acceptance."
+}

@@ -1,0 +1,3011 @@
+{
+  "title": "Week 12 visual and Atlas authority audit",
+  "pinned_head": "e03f2356deabe795d9fc171a012d15088e7b8d93",
+  "at_utc": "2026-11-30T16:52:33.008829+00:00",
+  "scope": "34 folio register, all 18 matchup packets, six CAND sites, 72 production-discipline cells, twelve character identities. Phone production is pre-lock. Native release inspection remains pending.",
+  "count_scores": {
+    "source_registered_folios": [
+      34,
+      34
+    ],
+    "all_native_output_targets_1080x1920_png": [
+      34,
+      34
+    ],
+    "native_pngs_in_Week12_tree": [
+      0,
+      34
+    ],
+    "native_png_visually_approved": [
+      0,
+      34
+    ],
+    "baseline_mobile_schematic_issue": [
+      9,
+      34
+    ],
+    "updated_mobile_schematic_issue": [
+      18,
+      34
+    ],
+    "updated_mobile_schematic_matchup": [
+      18,
+      18
+    ],
+    "mobile_final_PNG_QA": [
+      0,
+      34
+    ],
+    "distinct_390_schematic_captures": 26,
+    "tested_branch_combinations": 144,
+    "matchup_folio_geometry_checks": 2592,
+    "approved_presentation_crops_reread_and_pixel_equal": [
+      12,
+      12
+    ],
+    "historical_primary_paths_retrieved_and_sha_verified": [
+      2,
+      12
+    ],
+    "absent_historical_primaries_expected_path_returned_404": [
+      10,
+      12
+    ],
+    "subject_provider_mounts_proven": [
+      0,
+      12
+    ],
+    "env_provider_intents_mounted": [
+      0,
+      6
+    ],
+    "three_layer_site_packages": [
+      6,
+      6
+    ],
+    "exact_venue_geometry_locked": [
+      0,
+      6
+    ],
+    "approved_cinematic_reference_positions": [
+      0,
+      30
+    ],
+    "candidate_roles_provisionally_occupied": [
+      8,
+      30
+    ],
+    "phase1_production_discipline_direction_aligned": [
+      42,
+      72
+    ],
+    "phase1_production_discipline_held": [
+      30,
+      72
+    ],
+    "independently_approved_discipline_cells": [
+      0,
+      72
+    ],
+    "per_folio_temporal_receipt_arrays_nonempty": [
+      0,
+      34
+    ]
+  },
+  "score_notes": [
+    "Counts measure the specified evidence class. No invented readiness percentage. The updated 18/18 phone score is a schematic/copy proof and confers zero final page locks.",
+    "All 12 pose/ownership crops were decoded and RGB pixels compared to registered rectangles in the original 3,751,835-byte commissioner lineup. Ten absent historical primary paths are not cured by the derived crop under current manifests.",
+    "All active scene rows declare render_authorized=false. Outside-matchup editorial folios do not generally require character attachments; P08 still needs Atlas validation.",
+    "Atlas registered 15 standalone historical audition PNGs and 10 derivative detail crops in conversation custody, with 8/30 roles provisionally occupied, 0 approved and 0 cinematic binary ingestions. Six candidate and six parent SVGs were parsed and Git-blob verified in this audit. The stored photo receipts are not a new retrieval or mount of those images."
+  ],
+  "severity_ranked_exceptions": [
+    {
+      "rank": 1,
+      "scope": "all native folios",
+      "finding": "Issue tree contains no W12 native PNG, all 34 page render flags false, 0 independent visual approvals.",
+      "action": "After applicable evidence and role gates, render exact page-native PNG with deterministic overlays; check native and downsample, then obtain independent per-page decision."
+    },
+    {
+      "rank": 2,
+      "scope": "six cinematic chapters",
+      "finding": "0/6 environment intents attach expected bytes; 0/12 character identities have actual provider binding; 10/12 historical primary paths return 404.",
+      "action": "Recover exact missing primary bytes against manifest SHA or obtain explicit competent supersession of the source authority; bind assets separately in actual renderer request and receipt its echoed IDs and hashes."
+    },
+    {
+      "rank": 3,
+      "scope": "geography and chronology",
+      "finding": "All six venues remain candidates, active world state ends W3, none of 34 temporal receipt arrays is populated; two contested regional/placement cases demand owner input.",
+      "action": "Apply six venue-specific clearance steps; reconcile only attributable W4–11 events per location, and record temporal receipts with outcome/ownership continuity. Use explicit acceptance before world-state application."
+    },
+    {
+      "rank": 4,
+      "scope": "16 nonmatchup folios",
+      "finding": "No phone-layout proof for P01–08 and P27–34; P08 map lacks specific source-bound geo gate in open_requirements.",
+      "action": "Stage native-ratio phone proofs at P01–08/P27–34 and check names, tables, safe areas and map labels against applicable authorities. Inclusion in a register is insufficient."
+    },
+    {
+      "rank": 5,
+      "scope": "G06 P24–26",
+      "finding": "Generic mobile-risk string calls for two silhouettes while the source binding only permits external weather for El Niño.",
+      "action": "Treat the explicit manifestation mode as controlling and correct generic packet wording; use road/cab and atmosphere without a Manning body."
+    }
+  ],
+  "actual_review_versus_method_lenses": {
+    "actual": "Observed local Bullpen ConsultEngine submissions to Pitching Coach and Architect plus Closer synthesis are retained in the mobile production receipt. Host inspected the commissioner lineup, compared source bytes and inspected the mobile sheets on this audit.",
+    "method": "The matrix attributes 12 production disciplines as methods. Every cell is host-authored; no actual named external specialist or independent art, geography, character, Steward or release signature is claimed.",
+    "cells": {
+      "cells": 72,
+      "aligned": 42,
+      "held": 30,
+      "approved": 0
+    },
+    "distribution_per_chapter": {
+      "aligned": [
+        "design",
+        "costume",
+        "props",
+        "lighting",
+        "dialogue_presentation",
+        "editing",
+        "sound_cues"
+      ],
+      "held": [
+        "environment",
+        "character_vfx",
+        "camera",
+        "action",
+        "continuity"
+      ]
+    },
+    "source": {
+      "path": "memo-os/week-12/W12_PRODUCTION_DISCIPLINE_REVIEW_MATRIX_2026-11-28.json",
+      "blob": "a8c6b368cc0fb6a0554d1f118892d61a37ecdd89",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_PRODUCTION_DISCIPLINE_REVIEW_MATRIX_2026-11-28.json"
+    }
+  },
+  "time_and_ownership": {
+    "state": "end_of_week_3_2026",
+    "release_manifest_scope": "W2 and W3 released; W4 blocked; W5–11 absent from this manifest. W10 separate artifact comparison exists; no inference that league never received later memos.",
+    "world_flow_disposition": "REVIEW_INPUT_ONLY_NOT_ENGINE_DRY_RUN_OR_APPLY",
+    "rules": [
+      "Physical zone and local service level govern material; no region-wide technology rank or pavement.",
+      "Trade and ordinary maintenance link settlements; do not invent new nodes, travel permissions or dates.",
+      "Character memories may cross locations; physical consequences remain at their evidenced site.",
+      "Private knowledge travels only via an explicit witnessed or communicated event; G03 and G05 remain separate.",
+      "No universal storm event inferred from six scenes; El Niño weather is explicitly resolved only for G06; weather at other sites remains local."
+    ],
+    "current_evidence": "Separate W11 taken-at-Jackson LLC board succession from current private room, preserve Austin’s championship Belt, and avoid carrying earlier lake/party/yard/weather damage to a new site. Resolve provisional weather, light and costume by individual page timestamp; accepted W12 scores alone do not settle physical continuity."
+  },
+  "lineup_master": {
+    "path": "canon/characters/assets/lineups/SCHEMIN_26_COMMISSIONER_APPROVED_LINEUP_2026_10_18.png",
+    "blob": "988bc807919044f19b342ec1ffa9227480b05679",
+    "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/SCHEMIN_26_COMMISSIONER_APPROVED_LINEUP_2026_10_18.png",
+    "sha256": "24cd6adf9654e598c97a6588afc07603d5adcc40c276eba07e7c86c0d438e7b2",
+    "dimensions": [
+      1448,
+      1086
+    ]
+  },
+  "characters": [
+    {
+      "id": "CHAR-AUSTIN-BYARS",
+      "team": "His Majesty's Blood",
+      "owner": "Austin Byars",
+      "approved_silhouette": "Black segmented armor, sweeping ragged crimson-black cloak, gold circular chest ornament, sword pointed downward",
+      "prohibited": [
+        "unhooded bearded king",
+        "vampire mascot",
+        "crown as head replacement",
+        "removing red eyes",
+        "assigning championship belt to ObiWan"
+      ],
+      "screen_ownership_control": "Concealed hood and red glow; championship Belt stays at Austin’s hip. Page changes hands privately, sealed envelope stays on desk.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+        "blob": "a97f54ba3ac177b601b3c1b7b6dc635caece5627",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+        "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+        "size_px": [
+          362,
+          405
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-AUSTIN-BYARS.json",
+        "blob": "86e32646ef9149ae7791010f0fb4a643e9a414d0",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-AUSTIN-BYARS.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-AUSTIN-BYARS/REFERENCE_MANIFEST.yaml",
+        "blob": "5f5a7311b68248b21b4a6eb7d4d1e30ae7cb3e10",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-AUSTIN-BYARS/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+      "primary_retrieval": "JPEG_DECODED_AND_HASH_VERIFIED",
+      "expected_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+      "primary_sha256_reverified": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+      "primary_blob": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Bind the verified primary and separate approved presentation crop to this character in the actual provider intent. Verify returned IDs and byte hashes."
+    },
+    {
+      "id": "CHAR-BEN-WHIPPLE",
+      "team": "Seven Deadly Chins",
+      "owner": "Ben Whipple",
+      "approved_silhouette": "Broad heavy torso in dirty tank/overalls, large blunt tool, big-rig backdrop",
+      "prohibited": [
+        "slim athletic substitute",
+        "animal-headed characterization",
+        "executive suit"
+      ],
+      "screen_ownership_control": "Heavyset human in cap and suspenders, benched or driving depending on result. The accepted lifted-truck concept does not identify this truck; obtain the exact vehicle component separately.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+        "blob": "89719bde79083cc6d4ab29dfaa68f49fde7a64ab",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+        "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+        "size_px": [
+          362,
+          391
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-BEN-WHIPPLE.json",
+        "blob": "1af8efee54fde297daac8d1179d18dc8c23fec83",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-BEN-WHIPPLE.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-BEN-WHIPPLE/REFERENCE_MANIFEST.yaml",
+        "blob": "9cc7ab9354e25188858efd3988436424edbeac8f",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-BEN-WHIPPLE/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-BEN-WHIPPLE/primary/88B8E56B-8320-4524-8425-134FFAE8FBF5.jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    },
+    {
+      "id": "CHAR-BOBBY-MITCHELL",
+      "team": "Mud Dogs",
+      "owner": "Bobby Mitchell",
+      "approved_silhouette": "Low-running quadruped, hanging swamp moss and thick neck",
+      "prohibited": [
+        "humanoid brawler replacing swamp dog",
+        "clean show-dog appearance",
+        "leopard spots"
+      ],
+      "screen_ownership_control": "Quadruped muddy hound, paws on the replacement board. The simple board silhouette does not establish breed or scale.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+        "blob": "52820b4656164a6363c5bad451ff47b312c4ae1e",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+        "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+        "size_px": [
+          362,
+          391
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-BOBBY-MITCHELL.json",
+        "blob": "364ea0d76928d3a37f7de3b7a6aefe55736131b9",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-BOBBY-MITCHELL.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-BOBBY-MITCHELL/REFERENCE_MANIFEST.yaml",
+        "blob": "860f76ff09c78ca5d089f55ae5c1423beec02bf1",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-BOBBY-MITCHELL/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-BOBBY-MITCHELL/primary/17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    },
+    {
+      "id": "CHAR-BRANDON-PRYOR",
+      "team": "Chili Cheesers",
+      "owner": "Brandon Pryor",
+      "approved_silhouette": "Long poncho or cape, pistol hand, separate dark equine companion",
+      "prohibited": [
+        "horse fused to human",
+        "generic town sheriff supersession",
+        "loss of The Dark Horse"
+      ],
+      "screen_ownership_control": "Western rider, hat and red cape; Dark Horse is his established companion. Bind horse as a separate reference before rendering a pair.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+        "blob": "0393eea5139393b9d06610344523d96cf144adb1",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+        "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+        "size_px": [
+          362,
+          290
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-BRANDON-PRYOR.json",
+        "blob": "f662d5c76b16c38142ed3110489be343797e8450",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-BRANDON-PRYOR.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-BRANDON-PRYOR/REFERENCE_MANIFEST.yaml",
+        "blob": "4f5e6ac1f4be24cb39f38f43e19419a10ff97250",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-BRANDON-PRYOR/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-BRANDON-PRYOR/primary/76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    },
+    {
+      "id": "CHAR-DAVID-BABB",
+      "team": "The LLC.",
+      "owner": "David Babb",
+      "approved_silhouette": "Dark tailored suit, bright red tie, seated leather chair, cigar",
+      "prohibited": [
+        "gorilla centaur",
+        "monster body",
+        "leopard head"
+      ],
+      "screen_ownership_control": "Suited and dark-glassed fictional executive. W11 board removed him; the fake caption, signature and office acting cannot silently reinstate him.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+        "blob": "e977045d5698ffba5136601397fa0cd3dbf5f3c2",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+        "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+        "size_px": [
+          362,
+          391
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-DAVID-BABB.json",
+        "blob": "de7449b04540c522223b63afcb61a4c8694ff757",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-DAVID-BABB.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-DAVID-BABB/REFERENCE_MANIFEST.yaml",
+        "blob": "e0be3e4ee544b95429a2328deaa66a5c2ac096d2",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-DAVID-BABB/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-DAVID-BABB/primary/A6F3AA99-CDB1-4265-AB08-3728117089A3.jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    },
+    {
+      "id": "CHAR-JAKE-KALOPER",
+      "team": "ObiWan Jacoby",
+      "owner": "Jake Kaloper",
+      "approved_silhouette": "Upright human with cloak, luminous green sword and adjacent golden retriever",
+      "prohibited": [
+        "championship belt",
+        "changing golden retriever into mount",
+        "changing blade away from green"
+      ],
+      "screen_ownership_control": "Green energy sword, earth-toned hood/cloak, no championship Belt. Use companion binding if the golden retriever is shown.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+        "blob": "84d48cd52be96f2fd5f4f58e0cecad1a3d70c496",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+        "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+        "size_px": [
+          362,
+          405
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-JAKE-KALOPER.json",
+        "blob": "c4c2401c0b3596f99813c32b84ead86f67a2c613",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-JAKE-KALOPER.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-JAKE-KALOPER/REFERENCE_MANIFEST.yaml",
+        "blob": "b1d9127086dcf15f116831541921e7f257a7ae12",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-JAKE-KALOPER/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-JAKE-KALOPER/primary/73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    },
+    {
+      "id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "team": "Slob on my Dobb",
+      "owner": "Jordan Hollingshead",
+      "approved_silhouette": "Wide hulking torso, overalls, oversized metal keg",
+      "prohibited": [
+        "duck head",
+        "executive suit identity",
+        "slender body substitute"
+      ],
+      "screen_ownership_control": "Heavyset human in overalls and backward cap. Slob hosts and owns the holiday yard, TV and SLOB keg.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+        "blob": "6c61e84daaef41650eae5cf0eaa0b19621860911",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+        "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+        "size_px": [
+          362,
+          290
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-JORDAN-HOLLINGSHEAD.json",
+        "blob": "3bf97bc76197b2740f8d99401b2f01c9f4b69699",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-JORDAN-HOLLINGSHEAD.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-JORDAN-HOLLINGSHEAD/REFERENCE_MANIFEST.yaml",
+        "blob": "b00f33c5f203414306680f453b7546f99dfe0e3c",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-JORDAN-HOLLINGSHEAD/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-JORDAN-HOLLINGSHEAD/primary/0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    },
+    {
+      "id": "CHAR-KEVIN-ZEEK",
+      "team": "Red Leopards",
+      "owner": "Kevin Zeek",
+      "approved_silhouette": "Crouched powerful feline humanoid with spotted limbs, leather/metal armor and spear",
+      "prohibited": [
+        "human-faced warrior",
+        "plain golden cat without red spots",
+        "canine head"
+      ],
+      "screen_ownership_control": "Red spotted anthropomorphic leopard; birthday host, custom monogrammed bag owner. Preserve intact/broken branch and bodily silhouette in reflection.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+        "blob": "be12c8429633fb0a97c23418ecd20f4b9782150e",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+        "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+        "size_px": [
+          362,
+          290
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-KEVIN-ZEEK.json",
+        "blob": "c2a45d3e2f36ee01c0a077eecb171092f56871a3",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-KEVIN-ZEEK.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-KEVIN-ZEEK/REFERENCE_MANIFEST.yaml",
+        "blob": "a8d6f5b4489ea491caffc767bbcc70278e8846a8",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-KEVIN-ZEEK/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-KEVIN-ZEEK/primary/4369C44E-C5C8-46E9-B99F-04A97CEBEC13.jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    },
+    {
+      "id": "CHAR-MANNING-WELTY",
+      "team": "El Niño",
+      "owner": "Manning Welty",
+      "approved_silhouette": "Bare upper torso, swirling electric blue water at one flank and orange fiery light at the other",
+      "prohibited": [
+        "literal storm cloud replacing humanoid body",
+        "additional magical limbs",
+        "assuming numerical physics from graphic"
+      ],
+      "screen_ownership_control": "Manning’s identity crop exists; his G06 manifestation is external weather only. No human face, body, internal voice or substitute silhouette on the track.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+        "blob": "ef9dc3a72909f58c9c5a50067963204f4a82e00b",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+        "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+        "size_px": [
+          362,
+          391
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-MANNING-WELTY.json",
+        "blob": "70449c3cf62cae4ef4b7e0077887702f35d15668",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-MANNING-WELTY.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-MANNING-WELTY/REFERENCE_MANIFEST.yaml",
+        "blob": "7378ea4256bb23363e68a5b6e332dfded7779b55",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-MANNING-WELTY/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-MANNING-WELTY/primary/2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    },
+    {
+      "id": "CHAR-PHILLIP-PITTS",
+      "team": "Three Dreaded Snake",
+      "owner": "Phillip Pitts",
+      "approved_silhouette": "Three serpent necks over an armored humanoid torso; weapons carried below",
+      "prohibited": [
+        "single-headed snake",
+        "three separate creatures",
+        "restoring long pre-haircut dreads"
+      ],
+      "screen_ownership_control": "One armored body, exactly three necks and heads. Eyelines split toward case and dry feet at the landing.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+        "blob": "214366eb2a7152d9241d9fa414c3d79e4aa3c7d0",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+        "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+        "size_px": [
+          362,
+          405
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-PHILLIP-PITTS.json",
+        "blob": "cc04dfd0126dfacc06a5a9bed376ea3b4f00651b",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-PHILLIP-PITTS.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-PHILLIP-PITTS/REFERENCE_MANIFEST.yaml",
+        "blob": "549752edafea0b995faa975968e8b0fe02f9ffc0",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-PHILLIP-PITTS/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-PHILLIP-PITTS/primary/IMG_2178.jpeg",
+      "primary_retrieval": "JPEG_DECODED_AND_HASH_VERIFIED",
+      "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+      "primary_sha256_reverified": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+      "primary_blob": "61065d0ee5dbffb750da9aeea3f64e664f38a1be",
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Bind the verified primary and separate approved presentation crop to this character in the actual provider intent. Verify returned IDs and byte hashes."
+    },
+    {
+      "id": "CHAR-WILSON-LOOK",
+      "team": "Donkey Kong",
+      "owner": "Wilson Look",
+      "approved_silhouette": "Broad ape shoulders over horse-bodied centaur; giant axe; red-and-gold Arsenal-inspired war cloth",
+      "prohibited": [
+        "bipedal-only gorilla",
+        "gorilla rider on separate horse",
+        "human torso",
+        "missing lower pair of legs"
+      ],
+      "screen_ownership_control": "One integrated gorilla-centaur with four hooves, Arsenal armor; do not assign results by body proportions.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+        "blob": "ca4ff2796530d72a02a714528262d640414e7225",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+        "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+        "size_px": [
+          362,
+          405
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-WILSON-LOOK.json",
+        "blob": "2a2527908b0a9fdb496da7267f725c619a0223df",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-WILSON-LOOK.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-WILSON-LOOK/REFERENCE_MANIFEST.yaml",
+        "blob": "6496b68b4afb27a83bf05a49cd20518645a59250",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-WILSON-LOOK/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-WILSON-LOOK/primary/IMG_7866(1).jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    },
+    {
+      "id": "CHAR-ZACH-WILSON",
+      "team": "Dr. Duckhook",
+      "owner": "Zach Wilson",
+      "approved_silhouette": "Green country-club sweater vest, golfer stance, club resting on shoulder",
+      "prohibited": [
+        "full ordinary human head",
+        "missing duck bill",
+        "golf-club identity omitted"
+      ],
+      "screen_ownership_control": "White anthropomorphic duck, orange bill, green golfer kit. Loose six-iron with green wrap is his. Formal chairmanship and prior burger remain separate from new results.",
+      "crop": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+        "blob": "e22aff79deb3a99cf4dd394994c593019025a666",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+        "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+        "size_px": [
+          362,
+          290
+        ],
+        "pixel_equal_to_parent_rectangle": true
+      },
+      "lineup_delta": {
+        "path": "canon/characters/lineup_2026_10_18/CHAR-ZACH-WILSON.json",
+        "blob": "c7f0f900646c03bb3fe7dbbdd84e1a78a2fb7fbf",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/lineup_2026_10_18/CHAR-ZACH-WILSON.json"
+      },
+      "primary_manifest": {
+        "path": "canon/characters/CHAR-ZACH-WILSON/REFERENCE_MANIFEST.yaml",
+        "blob": "b51fcdd6998bec820003b18808588541ca7a97cd",
+        "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/CHAR-ZACH-WILSON/REFERENCE_MANIFEST.yaml"
+      },
+      "primary_path": "canon/characters/assets/CHAR-ZACH-WILSON/primary/5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+      "primary_retrieval": "HTTP_404_AT_EXACT_EXPECTED_PATH",
+      "expected_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+      "primary_sha256_reverified": null,
+      "primary_blob": null,
+      "provider_attachment": "NOT_PROVEN",
+      "clearance": "Recover the exact source identified in this character’s manifest, match expected SHA-256, obtain durable renderer-addressable custody, then subject-bind the primary and lineup crop in the actual provider intent."
+    }
+  ],
+  "candidate_sites": [
+    {
+      "g": "G01",
+      "folios": [
+        "W12-P09",
+        "W12-P10",
+        "W12-P11"
+      ],
+      "candidate": "CAND-W12-DK-FOREST-TRAINING",
+      "canonical_parent": "LOC-DK-HIGHLAND-STRONGHOLD",
+      "registered_parent_region": "REG-UPPER-VALLEYS",
+      "candidate_region": "REG-UPPER-VALLEYS",
+      "route": "ROUTE-DK-HIGHLAND-LINK",
+      "parent_incident_routes_reverified": [
+        "ROUTE-DK-HIGHLAND-LINK"
+      ],
+      "candidate_location_active": false,
+      "candidate_registry": "HOLD_FOR_LATER_EVIDENCE",
+      "guest_route_leg_count": 4,
+      "route_status": "PARENT_GEOGRAPHY_CHECKED_INTERNAL_ACCESS_UNRESOLVED",
+      "terrain": "Unpaved terrestrial routes, region-specific surfaces and protection. Licensed backyard technology and lifted truck concept are scoped approvals.",
+      "atlas_layers": {
+        "physical": "Stream consistently beside clearing; mossed stone fragments, old boulders, compressed leaf litter and two visible approach areas. Relative scale accommodates four-hoof anatomy. Sunrise from same side across triad.",
+        "civil": "Peopled-kind upland martial domain; candidate ordinary use by training attendants and maintenance workers, not a new sovereign order. Separate communal court access from private forest solitude.",
+        "memory": "Use worn standing areas and unevenly weathered stone as evidence of repeated use, not dated battles. Wilson's prior public defeats and ObiWan's prior title pressure inform present choices; no inherited personal victory counts or transfer of Belt."
+      },
+      "layer_precedence": "Historical memory is source-bound; draft layers do not establish site-specific dated events.",
+      "axis": "Stream left, ruins behind clearing, two distinct woodland approaches; relative layout only, no invented map bearing.",
+      "blocking_from_source": "The clearing remembers",
+      "qa": {
+        "same_geometry_all_three": false,
+        "source_parent_bytes_read": true,
+        "approved_visual_reference": false,
+        "route_lock": false,
+        "world_state_lock": false,
+        "independent_review": false,
+        "geometry_continuity_intended": true,
+        "geometry_verification_status": "PENDING_COMPARISON_OF_ACTUAL_MULTI_ANGLE_REFERENCES"
+      },
+      "cinematic_roles": [
+        {
+          "id": "G01-WIDE",
+          "status": "ANCHOR_CANDIDATE",
+          "approved": false
+        },
+        {
+          "id": "G01-REVERSE",
+          "status": "CANDIDATE_REVIEW",
+          "approved": false
+        },
+        {
+          "id": "G01-OVERVIEW",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G01-DETAIL",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G01-MATERIAL",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        }
+      ],
+      "image_mount": {
+        "intent": "W12-G01-REVERSE_OR_DETAIL-ISOLATED-CANDIDATE",
+        "provider_ids": [],
+        "provider_hashes": [],
+        "status": "BLOCKED"
+      },
+      "three_layer_dossier": {
+        "path": "memo-os/week-12/W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json",
+        "pointer": "locations/0"
+      },
+      "sources": [
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+          "blob": "98703317123a8f2e44b2b9286cc2b5ecb67c09f1",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json"
+        },
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/STRUCTURAL_PREVIS.svg",
+          "blob": "40b7a40135c74382778f527cffe6b68b96481857",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/STRUCTURAL_PREVIS.svg",
+          "sha256": "ad90ba49316eda3d196c73664c17e805000239c7863619041268ddf78547a08c",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        },
+        {
+          "path": "world/environment-references/plates/LOC-DK-HIGHLAND-STRONGHOLD/STRUCTURAL_PLATE.svg",
+          "blob": "0b018db684a0afe47b4e211814b61d84486bb4a7",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/environment-references/plates/LOC-DK-HIGHLAND-STRONGHOLD/STRUCTURAL_PLATE.svg",
+          "sha256": "742c27a362ccdc6b89dec32cdb5c847ade16394cc10773a35dcf422e9087d0eb",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        }
+      ],
+      "clearance": "Confirm internal path and two approach lines, compare V1 wide and V3 reverse for stream/ruin/boulder positions, preserve one-sided sunrise.",
+      "discipline_cells": {
+        "design": {
+          "id": "G01-design",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Ancient modest ruins and stream form distinct training clearing; exclude V2 invented training fixtures."
+        },
+        "environment": {
+          "id": "G01-environment",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Keep V1 as wide anchor; V3 reverse has no proved shared geometry or internal access."
+        },
+        "character_vfx": {
+          "id": "G01-character_vfx",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "DK one integrated four-legged gorilla-centaur; ObiWan exact source mount and reference QA absent."
+        },
+        "costume": {
+          "id": "G01-costume",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Obi hood and clipped saber on arrival, no belt; DK current Arsenal identity only."
+        },
+        "props": {
+          "id": "G01-props",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Existing axe and lightsaber; no dated battle relics, bridge lantern or fabricated trophies."
+        },
+        "camera": {
+          "id": "G01-camera",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Wide P09 geography, P10 two bodies and visible footing; P11 late-bound, exact cross-angle landmarks unverified."
+        },
+        "lighting": {
+          "id": "G01-lighting",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Low consistent sunrise from one side, still air; do not carry Week 11 storm."
+        },
+        "action": {
+          "id": "G01-action",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Nonfatal duel direction valid; decisive movement and injury recipient/severity unassigned."
+        },
+        "dialogue_presentation": {
+          "id": "G01-dialogue_presentation",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Solitude vs training interruption; fictional dialogue tracks, no prior private motives stated."
+        },
+        "editing": {
+          "id": "G01-editing",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Setup → challenge → outcome; no replay of lake fall or chili tank."
+        },
+        "sound_cues": {
+          "id": "G01-sound_cues",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Stream, leaves and stillness as implied cues only; no sound file."
+        },
+        "continuity": {
+          "id": "G01-continuity",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Same stream/ruin/boulders all three; prior bridge memory stays at bridge; state/mount/independent review open."
+        }
+      }
+    },
+    {
+      "g": "G02",
+      "folios": [
+        "W12-P12",
+        "W12-P13",
+        "W12-P14"
+      ],
+      "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+      "canonical_parent": "LOC-MUD-DOGS-SWAMP",
+      "registered_parent_region": "REG-SOUTHERN-WETLANDS",
+      "candidate_region": "REG-SOUTHERN-WETLANDS",
+      "route": "ROUTE-DELTA-CAUSEWAY",
+      "parent_incident_routes_reverified": [
+        "ROUTE-DELTA-CAUSEWAY",
+        "ROUTE-FALLS-PATH"
+      ],
+      "candidate_location_active": false,
+      "candidate_registry": "HOLD_FOR_LATER_EVIDENCE",
+      "guest_route_leg_count": 1,
+      "route_status": "PARENT_GEOGRAPHY_CHECKED_INTERNAL_ACCESS_UNRESOLVED",
+      "terrain": "Unpaved terrestrial routes, region-specific surfaces and protection. Licensed backyard technology and lifted truck concept are scoped approvals.",
+      "atlas_layers": {
+        "physical": "Raised cabin bank, narrow dock, partially submerged tethered boat, roots and mud channels; continuous waterline and subdued morning canopy light.",
+        "civil": "Wetland transport, fishing and causeway maintenance are existing regional texture; propose cabin as longstanding shelter and gear storage, with no new named settlement or inhabitants assigned.",
+        "memory": "Contrast old route knowledge with visitors' confidence. Local repairs reflect ordinary survival; Mire Hill scar, Gators & Dawgs sign and W11 deception remain source-specific and are not physically transplanted into cabin."
+      },
+      "layer_precedence": "Historical memory is source-bound; draft layers do not establish site-specific dated events.",
+      "axis": "Cabin on raised bank, dock touches water, boat remains adjacent to dock; relative waterline constant.",
+      "blocking_from_source": "The last six feet",
+      "qa": {
+        "same_geometry_all_three": false,
+        "source_parent_bytes_read": true,
+        "approved_visual_reference": false,
+        "route_lock": false,
+        "world_state_lock": false,
+        "independent_review": false,
+        "geometry_continuity_intended": true,
+        "geometry_verification_status": "V3_V4_AUDITION_PAIR_PENDING_EXACT_LANDMARK_REVIEW"
+      },
+      "cinematic_roles": [
+        {
+          "id": "G02-WIDE",
+          "status": "ANCHOR_CANDIDATE",
+          "approved": false
+        },
+        {
+          "id": "G02-REVERSE",
+          "status": "CANDIDATE_REVIEW",
+          "approved": false
+        },
+        {
+          "id": "G02-OVERVIEW",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G02-DETAIL",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G02-MATERIAL",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        }
+      ],
+      "image_mount": {
+        "intent": "W12-G02-OVERVIEW-ISOLATED-CANDIDATE",
+        "provider_ids": [],
+        "provider_hashes": [],
+        "status": "BLOCKED"
+      },
+      "three_layer_dossier": {
+        "path": "memo-os/week-12/W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json",
+        "pointer": "locations/1"
+      },
+      "sources": [
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+          "blob": "16f7dec8cc6e5c739b3029b50370f630e6e889da",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json"
+        },
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/STRUCTURAL_PREVIS.svg",
+          "blob": "19c25c3657abd7799c497a5e944087112b6c95a8",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/STRUCTURAL_PREVIS.svg",
+          "sha256": "7815e1c094797612847c26b862150095884b50ebe147236a32d31487c0367c9a",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        },
+        {
+          "path": "world/environment-references/plates/LOC-MUD-DOGS-SWAMP/STRUCTURAL_PLATE.svg",
+          "blob": "a658c0e1719f48bf3dbc9e0a9310b03467baa1fc",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/environment-references/plates/LOC-MUD-DOGS-SWAMP/STRUCTURAL_PLATE.svg",
+          "sha256": "e960e3de8ad67cbf2d23353648cdc0a5f0dcef05fafcdf121c97c21132877269",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        }
+      ],
+      "clearance": "Compare V3/V4 photographs for bank/dock/old wreck/repair waterline and approve cabin access; keep proposed launch distinct from the already-tethered hull.",
+      "discipline_cells": {
+        "design": {
+          "id": "G02-design",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Raised weathered cabin/dock and half-flooded tied boat; no extra buildings."
+        },
+        "environment": {
+          "id": "G02-environment",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "V3 wide/V4 porch reverse candidate only; post count, boat orientation, porch stairs and access unverified."
+        },
+        "character_vfx": {
+          "id": "G02-character_vfx",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "TDS exactly three heads on one body; Mud Dogs quadruped. Exact character references not mounted."
+        },
+        "costume": {
+          "id": "G02-costume",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "TDS post-haircut current identity; no borrowed hunting costume or redesign."
+        },
+        "props": {
+          "id": "G02-props",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Proposed custom launch and separate tethered wreck, cased crossbow, bell and towel. Active look and geometry pending."
+        },
+        "camera": {
+          "id": "G02-camera",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "P12 cabin-bank-dock relationship, P13 clear opposing forms; V4 not geometry-proof."
+        },
+        "lighting": {
+          "id": "G02-lighting",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Early mist, restrained canopy light and consistent waterline; no sudden weather transition."
+        },
+        "action": {
+          "id": "G02-action",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "The four dry paws, rolling skiff and pale dock board establish a supper-bell contest. Keep crossbow in fitted case."
+        },
+        "dialogue_presentation": {
+          "id": "G02-dialogue_presentation",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "TDS confidence vs observable Mud response; no Bobby interiority, dialogue is fictional."
+        },
+        "editing": {
+          "id": "G02-editing",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Reveal local familiarity before confrontation; payoff held."
+        },
+        "sound_cues": {
+          "id": "G02-sound_cues",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Water, dock creaks and wind implied only; no actual audio."
+        },
+        "continuity": {
+          "id": "G02-continuity",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "No Gators & Dawgs sign, postcard or imported W11 flood state; no verified same geometry."
+        }
+      }
+    },
+    {
+      "g": "G03",
+      "folios": [
+        "W12-P15",
+        "W12-P16",
+        "W12-P17"
+      ],
+      "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+      "canonical_parent": "LOC-RED-RUINS",
+      "registered_parent_region": "REG-EASTERN-STORM-COAST",
+      "candidate_region": "REG-EASTERN-STORM-COAST",
+      "route": "ROUTE-RAIN-ESCARPMENT",
+      "parent_incident_routes_reverified": [
+        "ROUTE-RAIN-ESCARPMENT"
+      ],
+      "candidate_location_active": false,
+      "candidate_registry": "HOLD_FOR_LATER_EVIDENCE",
+      "guest_route_leg_count": 4,
+      "route_status": "PARENT_GEOGRAPHY_CHECKED_INTERNAL_ACCESS_UNRESOLVED",
+      "terrain": "Unpaved terrestrial routes, region-specific surfaces and protection. Licensed backyard technology and lifted truck concept are scoped approvals.",
+      "atlas_layers": {
+        "physical": "Mossy hillside cabin, weather-worn stone/timber, consistent exterior approach, windows and warm gathering room; cold windy sunset; concealed fictional trapdoor only abstract, no operational design.",
+        "civil": "Private refuge within Red domain; forest/coastal exchange and storm preparation are existing regional texture. Propose ordinary shelter and invited gatherings, not a permanent detention institution.",
+        "memory": "2022 dominance and 2023 playoff reversal supply narrative pressure; 2025 Duckhook narrow defeat and 2026 W11 appointment inform current conversation. Historical game facts do not prove any took place here."
+      },
+      "layer_precedence": "Historical trapdoor language is superseded by the Founder-revised birthday scene; do not draw it.",
+      "axis": "Exterior silhouette, hearth/window/table as visual anchors only; abstract composition, not an architectural floorplan or hidden mechanism.",
+      "blocking_from_source": "A birthday toast",
+      "qa": {
+        "same_geometry_all_three": false,
+        "source_parent_bytes_read": true,
+        "approved_visual_reference": false,
+        "route_lock": false,
+        "world_state_lock": false,
+        "independent_review": false,
+        "geometry_continuity_intended": true,
+        "geometry_verification_status": "PENDING_COMPARISON_OF_ACTUAL_MULTI_ANGLE_REFERENCES"
+      },
+      "cinematic_roles": [
+        {
+          "id": "G03-WIDE",
+          "status": "ANCHOR_CANDIDATE",
+          "approved": false
+        },
+        {
+          "id": "G03-REVERSE",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G03-OVERVIEW",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G03-DETAIL",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G03-MATERIAL",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        }
+      ],
+      "image_mount": {
+        "intent": "W12-G03-INTERIOR-ISOLATED-CANDIDATE",
+        "provider_ids": [],
+        "provider_hashes": [],
+        "status": "BLOCKED"
+      },
+      "three_layer_dossier": {
+        "path": "memo-os/week-12/W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json",
+        "pointer": "locations/2"
+      },
+      "sources": [
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+          "blob": "6af718099a976d8502f1600e9e7aa9593f8f62db",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json"
+        },
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/STRUCTURAL_PREVIS.svg",
+          "blob": "a750977c3c90fc9dc09f14b5fd4eecfe9c0fdbd6",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/STRUCTURAL_PREVIS.svg",
+          "sha256": "5559f952a9e0717961db4207852efaa465365d3e04dd2f2b7cff19649b6326b6",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        },
+        {
+          "path": "world/environment-references/plates/LOC-RED-RUINS/STRUCTURAL_PLATE.svg",
+          "blob": "1c0573be78fda1d9cd2b7d13dcdfd1c4ef06760b",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/environment-references/plates/LOC-RED-RUINS/STRUCTURAL_PLATE.svg",
+          "sha256": "2597395da72a87952e9ec00a7495137b0d1a91c6fa868a074908f793d067968e",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        }
+      ],
+      "clearance": "Review interior/reverse with door/table/dark-window anchors, approve private cabin siting and civil access, retire the old trap interpretation for W12.",
+      "discipline_cells": {
+        "design": {
+          "id": "G03-design",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Secluded hill cabin within Red domain, V1 modest exterior; no direct ocean or expanded lodge."
+        },
+        "environment": {
+          "id": "G03-environment",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Exact hill siting and access unresolved; off-subject interior generations rejected."
+        },
+        "character_vfx": {
+          "id": "G03-character_vfx",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Use current Red and Duckhook identities; exact character mount not proved."
+        },
+        "costume": {
+          "id": "G03-costume",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Use existing identity/wardrobe rather than costume redesign; no invented corporate uniform."
+        },
+        "props": {
+          "id": "G03-props",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Yellow gift tag, burger dome, Week 10 card, Red’s own monogrammed bag and Zach’s loose green-wrapped six-iron; establish all owners."
+        },
+        "camera": {
+          "id": "G03-camera",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "P15 doorway two-shot, P16 gift/table insert, P17 window reaction or parcel exit. Keep bag on the established side."
+        },
+        "lighting": {
+          "id": "G03-lighting",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Cold sunset, heavy wind outside, warm interior practicals; no swamp dawn."
+        },
+        "action": {
+          "id": "G03-action",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Birthday toast, returned 200-burger, two conditional endings. In away branch, collision and green six-iron aftermath."
+        },
+        "dialogue_presentation": {
+          "id": "G03-dialogue_presentation",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Toast and suspicions; keep G05 secret meeting out of character knowledge."
+        },
+        "editing": {
+          "id": "G03-editing",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Birthday hospitality turns sour at the scorecard. Carry the distinct green grip from setup to conditional reveal."
+        },
+        "sound_cues": {
+          "id": "G03-sound_cues",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Shutter gust, glass and fire suggested in static scene, not audio."
+        },
+        "continuity": {
+          "id": "G03-continuity",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Private cabin. Keep bag damage and Red’s injury local to the away branch. P17 trap retired in both branches."
+        }
+      }
+    },
+    {
+      "g": "G04",
+      "folios": [
+        "W12-P18",
+        "W12-P19",
+        "W12-P20"
+      ],
+      "candidate": "CAND-W12-SLOB-BACKYARD-RETREAT",
+      "canonical_parent": "LOC-SLOB-FOOTHILL-CAMP",
+      "registered_parent_region": "REG-UPPER-VALLEYS",
+      "candidate_region": "REG-UPPER-VALLEYS",
+      "route": "ROUTE-HEARTHROAD",
+      "parent_incident_routes_reverified": [
+        "ROUTE-HEARTHROAD"
+      ],
+      "candidate_location_active": false,
+      "candidate_registry": "HOLD_FOR_LATER_EVIDENCE",
+      "guest_route_leg_count": 6,
+      "route_status": "PARENT_GEOGRAPHY_CHECKED_INTERNAL_ACCESS_UNRESOLVED",
+      "terrain": "Unpaved terrestrial routes, region-specific surfaces and protection. Licensed backyard technology and lifted truck concept are scoped approvals.",
+      "atlas_layers": {
+        "physical": "Mature landscape, stable lawn, cooking area and covered gathering space, Thanksgiving table and visible mount arrival. Preserve layout and midday cold-autumn lighting; separate target display from conflict.",
+        "civil": "Foothill camp has upland food supply and road services; candidate retreat is personal hospitality/football gathering space, not named public institution. Current television/fan/grill/smoker/practical lighting permitted by scoped Founder approval; historical awards require owner-lineage evidence.",
+        "memory": "The W11 delivery motif is responsibility versus spectacle, not a claim that the yard was flooded. Current guest's W10/W11 reversal and older competitive history inform banter; no invented personal championships."
+      },
+      "layer_precedence": "Historical TV hold is superseded by the scoped Founder technology approval.",
+      "axis": "Covered area and cooking area flank central yard; arrival readable, recreation display remains separate from confrontation.",
+      "blocking_from_source": "The good table",
+      "qa": {
+        "same_geometry_all_three": false,
+        "source_parent_bytes_read": true,
+        "approved_visual_reference": false,
+        "route_lock": false,
+        "world_state_lock": false,
+        "independent_review": false,
+        "technology_approval_scope": "CURRENT_CANDIDATE_ONLY",
+        "geometry_continuity_intended": true,
+        "geometry_verification_status": "PENDING_COMPARISON_OF_ACTUAL_MULTI_ANGLE_REFERENCES"
+      },
+      "cinematic_roles": [
+        {
+          "id": "G04-WIDE",
+          "status": "ANCHOR_CANDIDATE",
+          "approved": false
+        },
+        {
+          "id": "G04-REVERSE",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G04-OVERVIEW",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G04-DETAIL",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        },
+        {
+          "id": "G04-MATERIAL",
+          "status": "PENDING_SINGLE_VIEW",
+          "approved": false
+        }
+      ],
+      "image_mount": {
+        "intent": "W12-G04-REVERSE-ISOLATED-CANDIDATE",
+        "provider_ids": [],
+        "provider_hashes": [],
+        "status": "BLOCKED"
+      },
+      "three_layer_dossier": {
+        "path": "memo-os/week-12/W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json",
+        "pointer": "locations/3"
+      },
+      "sources": [
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+          "blob": "af194976b937270eec6e432508d5b7baba66bac3",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json"
+        },
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/STRUCTURAL_PREVIS.svg",
+          "blob": "a1d70c403b801df4340e1a5b6195a35883599285",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/STRUCTURAL_PREVIS.svg",
+          "sha256": "7c57f4636cae5f655062651fdbe9bc48f7a3aef4a75c6e6cb050d1e166bb5870",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        },
+        {
+          "path": "world/environment-references/plates/LOC-SLOB-FOOTHILL-CAMP/STRUCTURAL_PLATE.svg",
+          "blob": "33edd4acab6b11e6ea138f62e18abd6f8f622215",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/environment-references/plates/LOC-SLOB-FOOTHILL-CAMP/STRUCTURAL_PLATE.svg",
+          "sha256": "c09e9c6c15f4325bf9308fa2579e35689f1f5bb4234bd20aea9e987551eb19e1",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        }
+      ],
+      "clearance": "Approve yard footprint, porch/table/grill and mounted arrival axis, verify companion bytes and compare wide/reverse. Founder TV and appliance permission is already scoped to this candidate.",
+      "discipline_cells": {
+        "design": {
+          "id": "G04-design",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Mature landscaped yard and established covered gathering/cooking area; V2 candidate anchor."
+        },
+        "environment": {
+          "id": "G04-environment",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "V2 geometry, lawn and mount arrival still need reverse/overview proof and internal access."
+        },
+        "character_vfx": {
+          "id": "G04-character_vfx",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Chili and Dark Horse exact identity and Slob reference mounts unproved."
+        },
+        "costume": {
+          "id": "G04-costume",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Preserve established character clothing and companion; no invented historic awards."
+        },
+        "props": {
+          "id": "G04-props",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "TV/fan/grill/smoker/lights scoped approved; Dutch oven, table, kegs; no dated personal trophies."
+        },
+        "camera": {
+          "id": "G04-camera",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "P18 mount arrival, P19 table/cooking axis, P20 outcome; no established alternate view."
+        },
+        "lighting": {
+          "id": "G04-lighting",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Cold midday autumn with modest warm fire accent, not nighttime neon."
+        },
+        "action": {
+          "id": "G04-action",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Both slapstick branches preserved; no hot-liquid method, injury or permanent hoof damage."
+        },
+        "dialogue_presentation": {
+          "id": "G04-dialogue_presentation",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "SEC argument is fictional; numerical CFP claims excluded pending source verification."
+        },
+        "editing": {
+          "id": "G04-editing",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Hospitality escalates into competitive humor; avoid recycling carnival or delivery scene."
+        },
+        "sound_cues": {
+          "id": "G04-sound_cues",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Football broadcast, fire, foliage implied; no audio generation or broadcast reproduction."
+        },
+        "continuity": {
+          "id": "G04-continuity",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Technology approval not venue lock; historical memorabilia and precise internal access held."
+        }
+      }
+    },
+    {
+      "g": "G05",
+      "folios": [
+        "W12-P21",
+        "W12-P22",
+        "W12-P23"
+      ],
+      "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+      "canonical_parent": "LOC-LLC-BOARDROOM",
+      "registered_parent_region": "REG-INNER-SEA-LITTORAL",
+      "candidate_region": "REG-INNER-SEA-LITTORAL",
+      "route": null,
+      "parent_incident_routes_reverified": [
+        "ROUTE-INNER-SEA-QUAY"
+      ],
+      "candidate_location_active": false,
+      "candidate_registry": "HOLD_FOR_LATER_EVIDENCE",
+      "guest_route_leg_count": 5,
+      "route_status": "PARENT_NETWORK_CHECKED_CONTAINMENT_UNRESOLVED",
+      "terrain": "Unpaved terrestrial routes, region-specific surfaces and protection. Licensed backyard technology and lifted truck concept are scoped approvals.",
+      "atlas_layers": {
+        "physical": "Older stone interior, later timber fittings, practical lamps, archive wall, desk and rival board. Parent and internal access remain unresolved; no technical confinement layout.",
+        "civil": "Commercial-institutional domain, Inner Sea shipping, warehousing and clerical texture; propose historical recordkeeping and private meetings, not Jackson CEO office or an independent political state.",
+        "memory": "Institutional memory spans league era change and narrow 2025 rivalry. Keep W2 repair uncertainty at boardroom, W3 storm barriers at Storm City, W11 takeover at Jackson. Current HMB belt remains HMB's; no automatic title or asset transfer."
+      },
+      "layer_precedence": "Historical memory is source-bound; draft layers do not establish site-specific dated events.",
+      "axis": "Abstract visual zones only, no entrances, confinement mechanisms, escape routes or technical layout. Office is not Jackson.",
+      "blocking_from_source": "The offered chair",
+      "qa": {
+        "same_geometry_all_three": false,
+        "source_parent_bytes_read": true,
+        "approved_visual_reference": false,
+        "route_lock": false,
+        "world_state_lock": false,
+        "independent_review": false,
+        "geometry_continuity_intended": true,
+        "geometry_verification_status": "PENDING_COMPARISON_OF_ACTUAL_MULTI_ANGLE_REFERENCES"
+      },
+      "cinematic_roles": [
+        {
+          "id": "G05-WIDE",
+          "status": "HOLD_PLACEMENT_OR_ROUTE",
+          "approved": false
+        },
+        {
+          "id": "G05-REVERSE",
+          "status": "HOLD_PLACEMENT_OR_ROUTE",
+          "approved": false
+        },
+        {
+          "id": "G05-OVERVIEW",
+          "status": "HOLD_PLACEMENT_OR_ROUTE",
+          "approved": false
+        },
+        {
+          "id": "G05-DETAIL",
+          "status": "BOUNDED_STUDY_PENDING",
+          "approved": false
+        },
+        {
+          "id": "G05-MATERIAL",
+          "status": "BOUNDED_STUDY",
+          "approved": false
+        }
+      ],
+      "image_mount": {
+        "intent": "W12-G05-DETAIL-ISOLATED-CANDIDATE",
+        "provider_ids": [],
+        "provider_hashes": [],
+        "status": "BLOCKED"
+      },
+      "three_layer_dossier": {
+        "path": "memo-os/week-12/W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json",
+        "pointer": "locations/4"
+      },
+      "sources": [
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+          "blob": "0e07e5744666ea5bdb9483cb5ab7d2d479c6394c",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json"
+        },
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/STRUCTURAL_PREVIS.svg",
+          "blob": "54bec1f52519297a2da94151a8d9e0078c8ee14a",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/STRUCTURAL_PREVIS.svg",
+          "sha256": "b835e32c0c002cb396672624c391c78a2d660490272753dc42a32b02354cd953",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        },
+        {
+          "path": "world/environment-references/plates/LOC-LLC-BOARDROOM/STRUCTURAL_PLATE.svg",
+          "blob": "7fded4af467299b6d0fbad47d0978c8e15073f3e",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/environment-references/plates/LOC-LLC-BOARDROOM/STRUCTURAL_PLATE.svg",
+          "sha256": "f43c6fc9a05f4e209f4c19b8f984ab1c4c798297e67543c0cc79adb323e1a449",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        }
+      ],
+      "clearance": "Resolve parent containment and local entry, or approve a bounded interior with explicit limits before making geometry claims. Compare lamp/chair/desk/document axis from two positions; keep Jackson and external watchers outside the room.",
+      "discipline_cells": {
+        "design": {
+          "id": "G05-design",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Long-used archive/office separate from Jackson; rival board contemporary, old ledgers undated."
+        },
+        "environment": {
+          "id": "G05-environment",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "V1 material-only; exact parent containment/access unresolved, no spatial promotion."
+        },
+        "character_vfx": {
+          "id": "G05-character_vfx",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Babb/HMB identities; exact reference mount absent; HMB Belt stays."
+        },
+        "costume": {
+          "id": "G05-costume",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "HMB hood/red eyes/dark armor and Belt; no new identity from business role."
+        },
+        "props": {
+          "id": "G05-props",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "The false caption lifts off the verified Week 4 card. The guarantee stays framed. The sealed envelope stays on the desk in both cuts."
+        },
+        "camera": {
+          "id": "G05-camera",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Maintain desk direction as the caption moves. Stage the signing close and the refused embargo wide at the door. Approved venue geometry is still pending."
+        },
+        "lighting": {
+          "id": "G05-lighting",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Warm practicals against cool masonry; no borrowed Jackson or Storm City look."
+        },
+        "action": {
+          "id": "G05-action",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Babb names the conditional playoff job. Austin wants the right to expose the LLC. Babb signs the caption in the home ending and gives up his requested embargo in the away ending."
+        },
+        "dialogue_presentation": {
+          "id": "G05-dialogue_presentation",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Two distinct answers grant Austin the right to disclose. The offer, fee negotiation and evidence are private at both cuts."
+        },
+        "editing": {
+          "id": "G05-editing",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Chair and date, then uncovered score and fee, then Babb’s answer. Protect the page turn into the signature or the refused delay."
+        },
+        "sound_cues": {
+          "id": "G05-sound_cues",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Paper, quiet room and low practical light as implied texture only."
+        },
+        "continuity": {
+          "id": "G05-continuity",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Four G03/G05 combinations need subsequent W13/14 branch review; no new state."
+        }
+      }
+    },
+    {
+      "g": "G06",
+      "folios": [
+        "W12-P24",
+        "W12-P25",
+        "W12-P26"
+      ],
+      "candidate": "CAND-W12-CHINS-STORM-HIGHWAY",
+      "canonical_parent": "LOC-CHINS-ROAD-COMMONS",
+      "registered_parent_region": "REG-CENTRAL-BASIN",
+      "candidate_region": null,
+      "route": null,
+      "parent_incident_routes_reverified": [
+        "ROUTE-JACKSON-LEVEE",
+        "ROUTE-WESTERN-RANGE",
+        "ROUTE-BASIN-MARKET"
+      ],
+      "candidate_location_active": false,
+      "candidate_registry": "HOLD_FOR_LATER_EVIDENCE",
+      "guest_route_leg_count": 0,
+      "route_status": "CORRIDOR_REGION_AND_VEHICLE_HOLD",
+      "terrain": "Unpaved terrestrial routes, region-specific surfaces and protection. Licensed backyard technology and lifted truck concept are scoped approvals.",
+      "atlas_layers": {
+        "physical": "Unpaved terrain track only; tree line, natural verge, obscured horizon, early fog/rain. Surface follows resolved Atlas zone. Regional wayfinding and protective edge analogues permitted as proposed art direction; no painted lanes or generic highway rail. Exact route remains unresolved.",
+        "civil": "Existing Chins Road Commons has road services, courier/caravan activity and ordinary public life. Proposed maintenance traces require chosen corridor; no new agency or vehicle route inferred.",
+        "memory": "Ben's W11 wrong-turn experience supports changed judgment; historical El Niño record gives thematic pressure, not magical prophecy or verified local weather. Manning's external environmental action only; no interiority."
+      },
+      "layer_precedence": "Historic paved-road permission was superseded. Unpaved terrain and unresolved exact region control.",
+      "axis": "Only an illustrative corridor orientation, not a mapped location, bearing, road junction or route to Playoff Island.",
+      "blocking_from_source": "What the road remembers",
+      "qa": {
+        "same_geometry_all_three": false,
+        "source_parent_bytes_read": true,
+        "approved_visual_reference": false,
+        "route_lock": false,
+        "world_state_lock": false,
+        "independent_review": false,
+        "technology_approval_scope": "CURRENT_UNPLACED_CANDIDATE_ONLY",
+        "terrain_path_rule": "FOUNDER_APPROVED_UNPAVED_REGION_SPECIFIC",
+        "geometry_continuity_intended": true,
+        "geometry_verification_status": "PENDING_COMPARISON_OF_ACTUAL_MULTI_ANGLE_REFERENCES"
+      },
+      "cinematic_roles": [
+        {
+          "id": "G06-WIDE",
+          "status": "HOLD_ROUTE_TERRAIN_REVISION_REQUIRED",
+          "approved": false
+        },
+        {
+          "id": "G06-REVERSE",
+          "status": "HOLD_PLACEMENT_OR_ROUTE",
+          "approved": false
+        },
+        {
+          "id": "G06-OVERVIEW",
+          "status": "HOLD_PLACEMENT_OR_ROUTE",
+          "approved": false
+        },
+        {
+          "id": "G06-DETAIL",
+          "status": "BOUNDED_STUDY_PENDING",
+          "approved": false
+        },
+        {
+          "id": "G06-MATERIAL",
+          "status": "BOUNDED_STUDY",
+          "approved": false
+        }
+      ],
+      "image_mount": {
+        "intent": "W12-G06-DETAIL-ISOLATED-CANDIDATE",
+        "provider_ids": [],
+        "provider_hashes": [],
+        "status": "BLOCKED"
+      },
+      "three_layer_dossier": {
+        "path": "memo-os/week-12/W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json",
+        "pointer": "locations/5"
+      },
+      "sources": [
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+          "blob": "b3d81449a6fc2d44559ecc3a46f909f9dbe3e4cc",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json"
+        },
+        {
+          "path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/STRUCTURAL_PREVIS.svg",
+          "blob": "d7d78873d491bf25215928f3d3d032cbcf08a600",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/STRUCTURAL_PREVIS.svg",
+          "sha256": "97341ad60ac3d6ef16d0326af6755ed6e9d2ee867d6a4de8150a994cdf04b26a",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        },
+        {
+          "path": "world/environment-references/plates/LOC-CHINS-ROAD-COMMONS/STRUCTURAL_PLATE.svg",
+          "blob": "eb88e9a437d87154560743dd2301caee1b54b232",
+          "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/environment-references/plates/LOC-CHINS-ROAD-COMMONS/STRUCTURAL_PLATE.svg",
+          "sha256": "4739cb499c82903d9a1580915960b60ceae9ae57ea9a380dd84f8470abff0053",
+          "scope": "illustrative structural reference; not approved camera geometry"
+        }
+      ],
+      "clearance": "Choose or expressly retain a bounded unplaced corridor, establish region and route mode for vehicle, verify exact truck reference, and approve unpaved local material. Basin Market is only an investigation preference, with no island link.",
+      "discipline_cells": {
+        "design": {
+          "id": "G06-design",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "All terrestrial paths unpaved; locally appropriate marker and protective edge only where warranted."
+        },
+        "environment": {
+          "id": "G06-environment",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Basin Market investigation preferred, not selected; exact zone/segment and vehicle access unresolved."
+        },
+        "character_vfx": {
+          "id": "G06-character_vfx",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Ben current identity and exact truck source held; El Niño atmospheric manifestation only, no new form."
+        },
+        "costume": {
+          "id": "G06-costume",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Established Ben appearance; no new outfit or visible Manning body implied by weather."
+        },
+        "props": {
+          "id": "G06-props",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Lifted truck technology allowed, no specific substitute vehicle, paved road or invented signs."
+        },
+        "camera": {
+          "id": "G06-camera",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "P24 cab/master, P25 weather pressure, P26 same corridor; route and mounted source needed."
+        },
+        "lighting": {
+          "id": "G06-lighting",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Early fog and rain; stable visibility progression and region-specific terrain."
+        },
+        "action": {
+          "id": "G06-action",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "Progress or turnback conditional; no crash or guaranteed playoff admission."
+        },
+        "dialogue_presentation": {
+          "id": "G06-dialogue_presentation",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Ben's fictional brief line; Manning external weather counterpoint only."
+        },
+        "editing": {
+          "id": "G06-editing",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "W11 wrong turn informs caution, not a repeat; no final winner."
+        },
+        "sound_cues": {
+          "id": "G06-sound_cues",
+          "planning_status": "DRAFT_DIRECTION_ALIGNED",
+          "current_finding": "Rain, wind and leaves as visual motion cues only; no audio claim."
+        },
+        "continuity": {
+          "id": "G06-continuity",
+          "planning_status": "HOLD_EVIDENCE_OR_RESULT",
+          "current_finding": "No Island route, terrain change, permanent closure or truck access inference; no final geography lock."
+        }
+      }
+    }
+  ],
+  "folios": [
+    {
+      "page_id": "W12-P01",
+      "role": "cover",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ISSUE_EDITORIAL_THESIS_REVIEW"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Keep cover title, safe zone and hierarchy neutral; release the thesis only after editorial review."
+    },
+    {
+      "page_id": "W12-P02",
+      "role": "opening",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ISSUE_EDITORIAL_THESIS_REVIEW"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Test introductory hierarchy at phone width and approve the issue thesis."
+    },
+    {
+      "page_id": "W12-P03",
+      "role": "editorial",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Obtain the Founder’s actual editorial text before fitting quotes, author credit and hierarchy."
+    },
+    {
+      "page_id": "W12-P04",
+      "role": "scoreboard",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS",
+        "POSTWEEK_STANDINGS"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Test six scorelines, home/away order, status words and exact numbers after accepted scoreboard."
+    },
+    {
+      "page_id": "W12-P05",
+      "role": "rankings-a",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS",
+        "POSTWEEK_STANDINGS"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Proof the first six ranking rows, prior movement and legible labels against accepted table."
+    },
+    {
+      "page_id": "W12-P06",
+      "role": "rankings-b",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS",
+        "POSTWEEK_STANDINGS"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Proof the other six ranking rows and reconcile pagination and row ordering with P05."
+    },
+    {
+      "page_id": "W12-P07",
+      "role": "boundary",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS",
+        "POSTWEEK_STANDINGS"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Keep the actual qualification boundary separate from any forecast; test labels and tie handling."
+    },
+    {
+      "page_id": "W12-P08",
+      "role": "geography",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "The packet references all six candidates but omits Atlas as a hard page requirement. Bind the six panels to candidate labels; exclude invented roads, regional certainty for G06 and any established LLC dungeon parent."
+    },
+    {
+      "page_id": "W12-P09",
+      "role": "matchup_setup",
+      "matchup_group": "G01",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-WILSON-LOOK",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "candidate": "CAND-W12-DK-FOREST-TRAINING",
+      "source_base_mobile_proof": false,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 71
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "CURRENT_MANUSCRIPT_REVIEW"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Stream left, wall fixed, DK’s four-hoof body and Jake’s clipped green saber. Preserve the two separate approaches."
+    },
+    {
+      "page_id": "W12-P10",
+      "role": "matchup_setup",
+      "matchup_group": "G01",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-WILSON-LOOK",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "candidate": "CAND-W12-DK-FOREST-TRAINING",
+      "source_base_mobile_proof": false,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 74
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "CURRENT_MANUSCRIPT_REVIEW"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Show one leaf, two stances and the green blade on the stones. A blue blade conflicts with the October approved presentation."
+    },
+    {
+      "page_id": "W12-P11",
+      "role": "matchup_payoff",
+      "matchup_group": "G01",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-WILSON-LOOK",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "candidate": "CAND-W12-DK-FOREST-TRAINING",
+      "source_base_mobile_proof": false,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 2,
+      "display_word_counts": {
+        "home": 73,
+        "away": 70
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "CURRENT_MANUSCRIPT_REVIEW"
+      ],
+      "fact_dependencies": [
+        "W12-H05-A01"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Stage hand at the wall versus quiet side-by-side rest; no injury severity, title transfer or new terrain state."
+    },
+    {
+      "page_id": "W12-P12",
+      "role": "matchup_setup",
+      "matchup_group": "G02",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+      "source_base_mobile_proof": true,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 71
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "FINAL_EDITORIAL_ACCEPTANCE"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Commissioned launch separate from wreck. The fitted case is open, inert aboard, until Bobby sets his terms on P13."
+    },
+    {
+      "page_id": "W12-P13",
+      "role": "matchup_setup",
+      "matchup_group": "G02",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+      "source_base_mobile_proof": true,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 80
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "FINAL_EDITORIAL_ACCEPTANCE"
+      ],
+      "fact_dependencies": [
+        "2024_W15_CONSOLATION_LADDER"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Two heads glance at the case, third at Bobby’s feet. Only after the case shuts and the tether tightens should the board itself be isolated."
+    },
+    {
+      "page_id": "W12-P14",
+      "role": "matchup_payoff",
+      "matchup_group": "G02",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+      "source_base_mobile_proof": true,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 3,
+      "display_word_counts": {
+        "home": 62,
+        "away": 61,
+        "elimination": 71
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "FINAL_EDITORIAL_ACCEPTANCE"
+      ],
+      "fact_dependencies": [
+        "W12-H10-A06",
+        "W12_ELIMINATION_IF_SNAKE_WIN"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Two bell outcomes; cut to towel and Losers Beach only in the separately accepted elimination branch."
+    },
+    {
+      "page_id": "W12-P15",
+      "role": "matchup_setup",
+      "matchup_group": "G03",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-ZACH-WILSON"
+      ],
+      "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+      "source_base_mobile_proof": true,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 77
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "FINAL_EDITORIAL_ACCEPTANCE"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Keep written personal invitation separate from face-down gift tag; stage arrival, two glasses and prop ownership in the first two shots."
+    },
+    {
+      "page_id": "W12-P16",
+      "role": "matchup_setup",
+      "matchup_group": "G03",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-ZACH-WILSON"
+      ],
+      "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+      "source_base_mobile_proof": true,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 64
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "FINAL_EDITORIAL_ACCEPTANCE"
+      ],
+      "fact_dependencies": [
+        "W10_HMB_DUCKHOOK_FINAL"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Keep W10 HMB 208.76 and Duckhook 127.67 fixed on the old card, with recipient field blank; no provisional W12 number in art."
+    },
+    {
+      "page_id": "W12-P17",
+      "role": "matchup_payoff",
+      "matchup_group": "G03",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-ZACH-WILSON"
+      ],
+      "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+      "source_base_mobile_proof": true,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 3,
+      "display_word_counts": {
+        "home": 57,
+        "away": 78,
+        "under200": 75
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "FINAL_EDITORIAL_ACCEPTANCE"
+      ],
+      "fact_dependencies": [
+        "W12-H02-A12",
+        "DUCKHOOK_FINAL_SCORE_AT_LEAST_200_FOR_GIFT_LABEL"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Test intact returned parcel versus broken bag/green-grip reaction. Use third copy if Duckhook wins below 200. Distinguish reflected and actual injury, then check character geometry on final art."
+    },
+    {
+      "page_id": "W12-P18",
+      "role": "matchup_setup",
+      "matchup_group": "G04",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "candidate": "CAND-W12-SLOB-BACKYARD-RETREAT",
+      "source_base_mobile_proof": false,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 76
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "CURRENT_MANUSCRIPT_REVIEW"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Bind Slob and mounted Chili/Dark Horse; preserve patio, TV, table and oven. A generic horse is insufficient for final art."
+    },
+    {
+      "page_id": "W12-P19",
+      "role": "matchup_setup",
+      "matchup_group": "G04",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "candidate": "CAND-W12-SLOB-BACKYARD-RETREAT",
+      "source_base_mobile_proof": false,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 76
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "CURRENT_MANUSCRIPT_REVIEW"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Keep remote on host side, ladle on guest side, screen muted. Avoid readable invented sport standings."
+    },
+    {
+      "page_id": "W12-P20",
+      "role": "matchup_payoff",
+      "matchup_group": "G04",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "candidate": "CAND-W12-SLOB-BACKYARD-RETREAT",
+      "source_base_mobile_proof": false,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 2,
+      "display_word_counts": {
+        "home": 65,
+        "away": 69
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "CURRENT_MANUSCRIPT_REVIEW"
+      ],
+      "fact_dependencies": [
+        "W12-H03-A07"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Hold both aftermaths; stain and offered napkin vs a single garden lap and the napkin on the TV. The muted analyst is visible only."
+    },
+    {
+      "page_id": "W12-P21",
+      "role": "matchup_setup",
+      "matchup_group": "G05",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-DAVID-BABB",
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+      "source_base_mobile_proof": true,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 73
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "FINAL_EDITORIAL_ACCEPTANCE"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Babb owns the fictional guarantee and the chair offer; Austin remains standing, hooded with Belt. W11 event at Jackson was a board change, not a sale."
+    },
+    {
+      "page_id": "W12-P22",
+      "role": "matchup_setup",
+      "matchup_group": "G05",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-DAVID-BABB",
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+      "source_base_mobile_proof": true,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 62
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "FINAL_EDITORIAL_ACCEPTANCE"
+      ],
+      "fact_dependencies": [
+        "W04_HMB_LLC_FINAL"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Caption and verified W4 177.32–138.87 stay visible together. Sealed envelope stays aside when Austin names his fee."
+    },
+    {
+      "page_id": "W12-P23",
+      "role": "matchup_payoff",
+      "matchup_group": "G05",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-DAVID-BABB",
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+      "source_base_mobile_proof": true,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 2,
+      "display_word_counts": {
+        "home": 61,
+        "away": 68
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "FINAL_EDITORIAL_ACCEPTANCE"
+      ],
+      "fact_dependencies": [
+        "W12-H04-A08"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Signed reverse/coat vs refused delay/face-in fold. Both deals remain in the room and no one outside witnesses disclosure."
+    },
+    {
+      "page_id": "W12-P24",
+      "role": "matchup_setup",
+      "matchup_group": "G06",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-MANNING-WELTY",
+        "CHAR-BEN-WHIPPLE"
+      ],
+      "candidate": "CAND-W12-CHINS-STORM-HIGHWAY",
+      "source_base_mobile_proof": false,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 71
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "CURRENT_MANUSCRIPT_REVIEW"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Use unplaced interior/exterior schematic only. Exact truck/segment remain open. El Niño is outside weather only."
+    },
+    {
+      "page_id": "W12-P25",
+      "role": "matchup_setup",
+      "matchup_group": "G06",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-MANNING-WELTY",
+        "CHAR-BEN-WHIPPLE"
+      ],
+      "candidate": "CAND-W12-CHINS-STORM-HIGHWAY",
+      "source_base_mobile_proof": false,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 1,
+      "display_word_counts": {
+        "shared": 67
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "CURRENT_MANUSCRIPT_REVIEW"
+      ],
+      "fact_dependencies": [],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Use momentary bend and mirror in same unplaced corridor. Generic both-character silhouette instruction is incompatible with external-only atmospheric manifestation."
+    },
+    {
+      "page_id": "W12-P26",
+      "role": "matchup_payoff",
+      "matchup_group": "G06",
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [
+        "CHAR-MANNING-WELTY",
+        "CHAR-BEN-WHIPPLE"
+      ],
+      "candidate": "CAND-W12-CHINS-STORM-HIGHWAY",
+      "source_base_mobile_proof": false,
+      "work_product_390": true,
+      "new_distinct_mobile_variants": 2,
+      "display_word_counts": {
+        "home": 60,
+        "away": 64
+      },
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "VENUE_LOCK",
+        "WORLD_STATE_LOCK",
+        "CHARACTER_PACKET_LOCK",
+        "PROVIDER_ATTACHMENT",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY",
+        "EXACT_ENVIRONMENT_REFERENCE",
+        "SPATIAL_CONTINUITY",
+        "CURRENT_MANUSCRIPT_REVIEW"
+      ],
+      "fact_dependencies": [
+        "W12-H09-A11"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "BLOCKED_NO_PROVIDER_RECEIPT",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Stage stop and coffee versus forward ground and clearing rain. Do not imply access to Playoff Island, a road closure or a route completion."
+    },
+    {
+      "page_id": "W12-P27",
+      "role": "sports",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Fit player rows and names against the reconciled starter/bench feed and accepted scores."
+    },
+    {
+      "page_id": "W12-P28",
+      "role": "transactions",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS",
+        "TRANSACTION_SNAPSHOT"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Timestamp and distinguish completed versus pending transactions before caption or table approval."
+    },
+    {
+      "page_id": "W12-P29",
+      "role": "divisions",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Verify four teams per division and exact records at phone size; check text at native resolution."
+    },
+    {
+      "page_id": "W12-P30",
+      "role": "scoring",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Bind scoring columns and formula lineage separately from editorial ranks; test numbers and order."
+    },
+    {
+      "page_id": "W12-P31",
+      "role": "playoffs",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Avoid unsupported playoff odds or elimination decorations; bind exact qualification ruling and timing."
+    },
+    {
+      "page_id": "W12-P32",
+      "role": "next",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS",
+        "W13_FIXTURES"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Proof W13 fixture date, home/away order and opponent spelling separately from W12 final scores."
+    },
+    {
+      "page_id": "W12-P33",
+      "role": "book",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS",
+        "HOUSE_LEDGER"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Keep official House ledger and settlement distinct; do not place speculative odds or amounts."
+    },
+    {
+      "page_id": "W12-P34",
+      "role": "close",
+      "matchup_group": null,
+      "target_pixels": [
+        1080,
+        1920
+      ],
+      "target_format": "PNG",
+      "figure_sources": [],
+      "candidate": null,
+      "source_base_mobile_proof": false,
+      "work_product_390": false,
+      "new_distinct_mobile_variants": 0,
+      "display_word_counts": {},
+      "source_packet_page_gate": [
+        "EDITORIAL_COPY_ACCEPTANCE",
+        "INDEPENDENT_QA",
+        "APPLICABLE_FACT_OR_EDITORIAL_DEPENDENCY"
+      ],
+      "fact_dependencies": [
+        "ALL_W12_RESULTS",
+        "ISSUE_EDITORIAL_THESIS_REVIEW"
+      ],
+      "temporal_canon_receipts": [],
+      "provider_mount": "NOT_APPLICABLE_TO_CHARACTERLESS_EDITORIAL_PLAN",
+      "native_png_found": false,
+      "inspected_native_png": false,
+      "independent_page_approval": false,
+      "source_render_authority": false,
+      "specific_exception_and_clearance": "Approve closing thesis, avoid unverified future payoff, then test copy and final image hierarchy."
+    }
+  ],
+  "working_proof": {
+    "receipt_sha256": "3dedc1e11eceadf3d65ecfcad792efea544166b316565833d9179dd7e2e2f93b",
+    "frozen_manuscript_sha256": "692a98a3db538594ee04b3553c78738f95866fe2a1eaba74c8105969a87b6261",
+    "files": {
+      "common-folios.jpg": "8eb228b550e42da5688353706a962faa382f1f587f16488c58cdf950647bf793",
+      "ending-proofs.jpg": "363604fe55ac7d29664f2df505ee2f6e1dda26f7e3fd4b05657547afce92a14b",
+      "receipt.json": "3dedc1e11eceadf3d65ecfcad792efea544166b316565833d9179dd7e2e2f93b",
+      "shots.json": "56687db10eb57f6f6c18926068a991e944a9b0a8e49fb5b83a8da4baa5178f6f",
+      "storyboard.html": "282b81e53777f51f9dea079119227607fe999cf9a2ec5a1b3e9ab205875a46f8"
+    },
+    "six_chapter_extension": "P09–11, P18–20 and P24–26 were absent from the nine-folio pinned-head proof. All nine now have two-panel branch-aware drawings at 390px alongside corrected P13/P15.",
+    "new_source_alignment": "The physical, civil and memory layers, positive/negative character controls and source/mount gates remain independent of HTML geometry or panel art."
+  },
+  "sources": [
+    {
+      "path": "memo-os/week-12/W12_ATLAS_EFFECTIVE_CONTROLS_2026-11-28.json",
+      "blob": "55f7e82cf7e0bde68c90806f59d38e31f858b929",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_ATLAS_EFFECTIVE_CONTROLS_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json",
+      "blob": "c17670d9c6d86dcb200c865a2a238dc2309b913c",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_ATLAS_REFERENCE_PRODUCTION_REGISTER_2026-11-28.json",
+      "blob": "49d743b3bee3410a7f4e1bf4f324f609e93f986d",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_ATLAS_REFERENCE_PRODUCTION_REGISTER_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_ATLAS_ROUTE_STATE_AND_CINEMATIC_READINESS_2026-11-28.json",
+      "blob": "980a0b632a3fd08d4ac36271accf5973ee746581",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_ATLAS_ROUTE_STATE_AND_CINEMATIC_READINESS_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_ATLAS_SOURCE_DETAIL_REFERENCE_RECEIPT_2026-11-28.json",
+      "blob": "ec02d5b68297e77853881f6d71696562e1babcea",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_ATLAS_SOURCE_DETAIL_REFERENCE_RECEIPT_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_ENVIRONMENT_REFERENCE_PREVIS_MANIFEST_2026-11-28.json",
+      "blob": "c0e46419926ab98dc76cb1e74b463378307580a0",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_ENVIRONMENT_REFERENCE_PREVIS_MANIFEST_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_FOUNDER_TERRAIN_PATH_CORRECTION_2026-11-28.json",
+      "blob": "820cf133f04465c725474c73d82345ea4f5c6565",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_FOUNDER_TERRAIN_PATH_CORRECTION_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_PRODUCTION_DISCIPLINE_REVIEW_MATRIX_2026-11-28.json",
+      "blob": "a8c6b368cc0fb6a0554d1f118892d61a37ecdd89",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_PRODUCTION_DISCIPLINE_REVIEW_MATRIX_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json",
+      "blob": "c907ea19292c5835f7e112e86d1eb35d2284c257",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json",
+      "blob": "46f73e2b171a7ebea95f1d58cc0c331745ba1816",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_REFERENCE_BYTE_VERIFICATION_2026-11-25.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_REGIONAL_INFRASTRUCTURE_AND_HISTORICAL_TEXTURE_2026-11-28.json",
+      "blob": "75e501870d70532faed8db0e4e02f900db36e2b5",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_REGIONAL_INFRASTRUCTURE_AND_HISTORICAL_TEXTURE_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_SCENE_REVISION_REVIEWS_2026-11-30.json",
+      "blob": "e08844e6c5a9fe0b17189a9d63fd5d0f5fb48bad",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_WORLD_FLOW_RECONCILIATION_2026-11-28.json",
+      "blob": "15765c08722e6f22f08b2f1d51100411ddf319ec",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_WORLD_FLOW_RECONCILIATION_2026-11-28.json"
+    },
+    {
+      "path": "world/data/current_world_state.json",
+      "blob": "8705635c49d6bf7130ddd859c2d25c187b93b2a7",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/data/current_world_state.json"
+    },
+    {
+      "path": "world/data/routes.json",
+      "blob": "da418245708c1f9d2128775df0ce7d26e7eeaa18",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/data/routes.json"
+    },
+    {
+      "path": "world/data/locations.json",
+      "blob": "9c2d30399a092967ec85bfb3431af9b36e06adc3",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/data/locations.json"
+    },
+    {
+      "path": "world/data/atlas_location_candidates.json",
+      "blob": "e0994b1a9386b11665b980af68bdcca87bd413d2",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/world/data/atlas_location_candidates.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_ISOLATED_REFERENCE_MOUNT_PREFLIGHT_2026-11-28.json",
+      "blob": "da9edbbad55484350145323cd4cdacdaed1bcdd5",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_ISOLATED_REFERENCE_MOUNT_PREFLIGHT_2026-11-28.json"
+    },
+    {
+      "path": "memo-os/week-12/W12_ATLAS_CHARACTER_BINDINGS_2026-11-25.json",
+      "blob": "4b8f9aa3db5982ae0b744f2723d0e35d229a5ff0",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_ATLAS_CHARACTER_BINDINGS_2026-11-25.json"
+    },
+    {
+      "path": "canon/characters/assets/lineups/SCHEMIN_26_COMMISSIONER_APPROVED_LINEUP_2026_10_18.png",
+      "blob": "988bc807919044f19b342ec1ffa9227480b05679",
+      "url": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/canon/characters/assets/lineups/SCHEMIN_26_COMMISSIONER_APPROVED_LINEUP_2026_10_18.png"
+    }
+  ]
+}

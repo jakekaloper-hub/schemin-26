@@ -1,12 +1,48 @@
-# Week 12 · Three scenes for Monday production
+# Week 12 · Six matchup manuscripts
 
-Working cut for PR #313. Both endings remain available in every chapter. [Manuscript](W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json) · [Page packets](W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json) · [Review receipts](W12_SCENE_REVISION_REVIEWS_2026-11-30.json)
+Six scenes and twelve perspectives, with both endings open. [390 px matchup storyboard](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Reader and character review](production-evidence/pre-png-audit-2026-11-30/pov.json) · [Independent editorial findings](production-evidence/pre-png-audit-2026-11-30/editorial.json) · [Full issue audit](W12_FULL_PRE_PNG_AUDIT_2026-11-30.md)
 
-**Monday production pass.** G05 now carries HMB’s price through both possible endings. The right to disclose changes hands here. The evidence and the private playoff job stay in the room at the cut. [Phone storyboard](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Shared-page proofs](production-evidence/mobile-storyboard-2026-11-30/common-folios.jpg) · [Ending proofs](production-evidence/mobile-storyboard-2026-11-30/ending-proofs.jpg) · [Source and review receipts](W12_SCENE_REVISION_REVIEWS_2026-11-30.json)
+## G01 · The clearing remembers · P9–P11
+
+**Arrival**
+
+Wilson’s axe beat time with the stream. The gorilla-centaur had worn a patch bare between the old stones. Under his hood Jake could still hear the crowd at the carnival. All he wanted was somewhere quiet. Four hooves turned toward him. “You picked a fine morning to interrupt.” Jake kept his saber clipped. “I was looking for somewhere nobody wanted anything.” Wilson raised his axe. “Then you took the wrong path.”
+
+**Character perspectives**
+
+**Wilson Look** · Wilson had come to the old clearing to practice, not to explain the lake. The stream marked one edge of the open ground; the ruin wall marked another. When the hooded visitor appeared, Wilson let his axe rest. The visitor kept his saber clipped. Wilson broke the silence. The interruption was already another test.
+
+**Jake Kaloper** · Jake had wanted the sound of water rather than another conversation about defeat. The old wall and the boulders offered a quiet place until he saw Wilson beyond them. He kept his lightsaber clipped. Wilson's challenge changed the morning; it did not tell Jake what the other warrior had been thinking.
+
+**Pressure**
+
+A leaf spun past the ruin wall. The two of them watched it go. “I didn’t come here for another fight,” Jake said. “Then why are you still standing here?” Wilson asked. Jake knew the answer when he heard the little click at his belt. Green light reached the stones. For the first time since Jake had come through the trees, Wilson grinned. The green light cast a second shadow against the ruin wall.
+
+**Home win, if accepted**
+
+The green light went out. Jake sat against the ruin wall, drawing breath for a remark that never came. Four hooves stood between him and the sound of the stream. Wilson set the axe down and held out a hand. Jake took it. “Going to tell anybody?” Wilson asked. Jake got his feet under him. “You invited me to practice. I’d hate to spoil the secret.” Wilson’s laugh followed him to the trees.
+
+**Away win, if accepted**
+
+The axe lay on the grass. Wilson stared at his empty hands. Across the clearing Jake clipped his saber back in place. For a moment they listened to the stream together. “I used to like this spot,” Wilson said. Jake lowered himself onto a stone. His knees had begun to shake. “Give me a minute,” he said, “and you can have it back.” Wilson sat down too. Neither man hurried.
+
+**Continuity** · W11 bridge and carnival remain elsewhere; four-hoof identity, hood and clipped saber before challenge.
+
+**Shot plan**
+
+**W12-P09** · Two approaches → Ground worn bare
+
+**W12-P10** · A pause at the wall → The light on the stones
+
+**W12-P11** · Home — Wilson offers a hand → A secret between them
+
+Away — Empty hands → Nobody hurries
+
+[Founder intake](W12_G01_FOUNDER_INTAKE_2026-11-25.md) · [Historical sources](production-evidence/pre-png-audit-2026-11-30/library.json)
 
 ## G02 · The bank knows its own · P12–P14
 
-**Opening**
+**Arrival**
 
 The fog gave Phillip back his running lights one by one. Then the cabin showed up, high on the bank. His new launch wore a brass nameplate, oxblood upholstery and a windscreen cut in three scallops. The crossbow rode in its fitted case. Beside the dock, an old skiff lay half full of water. Bobby stood on the single pale plank. “Beautiful boat,” he called. “Shame about the last six feet.”
 
@@ -18,132 +54,186 @@ The fog gave Phillip back his running lights one by one. Then the cabin showed u
 
 **Pressure**
 
-“We spent all that time on Losers Beach in ’24 and never settled lunch,” Bobby called. “Last one to the supper bell buys.” Phillip’s wake reached the sunken skiff a moment after he cut the motor. Its tether pulled taut. Water sheeted over the dark boards. The pale plank under Bobby stayed dry. “You knew it would do that.” Bobby stepped onto the raised bank. “I put that board in.” For the first time all morning, all three heads looked at the same thing.
+Two heads turned toward the crossbow. Bobby planted his paws on the pale plank. “Bring that and you can swim.” The third head looked at Bobby’s dry feet. Phillip shut the case. “Last one to supper buys.” Bobby’s ears rose. “You still owe me lunch from Losers Beach in ’24.” The launch’s wake caught the half-sunken skiff. Its tether drew taut. Water covered the dark boards. Bobby stepped from the dry plank to the bank. “I put that board in.”
 
-**Home win, pending lock**
+**Home win, if accepted**
 
 The bell rang while Phillip was still deciding where to leave the launch. Bobby stood under it, water dripping from one ear. He waited until the boat settled, then came back down the bank to show his guest the good board. “Next time,” Phillip said, “I’m arriving on foot.” Bobby looked all the way along him. “I’d buy a ticket for that.”
 
-**Away win, pending lock**
+**Away win, if accepted**
 
 Phillip left the expensive boat where it was. While Bobby watched the launch drift clear of the wreck, Phillip took the pale board to the cabin. The supper bell rang. Bobby turned. All three of Phillip’s chins were muddy. “All that money,” Bobby said, “and you came up dirty.” Three heads considered it. “Worth it.” Bobby let the bell finish ringing.
 
 Only with a verified Snake win and mathematical elimination, replace the final sentence with this coda: Bobby waited for the last note. Then he took his towel from the nail beside the cabin door and followed the bank toward Losers Beach. Sand shook from the old towel as he went.
 
-Oxblood launch and cased crossbow are proposed props. Preserve one Snake body, three heads and quadruped Mud. The new launch and the tethered wreck are two vessels. The bright board and waterline stay on the same side of the dock. G02 is separate from the Week 11 outpost. Losers Beach is conditional.
+**Continuity** · Oxblood launch and cased crossbow are proposed props. Preserve one Snake body, three heads and quadruped Mud. The new launch and the tethered wreck are two vessels. The bright board and waterline stay on the same side of the dock. G02 is separate from the Week 11 outpost. Losers Beach is conditional.
 
-### Three-page shot plan
+**Shot plan**
 
-**P12** · Water-level wide. Hold the launch on the open-water side throughout the sequence.
+**W12-P12** · The last six feet → Built for three
 
-Brass plate and three-scallop screen on the expensive launch. The cased crossbow rests inside the hull. One armored torso with three distinct necks. Bobby stands on the light repair plank above the water. The old skiff lists below the dock. The cabin door and its bell sit farther up the bank.
+**W12-P13** · The cost of the landing → I put that board in
 
-Image: The costly new hull and the wreck occupy the same patch of water. Copy: Bobby has noticed what the visitor paid for and what he overlooked.
+**W12-P14** · Home — Bobby’s route → The host waits
 
-**P13** · Bank-height reverse toward the launch. Preserve the screen direction and dock edge established on P12.
+Away — Phillip goes on foot → Three muddy chins
 
-The tether goes taut and the skiff rolls in the launch’s wake. The pale board and four dry paws sit just above the water washing across the other boards. All three heads turn together. The open cabin doorway frames the small brass bell.
+Elimination — Phillip goes on foot → The old towel
 
-Image: Bobby’s advantage is visible in one dry plank. Copy: The 2024 consolation visit gives the two rivals an old lunch bet worth settling.
-
-**P14** · Hold the bank-to-door diagonal for either ending. For a Mud win reveal Bobby at the bell first. For a Snake win reveal the empty launch, then Phillip at the door.
-
-The new launch settles beside the old skiff. Both hulls retain their established sides. Winner at the bell. Opponent visible on the bank, with space between their silhouettes. The towel hangs by the cabin door. Show Bobby carrying it only in the separately qualified departure coda.
-
-Image: One bell makes the winner legible in either composition. Copy: Select the beach coda only when the loss and qualification arithmetic are accepted.
-
-### Source notes
-
-In 2024 Snake and Mud missed the seven-team field and both played Week 15 consolation games, against different opponents. Snake (6–8, seed 9) lost to Chins 122.28–82.48; Mud (4–10, seed 10) beat Looks Don’t Lose 152.28–103.36. Both slots also played in the 2019 consolation ladder under earlier names. Personal attribution for 2019 is unresolved. Conditional on an accepted Week 12 loss: 3–9 plus two possible wins yields at most 5–9. Seven clubs have six or more wins, including division rival DK. A verified loss closes both routes. Standings remain provisional until accepted. 2024 account continuity corroborated by mTeam. Losers Beach is the fictional location representing the consolation ladder. The lunch conversation is fictional.
-
-[Founder intake](W12_G02_FOUNDER_INTAKE_2026-11-25.md) · [ESPN record 1](https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=15&seasonId=2024) · [ESPN record 2](https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=14&seasonId=2019) · [League archive 3](W12_TWELVE_OWNER_W1_W11_SPORTS_CHRONOLOGY_2026-11-25.json) · [League archive 4](../../living-novel/history/OWNER_LINEAGE.md)
+[Founder intake](W12_G02_FOUNDER_INTAKE_2026-11-25.md) · [Historical sources](production-evidence/pre-png-audit-2026-11-30/library.json)
 
 ## G03 · A toast in the hills · P15–P17
 
-**Opening**
+**Arrival**
 
-There were two glasses on Kevin’s birthday table. Zach had brought a third place setting, a silver burger dome tied with a birthday ribbon. A yellow gift tag lay face down against it. His six-iron, identifiable by a green grip wrap, leaned beside Kevin’s monogrammed golf bag. “To the chairman,” Kevin said, raising his glass. Kevin passed him the glass with the warmer stem. Zach touched rims. “Birthday boy gets the first look.” Outside, wind rattled a shutter. Inside, Kevin took his time untying the bow.
+“Come for my birthday,” Kevin had written. “We’ll toast your chairmanship, too.” Zach came through the cabin door with a silver burger dome tied in ribbon. A yellow gift tag lay face down on it. He left his green-gripped six-iron beside Kevin’s monogrammed golf bag. Two glasses waited on the birthday table. “To the chairman,” Kevin said. Zach touched rims. “Birthday boy gets the first look.” Wind rattled a shutter. Kevin took his time with the bow.
 
 **Character perspectives**
 
 **Kevin Zeek** · Kevin had bought the good candles. For one evening he could raise a glass to the new chairman and still expect to be the man everyone sang to. Zach had remembered his birthday. It was the restaurant dome that bothered him. Nobody brought their own place setting to a birthday unless they wanted an audience.
 
-**Zach Wilson** · Zach had kept that Week 10 scorecard long after the grease dried. At first he had kept it because throwing it out felt like losing twice. Walking into the warm cabin, he discovered a second use for it. The laugh he wanted from Kevin was the one laugh his little present could never buy.
+**Zach Wilson** · Zach had kept that Week 10 scorecard long after the grease dried. At first he had kept it because throwing it out felt like losing twice. He had slipped it under the china before tying the ribbon. Now he was listening for Kevin’s laugh before the dome was even off. The laugh he wanted from Kevin was the one laugh his little present could never buy.
 
 **Pressure**
 
 Under the dome lay a burger on china. Under the china Kevin found a folded Week 10 scorecard. His Majesty’s Blood, 208.76. Dr. Duckhook, 127.67. Zach had saved the grease-stained thing. “You kept the receipt?” Kevin asked. “I’ve been waiting for somewhere to send the plate.” Kevin set his glass down. He turned the scorecard over. The line for the next recipient was blank.
 
-**Home win, pending lock**
+**Home win, if accepted**
 
 Kevin folded the card around the burger and put it back in Zach’s hands. “On my birthday I get to send something back.” Zach stood by the door with the parcel against his shirt. Kevin blew out the candle, retrieved his bag and slid the green-gripped iron across the floor to its owner. “You forgot the tip.”
 
-**Away win, pending lock**
+**Away win, if accepted**
 
 Kevin found his own name on the yellow gift tag. “A two-hundred burger. On my birthday.” Zach smiled. Kevin caught his lapel. The table slid, the candle went out, and Zach shoved him back into the clubs. The custom bag buckled with a costly crack. When Kevin rose, sore and furious, the green grip of Zach’s six-iron stuck out behind his backside. He saw it in the dark window. “You’re paying for the bag.” Zach’s smile went first.
 
 Duckhook win below 200 after correction: use the historical Week 10 card as a failed gift returned by Kevin. Replace the 200-point taunt with “You brought me your leftovers?” Retain the cabin clash and equipment consequence without attributing 200 to Duckhook.
 
-Double occasion: Kevin’s birthday and Zach’s chairmanship. Kevin owns the monogrammed bag and damaged set. Zach owns the loose green-wrapped six-iron. Red is hurt and upright in the away ending. Carry pain and equipment damage into the next approved beat; longer consequences require review. Birthday provenance is Founder-supplied. The trap draft is superseded in both current branches.
+**Continuity** · Double occasion: Kevin’s birthday and Zach’s chairmanship. Kevin owns the monogrammed bag and damaged set. Zach owns the loose green-wrapped six-iron. Red is hurt and upright in the away ending. Carry pain and equipment damage into the next approved beat; longer consequences require review. Birthday provenance is Founder-supplied. The trap draft is superseded in both current branches.
 
-### Three-page shot plan
+**Shot plan**
 
-**P15** · Doorway two-shot from the guest’s side. Establish the host, the gift and both owners’ equipment in one portrait.
+**W12-P15** · Kevin’s invitation → Two owners
 
-Silver dome, yellow tag turned over, birthday candle and two glasses on the worn table. Red welcomes Duckhook. Duckhook’s green-wrapped six-iron rests loose beside Red’s monogrammed bag. Cold window, shutters, warm hearth. Keep the table-to-bag distance consistent through P17.
+**W12-P16** · Under the dome → A blank line
 
-Image: The host has made a place at his own birthday for the chairman. Copy: The toast honors both occasions; the wrapped gift introduces the first doubt.
+**W12-P17** · Home — Return to sender → You forgot the tip
 
-**P16** · Begin on the china and scorecard. Keep Kevin’s ear and Zach’s orange bill in the same frame above the gift.
+Away — The bag takes the fall → The green grip in the glass
 
-Burger, lifted dome and old Week 10 scorecard. Deterministic lettering on the card. Kevin’s glass comes down. Zach waits for a laugh. Keep Red’s bag and Zach’s green grip at the established side of the room.
+Under200 — The bag takes the fall → The green grip in the glass
 
-Image: Red sees the score that once humiliated his guest. Copy: The awkward silence turns a private joke into an insult.
+[Founder intake](W12_G03_FOUNDER_INTAKE_2026-11-25.md) · [Historical sources](production-evidence/pre-png-audit-2026-11-30/library.json)
 
-**P17** · Duckhook branch: wide through the toppled chair and broken bag to Red rising, then use the window reflection for his realization. Red branch: stay at table height and let him return the parcel.
+## G04 · The good table · P18–P20
 
-Duckhook win: broken red-monogrammed bag, bent clubs, extinguished candle. Red win: intact bag and rewrapped burger. Duckhook win: distinguish Red’s injured stance and protruding green grip through the silhouette; use the window to read his expression. Red win: Duckhook takes the returned gift. Same dark window and shutter from P15. No additional witnesses.
+**Arrival**
 
-Image: The distinct green grip completes a visual joke planted two pages earlier. Copy: Duckhook’s past humiliation explains the gift. The selected result determines who takes it home.
+Jordan had set the Thanksgiving table before the first football game came on. He gave the Dutch oven one last look. Brandon rode in on Dark Horse and counted the places. “You expecting the whole conference?” Jordan handed him a drink. “Only the part that knows how football works.” From the covered patio came the sound of a crowd. Brandon pulled out a chair where they could both see the television. “Then explain that guest list.”
 
-### Source notes
+**Character perspectives**
 
-In Week 10 HMB beat Duckhook 208.76–127.67. In Week 4 Red beat Duckhook 164.08–128.36. Birthday is Founder-supplied. Week 12 200-plus lettering and victory branch require accepted score.  The original scorecard under the plate is a proposed fictional prop. Both updated outcomes supersede the old trap draft.
+**Jordan Hollingshead** · Jordan regarded the prepared table with more satisfaction than the week's argument deserved. The garden was maintained, the Dutch oven ready, and the television familiar company in the covered gathering area. Brandon's arrival shifted the afternoon from preparation to competition. Jordan did not intend to let a guest settle the football debate for him.
 
-[Founder intake](W12_G03_FOUNDER_INTAKE_2026-11-25.md) · [ESPN record 1](https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=4&seasonId=2026) · [ESPN record 2](https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=10&seasonId=2026)
+**Brandon Pryor** · Brandon arrived as an invited guest, with Dark Horse and his recent competitive confidence intact. The table and cooking area were already prepared. He could hear the football conversation from the covered space, and Jordan's greeting offered an opening for an argument. He had no reason yet to know how the afternoon would end.
+
+**Pressure**
+
+“Who did they beat?” Jordan asked. Brandon had heard this all through the first helping. “Who did they play? You keep leaving that part out.” Jordan picked up the remote. Brandon picked up the ladle. On the television somebody was drawing circles around the teams still in the playoff argument. Without the sound, the man looked every bit as certain. “Pass the chili,” Jordan said. Brandon held the ladle just beyond the bowl. “Say schedule first.”
+
+**Home win, if accepted**
+
+Jordan reached for the ladle. A bright splash of chili landed square in the middle of Brandon’s shirt. On the muted television, the analyst kept talking to himself. Jordan offered his clean Thanksgiving napkin. “You did ask about strength of schedule.” Brandon inspected the stain. “I’m adding laundry to yours.” Jordan left the remote where it was and went to find his guest a shirt.
+
+**Away win, if accepted**
+
+Brandon tipped the holiday table. Rolls went one way, paper plates the other. Dark Horse carried him on a single victory lap around the garden, leaving a row of hoofprints in the soft yard. From under the covered patio Jordan watched his best napkin settle over the television. “Still want to talk about the schedule?” Brandon called. Jordan picked up a roll. “Next time, I’m eating at your place.”
+
+**Continuity** · Modern fixtures scoped; mature garden and ordinary private gathering; no invented historical awards or riding approach.
+
+**Shot plan**
+
+**W12-P18** · An extra place → The host’s work
+
+**W12-P19** · The argument on mute → Say schedule first
+
+**W12-P20** · Home — A costly reach → A clean napkin
+
+Away — The table tips → One lap of the garden
+
+[Founder intake](W12_G04_FOUNDER_INTAKE_2026-11-25.md) · [Historical sources](production-evidence/pre-png-audit-2026-11-30/library.json)
 
 ## G05 · The other office · P21–P23
 
-### P21 · The visitor’s chair
+**Arrival**
 
 Babb had set a chair under the lamp in his underground office. From that seat a visitor could read THE CHAIRMAN’S GUARANTEE. From where Austin stood, Belt at his hip, he could read the small date under Babb’s signature, too. “The LLC board had already named Duckhook when you signed this.” Babb drew out the chair. “Sit down. You can see it better.” Austin stayed where he was. “I can see it fine.”
 
-### Character perspectives
+**Character perspectives**
 
 **David Babb** · David had chosen that seat for a reason. From the chair the seal looked splendid, and the date was too small to bother with. Austin kept standing. When he eased the strip off the score, David found himself wishing he had used glue. The last thing he wanted was to look frightened of a piece of paper in his own office.
 
 **Austin Byars** · Austin knew the two numbers as soon as the strip moved. He had earned the larger one. Babb could have bragged straight to his face and bought him a drink afterward. This took a pair of scissors. With the caption set beneath the card, anyone in the league could see exactly what had been done. He wanted to be the one to show them.
 
-### P22 · Name your fee
+**Pressure**
 
 HOUSE VICTORY covered the Week 4 card. Austin slid the caption below the scores. Babb set a sealed envelope beside the pitch book. “If you draw Duckhook on Playoff Island, put him out of the playoffs for me.” Austin never touched the envelope. “My fee is this page. I show the league your caption and the score you covered. I choose when.”
 
-### P23 · The LLC wins, pending lock
+**Home win, if accepted**
 
 Babb uncapped his pen. “You can show them. Let them see who gave it to you.” On the back of the false caption he signed his name and dated it. He handed Austin the page. “Good,” Austin said. “If I draw Zach, you’ve got me.” The page went inside Austin’s coat. Babb capped his pen. At least they’d recognize the signature.
 
-### P23 · HMB wins, pending lock
+**Away win, if accepted**
 
 “Give me till morning,” Babb said. Austin slid the book back. “Then ask somebody else.” His hand was on the doorknob when Babb pulled the page free. “Take it. Show them whenever you please. I still want you if you draw Duckhook.” Austin came back for the page. “If we draw each other, I’ll take the job.” He folded it face-in. The sealed envelope stayed on Babb’s desk.
 
-### Three-page shot plan
+**Continuity** · Both branches pay Austin with the right to show the league the false caption and the Week 4 card it misrepresented. His timing is his own. On an LLC win Babb signs the false caption to take credit for his admission. On an HMB win Babb gives up his requested embargo to keep Austin’s contingent sporting commitment. The page is private at each cut. Public exposure, if any, belongs to a later scene. The sealed envelope and the retainer stay private. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. No monetary amount or bracket result is established.
 
-**P21** · Wide low on the visitor’s chair; cut to the framed guarantee from the standing champion’s eyeline. The chair catches the light. Hold the certificate, date and signature in the same frame. Austin stands with his Belt. Babb draws out the chair and waits. Warm lamp, stone wall and a closed door distinguish the private office.
+**Shot plan**
 
-**P22** · Over Austin’s shoulder: the caption lifts, historical scores appear, then cut to Babb listening to Austin name his fee. HOUSE VICTORY now sits below the historical Week 4 card. Letter HMB 177.32 and LLC 138.87 on the data layer. Stage the closed envelope beside the pitch book. Austin keeps his hands on the evidence. Keep the same desk edge, lamp and room. Nobody else hears them.
+**W12-P21** · An offered seat → What the chair conceals
 
-**P23** · LLC win: push in as Babb signs the reverse. HMB win: cut wide as Austin reaches the door, then close on the page folded face-in. LLC: one name on the reverse of the false caption. HMB: Austin folds the page face-in. LLC: Austin pockets the page. HMB: Babb abandons his request for a delay and Austin returns for the page. Private office, lamp and closed envelope on the desk. Keep the framed guarantee in place.
+**W12-P22** · A caption and the score → Austin names the fee → Babb lets the silence sit
 
-### Source notes
+**W12-P23** · Home — A signed admission → Private handover
 
-HMB beat the LLC 177.32–138.87 in Week 4. Duckhook beat the LLC 173.01–127.60 in Week 11. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as corporate CEO and chairman. Jackson hosted the meeting. The club was never sold. The guarantee and false caption are invented office evidence. [Week 4 box score](https://fantasy.espn.com/football/scoreboard?leagueId=1417621&matchupPeriodId=4&seasonId=2026) · [Week 11, F22](../week-11/preproduction/W11_RESULT_LOCKED_SIX_STORYLINES_DIRECTORS_CUT_2026-11-24.md)
+Away — Till morning? → Face-in
+
+[Founder intake](W12_G05_FOUNDER_INTAKE_2026-11-25.md) · [Historical sources](production-evidence/pre-png-audit-2026-11-30/library.json)
+
+## G06 · What the road remembers · P24–P26
+
+**Arrival**
+
+Rain found the windshield before daylight found the track. Ben remembered the wrong turn from a week ago. That morning he had recognized everything right up to the moment he got lost. Now he could see the leaf line at the edge of the trees and a few yards of familiar earth. Farther on, both disappeared. Rain ran down the glass in two crooked lines. The engine idled beneath his feet.
+
+**Character perspectives**
+
+**Ben Whipple** · Ben watched the unpaved track lose definition under rain and fog. Last week's wrong turn gave him a reason to question familiarity rather than trust it blindly. From the truck, he could still make out the ground beside the trees. He could judge the changing visibility; he could not know where the weather would ultimately let him travel.
+
+**Manning Welty** · Rain darkened the natural track as wind stirred the roadside leaves. The obscured horizon offered less visibility than before. The weather moved across the track, and the trees bent beneath its gusts. Beyond the rain, the road was no longer clear.
+
+**Pressure**
+
+“Not the same mistake again.” Ben heard his own voice in the cab. Outside, a gust lifted the wet leaves in a single sheet. For an instant he could make out a bend. Then the leaves fell and rain filled the space beyond them. He looked in the mirror. The stretch behind the truck was still there. He wished the familiar part had been the one ahead.
+
+**Home win, if accepted**
+
+The bend never came back into view. Ben let the engine fall quiet. Rain ticked on the hood, loud now that it had the whole morning to itself. He took his hands off the wheel. His coffee was still warm. It was a small comfort, and he took it. Beyond the windshield the same leaves kept running across the track.
+
+**Away win, if accepted**
+
+A break opened in the rain. The bend came back first, then the patch of bare ground beyond it. Ben knew that much road. A little later the trees behind him were bending in weather that no longer drummed on the roof. He looked in the mirror once. Up ahead was another stretch of ordinary dirt. This time he was glad to see it.
+
+**Continuity** · Unpaved surface, route/region not chosen; local marker only once place fits; W11 swamp deception is memory, not replay.
+
+**Shot plan**
+
+**W12-P24** · Rain at first light → The edge Ben knows
+
+**W12-P25** · The bend returns → Ground behind him
+
+**W12-P26** · Home — The engine falls quiet → A small comfort
+
+Away — A patch of ground → Ordinary dirt
+
+[Founder intake](W12_G06_FOUNDER_INTAKE_2026-11-25.md) · [Historical sources](production-evidence/pre-png-audit-2026-11-30/library.json)

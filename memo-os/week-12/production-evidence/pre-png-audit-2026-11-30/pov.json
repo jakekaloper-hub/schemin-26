@@ -1,0 +1,129 @@
+{
+  "at_utc": "2026-11-30T16:48:45.249984+00:00",
+  "manuscript_file_git_blob": "2fb3bbc61a5abcdb309dbb37ff41f8f068dc937f",
+  "tested_scenes_sha256": "77095cf9879e934e0d6cb26591bf61c06063ee7be5c49e0d7872715de2299076",
+  "scene_serialization": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+  "gate_git_blob": "1f84d07fede1e5e4dba8eb3dc085c8b73e8743c7",
+  "registry_git_blob": "30b490eece6bfcb7edafcb7d2a59c391d1a621d7",
+  "all_twelve_registered_owners": true,
+  "scene_errors": {
+    "W12-G01-CHAR-WILSON-LOOK": [],
+    "W12-G01-CHAR-JAKE-KALOPER": [],
+    "W12-G02-CHAR-BOBBY-MITCHELL": [],
+    "W12-G02-CHAR-PHILLIP-PITTS": [],
+    "W12-G03-CHAR-KEVIN-ZEEK": [],
+    "W12-G03-CHAR-ZACH-WILSON": [],
+    "W12-G04-CHAR-JORDAN-HOLLINGSHEAD": [],
+    "W12-G04-CHAR-BRANDON-PRYOR": [],
+    "W12-G05-CHAR-DAVID-BABB": [],
+    "W12-G05-CHAR-AUSTIN-BYARS": [],
+    "W12-G06-CHAR-BEN-WHIPPLE": [],
+    "W12-G06-CHAR-MANNING-WELTY": []
+  },
+  "negative_cases": {
+    "NON_OWNER_POV_FORBIDDEN": true,
+    "INSTITUTIONAL_OR_WITNESS_POV_FORBIDDEN": true,
+    "SHARED_WORLD_CONTEXT_REQUIRED": true,
+    "VERIFIED_EVENT_PROVENANCE_REQUIRED": true,
+    "RETIRED_INSTITUTIONAL_CHARACTER_IN_MANUSCRIPT": true
+  },
+  "passed": true,
+  "scope": "Schema and owner-role checks on actual manuscript fields. Literature, sports-fact acceptance, render and release have separate owners.",
+  "tested_manuscript_bytes_sha256": "692a98a3db538594ee04b3553c78738f95866fe2a1eaba74c8105969a87b6261",
+  "six_complete_story_objects_sha256": "a77b9dc82626c64a695a886f96dec6b55548817c7fe1dc363a479536b0894ff1",
+  "principal_narrative_candidates_sha256": "77095cf9879e934e0d6cb26591bf61c06063ee7be5c49e0d7872715de2299076",
+  "individual_pov_sha256": {
+    "W12-G01-CHAR-WILSON-LOOK": "9d0ac8907123f6caeafc7b4f1b938d0790b6057de84df0f5d73c1dd08af2b3c5",
+    "W12-G01-CHAR-JAKE-KALOPER": "cd00cbade431013aa416f80547897a728c25422aee95075b7c29dc81c5c5590f",
+    "W12-G02-CHAR-BOBBY-MITCHELL": "ea1e15f0b0e792621c2f2c574b84b9714cc9324167b7affb1c9c53b01b9d5f48",
+    "W12-G02-CHAR-PHILLIP-PITTS": "4dc116fe7301d3d0184791603f24e2c87a6301ace40c5bdf6754e0c0ab002e7a",
+    "W12-G03-CHAR-KEVIN-ZEEK": "0d000ba233fd93a40a7a30eedc03d434613c9b709f5b67803b98803b9edd0829",
+    "W12-G03-CHAR-ZACH-WILSON": "1acf75039d7d4d4318517241f277e688b74ff1df03c189c64ac44ffbcf5367f7",
+    "W12-G04-CHAR-JORDAN-HOLLINGSHEAD": "5fde18d3e408898e563cc86202ef95c64a57010ce0c8927ad3c7d16e48853c22",
+    "W12-G04-CHAR-BRANDON-PRYOR": "ec3e04f69c58963f59c14f1568224fef5980ee67677f84c16c205e2b2589c57c",
+    "W12-G05-CHAR-DAVID-BABB": "7753e4edf4633054babb1a6b5d73a0d7801f018155f0cbbb0a9b6af0e7a95fd9",
+    "W12-G05-CHAR-AUSTIN-BYARS": "5c5173cbf6f4fd0bb4593d63564ba3b9763a048212ded074f957c710f805c04a",
+    "W12-G06-CHAR-BEN-WHIPPLE": "a34879862d37d30d0a75c8c0e43f4761b3aebdc42b7682e595ea27ca4c61994a",
+    "W12-G06-CHAR-MANNING-WELTY": "b9bbf981c4256f94fcffda91fbe77ed2973ba67511b3d81700414e976113a21f"
+  },
+  "chapters": [
+    {
+      "game": "G01",
+      "exact_story_object_sha256": "d8055b887d8df8f2c98542d9f10162a2cda7da5edd7e8ea476482e7376afc9e9",
+      "dialogue_passages_checked": {
+        "opening": 3,
+        "pressure": 2,
+        "home": 2,
+        "away": 3
+      },
+      "semantics": "Four hooves, clipped saber, green light. Wilson breaks silence. Two possible endings distinguish who yields the clearing. Serious injury assignment remains open; no irreversible beat inferred.",
+      "editorial_readback": "candidate_pass"
+    },
+    {
+      "game": "G02",
+      "exact_story_object_sha256": "a893b458e2fe5353bf53a31e2b011e9deb6c64ab595017e4ae8a7050a81ed38f",
+      "dialogue_passages_checked": {
+        "opening": 2,
+        "pressure": 4,
+        "home": 3,
+        "away": 3
+      },
+      "semantics": "Bobby knows his repair; Phillip learns by watching feet then the wake. Wetland settlement/no-elimination and mathematical departure stay separate. 2024 lunch is fiction. Cased crossbow drives a choice; no discharge.",
+      "editorial_readback": "candidate_pass"
+    },
+    {
+      "game": "G03",
+      "exact_story_object_sha256": "3bd3c8f3c2b90aa15a1e7879eaeaf32ee8f1bc79831df2033ea699848fbdd2e6",
+      "dialogue_passages_checked": {
+        "opening": 4,
+        "pressure": 2,
+        "home": 2,
+        "away": 2
+      },
+      "semantics": "Private invitation precedes the visit; only its last two scene lines are spoken aloud. Zach packed his saved scorecard before arrival. Kevin owns bag, Zach the iron; winning, 200 threshold, injury and old trap supersession remain scoped to their exact states.",
+      "editorial_readback": "candidate_pass"
+    },
+    {
+      "game": "G04",
+      "exact_story_object_sha256": "021c6545d1a420bd0b405d8e3f5aefe972efee0e32fe9c16b2f17c021a32b067",
+      "dialogue_passages_checked": {
+        "opening": 3,
+        "pressure": 4,
+        "home": 2,
+        "away": 2
+      },
+      "semantics": "Jordan hosts Brandon and Dark Horse at his Thanksgiving table. Debate turns on opponent quality and schedules. Splash and laundry or tipped table and hoofprints sustain opposing endings. No source-free numerical sports claim.",
+      "editorial_readback": "candidate_pass"
+    },
+    {
+      "game": "G05",
+      "exact_story_object_sha256": "46dd4f40859827b2ef5a55b2611dc38f257229d9d21cc802221ade0416853b0d",
+      "dialogue_passages_checked": {
+        "opening": 3,
+        "pressure": 2,
+        "home": 3,
+        "away": 4
+      },
+      "semantics": "Private signed guarantee/overlabel investigation centered on the Week 4 record. Both prices buy the right of disclosure later. Envelope and playoff job stay private, and playoff matchup is conditional.",
+      "editorial_readback": "candidate_pass"
+    },
+    {
+      "game": "G06",
+      "exact_story_object_sha256": "a36f2a2b373eeb7cb151265a9452ed97a0289899f9d5491efb029b914f7f56bb",
+      "dialogue_passages_checked": {
+        "opening": 0,
+        "pressure": 1,
+        "home": 0,
+        "away": 0
+      },
+      "semantics": "Ben recognizes a prior mistake, not a placed repeat of the Week 11 road. Manning is observable wind/rain against a local, unpaved, unplaced stretch. Stopping or clearing it changes no playoff admission.",
+      "editorial_readback": "candidate_pass"
+    }
+  ],
+  "knowledge_repair_readback": {
+    "full_file_sha256": "9e921e65f991657cf7934685d2e4c04c01e031bebc1eee859bf92c0730448f22",
+    "G02": "Revised P13 first shot limits third head to dry feet until the wake catches the old skiff. Phillip can notice the replacement board in shot two.",
+    "G03": "Private text from Kevin is attributed to him; only Kevin’s toast and Zach’s answer are audible in the room. The green-gripped iron and monogrammed bag remain separately owned."
+  },
+  "scope_detail": "Twelve canonical positive checks plus five negative controls, six chapter and twelve POV independent reading, 24 verbatim line-sequence checks normalized for punctuation of dialogue attribution. No authority to accept sports outcomes, artwork or page publication."
+}

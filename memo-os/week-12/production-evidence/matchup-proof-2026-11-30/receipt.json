@@ -1,0 +1,2040 @@
+{
+  "issue": "memo.2026.week-12",
+  "type": "Monday mobile storyboard and page-composition proof",
+  "at_utc": "2026-11-30T16:49:05.659047+00:00",
+  "state": "PRE_FACT_LOCK_BRANCH_DEVELOPMENT",
+  "source_head": "e03f2356deabe795d9fc171a012d15088e7b8d93",
+  "source_packet_register_path": "memo-os/week-12/W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json",
+  "source_packet_register_blob": "c907ea19292c5835f7e112e86d1eb35d2284c257",
+  "G05_manuscript_sha256": "d394d784427430b9932e8497dac59ca803961bee1dd6eaba99346cb7571c111a",
+  "implementation": "Self-contained mobile HTML/SVG process drawings, prose and branch switches; no external loads. The glyphs indicate composition and ownership. They are not final character illustrations.",
+  "browser": {
+    "engine": "Google Chrome",
+    "version": "Chrome/158.0.8127.37",
+    "css_viewport": [
+      390,
+      844
+    ],
+    "device_scale_factor": 1,
+    "mode": "Headless Google Chrome via the DevTools protocol on the production Mac",
+    "sizes": "390 CSS px by 693.328125 CSS px nominal 9:16; captured at device scale 1",
+    "branch_combinations": [
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "home",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "home",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "home",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "home",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "away",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "home",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "away",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "home",
+        "G06": "away",
+        "pages_checked": 18
+      },
+      {
+        "G01": "away",
+        "G02": "elimination",
+        "G03": "under200",
+        "G04": "away",
+        "G05": "away",
+        "G06": "away",
+        "pages_checked": 18
+      }
+    ],
+    "distinct_folio_variants": 26,
+    "word_counts_and_blocking": "shots.json",
+    "distinct_uploaded_images": "Each of the 26 visible folio variants was captured at 390px; all 26 have unique pixel SHA-256 hashes. Shared shots are reused across mutually exclusive thresholds only when their narrative action is identical.",
+    "sample_geometry": [
+      {
+        "page": "W12-P09",
+        "visible": "shared",
+        "shots": [
+          "clear",
+          "hoof"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          189.6,
+          151.9
+        ],
+        "copy_height": 198.8,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P10",
+        "visible": "shared",
+        "shots": [
+          "leaf",
+          "saber"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          189.6,
+          151.9
+        ],
+        "copy_height": 198.8,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P11",
+        "visible": "home",
+        "shots": [
+          "hand",
+          "woods"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          200.8,
+          161.1
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P12",
+        "visible": "shared",
+        "shots": [
+          "arrive",
+          "rig"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          200.8,
+          161.1
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P13",
+        "visible": "shared",
+        "shots": [
+          "wake",
+          "perspective"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          178.4,
+          142.8
+        ],
+        "copy_height": 219.1,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P14",
+        "visible": "home",
+        "shots": [
+          "bellhound",
+          "bellhome"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          211.9,
+          170.3
+        ],
+        "copy_height": 158.2,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P15",
+        "visible": "shared",
+        "shots": [
+          "door",
+          "markers"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          178.4,
+          142.8
+        ],
+        "copy_height": 219.1,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P16",
+        "visible": "shared",
+        "shots": [
+          "gift",
+          "receipt"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          200.8,
+          161.1
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P17",
+        "visible": "home",
+        "shots": [
+          "parcel",
+          "returntip"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          211.9,
+          170.3
+        ],
+        "copy_height": 158.2,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P18",
+        "visible": "shared",
+        "shots": [
+          "hospitality",
+          "settings"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          189.6,
+          151.9
+        ],
+        "copy_height": 198.8,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P19",
+        "visible": "shared",
+        "shots": [
+          "debatetv",
+          "ladle"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          178.4,
+          142.8
+        ],
+        "copy_height": 219.1,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P20",
+        "visible": "home",
+        "shots": [
+          "shirt",
+          "napkin"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          200.8,
+          161.1
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P21",
+        "visible": "shared",
+        "shots": [
+          "offerchair",
+          "guarantee"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          189.6,
+          151.9
+        ],
+        "copy_height": 198.8,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P22",
+        "visible": "shared",
+        "shots": [
+          "strip",
+          "price",
+          "reaction"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          217,
+          144.8,
+          144.8
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P23",
+        "visible": "home",
+        "shots": [
+          "sign",
+          "pocket"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          211.9,
+          170.3
+        ],
+        "copy_height": 158.2,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P24",
+        "visible": "shared",
+        "shots": [
+          "glass",
+          "earth"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          184.8,
+          148
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P25",
+        "visible": "shared",
+        "shots": [
+          "bend",
+          "mirror"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          200.8,
+          161.1
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P26",
+        "visible": "home",
+        "shots": [
+          "quiet",
+          "coffee"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          211.9,
+          170.3
+        ],
+        "copy_height": 158.2,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P23",
+        "visible": "away",
+        "shots": [
+          "threshold",
+          "fold"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          200.8,
+          161.1
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P17",
+        "visible": "away",
+        "shots": [
+          "knock",
+          "reflection"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          189.6,
+          151.9
+        ],
+        "copy_height": 198.8,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P17",
+        "visible": "under200",
+        "shots": [
+          "knock",
+          "reflection"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          189.6,
+          151.9
+        ],
+        "copy_height": 198.8,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P14",
+        "visible": "away",
+        "shots": [
+          "bellsnake",
+          "bellaway"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          200.8,
+          161.1
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P14",
+        "visible": "elimination",
+        "shots": [
+          "bellsnake",
+          "towel"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          200.8,
+          161.1
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P26",
+        "visible": "away",
+        "shots": [
+          "break",
+          "dirt"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          211.9,
+          170.3
+        ],
+        "copy_height": 158.2,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P20",
+        "visible": "away",
+        "shots": [
+          "upend",
+          "lap"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          189.6,
+          151.9
+        ],
+        "copy_height": 198.8,
+        "body_px": 16,
+        "gutter_px": 0
+      },
+      {
+        "page": "W12-P11",
+        "visible": "away",
+        "shots": [
+          "empty",
+          "rest"
+        ],
+        "folio_size": [
+          390,
+          693.328125
+        ],
+        "art_heights": [
+          200.8,
+          161.1
+        ],
+        "copy_height": 178.5,
+        "body_px": 16,
+        "gutter_px": 0
+      }
+    ],
+    "checks": [
+      "All 144 combinations of two G01, three G02, three G03, two G04, two G05 and two G06 previews; one visible variant per folio for all eighteen matchup pages",
+      "Eighteen fixed 9:16 frames at exactly 390px width; body type 16 CSS px, actual text ranges fit without clipping",
+      "Horizontal viewport overflow, page and caption bounds, header/art/copy/footer overlaps, minimum visible art size, and duplicate shot IDs per active folio",
+      "All 18 HTML folio anchors and restored result controls from a deep link",
+      "Fourteen payoff variants checked, including Snake + elimination and corrected Duckhook below 200. Twelve common folios are captured once."
+    ],
+    "rendered_source_sha256": "282b81e53777f51f9dea079119227607fe999cf9a2ec5a1b3e9ab205875a46f8",
+    "observed_raster_sizes": [
+      [
+        390,
+        693
+      ]
+    ]
+  },
+  "modifiers": {
+    "G02": "P14 Losers Beach appears only on the distinct Snake-win-plus-mathematical-elimination display cut; the ordinary Snake win retains the bell ending.",
+    "G03": "P17 below-200 variant returns the W10 burger and removes any new 200-point taunt. The collision and green-grip reflection remain.",
+    "P15": "P15 now shows the remembered private invitation separately from the present-day yellow tag. The 77-word approved working cut fits the allocation."
+  },
+  "atlas": [
+    {
+      "chapter": "G01",
+      "candidate": "CAND-W12-DK-FOREST-TRAINING",
+      "packet": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+      "stage": "Provisional spatial continuity; candidate status and external route hold remain in force."
+    },
+    {
+      "chapter": "G02",
+      "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+      "packet": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+      "stage": "Provisional spatial continuity; candidate status and external route hold remain in force."
+    },
+    {
+      "chapter": "G03",
+      "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+      "packet": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+      "stage": "Provisional spatial continuity; candidate status and external route hold remain in force."
+    },
+    {
+      "chapter": "G04",
+      "candidate": "CAND-W12-SLOB-BACKYARD-RETREAT",
+      "packet": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+      "stage": "Provisional spatial continuity; candidate status and external route hold remain in force."
+    },
+    {
+      "chapter": "G05",
+      "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+      "packet": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+      "stage": "Provisional spatial continuity; candidate status and external route hold remain in force."
+    },
+    {
+      "chapter": "G06",
+      "candidate": "CAND-W12-CHINS-STORM-HIGHWAY",
+      "packet": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+      "stage": "Provisional spatial continuity; candidate status and external route hold remain in force."
+    }
+  ],
+  "provider_mount": "Unproven for all six characters; within-page production proof uses schematic stand-ins. Native page render, Steward result acceptance, independent Fact Lock, final page QA and locks not claimed.",
+  "insert_decisions": [
+    {
+      "page": "P13",
+      "decision": "Two shots on original folio. The first shot binds two glances to the case, the third to Bobby’s dry footing, then the case closes. The reverse holds the bank and carries the wake and tightened tether."
+    },
+    {
+      "page": "P17",
+      "decision": "Both home and away use two panels within the existing folio. The window separates collision from aftermath; a new folio would repeat the same joke."
+    },
+    {
+      "page": "P22",
+      "decision": "Three panels on original folio. The evidence takes the full width; the lower two panels separate Austin naming his fee and Babb hearing it. All lettering and copy fit at 390px."
+    },
+    {
+      "page": "P23",
+      "decision": "Two panels on each branch. Signature then coat pocket isolates the home payoff. Door then face-in fold gives the away payoff a different physical route. No additional page is required."
+    }
+  ],
+  "office_continuity": "The W11 board installed Duckhook as LLC CEO and chairman; Jackson hosted. The W4 caption and actual score are simultaneously visible. Austin keeps his own disclosure timing in both branches. The closed envelope stays beside the pitch book and nobody else is present.",
+  "advisory": {
+    "utc": "2026-11-30T16:26:20.807Z",
+    "responses": [
+      {
+        "slug": "the_pitching_coach",
+        "response": "**Assessment:** The layout plan presents varying complexity in its composition and lettering, primarily across pages W12 through W23. Each chapter seems to introduce a distinct theme or interaction, which is good for maintaining reader engagement. However, the implementation varies from page to page, sometimes resulting in inconsistencies or redundancy.\n\n**Recommendations:**\n\n1. **Page 12:** The three heads and hound layout is well-executed but lacks a clear focal point. Consider introducing a central element that ties the heads together, enhancing visual cohesion.\n\n2. **Page 13:** The wake/plank layout seems a bit too complex for the message. Simplify the design to focus on the core elements, keeping the user's focus on the key elements without overwhelming them.\n\n3. **Page 14:** The conditional victory layout could use more white space to emphasize the bell. Ensure that the text flows well and avoids clutter, guiding the reader through the conditional logic clearly.\n\n4. **Page 15:** The Red birthday layout featuring the green-grip iron requires careful composition. Ensure that the green-grip iron is legible and integrates smoothly with the Red bag to maintain a cohesive and professional look.\n\n5. **Page 16:** The birthday burger and archived receipt layout should focus on readability and clarity. Use larger text and ensure that the burger and receipt details stand out without being overwhelming.\n\n6. **Page 17:** The return gift layout seems a bit repetitive. Incorporate a unique element or perspective that adds value without overcrowding the page.\n\n7. **Page 21:** The Babb offers chair with Austin standing and the lamp guarantee needs a clear visual separation. Ensure that the text and elements are legible and guide the viewer smoothly through the action.\n\n8. **Page 22:** The ledger false caption layout could use a cleaner presentation, especially to distinguish the fake caption from the real score. Use consistent fonts and sizes for easier readability.\n\n9",
+        "error": null
+      },
+      {
+        "slug": "the_architect",
+        "response": "**Architecture Critique: 390px Layout Plan for 9 Pages**\n\n**Issue Identification:**\n1. **Logical Coupling:** Page transitions between P12 launch and P13 wake involve tethers and hounds, suggesting overly complex interactions.\n2. **Visual Hierarchy:** Page P15 Red birthday's red-bag green-grip design is unclear, lacking visual cohesion.\n3. **Content Integrity:** Ledger on Page P22 caption discrepancy with Week4 score.\n4. **Readability:** HMB and Babb's interactions require detailed posture and depth, suggesting high cognitive load.\n5. **Layout Flexibility:** Limited room for text expansion without affecting legibility.\n\n** Recommendations:**\n1. **Page P12:** Simplify layout by reducing visual clutter using cleaner tethers and simpler hound imagery.\n2. **Page P13:** Clarify content with a cleaner, more focused image, possibly removing the wake scenario for clarity.\n3. **Page P15:** Standardize color scheme to improve readability and maintain brand consistency.\n4. **Page P22:** Correct ledger caption discrepancy to match Week4 score.\n5. **Page P21 & P23:** Ensure readability and consistency in posture and depth with a simpler, more approachable design.\n\n*Each change should be tested to ensure it maintains causality and legibility.*",
+        "error": null
+      }
+    ],
+    "synthesis": "### Synthesis and Recommendations\n\nBased on the assessments from The Pitching Coach and The Architect, the 390px layout plan faces challenges in visual cohesion, content integrity, and readability across various pages. Here are the synthesized recommendations:\n\n1. **Page 12:**\n   - **Suggestion:** Simplify the tethers and hound imagery to reduce visual clutter, ensuring a clearer focal point.\n   - **Action:** Replace the hound with a simpler icon and align the tethers more symmetrically.\n\n2. **Page 13:**\n   - **Suggestion:** Clarify the content without the wake scenario, focusing on the core elements.\n   - **Action:** Remove the wake and streamline the layout to keep the information clear and concise.\n\n3. **Page 15:**\n   - **Suggestion:** Standardize the color scheme and improve visual cohesion.\n   - **Action:** Use a neutral color palette and reposition the green-grip iron to ensure legibility and smooth integration with the Red bag.\n\n4. **Page 16:**\n   - **Suggestion:** Focus on readability and ensure clear distinction between the burger and archived receipt.\n   - **Action:** Increase font size for both elements and improve spacing to avoid overwhelming users.\n\n5. **Page 17:**\n   - **Suggestion:** Introduce a unique element to add value without overcrowding the page.\n   - **Action:** Insert a relevant graphic or a smaller, additional text element that helps contextualize the return gift scenario.\n\n6. **Page 21:**\n   - **Suggestion:** Enhance visual separation and readability in the offer and guarantee sections.\n   - **Action:** Clear the text elements and provide clear, logical separation between the chair offer and the standing figure.\n\n7. **Page 22:**\n   - **Suggestion:** Correct the ledger caption discrepancy and ensure consistency.\n   - **Action:** Update the ledger caption to match the Week4 score and use consistent font sizes and styles.\n\n8. **Page 23:**\n   - **Suggestion:** Ensure readability and consistency in posture and depth with a simpler design.\n   - **Action:** Simplify the layout, reduce text size, and ensure a uniform appearance to maintain causality and legibility.\n\n### Evidence\n- **Visual Cohesion:** The Architect's concern about logical coupling and visual hierarchy needs to be addressed for better reading clarity.\n- **Content Integrity:** The Architect's observation of the ledger discrepancy highlights the importance of consistency and accuracy.\n- **Readability:** The Pitching Coach advises on simplification and clarity, which are crucial for maintaining user engagement.\n\n### Next Steps\n- Conduct a pilot test for each recommendation across the affected pages.\n- Monitor user feedback and make adjustments as needed to ensure the layout meets the objectives and is user-friendly.\n\n---\n\n**Final Note:** The Closer retains the authority to finalize the layout changes after receiving any necessary feedback or further revisions from the relevant teams."
+  },
+  "accepted_consult_notes": [
+    "Use a single wake/tether detail, then the dry bank reverse. Keep the commissioned hull and old wreck distinct.",
+    "Give the archived card a dedicated legible insert. Stage the club with its green grip separate from the red monogrammed bag.",
+    "Separate chair and standing figure at different depths. Give the W4 document one full-width shot and Babb his own reaction."
+  ],
+  "declined_consult_notes": [
+    "Removing the wake would remove the cause of the flooding.",
+    "Correcting the fictional HOUSE VICTORY text would erase the central fraud discovery. The numerals come from the actual Week 4 scorecard.",
+    "The Closer consultation supplies staging advice. Steward acceptance and independent gates retain result authority."
+  ],
+  "files": {
+    "storyboard.html": "282b81e53777f51f9dea079119227607fe999cf9a2ec5a1b3e9ab205875a46f8",
+    "shots.json": "56687db10eb57f6f6c18926068a991e944a9b0a8e49fb5b83a8da4baa5178f6f",
+    "common-folios.jpg": "8eb228b550e42da5688353706a962faa382f1f587f16488c58cdf950647bf793",
+    "ending-proofs.jpg": "363604fe55ac7d29664f2df505ee2f6e1dda26f7e3fd4b05657547afce92a14b"
+  },
+  "repair_source_sha256": "9e921e65f991657cf7934685d2e4c04c01e031bebc1eee859bf92c0730448f22",
+  "prior_proof_receipt_sha256": "b7125aa063e647ad759ae02a17fef6b3e680ad364728055ad4d042db398175f6",
+  "frozen_manuscript_sha256": "692a98a3db538594ee04b3553c78738f95866fe2a1eaba74c8105969a87b6261",
+  "first_phone_proof_folios": [
+    "W12-P09",
+    "W12-P10",
+    "W12-P11",
+    "W12-P18",
+    "W12-P19",
+    "W12-P20",
+    "W12-P24",
+    "W12-P25",
+    "W12-P26"
+  ],
+  "composition_scope": "All eighteen matchup folios only. Outside these chapters sixteen issue folios still lack mobile composition proof.",
+  "retaken_folios": [
+    "W12-P12",
+    "W12-P13",
+    "W12-P15"
+  ],
+  "editorial_repair": {
+    "P12": "Manuscript remains as committed. The fitted case is visibly open before the landing.",
+    "P13": "Exact 80-word Inklings cut. Bobby sets the condition. Phillip shuts the case in the launch before the wake and tether shift focus to the dry repair.",
+    "P15": "Exact 77-word Inklings cut. The private invitation is recalled in reader copy. The guest crosses the threshold holding the separately tagged gift.",
+    "comparison": "All branch variants were generated again on the same Chrome production Mac."
+  },
+  "capture_sha256": {
+    "W12-P09_shared.jpg": "81a438048d12128a9222770629152d9756e76ab4e4d7b9239076e4c351d10749",
+    "W12-P10_shared.jpg": "04536593551a5517e7abcfd9475890d331fd2f287ccbce3c5adcd38375ea917a",
+    "W12-P11_away.jpg": "5abf82ddcfab904a935fb5b3046b69ceae6cba23bf15b99b084c0cfd4fdd92db",
+    "W12-P11_home.jpg": "50225f4bcdf205003444b4cd27b7d4d402d5cf3eb4132b2d3732b8872850a773",
+    "W12-P12_shared.jpg": "1c54554c906fa4e9f62f81d626096f3d52ff491b4ff923bc02e3942d7aba1ce1",
+    "W12-P13_shared.jpg": "b8aa23dedde096186c72b313460619127b4c3d658e08ec188918f380fa4a08c0",
+    "W12-P14_away.jpg": "c082cd7efd1810f14b4432172efd2dc3aaabb8a848432994788d7866504b5e6e",
+    "W12-P14_elimination.jpg": "5cf41625a845460589e015c0b3231ef8dfb87353d72969f4aa26f848e5aea286",
+    "W12-P14_home.jpg": "1e9ed0a638a0cfbf4d027cda6cdb15cafffb20f53cf66a53a718f16196e537cd",
+    "W12-P15_shared.jpg": "72cdc1f12c9fed9762926ee8fad0f0b501f8429bd02ab8b36f5ee7a3ddad8903",
+    "W12-P16_shared.jpg": "8beb6639bac93745d23c84f3a0ac52f63e99bbd28e79d0edffb0a1c4a2650acb",
+    "W12-P17_away.jpg": "05bfda4504b860ac6ef3353406b2ac3c5975055562db13bf9332c3b65d08ebf4",
+    "W12-P17_home.jpg": "d45b52ba7a5a29bf3a0a852d8b120d72ea80a8af086fd0b5b6b471fccacbd75c",
+    "W12-P17_under200.jpg": "fe91701490d47614fac03f9939dda92c94c4b234ec5d2b4471960527ae5722b0",
+    "W12-P18_shared.jpg": "4fbc69d3700b67b78a362f5c8535fac816bb6f1098c685b9c66237cb2681959a",
+    "W12-P19_shared.jpg": "e016ede16d58979168e72ee83184c2ddb80fa69d464592fb78f47f4550c3561c",
+    "W12-P20_away.jpg": "bf7ccbc66aa0ffc7807e1747854f80e339dfa420952fffab0330863421c3fe73",
+    "W12-P20_home.jpg": "57e43b139480272980cd7664c5f356046832504724c8b05445c7feac490430e3",
+    "W12-P21_shared.jpg": "2eadf1d968fb280786f8b589486b0ee1c8b7c8e287a54fa0cdac7786c5e681bb",
+    "W12-P22_shared.jpg": "779791e762892120ae7cc9c9a8b378256624ea4ca0336369a4aeba6657bfdd68",
+    "W12-P23_away.jpg": "efdeaa0c30d5157809c5a861dd1639a1ebf38bae3a66957d5fc1a403157b4994",
+    "W12-P23_home.jpg": "5bb56b56f03c148e52c1fff4b897ce0138fab5f5e9adb9eb926ce4c971295d31",
+    "W12-P24_shared.jpg": "df04e566dff663cd0a3e79cd63c3b644586da0c6894f29ad60b7597b59972619",
+    "W12-P25_shared.jpg": "ab4bf7a96004f719b26c6a2c989bcecdce1364809bbe0c5818ee2751bb45755a",
+    "W12-P26_away.jpg": "9748c46659657a5f11e96b495c3a492c3bb1833b2f8daf38c6c289d2b2777f15",
+    "W12-P26_home.jpg": "5761dbaf3dc6ad4f2988fd2f62d3d4881ddbc6d8de64822d910504009791d661"
+  },
+  "inspection": {
+    "state": "VISUALLY_INSPECTED_COMPOSITION_ONLY",
+    "all": [
+      "W12-P09",
+      "W12-P10",
+      "W12-P11",
+      "W12-P12",
+      "W12-P13",
+      "W12-P14",
+      "W12-P15",
+      "W12-P16",
+      "W12-P17",
+      "W12-P18",
+      "W12-P19",
+      "W12-P20",
+      "W12-P21",
+      "W12-P22",
+      "W12-P23",
+      "W12-P24",
+      "W12-P25",
+      "W12-P26"
+    ],
+    "observed": [
+      "G01 stream on left, two approaches, four-foot blocking and green sword. Final identity still requires exact mounts.",
+      "G02 the case is visibly open on arrival, closes after the host sets the condition; the bank reverse follows. In final art, draw two eyelines to the case and the third to Bobby’s feet; feature the replacement board after the tether tightens.",
+      "G03 threshold arrival and two owner markers precede the insult. The invitation is remembered in reader copy and is separate from the yellow tag.",
+      "G04 home branch keeps the analyst muted while the stain and napkin resolve hospitality. Away cuts to the single garden lap and the TV covered by the napkin.",
+      "G05 caption and score remain legible together before fee and reaction. The two endings use signature/coat and door/fold.",
+      "G06 rain, verge, wheel and coffee create separate interior/exterior cues. No exposed Manning, vehicle badge, signs or mapped route."
+    ],
+    "limits": "Inspect these as composition and type proofs. The source art style, anatomical detail, crop fidelity, geographic geometry and exposure remain subject to actual native image candidates and independent approval."
+  },
+  "phone_material": {
+    "matchup_pages": 18,
+    "common_phone_captures": 12,
+    "payoff_phone_captures": 14,
+    "branch_combinations": 144,
+    "folio_layout_checks": 2592,
+    "folio_width_css_px": 390,
+    "folio_raster": [
+      390,
+      693
+    ],
+    "native_final_png": 0,
+    "six_result_selections": 0,
+    "total_folios": 34,
+    "non_matchup_phone_proof_pending": 16
+  },
+  "new_pages_decision": "G01, G04 and G06 use two cuts per original folio. Reuse G01 stone and stream and G04 house axis; G06 remains an unplaced cab and terrain study. The phone proofs fit without additional pages.",
+  "source_documents": {
+    "frozen_manuscript_sha256": "692a98a3db538594ee04b3553c78738f95866fe2a1eaba74c8105969a87b6261",
+    "amended_crossbow_and_invitation_sha256": "9e921e65f991657cf7934685d2e4c04c01e031bebc1eee859bf92c0730448f22",
+    "review_context": "All 18 matchup pages; 16 remaining issue pages have no staged phone proof."
+  },
+  "character_authority": "See the companion whole-issue visual audit for all twelve actual owner crops, two historical primaries and source/provider-mount distinctions.",
+  "checks_against_source": "Exact common/home/away story and copy word limits were compared for all eighteen folios. The two conditional display modifiers were retained from the page packet."
+}

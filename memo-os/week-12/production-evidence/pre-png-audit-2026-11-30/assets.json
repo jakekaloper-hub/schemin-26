@@ -1,0 +1,260 @@
+{
+  "as_of_utc": "2026-11-30T16:50:49.269162+00:00",
+  "source_head": "e03f2356deabe795d9fc171a012d15088e7b8d93",
+  "source_scope": "Private originals at the twelve manifest Library identifiers, staged in a permission-restricted local tree at the registered relative paths. GitHub source availability at the pinned revision is separately represented in each row. No master uploaded.",
+  "summary": {
+    "exact_original_primary_bytes_verified": 12,
+    "existing_at_pinned_git_paths": 2,
+    "newly_recovered_from_library_for_private_staging": 10,
+    "jpeg_size_sha256_matches": 12,
+    "active_primary_authority_passes": 11,
+    "historical_primary_presentation_conflicts": 1,
+    "supported_live_provider_dry_run_action": "Only non-generating local negotiation and absent-receipt validation exposed for the registered route.",
+    "provider_invocations": 0,
+    "renderer_attachments_verified": 0
+  },
+  "checks": {
+    "primary_source_audit": "PRIMARY_BYTES_VERIFIED",
+    "source_byte_integrity": "PASS",
+    "six_pair_preflights": {
+      "G01": {
+        "ids": [
+          "CHAR-WILSON-LOOK",
+          "CHAR-JAKE-KALOPER"
+        ],
+        "byte_preflight": "PASS",
+        "registered_route_capability_check": {
+          "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+          "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+        },
+        "provider_receipt_evaluation": {
+          "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+          "reason": "PROVIDER_RECEIPT_REQUIRED",
+          "generation_eligible": false
+        }
+      },
+      "G02": {
+        "ids": [
+          "CHAR-BOBBY-MITCHELL",
+          "CHAR-PHILLIP-PITTS"
+        ],
+        "byte_preflight": "PASS",
+        "registered_route_capability_check": {
+          "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+          "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+        },
+        "provider_receipt_evaluation": {
+          "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+          "reason": "PROVIDER_RECEIPT_REQUIRED",
+          "generation_eligible": false
+        }
+      },
+      "G03": {
+        "ids": [
+          "CHAR-KEVIN-ZEEK",
+          "CHAR-ZACH-WILSON"
+        ],
+        "byte_preflight": "PASS",
+        "registered_route_capability_check": {
+          "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+          "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+        },
+        "provider_receipt_evaluation": {
+          "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+          "reason": "PROVIDER_RECEIPT_REQUIRED",
+          "generation_eligible": false
+        }
+      },
+      "G04": {
+        "ids": [
+          "CHAR-JORDAN-HOLLINGSHEAD",
+          "CHAR-BRANDON-PRYOR"
+        ],
+        "byte_preflight": "PASS",
+        "registered_route_capability_check": {
+          "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+          "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+        },
+        "provider_receipt_evaluation": {
+          "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+          "reason": "PROVIDER_RECEIPT_REQUIRED",
+          "generation_eligible": false
+        }
+      },
+      "G05": {
+        "ids": [
+          "CHAR-DAVID-BABB",
+          "CHAR-AUSTIN-BYARS"
+        ],
+        "byte_preflight": "PASS",
+        "registered_route_capability_check": {
+          "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+          "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+        },
+        "provider_receipt_evaluation": {
+          "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+          "reason": "PROVIDER_RECEIPT_REQUIRED",
+          "generation_eligible": false
+        }
+      },
+      "G06": {
+        "ids": [
+          "CHAR-BEN-WHIPPLE",
+          "CHAR-MANNING-WELTY"
+        ],
+        "byte_preflight": "PASS",
+        "registered_route_capability_check": {
+          "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+          "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+        },
+        "provider_receipt_evaluation": {
+          "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+          "reason": "PROVIDER_RECEIPT_REQUIRED",
+          "generation_eligible": false
+        }
+      }
+    },
+    "production_authorization": false,
+    "module_sources": {
+      "canon/characters/runtime/primary_source_audit.py": "3856fb79676bd1a0b5a77040219d9b8942c4c6c9",
+      "canon/characters/runtime/source_byte_integrity.py": "ccdc362900961adf8e1db5b4fb4e966663bd5f90",
+      "canon/characters/runtime/reference_authority.py": "d625ad79592dcdb0d740b4e3e7e80bb5d6114e5f",
+      "canon/characters/runtime/renderer_capabilities.py": "177157a8be69b133863b08d9b4ed3dfaf85b1ccc",
+      "canon/characters/runtime/provider_attachment_receipt.py": "c5600b9825c6abdc4cff3bd60ca5460b37f33d0e"
+    }
+  },
+  "characters": [
+    {
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "manifest_git_blob": "5f5a7311b68248b21b4a6eb7d4d1e30ae7cb3e10",
+      "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+      "size_bytes": 238145,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_AND_PINNED_GIT_PRIMARY",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-BEN-WHIPPLE",
+      "manifest_git_blob": "9cc7ab9354e25188858efd3988436424edbeac8f",
+      "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+      "size_bytes": 468673,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "manifest_git_blob": "860f76ff09c78ca5d089f55ae5c1423beec02bf1",
+      "sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+      "size_bytes": 558760,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "manifest_git_blob": "4f5e6ac1f4be24cb39f38f43e19419a10ff97250",
+      "sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+      "size_bytes": 767855,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-DAVID-BABB",
+      "manifest_git_blob": "e0be3e4ee544b95429a2328deaa66a5c2ac096d2",
+      "sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+      "size_bytes": 413410,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-JAKE-KALOPER",
+      "manifest_git_blob": "b1d9127086dcf15f116831541921e7f257a7ae12",
+      "sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+      "size_bytes": 765962,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "manifest_git_blob": "b00f33c5f203414306680f453b7546f99dfe0e3c",
+      "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+      "size_bytes": 481355,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "manifest_git_blob": "a8d6f5b4489ea491caffc767bbcc70278e8846a8",
+      "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+      "size_bytes": 474768,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-MANNING-WELTY",
+      "manifest_git_blob": "7378ea4256bb23363e68a5b6e332dfded7779b55",
+      "sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+      "size_bytes": 520546,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "manifest_git_blob": "549752edafea0b995faa975968e8b0fe02f9ffc0",
+      "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+      "size_bytes": 200005,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_AND_PINNED_GIT_PRIMARY",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    },
+    {
+      "character_id": "CHAR-WILSON-LOOK",
+      "manifest_git_blob": "6496b68b4afb27a83bf05a49cd20518645a59250",
+      "sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+      "size_bytes": 810974,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "GENERATION_BLOCKED",
+      "source_visual_hold": "ACTIVE_VISUAL_CANON_CONFLICT",
+      "next_action": "Resolve retired biped master against the current approved four-hoof centaur presentation with Character authority, then submit exact subject binding."
+    },
+    {
+      "character_id": "CHAR-ZACH-WILSON",
+      "manifest_git_blob": "b51fcdd6998bec820003b18808588541ca7a97cd",
+      "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+      "size_bytes": 508338,
+      "expected_size_and_sha256_match": true,
+      "source_status": "EXACT_PRIVATE_ORIGINAL_RECOVERED_GIT_PATH_WAS_ABSENT",
+      "registered_primary_presentation_authority": "REFERENCE_AUTHORITY_RESOLVED",
+      "source_visual_hold": null,
+      "next_action": "Resolve current separately governed appearance against the approved lineup/overrides and obtain a request-specific provider attachment and subject-binding receipt."
+    }
+  ]
+}

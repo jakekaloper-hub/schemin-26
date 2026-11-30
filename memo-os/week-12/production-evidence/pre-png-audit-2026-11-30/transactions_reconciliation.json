@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "league_id": 1417621,
+  "season": 2026,
+  "period": 12,
+  "captured_at_utc": "2026-11-30T16:53:40.501073+00:00",
+  "captured_at_et": "2026-11-30T11:53:40-05:00",
+  "status": "PRODUCER_RECONCILED_COMPLETED_MOVES_ONLY",
+  "source_revision": "e03f2356deabe795d9fc171a012d15088e7b8d93",
+  "source": {
+    "direct_espn_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=12",
+    "direct_http": 200,
+    "exact_bytes": 40417,
+    "body_sha256": "ffae21b9b39907c316b41d45fa4efaedf9da95efe4d7937663c0f2fb08ba2e06",
+    "owner_only_disk_readback_passed": true,
+    "source_storage": "Owner-only temporary staging. Native raw bodies, principal identifiers and private storage paths omitted.",
+    "flaim": {
+      "provider": "ESPN",
+      "mode": "explicit_week",
+      "league_id": 1417621,
+      "season_year": 2026,
+      "week": 12,
+      "limit": 100,
+      "rows": 24,
+      "full_receipt_published": false,
+      "window": {
+        "mode": "explicit_week",
+        "unit": "matchup_period",
+        "requested_week": 12,
+        "normalization": "none",
+        "weeks": [
+          12
+        ],
+        "provider_scoring_period_ids": [
+          12
+        ],
+        "start_date": null,
+        "end_date": null,
+        "date_bounds_kind": "unavailable",
+        "timezone": "America/New_York",
+        "returned_rows": 24
+      },
+      "prior_normalized_observation": "https://github.com/jakekaloper-hub/schemin-26/blob/e03f2356deabe795d9fc171a012d15088e7b8d93/memo-os/week-12/W12_MONDAY_TRUTH_PLANE_OBSERVATION_2026-11-30.json"
+    }
+  },
+  "method": {
+    "selection": "ESPN payload included 60 rows. Use transaction.scoringPeriodId == 12, not date limits. Flaim likewise selected week 12. All observed cross-source keys use the ESPN event id. Distinct event counts and item-leg counts are kept separate.",
+    "period_counts": {
+      "12": 56,
+      "13": 4
+    },
+    "earliest_proposed_utc": "2026-11-24T08:54:35.154000+00:00",
+    "latest_proposed_utc": "2026-11-29T18:09:55.146000+00:00",
+    "period13_excluded": {
+      "FUTURE_ROSTER|EXECUTED|LINEUP,LINEUP": 4
+    },
+    "validation": "For each shared event check ID, period, authoritative raw status / normalized status, transaction team ID, selected raw timestamp source, exact added/dropped roster player ID multisets, and add-to-team / drop-from-team direction. Check every raw-only leg type and team transfer direction. Monetary values, private personal identifiers and settlement were outside scope.",
+    "event_counting": "13 executed free-agent acquisitions (2 simple additions and 11 add/drop events), 3 executed waivers (all add/drop), 2 standalone drops. Total = 18 completed transactions, spanning 16 ADD legs and 16 DROP legs. Leg counts are not transaction counts."
+  },
+  "reconciliation": {
+    "raw_period12": 56,
+    "normalized_period12": 24,
+    "shared_events": 22,
+    "raw_only_events": 34,
+    "normalized_only_events": 2,
+    "shared_validation": {
+      "FREEAGENT|EXECUTED -> add|complete": {
+        "n": 13,
+        "player_add_drop_match": 13,
+        "team_id_match": 13,
+        "selected_timestamp_match": 13,
+        "direction_match": 13,
+        "all_matched": 13,
+        "leg_patterns": {
+          "ADD": 2,
+          "ADD,DROP": 11
+        }
+      },
+      "ROSTER|EXECUTED -> drop|complete": {
+        "n": 2,
+        "player_add_drop_match": 2,
+        "team_id_match": 2,
+        "selected_timestamp_match": 2,
+        "direction_match": 2,
+        "all_matched": 2,
+        "leg_patterns": {
+          "DROP": 2
+        }
+      },
+      "WAIVER|FAILED_PLAYERALREADYDROPPED -> waiver|failed": {
+        "n": 1,
+        "player_add_drop_match": 1,
+        "team_id_match": 1,
+        "selected_timestamp_match": 1,
+        "direction_match": 1,
+        "all_matched": 1,
+        "leg_patterns": {
+          "ADD,DROP": 1
+        }
+      },
+      "WAIVER|EXECUTED -> waiver|complete": {
+        "n": 3,
+        "player_add_drop_match": 3,
+        "team_id_match": 3,
+        "selected_timestamp_match": 3,
+        "direction_match": 3,
+        "all_matched": 3,
+        "leg_patterns": {
+          "ADD,DROP": 3
+        }
+      },
+      "WAIVER|FAILED_INVALIDPLAYERSOURCE -> waiver|failed": {
+        "n": 2,
+        "player_add_drop_match": 2,
+        "team_id_match": 2,
+        "selected_timestamp_match": 2,
+        "direction_match": 2,
+        "all_matched": 2,
+        "leg_patterns": {
+          "ADD,DROP": 2
+        }
+      },
+      "WAIVER|CANCELED -> waiver|canceled": {
+        "n": 1,
+        "player_add_drop_match": 1,
+        "team_id_match": 1,
+        "selected_timestamp_match": 1,
+        "direction_match": 1,
+        "all_matched": 1,
+        "leg_patterns": {
+          "ADD,DROP": 1
+        }
+      }
+    },
+    "raw_only": {
+      "event_count": 34,
+      "total_legs": 81,
+      "type": "ROSTER",
+      "status": "EXECUTED",
+      "all_legs_type": "LINEUP",
+      "all_from_to_team_identical": true,
+      "breakdown_by_legs": {
+        "1": 3,
+        "2": 27,
+        "3": 2,
+        "8": 1,
+        "10": 1
+      },
+      "fate": "Exclude from acquisitions, drops, waivers and trades. Relevant only to a lineup-change analysis."
+    },
+    "normalized_only": {
+      "count": 2,
+      "kind": "waiver",
+      "status": "pending",
+      "proposed_calendar_days_utc": {
+        "2026-11-25": 2
+      },
+      "in_raw_all_returned_periods": false,
+      "fate": "No completion inferred. Hold identities and claims out of material; eventual disposal unknown."
+    }
+  },
+  "confirmed_completed": {
+    "completed_events": 18,
+    "by_type": {
+      "free_agent_acquisition": 13,
+      "executed_waiver": 3,
+      "standalone_drop": 2
+    },
+    "gross_player_legs": {
+      "ADD": 16,
+      "DROP": 16
+    },
+    "trade_events_in_matched_completed_subset": 0,
+    "emittable_producer_facts": "As of the stated capture, both sources support these 18 completed roster transactions. These are source-verified planning figures, not signed release approval.",
+    "excluded_shared": {
+      "failed_waivers": 3,
+      "canceled_waivers": 1
+    },
+    "unsafe_claims": [
+      "56 pickups",
+      "24 completed moves",
+      "two pending claims succeeded",
+      "no additional future changes",
+      "34 missing acquisitions"
+    ]
+  },
+  "downstream": {
+    "P28": {
+      "current_aggregate_ready_for_editorial": true,
+      "final_release": false,
+      "requires": [
+        "refresh after Week 12 closes and review amendments",
+        "independent Steward/Fact Lock and page-level editorial QA"
+      ],
+      "fallback": "Verified aggregate may be staged; omit pending and unmatched claim details."
+    },
+    "P33": {
+      "current_week_owner_ledger": null,
+      "settlement": null,
+      "reason": "No authentic Week 12 Pittsy’s Book owner-issued ledger located in covered sources. Fantasy-platform roster transactions provide no Book evidence."
+    },
+    "P03": {
+      "commissioner_authored_note": null,
+      "reason": "No Week 12 commissioner-issued note identified. Production requests for a note and previous Commissioner folios cannot supply a new authorized quotation."
+    }
+  },
+  "coverage_search": {
+    "repo": "Current Week 12 branch, W11 adjacent source/owner ledger, scoped GitHub results and known specials.",
+    "project_library": "Recent project searches for Pittsy/Pitty/Week 12 produced no confirmed owner-issued ledger or authored note.",
+    "connected_drive": "Scoped filename search for Pittsy/Pitty, House Ledger and Commissioner since Nov 23 returned zero rows.",
+    "mac_project_sources": "Known local Schemin project folders plus scoped filename search for House/Commissioner documents found a Week 11 Book PNG only. A private character-canon custody directory contains no sports/House evidence. No outgoing message, general mail or unrelated account read.",
+    "limit": "Unindexed owner messages or documents with unrelated filenames could exist. No comprehensive absence or off-board claim."
+  }
+}
