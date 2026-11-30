@@ -21,7 +21,7 @@ test('timber contact optics are anchored to the actual immersed mesh and isolate
   [p.x,p.z,q.x,q.z].forEach((v,i)=>assert.ok(Math.abs(v-actual[i])<1e-6));
   for(const other of a.water.filter(x=>x!==w))assert.equal(other.material.uniforms.uTimberContact?.value??0,0);
   const f=w.material.fragmentShader;
-  for(const part of ['if(uTimberContact>.5)','vec2(21.,-16.4)','timberDistance*15.-uTime*1.8+timberAlong*9.','fwidth(timberPhase)','contactTint*=1.-.055*timberNear*bankFade','vec3(.052,.072,.059)*timberBand*timberCrest*bankFade'])assert.ok(f.includes(part),part);
+  for(const part of ['if(uTimberContact>.5)','vec2(21.,-16.4)','timberDistance*15.-uTime*1.8+timberAlong*9.','fwidth(timberPhase)','contactTint*=1.-.055*timberNear*bankFade','vec3(.052,.072,.059)*timberOpticalCrest*bankFade'])assert.ok(f.includes(part),part);
   const v=w.material.vertexShader;
   for(const part of ['uniform float uTimberContact;uniform vec4 uTimberSegment','if(uTimberContact>.5)','vec2(21.,-16.4)','timberDistance*2.6-uTime*1.8+timberAlong*2.4','p.z+=.008*timberEnvelope*timberBroadCrest*shoreHold'])assert.ok(v.includes(part),part);
   assert.equal(w.mesh.geometry.getAttribute('position').count,385);
@@ -32,7 +32,7 @@ test('timber contact optics are anchored to the actual immersed mesh and isolate
  }finally{a.dispose();}
 });
 
-// Independent CPU reference of the fragment-only mask, not a rendered/GPU assertion.
+// Independent CPU reference of the inherited fine fragment mask, not a rendered/GPU assertion.
 const smooth=(a,b,x)=>{const t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t);};
 function optics(x,z,time,footprint){
  const ax=-5,az=1,dx=5,dz=3;
@@ -45,7 +45,7 @@ function optics(x,z,time,footprint){
  const bank=1-smooth(.78,.99,Math.hypot(x/10.5,z/8.2));
  return {distance,darken:.055*near*bank,light:.072*band*crest*bank};
 }
-test('contact optical reference is bounded, moves on ordinary time, and vanishes off the existing timber',()=>{
+test('fine contact optical reference is bounded, moves on ordinary time, and vanishes off the existing timber',()=>{
  let samples=0,motion=0;
  for(let i=0;i<=40;i++)for(const sign of [-1,1])for(const offset of [0,.17,.27,.4,.55,.7,.85,1.2])for(const t of [0,1,3,8]){
   const x=-5+5*i/40-sign*offset*3/Math.sqrt(34),z=1+3*i/40+sign*offset*5/Math.sqrt(34);

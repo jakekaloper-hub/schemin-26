@@ -71,3 +71,38 @@ test('existing segment envelope excludes distant water and the original rim',()=
  }
  for(let i=0;i<48;i++){const a=i*2*Math.PI/48;assert.equal(relief(.5+.5*Math.cos(a),.5+.5*Math.sin(a),2,s),0);}
 });
+
+test('broad timber optics match physical phase and survive a coarser footprint without increasing the highlight cap',()=>{
+ const s=spec();
+ assert.match(fragment,/timberBroadPhase=timberDistance\*2\.6-uTime\*1\.8\+timberAlong\*2\.4;/);
+ assert.match(fragment,/timberBroadEnvelope=smoothstep\(\.22,\.48,timberDistance\)\s*\*\(1\.-smoothstep\(1\.,1\.85,timberDistance\)\)/);
+ assert.match(fragment,/timberBroadGain=1\.-smoothstep\(\.35,1\.15,fwidth\(timberBroadPhase\)\)/);
+ assert.match(fragment,/timberOpticalCrest=max\(timberBand\*timberCrest,\.32\*timberBroadEnvelope\*timberBroadCrest\)/);
+ // Execute the actual committed scalar fragment expressions, not a parallel
+ // reimplementation. Footprints are controlled CPU inputs, not GPU samples.
+ const start=fragment.indexOf('float timberBand='),end=fragment.indexOf('contactTint+=vec3(.052,.072,.059)*timberOpticalCrest');
+ assert.ok(start>=0&&end>start);
+ const code=fragment.slice(start,end).replace(/\/\/[^\n]*/g,'')
+  .replace('contactTint*=1.-.055*timberNear*bankFade;','')
+  .replace(/\bfloat\s+/g,'const ')
+  .replace('fwidth(timberPhase)','fineFootprint')
+  .replace('fwidth(timberBroadPhase)','broadFootprint');
+ const evaluate=new Function('timberDistance','timberAlong','uTime','fineFootprint','broadFootprint','smoothstep','sin','pow','max',
+  code+'return {fine:timberBand*timberCrest,combined:timberOpticalCrest};');
+ let active=0,peak=0,motion=0,samples=0;
+ for(let i=0;i<=40;i++)for(let j=0;j<=40;j++)for(const t of [0,.5,1,2,4,8]){
+  const distance=j*.05,along=i/40;
+  const e=(time,ff,bf)=>evaluate(distance,along,time,ff,bf,smooth,Math.sin,Math.pow,Math.max);
+  const close=e(t,.1,.1),medium=e(t,1.2,.35),far=e(t,1.2,1.2);
+  assert.ok(close.combined>=close.fine&&close.combined<=1&&close.combined>=0);
+  assert.equal(medium.fine,0);assert.equal(far.combined,0);
+  if(distance>=1.85)assert.equal(medium.combined,0);
+  assert.ok(Number.isFinite(medium.combined)&&medium.combined>=0&&medium.combined<=.32);
+  if(medium.combined>.001)active++;
+  peak=Math.max(peak,medium.combined);
+  motion=Math.max(motion,Math.abs(medium.combined-e(t+.5,1.2,.35).combined));samples++;
+ }
+ assert.ok(active>1000&&peak>.25&&motion>.1);
+ assert.deepEqual(s.phase,[2.6,1.8,2.4]);
+ console.log('TIMBER_BROAD_OPTICS_CPU',JSON.stringify({samples,mediumActive:active,peak,motion}));
+});

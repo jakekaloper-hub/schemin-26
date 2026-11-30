@@ -600,7 +600,16 @@ export function buildRegionalAssets(THREE, bindings, height) {
         float timberGain=1.-smoothstep(.35,1.15,fwidth(timberPhase));
         float timberCrest=pow(max(sin(timberPhase),0.),6.)*timberGain;
         contactTint*=1.-.055*timberNear*bankFade;
-        contactTint+=vec3(.052,.072,.059)*timberBand*timberCrest*bankFade;
+        // Match the existing broad physical wake so its moving optical response
+        // survives medium-distance inspection after the fine crest is unresolved.
+        // Both bands retain independent footprint filters and one intensity cap.
+        float timberBroadEnvelope=smoothstep(.22,.48,timberDistance)
+          *(1.-smoothstep(1.,1.85,timberDistance));
+        float timberBroadPhase=timberDistance*2.6-uTime*1.8+timberAlong*2.4;
+        float timberBroadGain=1.-smoothstep(.35,1.15,fwidth(timberBroadPhase));
+        float timberBroadCrest=pow(max(sin(timberBroadPhase),0.),2.)*timberBroadGain;
+        float timberOpticalCrest=max(timberBand*timberCrest,.32*timberBroadEnvelope*timberBroadCrest);
+        contactTint+=vec3(.052,.072,.059)*timberOpticalCrest*bankFade;
       }
       gl_FragColor=vec4(contactTint+lowSheen+quietEddy+rootSheen+contactLight+channelSheen,.92);
       }else if(uRiver>.5){
