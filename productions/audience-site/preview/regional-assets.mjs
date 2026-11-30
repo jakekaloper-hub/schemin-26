@@ -834,7 +834,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
         // its interior so age-fading vertical relief can rise above the pool.
         // This is water contact motion, not El Niño storm/weather animation.
         vertexShader:`uniform float uTime;uniform float uPhase;
-          varying float vFade;varying float vCrest;varying float vFoam;varying vec2 vRingDirection;
+          varying float vFade;varying float vCrest;varying float vFoam;varying vec2 vRingDirection;varying vec3 vRingWorld;
           #include <fog_pars_vertex>
           void main(){
             float progress=fract(uTime*.19+uPhase);
@@ -847,6 +847,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
             p.z+=.033*crest*pulse*pow(1.-progress,1.6);
             vCrest=crest;
             vRingDirection=normalize(position.xy);
+            vRingWorld=(modelMatrix*vec4(p,1.)).xyz;
             vFoam=.5+.5*sin(azimuth*9.-uTime*.56+uPhase*6.2831853);
             // Fade in at emission so a recycled ring never pops into view.
             vFade=smoothstep(0.,.12,progress)*pow(1.-progress,1.5);
@@ -855,7 +856,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
           #include <fog_vertex>
           }`,
         // Broken, feathered foam instead of a continuous uniform luminous hoop.
-        fragmentShader:`uniform float uLightLevel;varying float vFade;varying float vCrest;varying float vFoam;varying vec2 vRingDirection;
+        fragmentShader:`uniform float uLightLevel;varying float vFade;varying float vCrest;varying float vFoam;varying vec2 vRingDirection;varying vec3 vRingWorld;
           #include <fog_pars_fragment>
           void main(){
             // The interpolated unit direction is continuous at the ring seam.
@@ -872,6 +873,18 @@ export function buildRegionalAssets(THREE, bindings, height) {
             float feather=(.24+.76*vCrest)*smoothstep(0.,.70710678,vCrest);
             float alpha=.43*vFade*broken*feather;
             vec3 tint=vec3(.72,.91,.82)+vec3(.055,.045,.035)*vCrest*foamTint;
+            // Reuse the displaced surface's real slope, not a new light or water layer.
+            // Normalize derivative area before the angular degeneracy check.
+            vec3 ringDx=dFdx(vRingWorld),ringDy=dFdy(vRingWorld);
+            float ringArea=max(length(ringDx)*length(ringDy),1e-24);
+            vec3 ringFace=cross(ringDx,ringDy)/ringArea;
+            float ringFaceSize=length(ringFace);
+            vec3 ringNormal=ringFaceSize>.00001?ringFace/ringFaceSize:vec3(0.,1.,0.);
+            vec3 ringEye=normalize(cameraPosition-vRingWorld);
+            float ringSlope=clamp((1.-clamp(abs(ringNormal.y),0.,1.))*12.,0.,.32);
+            float ringGrazing=pow(1.-clamp(abs(dot(ringNormal,ringEye)),0.,1.),2.);
+            float ringFacet=ringSlope*(.35+.65*ringGrazing)*vCrest;
+            tint=clamp(tint+vec3(.055,.075,.062)*ringFacet,0.,1.);
             gl_FragColor=vec4(tint,alpha);
             gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>

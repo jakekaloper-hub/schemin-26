@@ -204,3 +204,67 @@ test('landing-ring foam uses a seam-safe angular footprint and retains resolved 
   for(const theta of [-Math.PI-1e-5,-Math.PI+1e-5,0,Math.PI-1e-5,Math.PI+1e-5])
     assert.ok(Math.abs(width(theta,.02)-9*Math.sin(.02))<1e-12);
 });
+
+const ringCross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const ringDot=(a,b)=>a.reduce((sum,x,i)=>sum+x*b[i],0);
+const ringClamp=(x,max=1)=>Math.max(0,Math.min(max,x));
+const ringNormal=(dx,dy)=>{
+  const area=Math.max(Math.hypot(...dx)*Math.hypot(...dy),1e-24);
+  const face=ringCross(dx,dy).map(x=>x/area),size=Math.hypot(...face);
+  return size>.00001?face.map(x=>x/size):[0,1,0];
+};
+const ringFacet=(dx,dy,eye,crown)=>{
+  const n=ringNormal(dx,dy),slope=ringClamp((1-ringClamp(Math.abs(n[1])))*12,.32);
+  const grazing=(1-ringClamp(Math.abs(ringDot(n,eye))))**2;
+  return slope*(.35+.65*grazing)*crown;
+};
+
+test('physical landing-ring crest shades from displaced world tangents, preserving alpha and existing water clock',()=>{
+  const a=build();
+  try{
+    for(const {material} of a.water.filter(w=>w.kind==='landing-ripple')){
+      const v=material.vertexShader,f=material.fragmentShader;
+      assert.ok(v.includes('vRingWorld=(modelMatrix*vec4(p,1.)).xyz'));
+      for(const s of [
+        'vec3 ringDx=dFdx(vRingWorld),ringDy=dFdy(vRingWorld)',
+        'float ringArea=max(length(ringDx)*length(ringDy),1e-24)',
+        'vec3 ringFace=cross(ringDx,ringDy)/ringArea',
+        'ringFaceSize>.00001?ringFace/ringFaceSize:vec3(0.,1.,0.)',
+        'vec3 ringEye=normalize(cameraPosition-vRingWorld)',
+        'float ringSlope=clamp((1.-clamp(abs(ringNormal.y),0.,1.))*12.,0.,.32)',
+        'float ringGrazing=pow(1.-clamp(abs(dot(ringNormal,ringEye)),0.,1.),2.)',
+        'float ringFacet=ringSlope*(.35+.65*ringGrazing)*vCrest',
+        'tint=clamp(tint+vec3(.055,.075,.062)*ringFacet,0.,1.)',
+        'float alpha=.43*vFade*broken*feather',
+        'gl_FragColor=vec4(tint,alpha)'
+      ])assert.ok(f.includes(s),s);
+      assert.doesNotMatch(f,/\buStorm\b|\buWeather\b/);
+    }
+    a.tick(3,{storm:0,weatherMode:'GLOBAL_CALM'});
+    assert.ok(a.water.every(w=>w.material.uniforms.uTime.value===3));
+  }finally{a.dispose();}
+});
+
+test('landing crest facet is scale-invariant, two-sided, finite and zero on flat or radial-edge water',()=>{
+  const eye=[0,1,0],a=[1,.27,0],b=[0,-.18,1];
+  const reference=ringFacet(a,b,eye,.75);
+  assert.ok(reference>0);
+  for(const s of [1e-6,1e-3,1,10,100])for(const t of [1e-6,.001,1,100]){
+    const dx=a.map(x=>x*s),dy=b.map(x=>x*t);
+    assert.ok(Math.abs(ringFacet(dx,dy,eye,.75)-reference)<1e-12);
+    assert.ok(Math.abs(ringFacet(dy,dx,eye,.75)-reference)<1e-12);
+  }
+  assert.equal(ringFacet([1,0,0],[0,0,1],eye,1),0);
+  assert.equal(ringFacet([0,0,0],[0,0,1],eye,1),0);
+  assert.equal(ringFacet([1,0,0],[2,1e-8,0],eye,1),0);
+  assert.equal(ringFacet(a,b,eye,0),0);
+  const normal=ringNormal(a,b);
+  const side=[normal[1],-normal[0],0],len=Math.hypot(...side);
+  assert.ok(ringFacet(a,b,side.map(x=>x/len),.75)>reference);
+  for(let i=0;i<=1000;i++){
+    const tilt=i/1000*2,theta=i*.37,view=[Math.cos(theta),Math.sin(theta),0];
+    const gain=ringFacet([1,tilt,0],[0,-tilt/2,1],view,Math.sin(Math.PI*i/1000));
+    assert.ok(Number.isFinite(gain)&&gain>=0&&gain<=.32);
+    assert.ok(.075*gain<=.024000000001);
+  }
+});
