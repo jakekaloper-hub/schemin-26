@@ -145,7 +145,7 @@
       "planning_candidate_id": "CAND-W12-SLOB-BACKYARD-RETREAT",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "environment design",
-      "shot_intent": "P18 wide yard master and Dark Horse arrival.",
+      "shot_intent": "Jordan's table and Dutch oven, Brandon rides Dark Horse into existing yard, TV audible from patio.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -170,7 +170,7 @@
       "planning_candidate_id": "CAND-W12-SLOB-BACKYARD-RETREAT",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "performance",
-      "shot_intent": "P19 same cooking/table axis during SEC argument.",
+      "shot_intent": "Ladle/remote SEC discussion on same table/cook/TV axis; TV muted.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -195,7 +195,7 @@
       "planning_candidate_id": "CAND-W12-SLOB-BACKYARD-RETREAT",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "editing",
-      "shot_intent": "P20 either requested comic payoff uses same footprint; any hoof marks temporary unless later accepted.",
+      "shot_intent": "Temporary chili shirt stain or tipped table and short hoofprint lap; no durable landscaping change.",
       "ending": "BOTH_CONDITIONAL_VARIANTS_HELD",
       "render_authorized": false
     }
@@ -212,5 +212,24 @@
     "geometry_verification_status": "PENDING_COMPARISON_OF_ACTUAL_MULTI_ANGLE_REFERENCES"
   },
   "render_authorized": false,
-  "canon_promotion": false
+  "canon_promotion": false,
+  "director_continuity_2026_11_30": {
+    "source": "memo-os/week-12/W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+    "status": "CANDIDATE_NOT_APPROVED",
+    "geometry": "Covered patio football TV, Dutch-oven cook station, Thanksgiving table and open lawn for Dark Horse arrival form one consistent scene; left/right must be established by actual references.",
+    "folio_shots": {
+      "W12-P18": "Jordan's table and Dutch oven, Brandon rides Dark Horse into existing yard, TV audible from patio.",
+      "W12-P19": "Ladle/remote SEC discussion on same table/cook/TV axis; TV muted.",
+      "W12-P20": "Temporary chili shirt stain or tipped table and short hoofprint lap; no durable landscaping change."
+    },
+    "weeks_1_11_memory_fences": [
+      "W11 beer delivery and rut remain on Hearthroad",
+      "Week 4 cave televisions do not date garden fixtures",
+      "No unsourced championship memorabilia"
+    ],
+    "access_status": "YARD_APPROACH_WIDE_REVERSE_UNVERIFIED; EXISTING_SCOPED_TECH_APPROVAL_APPLIES",
+    "independent_atlas_approval": false,
+    "reference_approved": false,
+    "render_authorized": false
+  }
 }
