@@ -9,13 +9,12 @@
     "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg"
   ],
   "approval_provenance": null,
-  "supersedes": "Older generic encounter staging for scene planning only; no active LOC/SUB changes.",
+  "supersedes": "Original W12 trap and confinement candidate superseded by founder-directed birthday/golf-club scene, retained as draft history only.",
   "blockers": [
-    "Cabin civil access and precise hill siting",
-    "Historical owner attribution for older LLC victories",
-    "No mechanism, construction or escape details",
-    "Exact siting and access unverified; no confinement design.",
-    "Independent Atlas validation and approved cinematic reference absent"
+    "Cabin approach and precise siting unverified",
+    "Interior reverse must match dark window, table, door, bag and loose six-iron",
+    "Week 12 result and 200-point gag threshold held until accepted scores",
+    "Independent cinematic references absent"
   ],
   "parent_context": {
     "id": "LOC-RED-RUINS",
@@ -35,9 +34,9 @@
   },
   "historical_existence": "Founder directive: existed throughout eleven-year Commonwealth history, revealed/documented in W12; exact build dates/owners/physical events not established",
   "three_layers": {
-    "physical": "Mossy hillside cabin, weather-worn stone/timber, consistent exterior approach, windows and warm gathering room; cold windy sunset; concealed fictional trapdoor only abstract, no operational design.",
-    "civil": "Private refuge within Red domain; forest/coastal exchange and storm preparation are existing regional texture. Propose ordinary shelter and invited gatherings, not a permanent detention institution.",
-    "memory": "2022 dominance and 2023 playoff reversal supply narrative pressure; 2025 Duckhook narrow defeat and 2026 W11 appointment inform current conversation. Historical game facts do not prove any took place here."
+    "physical": "Mossy secluded birthday cabin, fixed entry/hearth/table/dark window, warm sunset interior; distinct gift dome, golf bag and loose six-iron. No active trap or confinement.",
+    "civil": "Private birthday hospitality in Red Ruins domain; not a new detention institution.",
+    "memory": "W10 Duckhook birthday defeat and W11 Jackson chairmanship inform dialogue, not dated cabin history. Retired W12 trap remains historical draft only."
   },
   "four_era_development": [
     "2015–18: propose old hillside refuge with a simple stone base, no original builder identified.",
@@ -97,9 +96,17 @@
         "y": 440,
         "w": 222,
         "h": 40
+      },
+      {
+        "label": "golf bag and loose six-iron station",
+        "x": 432,
+        "y": 322,
+        "w": 53,
+        "h": 61,
+        "design_status": "PROPOSED_MATCH_REVERSE"
       }
     ],
-    "axis": "Exterior silhouette, hearth/window/table as visual anchors only; abstract composition, not an architectural floorplan or hidden mechanism.",
+    "axis": "Birthday cabin entrance, fixed hearth/table/dark window, Red's monogrammed golf bag and Duckhook's loose green-gripped six-iron; attached driver arm is a different object. Proposed relative layout not architectural survey.",
     "coordinate_space": "illustrative non-metric composition",
     "camera_anchors": [
       {
@@ -120,9 +127,9 @@
     ]
   },
   "shot_reference": {
-    "establishing": "Secluded hill cabin, warm windows from the existing approach.",
-    "detail": "Table and glasses, older wood and hearth; consistent eyelines.",
-    "interior_or_alternate": "Non-operational gathering-room composition only; no concealed-space layout."
+    "establishing": "Red's birthday cabin arrival; fixed window and entry.",
+    "detail": "Two glasses, burger gift, Week 10 scorecard, golf bag, loose iron separate from attached arm.",
+    "interior_or_alternate": "Window/table/hearth/door/golf bag continuity for non-graphic P17. Trap is superseded."
   },
   "folio_bindings": [
     {
@@ -145,7 +152,7 @@
       "planning_candidate_id": "CAND-W12-RED-SPECIAL-CABIN",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "environment design",
-      "shot_intent": "P15 exterior approach establishes seclusion and existing cabin.",
+      "shot_intent": "Birthday invitation and ribboned burger dome with two glasses; distinct loose iron near golf bag.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -169,7 +176,7 @@
       "planning_candidate_id": "CAND-W12-RED-SPECIAL-CABIN",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "performance",
-      "shot_intent": "P16 same window/hearth/table orientation supports friendly toast and rising doubt.",
+      "shot_intent": "Toast and Week 10 scorecard under burger china; keep the same table, door and dark window.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -193,7 +200,7 @@
       "planning_candidate_id": "CAND-W12-RED-SPECIAL-CABIN",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "editing",
-      "shot_intent": "P17 preserve both possible outcomes without physical trap design or permanent confinement promotion.",
+      "shot_intent": "Red victory returns iron intact; Duckhook victory breaks bag and shows non-graphic six-iron grip in dark-window reflection; no trap.",
       "ending": "BOTH_CONDITIONAL_VARIANTS_HELD",
       "render_authorized": false
     }
@@ -214,5 +221,24 @@
     "receipt": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior.json",
     "image": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg",
     "scope": "Two consistent result-neutral illustrative camera angles. Derived from the set packet, inspected exterior and current Founder cut. Independent Atlas and cinematic-reference approval pending."
+  },
+  "director_continuity_2026_11_30": {
+    "source": "memo-os/week-12/W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+    "status": "CANDIDATE_NOT_APPROVED",
+    "geometry": "Birthday cabin entrance, fixed hearth/table/dark window, Red's monogrammed golf bag and Duckhook's loose green-gripped six-iron; attached driver arm is a different object.",
+    "folio_shots": {
+      "W12-P15": "Birthday invitation and ribboned burger dome with two glasses; distinct loose iron near golf bag.",
+      "W12-P16": "Toast and Week 10 scorecard under burger china; keep the same table, door and dark window.",
+      "W12-P17": "Red victory returns iron intact; Duckhook victory breaks bag and shows non-graphic six-iron grip in dark-window reflection; no trap."
+    },
+    "weeks_1_11_memory_fences": [
+      "W10 Duckhook birthday/208.76–127.67 score is external rivalry memory",
+      "W11 Jackson LLC takeover is not cabin history",
+      "Old W12 trap/captivity candidate retired"
+    ],
+    "access_status": "PRIVATE_CABIN_SITING_AND_INTERIOR_REVERSE_UNVERIFIED",
+    "independent_atlas_approval": false,
+    "reference_approved": false,
+    "render_authorized": false
   }
 }
