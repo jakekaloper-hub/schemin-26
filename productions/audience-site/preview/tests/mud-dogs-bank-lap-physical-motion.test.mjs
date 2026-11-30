@@ -109,3 +109,30 @@ test('Calm weather never freezes water; pause, static batching and disposal rema
   assert.equal(JSON.stringify(atlas),originals[0]);
   assert.equal(JSON.stringify(bindings),originals[1]);
 });
+
+test('Broader bank lap improves sampled physical coverage without increasing the cap or moving the rim',()=>{
+  const a=build(),swamp=a.water.find(w=>w.kind==='swamp');
+  const shader=swamp.material.vertexShader;
+  assert.match(shader,/lapBroadCrest=pow\(max\(sin\(lapPhase-\(lapRadius-\.90\)\*37\.\),0\.\),2\.\)/);
+  assert.match(shader,/lapCrest=max\(lapCrest,\.65\*lapBroadCrest\)/);
+  const uv=swamp.mesh.geometry.getAttribute('uv');
+  let fineCount=0,broadCount=0,peak=0;
+  for(let i=0;i<uv.count;i++)for(let k=0;k<24;k++){
+    const u=uv.getX(i),v=uv.getY(i),t=k*.25;
+    const x=(u-.5)*2,y=(v-.5)*2,r=Math.hypot(x,y),angle=Math.atan2(y,x);
+    const band=smooth(.76,.84,r)*(1-smooth(.94,.99,r));
+    const phase=r*55-t*2.15-1.7+.43*Math.sin(angle*7+t*.27);
+    const broken=.55+.45*Math.sin(angle*11-t*.43);
+    const fine=shorelineLap(u,v,t);
+    const broad=.010*band*broken*.65*Math.max(Math.sin(phase-(r-.90)*37),0)**2;
+    const combined=Math.max(fine,broad);
+    assert.ok(Number.isFinite(combined)&&combined>=fine&&combined<=.010000001);
+    if(r<=.76||r>=.99)assert.equal(combined,0);
+    if(fine>.0001)fineCount++;
+    if(combined>.0001)broadCount++;
+    peak=Math.max(peak,combined);
+  }
+  assert.ok(broadCount>fineCount*1.25,'Broad crest reaches more existing bank vertex-time samples');
+  assert.ok(peak>.005);
+  a.dispose();
+});

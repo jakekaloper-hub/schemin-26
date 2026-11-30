@@ -187,6 +187,10 @@ export function buildRegionalAssets(THREE, bindings, height) {
                 +.43*sin(lapAngle*7.+uTime*.27);
               float lapBreak=.55+.45*sin(lapAngle*11.-uTime*.43);
               float lapCrest=pow(max(sin(lapPhase),0.),3.);
+              // Broader physical crest for the inherited coarse near-bank ring.
+              // Align at r=.90; keep fine peaks, original envelope and cap.
+              float lapBroadCrest=pow(max(sin(lapPhase-(lapRadius-.90)*37.),0.),2.);
+              lapCrest=max(lapCrest,.65*lapBroadCrest);
               p.z+=.010*lapBand*lapBreak*lapCrest;
             }
             // Root ripples physically affect only the existing swamp mesh.
