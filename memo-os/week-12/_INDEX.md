@@ -19,7 +19,7 @@ Direct ESPN and Flaim agree on all six score pairs and undecided winner flags. A
 | His Majesty's Blood | 175.64 | The LLC | 124.04 |
 | Seven Deadly Chins | 123.86 | El Niño | 130.54 |
 
-El Niño leads Seven Deadly Chins by 6.68 in the Game of the Week **candidate**. Dr. Duckhook has 208.44 against Red Leopards' 167.12. These are live scores and not accepted results. [Monday source observation](W12_MONDAY_MORNING_LIVE_DATA_2026-11-30.json)
+El Niño leads Seven Deadly Chins by 6.68 in the Game of the Week **candidate**. Dr. Duckhook has 208.44 against Red Leopards' 167.12. These are live scores and not accepted results. [Monday source observation](W12_MONDAY_MORNING_LIVE_DATA_2026-11-30.json). The [Monday Bullpen production brief](W12_MONDAY_BULLPEN_PRODUCTION_BRIEF_2026-11-30.md) and [six-game editorial and production delta](W12_MONDAY_EDITORIAL_PRODUCTION_DELTA_2026-11-30.md) route the next work through the existing W12 plan.
 
 ## Sunday Sports Desk · November 29, 3:11 p.m. Eastern
 
