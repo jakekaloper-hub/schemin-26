@@ -263,18 +263,17 @@
       ],
       "status": "WAITING_EXTERNAL",
       "latest_evidence": {
-        "ref": "memo-os/week-12/W12_SUNDAY_AFTERNOON_LIVE_DATA_2026-11-29.json",
-        "observed_at": "2026-11-29T20:11:07Z",
+        "ref": "memo-os/week-12/W12_MONDAY_MORNING_LIVE_DATA_2026-11-30.json",
+        "observed_at": "2026-11-30T15:45:14Z",
         "status": "PROVISIONAL_LIVE",
-        "score_parity": "12/12 ESPN and Flaim",
+        "score_parity": "12/12",
         "starter_sums": "12/12",
-        "standing_parity": "12/12",
-        "week12_flaim_transactions": 24,
-        "raw_transaction_coverage": "QA_RETURNED",
+        "standing_record_parity": "12/12",
         "final_outcomes": 0,
-        "steward_ack": "UNAVAILABLE"
+        "steward_ack": "UNAVAILABLE",
+        "editorial_delta": "memo-os/week-12/W12_MONDAY_EDITORIAL_PRODUCTION_DELTA_2026-11-30.md"
       },
-      "next_action": "Maintain Sunday/Monday provider observations; reconcile raw transactions, preserve source lineage and route the supplemental handoff to the existing independent Steward. Promote outcomes only after final provider evidence and signed Fact Lock."
+      "next_action": "Continue Monday provider intake and independent preproduction tasks. Refresh after Carolina–Tampa Bay; obtain direct result parity, transaction resolution and Steward validation before Fact Lock and W12-09 outcome changes."
     },
     {
       "id": "W12-09",
