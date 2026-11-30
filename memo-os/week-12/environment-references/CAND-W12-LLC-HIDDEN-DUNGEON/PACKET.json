@@ -10,16 +10,15 @@
   "approval_provenance": null,
   "supersedes": "Older generic encounter staging for scene planning only; no active LOC/SUB changes.",
   "blockers": [
-    "Exact parent/route access, distinct from Jackson",
-    "Document and memorabilia attribution",
-    "No engineered confinement detail, no new institutional authority",
-    "Parent and access provisional; no duplicate Jackson office or fabricated asset transfer.",
-    "Independent Atlas validation and approved cinematic reference absent"
+    "LLC parent identity and quay route are registered, but subterranean office exact entry/depth is NOT verified",
+    "P23 public league-facing reveal demands distinct existing-site and time transition approval",
+    "Keep private anti-Duckhook negotiation and sealed envelope out of public scene",
+    "No independent cinematic image approval or three-angle physical proof"
   ],
   "parent_context": {
     "id": "LOC-LLC-BOARDROOM",
     "region": "REG-INNER-SEA-LITTORAL",
-    "route": null,
+    "route": "ROUTE-INNER-SEA-QUAY",
     "structural_reference": {
       "path": "world/environment-references/plates/LOC-LLC-BOARDROOM/STRUCTURAL_PLATE.svg",
       "blob_sha": "7fded4af467299b6d0fbad47d0978c8e15073f3e",
@@ -34,9 +33,9 @@
   },
   "historical_existence": "Founder directive: existed throughout eleven-year Commonwealth history, revealed/documented in W12; exact build dates/owners/physical events not established",
   "three_layers": {
-    "physical": "Older stone interior, later timber fittings, practical lamps, archive wall, desk and rival board. Parent and internal access remain unresolved; no technical confinement layout.",
+    "physical": "Private older stone archive/service-level office proposed within LLC Mercantile Boardroom's existing property. Desk, lamp, offered chair, archive wall, guarantee, score card and Duckhook rival board; no surveyed underground depth, door or confinement mechanism. Never Jackson.",
     "civil": "Commercial-institutional domain, Inner Sea shipping, warehousing and clerical texture; propose historical recordkeeping and private meetings, not Jackson CEO office or an independent political state.",
-    "memory": "Institutional memory spans league era change and narrow 2025 rivalry. Keep W2 repair uncertainty at boardroom, W3 storm barriers at Storm City, W11 takeover at Jackson. Current HMB belt remains HMB's; no automatic title or asset transfer."
+    "memory": "W2 boardroom damage remains at boardroom; W3 Storm City barriers there; W11 Duckhook corporate takeover took place at Jackson, not here; HMB Week 4 genuine 177.32–138.87 under fictional caption."
   },
   "four_era_development": [
     "2015–18: propose longstanding stone archive volume, undated fittings and older record-storage function, no owner or original builder established.",
@@ -91,7 +90,7 @@
         "h": 61
       }
     ],
-    "axis": "Abstract visual zones only, no entrances, confinement mechanisms, escape routes or technical layout. Office is not Jackson.",
+    "axis": "Candidate Babb private old stone archive/office within LLC Mercantile Boardroom property (Inner Sea), NOT Jackson. Chair, lamp, desk, hidden guarantee date, Week 4 score and rival board remain fixed; depth/entrance unverified. P23 public release not inside private office.",
     "coordinate_space": "illustrative non-metric composition",
     "camera_anchors": [
       {
@@ -138,7 +137,7 @@
       "planning_candidate_id": "CAND-W12-LLC-HIDDEN-DUNGEON",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "environment design",
-      "shot_intent": "P21 reveal established archive/office and invited champion.",
+      "shot_intent": "Visitor chair hides guarantee's date; standing Austin with his Belt sees post-ouster date.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -163,7 +162,7 @@
       "planning_candidate_id": "CAND-W12-LLC-HIDDEN-DUNGEON",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "performance",
-      "shot_intent": "P22 same desk, archive and sightline through negotiation.",
+      "shot_intent": "Invented HOUSE VICTORY caption lifted over real W4 HMB 177.32 vs LLC 138.87, sealed retainer envelope private.",
       "ending": "RESULT_NEUTRAL",
       "render_authorized": false
     },
@@ -188,9 +187,20 @@
       "planning_candidate_id": "CAND-W12-LLC-HIDDEN-DUNGEON",
       "planning_override_scope": "previs only; never pass CAND to active venue compiler",
       "lead": "editing",
-      "shot_intent": "P23 late-bound alliance or fictional betrayal; no legal/canon consequence inferred.",
+      "shot_intent": "Private office agreement for either branch; HMB-win public reveal LATER only after scene/location cut. No witness or Duckhook learns private deal.",
       "ending": "BOTH_CONDITIONAL_VARIANTS_HELD",
-      "render_authorized": false
+      "render_authorized": false,
+      "conditional_public_reveal": {
+        "condition": "HMB_WIN_AND_FACT_LOCK",
+        "candidate_existing_venue": "LOC-LEAGUE-CHAMBER",
+        "approval": "UNAPPROVED",
+        "time_cut_required": true,
+        "possible_existing_routes": [
+          "ROUTE-INNER-SEA-QUAY",
+          "ROUTE-PORT-BASIN-CONNECTOR"
+        ],
+        "private_agreement_public": false
+      }
     }
   ],
   "qa": {
@@ -204,5 +214,24 @@
     "geometry_verification_status": "PENDING_COMPARISON_OF_ACTUAL_MULTI_ANGLE_REFERENCES"
   },
   "render_authorized": false,
-  "canon_promotion": false
+  "canon_promotion": false,
+  "director_continuity_2026_11_30": {
+    "source": "memo-os/week-12/W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+    "status": "CANDIDATE_NOT_APPROVED",
+    "geometry": "Candidate Babb private old stone archive/office within LLC Mercantile Boardroom property (Inner Sea), NOT Jackson. Chair, lamp, desk, hidden guarantee date, Week 4 score and rival board remain fixed; depth/entrance unverified.",
+    "folio_shots": {
+      "W12-P21": "Visitor chair hides guarantee's date; standing Austin with his Belt sees post-ouster date.",
+      "W12-P22": "Invented HOUSE VICTORY caption lifted over real W4 HMB 177.32 vs LLC 138.87, sealed retainer envelope private.",
+      "W12-P23": "Private office agreement for either branch; HMB-win public reveal LATER only after scene/location cut. No witness or Duckhook learns private deal."
+    },
+    "weeks_1_11_memory_fences": [
+      "W2 boardroom repair question remains at original room",
+      "W3 barriers at LLC Storm City",
+      "W11 corporate ouster occurred in Duckhook's Jackson executive office; Babb still fantasy manager"
+    ],
+    "access_status": "PARENT_APPROACH_INNER_SEA_QUAY; PRIVATE_OFFICE_INTERIOR_THRESHOLD_UNVERIFIED",
+    "independent_atlas_approval": false,
+    "reference_approved": false,
+    "render_authorized": false
+  }
 }
