@@ -1731,13 +1731,14 @@ export function buildRegionalAssets(THREE, bindings, height) {
       vertexShader:`
         #include <fog_pars_vertex>
         uniform float uTime;attribute float aPhase;attribute float aEdge;attribute vec3 aTint;
-        varying vec3 vTint;varying float vEdge;
+        varying vec3 vTint;varying float vEdge;varying vec3 vPadPosition;
         void main(){
           vTint=aTint;vEdge=aEdge;
           float drift=.075*sin(uTime*.35+aPhase)+.025*sin(uTime*.79+aPhase*1.71);
           vec3 p=position;
           p.x+=drift;p.z+=drift*.57;
           p.y+=.010*sin(uTime*.90+aPhase)+.009*aEdge*sin(uTime*.52+aPhase*1.30);
+          vPadPosition=p;
           vec4 mvPosition=modelViewMatrix*vec4(p,1.);
           gl_Position=projectionMatrix*mvPosition;
           #include <fog_vertex>
@@ -1745,8 +1746,19 @@ export function buildRegionalAssets(THREE, bindings, height) {
         }`,
       fragmentShader:`
         #include <fog_pars_fragment>
-        uniform float uLightLevel;varying vec3 vTint;varying float vEdge;
-        void main(){gl_FragColor=vec4(vTint*(.94-.08*vEdge),1.);
+        uniform float uLightLevel;varying vec3 vTint;varying float vEdge;varying vec3 vPadPosition;
+        void main(){
+          // Existing rim bob bends each fan. Shade its actual displaced face
+          // without changing the flat baseline, silhouette or contact wake.
+          vec3 padDx=dFdx(vPadPosition),padDy=dFdy(vPadPosition);
+          vec3 padFace=cross(padDx/max(length(padDx),1.e-20),padDy/max(length(padDy),1.e-20));
+          float padArea=length(padFace);
+          float padRelief=1.;
+          if(padArea>.00001){
+            vec3 padLight=normalize(vec3(.55,.78,.30));
+            padRelief=clamp(1.+.65*(abs(dot(padFace/padArea,padLight))-padLight.y),.88,1.12);
+          }
+          gl_FragColor=vec4(vTint*(.94-.08*vEdge)*padRelief,1.);
           gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>

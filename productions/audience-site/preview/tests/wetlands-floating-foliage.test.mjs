@@ -101,3 +101,60 @@ test('one GPU draw owns the inherited surface detail, disposes once, and introdu
  a.dispose();a.dispose();
  assert.equal(materialDisposals,1);assert.equal(geometryDisposals,1);
 });
+
+
+// CPU mirror of displaced-face lighting, on inherited fan positions and indices.
+function padFaceEvidence(positions,phases,edges,indices){
+ const sub=(a,b)=>a.map((v,i)=>v-b[i]);
+ const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+ const unit=a=>{const n=Math.hypot(...a);return n>1e-20?a.map(v=>v/n):[0,0,0];};
+ const light=unit([.55,.78,.30]);
+ const relief=(a,b)=>{
+   const face=cross(unit(a),unit(b)),area=Math.hypot(...face);
+   if(area<=.00001)return 1;
+   const facing=Math.abs(face.reduce((sum,v,i)=>sum+v*light[i],0)/area);
+   return Math.max(.88,Math.min(1.12,1+.65*(facing-light[1])));
+ };
+ const point=(j,t,flat=false)=>{
+   const p=phases[j],drift=.075*Math.sin(t*.35+p)+.025*Math.sin(t*.79+p*1.71);
+   const bob=.010*Math.sin(t*.90+p)+(flat?0:.009*edges[j]*Math.sin(t*.52+p*1.30));
+   return [positions[j*3]+drift,positions[j*3+1]+bob,positions[j*3+2]+drift*.57];
+ };
+ let min=1,max=1,flatError=0,windingError=0,samples=0;
+ const extrema=Array.from({length:indices.length/3},()=>[1,1]);
+ for(let i=0;i<48;i++){
+   const t=i*.37;
+   for(let j=0;j<indices.length;j+=3){
+     const [a,b,c]=indices.slice(j,j+3);
+     const p=point(a,t),u=sub(point(b,t),p),v=sub(point(c,t),p);
+     const gain=relief(u,v);
+     min=Math.min(min,gain);max=Math.max(max,gain);
+     windingError=Math.max(windingError,Math.abs(gain-relief(v,u)));
+     const f=point(a,t,true);
+     flatError=Math.max(flatError,Math.abs(1-relief(sub(point(b,t,true),f),sub(point(c,t,true),f))));
+     const e=extrema[j/3];e[0]=Math.min(e[0],gain);e[1]=Math.max(e[1],gain);samples++;
+   }
+ }
+ return {min,max,flatError,windingError,samples,animatedFaces:extrema.filter(e=>e[1]-e[0]>.001).length,degenerate:relief([0,0,0],[0,0,0])};
+}
+
+test('floating pad shading follows actual displaced fan faces without altering flat tint or winding',()=>{
+ const a=build();
+ try{
+   const f=floaters(a),v=f.material.vertexShader,s=f.material.fragmentShader;
+   assert.match(v,/vPadPosition=p;/);
+   assert.match(s,/dFdx\(vPadPosition\),padDy=dFdy\(vPadPosition\)/);
+   assert.match(s,/padArea>\.00001/);
+   assert.match(s,/padRelief=clamp\(1\.\+\.65\*\(abs\(dot\(padFace\/padArea,padLight\)\)-padLight\.y\),\.88,1\.12\)/);
+   assert.match(s,/vTint\*\(\.94-\.08\*vEdge\)\*padRelief/);
+   const g=f.geometry;
+   const e=padFaceEvidence(Array.from(g.getAttribute('position').array),Array.from(g.getAttribute('aPhase').array),Array.from(g.getAttribute('aEdge').array),Array.from(g.getIndex().array));
+   assert.equal(e.samples,5184);
+   assert.ok(e.min>=.88&&e.max<=1.12&&e.min<.99&&e.max>1.01);
+   assert.ok(e.flatError<1e-12&&e.windingError<1e-12);
+   // Near-perpendicular faces may show very little variation; require broad coverage.
+   assert.ok(e.animatedFaces>=100);
+   assert.equal(e.degenerate,1);
+   console.log('PAD_FACE_LIGHT_CPU',JSON.stringify(e));
+ }finally{a.dispose();}
+});
