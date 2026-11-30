@@ -578,6 +578,17 @@ export function buildRegionalAssets(THREE, bindings, height) {
       // Keep the old water footprint and root-wake/perimeter masks unchanged.
       contactTint*=1.-.072*canopyShade*bankFade;
       vec3 contactLight=vec3(.09,.12,.073)*bankCrest*bankOpticalGain*bankBreakup*bankMask*uBankContact;
+      // Channel-only wider contact light follows the existing physical bank ridge.
+      // Independent signed-distance filtering keeps it visible after fine glints
+      // become unresolved, without changing the swamp or the original intensity cap.
+      if(uChannel>.5){
+        float channelBankBroadGain=1.-smoothstep(.35,1.15,fwidth(bankDistance/.075));
+        float channelBankBroadRidge=1.-smoothstep(0.,.075,abs(bankDistance));
+        float channelBankBroadHold=smoothstep(.76,.84,bankRadius)
+          *(1.-smoothstep(.94,.99,bankRadius));
+        float channelBankBroadOptical=.32*channelBankBroadRidge*channelBankBroadGain*channelBankBroadHold;
+        contactLight=max(contactLight,vec3(.09,.12,.073)*channelBankBroadOptical*bankBreakup*uBankContact);
+      }
       // Illustrative surface reflectance grows at grazing view angles.
       // Camera-facing tint affects only the EXISTING wetland material branch;
       // no water boundary, current, clock input, or lighting authority changes.

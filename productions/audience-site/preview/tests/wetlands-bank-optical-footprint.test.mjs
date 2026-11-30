@@ -42,3 +42,60 @@ test('signed distance footprint preserves resolved crest motion and rejects coar
  assert.ok(coarse/n>.95);assert.ok(motion>.1);
  console.log('bank distance samples',n,'coarse suppressed',coarse,'resolved temporal change',motion);
 });
+
+test('channel-only broad bank optics follow the physical ridge with bounded independent filtering',()=>{
+ const bindings=[{id:'LOC-MUD-DOGS-SWAMP',anchor:[42,0,16],canonStatus:'PERMANENT_CANON'}];
+ const a=buildRegionalAssets(THREE,bindings,()=>2);
+ try{
+  const channel=a.water.find(w=>w.kind==='channel'),swamp=a.water.find(w=>w.kind==='swamp');
+  assert.equal(channel.material.uniforms.uChannel.value,1);
+  assert.equal(swamp.material.uniforms.uChannel.value,0);
+  const f=channel.material.fragmentShader,v=channel.material.vertexShader;
+  assert.match(v,/channelBankRidge=1\.-smoothstep\(0\.,\.075,abs\(channelBankDistance\)\)/);
+  assert.match(v,/channelBankHold=smoothstep\(\.76,\.84,channelDistance\)\s*\*\(1\.-smoothstep\(\.94,\.99,channelDistance\)\)/);
+  assert.match(f,/if\(uChannel>\.5\)\{\s*float channelBankBroadGain=/);
+  assert.match(f,/channelBankBroadGain=1\.-smoothstep\(\.35,1\.15,fwidth\(bankDistance\/\.075\)\)/);
+  assert.match(f,/contactLight=max\(contactLight,vec3\(\.09,\.12,\.073\)\*channelBankBroadOptical\*bankBreakup\*uBankContact\)/);
+  assert.doesNotMatch(v,/channelBankBroadGain|channelBankBroadOptical/);
+  verifyBroadBank(f);
+  assert.equal(a.worldMutationAllowed,false);
+ }finally{a.dispose();}
+});
+
+function verifyBroadBank(fragment){
+ const start=fragment.indexOf('float channelBankBroadGain=');
+ const end=fragment.indexOf('contactLight=max(contactLight,',start);
+ assert.ok(start>=0&&end>start);
+ const scalar=fragment.slice(start,end).replace(/\bfloat\s+/g,'const ');
+ const broad=new Function('bankDistance','bankRadius','smoothstep','abs','fwidth',
+   scalar+'return channelBankBroadOptical;');
+ const distance=(x,y,t)=>{
+  const angle=Math.atan2(y,x);
+  return Math.hypot(x,y)-(.90+Math.sin(angle*9+t*.31)*.009+Math.sin(angle*17-t*.20)*.006);
+ };
+ let samples=0,mediumActive=0,peak=0,motion=0;
+ for(let i=0;i<96;i++)for(const radius of [.74,.76,.80,.84,.88,.90,.92,.94,.97,.99,1])for(const time of [0,.7,2,4,8,12]){
+  const angle=i*Math.PI/48,x=radius*Math.cos(angle),y=radius*Math.sin(angle);
+  const at=(h,t)=>{
+   const d=distance(x,y,t);
+   const footprint=Math.abs(distance(x+h,y,t)-d)+Math.abs(distance(x,y+h,t)-d);
+   const fine=(1-smooth(0,.022,Math.abs(d)))*(1-smooth(.35,1.15,footprint/.022))
+     *smooth(.73,.84,radius)*(1-smooth(.955,.995,radius));
+   const wide=broad(d,radius,smooth,Math.abs,()=>footprint/.075);
+   return {fine,wide,combined:Math.max(fine,wide)};
+  };
+  const near=at(.002,time),medium=at(.04,time),far=at(.20,time);
+  assert.ok(near.combined>=near.fine&&near.combined<=1);
+  assert.ok(medium.wide>=0&&medium.wide<=.32);
+  if(radius<=.76||radius>=.99)assert.equal(medium.wide,0);
+  if(medium.wide>medium.fine+.001)mediumActive++;
+  assert.equal(far.wide,0);
+  peak=Math.max(peak,medium.wide);
+  motion=Math.max(motion,Math.abs(medium.wide-at(.04,time+.5).wide));
+  samples++;
+ }
+ assert.equal(samples,6336);
+ // This measures the small signed-distance wobble alone, before existing breakup modulation.
+ assert.ok(mediumActive>1000&&peak>.15&&motion>.008);
+ console.log('CHANNEL_BROAD_BANK_CPU',JSON.stringify({samples,mediumActive,peak,motion}));
+}
