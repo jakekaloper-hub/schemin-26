@@ -17,11 +17,12 @@ const crest=(radial,time,phase)=>{
   return .033*envelope*pulse*(1-progress)**1.6;
 };
 const birthRamp=progress=>{const t=Math.max(0,Math.min(1,progress/.12));return t*t*(3-2*t);};
+const edgeRamp=crown=>{const t=Math.max(0,Math.min(1,crown/.70710678));return t*t*(3-2*t);};
 const alpha=(radial,time,phase,azimuth)=>{
   const progress=(time*.19+phase)%1;
   const crown=Math.sin(Math.PI*radial);
   const foam=.5+.5*Math.sin(azimuth*9-time*.56+phase*Math.PI*2);
-  return .43*birthRamp(progress)*(1-progress)**1.5*(.30+.70*foam**1.5)*(.24+.76*crown);
+  return .43*birthRamp(progress)*(1-progress)**1.5*(.30+.70*foam**1.5)*(.24+.76*crown)*edgeRamp(crown);
 };
 
 test('four inherited landing rings have one bounded physically subdivided crest each',()=>{
@@ -55,6 +56,7 @@ test('four inherited landing rings have one bounded physically subdivided crest 
     assert.match(w.material.vertexShader,/p\.xy\*=\.55\+progress\*2\.65/);
     assert.match(w.material.vertexShader,/float crest=sin\(radial\*3\.14159265\)/);
     assert.match(w.material.vertexShader,/vFade=smoothstep\(0\.,\.12,progress\)\*pow\(1\.-progress,1\.5\)/);
+    assert.match(w.material.fragmentShader,/float feather=\(\.24\+\.76\*vCrest\)\*smoothstep\(0\.,\.70710678,vCrest\)/);
     assert.match(w.material.fragmentShader,/float alpha=\.43\*vFade\*broken\*feather/);
     assert.equal(w.material.depthWrite,false);
   }
@@ -125,5 +127,33 @@ test('landing foam is continuous at each phase wrap and reaches the original opa
     assert.equal(birthRamp(.12),1);
     for(const progress of [.12,.25,.5,.75,.99])assert.equal(birthRamp(progress),1);
     assert.ok(alpha(.5,.2/.19,0,0)>.01,'existing foam remains visible after emission');
+  }finally{a.dispose();}
+});
+
+test('landing foam fades to transparent at both physical radial boundaries without dimming the central crest',()=>{
+  const a=build();
+  try{
+    for(const {material} of a.water.filter(w=>w.kind==='landing-ripple')){
+      assert.match(material.fragmentShader,/smoothstep\(0\.,\.70710678,vCrest\)/);
+      const phase=material.uniforms.uPhase.value;
+      for(const time of [.7,1.3,2.9,4.1])for(const angle of [-2.3,0,1.1,Math.PI]){
+        assert.ok(alpha(0,time,phase,angle)<1e-10);
+        assert.ok(alpha(1,time,phase,angle)<1e-10);
+        assert.ok(alpha(.0001,time,phase,angle)<1e-6);
+        assert.ok(alpha(.9999,time,phase,angle)<1e-6);
+      }
+    }
+    // The inherited four radial subdivisions interpolate the vertex crest.
+    const samples=Array.from({length:5},(_,i)=>Math.sin(Math.PI*i/4));
+    let previous=0;
+    for(let i=0;i<=1000;i++){
+      const r=i/1000,j=Math.min(3,Math.floor(r*4)),f=r*4-j;
+      const crown=samples[j]*(1-f)+samples[j+1]*f;
+      const original=.24+.76*crown,filtered=original*edgeRamp(crown);
+      assert.ok(filtered>=0&&filtered<=original);
+      if(r>=.25&&r<=.75)assert.equal(filtered,original);
+      if(r<=.5)assert.ok(filtered>=previous-1e-12);
+      previous=filtered;
+    }
   }finally{a.dispose();}
 });

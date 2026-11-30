@@ -858,7 +858,8 @@ export function buildRegionalAssets(THREE, bindings, height) {
           #include <fog_pars_fragment>
           void main(){
             float broken=.30+.70*pow(vFoam,1.5);
-            float feather=.24+.76*vCrest;
+            // Fade the inner and outer physical annulus edges without dimming its crown.
+            float feather=(.24+.76*vCrest)*smoothstep(0.,.70710678,vCrest);
             float alpha=.43*vFade*broken*feather;
             vec3 tint=vec3(.72,.91,.82)+vec3(.055,.045,.035)*vCrest*vFoam;
             gl_FragColor=vec4(tint,alpha);
