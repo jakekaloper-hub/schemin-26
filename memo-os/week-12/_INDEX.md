@@ -6,6 +6,21 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## Monday morning Sports Desk · November 30, 10:45 a.m. Eastern
+
+Direct ESPN and Flaim agree on all six score pairs and undecided winner flags. All twelve starter sums match their team totals; twelve standing records match. The Monday kickoff is still outstanding.
+
+| Away | Score | Home | Score |
+|---|---:|---|---:|
+| ObiWan Jacoby | 97.12 | D0nkey K0ng | 117.04 |
+| Three Dreaded Snake | 168.75 | Mud Dogs | 118.62 |
+| Dr. Duckhook | 208.44 | Red Leopards | 167.12 |
+| The Chili Cheesers | 131.07 | Slob on my Dobb | 107.34 |
+| His Majesty's Blood | 175.64 | The LLC | 124.04 |
+| Seven Deadly Chins | 123.86 | El Niño | 130.54 |
+
+El Niño leads Seven Deadly Chins by 6.68 in the Game of the Week **candidate**. Dr. Duckhook has 208.44 against Red Leopards' 167.12. These are live scores and not accepted results. [Monday source observation](W12_MONDAY_MORNING_LIVE_DATA_2026-11-30.json)
+
 ## Sunday Sports Desk · November 29, 3:11 p.m. Eastern
 
 All six Week 12 matchups were live. Direct ESPN and Flaim agreed on all twelve scores and winner flags. All twelve starting lineups summed to their team scores. Records and seeds matched the morning snapshot.
