@@ -107,13 +107,14 @@ export function buildRegionalAssets(THREE, bindings, height) {
         navigable:false,routeIds:[],principalCharacters:[]};
     }
   }
-  function waterMaterial(kind,color){
-    const wetlandPolarGLSL=`float wetlandPolarAngle(float y,float x){
+  // Shared finite polar phase for all regional water and landing-ring shaders.
+  const wetlandPolarGLSL=`float wetlandPolarAngle(float y,float x){
           // GLSL atan(y,x) is undefined for x=0. Keep cardinal axes finite,
           // including the exact disk center, before applying existing masks.
           if(x==0.)return sign(y)*1.5707963267948966;
           return atan(y,x);
         }`;
+  function waterMaterial(kind,color){
     // Local candidate current direction/speed: visualization only, no new hydrology canon.
     const wetland=kind==='swamp'||kind==='channel';
     const flow=kind==='channel'?new THREE.Vector2(-.034,.013):kind==='swamp'?new THREE.Vector2(.012,-.009):new THREE.Vector2(0,0);
@@ -758,7 +759,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
       vec2 wakeAngleGradient=vec2(-wakeUv.y,wakeUv.x)/max(dot(wakeUv,wakeUv),.00001);
       float wakePhaseFootprint=abs(6.*dot(wakeAngleGradient,dFdx(wakeUv))+28.*dFdx(impactRadius))
         +abs(6.*dot(wakeAngleGradient,dFdy(wakeUv))+28.*dFdy(impactRadius));
-      float wakeSpoke=pow(max(sin(atan(wakeUv.y,wakeUv.x)*6.+impactRadius*28.-uTime*1.64),0.),12.)
+      float wakeSpoke=pow(max(sin(wetlandPolarAngle(wakeUv.y,wakeUv.x)*6.+impactRadius*28.-uTime*1.64),0.),12.)
         *(1.-smoothstep(.35,1.15,wakePhaseFootprint));
       float wakeBreakPhase=impactRadius*37.-uTime*2.28+vUv.x*19.;
       float wakeBreak=.5+.5*sin(wakeBreakPhase);
@@ -844,11 +845,12 @@ export function buildRegionalAssets(THREE, bindings, height) {
         vertexShader:`uniform float uTime;uniform float uPhase;
           varying float vFade;varying float vCrest;varying float vFoam;varying vec2 vRingDirection;varying vec3 vRingWorld;
           #include <fog_pars_vertex>
+          ${wetlandPolarGLSL}
           void main(){
             float progress=fract(uTime*.19+uPhase);
             float radial=clamp((length(position.xy)-.89)/.11,0.,1.);
             float crest=sin(radial*3.14159265);
-            float azimuth=atan(position.y,position.x);
+            float azimuth=wetlandPolarAngle(position.y,position.x);
             float pulse=.70+.30*sin(azimuth*7.-uTime*.42+uPhase*6.2831853);
             vec3 p=position;
             p.xy*=.55+progress*2.65;

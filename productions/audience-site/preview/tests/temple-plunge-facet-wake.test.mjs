@@ -49,7 +49,7 @@ test('Temple receiving-pool optical wake is geometrically sourced, local, with o
   'wakePhaseFootprint=abs(6.*dot(wakeAngleGradient,dFdx(wakeUv))+28.*dFdx(impactRadius))',
   '+abs(6.*dot(wakeAngleGradient,dFdy(wakeUv))+28.*dFdy(impactRadius))',
   '*(1.-smoothstep(.35,1.15,wakePhaseFootprint))',
-  'wakeSpoke=pow(max(sin(atan(wakeUv.y,wakeUv.x)*6.+impactRadius*28.-uTime*1.64),0.),12.)',
+  'wakeSpoke=pow(max(sin(wetlandPolarAngle(wakeUv.y,wakeUv.x)*6.+impactRadius*28.-uTime*1.64),0.),12.)',
   'wakeField=smoothstep(.20,.34,impactRadius)',
   'wakeAmplitude=mix(sqrt(wakeBreak),.6366197724,smoothstep(.35,1.15,fwidth(wakeBreakPhase)))',
   'wakeGlint=wakeSpoke*wakeAmplitude*wakeField',
@@ -133,4 +133,24 @@ test('rotating wake footprint is finite at center, seam-safe and retains resolve
  }
  assert.ok(coarse/total>.9,coarse+'/'+total);
  assert.ok(peak>.45&&change>.2);
+});
+
+test('plunge wake is finite on exact polar axes including the masked center',()=>{
+ const a=build();
+ try{
+  const f=a.water.find(w=>w.kind==='pool').material.fragmentShader;
+  const m=f.match(/float wetlandPolarAngle\(float y,float x\)\{([\s\S]*?)\}/);
+  assert.ok(m);
+  const angle=new Function('y','x','sign','atan',m[1]);
+  const strict=(y,x)=>x===0?NaN:Math.atan2(y,x);
+  const phase=(y,x,t)=>angle(y,x,Math.sign,strict)*6+Math.hypot(x,y)*28-t*1.64;
+  for(const [y,x] of [[0,0],[.4,0],[-.4,0],[0,1],[0,-1]])for(const t of [0,.43,1.7,8.1]){
+   const p=phase(y,x,t),expected=Math.atan2(y,x)*6+Math.hypot(x,y)*28-t*1.64;
+   assert.ok(Number.isFinite(p)&&Math.abs(p-expected)<1e-12);
+   const r=Math.hypot(x,y);
+   const masked=Math.max(Math.sin(p),0)**12*smooth(.20,.34,r)*(1-smooth(.59,.76,r));
+   assert.ok(Number.isFinite(masked));
+   if(r===0)assert.equal(masked,0);
+  }
+ }finally{a.dispose();}
 });

@@ -268,3 +268,25 @@ test('landing crest facet is scale-invariant, two-sided, finite and zero on flat
     assert.ok(.075*gain<=.024000000001);
   }
 });
+
+test('landing-ring crest and foam preserve angular motion at exact cardinal axes',()=>{
+ const a=build();
+ try{
+  for(const {material} of a.water.filter(w=>w.kind==='landing-ripple')){
+   const v=material.vertexShader;
+   assert.match(v,/float azimuth=wetlandPolarAngle\(position\.y,position\.x\)/);
+   const m=v.match(/float wetlandPolarAngle\(float y,float x\)\{([\s\S]*?)\}/);
+   assert.ok(m);
+   const angle=new Function('y','x','sign','atan',m[1]);
+   const strict=(y,x)=>x===0?NaN:Math.atan2(y,x);
+   const phase=material.uniforms.uPhase.value;
+   for(const [y,x] of [[.89,0],[-.89,0],[1,0],[-1,0],[0,1],[0,-1]])for(const t of [0,.43,1.7,8.1]){
+    const theta=angle(y,x,Math.sign,strict),expected=Math.atan2(y,x);
+    assert.ok(Number.isFinite(theta)&&Math.abs(theta-expected)<1e-12);
+    const pulse=.70+.30*Math.sin(theta*7-t*.42+phase*6.2831853);
+    const foam=.5+.5*Math.sin(theta*9-t*.56+phase*6.2831853);
+    assert.ok(pulse>=.399999&&pulse<=1.000001&&foam>=0&&foam<=1);
+   }
+  }
+ }finally{a.dispose();}
+});
