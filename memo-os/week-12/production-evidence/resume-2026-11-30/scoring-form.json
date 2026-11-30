@@ -1,0 +1,150 @@
+{
+  "folio": "W12-P30",
+  "classification": "HISTORICAL_TYPE_REHEARSAL",
+  "authoritative_week12_ranks": null,
+  "through_week": 11,
+  "sporting_scope": "Through November 24, after Week 11. All current 2026 Week 12 result fields remain held.",
+  "sources": {
+    "w11_form": "memo-os/week-11/preproduction/W11_FINAL_SCORING_FORM_70_30_2026-11-24.json",
+    "source_git_blob": "d7f8f3c359bdad0d9c7d072d5eed02cfcdb1409e",
+    "independent_history": "memo-os/week-12/W12_TWELVE_OWNER_W1_W11_SPORTS_CHRONOLOGY_2026-11-25.json",
+    "history_sha256": "adf5585e678a548f54b6197c9e0b4940e3b737a24a32fb89bcbefa698a816fb8",
+    "w12_typed_bindings": "memo-os/week-12/production-evidence/pre-png-audit-2026-11-30/data_bindings.json",
+    "bindings_sha256": "e055dd8845f72d29946c15c5e2d28f42b9b1da179821782c40cb794a60e5b701",
+    "w12_binding": "/page_bindings/7"
+  },
+  "arithmetic": "Unrounded 70% of season PPG plus 30% of latest score. Compare exact numerators for rank; show two decimals in this study and four in the data. Equal exact values need the desk’s tie determination.",
+  "verification": {
+    "independently_summed_team_weeks": 132,
+    "team_totals_match_w11_points_for": 12,
+    "week11_scores_match": 12,
+    "rounded_ppg_match": 12,
+    "four_decimal_indices_match": 12,
+    "ranks_match": 12,
+    "test_methods_passed": 3,
+    "cases": "Authorized shaped fixture with and without rank movement; missing/undecided/nonfinite/inconsistent/duplicate rows; absent method or Steward signoff; exact ties versus display rounding. No simulated Week 12 values retained."
+  },
+  "rows": [
+    {
+      "team_id": 12,
+      "team": "Dr. Duckhook",
+      "form_rank": 1,
+      "season_points_for": "1625.16",
+      "week_score": "173.01",
+      "season_ppg": "147.7418",
+      "index_70_30": "155.3223"
+    },
+    {
+      "team_id": 8,
+      "team": "His Majesty's Blood",
+      "form_rank": 2,
+      "season_points_for": "1620.15",
+      "week_score": "168.20",
+      "season_ppg": "147.2864",
+      "index_70_30": "153.5605"
+    },
+    {
+      "team_id": 3,
+      "team": "Slob on my Dobb",
+      "form_rank": 3,
+      "season_points_for": "1738.85",
+      "week_score": "138.86",
+      "season_ppg": "158.0773",
+      "index_70_30": "152.3121"
+    },
+    {
+      "team_id": 9,
+      "team": "El Niño",
+      "form_rank": 4,
+      "season_points_for": "1584.63",
+      "week_score": "134.60",
+      "season_ppg": "144.0573",
+      "index_70_30": "141.2201"
+    },
+    {
+      "team_id": 4,
+      "team": "The LLC",
+      "form_rank": 5,
+      "season_points_for": "1576.85",
+      "week_score": "127.60",
+      "season_ppg": "143.3500",
+      "index_70_30": "138.6250"
+    },
+    {
+      "team_id": 5,
+      "team": "D0nkey K0ng",
+      "form_rank": 6,
+      "season_points_for": "1541.57",
+      "week_score": "129.75",
+      "season_ppg": "140.1427",
+      "index_70_30": "137.0249"
+    },
+    {
+      "team_id": 7,
+      "team": "The Chili Cheesers",
+      "form_rank": 7,
+      "season_points_for": "1518.31",
+      "week_score": "133.52",
+      "season_ppg": "138.0282",
+      "index_70_30": "136.6757"
+    },
+    {
+      "team_id": 10,
+      "team": "Mud Dogs",
+      "form_rank": 8,
+      "season_points_for": "1332.61",
+      "week_score": "151.26",
+      "season_ppg": "121.1464",
+      "index_70_30": "130.1805"
+    },
+    {
+      "team_id": 11,
+      "team": "Seven Deadly Chins",
+      "form_rank": 9,
+      "season_points_for": "1474.28",
+      "week_score": "117.66",
+      "season_ppg": "134.0255",
+      "index_70_30": "129.1158"
+    },
+    {
+      "team_id": 6,
+      "team": "Three Dreaded Snake",
+      "form_rank": 10,
+      "season_points_for": "1405.20",
+      "week_score": "125.74",
+      "season_ppg": "127.7455",
+      "index_70_30": "127.1438"
+    },
+    {
+      "team_id": 2,
+      "team": "Red Leopards",
+      "form_rank": 11,
+      "season_points_for": "1499.31",
+      "week_score": "94.80",
+      "season_ppg": "136.3009",
+      "index_70_30": "123.8506"
+    },
+    {
+      "team_id": 1,
+      "team": "ObiWan Jacoby",
+      "form_rank": 12,
+      "season_points_for": "1468.30",
+      "week_score": "83.79",
+      "season_ppg": "133.4818",
+      "index_70_30": "118.5743"
+    }
+  ],
+  "lettering": {
+    "html": "P30-week11-lettering.html",
+    "html_sha256": "ed63b219ca7c75244304103d7106def3c4886adaf2527203bd04a95e7b0bb565",
+    "image": "P30-week11-lettering.jpg",
+    "sha256": "65c9d47c389a6189e144b3cb05858d6ba0a1eafc07384c2b7167beeb7eb987f0",
+    "width": 390,
+    "height": 693,
+    "readback": "Chrome screenshot from the connected studio Mac. Visually inspected all twelve rows, all three numeric columns, dated heading and footer; all fit on one folio."
+  },
+  "week12_handoff": "After the existing method approval and authenticated Steward acceptance/Fact Lock, supply the six actual final matchups, complete twelve-team postweek points and receipt references in the projection documented in scoring_form.py. Apply movement only with accepted W11 comparator. Rebind prior inputs if accepted stat corrections change the earlier reporting window. Final page approval and native proof remain independent.",
+  "replay": "python memo-os/week-12/production-evidence/resume-2026-11-30/scoring_form.py",
+  "calculate_after_approval": "python memo-os/week-12/production-evidence/resume-2026-11-30/scoring_form.py --accepted-input <normalized-accepted-input.json>",
+  "negative_controls": "python memo-os/week-12/production-evidence/resume-2026-11-30/test_scoring_form.py"
+}

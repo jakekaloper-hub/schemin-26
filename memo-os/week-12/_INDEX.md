@@ -6,6 +6,10 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## November 30 · Monday Bullpen resume
+
+The working manuscripts now carry the clearing’s two injury endings, the birthday cabin’s under-200 ending and Austin’s losing $14 ticket in Babb’s office. An independent reader checked the revisions. All six Week 12 outcomes remain open. The 12:52 p.m. Eastern check matched all twelve scores across ESPN and Flaim. [Six working chapters](W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md) · [Conditional phone storyboard](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Bullpen receipt](production-evidence/resume-2026-11-30/closer.json) · [Editorial readback](production-evidence/resume-2026-11-30/second-reader.json) · [34-page composition audit](production-evidence/resume-2026-11-30/composition-pass.json) · [Source capture](production-evidence/resume-2026-11-30/sports.json)
+
 ## November 30 · Current Week 12 production decision
 
 [Readiness against the existing Memo OS](W12_MEMO_OS_READINESS_2026-11-30.md) · [Active task plan](W12_FOUNDER_PRODUCTION_EXECUTION_PLAN_2026-11-25.json) · [Physical inventory check](production-evidence/memo-os-readiness-2026-11-30/physical.json). Preproduction continues. Sports, editorial, reference and native release gates have separate owners. The prior audit below records the earlier checkpoint.

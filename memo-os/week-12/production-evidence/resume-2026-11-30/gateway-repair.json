@@ -1,0 +1,115 @@
+{
+  "schema": "schemin26.week12.gateway-repair.v1",
+  "base_pr_head": "1cb50f72c35660bc2c8c90d29a0bd84e59930f8f",
+  "entry_point": "data-gateway/refresh_espn_snapshot.py",
+  "scheduled_workflow": ".github/workflows/espn-cold-standby.yml",
+  "change": "Append mMatchupScore to the existing single ESPN request. Retain the provider payload in latest.data, the five original views, the validation and freshness fields, and the two-file persistence workflow. Record score coverage, the transport-body SHA-256 and a replayable data SHA-256 in matching envelope and manifest metadata.",
+  "pre_patch_durable_source": {
+    "branch": "data/live",
+    "commit": "6c9c9f27a514b17a089fb06f5de36d4915be8cf6",
+    "source": "sports.json#/durable_gateway_readback",
+    "current_scores_present": 0,
+    "scheduled_sides": 12
+  },
+  "paired_provider_observation": {
+    "method": "Compare the five-view and six-view GETs recursively, including old dictionary keys, original list items, cardinalities and values. Compare weekly scores against the dedicated scoring view.",
+    "legacy_fields_or_values_changed": 0,
+    "team_counts": [
+      12,
+      12
+    ],
+    "schedule_entry_counts": [
+      84,
+      84
+    ],
+    "season": 2026,
+    "matchup_period": 12,
+    "scoring_periods_for_matchup": [
+      12
+    ]
+  },
+  "live_read_only_rehearsal": {
+    "method": "Run revised gateway.main() with one real ESPN GET in a private temporary directory. Independently reread the saved transport body, latest.json, and manifest.json. Verify SHA-256 of both the wire body and the replayable JSON, compare all retained data to the provider body and check the manifest against the complete envelope metadata.",
+    "verified": true,
+    "captured": "2026-11-30T18:00:15.341594+00:00",
+    "source": {
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTeam&view=mRoster&view=mMatchup&view=mSettings&view=mStatus&view=mMatchupScore",
+      "http_date": "Mon, 30 Nov 2026 18:00:14 GMT",
+      "bytes": 11699867,
+      "body_sha256": "4b08b01c34c6e6249a0080907828ffffa6c398f4e0ce08b78e7ded941c8fbfd0",
+      "data_sha256": "a5b3a824b3487fd34bd3db4ac23d773b99d1bee6f914c038302ff8071d8c1467",
+      "data_serialization": "UTF-8 JSON in provider field order, separators comma/colon, ensure_ascii=True"
+    },
+    "coverage": {
+      "scoring_period": 12,
+      "matchup_period": 12,
+      "matchups_returned": 6,
+      "team_sides_returned": 12,
+      "current_scores_present": 12
+    },
+    "games": [
+      {
+        "id": 67,
+        "away_id": 1,
+        "away_points": 97.12,
+        "home_id": 5,
+        "home_points": 117.04,
+        "winner": "UNDECIDED"
+      },
+      {
+        "id": 68,
+        "away_id": 6,
+        "away_points": 168.75,
+        "home_id": 10,
+        "home_points": 118.62,
+        "winner": "UNDECIDED"
+      },
+      {
+        "id": 69,
+        "away_id": 12,
+        "away_points": 208.44,
+        "home_id": 2,
+        "home_points": 167.12,
+        "winner": "UNDECIDED"
+      },
+      {
+        "id": 70,
+        "away_id": 7,
+        "away_points": 131.07,
+        "home_id": 3,
+        "home_points": 107.34,
+        "winner": "UNDECIDED"
+      },
+      {
+        "id": 71,
+        "away_id": 8,
+        "away_points": 175.64,
+        "home_id": 4,
+        "home_points": 124.04,
+        "winner": "UNDECIDED"
+      },
+      {
+        "id": 72,
+        "away_id": 11,
+        "away_points": 123.86,
+        "home_id": 9,
+        "home_points": 130.54,
+        "winner": "UNDECIDED"
+      }
+    ],
+    "teams": 12,
+    "schedule_entries": 84
+  },
+  "scoring_reconciliation": {
+    "source": "sports.json#/producer_observation",
+    "scores_matched": 12,
+    "game_ids_and_winner_flags_matched": 6,
+    "provider_finals": 0
+  },
+  "tests": {
+    "command": "python -m unittest discover -s tests -p 'test_data_gateway_snapshot*.py'",
+    "passed": 19,
+    "persistence_integration_with_disposable_git_remote": 4
+  },
+  "custody": "This is a private pre-deployment rehearsal. The last inspected durable data/live archive still has zero current-period score fields. The scheduled workflow must run a revision containing the repair and return a verified durable commit before score evidence can be routed as archive custody. Independent Steward acceptance and Fact Lock remain open."
+}

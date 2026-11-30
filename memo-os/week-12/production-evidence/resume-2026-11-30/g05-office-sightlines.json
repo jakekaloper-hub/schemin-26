@@ -1,0 +1,55 @@
+{
+  "scope": "Result-neutral camera/prop visibility study for P21–P23, in the candidate office only. No entrance, real measurements, added venue relationship or adopted Atlas geometry.",
+  "proposed_art_direction": "Use the desk nameplate already present in the owner spotlight as a foreground object in the seated eyeline. The overhead lamp favors the seal. Austin remains standing with his Belt. The design lets the reader independently see why the date was easy to miss.",
+  "inputs": [
+    "../../environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+    "../../W12_G05_HMB_INVESTIGATIVE_NOTEBOOK.md",
+    "../../W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md"
+  ],
+  "source_examples": {
+    "plaque": "Commissioner-reshared 2026 owner spotlight",
+    "week4": "Published Week 4 pp21–24. HMB 177.32, LLC 138.87. The added HOUSE VICTORY strip is a Week 12 story prop.",
+    "week11": "Settled Pittsy’s Book ledger, Austin stake 14 on LLC -13.5 vs Duckhook. Separate slip from the Week 4 payout."
+  },
+  "normalized_section": {
+    "eye_x": 0,
+    "plaque_x": 0.6,
+    "plaque_top": 0.55,
+    "wall_x": 1,
+    "seated_eye_height": 0.44,
+    "standing_eye_height": 0.87,
+    "seal_height": 0.72,
+    "date_height": 0.44,
+    "formula": "eye + (target - eye) × plaque_x"
+  },
+  "line_of_sight": [
+    {
+      "mark": "seated",
+      "target": "seal",
+      "height_at_plaque": 0.608,
+      "clears": true
+    },
+    {
+      "mark": "seated",
+      "target": "date",
+      "height_at_plaque": 0.44,
+      "clears": false
+    },
+    {
+      "mark": "standing",
+      "target": "seal",
+      "height_at_plaque": 0.78,
+      "clears": true
+    },
+    {
+      "mark": "standing",
+      "target": "date",
+      "height_at_plaque": 0.612,
+      "clears": true
+    }
+  ],
+  "public_cut": "HMB win only: show the Week 4 scorecard and caption. Keep Week 11 betting slip, envelope, office and private playoff agreement out of the public frame.",
+  "illustration": "g05-office-sightlines.png",
+  "environment_approved": false,
+  "renderer_attachment": null
+}

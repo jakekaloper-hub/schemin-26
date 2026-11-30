@@ -1,6 +1,6 @@
 # Week 12 · Six matchup manuscripts
 
-Six scenes and twelve perspectives, with both endings open. [390 px matchup storyboard](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Reader and character review](production-evidence/pre-png-audit-2026-11-30/pov.json) · [Independent editorial findings](production-evidence/pre-png-audit-2026-11-30/editorial.json) · [Full issue audit](W12_FULL_PRE_PNG_AUDIT_2026-11-30.md)
+Six scenes and twelve perspectives, with both endings open. [390 px matchup storyboard](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Current character and dialogue readback](production-evidence/resume-2026-11-30/scene-readback.json) · [Independent editorial findings](production-evidence/pre-png-audit-2026-11-30/editorial.json) · [Full issue audit](W12_FULL_PRE_PNG_AUDIT_2026-11-30.md)
 
 ## G01 · The clearing remembers · P9–P11
 
@@ -20,13 +20,13 @@ A leaf spun past the ruin wall. The two of them watched it go. “I didn’t com
 
 **Home win, if accepted**
 
-The green light went out. Jake sat against the ruin wall, drawing breath for a remark that never came. Four hooves stood between him and the sound of the stream. Wilson set the axe down and held out a hand. Jake took it. “Going to tell anybody?” Wilson asked. Jake got his feet under him. “You invited me to practice. I’d hate to spoil the secret.” Wilson’s laugh followed him to the trees.
+The green light went out. Jake tried to rise. His left leg folded under him. He sat back against the wall and looked at the distance to the trees. Wilson laid the axe in the leaves. Four hooves came into view. “Going to tell anybody?” Jake asked. “You came out here for quiet.” Wilson settled beside the wall and watched the tree line. For once, Jake let somebody else keep watch.
 
 **Away win, if accepted**
 
-The axe lay on the grass. Wilson stared at his empty hands. Across the clearing Jake clipped his saber back in place. For a moment they listened to the stream together. “I used to like this spot,” Wilson said. Jake lowered himself onto a stone. His knees had begun to shake. “Give me a minute,” he said, “and you can have it back.” Wilson sat down too. Neither man hurried.
+Wilson tried to pick up his axe. His right hand stayed open. He tried once more, then looked at Jake. “That’s my good hand.” Jake clipped the saber to his belt and sat on the stone beside him. “I can carry it.” Wilson considered the offer. “You’ll drop it.” Jake laid the axe across his knees. They listened to the stream until Wilson was ready to stand.
 
-**Continuity** · W11 bridge and carnival remain elsewhere; four-hoof identity, hood and clipped saber before challenge.
+**Continuity** · W11’s bridge and carnival remain elsewhere. Wilson has four hooves. Jake clips his saber before the challenge and retains it afterward. On a Wilson win, Jake stays seated with his left leg unable to bear weight. On a Jake win, Wilson cannot grip his axe with his right hand. Both leave the scene alive. Carry only the selected injury into the next approved appearance. Diagnosis, recovery time and future availability are open.
 
 **Shot plan**
 
@@ -34,9 +34,11 @@ The axe lay on the grass. Wilson stared at his empty hands. Across the clearing 
 
 **W12-P10** · A pause at the wall → The light on the stones
 
-**W12-P11** · Home — Wilson offers a hand → A secret between them
+**W12-P11** · Home — Jake tries to stand → Wilson keeps watch
 
-Away — Empty hands → Nobody hurries
+Away — Wilson’s good hand → Jake carries the axe
+
+**Payoff perspectives** · Wilson win: Jake lets Wilson watch the trees. Jake win: Wilson lets Jake take the axe. The full paired passages are in the active manuscript.
 
 [Founder intake](W12_G01_FOUNDER_INTAKE_2026-11-25.md) · [Historical sources](production-evidence/pre-png-audit-2026-11-30/library.json)
 
@@ -100,15 +102,19 @@ Under the dome lay a burger on china. Under the china Kevin found a folded Week 
 
 **Home win, if accepted**
 
-Kevin folded the card around the burger and put it back in Zach’s hands. “On my birthday I get to send something back.” Zach stood by the door with the parcel against his shirt. Kevin blew out the candle, retrieved his bag and slid the green-gripped iron across the floor to its owner. “You forgot the tip.”
+Kevin folded the card around the burger and passed it across to Zach. “On my birthday I get to send something back.” Zach stood by the door with the parcel against his shirt. Kevin blew out the candle, retrieved his bag and slid the green-gripped iron across the floor to its owner. “You forgot the tip.”
 
 **Away win, if accepted**
 
 Kevin found his own name on the yellow gift tag. “A two-hundred burger. On my birthday.” Zach smiled. Kevin caught his lapel. The table slid, the candle went out, and Zach shoved him back into the clubs. The custom bag buckled with a costly crack. When Kevin rose, sore and furious, the green grip of Zach’s six-iron stuck out behind his backside. He saw it in the dark window. “You’re paying for the bag.” Zach’s smile went first.
 
-Duckhook win below 200 after correction: use the historical Week 10 card as a failed gift returned by Kevin. Replace the 200-point taunt with “You brought me your leftovers?” Retain the cabin clash and equipment consequence without attributing 200 to Duckhook.
+**Duckhook win below 200, if accepted**
 
-**Continuity** · Double occasion: Kevin’s birthday and Zach’s chairmanship. Kevin owns the monogrammed bag and damaged set. Zach owns the loose green-wrapped six-iron. Red is hurt and upright in the away ending. Carry pain and equipment damage into the next approved beat; longer consequences require review. Birthday provenance is Founder-supplied. The trap draft is superseded in both current branches.
+Kevin slid the plate back across the table. “You brought me your leftovers?” Zach smiled. Kevin caught his lapel. The candle went out. Zach shoved Kevin into the clubs. The monogrammed bag buckled. Kevin got up sore, one paw on the window frame. In the dark glass he saw the green grip of Zach’s six-iron sticking out behind his backside. “You’re paying for the bag.” Zach looked down at the plate. The birthday candle had fallen into the bun.
+
+A confirmed Duckhook win below 200 uses the leftovers exchange. The plate stays on the table. Both Duckhook-win branches end with Kevin hurt, his bag damaged and Zach’s loose six-iron visible in the window.
+
+**Continuity** · Kevin’s birthday invitation also celebrates Zach’s chairmanship. Kevin owns the monogrammed bag and damaged set. Zach’s attached golf-driver arm stays visibly separate from his loose, green-gripped six-iron. A verified Duckhook win leaves Kevin standing and hurt in both scoring branches. The 200 threshold determines the birthday taunt. On a Red win the intact iron returns to its owner. Carry the selected equipment and injury state into the next approved beat. The old trap is superseded.
 
 **Shot plan**
 
@@ -120,7 +126,7 @@ Duckhook win below 200 after correction: use the historical Week 10 card as a fa
 
 Away — The bag takes the fall → The green grip in the glass
 
-Under200 — The bag takes the fall → The green grip in the glass
+Under 200 — The plate stays on the table → The green grip in the glass
 
 [Founder intake](W12_G03_FOUNDER_INTAKE_2026-11-25.md) · [Historical sources](production-evidence/pre-png-audit-2026-11-30/library.json)
 
@@ -166,7 +172,7 @@ Away — The table tips → One lap of the garden
 
 **Arrival**
 
-Babb had set a chair under the lamp in his underground office. From that seat a visitor could read THE CHAIRMAN’S GUARANTEE. From where Austin stood, Belt at his hip, he could read the small date under Babb’s signature, too. “The LLC board had already named Duckhook when you signed this.” Babb drew out the chair. “Sit down. You can see it better.” Austin stayed where he was. “I can see it fine.”
+Babb had set a chair under the lamp in his underground office. The brass desk plaque read ACQUISITIONS. NOT EXCUSES. From that seat a visitor could read THE CHAIRMAN’S GUARANTEE. From where Austin stood, Belt at his hip, he could read the small date under Babb’s signature, too. “The LLC board had already named Duckhook when you signed this.” Babb drew out the chair. “Sit down. You can see it better.” Austin stayed where he was. “I can see it fine.”
 
 **Character perspectives**
 
@@ -176,7 +182,7 @@ Babb had set a chair under the lamp in his underground office. From that seat a 
 
 **Pressure**
 
-HOUSE VICTORY covered the Week 4 card. Austin slid the caption below the scores. Babb set a sealed envelope beside the pitch book. “If you draw Duckhook on Playoff Island, put him out of the playoffs for me.” Austin never touched the envelope. “My fee is this page. I show the league your caption and the score you covered. I choose when.”
+HOUSE VICTORY covered the Week 4 card. Austin slid the caption below the scores. He unfolded his Week 11 ticket. “Fourteen dollars on you against Duckhook. Mine.” Babb smiled. “You liked us last week.” Babb set a sealed envelope beside the pitch book. “If you draw Duckhook on Playoff Island, put him out of the playoffs for me.” Austin never touched the envelope. “My fee is this page. I show the league your caption and the score you covered. I choose when.”
 
 **Home win, if accepted**
 
@@ -188,13 +194,13 @@ Babb uncapped his pen. “You can show them. Let them see who gave it to you.”
 
 Later, facing the league, Austin held HOUSE VICTORY over the card. “If the house won, why did I collect the payout?” He lifted the strip. WEEK 4 · HMB 177.32 · LLC 138.87. Someone in the front row leaned closer. Austin handed over both pieces. “Here. Check my work.”
 
-**Continuity** · Austin earns the right to show the league the false caption and genuine Week 4 score on his own timing. On an LLC win, Babb signs the caption to claim credit for his admission. Austin pockets the page. On an HMB win, Babb gives up his requested delay. Later on P23, Austin lifts HOUSE VICTORY in front of the league and hands the caption and scorecard to a witness. Only Austin and Babb know the private agreement concerning Duckhook. The sealed envelope stays in the office. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. No monetary amount or bracket result is established.
+**Continuity** · Austin earns the right to show the league the false caption and genuine Week 4 score on his own timing. On an LLC win, Babb signs the caption to claim credit for his admission. Austin pockets the page. On an HMB win, Babb gives up his requested delay. Later on P23, Austin lifts HOUSE VICTORY in front of the league and hands the caption and scorecard to a witness. Only Austin and Babb know the private agreement concerning Duckhook. The sealed envelope stays in the office. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. The retainer has no cash price. A future playoff pairing remains unconfirmed.
 
 **Shot plan**
 
-**W12-P21** · An offered seat → What the chair conceals
+**W12-P21** · An offered seat and a brass plaque → What the chair conceals
 
-**W12-P22** · A caption and the score → Austin names the fee → Babb lets the silence sit
+**W12-P22** · A caption and the score → Austin shows his own ticket → The price of the job
 
 **W12-P23** · Home — A signed admission → Private handover
 

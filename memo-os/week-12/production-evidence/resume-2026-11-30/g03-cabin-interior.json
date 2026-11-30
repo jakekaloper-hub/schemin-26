@@ -1,0 +1,131 @@
+{
+  "schema": "schemin26.week12.g03_structural_proof.v1",
+  "folios": [
+    "W12-P15",
+    "W12-P16",
+    "W12-P17"
+  ],
+  "environment": "CAND-W12-RED-SPECIAL-CABIN",
+  "proof": {
+    "image": "g03-cabin-interior-reverse.jpg",
+    "sha256": "e78b8d63d108ef5dc47c4ad5b2d52b2f8cf01fa36e203b9fdf020141e1693f73",
+    "dimensions": [
+      1400,
+      1000
+    ],
+    "format": "Result-neutral two-camera cutaway and overhead blocking study.",
+    "inspected": "Viewed both cutaways and common plan after rasterization. Titles, camera marks, all eight scene keys, table/door/window anchors and prop ownership labels are visible. The first angle overlaps the equipment; the second deliberately separates bag and green grip.",
+    "independent_review": null
+  },
+  "evidence": [
+    {
+      "source": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+      "scope": "Hillside cabin, shuttered windows, weather-worn timber and stone, warm gathering room, old table and hearth; precise interior geometry was unverified."
+    },
+    {
+      "archive": "W12_Atlas_Isolated_Render_Inputs.zip",
+      "member": "G03/SOURCE.png",
+      "sha256": "7122f9bc66521f2986805ac1c3e8c2280ea2c7284eacf81fdf8a125f44ba0dbb",
+      "scope": "Viewed the actual exterior. Stone gable, recessed porch entry, repaired shutters, hillside rocks and warm windows are visible. Interior position and distances are art-direction proposals."
+    },
+    {
+      "source": "memo-os/week-12/W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+      "scope": "P15–P17 gift, bag, green-gripped iron and held alternate endings."
+    },
+    {
+      "source": "character-preparation.json",
+      "scope": "Verified Zach original visually and inspected its printed caption identifying anatomical right-arm golf driver. Kevin original visually shows the red feline armored body and natural claws."
+    }
+  ],
+  "working_marks": {
+    "coords": "Unitless local axes for this drawing only. x increases from the door wall toward the equipment, y increases from the shuttered wall toward the two camera marks; z faces upward. Positions are shared between both cutaways.",
+    "floor_bounds_xy": [
+      0,
+      0,
+      5.8,
+      3.7
+    ],
+    "ridge": "Across the back gable; height 3.12 drawing units at x 2.90; wall tops 2.55.",
+    "door_wall_segment": [
+      [
+        0,
+        2.23
+      ],
+      [
+        0,
+        3.29
+      ]
+    ],
+    "window_wall_segment": [
+      [
+        3.83,
+        0
+      ],
+      [
+        5.35,
+        0
+      ]
+    ],
+    "hearth_wall_segment": [
+      [
+        0.43,
+        0
+      ],
+      [
+        1.58,
+        0
+      ]
+    ],
+    "table_xy_corners": [
+      [
+        1.85,
+        0.98
+      ],
+      [
+        3.56,
+        2.15
+      ]
+    ],
+    "red_xy": [
+      4.12,
+      1.55
+    ],
+    "zach_xy": [
+      1.25,
+      1.65
+    ],
+    "bag_xy": [
+      5.14,
+      0.58
+    ],
+    "loose_six_iron_xy": [
+      4.7,
+      0.87
+    ],
+    "right_driver_from_zach": "Zach faces increasing x; his right-side driver projects toward increasing y. Keep the anatomical side on reverse.",
+    "camera_marks_xy": {
+      "A": [
+        0.78,
+        3.17
+      ],
+      "B": [
+        5.25,
+        3.17
+      ]
+    },
+    "set_lighting": "Cold sunset at shuttered window, warm table practicals and hearth."
+  },
+  "cut_plan": {
+    "P15": "P15 exterior-to-entry: retain the left recessed porch and shutter cues. Use A to place the birthday dome, two glasses, Red’s monogrammed bag and Zach’s loose six-iron before the gifts are opened.",
+    "P16": "B crosses the table visually while staying on the same side of the actors’ eyeline. Give the green grip and bag distinct silhouettes; keep Zach’s driver on his anatomical right.",
+    "P17": "On Red’s verified win the bag and equipment stay intact and the loose iron returns to Zach at the door. Both verified Zach-win variants can use the dark window for the offscreen-impact aftermath. Keep the two-hundred label gated to the threshold. No score, harm, or damage appears in this study."
+  },
+  "governance": {
+    "registered_venue": false,
+    "candidate_promoted": false,
+    "independent_atlas_approval": false,
+    "provider_attachment": null,
+    "native_page_art": false,
+    "supersession": "Both selected branches follow the Founder birthday revision; the earlier trap ending is superseded and excluded."
+  }
+}

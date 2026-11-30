@@ -1,4 +1,5 @@
 import importlib.util
+import hashlib
 import io
 import json
 import pathlib
@@ -56,7 +57,9 @@ def league_fixture(roster_counts=None):
     }
 
 
-class FakeResponse(io.StringIO):
+class FakeResponse(io.BytesIO):
+    headers = {"Date": "Mon, 30 Nov 2026 17:52:04 GMT"}
+
     def __enter__(self):
         return self
     def __exit__(self, exc_type, exc, tb):
@@ -110,9 +113,52 @@ class DataGatewaySnapshotContractTests(unittest.TestCase):
         invalid = league_fixture()
         invalid["schedule"] = []
         def opener(*args, **kwargs):
-            return FakeResponse(json.dumps(invalid))
+            return FakeResponse(json.dumps(invalid).encode())
         with self.assertRaisesRegex(ValueError, "schedule missing or empty"):
             gateway.fetch_once(opener=opener)
+
+    def test_scoring_view_preserves_provider_payload_and_records_digests(self):
+        gateway = load_gateway()
+        data = league_fixture()
+        data.update(scoringPeriodId=12, status={"currentMatchupPeriod": 12})
+        data["schedule"] = [
+            {"matchupPeriodId": 12, "winner": "UNDECIDED",
+             "away": {"teamId": 1, "pointsByScoringPeriod": {"12": 0}, "totalPoints": 0},
+             "home": {"teamId": 2, "pointsByScoringPeriod": {"12": -0.5}, "totalPoints": 0}},
+            {"matchupPeriodId": 13, "home": {"teamId": 2, "pointsByScoringPeriod": {}}},
+        ]
+        raw = json.dumps(data, indent=2).encode()
+        def opener(req, timeout):
+            from urllib.parse import parse_qs, urlsplit
+            self.assertEqual(parse_qs(urlsplit(req.full_url).query)["view"],
+                             ["mTeam", "mRoster", "mMatchup", "mSettings", "mStatus", "mMatchupScore"])
+            return FakeResponse(raw)
+        payload, validation = gateway.fetch_once(opener)
+        self.assertEqual(payload, data)
+        self.assertEqual(validation["current_score_coverage"]["current_scores_present"], 2)
+        self.assertEqual(validation["current_score_coverage"]["team_sides_returned"], 2)
+        self.assertEqual(validation["source_response"]["body_sha256"], hashlib.sha256(raw).hexdigest())
+        with tempfile.TemporaryDirectory() as temp:
+            path = pathlib.Path(temp)
+            gateway.write_snapshot(gateway.build_envelope(payload, "2026-11-30T17:52:04+00:00", validation), path)
+            latest = json.loads((path / "latest.json").read_bytes())
+            manifest = json.loads((path / "manifest.json").read_bytes())
+            canonical = json.dumps(latest["data"], separators=(",", ":")).encode()
+            self.assertEqual(manifest["validation"], validation)
+            self.assertEqual(manifest["validation"]["source_response"]["data_sha256"],
+                             hashlib.sha256(canonical).hexdigest())
+
+    def test_missing_and_projected_scores_never_count_as_current(self):
+        gateway = load_gateway()
+        data = {"status": {"currentMatchupPeriod": 3}, "scoringPeriodId": 5, "schedule": [
+            {"matchupPeriodId": 3, "away": {"teamId": 1, "totalPoints": 77, "totalProjectedPoints": 95},
+             "home": {"teamId": 2, "pointsByScoringPeriod": {"4": 90, "5": None}}},
+            {"matchupPeriodId": 3, "home": {"teamId": 3, "pointsByScoringPeriod": {"5": 15.5}}},
+        ]}
+        coverage = gateway.current_score_coverage(data)
+        self.assertEqual((coverage["team_sides_returned"], coverage["current_scores_present"]), (3, 1))
+        data["status"] = {}
+        self.assertEqual(gateway.current_score_coverage(data)["current_scores_present"], 0)
 
     def test_snapshot_meta_contains_required_freshness_fields(self):
         gateway = load_gateway()

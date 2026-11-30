@@ -5,7 +5,8 @@
   "visual_reference_status": "CANDIDATE_REFERENCE_ONLY",
   "approved_reference_uris": [],
   "candidate_reference_paths": [
-    "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/STRUCTURAL_PREVIS.svg"
+    "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/STRUCTURAL_PREVIS.svg",
+    "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg"
   ],
   "approval_provenance": null,
   "supersedes": "Older generic encounter staging for scene planning only; no active LOC/SUB changes.",
@@ -208,5 +209,10 @@
     "geometry_verification_status": "PENDING_COMPARISON_OF_ACTUAL_MULTI_ANGLE_REFERENCES"
   },
   "render_authorized": false,
-  "canon_promotion": false
+  "canon_promotion": false,
+  "working_interior_study": {
+    "receipt": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior.json",
+    "image": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg",
+    "scope": "Two consistent result-neutral illustrative camera angles. Derived from the set packet, inspected exterior and current Founder cut. Independent Atlas and cinematic-reference approval pending."
+  }
 }

@@ -1,0 +1,97 @@
+{
+  "scope": "Exact mechanical readback of the working conditional draft. Independent editorial review and official result, visual and release authority are separate.",
+  "base_head": "1cb50f72c35660bc2c8c90d29a0bd84e59930f8f",
+  "at_utc": "2026-11-30T17:56:38.553875+00:00",
+  "tested_manuscript_bytes_sha256": "50b7bc1e40bf24a749f13600401e2a6ef1d34503c67bd662491ef36ace1bf0a7",
+  "six_complete_story_objects_sha256": "6b6f2fa18c62799c15f8a12c024a5277e8102aaa8ef5cd8e85a9fdc7d57d6c77",
+  "principal_narrative_candidates_sha256": "77095cf9879e934e0d6cb26591bf61c06063ee7be5c49e0d7872715de2299076",
+  "canonical_gate": {
+    "at_utc": "2026-11-30T17:56:38.542463+00:00",
+    "manuscript_file_git_blob": "292a04d22fe11005f3219cf27c1da2487b86980b",
+    "tested_scenes_sha256": "77095cf9879e934e0d6cb26591bf61c06063ee7be5c49e0d7872715de2299076",
+    "scene_serialization": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+    "gate_git_blob": "1f84d07fede1e5e4dba8eb3dc085c8b73e8743c7",
+    "registry_git_blob": "30b490eece6bfcb7edafcb7d2a59c391d1a621d7",
+    "all_twelve_registered_owners": true,
+    "scene_errors": {
+      "W12-G01-CHAR-WILSON-LOOK": [],
+      "W12-G01-CHAR-JAKE-KALOPER": [],
+      "W12-G02-CHAR-BOBBY-MITCHELL": [],
+      "W12-G02-CHAR-PHILLIP-PITTS": [],
+      "W12-G03-CHAR-KEVIN-ZEEK": [],
+      "W12-G03-CHAR-ZACH-WILSON": [],
+      "W12-G04-CHAR-JORDAN-HOLLINGSHEAD": [],
+      "W12-G04-CHAR-BRANDON-PRYOR": [],
+      "W12-G05-CHAR-DAVID-BABB": [],
+      "W12-G05-CHAR-AUSTIN-BYARS": [],
+      "W12-G06-CHAR-BEN-WHIPPLE": [],
+      "W12-G06-CHAR-MANNING-WELTY": []
+    },
+    "negative_cases": {
+      "NON_OWNER_POV_FORBIDDEN": true,
+      "INSTITUTIONAL_OR_WITNESS_POV_FORBIDDEN": true,
+      "SHARED_WORLD_CONTEXT_REQUIRED": true,
+      "VERIFIED_EVENT_PROVENANCE_REQUIRED": true,
+      "RETIRED_INSTITUTIONAL_CHARACTER_IN_MANUSCRIPT": true
+    },
+    "passed": true,
+    "scope": "Schema and owner-role checks on actual manuscript fields. Literature, sports-fact acceptance, render and release have separate owners."
+  },
+  "dialogue_fragments_per_chapter_and_cut": {
+    "G01": {
+      "opening": 3,
+      "pressure": 2,
+      "home": 2,
+      "away": 3
+    },
+    "G02": {
+      "opening": 2,
+      "pressure": 4,
+      "home": 3,
+      "away": 3
+    },
+    "G03": {
+      "opening": 4,
+      "pressure": 2,
+      "home": 2,
+      "away": 2,
+      "under200": 2
+    },
+    "G04": {
+      "opening": 3,
+      "pressure": 4,
+      "home": 2,
+      "away": 2
+    },
+    "G05": {
+      "opening": 3,
+      "pressure": 4,
+      "home": 3,
+      "away": 5
+    },
+    "G06": {
+      "opening": 0,
+      "pressure": 1,
+      "home": 0,
+      "away": 0
+    }
+  },
+  "total_verified_fragments": 61,
+  "conditional_payoff_pov_text_sha256": {
+    "G01/home/CHAR-WILSON-LOOK": "e44cc9f39df8d492b3525eea8d71ac208905786867cdaffae725575a5e185886",
+    "G01/home/CHAR-JAKE-KALOPER": "43a7bb8c1a2858ff97e8676eb27eae6f88cea7dbcc649eb31dfdfcf66ebdbb9b",
+    "G01/away/CHAR-WILSON-LOOK": "8f00c45cfed0554cc0855c3f98dc81cb2de9cb4696ebcde91ba3a2910355b8cb",
+    "G01/away/CHAR-JAKE-KALOPER": "2fa77f8220ba3f6df3caf916b11a265faeb779e9ddf2de48fdbcc0e17df4a55a",
+    "G03/home/CHAR-KEVIN-ZEEK": "518919b6d14c4961b372caedbf89ecf492fd4080ff73a9840e5a5d31d0754009",
+    "G03/home/CHAR-ZACH-WILSON": "4e3e39525769a69d99e824eb82a533cd6c20aec1b7de3858e6782477e14e2ebb",
+    "G03/away/CHAR-KEVIN-ZEEK": "a88b9bbec16d7755bbdeb2d5085113020cc41384283ecf5521b3b6993769ddca",
+    "G03/away/CHAR-ZACH-WILSON": "6d45003101aac8b225a66c136b0105629434e61af971a176367bb02e0508dd7a",
+    "G03/under200/CHAR-KEVIN-ZEEK": "13e37f446ca8659b80a08f81847f7731705cdb0bb2cbb32688b2143a7e2a49c3",
+    "G03/under200/CHAR-ZACH-WILSON": "b636400c26cea973f4977f70c00549eb9d16dbf3eeffd2ec2a0994322234f1d2"
+  },
+  "additional_branch_perspective_checks": 10,
+  "registered_twelve_owner_passages_unchanged": true,
+  "unselected_results": 6,
+  "independent_candidate_readback": "editorial-acceptance.json",
+  "week12_results_applied": false
+}

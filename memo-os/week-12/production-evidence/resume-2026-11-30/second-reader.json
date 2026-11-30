@@ -1,0 +1,79 @@
+{
+  "review_kind": "Direct independent second reader of the current candidate, performed by the non-author resume_closer agent after the earlier private-runtime meeting. This is not an authenticated factual, visual or publication signoff.",
+  "read_at_utc": "2026-11-30T17:56:49.435016+00:00",
+  "source_head_before_edits": "1cb50f72c35660bc2c8c90d29a0bd84e59930f8f",
+  "verdict": "PASS_READER_TEXT_AND_CORRECTED_CONTINUITY",
+  "scope": "All nine exact display strings below were independently read, matched between operative manuscript and page packet and checked against the 85-word limit. Digest applies to UTF-8 field value, not whitespace-normalized content.",
+  "field_digests": {
+    "W12-P11.home": {
+      "sha256": "d568bb2617089e3caab998c934337579ceb76f6ac7dd1f25ba66fa0ab7a8a7b1",
+      "words_whitespace": 71
+    },
+    "W12-P11.away": {
+      "sha256": "7b8ec89a4f5c1b36ba949325fc0498b8c85d72fde2ea0f96bfaf4fae15812758",
+      "words_whitespace": 67
+    },
+    "W12-P17.home": {
+      "sha256": "ffb582200f682e0712410239422a6ad2f89fcc1fceba946d8e35cd4ac03667a1",
+      "words_whitespace": 56
+    },
+    "W12-P17.away": {
+      "sha256": "457e510d2f4eabfd23ddb99e35d32bfcaa74f13dab0a484ec56bf5f84997b160",
+      "words_whitespace": 78
+    },
+    "W12-P17.display_away_if_below_200": {
+      "sha256": "d7e160a5fabe3e13b5a341519a436d5c7b18da6365efcf75507a5fa9aacc86e2",
+      "words_whitespace": 79
+    },
+    "W12-P21.shared": {
+      "sha256": "ff855e3facc1741ad4abc93f4c7b8ac6d1d101d9f583f2c94f990cff1b66a527",
+      "words_whitespace": 81
+    },
+    "W12-P22.shared": {
+      "sha256": "b3e8941ff0bdc5c921cc0974ffa8f813aa00ed87a0732b81e525fa582d60157c",
+      "words_whitespace": 82
+    },
+    "W12-P23.home": {
+      "sha256": "e704da89c9a3065523b9be2e375c5283ce1f7ddf9088f74e9ea2f28303030c9f",
+      "words_whitespace": 61
+    },
+    "W12-P23.away": {
+      "sha256": "bb66fc26c419b35946599998cde373a76318bc1ed6cb7a967b899bff96864c6b",
+      "words_whitespace": 85
+    }
+  },
+  "findings": {
+    "G01": "Wilson-win copy isolates Jake’s left leg giving way; Jake-win copy isolates Wilson’s right hand unable to grasp the axe. Both scenes preserve survivor agency and the winner stays with the loser. Four-hoof anatomy and saber custody match the two outcomes. No assertion of a medical diagnosis or fixed duration.",
+    "G03": "Under 200, the returning plate stays on the table, the joke is leftovers, and Kevin’s named bag and Zach’s separate green-gripped six-iron retain distinct ownership through Kevin’s reflection. Neither Duckhook-win cut confuses his attached driver with his loose iron. The scored threshold changes the taunt; the injury follows the winner. A Red win returns the iron to its owner.",
+    "G05": "P21’s printed plaque matches DB-X7. The guarantee is fictional and the Week 11 board change is stated. P22 gives Austin the $14 losing Week 11 ticket, separate from the Week 4 proof and from the sealed envelope. On a Babb win Austin pockets the signed evidence. On HMB’s win the public block shows both documents and the correct Week 4 scores, with no mention of the private retainer, its target, sporting condition or envelope.",
+    "metadata_note": "Resolved in the re-read. The footer is now specific to the retainer’s cash price and the unsettled future pairing. Checked against the corrected manuscript, all three pages and the director cut. The confirmed $14 Week 11 stake remains separate."
+  },
+  "source_checks": {
+    "house": {
+      "path": "memo-os/week-11/preproduction/W11_PITTSYS_BOOK_FINAL_OWNER_LEDGER_2026-11-24.json",
+      "git_blob": "5eff8e8878c51d0eb09c325655ca7c2e2daef412",
+      "bettor": "Byars",
+      "source_status": "ACCEPTED_OWNER_HOUSE_POST_NOT_INDEPENDENT_TRANSACTION_VERIFICATION",
+      "leg": {
+        "stake_cents": 1400,
+        "market": "LLC -13.5",
+        "result": "LOSS",
+        "profit_cents": -1400
+      },
+      "weekly_net_cents": 138,
+      "distinction": "A $14 loss on one leg; the weekly net was plus $1.38."
+    },
+    "plaque": "production-evidence/g05-investigation/workbook.json, DB-X7"
+  },
+  "selected_results": 0,
+  "native_inspections": 0,
+  "exact_manuscript_sha256": "50b7bc1e40bf24a749f13600401e2a6ef1d34503c67bd662491ef36ace1bf0a7",
+  "g05_continuity_sha256": "a18be83069aecadb204ce8e9ddb6b400a443a561aeeea79fe39f43707fcfc6eb",
+  "g05_mirrored_continuity": [
+    "manuscript G05",
+    "director cut",
+    "P21 continuity_in",
+    "P22 continuity_in",
+    "P23 continuity_in"
+  ]
+}

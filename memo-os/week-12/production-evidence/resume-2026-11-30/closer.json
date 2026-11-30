@@ -1,0 +1,226 @@
+{
+  "source_head": "1cb50f72c35660bc2c8c90d29a0bd84e59930f8f",
+  "source_inputs": [
+    {
+      "path": "memo-os/week-12/W12_MEMO_OS_READINESS_2026-11-30.md",
+      "sha256": "8c015d1c8449edb6124e62dfb1f3fa26fb5d3d05576e012cffb56e14808e5e0b"
+    },
+    {
+      "path": "memo-os/week-12/W12_FOUNDER_PRODUCTION_EXECUTION_PLAN_2026-11-25.json",
+      "sha256": "ca93bba82138d0e95877c1c09028f6a704910c1ece634e9ebaa179196f6615c5"
+    },
+    {
+      "path": "memo-os/week-12/production-evidence/memo-os-readiness-2026-11-30/story.md",
+      "sha256": "e744da5591dc0bdc081a11470915b54fdc8502e6ec0621eaa9ad67b2530c2f62"
+    },
+    {
+      "path": "memo-os/week-12/production-evidence/memo-os-readiness-2026-11-30/visual.json",
+      "sha256": "96d14f3145f16a4da60c08fbd853fac3b9c16220e2f003fc90d48af3b9fb7faf"
+    },
+    {
+      "path": "memo-os/week-12/production-evidence/memo-os-readiness-2026-11-30/sports.json",
+      "sha256": "e1cf1a1024cc9fc86a7f5064786abe4b9036813181a1ceb87391e8663bbcae2d"
+    }
+  ],
+  "started_utc": "2026-11-30T17:53:11.243Z",
+  "finished_utc": "2026-11-30T17:53:46.395Z",
+  "engine": "Private Bullpen ConsultEngine with local Ollama",
+  "runtime_head": "9fea7bd815e2caaefab5e2258f28f54b3cdf267d",
+  "model": "qwen2.5-coder:7b",
+  "route": {
+    "command": "/bullpen resume W12-02 Week 12 Monday production on PR 313. Continue conditional editorial and bounded composition in parallel.",
+    "compiler": "resume",
+    "runtime_version": "2.3",
+    "task_id": "W12-02",
+    "next_task": "W12-02",
+    "registry_validation": {
+      "valid": true,
+      "errors": []
+    },
+    "continuation": "CONTINUE"
+  },
+  "directors": [
+    {
+      "director": "the_beat_writer",
+      "prompt_sha256": "b68842e0f9c51ec560e1ee641e3494792e7b87ee358425ad59ee70e78c10b565",
+      "response": "The G01 draft copy should move forward, as it aligns with the established narrative and provides a clear path forward for the story. The unresolved authority for the G03 draft copy lies with the Warden, as it involves security and permission boundaries that need to be addressed before it can move forward.",
+      "response_sha256": "6cacf78b1442eac3b3524e7cc33678ac370a4181dc192f13a80f0133562531be",
+      "usage": {
+        "prompt_tokens": 1444,
+        "completion_tokens": 63
+      },
+      "at_utc": "2026-11-30T17:53:22.699Z"
+    },
+    {
+      "director": "the_pitching_coach",
+      "prompt_sha256": "207584f3e76fa72f61e3b14b783793e77d78456cf65a4a1d8db2444c6666fde5",
+      "response": "To build a result-neutral internal proof for G03 or G05 that can be completed before native approval, we need to:\n\n1. Develop a prototype environment study that demonstrates the core functionality and user experience without incorporating any conditional editorial or staging features.\n2. Conduct a user test with a small group to gather feedback on the basic usability and performance of the environment.\n\nThe one action that must be left open is the integration of conditional editorial and staging features, which will require further validation and approval from native masters.",
+      "response_sha256": "e89b2a114634a429c6694cf948926dd4a8dd7eb7d7afa084b4ccdae4706173c9",
+      "usage": {
+        "prompt_tokens": 1477,
+        "completion_tokens": 104
+      },
+      "at_utc": "2026-11-30T17:53:31.893Z"
+    },
+    {
+      "director": "the_umpire",
+      "prompt_sha256": "a8d9e64c298edb4d85d8676d7320d3f96d2ccf21b4b2c9c3b42cb3003f8a16fa",
+      "response": "**Observable editorial continuity test:** Verify that all characters' actions and dialogue are consistent with their established personalities and backgrounds.\n\n**Item that must not become fact:** The green grip of Zach's six-iron sticking out behind his backside.",
+      "response_sha256": "f7a87bb2ce67ae556325242ae16bb4dce3bd8c4b8e0181a38fd8c8e03320f7ff",
+      "usage": {
+        "prompt_tokens": 1440,
+        "completion_tokens": 48
+      },
+      "at_utc": "2026-11-30T17:53:38.892Z"
+    },
+    {
+      "director": "the_closer",
+      "prompt_sha256": "f7713476baaa66eb34e42cdae30f2e08115d555db40602f757d0ed6f8bced60c",
+      "response": "The Closer: The next action is to develop a prototype environment study for G03 and conduct a user test with a small group to gather feedback on basic usability and performance. This will be led by the Pitching Coach in collaboration with the Editor and Atlas teams. The Steward will need to review and approve the prototype before it can be finalized.",
+      "response_sha256": "c08d5fd51d5f435cfd11333c646cb50f2dacc405f9283d7debbbd6ba18992cac",
+      "usage": {
+        "prompt_tokens": 1310,
+        "completion_tokens": 72
+      },
+      "at_utc": "2026-11-30T17:53:46.391Z"
+    }
+  ],
+  "staff": [
+    {
+      "role": "DataFreshnessStaff",
+      "scope": "Age of the prior observation only",
+      "result": {
+        "status": "succeeded",
+        "output": {
+          "requiredSources": 1,
+          "freshSources": 1,
+          "staleSources": 0,
+          "overdue": [],
+          "freshnessScore": "healthy"
+        }
+      }
+    },
+    {
+      "role": "DocCurrencyStaff",
+      "scope": "Dating of five pinned Week 12 work products only",
+      "result": {
+        "status": "succeeded",
+        "output": {
+          "totalDocsChecked": 5,
+          "staleCount": 0,
+          "undatedCount": 0,
+          "staleDocs": [],
+          "allCurrent": true
+        }
+      }
+    }
+  ],
+  "consultation_events": [
+    {
+      "name": "BULLPEN_CONSULTATION",
+      "source": "bullpen/runtime/consultEngine",
+      "director": "the_beat_writer",
+      "messageLength": 2185,
+      "responseLength": 306,
+      "model": "qwen2.5-coder:7b",
+      "latencyMs": 11445
+    },
+    {
+      "name": "BULLPEN_CONSULTATION",
+      "source": "bullpen/runtime/consultEngine",
+      "director": "the_pitching_coach",
+      "messageLength": 2225,
+      "responseLength": 582,
+      "model": "qwen2.5-coder:7b",
+      "latencyMs": 9193
+    },
+    {
+      "name": "BULLPEN_CONSULTATION",
+      "source": "bullpen/runtime/consultEngine",
+      "director": "the_umpire",
+      "messageLength": 2138,
+      "responseLength": 264,
+      "model": "qwen2.5-coder:7b",
+      "latencyMs": 6998
+    },
+    {
+      "name": "BULLPEN_CONSULTATION",
+      "source": "bullpen/runtime/consultEngine",
+      "director": "the_closer",
+      "messageLength": 1786,
+      "responseLength": 352,
+      "model": "qwen2.5-coder:7b",
+      "latencyMs": 7497
+    }
+  ],
+  "authority": "Role-model advice; no independent receipt for Fact Lock, character identity, venue or native artwork.",
+  "exact_head_readback": {
+    "source_file_digests_verified": 5,
+    "against": "1cb50f72c35660bc2c8c90d29a0bd84e59930f8f",
+    "project_state_mutation": false
+  },
+  "targeted_readback": {
+    "at_utc": "2026-11-30T17:54:22.107Z",
+    "responses": [
+      {
+        "director": "the_pitching_coach",
+        "prompt": "Look at these two specified props: A is Zach’s golf-driver prosthetic attached to Zach; B is Zach’s loose green-gripped six-iron independent of A beside Kevin’s custom bag. Give one camera position and one pass/fail test that keeps A and B visibly distinct in tight room facsimiles. Start with the camera position. Respond in 25 words. This is fictional, no real wound geometry.",
+        "response": "**Camera Position:** Low-angle shot from the side, emphasizing Zach's stance and grip.\n\n**Pass/Fail Test:** Zach's prosthetic driver should be clearly visible and distinct from the loose six-iron beside Kevin's bag, with no overlap or confusion in the visual composition.",
+        "usage": {
+          "prompt_tokens": 1033,
+          "completion_tokens": 57
+        },
+        "at_utc": "2026-11-30T17:54:19.285Z"
+      },
+      {
+        "director": "the_closer",
+        "prompt": "The existing Memo OS assigns sports final decisions to DATA_RELEASE_STEWARD and composition preparation to Atlas and production. These assignments are established. Which one object must remain private in the league-facing HMB win cut and which two items can an audience member check? Then direct one result-neutral G03 camera rehearsal to the production specialists. Respond with 45 words, no testing groups or approvals invented. Source: sealed envelope rests in Babb’s hidden office. HMB reveals retained HOUSE VICTORY strip and genuine Week 4 HMB 177.32/LLC 138.87 card. G03: rehearsal concerns attached driver versus separate green grip.",
+        "response": "The HOUSE VICTORY strip must remain private. An audience member can check the genuine Week 4 HMB 177.32/LLC 138.87 card and the driver's performance. Direct the G03 camera rehearsal to the production specialists.",
+        "usage": {
+          "prompt_tokens": 1084,
+          "completion_tokens": 59
+        },
+        "at_utc": "2026-11-30T17:54:22.107Z"
+      }
+    ],
+    "events": [
+      {
+        "name": "BULLPEN_CONSULTATION",
+        "source": "bullpen/runtime/consultEngine",
+        "director": "the_pitching_coach",
+        "messageLength": 378,
+        "responseLength": 271,
+        "model": "qwen2.5-coder:7b",
+        "latencyMs": 2640
+      },
+      {
+        "name": "BULLPEN_CONSULTATION",
+        "source": "bullpen/runtime/consultEngine",
+        "director": "the_closer",
+        "messageLength": 641,
+        "responseLength": 212,
+        "model": "qwen2.5-coder:7b",
+        "latencyMs": 2821
+      }
+    ]
+  },
+  "producer_reconciliation": {
+    "decision": "Continue W12-02 alongside editorial and conditional page work. Keep all six result branches open pending the independent Steward and Fact Lock. Native issue output remains held.",
+    "retained": [
+      "The Closer routes the result-neutral G03 camera rehearsal to the production specialists with Atlas and the editor.",
+      "Pitching Coach proposes a low side angle and a silhouette read in which Zach’s attached driver and the separate green-gripped iron beside Kevin’s bag are individually legible. The plate stays on the table in the sub-200 study.",
+      "Beat Writer favors the G01 injury alternatives moving into conditional editorial development. Exact side and scope stay provisional without character acceptance."
+    ],
+    "corrected": [
+      "The governing workflow assigns league results to the independent Data Release Steward. The generic user-study suggestion, security Warden signoff and Steward approval of staging were model suggestions with no authority in this issue.",
+      "The Umpire’s caveat is a canon/evidence distinction. The six-iron is a Founder-directed fictional consequence of the accepted Duckhook-win branch, separate from the verified sporting result.",
+      "The Closer’s second answer reversed G05 disclosure and imported a driver from G03. The binding P23 cut has both the HOUSE VICTORY strip and the Week 4 card reaching the league. Only the sealed envelope and playoff agreement stay private. The existing working cut controls."
+    ],
+    "authority_sources": [
+      "W12_MEMO_OS_READINESS_2026-11-30.md",
+      "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
+      "production-evidence/g05-investigation/scene-readback.json",
+      "production-evidence/memo-os-readiness-2026-11-30/story.md"
+    ]
+  }
+}

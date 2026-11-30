@@ -1,0 +1,948 @@
+{
+  "schema": "schemin26.week12.subject_preparation.v1",
+  "scope": "Local production inputs for six matchup packets; paired subject order follows the provisional folio register. Local asset paths refer to controlled source registers. No private originals are republished here.",
+  "inputs": {
+    "page_register": "memo-os/week-12/W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json",
+    "character_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+    "preparation_runtime": {
+      "render_packet": "2001b63979c04cb3882f509f32264e46ca4f5002",
+      "reference_authority": "d625ad79592dcdb0d740b4e3e7e80bb5d6114e5f",
+      "local_reference_bundle": "8ff4be4481b83301c6db34c8367aadfa6b8f50df",
+      "renderer_capabilities": "177157a8be69b133863b08d9b4ed3dfaf85b1ccc",
+      "provider_attachment_receipt": "c5600b9825c6abdc4cff3bd60ca5460b37f33d0e"
+    },
+    "native_contract": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json"
+  },
+  "primary_bytes_checked": 12,
+  "packet_count": 11,
+  "held_before_compilation": 1,
+  "supplementary_crops_verified": 12,
+  "registered_route": "CURRENT_CHATGPT_IMAGE_RENDERER",
+  "governed_preflight": {
+    "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+    "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+  },
+  "alternate_native_contract": {
+    "governed_argument": "referenced_image_ids",
+    "exposed_interface": [
+      "referenced_image_paths",
+      "num_last_images_to_include"
+    ],
+    "role": "A real, reference-aware provider receipt remains necessary for the governed route. The local studio compositor may show crops or a proof but does not generate such a receipt.",
+    "provider_invocations": 0,
+    "subject_binding_receipts": 0
+  },
+  "groups": [
+    {
+      "matchup": "G01",
+      "folios": [
+        "W12-P09",
+        "W12-P10",
+        "W12-P11"
+      ],
+      "set": "CAND-W12-DK-FOREST-TRAINING",
+      "subjects": [
+        {
+          "subject_slot": "0",
+          "character_id": "CHAR-WILSON-LOOK",
+          "source_spec": "canon/characters/CHAR-WILSON-LOOK/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "7eb6d5ab6d563562defbc42dd9199ab08f26ed19",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-WILSON-LOOK/primary/IMG_7866(1).jpeg",
+            "sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+            "bytes": 810974,
+            "registry_version": "2.1",
+            "registered_native_handle": "file_00000000df4081f5803f8ba6dfb68b42",
+            "registered_native_binding": "VISUAL_CANON_CONFLICT_HOLD"
+          },
+          "authority": {
+            "state": "GENERATION_BLOCKED",
+            "reason": "ACTIVE_VISUAL_CANON_CONFLICT",
+            "character_id": "CHAR-WILSON-LOOK",
+            "review_gate": "ACTIVE_CANON_VISUAL_CONFLICT_HOLD",
+            "source_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-WILSON-LOOK",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+            "verified_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "WITHHELD_BEFORE_COMPILATION"
+        },
+        {
+          "subject_slot": "1",
+          "character_id": "CHAR-JAKE-KALOPER",
+          "source_spec": "canon/characters/CHAR-JAKE-KALOPER/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "fcbd7a8c95d0544ce72b3dfd4f97b1e575d3b04d",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-JAKE-KALOPER/primary/73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "bytes": 765962,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_000000001f6881f59e412a2b70adf3ca",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-JAKE-KALOPER",
+            "source_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "expected_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "render_quality": "HIGH",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "verified_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "active_identity": "The Trade Jedi",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-JAKE-KALOPER/primary/73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+              "sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+              "bytes": 765962,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_000000001f6881f59e412a2b70adf3ca",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: human",
+              "Visual DNA: youthful blond strategist; earth-tone Jedi-inspired robes and field jacket; glowing green energy sword; golden retriever; North Georgia war-room",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "championship belt; masked soldier; dark wizard; generic knight"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G01",
+              "assignment": "Ground worn bare"
+            },
+            "historical_context_included": false
+          }
+        }
+      ],
+      "provider_expected_subjects": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "subject_slot": "0"
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "subject_slot": "1"
+        }
+      ],
+      "provider_receipt_check": {
+        "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+        "reason": "PROVIDER_RECEIPT_REQUIRED",
+        "generation_eligible": false
+      },
+      "eligibility_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      }
+    },
+    {
+      "matchup": "G02",
+      "folios": [
+        "W12-P12",
+        "W12-P13",
+        "W12-P14"
+      ],
+      "set": "CAND-W12-MUD-HUNTING-CABIN",
+      "subjects": [
+        {
+          "subject_slot": "0",
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "source_spec": "canon/characters/CHAR-BOBBY-MITCHELL/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "573e4eb70064264c8472ba67e69dba0ad945b059",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-BOBBY-MITCHELL/primary/17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "bytes": 558760,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_00000000b0f081f585aae4372c880d72",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "source_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "expected_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "render_quality": "HIGH",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "verified_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "active_identity": "Swamp-Born Menace",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-BOBBY-MITCHELL/primary/17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+              "sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+              "bytes": 558760,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_00000000b0f081f585aae4372c880d72",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: monstrous dog/wolf",
+              "Visual DNA: massive rabid mud-covered canine; blue-orange coloration; heavy chain; diseased teeth",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "normal pet dog; clean/cartoon canine; human hunter"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G02",
+              "assignment": "Built for three"
+            },
+            "historical_context_included": false
+          }
+        },
+        {
+          "subject_slot": "1",
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "source_spec": "canon/characters/CHAR-PHILLIP-PITTS/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "b857a9b562904ae322bbf085b24d46b096a604cf",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-PHILLIP-PITTS/primary/IMG_2178.jpeg",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "bytes": 200005,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_000000008124820db5a01e1ad4977d9e",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-PHILLIP-PITTS",
+            "source_filename": "IMG_2178.jpeg",
+            "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "render_quality": "LEGACY_LOW",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-PHILLIP-PITTS",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+            "verified_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-PHILLIP-PITTS",
+            "active_identity": "The Podium Shadow",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-PHILLIP-PITTS/primary/IMG_2178.jpeg",
+              "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+              "bytes": 200005,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_000000008124820db5a01e1ad4977d9e",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: ONE reptilian humanoid BODY with EXACTLY THREE serpent HEADS",
+              "Visual DNA: one powerful anthropomorphic reptilian body; three distinct serpent heads; green-gold scales; glowing eyes; dreadlock-like extensions; dark #3 gear",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "three separate snakes; single-headed reptile; Medusa; human substitute; fewer or more than three serpent heads; generic hydra"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G02",
+              "assignment": "Built for three"
+            },
+            "historical_context_included": false
+          }
+        }
+      ],
+      "provider_expected_subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "subject_slot": "0"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "subject_slot": "1"
+        }
+      ],
+      "provider_receipt_check": {
+        "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+        "reason": "PROVIDER_RECEIPT_REQUIRED",
+        "generation_eligible": false
+      },
+      "eligibility_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      }
+    },
+    {
+      "matchup": "G03",
+      "folios": [
+        "W12-P15",
+        "W12-P16",
+        "W12-P17"
+      ],
+      "set": "CAND-W12-RED-SPECIAL-CABIN",
+      "subjects": [
+        {
+          "subject_slot": "0",
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "source_spec": "canon/characters/CHAR-KEVIN-ZEEK/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "8b2fc4de2b94d36941099c6f8c3488dc23933545",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-KEVIN-ZEEK/primary/4369C44E-C5C8-46E9-B99F-04A97CEBEC13.jpeg",
+            "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+            "bytes": 474768,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_0000000029fc820d8dd998b4b0d7d3d2",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-KEVIN-ZEEK",
+            "source_filename": "4369C44E-C5C8-46E9-B99F-04A97CEBEC13.jpeg",
+            "expected_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+            "render_quality": "HIGH",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-KEVIN-ZEEK",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+            "verified_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-KEVIN-ZEEK",
+            "active_identity": "The Predator Board",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-KEVIN-ZEEK/primary/4369C44E-C5C8-46E9-B99F-04A97CEBEC13.jpeg",
+              "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+              "bytes": 474768,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_0000000029fc820d8dd998b4b0d7d3d2",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: anthropomorphic red leopard/jaguar",
+              "Visual DNA: giant red feline predator; black rosettes; amber eyes; ancient/tribal armor; huge claws",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "species/color change; human hunter"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G03",
+              "assignment": "Two owners",
+              "prop_blocking": "Monogrammed bag and set beneath the shuttered window. Keep both claws and the cold dark glass available for the conditional P17."
+            },
+            "historical_context_included": false
+          }
+        },
+        {
+          "subject_slot": "1",
+          "character_id": "CHAR-ZACH-WILSON",
+          "source_spec": "canon/characters/CHAR-ZACH-WILSON/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "cb74f0052671f0088717c899081f50314a8b5393",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-ZACH-WILSON/primary/5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "bytes": 508338,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_00000000684c81f88ac9e7373dbf8479",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-ZACH-WILSON",
+            "source_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+            "expected_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "render_quality": "HIGH",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-ZACH-WILSON",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+            "verified_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-ZACH-WILSON",
+            "active_identity": "King of the Impossible Lie",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-ZACH-WILSON/primary/5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+              "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+              "bytes": 508338,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_00000000684c81f88ac9e7373dbf8479",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: anthropomorphic white duck",
+              "Visual DNA: white duck golfer; camouflage/floral bucket hat and golf outfit; cigar; golf-driver prosthetic-arm concept",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "normal duck; human golfer; physician; generic golf mascot"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G03",
+              "assignment": "Two owners",
+              "prop_blocking": "Attached anatomical right-arm driver; left hand available for glass. Loose green-gripped six-iron beside Red’s bag."
+            },
+            "historical_context_included": false
+          }
+        }
+      ],
+      "provider_expected_subjects": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "subject_slot": "0"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "subject_slot": "1"
+        }
+      ],
+      "provider_receipt_check": {
+        "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+        "reason": "PROVIDER_RECEIPT_REQUIRED",
+        "generation_eligible": false
+      },
+      "eligibility_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      }
+    },
+    {
+      "matchup": "G04",
+      "folios": [
+        "W12-P18",
+        "W12-P19",
+        "W12-P20"
+      ],
+      "set": "CAND-W12-SLOB-BACKYARD-RETREAT",
+      "subjects": [
+        {
+          "subject_slot": "0",
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "source_spec": "canon/characters/CHAR-JORDAN-HOLLINGSHEAD/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "9bb56ab30879677d67a2f041f5b0e3691d578c37",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-JORDAN-HOLLINGSHEAD/primary/0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "bytes": 481355,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_0000000032d4820cb641b185754bdbe4",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+            "source_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+            "expected_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "render_quality": "HIGH",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+            "verified_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+            "active_identity": "Frat-Bro Berserker",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-JORDAN-HOLLINGSHEAD/primary/0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+              "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+              "bytes": 481355,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_0000000032d4820cb641b185754bdbe4",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: horned shaggy human-beast",
+              "Visual DNA: huge horned shaggy human-beast; battered football armor; filthy Slob championship shirt; metal bat; beer/tailgate language",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "clean; slim; polished; generic football player"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G04",
+              "assignment": "The host’s work"
+            },
+            "historical_context_included": false
+          }
+        },
+        {
+          "subject_slot": "1",
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "source_spec": "canon/characters/CHAR-BRANDON-PRYOR/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "054f6afb967494368e47e2403e6a816d8ada47a9",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-BRANDON-PRYOR/primary/76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+            "sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+            "bytes": 767855,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_00000000204c81f58b663f2d1378a260",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-BRANDON-PRYOR",
+            "source_filename": "76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+            "expected_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+            "render_quality": "HIGH",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-BRANDON-PRYOR",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+            "verified_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-BRANDON-PRYOR",
+            "active_identity": "The Chili Outlaw",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-BRANDON-PRYOR/primary/76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+              "sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+              "bytes": 767855,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_00000000204c81f58b663f2d1378a260",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: human",
+              "Visual DNA: bearded Western outlaw/pitmaster; black cowboy hat with chili details; sunglasses; chili-red weathered duster; chili-pepper bandolier",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "retired bear/bloodhound; Chili King; Chili Beast; Chili Gremlin; generic cowboy"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G04",
+              "assignment": "The host’s work"
+            },
+            "historical_context_included": false
+          }
+        }
+      ],
+      "provider_expected_subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "subject_slot": "0"
+        },
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "subject_slot": "1"
+        }
+      ],
+      "provider_receipt_check": {
+        "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+        "reason": "PROVIDER_RECEIPT_REQUIRED",
+        "generation_eligible": false
+      },
+      "eligibility_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      }
+    },
+    {
+      "matchup": "G05",
+      "folios": [
+        "W12-P21",
+        "W12-P22",
+        "W12-P23"
+      ],
+      "set": "CAND-W12-LLC-HIDDEN-DUNGEON",
+      "subjects": [
+        {
+          "subject_slot": "0",
+          "character_id": "CHAR-DAVID-BABB",
+          "source_spec": "canon/characters/CHAR-DAVID-BABB/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "8fa40e7222f192e5f931f94b4dd833330585db81",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-DAVID-BABB/primary/A6F3AA99-CDB1-4265-AB08-3728117089A3.jpeg",
+            "sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+            "bytes": 413410,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_000000002c60820c913d24e69b64cd51",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-DAVID-BABB",
+            "source_filename": "A6F3AA99-CDB1-4265-AB08-3728117089A3.jpeg",
+            "expected_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+            "render_quality": "HIGH",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-DAVID-BABB",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+            "verified_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-DAVID-BABB",
+            "active_identity": "Hostile Takeover",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-DAVID-BABB/primary/A6F3AA99-CDB1-4265-AB08-3728117089A3.jpeg",
+              "sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+              "bytes": 413410,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_000000002c60820c913d24e69b64cd51",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: human",
+              "Visual DNA: powerful corporate raider; dark tailored three-piece suit; sunglasses; cigar; gold accessories; leather executive chair",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "animal mascot; fantasy warrior"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G05",
+              "assignment": "What the chair conceals"
+            },
+            "historical_context_included": false
+          }
+        },
+        {
+          "subject_slot": "1",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "source_spec": "canon/characters/CHAR-AUSTIN-BYARS/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "e72ec8c42b875861fa3763d88d0f2914eb757fcf",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "bytes": 238145,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_00000000bae081f9a48f850b293aaa78",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-AUSTIN-BYARS",
+            "source_filename": "IMG_2179.jpeg",
+            "expected_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "render_quality": "LEGACY_LOW",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-AUSTIN-BYARS",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+            "verified_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-AUSTIN-BYARS",
+            "active_identity": "The Belt Keeper",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+              "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+              "bytes": 238145,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_00000000bae081f9a48f850b293aaa78",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: towering supernatural humanoid champion",
+              "Visual DNA: dark armored champion; supernatural glowing eyes; layered black armor/cloak; championship belt; medieval/rune sword",
+              "The championship belt is identity-critical",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "king/crown redesign; vampire; blood creature; generic knight; belt omission; rename-driven anatomy or mascot redesign"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G05",
+              "assignment": "What the chair conceals"
+            },
+            "historical_context_included": false
+          }
+        }
+      ],
+      "provider_expected_subjects": [
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "subject_slot": "0"
+        },
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "subject_slot": "1"
+        }
+      ],
+      "provider_receipt_check": {
+        "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+        "reason": "PROVIDER_RECEIPT_REQUIRED",
+        "generation_eligible": false
+      },
+      "eligibility_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      }
+    },
+    {
+      "matchup": "G06",
+      "folios": [
+        "W12-P24",
+        "W12-P25",
+        "W12-P26"
+      ],
+      "set": "CAND-W12-CHINS-STORM-HIGHWAY",
+      "subjects": [
+        {
+          "subject_slot": "0",
+          "character_id": "CHAR-MANNING-WELTY",
+          "source_spec": "canon/characters/CHAR-MANNING-WELTY/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "b20a9eb39d8dead804c51f8ca9935e6381de2a5b",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-MANNING-WELTY/primary/2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+            "sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+            "bytes": 520546,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_00000000cf4081f59d2209cfeb77d8f5",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-MANNING-WELTY",
+            "source_filename": "2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+            "expected_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+            "render_quality": "HIGH",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-MANNING-WELTY",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+            "verified_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-MANNING-WELTY",
+            "active_identity": "The Weather System",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-MANNING-WELTY/primary/2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+              "sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+              "bytes": 520546,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_00000000cf4081f59d2209cfeb77d8f5",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: storm elemental humanoid",
+              "Visual DNA: body made from storm water, ocean spray, clouds and lightning; glowing blue eyes; cyclone motifs",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "child; ordinary human; surfer; generic wizard; simple hurricane mascot"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G06",
+              "assignment": "The edge Ben knows",
+              "manifestation": "Exterior weather only in G06. Exclude the physical body, costume and cameo from the page."
+            },
+            "historical_context_included": false
+          }
+        },
+        {
+          "subject_slot": "1",
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "source_spec": "canon/characters/CHAR-BEN-WHIPPLE/T04_CHARACTER_SPEC.md",
+          "spec_git_blob": "007914d3d79a492212dd54dafd11987b55ae6908",
+          "original_source_checked": {
+            "path": "canon/characters/assets/CHAR-BEN-WHIPPLE/primary/88B8E56B-8320-4524-8425-134FFAE8FBF5.jpeg",
+            "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+            "bytes": 468673,
+            "registry_version": "1.0",
+            "registered_native_handle": "file_00000000d60081f5925da6c608733499",
+            "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+          },
+          "authority": {
+            "state": "REFERENCE_AUTHORITY_RESOLVED",
+            "character_id": "CHAR-BEN-WHIPPLE",
+            "source_filename": "88B8E56B-8320-4524-8425-134FFAE8FBF5.jpeg",
+            "expected_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+            "render_quality": "HIGH",
+            "active_version": "1.0"
+          },
+          "supplementary_presentation": {
+            "character_id": "CHAR-BEN-WHIPPLE",
+            "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+            "verified_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+            "authority_role": "COMMISSIONER_APPROVED_LINEUP_SUPPLEMENTARY_PRESENTATION",
+            "original_primary_supersession": false,
+            "provider_binding_proven": false
+          },
+          "state": "PACKET_COMPILED",
+          "packet": {
+            "character_id": "CHAR-BEN-WHIPPLE",
+            "active_identity": "The People's Champ",
+            "canon_version": "1.0",
+            "primary_asset": {
+              "path": "canon/characters/assets/CHAR-BEN-WHIPPLE/primary/88B8E56B-8320-4524-8425-134FFAE8FBF5.jpeg",
+              "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+              "bytes": 468673,
+              "registry_version": "1.0",
+              "registered_native_handle": "file_00000000d60081f5925da6c608733499",
+              "registered_native_binding": "DIRECT_CANONICAL_HANDLE_READY"
+            },
+            "immutable_visual_dna": [
+              "Species/body architecture: human",
+              "Visual DNA: very large heavyset bearded bruiser; dirty white tank; CHIN UP SHUT UP trucker cap; oversized hammer; 40-ounce bottle",
+              "Team rename does not redesign this character."
+            ],
+            "continuity_state": {
+              "ending": "ALL_RESULT_BRANCHES_OPEN"
+            },
+            "negative_locks": [
+              "fit/polished redesign; literal multi-chinned monster"
+            ],
+            "scene_variables": {
+              "scope": "Result-neutral, pre-render preparation only.",
+              "scene": "G06",
+              "assignment": "The edge Ben knows"
+            },
+            "historical_context_included": false
+          }
+        }
+      ],
+      "provider_expected_subjects": [
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "subject_slot": "0"
+        },
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "subject_slot": "1"
+        }
+      ],
+      "provider_receipt_check": {
+        "state": "RENDERER_REFERENCE_MOUNT_UNVERIFIED",
+        "reason": "PROVIDER_RECEIPT_REQUIRED",
+        "generation_eligible": false
+      },
+      "eligibility_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      }
+    }
+  ],
+  "primary_runtime_audit": {
+    "state": "PRIMARY_BYTES_VERIFIED",
+    "counts": {
+      "PRIMARY_BYTES_VERIFIED": 12,
+      "SOURCE_BYTES_REQUIRED": 0,
+      "PRIMARY_BYTES_MISMATCH": 0
+    },
+    "checks": [
+      "JPEG signature and EOI",
+      "registered byte count",
+      "SHA-256"
+    ],
+    "source_byte_integrity": "PASS"
+  }
+}

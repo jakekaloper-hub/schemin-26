@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 import copy
+import hashlib
 import json
+import math
 import os
 import pathlib
 import time
@@ -14,7 +16,7 @@ BASE = (
     "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/"
     f"seasons/{SEASON}/segments/0/leagues/{LEAGUE_ID}"
 )
-URL = BASE + "?view=mTeam&view=mRoster&view=mMatchup&view=mSettings&view=mStatus"
+URL = BASE + "?view=mTeam&view=mRoster&view=mMatchup&view=mSettings&view=mStatus&view=mMatchupScore"
 
 
 def _parse_timestamp(value):
@@ -100,6 +102,34 @@ def validate(data):
     }
 
 
+def current_score_coverage(data):
+    """Count actual current-period scores supplied for scheduled team sides, including zero."""
+    scoring_period = data.get("scoringPeriodId")
+    matchup_period = data["status"].get("currentMatchupPeriod")
+    games = []
+    if type(scoring_period) is int and type(matchup_period) is int and min(scoring_period, matchup_period) > 0:
+        games = [game for game in data["schedule"] if game.get("matchupPeriodId") == matchup_period]
+    present = 0
+    sides = 0
+    for game in games:
+        for position in ("away", "home"):
+            team = game.get(position)
+            if not isinstance(team, dict) or team.get("teamId") is None:
+                continue
+            sides += 1
+            by_period = team.get("pointsByScoringPeriod")
+            points = by_period.get(str(scoring_period)) if isinstance(by_period, dict) else None
+            if type(points) in (int, float) and math.isfinite(points):
+                present += 1
+    return {
+        "scoring_period": scoring_period,
+        "matchup_period": matchup_period,
+        "matchups_returned": len(games),
+        "team_sides_returned": sides,
+        "current_scores_present": present,
+    }
+
+
 def fetch_once(opener=None):
     opener = opener or urllib.request.urlopen
     req = urllib.request.Request(
@@ -110,8 +140,19 @@ def fetch_once(opener=None):
         },
     )
     with opener(req, timeout=20) as response:
-        data = json.load(response)
+        raw = response.read()
+        http_date = response.headers.get("Date")
+    data = json.loads(raw)
     validation = validate(data)
+    validation["source_response"] = {
+        "url": req.full_url,
+        "http_date": http_date,
+        "bytes": len(raw),
+        "body_sha256": hashlib.sha256(raw).hexdigest(),
+        "data_sha256": hashlib.sha256(json.dumps(data, separators=(",", ":")).encode("utf-8")).hexdigest(),
+        "data_serialization": "UTF-8 JSON in provider field order, separators comma/colon, ensure_ascii=True",
+    }
+    validation["current_score_coverage"] = current_score_coverage(data)
     return data, validation
 
 

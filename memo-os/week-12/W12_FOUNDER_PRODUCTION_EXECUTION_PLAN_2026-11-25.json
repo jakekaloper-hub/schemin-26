@@ -62,8 +62,9 @@
       "continuation": "CONTINUE",
       "next_task": "W12-02",
       "provider_gate": "BLOCKED_NO_PROVIDER_RECEIPT",
-      "parallel_work": "Reconciled stale 18 matchup page packets to current Founder/Atlas sources; 16 support folios retained; prior 36 reference links matched; no active venue or result lock.",
-      "nov30_live_execution": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/bullpen"
+      "parallel_work": "G01, G03 and G05 revised in active manuscripts, independent readback and 34-page composition check passed. Eleven of twelve character packets compiled. All six outcomes remain open.",
+      "nov30_live_execution": "W12_SCENE_REVISION_REVIEWS_2026-11-30.json#/settlement_and_layout/bullpen",
+      "current_consultation": "production-evidence/resume-2026-11-30/closer.json"
     }
   },
   "tasks": [
@@ -162,7 +163,11 @@
         "mount_fixture_tests": 7,
         "provider_mount_passes": 0
       },
-      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/visual.json"
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/visual.json",
+      "nov30_resume_evidence": [
+        "production-evidence/resume-2026-11-30/g03-cabin-interior.json",
+        "production-evidence/resume-2026-11-30/g05-office-sightlines.json"
+      ]
     },
     {
       "id": "W12-03",
@@ -187,7 +192,11 @@
         "W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md",
         "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
       ],
-      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/composition-check.json"
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/composition-check.json",
+      "nov30_resume_evidence": [
+        "production-evidence/resume-2026-11-30/editorial-acceptance.json",
+        "production-evidence/resume-2026-11-30/scene-readback.json"
+      ]
     },
     {
       "id": "W12-04",
@@ -207,7 +216,10 @@
         "unsupported_award_claims": "HELD",
         "cfp_specific_facts": "NOT_REVERIFIED_THIS_PASS"
       },
-      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/sports.json"
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/sports.json",
+      "nov30_resume_evidence": [
+        "production-evidence/resume-2026-11-30/sports.json"
+      ]
     },
     {
       "id": "W12-05",
@@ -229,7 +241,11 @@
         "approved": 0
       },
       "next_action": "Individual composition and reference preparation can continue while formal specialist acceptance awaits upstream evidence.",
-      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/visual.json"
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/visual.json",
+      "nov30_resume_evidence": [
+        "production-evidence/resume-2026-11-30/character-preparation.json",
+        "production-evidence/resume-2026-11-30/dk-reference-review.json"
+      ]
     },
     {
       "id": "W12-06",
@@ -257,7 +273,11 @@
         "W12_MOBILE_STORYBOARD_2026-11-30.html",
         "W12_SCENE_REVISION_REVIEWS_2026-11-30.json"
       ],
-      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/composition-check.json"
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/composition-check.json",
+      "nov30_resume_evidence": [
+        "production-evidence/resume-2026-11-30/composition-pass.json",
+        "production-evidence/resume-2026-11-30/scoring-form.json"
+      ]
     },
     {
       "id": "W12-07",
@@ -269,7 +289,11 @@
       ],
       "status": "NOT_STARTED",
       "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/protocol.json",
-      "next_action": "Prior to formal signoff, rerun the current issue and native inventory checks on any changed page or input."
+      "next_action": "Prior to formal signoff, rerun the current issue and native inventory checks on any changed page or input.",
+      "nov30_resume_evidence": [
+        "production-evidence/resume-2026-11-30/second-reader.json",
+        "production-evidence/resume-2026-11-30/composition-pass.json"
+      ]
     },
     {
       "id": "W12-08",
@@ -293,13 +317,17 @@
       },
       "next_action": "Recheck the six final flags, final score and active lineup parity, transactions and stat corrections after Monday night. Deliver the source snapshot to the assigned independent Steward for acceptance and Fact Lock.",
       "latest_capture": {
-        "when": "2026-11-30T12:40:02-05:00",
-        "source": "production-evidence/memo-os-readiness-2026-11-30/sports.json",
+        "when": "2026-11-30T12:52:04-05:00",
+        "source": "production-evidence/resume-2026-11-30/sports.json",
         "winner_flags": "6 UNDECIDED",
         "score_parity": "12/12",
         "steward": "ASSIGNED_UNACKNOWLEDGED"
       },
-      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/sports.json"
+      "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/sports.json",
+      "nov30_resume_evidence": [
+        "production-evidence/resume-2026-11-30/sports.json",
+        "production-evidence/resume-2026-11-30/gateway-repair.json"
+      ]
     },
     {
       "id": "W12-09",
@@ -432,6 +460,12 @@
     "orchestration": "V5.2-RC",
     "decision": "PROCEED_PREPRODUCTION__HOLD_NATIVE_AND_RELEASE",
     "final_results_accepted": 0,
-    "native_approvals": 0
+    "native_approvals": 0,
+    "bullpen": "production-evidence/resume-2026-11-30/closer.json",
+    "current_composition": "production-evidence/resume-2026-11-30/composition-pass.json",
+    "character_preparation": "production-evidence/resume-2026-11-30/character-preparation.json",
+    "current_scores": "production-evidence/resume-2026-11-30/sports.json",
+    "gateway_rehearsal": "production-evidence/resume-2026-11-30/gateway-repair.json",
+    "native_folios_expected": 34
   }
 }

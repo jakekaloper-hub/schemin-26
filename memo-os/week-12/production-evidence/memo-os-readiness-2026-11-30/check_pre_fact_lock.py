@@ -153,7 +153,7 @@ def check_checkpoint(week):
                     all(t in preview["text"] for t in [option["title"], *option["paragraphs"]]),
                     f"{held} alternative preview")
 
-    reviewed = json_file(week / "production-evidence/g05-investigation/scene-readback.json")
+    reviewed = json_file(week / audit.get("current_scene_readback", "production-evidence/g05-investigation/scene-readback.json"))
     owners = stories["principal_narrative_candidates"]
     require(len(owners) == len({v["pov_character_id"] for v in owners}) == 12, "12 unique owner POVs")
     reviewed_gate = reviewed["canonical_gate"]
@@ -169,6 +169,15 @@ def check_checkpoint(week):
         group = story["g"]
         pov = {s["pov_character_id"]: s["manuscript_text"] for s in owners if s["g"] == group}
         require(len(pov) == 2 and dict(story["povs"]) == pov, f"{group} POV text and ownership")
+        if "payoff_character_perspectives" in story:
+            for branch, viewpoints in story["payoff_character_perspectives"].items():
+                require(set(viewpoints) == set(pov), f"{group} {branch} payoff POV owners")
+                for owner, text in viewpoints.items():
+                    key = "/".join((group, branch, owner))
+                    require(hashlib.sha256(text.encode()).hexdigest() ==
+                            reviewed["conditional_payoff_pov_text_sha256"].get(key),
+                            f"{group} {branch} reviewed payoff perspective")
+
         require(len(story["folios"]) == 3, f"{group} chapter length in this checkpoint")
         for position, n in enumerate(story["folios"]):
             page, shot = pages[n - 1], shots[n - 9]
@@ -191,6 +200,10 @@ def check_checkpoint(week):
                 if group == "G03":
                     require(packet["duckhook_win_below_200"] == story["score_correction_branch"], f"{pid} score correction")
                     expected["under200"] = "display_away_if_below_200"
+                    if "under200" in story:
+                        require(packet["display_away_if_below_200"] == story["under200"],
+                                f"{pid} under200 operative manuscript")
+
             require(expected.keys() == proof["branches"].keys() == shot["variants"].keys() ==
                     match.pages[pid].keys(), f"{pid} conditional branch coverage")
             for branch, field in expected.items():
@@ -221,7 +234,7 @@ def check_checkpoint(week):
     require(all(k not in public.casefold() for k in ("duckhook", "playoff", "envelope", "retainer")), "P23 private bargaining")
     require("expose" in match.pages["W12-P23"]["away"]["figures"], "P23 public field-report shot")
     require(digest(week / MANUSCRIPT) == reviewed["tested_manuscript_bytes_sha256"], "current manuscript review digest")
-    browser = mr["g05_week4_jameson_exhibit_revision"]["browser_recheck"]
+    browser = mr[audit.get("current_browser_recheck", "g05_week4_jameson_exhibit_revision")]["browser_recheck"]
     combinations = prod(len(match.pages[page_ids[s["folios"][-1] - 1]]) for s in stories["stories"])
     require(browser["rendered_html_sha256"] == digest(week / MATCHUP_HTML) and browser["width"] == 390
             and browser["branch_combinations"] == combinations
@@ -255,6 +268,13 @@ def reject_mutations(week):
         ("production-evidence/matchup-proof-2026-11-30/P23-HMB-expose.jpg", None, b"stale image",
          "P23-HMB-expose.jpg differs from active composition proof"),
     ]
+    if "working_branch_revision" in json_file(week / MANUSCRIPT):
+        cases.extend([
+            (MANUSCRIPT, ("stories", 0, "payoff_character_perspectives", "home", "CHAR-JAKE-KALOPER"),
+             "Jake walked home.", "G01 home reviewed payoff perspective"),
+            (REGISTER, ("pages", 16, "manuscript", "display_away_if_below_200"),
+             "The old two-handed return.", "W12-P17 under200 operative manuscript"),
+        ])
     confirmed = []
     with tempfile.TemporaryDirectory() as temp:
         fixture = Path(temp) / "week-12"

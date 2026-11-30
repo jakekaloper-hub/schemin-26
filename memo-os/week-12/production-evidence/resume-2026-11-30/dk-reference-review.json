@@ -1,0 +1,128 @@
+{
+  "schema": "schemin26.week12.dk_source_review.v1",
+  "subject": "CHAR-WILSON-LOOK",
+  "scope": "G01 visual anatomy research and character-authority decision handoff",
+  "issuance": {
+    "production_folder": "Desktop/wk11",
+    "issued_pdf": "Schemin-26_W11_TheCrossingNarrows.pdf",
+    "issued_pdf_sha256": "96fd9edd0dbe42c03a91212015573d2c59da45a6d4a42360b8f2075f57d2f0f8",
+    "physical_pages": 29,
+    "manifest": "W11_FOLIO_MANIFEST.json",
+    "manifest_sha256": "386a0dcc0ee2057e62a8a9620c0456946fd40048e6db55e2a5af461539370cbe",
+    "manifest_status": "renamed_hash_verified",
+    "method": "Matched the three production PNG digests to the on-device folio manifest. Checked bridge sequencing against the issued PDF and inspected displayed folios and the two delivered crop files."
+  },
+  "evidence": [
+    {
+      "folio": "W11-P09",
+      "physical_pdf_page": 7,
+      "png": "W11_P09_After-You-Austin.png",
+      "source_sha256": "58a7d9d03eaefd734a972dad57e7301c1e967c3434098d38fe5060e1f1e39982",
+      "source_pixels": [
+        941,
+        1672
+      ],
+      "inspection": "Standing profile: gorilla shoulders over an equine trunk, red-and-gold armor, tail, four leg positions and double-headed axe. Stone parapet interrupts the bottoms of the legs.",
+      "source_crop_xywh_top_left": [
+        647,
+        270,
+        238,
+        171
+      ],
+      "review_crop": "dk-w11-p09-detail.jpg",
+      "review_crop_sha256": "9fd54165ba8951c057b597f33b284e07123158db21c79eb2592927e73f892b07",
+      "conversion": "Native source rectangle cropped with CoreGraphics on the production Mac; review JPEG copied byte-for-byte."
+    },
+    {
+      "folio": "W11-P10",
+      "physical_pdf_page": 8,
+      "png": "W11_P10_He-Was-Here-Before-Us.png",
+      "source_sha256": "e988cbf696869679d1c830d5de04cd0bfc347afee2ee503d0e63c364ba5a7c57",
+      "source_pixels": [
+        941,
+        1672
+      ],
+      "inspection": "Action continuity through the crossing. Split views and overlap make this weaker for whole-body inspection."
+    },
+    {
+      "folio": "W11-P11",
+      "physical_pdf_page": 9,
+      "png": "W11_P11_The-Carter-Listens.png",
+      "source_sha256": "9efdbf3040b1b49027b8e259b3e25a7ea19dbca0b79a33fa53fc9c5c53b06b5f",
+      "source_pixels": [
+        927,
+        1697
+      ],
+      "inspection": "Falling view shows the unified torso and hoofed lower limbs. Three distinct hoof ends are visible in this crop. Foreshortening prevents independent confirmation of the fourth hoof end from this image.",
+      "source_crop_xywh_top_left": [
+        409,
+        398,
+        497,
+        414
+      ],
+      "review_crop": "dk-w11-p11-detail.jpg",
+      "review_crop_sha256": "f1e8d10c848848bd983fcd7869749a86591a326ac96d2f9af53adff59639cefc",
+      "conversion": "Native source rectangle cropped with CoreGraphics on the production Mac; review JPEG copied byte-for-byte."
+    }
+  ],
+  "precedence": [
+    {
+      "source": "canon/characters/CHAR-WILSON-LOOK/T04_CHARACTER_SPEC.md",
+      "status": "Commissioner anatomical correction, 2026-10-02",
+      "decides": "One black gorilla head and torso fused to a four-legged equine lower body. Arsenal identity is required."
+    },
+    {
+      "source": "canon/characters/reference_sources_v1.json",
+      "status": "ACTIVE_VISUAL_CANON_CONFLICT",
+      "primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+      "decides": "Original bytes match. Art shows the Week 3 gorilla with bipedal presentation. The explicit conflict hold controls the production primary."
+    },
+    {
+      "source": "canon/characters/CHAR-WILSON-LOOK/W3_COVER_VISUAL_REFERENCE_RECEIPT.json",
+      "status": "SUPPLEMENTARY_APPEARANCE_AND_HISTORICAL_COVER_ONLY"
+    },
+    {
+      "source": "canon/characters/assets/CHAR-WILSON-LOOK/primary/COMMISSIONER_2026-10-12.png",
+      "sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+      "status": "Commissioner candidate supplied. No versioned per-subject primary supersession identified."
+    },
+    {
+      "source": "canon/characters/lineup_2026_10_18/CHAR-WILSON-LOOK.json",
+      "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+      "status": "COMMISSIONER_APPROVED_2026_10_18",
+      "assertion": "ONE integrated Arsenal gorilla-centaur, gorilla head and upper torso fused to equine four-legged lower body",
+      "primary_source_supersession_approved": false
+    },
+    {
+      "source": "memo-os/week-11/preproduction/render-inputs/W11-P09/request.json",
+      "git_blob": "b3a8dc94591425ebe8888aad8c0d6b8c14800e20",
+      "status": "FOUNDER_REVISED_CINEMATIC_CANDIDATE_NO_FINAL_QA",
+      "decides": "The Week 11 bridge brief explicitly directs use of the four-hoof lineup correction. Its stored request has no accepted final PNG hash and does not carry a DK primary supersession."
+    },
+    {
+      "source": "memo-os/week-11/preproduction/W11_G01_HMB_DK_BRIDGE_F09_F11_RESULT_LOCKED_RENDER_PACKET_2026-11-24.json",
+      "state": "FOUNDER_REVISED_STUNT_FIGHT_V2__CANDIDATE_READY_ONLY__CHARACTER_ATLAS_HOLDS",
+      "approved_reference": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+      "registered_handle_state": "BLOCKED_BIPED_SOURCE_DO_NOT_ATTACH_AS_CURRENT_CANON",
+      "per_subject_supersession": "Oct18 lineup approved as presentation; current source-primary supersession and independent C1 not signed.",
+      "decides": "The Founder-revised bridge production packet itself explicitly limits the October lineup to presentation and records independent C1 as unsigned. The neighboring Week 11 source verifier preserves that hold."
+    },
+    {
+      "source": "Issued Week 11 folio on the production Mac",
+      "decides": "Historical visual continuity and published use. The manifest records file verification and supplies no independent per-character reference appointment."
+    }
+  ],
+  "authority_request": {
+    "decision_owner": "Commissioner with character authority",
+    "ready_material": [
+      "Signed October 18 presentation record and its exact crop",
+      "Two hash-checked Week 11 field views",
+      "Registered original bytes and conflict ruling",
+      "October 12 Commissioner candidate"
+    ],
+    "required_for_change": "Designate exact primary asset or governed multi-reference set by hash, explicitly supersede the visually conflicting version, and bind the approved inputs to DK. Umpire inspects the resulting four-hoof silhouette before publication."
+  },
+  "current_primary_promoted": false,
+  "provider_invocations": 0,
+  "independent_qa": null
+}

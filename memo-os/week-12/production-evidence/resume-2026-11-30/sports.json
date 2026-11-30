@@ -1,0 +1,220 @@
+{
+  "schema": "schemin26.week12.resume.sports.v1",
+  "as_of": "2026-11-30T17:52:04.237756+00:00",
+  "base_pr_head": "1cb50f72c35660bc2c8c90d29a0bd84e59930f8f",
+  "producer_observation": {
+    "sources": {
+      "direct": {
+        "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mMatchupScore&view=mTeam&scoringPeriodId=12",
+        "http_date": "Mon, 30 Nov 2026 17:52:04 GMT",
+        "sha256": "7f1006eadea3d34d140e29796187e50dd645e964fb9ff48b1f173c8f204868aa",
+        "bytes": 428785
+      },
+      "flaim": {
+        "method": "get_matchups",
+        "parameters": {
+          "sport": "football",
+          "platform": "espn",
+          "league_id": "1417621",
+          "season_year": 2026,
+          "week": 12
+        },
+        "value": "currentPoints"
+      }
+    },
+    "checked_scores": 12,
+    "checked_winner_flags": 6,
+    "matchups": [
+      {
+        "chapter": "G01",
+        "id": 67,
+        "away": 1,
+        "home": 5,
+        "away_points": 97.12,
+        "home_points": 117.04,
+        "winner": "UNDECIDED"
+      },
+      {
+        "chapter": "G02",
+        "id": 68,
+        "away": 6,
+        "home": 10,
+        "away_points": 168.75,
+        "home_points": 118.62,
+        "winner": "UNDECIDED"
+      },
+      {
+        "chapter": "G03",
+        "id": 69,
+        "away": 12,
+        "home": 2,
+        "away_points": 208.44,
+        "home_points": 167.12,
+        "winner": "UNDECIDED"
+      },
+      {
+        "chapter": "G04",
+        "id": 70,
+        "away": 7,
+        "home": 3,
+        "away_points": 131.07,
+        "home_points": 107.34,
+        "winner": "UNDECIDED"
+      },
+      {
+        "chapter": "G05",
+        "id": 71,
+        "away": 8,
+        "home": 4,
+        "away_points": 175.64,
+        "home_points": 124.04,
+        "winner": "UNDECIDED"
+      },
+      {
+        "chapter": "G06",
+        "id": 72,
+        "away": 11,
+        "home": 9,
+        "away_points": 123.86,
+        "home_points": 130.54,
+        "winner": "UNDECIDED"
+      }
+    ],
+    "provider_finals": 0,
+    "selected_results": 0
+  },
+  "durable_gateway_readback": {
+    "repository": "jakekaloper-hub/schemin-26",
+    "branch": "data/live",
+    "commit": "6c9c9f27a514b17a089fb06f5de36d4915be8cf6",
+    "path": "data/snapshots/1417621/latest.json",
+    "manifest_git_blob": "1eb5960f7d0308835a41803b29f4616c98498f58",
+    "latest_git_blob": "012c18db669eaeab1bb65ebee2646a95c4728809",
+    "bytes": 10917451,
+    "fetched_at": "2026-11-30T09:38:13.866346+00:00",
+    "readback_method": "Retrieved full committed envelope and recomputed Git blob identity. Inspected the six Week 12 schedule IDs and winner flags.",
+    "matched_game_ids": [
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "all_undecided": true,
+    "current_score_field_coverage": 0,
+    "limitation": "Durable gateway snapshot includes mMatchup, not the mMatchupScore view. pointsByScoringPeriod[12] is absent on all six games. The earlier durable capture and the new direct-scoring SHA refer to different files. The existing scheduled workflow produces the gateway envelope. Original direct bytes remain in private producer staging and have not been delivered to authenticated independent custody."
+  },
+  "existing_steward": {
+    "assignment": "ECS-DATA-STEWARD-1417621-20261125",
+    "handoff_path": "memo-os/week-9/WEEK_12_SCK_STEWARD_HANDOFF_2026-11-25.json",
+    "ack": "ASSIGNED",
+    "receiver": null,
+    "signature": null,
+    "authenticated_fact_lock": false,
+    "next": "Retain final scoring response from the scoring view with the source snapshot and replay all six. Independent Steward to validate durable source custody before selecting branches."
+  },
+  "week9_pick_reconciliation": {
+    "workbook": "https://docs.google.com/spreadsheets/d/1Gk_BH3B1y1I7yeA7BfrNAtpmhawwfOQcZOkzVNm0xxM/edit",
+    "tab": "Draft Picks",
+    "source_row_header": "Person",
+    "observed_revision_ids": [
+      "413",
+      "414"
+    ],
+    "revision_cutoffs_utc": [
+      "2026-10-04T16:37:46.266Z",
+      "2026-11-17T17:15:26.028Z"
+    ],
+    "grid": "A1:BQ14 (12 rows, four seasons 2026–29 × 17 rounds); 2027 allocation S3:AI14, 204 cells",
+    "source_exports": "Google Drive native revision CSV exports of Draft Picks. Both export contents were identical. Current Google Sheets range independently reproduces 2027 holder cells. Zero workbook comment threads.",
+    "round_3_all_origins": [
+      {
+        "origin": "AB",
+        "current": "AB",
+        "cell": "U3"
+      },
+      {
+        "origin": "BW",
+        "current": "BW",
+        "cell": "U4"
+      },
+      {
+        "origin": "BM",
+        "current": "BM",
+        "cell": "U5"
+      },
+      {
+        "origin": "BP",
+        "current": "BP",
+        "cell": "U6"
+      },
+      {
+        "origin": "DB",
+        "current": "DB",
+        "cell": "U7"
+      },
+      {
+        "origin": "JK",
+        "current": "JK",
+        "cell": "U8"
+      },
+      {
+        "origin": "JH",
+        "current": "JH",
+        "cell": "U9"
+      },
+      {
+        "origin": "KZ",
+        "current": "KZ",
+        "cell": "U10"
+      },
+      {
+        "origin": "MW",
+        "current": "MW",
+        "cell": "U11"
+      },
+      {
+        "origin": "PP",
+        "current": "JK",
+        "cell": "U12"
+      },
+      {
+        "origin": "WL",
+        "current": "WL",
+        "cell": "U13"
+      },
+      {
+        "origin": "ZW",
+        "current": "ZW",
+        "cell": "U14"
+      }
+    ],
+    "differences_between_exports_holder_cells": 0,
+    "totals_2027": {
+      "AB": 17,
+      "BW": 17,
+      "BM": 17,
+      "BP": 17,
+      "DB": 17,
+      "JK": 17,
+      "JH": 17,
+      "KZ": 17,
+      "MW": 17,
+      "PP": 17,
+      "WL": 17,
+      "ZW": 17
+    },
+    "publication": "Schemin_26_Week_9_Memo_Shareable_v2.pdf, physical p27, Moves That Mattered. As previously verified, Slob sent Babb Judkins and a 2027 third for London.",
+    "conclusion": "JH and DB each appear on exactly one third-round cell: their own. Only PP’s third is assigned to a different holder, JK. Nothing in the inspected exports records the published transfer or identifies a compensating pick. The tracker shows all twelve 2027 inventories at 17; balance alone cannot establish the missing legs.",
+    "sheet_mutated": false,
+    "consumer": "Use the printed sender, recipient, season and round. Do not label the pick as originally Slob's or publish an inferred return."
+  },
+  "p33": {
+    "drive_filename_search": "Pittsy, Pitty, Sportsbook",
+    "drive_hits": 0,
+    "native_exact_week12_search": "Week/12/Pittsy or W12/Pittsy filename patterns on the production Mac",
+    "authenticated_week12_settlement_found": false,
+    "decision": "Maintain owner hold or unselected proposed alternate."
+  }
+}
