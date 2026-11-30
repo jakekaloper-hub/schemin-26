@@ -227,7 +227,12 @@ export function buildRegionalAssets(THREE, bindings, height) {
                 float contactBand=smoothstep(.86,.97,islandRadius)
                   *(1.-smoothstep(1.04,1.22,islandRadius));
                 float lapPhase=islandRadius*24.-uTime*1.85+wetlandPolarAngle(delta.y,delta.x)*2.;
-                islandLap=max(islandLap,contactBand*pow(max(sin(lapPhase),0.),4.));
+                float fineLap=pow(max(sin(lapPhase),0.),4.);
+                // Broader physical crests reach the inherited coarse disk.
+                // Keep phase aligned at the relief edge (r=1), and retain
+                // the existing fine crest, contact envelope and amplitude.
+                float broadLap=pow(max(sin(lapPhase-(islandRadius-1.)*16.),0.),2.);
+                islandLap=max(islandLap,contactBand*max(fineLap,.65*broadLap));
               }
               p.z+=.007*islandLap*shoreHold;
             }

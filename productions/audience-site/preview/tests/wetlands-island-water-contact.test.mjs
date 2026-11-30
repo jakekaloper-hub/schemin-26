@@ -12,13 +12,15 @@ const islands=[[1,.1,1,4,1.2,3],[-6,.1,-3,3,.9,2.7],
   [6,.2,-4,3.5,1,2.8],[-4,.1,5,2.7,.8,2]];
 const create=()=>buildRegionalAssets(THREE,bindings,()=>2);
 const smooth=(a,b,x)=>{const t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t);};
-function lapping(u,v,time,sites){
+function lapping(u,v,time,sites,broad=true){
   let lap=0;
   for(const site of sites){
     const dx=(u-site.x)/site.z,dy=(v-site.y)/site.w;
     const r=Math.hypot(dx,dy),band=smooth(.86,.97,r)*(1-smooth(1.04,1.22,r));
     const phase=r*24-time*1.85+Math.atan2(dy,dx)*2;
-    lap=Math.max(lap,band*Math.max(0,Math.sin(phase))**4);
+    const fine=Math.max(0,Math.sin(phase))**4;
+    const wide=Math.max(0,Math.sin(phase-(r-1)*16))**2;
+    lap=Math.max(lap,band*Math.max(fine,broad?.65*wide:0));
   }
   const hold=1-smooth(.65,.96,Math.hypot((u-.5)*2,(v-.5)*2));
   return .007*lap*hold;
@@ -133,5 +135,38 @@ test('Wetlands bank and island phases remain finite at exact polar axes and pres
     const islandMask=smooth(.86,.97,0)*(1-smooth(1.04,1.22,0));
     assert.equal(bankMask*Math.sin(resolve(0,0)),0);
     assert.equal(islandMask*Math.sin(resolve(0,0)),0);
+  }finally{a.dispose();}
+});
+
+test('broader physical island crests reach more existing water vertices without expanding the contact band',()=>{
+  const a=create();
+  try{
+    const w=a.water.find(w=>w.kind==='swamp');
+    const uv=w.mesh.geometry.getAttribute('uv'),sites=w.material.uniforms.uIslandSites.value;
+    assert.match(w.material.vertexShader,/broadLap=pow\(max\(sin\(lapPhase-\(islandRadius-1\.\)\*16\.\),0\.\),2\.\)/);
+    assert.match(w.material.vertexShader,/islandLap=max\(islandLap,contactBand\*max\(fineLap,\.65\*broadLap\)\)/);
+    assert.doesNotMatch(w.material.fragmentShader,/broadLap/);
+    let baseline=0,candidate=0,samples=0,peak=0;
+    for(let i=0;i<24;i++){
+      const time=i*.37;a.tick(time,{storm:0});
+      for(let j=0;j<uv.count;j++){
+        const u=uv.getX(j),v=uv.getY(j);
+        const old=lapping(u,v,time,sites,false),next=lapping(u,v,time,sites);
+        assert.ok(Number.isFinite(next)&&next>=old&&next<=.007000001);
+        if(Math.hypot((u-.5)*2,(v-.5)*2)>=.96)assert.equal(next,0);
+        if(old>.0001)baseline++;if(next>.0001)candidate++;
+        peak=Math.max(peak,next);samples++;
+      }
+    }
+    assert.equal(samples,9240);
+    assert.ok(candidate>=baseline*1.5,'physical crest coverage must improve by at least 50%');
+    assert.equal(lapping(.5,.5,1,[]),0);
+    // Isolate one artificial ellipse at the disk center; both sides of the
+    // existing radial contact envelope must still be strictly stationary.
+    const isolated=[{x:.5,y:.5,z:.1,w:.1}];
+    for(const radius of [0,.85,1.23,2]){
+      assert.equal(lapping(.5+radius*.1,.5,1,isolated),0);
+    }
+    console.log('ISLAND_BROAD_LAP_CPU',JSON.stringify({samples,baseline,candidate,peak}));
   }finally{a.dispose();}
 });
