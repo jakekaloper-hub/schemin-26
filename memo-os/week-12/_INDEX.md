@@ -6,6 +6,10 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## November 30 Founder scene additions
+
+[The G02/G03/G05 Bullpen production addendum](W12_FOUNDER_G02_G03_G05_SCENE_ADDENDUM_2026-11-30.md) records new Founder direction for the swamp confrontation, Red Leopards’ birthday cabin and HMB’s investigation of the LLC’s fictional fraud. It supersedes the provisional trap payoff only after the G03 conditional manuscript and page packets are revised. Outcomes and Mud Dogs’ playoff elimination remain subject to final provider and Steward evidence. Historical owner attribution, Atlas access and character source bindings remain open.
+
 ## Monday morning Sports Desk · November 30, 10:45 a.m. Eastern
 
 Direct ESPN and Flaim agree on all six score pairs and undecided winner flags. All twelve starter sums match their team totals; twelve standing records match. The Monday kickoff is still outstanding.
