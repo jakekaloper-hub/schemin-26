@@ -718,23 +718,31 @@ varying vec2 vUv;varying float vFold;
   geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
   geo.setAttribute('aPhase',new THREE.Float32BufferAttribute(phases,1));
   geo.setIndex(indices);geo.computeVertexNormals();geo.computeBoundingSphere();
+  // Vertex-shader displacement is invisible to CPU frustum culling. Bound both axes.
+  geo.boundingSphere.radius+=.212; // hypot(.208,.035) < .212
   const material=new THREE.ShaderMaterial({fog:true,uniforms:movingUniforms(),
-   vertexShader:`uniform float uTime;attribute float aPhase;varying float vRise;varying float vShade;
+   vertexShader:`uniform float uTime;attribute float aPhase;varying float vRise;varying float vShade;varying vec3 vReedPosition;
 #include <fog_pars_vertex>
 void main(){float rise=clamp(uv.y,0.,1.);vec3 p=position;
 float bend=sin(uTime*.73+aPhase)+.3*sin(uTime*1.21+aPhase*1.73);
 p.x+=pow(rise,1.7)*.16*bend;
 p.z+=pow(rise,1.6)*.035*sin(uTime*.51+aPhase*1.31);
-vRise=rise;vShade=.7+.3*(.5+.5*sin(aPhase+uTime*.18));
+vReedPosition=p;vRise=rise;vShade=.7+.3*(.5+.5*sin(aPhase+uTime*.18));
 vec4 mvPosition=modelViewMatrix*vec4(p,1.);
 gl_Position=projectionMatrix*mvPosition;
 #include <fog_vertex>
 }`,
     fragmentShader:`uniform float uLightLevel;
 #include <fog_pars_fragment>
-varying float vRise;varying float vShade;
+varying float vRise;varying float vShade;varying vec3 vReedPosition;
 void main(){vec3 base=mix(vec3(.18,.24,.12),vec3(.39,.49,.21),vRise);
-gl_FragColor=vec4(base*vShade,1.);
+// Two-sided relief follows the actual bent strip, not its static normal.
+vec3 reedDx=dFdx(vReedPosition),reedDy=dFdy(vReedPosition);
+vec3 reedFace=cross(reedDx/max(length(reedDx),1.e-20),reedDy/max(length(reedDy),1.e-20));
+float reedArea=length(reedFace);
+float reedRelief=1.;
+if(reedArea>.00001)reedRelief=.82+.18*abs(dot(reedFace/reedArea,normalize(vec3(.40,.65,.65))));
+gl_FragColor=vec4(base*vShade*reedRelief,1.);
 gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
 #include <tonemapping_fragment>
 #include <colorspace_fragment>

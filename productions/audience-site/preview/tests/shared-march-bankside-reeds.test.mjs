@@ -66,3 +66,38 @@ test('reed motion follows ordinary clock through calm, freezes on explicit pause
  a.dispose();a.dispose();assert.equal(count,1);a.tick(15);assert.equal(mat.uniforms.uTime.value,3.7);
  assert.equal(JSON.stringify(bindings),before);
 });
+
+test('animated reeds retain conservative GPU culling bounds and use displaced two-sided surface relief',()=>{
+ const a=build(),r=reed(a),geo=r.geometry,pos=geo.getAttribute('position'),uv=geo.getAttribute('uv'),phase=geo.getAttribute('aPhase');
+ try{
+  const original=geo.clone();original.computeBoundingSphere();
+  const pad=geo.boundingSphere.radius-original.boundingSphere.radius;
+  assert.ok(pad>=Math.hypot(.208,.035)&&pad<=.213,'bounds contain all possible shader displacement');
+  original.dispose();
+  assert.match(r.material.vertexShader,/vReedPosition=p;/);
+  assert.match(r.material.fragmentShader,/dFdx\(vReedPosition\),reedDy=dFdy\(vReedPosition\)/);
+  assert.match(r.material.fragmentShader,/cross\(reedDx\/max\(length\(reedDx\),1\.e-20\),reedDy\/max\(length\(reedDy\),1\.e-20\)\)/);
+  assert.match(r.material.fragmentShader,/float reedRelief=1\.;\s*if\(reedArea>\.00001\)reedRelief=\.82\+\.18\*abs\(dot/);
+  assert.match(r.material.fragmentShader,/base\*vShade\*reedRelief/);
+  const center=geo.boundingSphere.center,light=new THREE.Vector3(.40,.65,.65).normalize();
+  const gain=(u,v)=>{const face=u.clone().normalize().cross(v.clone().normalize()),area=face.length();return area>.00001?.82+.18*Math.abs(face.divideScalar(area).dot(light)):1;};
+  const idx=geo.getIndex();let min=1,max=0;
+  for(let t=0;t<120;t++){
+   const time=t*.31,vertices=[];
+   for(let k=0;k<pos.count;k++){
+    const [dx,dz]=delta(uv.getY(k),phase.getX(k),time);
+    const p=new THREE.Vector3(pos.getX(k)+dx,pos.getY(k),pos.getZ(k)+dz);
+    assert.ok(p.distanceTo(center)<=geo.boundingSphere.radius+1e-6);
+    vertices.push(p);
+   }
+   for(let k=0;k<idx.count;k+=3){
+    const p=vertices[idx.getX(k)],u=vertices[idx.getX(k+1)].clone().sub(p),v=vertices[idx.getX(k+2)].clone().sub(p);
+    const g=gain(u,v);min=Math.min(min,g);max=Math.max(max,g);
+    assert.ok(Math.abs(g-gain(v,u))<1e-10);
+    assert.ok(Math.abs(g-gain(u.clone().multiplyScalar(1e-5),v.clone().multiplyScalar(1e5)))<1e-10);
+   }
+  }
+  assert.ok(min>=.82-1e-10&&max<=1+1e-10&&max-min>.002,'bounded animated facet variation');
+  assert.equal(gain(new THREE.Vector3(),new THREE.Vector3(1,0,0)),1);
+ }finally{a.dispose();}
+});
