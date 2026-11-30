@@ -199,10 +199,15 @@ export function buildRegionalAssets(THREE, bindings, height) {
               for(int i=0;i<12;i++){
                 if(float(i)>=uPadSiteCount)break;
                 float padDistance=length((uv-uPadSites[i])*vec2(21.,16.4));
-                if(padDistance<1.05){
+                if(padDistance<1.65){
                   float padInterior=1.-smoothstep(.32,1.05,padDistance);
                   float padCrest=pow(max(sin(padDistance*12.-uTime*2.05),0.),8.);
-                  padRelief=max(padRelief,padInterior*padCrest);
+                  // The inherited coarse disk undersamples the narrow optical crest.
+                  // A broad, lower-frequency contact wave reaches adjacent vertices
+                  // without replacing fine peaks or increasing the amplitude cap.
+                  float padBroadEnvelope=1.-smoothstep(.45,1.65,padDistance);
+                  float padBroadCrest=pow(max(sin(padDistance*3.2-uTime*2.05),0.),2.);
+                  padRelief=max(padRelief,max(padInterior*padCrest,.65*padBroadEnvelope*padBroadCrest));
                 }
               }
               p.z+=.0045*padRelief*shoreHold;

@@ -13,14 +13,16 @@ const smooth=(a,b,x)=>{
   const q=Math.max(0,Math.min(1,(x-a)/(b-a)));
   return q*q*(3-2*q);
 };
-const relief=(u,v,t,sites)=>{
+const relief=(u,v,t,sites,broad=true)=>{
   let padRelief=0;
   for(const site of sites){
     const d=Math.hypot((u-site[0])*21,(v-site[1])*16.4);
-    if(d>=1.05)continue;
+    if(d>=1.65)continue;
     const interior=1-smooth(.32,1.05,d);
     const crest=Math.max(0,Math.sin(d*12-t*2.05))**8;
-    padRelief=Math.max(padRelief,interior*crest);
+    const broadEnvelope=1-smooth(.45,1.65,d);
+    const broadCrest=Math.max(0,Math.sin(d*3.2-t*2.05))**2;
+    padRelief=Math.max(padRelief,interior*crest,broad?.65*broadEnvelope*broadCrest:0);
   }
   const shore=1-smooth(.65,.96,Math.hypot((u-.5)*2,(v-.5)*2));
   return .0045*padRelief*shore;
@@ -37,6 +39,10 @@ test('floating contact displacement shares the exact twelve existing light sites
   assert.match(vertex,/padDistance=length\(\(uv-uPadSites\[i\]\)\*vec2\(21\.,16\.4\)\)/);
   assert.match(vertex,/padInterior=1\.-smoothstep\(\.32,1\.05,padDistance\)/);
   assert.match(vertex,/padCrest=pow\(max\(sin\(padDistance\*12\.-uTime\*2\.05\),0\.\),8\.\)/);
+  assert.match(vertex,/padBroadEnvelope=1\.-smoothstep\(\.45,1\.65,padDistance\)/);
+  assert.match(vertex,/padBroadCrest=pow\(max\(sin\(padDistance\*3\.2-uTime\*2\.05\),0\.\),2\.\)/);
+  assert.match(vertex,/padRelief=max\(padRelief,max\(padInterior\*padCrest,\.65\*padBroadEnvelope\*padBroadCrest\)\)/);
+  assert.doesNotMatch(fragment,/padBroadEnvelope|padBroadCrest/);
   assert.match(vertex,/p\.z\+=\.0045\*padRelief\*shoreHold/);
   assert.match(fragment,/padContactWake=max\(padContactWake,padInterior\*padCrest\)/);
   assert.equal(swamp.material.uniforms.uPadSiteCount.value,12);
@@ -95,4 +101,32 @@ test('global calm preserves ordinary foliage and contact motion; explicit pause 
   assert.equal(JSON.stringify(bindings),before);
   let disposed=0;w.material.addEventListener('dispose',()=>disposed++);
   a.dispose();a.dispose();assert.equal(disposed,1);
+});
+
+// Compare the actual inherited disk vertices at 24 ordinary-time phases, not a
+// denser invented grid. The broader physical wake never replaces fine peaks.
+test('broad pad wake improves actual vertex coverage without exceeding the inherited amplitude',()=>{
+  const a=build();
+  try{
+    const w=a.water.find(x=>x.kind==='swamp'),uv=w.mesh.geometry.getAttribute('uv');
+    assert.match(w.material.vertexShader,/if\(padDistance<1\.65\)/);
+    let baseline=0,candidate=0,samples=0,peak=0;
+    for(let i=0;i<24;i++){
+      const t=i*.37;a.tick(t,{storm:0});
+      const sites=snapshots(w.material.uniforms.uPadSites.value);
+      for(let j=0;j<uv.count;j++){
+        const u=uv.getX(j),v=uv.getY(j);
+        const old=relief(u,v,t,sites,false),next=relief(u,v,t,sites);
+        assert.ok(Number.isFinite(next)&&next>=old&&next<=.004500001);
+        if(Math.hypot((u-.5)*2,(v-.5)*2)>=.96)assert.equal(next,0);
+        if(old>.0001)baseline++;if(next>.0001)candidate++;
+        peak=Math.max(peak,next);samples++;
+      }
+    }
+    assert.equal(samples,9240);
+    assert.ok(candidate>=baseline*2,'broader contact should reach at least twice as many actual vertex-time samples');
+    assert.equal(relief(.5,.5,1,[]),0);
+    assert.equal(relief(.5,.5,1,[[.5+1.66/21,.5]]),0);
+    console.log('PAD_BROAD_WAKE_CPU',JSON.stringify({samples,baseline,candidate,peak}));
+  }finally{a.dispose();}
 });
