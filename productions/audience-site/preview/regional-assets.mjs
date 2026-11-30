@@ -834,7 +834,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
         // its interior so age-fading vertical relief can rise above the pool.
         // This is water contact motion, not El Niño storm/weather animation.
         vertexShader:`uniform float uTime;uniform float uPhase;
-          varying float vFade;varying float vCrest;varying float vFoam;
+          varying float vFade;varying float vCrest;varying float vFoam;varying vec2 vRingDirection;
           #include <fog_pars_vertex>
           void main(){
             float progress=fract(uTime*.19+uPhase);
@@ -846,6 +846,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
             p.xy*=.55+progress*2.65;
             p.z+=.033*crest*pulse*pow(1.-progress,1.6);
             vCrest=crest;
+            vRingDirection=normalize(position.xy);
             vFoam=.5+.5*sin(azimuth*9.-uTime*.56+uPhase*6.2831853);
             // Fade in at emission so a recycled ring never pops into view.
             vFade=smoothstep(0.,.12,progress)*pow(1.-progress,1.5);
@@ -854,14 +855,23 @@ export function buildRegionalAssets(THREE, bindings, height) {
           #include <fog_vertex>
           }`,
         // Broken, feathered foam instead of a continuous uniform luminous hoop.
-        fragmentShader:`uniform float uLightLevel;varying float vFade;varying float vCrest;varying float vFoam;
+        fragmentShader:`uniform float uLightLevel;varying float vFade;varying float vCrest;varying float vFoam;varying vec2 vRingDirection;
           #include <fog_pars_fragment>
           void main(){
-            float broken=.30+.70*pow(vFoam,1.5);
+            // The interpolated unit direction is continuous at the ring seam.
+            // Filter unresolved nine-cycle foam without flattening close-up motion.
+            vec2 ringDirection=normalize(vRingDirection);
+            vec2 ringTangent=vec2(-ringDirection.y,ringDirection.x);
+            float foamFootprint=9.*(abs(dot(ringTangent,dFdx(ringDirection)))
+              +abs(dot(ringTangent,dFdy(ringDirection))));
+            float foamFilter=smoothstep(.35,1.15,foamFootprint);
+            // Mean of the inherited 48-segment linearly interpolated foam^1.5.
+            float broken=.30+.70*mix(pow(vFoam,1.5),.40882256,foamFilter);
+            float foamTint=mix(vFoam,.5,foamFilter);
             // Fade the inner and outer physical annulus edges without dimming its crown.
             float feather=(.24+.76*vCrest)*smoothstep(0.,.70710678,vCrest);
             float alpha=.43*vFade*broken*feather;
-            vec3 tint=vec3(.72,.91,.82)+vec3(.055,.045,.035)*vCrest*vFoam;
+            vec3 tint=vec3(.72,.91,.82)+vec3(.055,.045,.035)*vCrest*foamTint;
             gl_FragColor=vec4(tint,alpha);
             gl_FragColor.rgb*=.45+.55*clamp(uLightLevel,0.,1.);
           #include <tonemapping_fragment>

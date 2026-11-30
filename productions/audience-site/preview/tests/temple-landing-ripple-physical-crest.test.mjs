@@ -157,3 +157,50 @@ test('landing foam fades to transparent at both physical radial boundaries witho
     }
   }finally{a.dispose();}
 });
+
+test('landing-ring foam uses a seam-safe angular footprint and retains resolved detail',()=>{
+  const a=build();
+  try{
+    for(const {material} of a.water.filter(w=>w.kind==='landing-ripple')){
+      const v=material.vertexShader,f=material.fragmentShader;
+      assert.ok(v.includes('vRingDirection=normalize(position.xy)'));
+      for(const s of [
+        'vec2 ringDirection=normalize(vRingDirection)',
+        'vec2 ringTangent=vec2(-ringDirection.y,ringDirection.x)',
+        'float foamFootprint=9.*(abs(dot(ringTangent,dFdx(ringDirection)))',
+        '+abs(dot(ringTangent,dFdy(ringDirection))))',
+        'float foamFilter=smoothstep(.35,1.15,foamFootprint)',
+        'float broken=.30+.70*mix(pow(vFoam,1.5),.40882256,foamFilter)',
+        'float foamTint=mix(vFoam,.5,foamFilter)',
+        '*vCrest*foamTint'
+      ])assert.ok(f.includes(s),s);
+      assert.doesNotMatch(f,/fwidth\(vFoam\)|\buStorm\b|\buWeather\b/);
+    }
+  }finally{a.dispose();}
+  const smooth=(w)=>{const t=Math.max(0,Math.min(1,(w-.35)/.8));return t*t*(3-2*t);};
+  const mean=.40882256;
+  let sum=0,closeMin=1,closeMax=0,count=0;
+  const delta=9*2*Math.PI/48;
+  for(let i=0;i<512;i++){
+    const phase=2*Math.PI*(i+.5)/512;
+    const a=.5+.5*Math.sin(phase),b=.5+.5*Math.sin(phase+delta);
+    for(let j=0;j<128;j++){
+      const t=(j+.5)/128,v=a*(1-t)+b*t,raw=v**1.5;
+      sum+=raw;count++;
+      const at=w=>raw*(1-smooth(w))+mean*smooth(w);
+      assert.equal(at(.1),raw);
+      assert.equal(at(2),mean);
+      closeMin=Math.min(closeMin,at(.1));closeMax=Math.max(closeMax,at(.1));
+      for(const w of [.35,.6,.9,1.15])assert.ok(at(w)>=0&&at(w)<=1);
+    }
+  }
+  assert.ok(Math.abs(sum/count-mean)<1e-5,'periodic mean matches inherited interpolation');
+  assert.ok(closeMax-closeMin>.9,'resolved foam still has moving contrast');
+  // The direction derivative stays finite on either side of atan's branch cut.
+  const width=(angle,step)=>{
+    const dx=[Math.cos(angle+step)-Math.cos(angle),Math.sin(angle+step)-Math.sin(angle)];
+    return 9*Math.abs(-Math.sin(angle)*dx[0]+Math.cos(angle)*dx[1]);
+  };
+  for(const theta of [-Math.PI-1e-5,-Math.PI+1e-5,0,Math.PI-1e-5,Math.PI+1e-5])
+    assert.ok(Math.abs(width(theta,.02)-9*Math.sin(.02))<1e-12);
+});
