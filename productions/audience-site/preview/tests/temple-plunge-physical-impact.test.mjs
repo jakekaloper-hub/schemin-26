@@ -88,3 +88,37 @@ test('Existing ordinary water clock continues under global calm; paused replay, 
   assert.equal(disposed,1);
   assert.equal(JSON.stringify(bindings),frozenSources[1]);
 });
+
+test('broader Temple impact crests reach the original receiving-pool vertices without replacing fine peaks',()=>{
+  const a=build();
+  try{
+    const pool=a.water.find(w=>w.kind==='pool'),uv=pool.mesh.geometry.getAttribute('uv');
+    const shader=pool.material.vertexShader;
+    const start=shader.indexOf('float impactCrest='),end=shader.indexOf('p.z+=.010*impactCrest',start);
+    assert.ok(start>=0&&end>start);
+    const scalar=shader.slice(start,end).replace(/\bfloat /g,'let ');
+    assert.match(scalar,/impactBroadCrest=pow\(max\(sin\(impactDistance\*13\.-uTime\*2\.8/);
+    const crest=new Function('impactDistance','uTime','uv','sin','pow','max',scalar+'return impactCrest;');
+    let baseline=0,candidate=0,peak=0,samples=0;
+    for(let i=0;i<24;i++){
+      const time=i*.37;
+      a.tick(time,{storm:0});
+      for(let j=0;j<uv.count;j++){
+        const u=uv.getX(j),v=uv.getY(j),r=Math.hypot((u-.5)*2,(v-.5)*2);
+        const distance=Math.hypot((u-.5)*2,(v-.554)*2.2);
+        const envelope=.010*(1-smooth(.13,.52,distance))*(1-smooth(.64,.96,r));
+        const old=impact(u,v,time);
+        const next=crest(distance,time,{x:u},Math.sin,Math.pow,Math.max)*envelope;
+        assert.ok(Number.isFinite(next)&&next>=old-1e-12&&next<=.01000001);
+        if(r>=.96)assert.equal(next,0);
+        if(old>.0001)baseline++;
+        if(next>.0001)candidate++;
+        peak=Math.max(peak,next);samples++;
+      }
+    }
+    assert.equal(samples,321*24);
+    assert.ok(candidate>baseline*1.4,'more existing physical vertices carry the impact wave');
+    assert.ok(peak>.008);
+    assert.equal(JSON.stringify(bindings),frozenSources[1]);
+  }finally{a.dispose();}
+});

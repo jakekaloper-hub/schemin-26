@@ -286,6 +286,11 @@ export function buildRegionalAssets(THREE, bindings, height) {
             float impactFalloff=1.-smoothstep(.13,.52,impactDistance);
             float impactCrest=pow(max(sin(impactDistance*34.-uTime*2.8
               +sin(uv.x*19.+uTime*.3)*.28),0.),3.);
+            // Broader physical impact crests sample the existing coarse pool.
+            // Keep the fine crest, phase at the impact center, and amplitude cap.
+            float impactBroadCrest=pow(max(sin(impactDistance*13.-uTime*2.8
+              +sin(uv.x*19.+uTime*.3)*.28),0.),2.);
+            impactCrest=max(impactCrest,.65*impactBroadCrest);
             p.z+=.010*impactCrest*impactFalloff*plungeHold;
           }
           if(uPond>.5){
