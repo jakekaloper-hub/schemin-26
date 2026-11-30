@@ -353,8 +353,8 @@
         ]
       ],
       "home": "Babb uncapped his pen. “You can show them. Let them see who gave it to you.” On the back of the false caption he signed his name and dated it. He handed Austin the page. “Good,” Austin said. “If I draw Zach, you’ve got me.” The page went inside Austin’s coat. Babb capped his pen. At least they’d recognize the signature.",
-      "away": "“Give me till morning,” Babb said. Austin slid the book back. “Then ask somebody else.” His hand was on the doorknob when Babb pulled the page free. “Take it. Show them whenever you please. I still want you if you draw Duckhook.” Austin came back for the page. “If we draw each other, I’ll take the job.” He folded it face-in. The sealed envelope stayed on Babb’s desk.",
-      "continuity": "Both branches pay Austin with the right to show the league the false caption and the Week 4 card it misrepresented. His timing is his own. On an LLC win Babb signs the false caption to take credit for his admission. On an HMB win Babb gives up his requested embargo to keep Austin’s contingent sporting commitment. The page is private at each cut. Public exposure, if any, belongs to a later scene. The sealed envelope and the retainer stay private. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. No monetary amount or bracket result is established.",
+      "away": "“Give me till morning,” Babb said. Austin reached for the door. Babb tore the page free. “Take it.” Austin took the strip, too. “If I draw Duckhook, you’ve got me.” The envelope stayed on the desk.\n\nLater, facing the league, Austin held HOUSE VICTORY over the card. “If the house won, why did I collect the payout?” He lifted the strip. WEEK 4 · HMB 177.32 · LLC 138.87. Someone in the front row leaned closer. Austin handed over both pieces. “Here. Check my work.”",
+      "continuity": "Austin earns the right to show the league the false caption and genuine Week 4 score on his own timing. On an LLC win, Babb signs the caption to claim credit for his admission. Austin pockets the page. On an HMB win, Babb gives up his requested delay. Later on P23, Austin lifts HOUSE VICTORY in front of the league and hands the caption and scorecard to a witness. Only Austin and Babb know the private agreement concerning Duckhook. The sealed envelope stays in the office. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. No monetary amount or bracket result is established.",
       "dialogue_track": {
         "status": "FICTIONAL_BRANCHING_DRAFT",
         "authority": "Fictional dialogue in the two principals’ voices. Both outcomes await Fact Lock.",
@@ -402,16 +402,20 @@
             "Give me till morning."
           ],
           [
-            "CHAR-AUSTIN-BYARS",
-            "Then ask somebody else."
-          ],
-          [
             "CHAR-DAVID-BABB",
-            "Take it. Show them whenever you please. I still want you if you draw Duckhook."
+            "Take it."
           ],
           [
             "CHAR-AUSTIN-BYARS",
-            "If we draw each other, I’ll take the job."
+            "If I draw Duckhook, you’ve got me."
+          ],
+          [
+            "CHAR-AUSTIN-BYARS",
+            "If the house won, why did I collect the payout?"
+          ],
+          [
+            "CHAR-AUSTIN-BYARS",
+            "Here. Check my work."
           ]
         ]
       }
@@ -1247,5 +1251,10 @@
       "away": "Babb asks for an embargo, then grants Austin the right to choose. Austin folds the page face-in and leaves the sealed envelope on the desk. Nothing is disclosed in this branch either.",
       "point_of_view": "Babb and Austin have distinct motives. Neither retells Duckhook or Red’s private scene. The permission to expose the fictional overlabel never extends to the retainer. Four dialogue tracks match all speakers’ words and order."
     }
+  },
+  "g05_founder_public_reveal": {
+    "supersedes": "The earlier face-in ending and later-disclosure direction for the HMB-win branch at 7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e. Earlier receipts describe that cut.",
+    "scope": "Under the Founder’s revised direction, the HMB-win cut shows Austin exercising his fee before the page ends. The LLC-win cut ends with a private signed handover. The contingent playoff deal stays between the two principals in both cuts.",
+    "selected_outcome": null
   }
 }

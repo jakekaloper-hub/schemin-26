@@ -1,0 +1,819 @@
+{
+  "league": "Pro Schemin’ Football League",
+  "season_through": "2026-11-30, after Week 11 and before Week 12 finals",
+  "owner_identity": "Each of 12 season-specific Flaim/ESPN get_league_info reads from 2015 through 2026 names David Babb as owner for team 4. Unchanged franchise ID alone was not used to attribute performance.",
+  "repository_base": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/",
+  "method": [
+    "Flaim get_user_session, get_ancient_history, independent season-by-season get_league_info and get_standings for 2015–26, selected get_matchups and get_draft and week-filtered get_transactions.",
+    "Direct ESPN mTeam+mSettings+mMatchupScore returned usable records, owners and schedules for 2021–26. Older direct reads were unauthorized or missing at that endpoint. Older rows are from authenticated Flaim and the repository’s historical ESPN extracts.",
+    "2017 checked all 16 periods directly in Flaim using team IDs, and checked archived strings for historical names. Current/modern seven year head-to-head excludes the pending Week 12."
+  ],
+  "source_URL_examples": {
+    "direct": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2024/segments/0/leagues/1417621?view=mTeam&view=mMatchupScore&view=mSettings",
+    "direct_standings": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2024",
+    "repository_pair_register": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/memo-os/week-12/W12_ATLAS_ELEVEN_YEAR_HISTORICAL_DEPTH_2026-11-28.json",
+    "championship_rounds": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2015_2025_FLAIM_VERIFIED_CHAMPIONSHIP_ROUNDS.json"
+  },
+  "seasons": [
+    {
+      "season": 2015,
+      "owner": "David Babb",
+      "alias": "Bavid Dabbs",
+      "wins": 6,
+      "losses": 7,
+      "seed": 7,
+      "final_rank": 10,
+      "made_playoffs": false,
+      "title": false,
+      "draft_day_projected_rank": null,
+      "points_for_league_rank": 8,
+      "points_for": 1145.5,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2015"
+    },
+    {
+      "season": 2016,
+      "owner": "David Babb",
+      "alias": "Bavid Dabbs",
+      "wins": 4,
+      "losses": 9,
+      "seed": 10,
+      "final_rank": 12,
+      "made_playoffs": false,
+      "title": false,
+      "draft_day_projected_rank": null,
+      "points_for_league_rank": 11,
+      "points_for": 1318.5,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2016"
+    },
+    {
+      "season": 2017,
+      "owner": "David Babb",
+      "alias": "Bavid Dabbs",
+      "wins": 6,
+      "losses": 7,
+      "seed": 8,
+      "final_rank": 10,
+      "made_playoffs": false,
+      "title": false,
+      "draft_day_projected_rank": null,
+      "points_for_league_rank": 5,
+      "points_for": 1437.28,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2017"
+    },
+    {
+      "season": 2018,
+      "owner": "David Babb",
+      "alias": "$20 Grahams",
+      "wins": 10,
+      "losses": 3,
+      "seed": 2,
+      "final_rank": 3,
+      "made_playoffs": true,
+      "title": false,
+      "draft_day_projected_rank": null,
+      "points_for_league_rank": 2,
+      "points_for": 2077.61,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2018"
+    },
+    {
+      "season": 2019,
+      "owner": "David Babb",
+      "alias": "Mr. Kenyan Drake Killed Me",
+      "wins": 9,
+      "losses": 4,
+      "seed": 2,
+      "final_rank": 4,
+      "made_playoffs": true,
+      "title": false,
+      "draft_day_projected_rank": null,
+      "points_for_league_rank": 4,
+      "points_for": 1802.35,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2019"
+    },
+    {
+      "season": 2020,
+      "owner": "David Babb",
+      "alias": "InDavey .500",
+      "wins": 5,
+      "losses": 8,
+      "seed": 9,
+      "final_rank": 10,
+      "made_playoffs": false,
+      "title": false,
+      "draft_day_projected_rank": null,
+      "points_for_league_rank": 12,
+      "points_for": 1507.23,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2020"
+    },
+    {
+      "season": 2021,
+      "owner": "David Babb",
+      "alias": "B.A.B.B.  LLC",
+      "wins": 9,
+      "losses": 5,
+      "seed": 3,
+      "final_rank": 3,
+      "made_playoffs": true,
+      "title": false,
+      "draft_day_projected_rank": 11,
+      "points_for_league_rank": 10,
+      "points_for": 1702.57,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2021"
+    },
+    {
+      "season": 2022,
+      "owner": "David Babb",
+      "alias": "The LLC",
+      "wins": 4,
+      "losses": 10,
+      "seed": 11,
+      "final_rank": 11,
+      "made_playoffs": false,
+      "title": false,
+      "draft_day_projected_rank": 6,
+      "points_for_league_rank": 11,
+      "points_for": 1563.86,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2022"
+    },
+    {
+      "season": 2023,
+      "owner": "David Babb",
+      "alias": "The LLC",
+      "wins": 6,
+      "losses": 8,
+      "seed": 7,
+      "final_rank": 6,
+      "made_playoffs": true,
+      "title": false,
+      "draft_day_projected_rank": 2,
+      "points_for_league_rank": 7,
+      "points_for": 1980.35,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2023"
+    },
+    {
+      "season": 2024,
+      "owner": "David Babb",
+      "alias": "The LLC",
+      "wins": 10,
+      "losses": 4,
+      "seed": 2,
+      "final_rank": 7,
+      "made_playoffs": true,
+      "title": false,
+      "draft_day_projected_rank": 1,
+      "points_for_league_rank": 5,
+      "points_for": 2051.65,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2024"
+    },
+    {
+      "season": 2025,
+      "owner": "David Babb",
+      "alias": "The LLC",
+      "wins": 4,
+      "losses": 10,
+      "seed": 11,
+      "final_rank": 10,
+      "made_playoffs": false,
+      "title": false,
+      "draft_day_projected_rank": 1,
+      "points_for_league_rank": 8,
+      "points_for": 1866.44,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2025"
+    },
+    {
+      "season": 2026,
+      "owner": "David Babb",
+      "alias": "The LLC",
+      "wins": 4,
+      "losses": 7,
+      "seed": 10,
+      "final_rank": null,
+      "made_playoffs": null,
+      "title": null,
+      "draft_day_projected_rank": 2,
+      "points_for_league_rank": 5,
+      "points_for": 1576.85,
+      "standing": "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2026"
+    }
+  ],
+  "exhibits": {
+    "poorer_than_advertised": {
+      "facts": [
+        "ESPN projected the team first on draft day in both 2024 and 2025. In 2024 the LLC earned a 10–4 record, second seed, seventh-place finish. The 2025 LLC went 4–10, seeded eleventh, and finished tenth. Neither projection is an LLC-issued claim."
+      ],
+      "sources": [
+        "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2024",
+        "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2025"
+      ]
+    },
+    "reverse_seeds_repeat_customer": {
+      "seeds": [
+        {
+          "year": 2023,
+          "participants": [
+            {
+              "name": "Red Leopards",
+              "seed": 2,
+              "wins": 10,
+              "losses": 4
+            },
+            {
+              "name": "The LLC",
+              "seed": 7,
+              "wins": 6,
+              "losses": 8
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "participants": [
+            {
+              "name": "The LLC",
+              "seed": 2,
+              "wins": 10,
+              "losses": 4
+            },
+            {
+              "name": "Red Leopards",
+              "seed": 7,
+              "wins": 7,
+              "losses": 7
+            }
+          ]
+        }
+      ],
+      "winners_bracket_results": [
+        {
+          "matchupPeriodId": 15,
+          "home": {
+            "teamId": 2,
+            "teamName": "Red Leopards",
+            "totalPoints": 149.38,
+            "currentPoints": 149.38
+          },
+          "away": {
+            "teamId": 4,
+            "teamName": "The LLC",
+            "totalPoints": 117.91,
+            "currentPoints": 117.91
+          },
+          "winner": "HOME",
+          "playoffTierType": "WINNERS_BRACKET"
+        },
+        {
+          "matchupPeriodId": 15,
+          "home": {
+            "teamId": 4,
+            "teamName": "The LLC",
+            "totalPoints": 95.96,
+            "currentPoints": 95.96
+          },
+          "away": {
+            "teamId": 2,
+            "teamName": "Red Leopards",
+            "totalPoints": 146.3,
+            "currentPoints": 146.3
+          },
+          "winner": "AWAY",
+          "playoffTierType": "WINNERS_BRACKET"
+        }
+      ],
+      "margins": [
+        31.47,
+        50.34
+      ],
+      "source_links": [
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2023&matchupPeriodId=15&teamId=4",
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2024&matchupPeriodId=15&teamId=4"
+      ]
+    },
+    "under_oath_alias": {
+      "alias": "Mr. Kenyan Drake Killed Me",
+      "opponent_owner": "Michael Farrell",
+      "opponent": "Please, Please, Please, please",
+      "line": {
+        "playerId": "2979843",
+        "name": "Kenyan Drake",
+        "lineupSlot": "RB",
+        "started": true,
+        "points": 44.5
+      },
+      "match": {
+        "matchupPeriodId": 15,
+        "home": {
+          "teamId": 4,
+          "teamName": "Mr. Kenyan Drake Killed Me",
+          "totalPoints": 172.84,
+          "currentPoints": 172.84
+        },
+        "away": {
+          "teamId": 3,
+          "teamName": "Please, Please, Please, please ",
+          "totalPoints": 208.97,
+          "currentPoints": 208.97
+        },
+        "winner": "AWAY",
+        "playoffTierType": "WINNERS_BRACKET",
+        "week": 15
+      },
+      "qualification": "Provider season-end team display name. Rename date and intentions are unverified.",
+      "source_links": [
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2019&matchupPeriodId=15&teamId=4",
+        "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2019"
+      ]
+    },
+    "keeper_sitting_at_the_wrong_desk": {
+      "year": 2026,
+      "week": 6,
+      "match": {
+        "matchupPeriodId": 6,
+        "home": {
+          "teamId": 6,
+          "teamName": "Three Dreaded Snake",
+          "totalPoints": 138.06,
+          "currentPoints": 138.06
+        },
+        "away": {
+          "teamId": 4,
+          "teamName": "The LLC",
+          "totalPoints": 137.69,
+          "currentPoints": 137.69
+        },
+        "winner": "HOME",
+        "playoffTierType": "NONE"
+      },
+      "lineup": [
+        {
+          "playerId": "4360761",
+          "name": "Michael Wilson",
+          "lineupSlot": "FLEX",
+          "started": true,
+          "points": 7.2
+        },
+        {
+          "playerId": "4723086",
+          "name": "Colston Loveland",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 18.5
+        },
+        {
+          "playerId": "4361050",
+          "name": "Isaiah Likely",
+          "lineupSlot": "TE",
+          "started": true,
+          "points": 23.9
+        }
+      ],
+      "registered_keepers_2026": [
+        {
+          "round": 2,
+          "selectionInRound": 9,
+          "overallPick": 21,
+          "selectionTeamId": 4,
+          "playerId": 4685382,
+          "isKeeper": true,
+          "playerName": "Omarion Hampton",
+          "playerPosition": "RB",
+          "placement": {
+            "status": "confirmed",
+            "source": "provider_pick"
+          }
+        },
+        {
+          "round": 9,
+          "selectionInRound": 2,
+          "overallPick": 98,
+          "selectionTeamId": 4,
+          "playerId": 4723086,
+          "isKeeper": true,
+          "playerName": "Colston Loveland",
+          "playerPosition": "TE",
+          "placement": {
+            "status": "confirmed",
+            "source": "provider_pick"
+          }
+        }
+      ],
+      "drafted_2025": [
+        {
+          "round": 2,
+          "selectionInRound": 6,
+          "overallPick": 18,
+          "selectionTeamId": 4,
+          "playerId": 4685382,
+          "isKeeper": false,
+          "playerName": "Omarion Hampton",
+          "playerPosition": "RB",
+          "placement": {
+            "status": "confirmed",
+            "source": "provider_pick"
+          }
+        },
+        {
+          "round": 9,
+          "selectionInRound": 7,
+          "overallPick": 103,
+          "selectionTeamId": 4,
+          "playerId": 4723086,
+          "isKeeper": false,
+          "playerName": "Colston Loveland",
+          "playerPosition": "TE",
+          "placement": {
+            "status": "confirmed",
+            "source": "provider_pick"
+          }
+        }
+      ],
+      "facts": [
+        "Babb started Isaiah Likely at TE (23.90) and Michael Wilson at FLEX (7.20); Loveland was benched (18.50). Snake won 138.06–137.69, a 0.37 margin. Loveland in the eligible FLEX instead would have added 11.30, producing a hypothetical 148.99. This is a retrospective substitution. No motive established."
+      ],
+      "sources": [
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=6&teamId=4",
+        "https://fantasy.espn.com/football/draftrecap?leagueId=1417621&seasonId=2026",
+        "https://fantasy.espn.com/football/draftrecap?leagueId=1417621&seasonId=2025"
+      ]
+    },
+    "trade_book": {
+      "date": "2026-11-05",
+      "id": "7b8c6c8e-b48c-4521-a464-a886d42a4297",
+      "status": "complete",
+      "verified_sides": [
+        {
+          "team_id": "3",
+          "acquired": [
+            {
+              "id": "4426502",
+              "name": "Drake London",
+              "position": "WR",
+              "team": "ATL"
+            }
+          ],
+          "gave_up": [
+            {
+              "id": "4685702",
+              "name": "Quinshon Judkins",
+              "position": "RB",
+              "team": "CLE"
+            }
+          ]
+        },
+        {
+          "team_id": "4",
+          "acquired": [
+            {
+              "id": "4685702",
+              "name": "Quinshon Judkins",
+              "position": "RB",
+              "team": "CLE"
+            }
+          ],
+          "gave_up": [
+            {
+              "id": "4426502",
+              "name": "Drake London",
+              "position": "WR",
+              "team": "ATL"
+            }
+          ]
+        }
+      ],
+      "first_three_weeks": [
+        {
+          "week": 9,
+          "players": [
+            {
+              "team": "Slob on my Dobb",
+              "playerId": "4426502",
+              "name": "Drake London",
+              "lineupSlot": "WR/TE",
+              "started": true,
+              "points": 11.8
+            }
+          ]
+        },
+        {
+          "week": 9,
+          "players": [
+            {
+              "team": "The LLC",
+              "playerId": "4685702",
+              "name": "Quinshon Judkins",
+              "lineupSlot": "RB",
+              "started": true,
+              "points": 7
+            }
+          ]
+        },
+        {
+          "week": 10,
+          "players": [
+            {
+              "team": "Slob on my Dobb",
+              "playerId": "4426502",
+              "name": "Drake London",
+              "lineupSlot": "WR/TE",
+              "started": true,
+              "points": 17.9
+            }
+          ]
+        },
+        {
+          "week": 10,
+          "players": [
+            {
+              "team": "The LLC",
+              "playerId": "4685702",
+              "name": "Quinshon Judkins",
+              "lineupSlot": "RB",
+              "started": true,
+              "points": 17.1
+            }
+          ]
+        },
+        {
+          "week": 11,
+          "players": [
+            {
+              "team": "Slob on my Dobb",
+              "playerId": "4426502",
+              "name": "Drake London",
+              "lineupSlot": "Bench",
+              "started": false,
+              "points": 0
+            }
+          ]
+        },
+        {
+          "week": 11,
+          "players": [
+            {
+              "team": "The LLC",
+              "playerId": "4685702",
+              "name": "Quinshon Judkins",
+              "lineupSlot": "Bench",
+              "started": false,
+              "points": 0
+            }
+          ]
+        }
+      ],
+      "limits": "The six completed team-week observations show both players started in weeks 9/10 and were benched with zeroes week 11. They do not establish lifetime trade value. Preseason includes completed events without item details; unable to ascribe consideration there from Flaim alone.",
+      "sources": [
+        "https://fantasy.espn.com/football/recentactivity?leagueId=1417621&seasonId=2026",
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=9&teamId=4",
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=10&teamId=4",
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=11&teamId=4"
+      ]
+    },
+    "record_vs_austin": {
+      "description": "Each completed meeting counts once, including winners and consolation play. 2017 archive lacked most team IDs, repaired by Flaim get_matchups for all sixteen 2017 periods with id 4 vs 8, plus season-specific get_league_info. 2021–26 modern direct ESPN member names independently agree for both clubs.",
+      "all_byars_wins": 12,
+      "all_babb_wins": 5,
+      "byars_current_streak": 8,
+      "completed_matches": [
+        {
+          "season": 2015,
+          "week": 6,
+          "babb_points": 90.5,
+          "austin_points": 89,
+          "winner": "Babb",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2015_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2015&matchupPeriodId=6"
+        },
+        {
+          "season": 2015,
+          "week": 12,
+          "babb_points": 104,
+          "austin_points": 98,
+          "winner": "Babb",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2015_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2015&matchupPeriodId=12"
+        },
+        {
+          "season": 2016,
+          "week": 6,
+          "babb_points": 66.88,
+          "austin_points": 139.84,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2016_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2016&matchupPeriodId=6"
+        },
+        {
+          "season": 2016,
+          "week": 12,
+          "babb_points": 93.1,
+          "austin_points": 167.54,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2016_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2016&matchupPeriodId=12"
+        },
+        {
+          "season": 2017,
+          "week": 11,
+          "babb_points": 110.62,
+          "austin_points": 92.9,
+          "winner": "Babb",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2017_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2017&matchupPeriodId=11"
+        },
+        {
+          "season": 2017,
+          "week": 16,
+          "babb_points": 67.8,
+          "austin_points": 77.7,
+          "winner": "Byars",
+          "tier": "LOSERS_CONSOLATION_LADDER",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2017_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2017&matchupPeriodId=16"
+        },
+        {
+          "season": 2018,
+          "week": 2,
+          "babb_points": 171.15,
+          "austin_points": 109.08,
+          "winner": "Babb",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2018_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2018&matchupPeriodId=2"
+        },
+        {
+          "season": 2018,
+          "week": 13,
+          "babb_points": 148.17,
+          "austin_points": 154.26,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2018_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2018&matchupPeriodId=13"
+        },
+        {
+          "season": 2019,
+          "week": 4,
+          "babb_points": 167.1,
+          "austin_points": 116.48,
+          "winner": "Babb",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2019_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2019&matchupPeriodId=4"
+        },
+        {
+          "season": 2020,
+          "week": 4,
+          "babb_points": 77.35,
+          "austin_points": 192.08,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2020_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2020&matchupPeriodId=4"
+        },
+        {
+          "season": 2021,
+          "week": 12,
+          "babb_points": 114.12,
+          "austin_points": 128.98,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2021_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2021&matchupPeriodId=12"
+        },
+        {
+          "season": 2021,
+          "week": 16,
+          "babb_points": 146.84,
+          "austin_points": 173.04,
+          "winner": "Byars",
+          "tier": "WINNERS_BRACKET",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2021_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2021&matchupPeriodId=16"
+        },
+        {
+          "season": 2022,
+          "week": 3,
+          "babb_points": 109.18,
+          "austin_points": 124.54,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2022_FLAIM_WEEK_BY_WEEK_MATCHUP_EXTRACT.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2022&matchupPeriodId=3"
+        },
+        {
+          "season": 2023,
+          "week": 3,
+          "babb_points": 156.46,
+          "austin_points": 165.56,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2023_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2023&matchupPeriodId=3"
+        },
+        {
+          "season": 2024,
+          "week": 3,
+          "babb_points": 125.48,
+          "austin_points": 152.66,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2024_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2024&matchupPeriodId=3"
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "babb_points": 145.83,
+          "austin_points": 147.86,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2025_FULL_WEEKLY_MATCHUPS.json",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2025&matchupPeriodId=11"
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "babb_points": 138.87,
+          "austin_points": 177.32,
+          "winner": "Byars",
+          "tier": "NONE",
+          "archive": "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=4&teamId=4",
+          "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=4"
+        }
+      ],
+      "earliest_streak_game": {
+        "season": 2020,
+        "week": 4,
+        "babb_points": 77.35,
+        "austin_points": 192.08,
+        "winner": "Byars",
+        "tier": "NONE",
+        "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2020_FULL_WEEKLY_MATCHUPS.json",
+        "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2020&matchupPeriodId=4"
+      },
+      "last_babb_win": {
+        "season": 2019,
+        "week": 4,
+        "babb_points": 167.1,
+        "austin_points": 116.48,
+        "winner": "Babb",
+        "tier": "NONE",
+        "archive": "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/living-novel/production/full-rewrite-2026/evidence/G01_2019_FULL_WEEKLY_MATCHUPS.json",
+        "espn": "https://fantasy.espn.com/football/scoreboard?leagueId=1417621&seasonId=2019&matchupPeriodId=4"
+      },
+      "pending_week_does_not_count": true
+    },
+    "reconcile_career_card": {
+      "through": "2015–25 completed seasons",
+      "basis": "regular-season wins/losses, placement and playoff flag from the completed season get_standings; no extra bracket games in 73–75",
+      "wins": 73,
+      "losses": 75,
+      "playoff_berths": 5,
+      "podiums": 2,
+      "third_place_seasons": [
+        2018,
+        2021
+      ],
+      "titles": 0,
+      "runner_up_finishes": 0,
+      "number_2_seed_years": [
+        2018,
+        2019,
+        2024
+      ],
+      "counterexample": "In 2021 ESPN projected B.A.B.B. LLC 11th on draft day. Babb went 9–5, finished third and beat Obi-Wan 90.64–82.20 in the first round; Austin beat him in the semifinal 173.04–146.84.",
+      "sources": [
+        "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2018",
+        "https://fantasy.espn.com/football/standings?leagueId=1417621&seasonId=2021",
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2021&matchupPeriodId=15&teamId=4",
+        "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2021&matchupPeriodId=16&teamId=4",
+        "https://github.com/jakekaloper-hub/schemin-26/blob/7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e/canon/characters/CHAR-DAVID-BABB/OWNER_SPOTLIGHT_2026_RECEIPT.json"
+      ]
+    },
+    "week12_gate": {
+      "observed": "2026-11-30 ~12:23 p.m. EST",
+      "provider_matchup": {
+        "matchupPeriodId": 12,
+        "home": {
+          "teamId": 4,
+          "teamName": "The LLC",
+          "totalPoints": 0,
+          "currentPoints": 124.04
+        },
+        "away": {
+          "teamId": 8,
+          "teamName": "His Majesty's Blood",
+          "totalPoints": 0,
+          "currentPoints": 175.64
+        },
+        "winner": "UNDECIDED",
+        "playoffTierType": "NONE"
+      },
+      "branch_selection": null,
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=1417621&seasonId=2026&matchupPeriodId=12&teamId=4"
+    }
+  }
+}

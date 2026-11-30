@@ -1669,17 +1669,17 @@
         "visible": "away",
         "shots": [
           "threshold",
-          "fold"
+          "expose"
         ],
         "folio_size": [
           390,
           693.328125
         ],
         "art_heights": [
-          200.8,
-          161.1
+          130,
+          191.2
         ],
-        "copy_height": 178.5,
+        "copy_height": 219.1,
         "body_px": 16,
         "gutter_px": 0
       },
@@ -1824,7 +1824,7 @@
       "All 18 HTML folio anchors and restored result controls from a deep link",
       "Fourteen payoff variants checked, including Snake + elimination and corrected Duckhook below 200. Twelve common folios are captured once."
     ],
-    "rendered_source_sha256": "282b81e53777f51f9dea079119227607fe999cf9a2ec5a1b3e9ab205875a46f8",
+    "rendered_source_sha256": "39b19f9ed91b8a86230fc4c0941e105e8ef7d57c77eae8a566bf934c3a883110",
     "observed_raster_sizes": [
       [
         390,
@@ -1887,14 +1887,14 @@
     },
     {
       "page": "P22",
-      "decision": "Three panels on original folio. The evidence takes the full width; the lower two panels separate Austin naming his fee and Babb hearing it. All lettering and copy fit at 390px."
+      "decision": "Keep three shots. The full-width document overhead carries the two totals and false caption. Beneath the scene a separate ESPN Week 4 box-score enlargement identifies HMB starter Jameson Williams and 17.20. The lower panels keep Austin’s price and Babb’s response in private."
     },
     {
       "page": "P23",
-      "decision": "Two panels on each branch. Signature then coat pocket isolates the home payoff. Door then face-in fold gives the away payoff a different physical route. No additional page is required."
+      "decision": "Two full-width shots in either branch. An LLC win uses the signing and pocket. An HMB win uses the private handover and a public insert showing the caption and both rows of the Week 4 scorecard together."
     }
   ],
-  "office_continuity": "The W11 board installed Duckhook as LLC CEO and chairman; Jackson hosted. The W4 caption and actual score are simultaneously visible. Austin keeps his own disclosure timing in both branches. The closed envelope stays beside the pitch book and nobody else is present.",
+  "office_continuity": "The W11 board installed Duckhook as LLC CEO and chairman; Jackson hosted. The false caption and Week 4 score remain distinct evidence with Austin holding disclosure rights. On the HMB-win branch the office negotiation cuts to a later public presentation. Only the caption and scorecard travel to the audience. The sealed envelope stays inside and the agreement stays between Babb and Austin.",
   "advisory": {
     "utc": "2026-11-30T16:26:20.807Z",
     "responses": [
@@ -1922,10 +1922,12 @@
     "The Closer consultation supplies staging advice. Steward acceptance and independent gates retain result authority."
   ],
   "files": {
-    "storyboard.html": "282b81e53777f51f9dea079119227607fe999cf9a2ec5a1b3e9ab205875a46f8",
-    "shots.json": "56687db10eb57f6f6c18926068a991e944a9b0a8e49fb5b83a8da4baa5178f6f",
-    "common-folios.jpg": "8eb228b550e42da5688353706a962faa382f1f587f16488c58cdf950647bf793",
-    "ending-proofs.jpg": "363604fe55ac7d29664f2df505ee2f6e1dda26f7e3fd4b05657547afce92a14b"
+    "storyboard.html": "39b19f9ed91b8a86230fc4c0941e105e8ef7d57c77eae8a566bf934c3a883110",
+    "shots.json": "251d8c0f4f021e33b1255865e319a3ff5b92865709ce7fba26463ea701d9af19",
+    "common-folios.jpg": "61695cdf4fe5e13bab0dc56aff8c51670d673a14fead582905a65e3ab4ea9109",
+    "ending-proofs.jpg": "2f13a13060e2652dc0bbadb3e5a9c6d1baf58910ac82a15479ca7b643c10ea63",
+    "P23-HMB-expose.jpg": "858742cc728a6140d9f9ffe862bace8a5f369f860a3f10fb897422773d9dabd6",
+    "P22-Jameson-box-score.jpg": "96f185ae9cfa807231271715e13ae125066e89b1211a341731f5352453c7d61e"
   },
   "repair_source_sha256": "9e921e65f991657cf7934685d2e4c04c01e031bebc1eee859bf92c0730448f22",
   "prior_proof_receipt_sha256": "b7125aa063e647ad759ae02a17fef6b3e680ad364728055ad4d042db398175f6",
@@ -1941,11 +1943,13 @@
     "W12-P25",
     "W12-P26"
   ],
-  "composition_scope": "All eighteen matchup folios only. Outside these chapters sixteen issue folios still lack mobile composition proof.",
+  "composition_scope": "All eighteen matchup folios. The pre-PNG support-proof receipt covers the other sixteen issue folios.",
   "retaken_folios": [
     "W12-P12",
     "W12-P13",
-    "W12-P15"
+    "W12-P15",
+    "W12-P23",
+    "W12-P22"
   ],
   "editorial_repair": {
     "P12": "Manuscript remains as committed. The fitted case is visibly open before the landing.",
@@ -1973,8 +1977,8 @@
     "W12-P20_away.jpg": "bf7ccbc66aa0ffc7807e1747854f80e339dfa420952fffab0330863421c3fe73",
     "W12-P20_home.jpg": "57e43b139480272980cd7664c5f356046832504724c8b05445c7feac490430e3",
     "W12-P21_shared.jpg": "2eadf1d968fb280786f8b589486b0ee1c8b7c8e287a54fa0cdac7786c5e681bb",
-    "W12-P22_shared.jpg": "779791e762892120ae7cc9c9a8b378256624ea4ca0336369a4aeba6657bfdd68",
-    "W12-P23_away.jpg": "efdeaa0c30d5157809c5a861dd1639a1ebf38bae3a66957d5fc1a403157b4994",
+    "W12-P22_shared.jpg": "96f185ae9cfa807231271715e13ae125066e89b1211a341731f5352453c7d61e",
+    "W12-P23_away.jpg": "858742cc728a6140d9f9ffe862bace8a5f369f860a3f10fb897422773d9dabd6",
     "W12-P23_home.jpg": "5bb56b56f03c148e52c1fff4b897ce0138fab5f5e9adb9eb926ce4c971295d31",
     "W12-P24_shared.jpg": "df04e566dff663cd0a3e79cd63c3b644586da0c6894f29ad60b7597b59972619",
     "W12-P25_shared.jpg": "ab4bf7a96004f719b26c6a2c989bcecdce1364809bbe0c5818ee2751bb45755a",
@@ -2008,8 +2012,9 @@
       "G02 the case is visibly open on arrival, closes after the host sets the condition; the bank reverse follows. In final art, draw two eyelines to the case and the third to Bobby’s feet; feature the replacement board after the tether tightens.",
       "G03 threshold arrival and two owner markers precede the insult. The invitation is remembered in reader copy and is separate from the yellow tag.",
       "G04 home branch keeps the analyst muted while the stain and napkin resolve hospitality. Away cuts to the single garden lap and the TV covered by the napkin.",
-      "G05 caption and score remain legible together before fee and reaction. The two endings use signature/coat and door/fold.",
-      "G06 rain, verge, wheel and coffee create separate interior/exterior cues. No exposed Manning, vehicle badge, signs or mapped route."
+      "G05 uses signature and coat in the home cut. For an HMB win the office exchange cuts to the audience, a lifted HOUSE VICTORY strip, the labeled HMB 177.32 and LLC 138.87 Week 4 card, and a front-row hand receiving it.",
+      "G06 rain, verge, wheel and coffee create separate interior/exterior cues. No exposed Manning, vehicle badge, signs or mapped route.",
+      "P22 shared shows the verified HMB Jameson Williams 17.20 starter entry as an editorial insert below the historical prop. The Week 4 totals, false caption, insert and private character reaction each remain legible at 390px."
     ],
     "limits": "Inspect these as composition and type proofs. The source art style, anatomical detail, crop fidelity, geographic geometry and exposure remain subject to actual native image candidates and independent approval."
   },
@@ -2033,8 +2038,233 @@
   "source_documents": {
     "frozen_manuscript_sha256": "692a98a3db538594ee04b3553c78738f95866fe2a1eaba74c8105969a87b6261",
     "amended_crossbow_and_invitation_sha256": "9e921e65f991657cf7934685d2e4c04c01e031bebc1eee859bf92c0730448f22",
-    "review_context": "All 18 matchup pages; 16 remaining issue pages have no staged phone proof."
+    "review_context": "Eighteen matchup folios. The previous frozen manuscript and source hashes identify the prior whole-issue pass. The G05 P23 HMB branch has its own current capture and exact display-copy hash. Sixteen support folios are covered by the separate support-proof receipt.",
+    "G05_away_display_copy_sha256": "bb66fc26c419b35946599998cde373a76318bc1ed6cb7a967b899bff96864c6b"
   },
   "character_authority": "See the companion whole-issue visual audit for all twelve actual owner crops, two historical primaries and source/provider-mount distinctions.",
-  "checks_against_source": "Exact common/home/away story and copy word limits were compared for all eighteen folios. The two conditional display modifiers were retained from the page packet."
+  "checks_against_source": "Exact common/home/away story and copy word limits were compared for all eighteen folios. The two conditional display modifiers were retained from the page packet.",
+  "founder_g05_public_exposure_revision": {
+    "date_utc": "2026-11-30T17:24:45.498563+00:00",
+    "baseline_commit": "7b2345a49bba1f2dfb4dbdcd5dbd75f112e3652e",
+    "baseline_receipt_sha256": "3dedc1e11eceadf3d65ecfcad792efea544166b316565833d9179dd7e2e2f93b",
+    "baseline_capture_sha256": "efdeaa0c30d5157809c5a861dd1639a1ebf38bae3a66957d5fc1a403157b4994",
+    "browser_recheck": {
+      "browser": "Chrome/158.0.8127.37",
+      "rendered_html_sha256": "e753abf3bdd0ecfabd7ee3870eca62f4cadfe2a483054059806846aad05441f4",
+      "width": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "branch_combinations": 144,
+      "verified_frames": 2592,
+      "sample_geometry": {
+        "home": {
+          "page": "W12-P23",
+          "visible": "home",
+          "shots": [
+            "sign",
+            "pocket"
+          ],
+          "folio_size": [
+            390,
+            693.328125
+          ],
+          "art_heights": [
+            211.9,
+            170.3
+          ],
+          "copy_height": 158.2,
+          "body_px": 16,
+          "gutter_px": 0
+        },
+        "away": {
+          "page": "W12-P23",
+          "visible": "away",
+          "shots": [
+            "threshold",
+            "expose"
+          ],
+          "folio_size": [
+            390,
+            693.328125
+          ],
+          "art_heights": [
+            130,
+            191.2
+          ],
+          "copy_height": 219.1,
+          "body_px": 16,
+          "gutter_px": 0
+        }
+      },
+      "public_insert_text": [
+        {
+          "text": "WEEK 4",
+          "height": 23
+        },
+        {
+          "text": "HMB",
+          "height": 28
+        },
+        {
+          "text": "177.32",
+          "height": 28
+        },
+        {
+          "text": "LLC",
+          "height": 28
+        },
+        {
+          "text": "138.87",
+          "height": 28
+        },
+        {
+          "text": "HOUSE VICTORY",
+          "height": 31.943206787109375
+        }
+      ],
+      "deep_link_verified": true
+    },
+    "raster_file": "P23-HMB-expose.jpg",
+    "opposite_branch_byte_identical": true,
+    "all_other_storyboard_markup_unchanged": true,
+    "public_evidence": [
+      "HOUSE VICTORY",
+      "WEEK 4",
+      "HMB 177.32",
+      "LLC 138.87"
+    ],
+    "private": [
+      "sealed envelope",
+      "office location and negotiation",
+      "contingent Duckhook playoff agreement"
+    ],
+    "art_status": "Conditional composition proof. The Steward and Fact Lock determine the result. No native PNG or authority gate claimed."
+  },
+  "g05_week4_jameson_exhibit_revision": {
+    "at_utc": "2026-11-30T17:30:18.912259+00:00",
+    "source_notebook": "../../W12_G05_HMB_INVESTIGATIVE_NOTEBOOK.md",
+    "browser_recheck": {
+      "browser": "Chrome/158.0.8127.37",
+      "rendered_html_sha256": "39b19f9ed91b8a86230fc4c0941e105e8ef7d57c77eae8a566bf934c3a883110",
+      "width": 390,
+      "viewport": [
+        390,
+        844
+      ],
+      "branch_combinations": 144,
+      "verified_frames": 2592,
+      "sample_geometry": {
+        "home": {
+          "page": "W12-P23",
+          "visible": "home",
+          "shots": [
+            "sign",
+            "pocket"
+          ],
+          "folio_size": [
+            390,
+            693.328125
+          ],
+          "art_heights": [
+            211.9,
+            170.3
+          ],
+          "copy_height": 158.2,
+          "body_px": 16,
+          "gutter_px": 0
+        },
+        "away": {
+          "page": "W12-P23",
+          "visible": "away",
+          "shots": [
+            "threshold",
+            "expose"
+          ],
+          "folio_size": [
+            390,
+            693.328125
+          ],
+          "art_heights": [
+            130,
+            191.2
+          ],
+          "copy_height": 219.1,
+          "body_px": 16,
+          "gutter_px": 0
+        },
+        "P22": {
+          "page": "W12-P22",
+          "visible": "shared",
+          "shots": [
+            "strip",
+            "price",
+            "reaction"
+          ],
+          "folio_size": [
+            390,
+            693.328125
+          ],
+          "art_heights": [
+            217,
+            144.8,
+            144.8
+          ],
+          "copy_height": 178.5,
+          "body_px": 16,
+          "gutter_px": 0
+        }
+      },
+      "p22_insert_text": [
+        {
+          "text": "WEEK 4",
+          "height": 16,
+          "left": 43.078125,
+          "right": 99.984375
+        },
+        {
+          "text": "HMB 177.32",
+          "height": 28,
+          "left": 41.935855865478516,
+          "right": 182.96710586547852
+        },
+        {
+          "text": "LLC 138.87",
+          "height": 28,
+          "left": 41.935855865478516,
+          "right": 174.57649612426758
+        },
+        {
+          "text": "HOUSE VICTORY",
+          "height": 23,
+          "left": 56.785362243652344,
+          "right": 225.8832015991211
+        },
+        {
+          "text": "ESPN · WEEK 4 BOX SCORE",
+          "height": 12,
+          "left": 37.36677551269531,
+          "right": 220.3824005126953
+        },
+        {
+          "text": "HMB · JAMESON WILLIAMS",
+          "height": 20.000030517578125,
+          "left": 37.36677551269531,
+          "right": 265.75738525390625
+        },
+        {
+          "text": "17.20",
+          "height": 22.000030517578125,
+          "left": 302.912841796875,
+          "right": 351.490966796875
+        }
+      ],
+      "unchanged_P23_home_and_away_pixel_files": true,
+      "deep_link_verified": true
+    },
+    "raster_file": "P22-Jameson-box-score.jpg",
+    "scope": "Shared P22, first panel. The separate editorial enlargement cites the Week 4 box score. It is absent from the historical prop and character dialogue. No page count or result change.",
+    "treatment": "Visually inspected mobile composition. Native artwork, results, and independent gates remain pending."
+  }
 }

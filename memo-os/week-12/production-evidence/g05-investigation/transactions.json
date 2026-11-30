@@ -1,0 +1,2180 @@
+{
+  "checked_at": "2026-11-30",
+  "league": "Pro Schemin Football League",
+  "week12_selection": null,
+  "findings": [
+    {
+      "title": "The $72 waiver chain",
+      "verified": "The LLC paid $51 FAAB for Will Shipley on October 7, dropping Isaiah Davis, then $21 on October 21 for DeMario Douglas, dropping Shipley. Shipley spent both weeks on the bench. Douglas posted 5.3, 18.6 and 16.2 on the bench before starting with 1.4 in Week 10. He returned to the bench in Week 11 at zero. The chain delivered 1.4 starter points to the franchise through Week 11. The team nonetheless won Week 10 with 203.96. Pending Week 12 excluded."
+    },
+    {
+      "title": "Buying the player who just beat the house",
+      "verified": "Week 7, Judkins put up 25.1 for Slob against The LLC (155.92–111.21), while London scored 19.6 for The LLC. November 5 the teams swapped those two players. Through three completed post-trade weeks the starters produced 29.7 London versus 24.1 Judkins, 5.6 delta. Both were benched Week 11. No claim of intent, rule violation or enduring trade verdict."
+    },
+    {
+      "title": "Draft provenance",
+      "verified": "2026 round 2 overall 23 Drake London normal selection, not a marked keeper. Also R2 overall 21 ESPN-marked keeper Omarion Hampton and R9 overall 98 Colston Loveland. ESPN board positions are not assumed keeper-rule costs."
+    },
+    {
+      "title": "The slip Austin touched",
+      "facts": "August 4, 2026 ESPN processed HMB → LLC pick 133 for LLC → HMB pick 122 at 19:21:34.392 UTC. At 19:22:20.888 UTC the same pick 133 went LLC → ObiWan for pick 83, 46.496 seconds between entries. End selections at 122 and 83 were Justin Herbert for Austin and Joe Burrow for Babb. Another chain subsequently landed 133 with Snake (Caleb Williams).",
+      "interpretation": "An unusually clean question for Austin based on his own transaction. The timestamps show when ESPN processed entries, not time spent negotiating. The itemized entries are not a comprehensive record of wider or deferred consideration.",
+      "source_ids": [
+        "05745dbf-76d7-4385-95b0-11cae07d9b73",
+        "cafd239b-1bfd-4322-921c-000592a540dc"
+      ],
+      "week4_counterpoint": "Babb started Joe Burrow for 28.02; Austin benched Justin Herbert for 12.16. HMB still won 177.32–138.87. Exact matchup and draft selection support Babb’s rebuttal and Austin’s Week 4 card reveal.",
+      "week4_url": "https://fantasy.espn.com/football/boxscore?leagueId=1417621&matchupPeriodId=4&seasonId=2026&teamId=4"
+    },
+    {
+      "title": "Duckhook was already on the other side of the ledger",
+      "facts": "August 4, 2026: direct ESPN recorded Duckhook sending pick 28 to Babb and Babb sending pick 170 to Duckhook. The picks became Garrett Wilson for LLC and Chiefs D/ST for Duckhook. This is public fantasy transaction history, never evidence that Duckhook knows of the private invented playoff offer.",
+      "source_ids": [
+        "f69533dd-41a4-4be1-b74f-862f788d12ae"
+      ]
+    },
+    {
+      "title": "The prospectus and the balance sheet",
+      "facts": "In 2025 direct ESPN credited LLC with eleven trades (second-most, behind Snake’s fifteen) and 150 FAAB spent. Babb finished regular season 4–10, seed 11 and final rank 10. The 2025 draft had Jefferson at 6 and the keeper Harrison at 19 via picks originally transferred by Red, Allen at 15 via Snake. The 2024 10–4/No. 2 seed is the counterweight, as is actual 2021 third place.",
+      "source_ids": [
+        "74e1df85-9edd-47bf-bcb1-d88269f1bed0",
+        "e041ba8f-8b20-4cb6-b8d9-aa9104b94b06"
+      ]
+    },
+    {
+      "title": "A 54.28-point asset could not buy 2.03",
+      "facts": "2025 Week 11 Josh Allen started at QB for The LLC and scored 54.28. Austin’s then-franchise The Immortal still beat Babb 147.86–145.83. Direct ESPN also records a full Week 11 player exchange with Snake, but Allen was on Babb’s W10 lineup and the draft board too; do not present him as a season-long newcomer or invent the motive behind the accounting.",
+      "source_url": "https://fantasy.espn.com/football/boxscore?leagueId=1417621&matchupPeriodId=11&seasonId=2025&teamId=4"
+    },
+    {
+      "title": "The page Babb should insist on printing",
+      "facts": "In 2021 Week 12 B.A.B.B. LLC sent Christian McCaffrey to Red Leopards and received Ja’Marr Chase. Week 17 against Red, Chase scored 56.1 for Babb in a 191.64–125.46 win. Babb finished third. In 2022 an itemized pick exchange with Jake sent Babb pick 64 and the board records Chase as Babb’s keeper at 64. Week 16 in 2021, Austin’s then-team The Third Coming beat Babb 173.04–146.84; Chase had 17.0 for Babb.",
+      "source_ids": [
+        "1ebfabf3-3b07-40fc-acf6-44c3701ac838",
+        "709ea5a8-0b7e-466a-bd66-117b04986bc8"
+      ],
+      "source_url": "https://fantasy.espn.com/football/boxscore?leagueId=1417621&matchupPeriodId=17&seasonId=2021&teamId=4"
+    }
+  ],
+  "source": {
+    "normalized": "Flaim get_transactions 2026 league 1417621, explicit weeks 0–12, team 4, count 100; get_matchups detail=players with team 4 weeks 5–11, team 3 weeks 9–11; team-filtered complete draft. All relevant row IDs below.",
+    "underlying": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=9",
+    "matchups": "https://fantasy.espn.com/football/boxscore?leagueId=1417621&matchupPeriodId=7&seasonId=2026&teamId=4",
+    "repo": "memo-os/week-3/WEEK_3_TRADE_HISTORY_EVIDENCE_V1.md",
+    "direct_audit": "Direct public ESPN mTeam, mSettings and mDraftDetail for 2021–26. Checked stable team-4 and team-8 ownership arrays against the 2026 ledger without storing owner IDs. Direct mTransactions2 weeks 0–14 for 2021–25, weeks 0–12 for current season. Direct 2018–20 returned 401. Only TRADE_ACCEPT with EXECUTED and itemized legs used here. Other statuses, hidden/absent terms and privacy-filtered rows cannot be inferred; annual provider counters can exceed the number of itemized executions in the public feed."
+  },
+  "transactions": [
+    {
+      "event_id": "05745dbf-76d7-4385-95b0-11cae07d9b73",
+      "week": 0,
+      "date": "2026-08-04",
+      "status": "complete",
+      "type": "trade",
+      "added": [],
+      "dropped": [],
+      "faab": 0
+    },
+    {
+      "event_id": "f69533dd-41a4-4be1-b74f-862f788d12ae",
+      "week": 0,
+      "date": "2026-08-04",
+      "status": "complete",
+      "type": "trade",
+      "added": [],
+      "dropped": [],
+      "faab": 0
+    },
+    {
+      "event_id": "ed5ccaca-f38a-441d-8246-35c7de373969",
+      "week": 0,
+      "date": "2026-08-04",
+      "status": "complete",
+      "type": "trade",
+      "added": [],
+      "dropped": [],
+      "faab": 0
+    },
+    {
+      "event_id": "b9c3d514-f769-416c-98c1-efcf6f812f3f",
+      "week": 1,
+      "date": "2026-09-06",
+      "status": "complete",
+      "type": "add",
+      "added": [
+        {
+          "id": "4036378",
+          "name": "Jordan Love",
+          "position": "QB",
+          "team": "GB"
+        }
+      ],
+      "dropped": [],
+      "faab": 0
+    },
+    {
+      "event_id": "fa6d6fc4-f749-4aee-9a34-399b21996d75",
+      "week": 1,
+      "date": "2026-09-04",
+      "status": "failed",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "4428209",
+          "name": "Ricky Pearsall",
+          "position": "WR",
+          "team": "SF"
+        }
+      ],
+      "dropped": [],
+      "faab": 1,
+      "failure_reason": "FAILED_ROSTERLIMIT"
+    },
+    {
+      "event_id": "e0b7d239-df50-424f-961e-98d987aedfe4",
+      "week": 1,
+      "date": "2026-09-04",
+      "status": "complete",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "4877706",
+          "name": "Jayden Higgins",
+          "position": "WR",
+          "team": "HOU"
+        }
+      ],
+      "dropped": [],
+      "faab": 1
+    },
+    {
+      "event_id": "ed31e88e-9654-46a5-87d0-39d9d084a615",
+      "week": 3,
+      "date": "2026-09-23",
+      "status": "complete",
+      "type": "add",
+      "added": [
+        {
+          "id": "4819231",
+          "name": "Kaleb Johnson",
+          "position": "RB",
+          "team": "GB"
+        }
+      ],
+      "dropped": [],
+      "faab": 0
+    },
+    {
+      "event_id": "47b54979-5840-4375-abe2-345f3e7154cc",
+      "week": 3,
+      "date": "2026-09-23",
+      "status": "complete",
+      "type": "drop",
+      "added": [],
+      "dropped": [
+        {
+          "id": "4877706",
+          "name": "Jayden Higgins",
+          "position": "WR",
+          "team": "HOU"
+        }
+      ],
+      "faab": 0
+    },
+    {
+      "event_id": "1ce25779-63bf-4f7a-b543-0d0f50dae1b3",
+      "week": 3,
+      "date": "2026-09-23",
+      "status": "canceled",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "4685720",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4036378",
+          "name": "Jordan Love",
+          "position": "QB",
+          "team": "GB"
+        }
+      ],
+      "faab": 0
+    },
+    {
+      "event_id": "1e5070bd-706e-48e2-9ff1-e16572b646f6",
+      "week": 3,
+      "date": "2026-09-23",
+      "status": "canceled",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "4360689",
+          "name": "Tyler Shough",
+          "position": "QB",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4036378",
+          "name": "Jordan Love",
+          "position": "QB",
+          "team": "GB"
+        }
+      ],
+      "faab": 0
+    },
+    {
+      "event_id": "9e44e392-7101-4447-8e02-cdf278857f8a",
+      "week": 4,
+      "date": "2026-09-30",
+      "status": "complete",
+      "type": "add",
+      "added": [
+        {
+          "id": "4695404",
+          "name": "Isaiah Davis",
+          "position": "RB",
+          "team": "NYJ"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4819231",
+          "name": "Kaleb Johnson",
+          "position": "RB",
+          "team": "GB"
+        }
+      ],
+      "faab": 0
+    },
+    {
+      "event_id": "f360caad-c397-4f55-a59a-9e7b74ac7053",
+      "week": 5,
+      "date": "2026-10-07",
+      "status": "complete",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "4431545",
+          "name": "Will Shipley",
+          "position": "RB",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4695404",
+          "name": "Isaiah Davis",
+          "position": "RB",
+          "team": "NYJ"
+        }
+      ],
+      "faab": 51
+    },
+    {
+      "event_id": "296dc9d1-b576-4d61-9816-aa35697adece",
+      "week": 5,
+      "date": "2026-10-07",
+      "status": "failed",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "3116385",
+          "name": "Joe Mixon",
+          "position": "RB",
+          "team": "FA"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4695404",
+          "name": "Isaiah Davis",
+          "position": "RB",
+          "team": "NYJ"
+        }
+      ],
+      "faab": 51,
+      "failure_reason": "FAILED_PLAYERALREADYDROPPED"
+    },
+    {
+      "event_id": "cc0464b8-c29b-4e65-b9eb-f077c9ab49a6",
+      "week": 6,
+      "date": "2026-10-14",
+      "status": "complete",
+      "type": "add",
+      "added": [
+        {
+          "id": "17427",
+          "name": "Cairo Santos",
+          "position": "K",
+          "team": "CHI"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4689936",
+          "name": "Jake Bates",
+          "position": "K",
+          "team": "DET"
+        }
+      ],
+      "faab": 0
+    },
+    {
+      "event_id": "8da99170-989c-4bcf-b71f-9467a382aacb",
+      "week": 6,
+      "date": "2026-10-14",
+      "status": "complete",
+      "type": "add",
+      "added": [
+        {
+          "id": "-16029",
+          "name": "Panthers D/ST",
+          "position": "D/ST",
+          "team": "CAR"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "-16008",
+          "name": "Lions D/ST",
+          "position": "D/ST",
+          "team": "DET"
+        }
+      ],
+      "faab": 0
+    },
+    {
+      "event_id": "f61e88b6-ee8d-45f5-92b5-de95f7715cc4",
+      "week": 6,
+      "date": "2026-10-14",
+      "status": "failed",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "5082424",
+          "name": "Dominic Zvada",
+          "position": "K",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4689936",
+          "name": "Jake Bates",
+          "position": "K",
+          "team": "DET"
+        }
+      ],
+      "faab": 1,
+      "failure_reason": "FAILED_INVALIDPLAYERSOURCE"
+    },
+    {
+      "event_id": "29c9d6d6-054d-443e-95c0-88d9507f6d62",
+      "week": 6,
+      "date": "2026-10-14",
+      "status": "failed",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "-16017",
+          "name": "Patriots D/ST",
+          "position": "D/ST",
+          "team": "NE"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "-16008",
+          "name": "Lions D/ST",
+          "position": "D/ST",
+          "team": "DET"
+        }
+      ],
+      "faab": 1,
+      "failure_reason": "FAILED_INVALIDPLAYERSOURCE"
+    },
+    {
+      "event_id": "ac1bf6c5-4a74-41e3-ac53-909b295cbcfc",
+      "week": 7,
+      "date": "2026-10-21",
+      "status": "failed",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "4360516",
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4431545",
+          "name": "Will Shipley",
+          "position": "RB",
+          "team": "PHI"
+        }
+      ],
+      "faab": 18,
+      "failure_reason": "FAILED_PLAYERALREADYDROPPED"
+    },
+    {
+      "event_id": "58219fef-68fd-46e2-9535-4e62519f25fd",
+      "week": 7,
+      "date": "2026-10-21",
+      "status": "complete",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "4427095",
+          "name": "DeMario Douglas",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4431545",
+          "name": "Will Shipley",
+          "position": "RB",
+          "team": "PHI"
+        }
+      ],
+      "faab": 21
+    },
+    {
+      "event_id": "be6de060-525b-4d08-b703-5e01d228413e",
+      "week": 7,
+      "date": "2026-10-21",
+      "status": "failed",
+      "type": "waiver",
+      "added": [
+        {
+          "id": "4723820",
+          "name": "Omar Cooper Jr.",
+          "position": "WR",
+          "team": "NYJ"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4431545",
+          "name": "Will Shipley",
+          "position": "RB",
+          "team": "PHI"
+        }
+      ],
+      "faab": 38,
+      "failure_reason": "FAILED_INVALIDPLAYERSOURCE"
+    },
+    {
+      "event_id": "7b8c6c8e-b48c-4521-a464-a886d42a4297",
+      "week": 9,
+      "date": "2026-11-05",
+      "status": "complete",
+      "type": "trade",
+      "added": [],
+      "dropped": [],
+      "trade_sides": [
+        {
+          "team_id": "3",
+          "acquired": [
+            {
+              "id": "4426502",
+              "name": "Drake London",
+              "position": "WR",
+              "team": "ATL"
+            }
+          ],
+          "gave_up": [
+            {
+              "id": "4685702",
+              "name": "Quinshon Judkins",
+              "position": "RB",
+              "team": "CLE"
+            }
+          ]
+        },
+        {
+          "team_id": "4",
+          "acquired": [
+            {
+              "id": "4685702",
+              "name": "Quinshon Judkins",
+              "position": "RB",
+              "team": "CLE"
+            }
+          ],
+          "gave_up": [
+            {
+              "id": "4426502",
+              "name": "Drake London",
+              "position": "WR",
+              "team": "ATL"
+            }
+          ]
+        }
+      ],
+      "faab": 0
+    },
+    {
+      "event_id": "eb519448-4747-4b1a-aacb-c138b435c763",
+      "week": 10,
+      "date": "2026-11-11",
+      "status": "complete",
+      "type": "add",
+      "added": [
+        {
+          "id": "3124679",
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "17427",
+          "name": "Cairo Santos",
+          "position": "K",
+          "team": "CHI"
+        }
+      ],
+      "faab": 0
+    }
+  ],
+  "box_scores": [
+    {
+      "week": 5,
+      "team": "The LLC",
+      "teamPoints": 193.73,
+      "players": [
+        {
+          "playerId": "4426502",
+          "name": "Drake London",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 19.8
+        },
+        {
+          "playerId": "4431545",
+          "name": "Will Shipley",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 8.799999999999999
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "team": "The LLC",
+      "teamPoints": 137.69,
+      "players": [
+        {
+          "playerId": "4426502",
+          "name": "Drake London",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 12.2
+        },
+        {
+          "playerId": "4431545",
+          "name": "Will Shipley",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "team": "The LLC",
+      "teamPoints": 111.21,
+      "players": [
+        {
+          "playerId": "4426502",
+          "name": "Drake London",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 19.6
+        },
+        {
+          "playerId": "4427095",
+          "name": "DeMario Douglas",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 5.300000000000001
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "team": "The LLC",
+      "teamPoints": 138.58,
+      "players": [
+        {
+          "playerId": "4426502",
+          "name": "Drake London",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 1.8
+        },
+        {
+          "playerId": "4427095",
+          "name": "DeMario Douglas",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 18.6
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "team": "The LLC",
+      "teamPoints": 129.89,
+      "players": [
+        {
+          "playerId": "4427095",
+          "name": "DeMario Douglas",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 16.200000000000003
+        },
+        {
+          "playerId": "4685702",
+          "name": "Quinshon Judkins",
+          "lineupSlot": "RB",
+          "started": true,
+          "points": 7
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "team": "The LLC",
+      "teamPoints": 203.96,
+      "players": [
+        {
+          "playerId": "4427095",
+          "name": "DeMario Douglas",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 1.4
+        },
+        {
+          "playerId": "4685702",
+          "name": "Quinshon Judkins",
+          "lineupSlot": "RB",
+          "started": true,
+          "points": 17.1
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "team": "The LLC",
+      "teamPoints": 127.6,
+      "players": [
+        {
+          "playerId": "4427095",
+          "name": "DeMario Douglas",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 0
+        },
+        {
+          "playerId": "4685702",
+          "name": "Quinshon Judkins",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "team": "Slob on my Dobb",
+      "teamPoints": 165.66,
+      "players": [
+        {
+          "playerId": "4426502",
+          "name": "Drake London",
+          "lineupSlot": "WR/TE",
+          "started": true,
+          "points": 11.8
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "team": "Slob on my Dobb",
+      "teamPoints": 179.29,
+      "players": [
+        {
+          "playerId": "4426502",
+          "name": "Drake London",
+          "lineupSlot": "WR/TE",
+          "started": true,
+          "points": 17.9
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "team": "Slob on my Dobb",
+      "teamPoints": 138.86,
+      "players": [
+        {
+          "playerId": "4426502",
+          "name": "Drake London",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 0
+        }
+      ]
+    }
+  ],
+  "draft_team4": [
+    {
+      "round": 1,
+      "selectionInRound": 2,
+      "overallPick": 2,
+      "selectionTeamId": 4,
+      "playerId": 4242335,
+      "isKeeper": false,
+      "playerName": "Jonathan Taylor",
+      "playerPosition": "RB",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 2,
+      "selectionInRound": 9,
+      "overallPick": 21,
+      "selectionTeamId": 4,
+      "playerId": 4685382,
+      "isKeeper": true,
+      "playerName": "Omarion Hampton",
+      "playerPosition": "RB",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 2,
+      "selectionInRound": 11,
+      "overallPick": 23,
+      "selectionTeamId": 4,
+      "playerId": 4426502,
+      "isKeeper": false,
+      "playerName": "Drake London",
+      "playerPosition": "WR",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 3,
+      "selectionInRound": 2,
+      "overallPick": 26,
+      "selectionTeamId": 4,
+      "playerId": 4239996,
+      "isKeeper": false,
+      "playerName": "Travis Etienne Jr.",
+      "playerPosition": "RB",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 3,
+      "selectionInRound": 4,
+      "overallPick": 28,
+      "selectionTeamId": 4,
+      "playerId": 4569618,
+      "isKeeper": false,
+      "playerName": "Garrett Wilson",
+      "playerPosition": "WR",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 4,
+      "selectionInRound": 11,
+      "overallPick": 47,
+      "selectionTeamId": 4,
+      "playerId": 3915416,
+      "isKeeper": false,
+      "playerName": "DJ Moore",
+      "playerPosition": "WR",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 5,
+      "selectionInRound": 2,
+      "overallPick": 50,
+      "selectionTeamId": 4,
+      "playerId": 4432620,
+      "isKeeper": false,
+      "playerName": "Parker Washington",
+      "playerPosition": "WR",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 6,
+      "selectionInRound": 11,
+      "overallPick": 71,
+      "selectionTeamId": 4,
+      "playerId": 4678008,
+      "isKeeper": false,
+      "playerName": "Jonathon Brooks",
+      "playerPosition": "RB",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 7,
+      "selectionInRound": 2,
+      "overallPick": 74,
+      "selectionTeamId": 4,
+      "playerId": 4360761,
+      "isKeeper": false,
+      "playerName": "Michael Wilson",
+      "playerPosition": "WR",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 7,
+      "selectionInRound": 11,
+      "overallPick": 83,
+      "selectionTeamId": 4,
+      "playerId": 3915511,
+      "isKeeper": false,
+      "playerName": "Joe Burrow",
+      "playerPosition": "QB",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 8,
+      "selectionInRound": 11,
+      "overallPick": 95,
+      "selectionTeamId": 4,
+      "playerId": 4241985,
+      "isKeeper": false,
+      "playerName": "J.K. Dobbins",
+      "playerPosition": "RB",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 9,
+      "selectionInRound": 2,
+      "overallPick": 98,
+      "selectionTeamId": 4,
+      "playerId": 4723086,
+      "isKeeper": true,
+      "playerName": "Colston Loveland",
+      "playerPosition": "TE",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 10,
+      "selectionInRound": 1,
+      "overallPick": 109,
+      "selectionTeamId": 4,
+      "playerId": 4361050,
+      "isKeeper": false,
+      "playerName": "Isaiah Likely",
+      "playerPosition": "TE",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 10,
+      "selectionInRound": 11,
+      "overallPick": 119,
+      "selectionTeamId": 4,
+      "playerId": 4569603,
+      "isKeeper": false,
+      "playerName": "Malik Washington",
+      "playerPosition": "WR",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 12,
+      "selectionInRound": 11,
+      "overallPick": 143,
+      "selectionTeamId": 4,
+      "playerId": 4880281,
+      "isKeeper": false,
+      "playerName": "Jordyn Tyson",
+      "playerPosition": "WR",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 13,
+      "selectionInRound": 2,
+      "overallPick": 146,
+      "selectionTeamId": 4,
+      "playerId": -16008,
+      "isKeeper": false,
+      "playerName": "Lions D/ST",
+      "playerPosition": "D/ST",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    },
+    {
+      "round": 16,
+      "selectionInRound": 11,
+      "overallPick": 191,
+      "selectionTeamId": 4,
+      "playerId": 4689936,
+      "isKeeper": false,
+      "playerName": "Jake Bates",
+      "playerPosition": "K",
+      "placement": {
+        "status": "confirmed",
+        "source": "provider_pick"
+      }
+    }
+  ],
+  "limits": "The three W0 Flaim trade rows attributed to Team 4 carry no sides. Their direction cannot be inferred from those records. Structured ESPN past-season transactions unavailable via Flaim. Direct ESPN’s mTransactions2 and mTeam tested separately.",
+  "direct_season_counters": {
+    "2021": {
+      "team": "B.A.B.B.  LLC",
+      "same_owner_as_2026": true,
+      "record": [
+        9,
+        5
+      ],
+      "seed": 3,
+      "final_place": 3,
+      "trade_counter": 3,
+      "faab_spent": 132,
+      "acquisitions": 71,
+      "drops": 69,
+      "trades_team_rank": 6,
+      "teams_with_same_trade_count": 1,
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2021/segments/0/leagues/1417621?view=mTeam&view=mSettings&view=mDraftDetail",
+      "contemporary_opponent8": "The Third Coming",
+      "same_team8_owner_as_2026": true
+    },
+    "2022": {
+      "team": "The LLC",
+      "same_owner_as_2026": true,
+      "record": [
+        4,
+        10
+      ],
+      "seed": 11,
+      "final_place": 11,
+      "trade_counter": 1,
+      "faab_spent": 150,
+      "acquisitions": 41,
+      "drops": 40,
+      "trades_team_rank": 9,
+      "teams_with_same_trade_count": 2,
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2022/segments/0/leagues/1417621?view=mTeam&view=mSettings&view=mDraftDetail",
+      "contemporary_opponent8": "The Second Coming",
+      "same_team8_owner_as_2026": true
+    },
+    "2023": {
+      "team": "The LLC",
+      "same_owner_as_2026": true,
+      "record": [
+        6,
+        8
+      ],
+      "seed": 7,
+      "final_place": 6,
+      "trade_counter": 0,
+      "faab_spent": 102,
+      "acquisitions": 26,
+      "drops": 24,
+      "trades_team_rank": 12,
+      "teams_with_same_trade_count": 1,
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2023/segments/0/leagues/1417621?view=mTeam&view=mSettings&view=mDraftDetail",
+      "contemporary_opponent8": "Benedict Arnold",
+      "same_team8_owner_as_2026": true
+    },
+    "2024": {
+      "team": "The LLC",
+      "same_owner_as_2026": true,
+      "record": [
+        10,
+        4
+      ],
+      "seed": 2,
+      "final_place": 7,
+      "trade_counter": 3,
+      "faab_spent": 121,
+      "acquisitions": 33,
+      "drops": 33,
+      "trades_team_rank": 7,
+      "teams_with_same_trade_count": 3,
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2024/segments/0/leagues/1417621?view=mTeam&view=mSettings&view=mDraftDetail",
+      "contemporary_opponent8": "The King",
+      "same_team8_owner_as_2026": true
+    },
+    "2025": {
+      "team": "The LLC",
+      "same_owner_as_2026": true,
+      "record": [
+        4,
+        10
+      ],
+      "seed": 11,
+      "final_place": 10,
+      "trade_counter": 11,
+      "faab_spent": 150,
+      "acquisitions": 33,
+      "drops": 32,
+      "trades_team_rank": 2,
+      "teams_with_same_trade_count": 1,
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2025/segments/0/leagues/1417621?view=mTeam&view=mSettings&view=mDraftDetail",
+      "contemporary_opponent8": "The Immortal",
+      "same_team8_owner_as_2026": true
+    },
+    "2026": {
+      "team": "The LLC",
+      "same_owner_as_2026": true,
+      "record": [
+        4,
+        7
+      ],
+      "seed": 10,
+      "final_place": null,
+      "trade_counter": 7,
+      "faab_spent": 73,
+      "acquisitions": 7,
+      "drops": 8,
+      "trades_team_rank": 3,
+      "teams_with_same_trade_count": 1,
+      "url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTeam&view=mSettings&view=mDraftDetail",
+      "contemporary_opponent8": "His Majesty's Blood",
+      "same_team8_owner_as_2026": true
+    }
+  },
+  "direct_executed_trades": {
+    "2021": {
+      "1ebfabf3-3b07-40fc-acf6-44c3701ac838": {
+        "date_utc": "2021-11-24T21:22:27.997000+00:00",
+        "period": 12,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "B.A.B.B.  LLC",
+            "to": "Red Leopards",
+            "kind": "TRADE",
+            "player": "Christian McCaffrey",
+            "player_id": 3117251
+          },
+          {
+            "from": "Red Leopards",
+            "to": "B.A.B.B.  LLC",
+            "kind": "TRADE",
+            "player": "Ja'Marr Chase",
+            "player_id": 4362628
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2021/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=12"
+      },
+      "1b64cf89-71ae-4334-ae3d-5f291c5e5ec6": {
+        "date_utc": "2021-08-23T14:07:10.955000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "B.A.B.B.  LLC",
+            "to": "Kevin's Mom's House",
+            "kind": "DRAFT_TRADE",
+            "pick": 67,
+            "eventual_draft_selection": [
+              "Nick Chubb",
+              "Kevin's Mom's House",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "Kevin's Mom's House",
+            "to": "B.A.B.B.  LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 57,
+            "eventual_draft_selection": [
+              "Justin Herbert",
+              "B.A.B.B.  LLC",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2021/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      }
+    },
+    "2022": {
+      "709ea5a8-0b7e-466a-bd66-117b04986bc8": {
+        "date_utc": "2022-08-27T14:48:36.853000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "The LLC",
+            "to": "Obi-Wan  Jacoby",
+            "kind": "DRAFT_TRADE",
+            "pick": 6,
+            "eventual_draft_selection": [
+              "Austin Ekeler",
+              "Obi-Wan  Jacoby",
+              "keeper"
+            ]
+          },
+          {
+            "from": "The LLC",
+            "to": "Obi-Wan  Jacoby",
+            "kind": "DRAFT_TRADE",
+            "pick": 19,
+            "eventual_draft_selection": [
+              "Josh Jacobs",
+              "Obi-Wan  Jacoby",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "Obi-Wan  Jacoby",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 12,
+            "eventual_draft_selection": [
+              "Breece Hall",
+              "The LLC",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "Obi-Wan  Jacoby",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 13,
+            "eventual_draft_selection": [
+              "Cam Akers",
+              "The LLC",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "Obi-Wan  Jacoby",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 64,
+            "eventual_draft_selection": [
+              "Ja'Marr Chase",
+              "The LLC",
+              "keeper"
+            ]
+          },
+          {
+            "from": "The LLC",
+            "to": "Obi-Wan  Jacoby",
+            "kind": "DRAFT_TRADE",
+            "pick": 67,
+            "eventual_draft_selection": [
+              "Robert Woods",
+              "Obi-Wan  Jacoby",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2022/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      }
+    },
+    "2025": {
+      "97888f07-954c-4322-9c84-1aead5fcbb8e": {
+        "date_utc": "2025-11-13T05:31:06.452000+00:00",
+        "period": 11,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "The LLC",
+            "to": "Three Dreaded Snake",
+            "kind": "TRADE",
+            "player": "Troy Franklin",
+            "player_id": 4431280
+          },
+          {
+            "from": "Three Dreaded Snake",
+            "to": "The LLC",
+            "kind": "TRADE",
+            "player": "Marvin Harrison Jr.",
+            "player_id": 4432708
+          },
+          {
+            "from": "Three Dreaded Snake",
+            "to": "The LLC",
+            "kind": "TRADE",
+            "player": "Josh Allen",
+            "player_id": 3918298
+          },
+          {
+            "from": "The LLC",
+            "to": "Three Dreaded Snake",
+            "kind": "TRADE",
+            "player": "Justin Fields",
+            "player_id": 4362887
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2025/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=11"
+      },
+      "74e1df85-9edd-47bf-bcb1-d88269f1bed0": {
+        "date_utc": "2025-07-23T11:18:15.558000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "Red Leopards",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 6,
+            "eventual_draft_selection": [
+              "Justin Jefferson",
+              "The LLC",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "Red Leopards",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 19,
+            "eventual_draft_selection": [
+              "Marvin Harrison Jr.",
+              "The LLC",
+              "keeper"
+            ]
+          },
+          {
+            "from": "The LLC",
+            "to": "Red Leopards",
+            "kind": "DRAFT_TRADE",
+            "pick": 186,
+            "eventual_draft_selection": [
+              "Evan McPherson",
+              "Red Leopards",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "The LLC",
+            "to": "Red Leopards",
+            "kind": "DRAFT_TRADE",
+            "pick": 199,
+            "eventual_draft_selection": [
+              "Isaac TeSlaa",
+              "Red Leopards",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2025/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      },
+      "e041ba8f-8b20-4cb6-b8d9-aa9104b94b06": {
+        "date_utc": "2025-07-23T11:22:50.931000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "Three Dreaded Snake",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 15,
+            "eventual_draft_selection": [
+              "Josh Allen",
+              "The LLC",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "The LLC",
+            "to": "Three Dreaded Snake",
+            "kind": "DRAFT_TRADE",
+            "pick": 127,
+            "eventual_draft_selection": [
+              "Justin Fields",
+              "Three Dreaded Snake",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2025/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      },
+      "4b11184d-f159-41e8-84f2-8420ec8e2f4d": {
+        "date_utc": "2025-07-23T11:21:14.648000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "The LLC",
+            "to": "Slob on my Dobb",
+            "kind": "DRAFT_TRADE",
+            "pick": 66,
+            "eventual_draft_selection": [
+              "Matthew Golden",
+              "Slob on my Dobb",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "The LLC",
+            "to": "Slob on my Dobb",
+            "kind": "DRAFT_TRADE",
+            "pick": 151,
+            "eventual_draft_selection": [
+              "Jaylen Wright",
+              "Slob on my Dobb",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "Slob on my Dobb",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 29,
+            "eventual_draft_selection": [
+              "Terry McLaurin",
+              "The LLC",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "Slob on my Dobb",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 44,
+            "eventual_draft_selection": [
+              "Jaylen Waddle",
+              "Three Dreaded Snake",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2025/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      },
+      "61778cf1-0c1e-4d06-9810-2d96ffd71402": {
+        "date_utc": "2025-08-20T20:47:32.085000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "The LLC",
+            "to": "Three Dreaded Snake",
+            "kind": "DRAFT_TRADE",
+            "pick": 44,
+            "eventual_draft_selection": [
+              "Jaylen Waddle",
+              "Three Dreaded Snake",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2025/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      }
+    },
+    "2026": {
+      "7b8c6c8e-b48c-4521-a464-a886d42a4297": {
+        "date_utc": "2026-11-05T17:39:30.002000+00:00",
+        "period": 9,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "Slob on my Dobb",
+            "to": "The LLC",
+            "kind": "TRADE",
+            "player": "Quinshon Judkins",
+            "player_id": 4685702
+          },
+          {
+            "from": "The LLC",
+            "to": "Slob on my Dobb",
+            "kind": "TRADE",
+            "player": "Drake London",
+            "player_id": 4426502
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=9"
+      },
+      "f69533dd-41a4-4be1-b74f-862f788d12ae": {
+        "date_utc": "2026-08-04T12:11:07.656000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "Dr. Duckhook",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 28,
+            "eventual_draft_selection": [
+              "Garrett Wilson",
+              "The LLC",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "The LLC",
+            "to": "Dr. Duckhook",
+            "kind": "DRAFT_TRADE",
+            "pick": 170,
+            "eventual_draft_selection": [
+              "Chiefs D/ST",
+              "Dr. Duckhook",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      },
+      "ed5ccaca-f38a-441d-8246-35c7de373969": {
+        "date_utc": "2026-08-04T12:06:28.624000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "Three Dreaded Snake",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 21,
+            "eventual_draft_selection": [
+              "Omarion Hampton",
+              "The LLC",
+              "keeper"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      },
+      "05745dbf-76d7-4385-95b0-11cae07d9b73": {
+        "date_utc": "2026-08-04T19:21:34.392000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "His Majesty's Blood",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 133,
+            "eventual_draft_selection": [
+              "Caleb Williams",
+              "Three Dreaded Snake",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "The LLC",
+            "to": "His Majesty's Blood",
+            "kind": "DRAFT_TRADE",
+            "pick": 122,
+            "eventual_draft_selection": [
+              "Justin Herbert",
+              "His Majesty's Blood",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      },
+      "bfed6d13-eca6-4598-b4c2-48d031cb72af": {
+        "date_utc": "2026-08-04T12:15:00.082000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "The LLC",
+            "to": "His Majesty's Blood",
+            "kind": "DRAFT_TRADE",
+            "pick": 167,
+            "eventual_draft_selection": [
+              "Tyler Loop",
+              "His Majesty's Blood",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "His Majesty's Blood",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 109,
+            "eventual_draft_selection": [
+              "Isaiah Likely",
+              "The LLC",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      },
+      "cafd239b-1bfd-4322-921c-000592a540dc": {
+        "date_utc": "2026-08-04T19:22:20.888000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "The LLC",
+            "to": "ObiWan Jacoby",
+            "kind": "DRAFT_TRADE",
+            "pick": 133,
+            "eventual_draft_selection": [
+              "Caleb Williams",
+              "Three Dreaded Snake",
+              "ordinary"
+            ]
+          },
+          {
+            "from": "ObiWan Jacoby",
+            "to": "The LLC",
+            "kind": "DRAFT_TRADE",
+            "pick": 83,
+            "eventual_draft_selection": [
+              "Joe Burrow",
+              "The LLC",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      },
+      "af70fd0c-59bb-4238-a47b-4e8552fd849f": {
+        "date_utc": "2026-08-04T14:50:08.255000+00:00",
+        "period": 0,
+        "status": "EXECUTED",
+        "type": "TRADE_ACCEPT",
+        "legs": [
+          {
+            "from": "The LLC",
+            "to": "Three Dreaded Snake",
+            "kind": "DRAFT_TRADE",
+            "pick": 194,
+            "eventual_draft_selection": [
+              "Germie Bernard",
+              "Three Dreaded Snake",
+              "ordinary"
+            ]
+          }
+        ],
+        "source_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mTransactions2&scoringPeriodId=0"
+      }
+    }
+  },
+  "flaim_2021_2022_chase_box_scores": [
+    {
+      "y": 2021,
+      "w": 12,
+      "t": "B.A.B.B.  LLC",
+      "opp": "The Third Coming",
+      "tp": 114.12,
+      "op": 128.98,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR/TE",
+          "started": true,
+          "points": 5.4
+        }
+      ]
+    },
+    {
+      "y": 2021,
+      "w": 13,
+      "t": "B.A.B.B.  LLC",
+      "opp": "Obi-Wan  Jacoby",
+      "tp": 158.18,
+      "op": 130.15,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 7.7
+        }
+      ]
+    },
+    {
+      "y": 2021,
+      "w": 14,
+      "t": "B.A.B.B.  LLC",
+      "opp": "Jacktown Hollisquad",
+      "tp": 139.2,
+      "op": 86.94,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR/TE",
+          "started": true,
+          "points": 22.9
+        }
+      ]
+    },
+    {
+      "y": 2021,
+      "w": 15,
+      "t": "B.A.B.B.  LLC",
+      "opp": "Obi-Wan  Jacoby",
+      "tp": 90.64,
+      "op": 82.2,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR/TE",
+          "started": true,
+          "points": 0.8
+        }
+      ]
+    },
+    {
+      "y": 2021,
+      "w": 16,
+      "t": "B.A.B.B.  LLC",
+      "opp": "The Third Coming",
+      "tp": 146.84,
+      "op": 173.04,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR/TE",
+          "started": true,
+          "points": 17
+        }
+      ]
+    },
+    {
+      "y": 2021,
+      "w": 17,
+      "t": "B.A.B.B.  LLC",
+      "opp": "Red Leopards",
+      "tp": 191.64,
+      "op": 125.46,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR/TE",
+          "started": true,
+          "points": 56.1
+        }
+      ]
+    },
+    {
+      "y": 2022,
+      "w": 1,
+      "t": "The LLC",
+      "opp": "Red Leopards",
+      "tp": 117.66,
+      "op": 119.56,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 24.9
+        }
+      ]
+    },
+    {
+      "y": 2022,
+      "w": 4,
+      "t": "The LLC",
+      "opp": "El Niño",
+      "tp": 106.2,
+      "op": 109.26,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 10.1
+        }
+      ]
+    },
+    {
+      "y": 2022,
+      "w": 11,
+      "t": "The LLC",
+      "opp": "Red Leopards",
+      "tp": 93.45,
+      "op": 145.24,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "IR",
+          "started": false,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "y": 2022,
+      "w": 14,
+      "t": "The LLC",
+      "opp": "DEEBOOO Country Roadsss",
+      "tp": 130.28,
+      "op": 112.15,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "FLEX",
+          "started": true,
+          "points": 24.6
+        }
+      ]
+    },
+    {
+      "y": 2022,
+      "w": 15,
+      "t": "The LLC",
+      "opp": "Kevin's Mom's House",
+      "tp": 125.72,
+      "op": 134.9,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 15.5
+        }
+      ]
+    },
+    {
+      "y": 2022,
+      "w": 16,
+      "t": "The LLC",
+      "opp": "DEEBOOO Country Roadsss",
+      "tp": 153.1,
+      "op": 144.55,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 9.9
+        }
+      ]
+    },
+    {
+      "y": 2022,
+      "w": 17,
+      "t": "The LLC",
+      "opp": "DEEBOOO Country Roadsss",
+      "tp": 87.98,
+      "op": 91.36,
+      "players": [
+        {
+          "playerId": "4362628",
+          "name": "Ja'Marr Chase",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 0
+        }
+      ]
+    }
+  ],
+  "flaim_2025_llc_box_scores": [
+    {
+      "week": 1,
+      "teamPoints": 156.06,
+      "opponent": "Mud Dogs",
+      "oppPoints": 129.72,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 45.16
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 18.1
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "teamPoints": 91.62,
+      "opponent": "The Chili Cheesers ",
+      "oppPoints": 211.49,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 12.42
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "WR/TE",
+          "started": true,
+          "points": 4.7
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "teamPoints": 106.62,
+      "opponent": "Red Leopards",
+      "oppPoints": 124.77,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 29.42
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "WR/TE",
+          "started": true,
+          "points": 7.4
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "teamPoints": 167.46,
+      "opponent": "Dr. Duckhook",
+      "oppPoints": 185.82,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 31.560000000000002
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 18.6
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "teamPoints": 103.42,
+      "opponent": "Baker Moore Purdy",
+      "oppPoints": 163.26,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 24.32
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 13.8
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "teamPoints": 112.8,
+      "opponent": "Three Dreaded Snake",
+      "oppPoints": 133.78,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 20
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 5.2
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "teamPoints": 120.81,
+      "opponent": "Seven Deadly Chins",
+      "oppPoints": 191.2,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 0
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 7.800000000000001
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "teamPoints": 170.43,
+      "opponent": "Slob on my Dobb",
+      "oppPoints": 150.12,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 27.52
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "teamPoints": 139.97,
+      "opponent": "El Niño",
+      "oppPoints": 95.04,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 31.42
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 22.6
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "teamPoints": 134.99,
+      "opponent": "Mud Dogs",
+      "oppPoints": 143.05,
+      "players": [
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 24.740000000000002
+        },
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "WR",
+          "started": true,
+          "points": 14.3
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "teamPoints": 145.83,
+      "opponent": "The Immortal",
+      "oppPoints": 147.86,
+      "players": [
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 0
+        },
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 54.28
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "teamPoints": 97.72,
+      "opponent": "The Chili Cheesers ",
+      "oppPoints": 140.46,
+      "players": [
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 0
+        },
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 8.620000000000001
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "teamPoints": 135.32,
+      "opponent": "ObiWan Jacoby",
+      "oppPoints": 142.62,
+      "players": [
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "FLEX",
+          "started": true,
+          "points": 12.9
+        },
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 19.52
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "teamPoints": 183.39,
+      "opponent": "Red Leopards",
+      "oppPoints": 110.51,
+      "players": [
+        {
+          "playerId": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 0
+        },
+        {
+          "playerId": "3918298",
+          "name": "Josh Allen",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 46.74
+        }
+      ]
+    }
+  ],
+  "flaim_week4_2026_quarterbacks": [
+    {
+      "week": 4,
+      "team": "The LLC",
+      "players": [
+        {
+          "playerId": "3915511",
+          "name": "Joe Burrow",
+          "lineupSlot": "QB",
+          "started": true,
+          "points": 28.020000000000003
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "team": "His Majesty's Blood",
+      "players": [
+        {
+          "playerId": "4038941",
+          "name": "Justin Herbert",
+          "lineupSlot": "Bench",
+          "started": false,
+          "points": 12.16
+        }
+      ]
+    }
+  ]
+}

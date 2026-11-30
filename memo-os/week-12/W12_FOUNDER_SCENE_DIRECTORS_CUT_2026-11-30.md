@@ -184,9 +184,11 @@ Babb uncapped his pen. “You can show them. Let them see who gave it to you.”
 
 **Away win, if accepted**
 
-“Give me till morning,” Babb said. Austin slid the book back. “Then ask somebody else.” His hand was on the doorknob when Babb pulled the page free. “Take it. Show them whenever you please. I still want you if you draw Duckhook.” Austin came back for the page. “If we draw each other, I’ll take the job.” He folded it face-in. The sealed envelope stayed on Babb’s desk.
+“Give me till morning,” Babb said. Austin reached for the door. Babb tore the page free. “Take it.” Austin took the strip, too. “If I draw Duckhook, you’ve got me.” The envelope stayed on the desk.
 
-**Continuity** · Both branches pay Austin with the right to show the league the false caption and the Week 4 card it misrepresented. His timing is his own. On an LLC win Babb signs the false caption to take credit for his admission. On an HMB win Babb gives up his requested embargo to keep Austin’s contingent sporting commitment. The page is private at each cut. Public exposure, if any, belongs to a later scene. The sealed envelope and the retainer stay private. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. No monetary amount or bracket result is established.
+Later, facing the league, Austin held HOUSE VICTORY over the card. “If the house won, why did I collect the payout?” He lifted the strip. WEEK 4 · HMB 177.32 · LLC 138.87. Someone in the front row leaned closer. Austin handed over both pieces. “Here. Check my work.”
+
+**Continuity** · Austin earns the right to show the league the false caption and genuine Week 4 score on his own timing. On an LLC win, Babb signs the caption to claim credit for his admission. Austin pockets the page. On an HMB win, Babb gives up his requested delay. Later on P23, Austin lifts HOUSE VICTORY in front of the league and hands the caption and scorecard to a witness. Only Austin and Babb know the private agreement concerning Duckhook. The sealed envelope stays in the office. The Week 11 LLC board removed Babb as corporate CEO and installed Duckhook as LLC CEO and chairman. Jackson was the meeting location. Here Babb hosts in his own private dungeon office. THE CHAIRMAN’S GUARANTEE and HOUSE VICTORY are fictional props. The Week 4 card carries verified HMB 177.32 and LLC 138.87 as deterministic art text. Austin keeps the Belt. No monetary amount or bracket result is established.
 
 **Shot plan**
 
@@ -196,7 +198,9 @@ Babb uncapped his pen. “You can show them. Let them see who gave it to you.”
 
 **W12-P23** · Home — A signed admission → Private handover
 
-Away — Till morning? → Face-in
+Away — The price of the page → Check my work
+
+**Historical exhibit on P22** · The enlarged Week 4 box score identifies Jameson Williams, Babb’s former keeper, who started for HMB and scored 17.20. [HMB’s source-linked field notebook](W12_G05_HMB_INVESTIGATIVE_NOTEBOOK.md)
 
 [Founder intake](W12_G05_FOUNDER_INTAKE_2026-11-25.md) · [Historical sources](production-evidence/pre-png-audit-2026-11-30/library.json)
 

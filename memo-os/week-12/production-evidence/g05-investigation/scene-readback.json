@@ -1,0 +1,90 @@
+{
+  "scope": "Independent editorial readback of the staged candidate, schema and regression checks. Result selection and art acceptance remain with their designated gates.",
+  "manuscript_path": "memo-os/week-12/W12_FOUNDER_ALIGNED_MANUSCRIPT_CONTINUITY_2026-11-28.json",
+  "tested_manuscript_bytes_sha256": "563af8486f12ffdc87323213eb7832c8d6e30e7b50d9cb983c2ac88bfaf013b5",
+  "six_complete_story_objects_sha256": "ace0cd7f511d252116b94efb9b0467aefc45efc0da3477ea2fd87057d9a860b3",
+  "g05_story_object_sha256": "70caa5a025fb26cf47a1e9f48126a094aa842ddb696df982bdb5cc213eafb085",
+  "g05_away_utf8_sha256": "bb66fc26c419b35946599998cde373a76318bc1ed6cb7a967b899bff96864c6b",
+  "principal_narrative_candidates_sha256": "77095cf9879e934e0d6cb26591bf61c06063ee7be5c49e0d7872715de2299076",
+  "all_twelve_pov_texts_match_story": true,
+  "canonical_gate": {
+    "at_utc": "2026-11-30T17:23:31.779479+00:00",
+    "manuscript_file_git_blob": "94b7fbcdc8a9bc749fa86623ee6d16b7ee4d071b",
+    "tested_scenes_sha256": "77095cf9879e934e0d6cb26591bf61c06063ee7be5c49e0d7872715de2299076",
+    "scene_serialization": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+    "gate_git_blob": "1f84d07fede1e5e4dba8eb3dc085c8b73e8743c7",
+    "registry_git_blob": "30b490eece6bfcb7edafcb7d2a59c391d1a621d7",
+    "all_twelve_registered_owners": true,
+    "scene_errors": {
+      "W12-G01-CHAR-WILSON-LOOK": [],
+      "W12-G01-CHAR-JAKE-KALOPER": [],
+      "W12-G02-CHAR-BOBBY-MITCHELL": [],
+      "W12-G02-CHAR-PHILLIP-PITTS": [],
+      "W12-G03-CHAR-KEVIN-ZEEK": [],
+      "W12-G03-CHAR-ZACH-WILSON": [],
+      "W12-G04-CHAR-JORDAN-HOLLINGSHEAD": [],
+      "W12-G04-CHAR-BRANDON-PRYOR": [],
+      "W12-G05-CHAR-DAVID-BABB": [],
+      "W12-G05-CHAR-AUSTIN-BYARS": [],
+      "W12-G06-CHAR-BEN-WHIPPLE": [],
+      "W12-G06-CHAR-MANNING-WELTY": []
+    },
+    "negative_cases": {
+      "NON_OWNER_POV_FORBIDDEN": true,
+      "INSTITUTIONAL_OR_WITNESS_POV_FORBIDDEN": true,
+      "SHARED_WORLD_CONTEXT_REQUIRED": true,
+      "VERIFIED_EVENT_PROVENANCE_REQUIRED": true,
+      "RETIRED_INSTITUTIONAL_CHARACTER_IN_MANUSCRIPT": true
+    },
+    "passed": true,
+    "scope": "Schema and owner-role checks on actual manuscript fields. Literature, sports-fact acceptance, render and release have separate owners."
+  },
+  "dialogue_fragments_per_chapter_and_cut": {
+    "G01": {
+      "opening": 3,
+      "pressure": 2,
+      "home": 2,
+      "away": 3
+    },
+    "G02": {
+      "opening": 2,
+      "pressure": 4,
+      "home": 3,
+      "away": 3
+    },
+    "G03": {
+      "opening": 4,
+      "pressure": 2,
+      "home": 2,
+      "away": 2
+    },
+    "G04": {
+      "opening": 3,
+      "pressure": 4,
+      "home": 2,
+      "away": 2
+    },
+    "G05": {
+      "opening": 3,
+      "pressure": 2,
+      "home": 3,
+      "away": 5
+    },
+    "G06": {
+      "opening": 0,
+      "pressure": 1,
+      "home": 0,
+      "away": 0
+    }
+  },
+  "total_verified_fragments": 57,
+  "g05_away_packet_equals_manuscript": true,
+  "all_five_other_stories_and_g05_home_unchanged_from_base": true,
+  "source_notes": [
+    "G01 clearing perspectives remain separated. G02 uses observable Mud actions and gives Phillip knowledge of the repair after his wake. G03 party POVs contain no private office knowledge. G04 party perspectives are distinct. G05 uses only David or Austin inside the office. G06 uses external weather with Ben restricted to his visible corridor.",
+    "In the HMB branch the two principals privately agree before the explicit time and audience cut. Authored spoken fragments identify Babb as grantor and Austin as the contingent counterparty. The league receives the false caption and Week 4 card together; the sealed envelope and future opponent never enter the public report.",
+    "Week 4 P21–24 history supports Austin collecting the fictional payout and the 177.32 to 138.87 score. The Week 11 LLC board made Duckhook LLC chairman. The audience is an unnamed collective and the camera language requires no mapped public venue or device. The two outcomes remain unselected."
+  ],
+  "sports_result_selected": false,
+  "passed": true
+}

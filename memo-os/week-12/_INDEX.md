@@ -6,13 +6,17 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## November 30 · HMB investigates The LLC
+
+[HMB’s field notebook](W12_G05_HMB_INVESTIGATIVE_NOTEBOOK.md) pairs the published scenes with the keeper sheet, draft board, trade and waiver records and completed box scores. P22 enlarges Jameson Williams’s Week 4 line. On the HMB-win branch P23 shows the league inspecting the evidence. [G05 phone proof](production-evidence/matchup-proof-2026-11-30/P23-HMB-expose.jpg)
+
 ## November 30 · Full pre-PNG audit and production pass
 
 [34-page audit and next decisions](W12_FULL_PRE_PNG_AUDIT_2026-11-30.md) · [Six revised scenes](W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md) · [Matchup phone proofs](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Support phone proofs](W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html) · [Current register](W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json). All six result branches remain open. No native page is authorized or inspected.
 
 ## November 30 · HMB names his fee
 
-In both G05 endings, Babb grants HMB the right to show the league the false caption alongside the genuine Week 4 card. Both conditional cuts keep the evidence and playoff deal private. The first nine phone storyboards covered the swamp, birthday cabin and hidden office. The reading order fits the existing 34 folios. The refreshed ESPN and Flaim checks left all six outcomes undecided.
+In both G05 endings, Babb grants HMB the right to show the league the false caption alongside the genuine Week 4 card. The LLC-win cut ends on a private handover. On an HMB win, Austin shows the league the false caption, the actual Week 4 score and the two pieces anyone can inspect. The prospective Duckhook deal stays private in both cuts. The first nine phone storyboards covered the swamp, birthday cabin and hidden office. The reading order fits the existing 34 folios. The refreshed ESPN and Flaim checks left all six outcomes undecided.
 
 [Read the three scenes](W12_FOUNDER_SCENE_DIRECTORS_CUT_2026-11-30.md) · [Open the 390 px storyboard](W12_MOBILE_STORYBOARD_2026-11-30.html) · [Shared-page proofs](production-evidence/mobile-storyboard-2026-11-30/common-folios.jpg) · [Ending proofs](production-evidence/mobile-storyboard-2026-11-30/ending-proofs.jpg) · [Folio and shot register](W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json) · [Sources and exact review receipts](W12_SCENE_REVISION_REVIEWS_2026-11-30.json)
 
