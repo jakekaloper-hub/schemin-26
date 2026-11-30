@@ -444,7 +444,12 @@ export function buildRegionalAssets(THREE, bindings, height) {
         float rootWakeCoordinate=rootDistance*7.1-uTime*1.6;
         float wakeCrest=pow(max(sin(rootWakeCoordinate),0.),6.)
           *(1.-smoothstep(.35,1.15,fwidth(rootWakeCoordinate)));
-        rootWake=max(rootWake,wakeFade*wakeCrest);
+        // Match the existing broad physical root wave at coarser viewing footprints.
+        // Filter it separately and retain the original fine optical crest and cap.
+        float rootBroadCoordinate=rootDistance*2.4-uTime*1.6;
+        float rootBroadGain=1.-smoothstep(.35,1.15,fwidth(rootBroadCoordinate));
+        float rootBroadCrest=pow(max(sin(rootBroadCoordinate),0.),2.)*rootBroadGain;
+        rootWake=max(rootWake,wakeFade*max(wakeCrest,.32*rootBroadCrest));
         // The channel has no stand anchors; only the Mud Dogs swamp is affected.
         float canopyFade=1.-smoothstep(1.05,2.50,rootDistance);
         float wateryBreakup=.5+.5*sin(delta.x*3.8-uTime*.27)

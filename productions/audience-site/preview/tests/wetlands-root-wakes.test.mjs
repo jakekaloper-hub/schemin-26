@@ -72,7 +72,7 @@ test('root wakes are low-intensity shader motion only on the EXISTING swamp surf
  const fragment=swamp.material.fragmentShader;
  assert.match(fragment,/uniform vec2 uRootSites\[5\]/);
  assert.match(fragment,/if\(float\(i\)>=uRootSiteCount\)break/);
- assert.match(fragment,/rootWake=max\(rootWake,wakeFade\*wakeCrest\)/);
+ assert.match(fragment,/rootWake=max\(rootWake,wakeFade\*max\(wakeCrest,\.32\*rootBroadCrest\)\)/);
  assert.match(fragment,/rootWake\*\.68\*bankFade/);
  assert.match(fragment,/wakeFade=1\.-smoothstep\(\.55,3\.25,rootDistance\)/);
  assert.match(fragment,/rootDistance\*7\.1-uTime\*1\.6/);

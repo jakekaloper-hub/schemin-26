@@ -69,8 +69,9 @@ test('vertex-stage root contact matches existing fragment ripple phase and is bo
   /rootRelief=max\(rootRelief,max\(rootPulse,\.65\*rootBroadCrest\)\*rootFade\)/,
   /p\.z\+=\.006\*rootRelief\*shoreHold/
  ])assert.match(vertexBranch,expression);
- assert.doesNotMatch(fragment,/rootBroadCrest/);
- assert.match(fragment,/rootWake=max\(rootWake,wakeFade\*wakeCrest\)/);
+ assert.match(fragment,/rootBroadCoordinate=rootDistance\*2\.4-uTime\*1\.6/);
+ assert.match(fragment,/rootBroadGain=1\.-smoothstep\(\.35,1\.15,fwidth\(rootBroadCoordinate\)\)/);
+ assert.match(fragment,/rootWake=max\(rootWake,wakeFade\*max\(wakeCrest,\.32\*rootBroadCrest\)\)/);
  assert.match(fragment,/rootWakeCoordinate=rootDistance\*7\.1-uTime\*1\.6/);
  assert.match(fragment,/wakeCrest=pow\(max\(sin\(rootWakeCoordinate\),0\.\),6\.\)\s*\*\(1\.-smoothstep\(\.35,1\.15,fwidth\(rootWakeCoordinate\)\)\)/);
  assert.doesNotMatch(shader,/\buStorm\b|\buWeather\b/i);
