@@ -16,11 +16,12 @@ const crest=(radial,time,phase)=>{
   const pulse=.70+.30*Math.sin(azimuth*7-time*.42+phase*Math.PI*2);
   return .033*envelope*pulse*(1-progress)**1.6;
 };
+const birthRamp=progress=>{const t=Math.max(0,Math.min(1,progress/.12));return t*t*(3-2*t);};
 const alpha=(radial,time,phase,azimuth)=>{
   const progress=(time*.19+phase)%1;
   const crown=Math.sin(Math.PI*radial);
   const foam=.5+.5*Math.sin(azimuth*9-time*.56+phase*Math.PI*2);
-  return .43*(1-progress)**1.5*(.30+.70*foam**1.5)*(.24+.76*crown);
+  return .43*birthRamp(progress)*(1-progress)**1.5*(.30+.70*foam**1.5)*(.24+.76*crown);
 };
 
 test('four inherited landing rings have one bounded physically subdivided crest each',()=>{
@@ -53,6 +54,7 @@ test('four inherited landing rings have one bounded physically subdivided crest 
     assert.match(w.material.vertexShader,/p\.z\+=\.033\*crest\*pulse\*pow\(1\.-progress,1\.6\)/);
     assert.match(w.material.vertexShader,/p\.xy\*=\.55\+progress\*2\.65/);
     assert.match(w.material.vertexShader,/float crest=sin\(radial\*3\.14159265\)/);
+    assert.match(w.material.vertexShader,/vFade=smoothstep\(0\.,\.12,progress\)\*pow\(1\.-progress,1\.5\)/);
     assert.match(w.material.fragmentShader,/float alpha=\.43\*vFade\*broken\*feather/);
     assert.equal(w.material.depthWrite,false);
   }
@@ -102,4 +104,26 @@ test('landing ripples and all ordinary water continue through synthetic global c
   ringGeo.dispose=()=>{disposed++;original();};
   a.dispose();a.dispose();
   assert.equal(disposed,1);
+});
+
+test('landing foam is continuous at each phase wrap and reaches the original opacity after the brief birth ramp',()=>{
+  const a=build();
+  try{
+    const rings=a.water.filter(w=>w.kind==='landing-ripple');
+    for(const {material} of rings){
+      const phase=material.uniforms.uPhase.value;
+      const wrap=(2-phase)/.19;
+      const epsilon=1e-6/.19;
+      for(const radial of [0,.25,.5,.75,1])for(const azimuth of [-2.3,0,1.1,Math.PI]){
+        const before=alpha(radial,wrap-epsilon,phase,azimuth);
+        const after=alpha(radial,wrap+epsilon,phase,azimuth);
+        assert.ok(before<1e-8&&after<1e-8,'opacity must approach zero from both sides of recycling');
+      }
+    }
+    assert.equal(birthRamp(0),0);
+    assert.equal(birthRamp(.06),.5);
+    assert.equal(birthRamp(.12),1);
+    for(const progress of [.12,.25,.5,.75,.99])assert.equal(birthRamp(progress),1);
+    assert.ok(alpha(.5,.2/.19,0,0)>.01,'existing foam remains visible after emission');
+  }finally{a.dispose();}
 });

@@ -847,7 +847,8 @@ export function buildRegionalAssets(THREE, bindings, height) {
             p.z+=.033*crest*pulse*pow(1.-progress,1.6);
             vCrest=crest;
             vFoam=.5+.5*sin(azimuth*9.-uTime*.56+uPhase*6.2831853);
-            vFade=pow(1.-progress,1.5);
+            // Fade in at emission so a recycled ring never pops into view.
+            vFade=smoothstep(0.,.12,progress)*pow(1.-progress,1.5);
             vec4 mvPosition=modelViewMatrix*vec4(p,1.);
           gl_Position=projectionMatrix*mvPosition;
           #include <fog_vertex>
