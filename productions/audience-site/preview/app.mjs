@@ -129,7 +129,7 @@ function closeInspector(){
  (inspectionReturnFocus?.isConnected?inspectionReturnFocus:canvas).focus({preventScroll:true});
 }
 function wholeWorld(){if(!canControl())return;const fromInspector=$('#inspector').contains(document.activeElement);dispatch({type:'world_view'});selected=null;target=nearestObserverViewYaw(camera,defaultCamera());syncViewControls('AERIAL');escapePanels();if(paused)camera=structuredClone(target);if(fromInspector)(inspectionReturnFocus?.isConnected?inspectionReturnFocus:canvas).focus({preventScroll:true});}
-$('#placesToggle').onclick=()=>{const open=$('#placesPanel').hidden;escapePanels();$('#placesPanel').hidden=!open;$('#placesToggle').setAttribute('aria-expanded',String(open));if(open)$('#placeSearch').focus();};
+$('#placesToggle').onclick=e=>{const open=$('#placesPanel').hidden;escapePanels();$('#placesPanel').hidden=!open;$('#placesToggle').setAttribute('aria-expanded',String(open));if(open){if(e.detail>0&&matchMedia('(pointer:coarse)').matches)$('#placesClose').focus({preventScroll:true});else $('#placeSearch').focus();}};
 $('#placesClose').onclick=()=>{escapePanels();$('#placesToggle').focus();};
 function closeInfo(){
  const restore=infoFromInspector&&selected&&canControl();
