@@ -1941,17 +1941,26 @@ export function buildRegionalAssets(THREE, bindings, height) {
     // or material: deep vertical bark flutes are illustrative, not botanical canon.
     const geo=new THREE.CylinderGeometry(.20,.45,h,16,6);
     geo.name='Candidate Mud Dogs fluted cypress-like trunk';
-    const p=geo.getAttribute('position');
+    const p=geo.getAttribute('position'),colors=[];
     for(let k=0;k<p.count;k++){
       const xx=p.getX(k),yy=p.getY(k),zz=p.getZ(k),radius=Math.hypot(xx,zz);
-      if(radius<.000001)continue; // Existing cap centers remain centered.
+      // Cap centers use the mean bark tone, avoiding an undefined azimuth.
+      if(radius<.000001){colors.push(.82,.79,.75);continue;}
       const angle=Math.atan2(zz,xx),lower=(h*.5-yy)/h;
       const flutes=Math.sin(angle*7+standIndex*.37+yy*.15)*(.50+.50*lower);
       const crossGrain=Math.sin(angle*13-standIndex*.23+yy*.47);
       const factor=.93+.055*flutes+.014*crossGrain; // <= .999, never beyond old rim.
       p.setXYZ(k,xx*factor,yy,zz*factor);
+      // Reflectance follows the inherited flutes, with broad wet-base darkening.
+      // Integer angular frequencies keep duplicate cylinder seams continuous.
+      const groove=.5+.5*Math.sin(angle*7+standIndex*.37+yy*.15);
+      const grain=.5+.5*Math.sin(angle*13-standIndex*.23+yy*.47);
+      const dry=1-Math.max(0,Math.min(1,lower))**3;
+      const tone=.69+.15*groove+.06*grain+.10*dry;
+      colors.push(tone,tone*(.96+.04*dry),tone*(.90+.08*dry));
     }
     p.needsUpdate=true;
+    geo.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
     geo.computeVertexNormals();geo.computeBoundingSphere();
     reconcileCylinderSideSeam(geo);
     const o=mesh(g,geo,trunk,x,y+h/2,z);
@@ -2137,6 +2146,17 @@ export function buildRegionalAssets(THREE, bindings, height) {
     wetlandWaterlineStems(g);
     wetlandFloatingFoliage(g);
     mudDogsFallenTimber(g,swampSurface);
+    // Replace the existing swamp trunk batch material, not its draw groups.
+    // Unrelated roots, branches and timber retain neutral vertex reflectance.
+    const bark=trunk.clone();bark.vertexColors=true;materials.set('candidate-swamp-bark',bark);
+    for(const o of g.children){
+      if(o.material!==trunk)continue;
+      o.material=bark;
+      if(!o.geometry.getAttribute('color')){
+        const neutral=new Float32Array(o.geometry.getAttribute('position').count*3).fill(1);
+        o.geometry.setAttribute('color',new THREE.Float32BufferAttribute(neutral,3));
+      }
+    }
   }
   function estateSculptedCourseGrass(index){
     // The THREE existing Jackson course discs retain their elliptical outlines

@@ -34,7 +34,8 @@ test('existing Mud Dogs tree stands have bounded, genuinely tapered waterline ro
   if(i<knees.userData.rootCount*21&&i%21===14)heights.add(p.getY(i).toFixed(3));
  }
  assert.ok(heights.size>=5,'roots should vary in height instead of repeating one cone');
- assert.equal(knees.geometry.attributes.color,undefined,'existing trunk material uses its source texture/UV');
+ assert.ok(knees.geometry.attributes.color.array.every(v=>v===1),'neutral batch colors preserve existing root reflectance');
+ assert.ok(knees.material.map&&knees.material.bumpMap&&knees.geometry.attributes.uv,'existing root bark texture and UV retained');
  assets.dispose();
 });
 

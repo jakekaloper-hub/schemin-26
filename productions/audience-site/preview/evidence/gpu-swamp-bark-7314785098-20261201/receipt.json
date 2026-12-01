@@ -1,0 +1,66 @@
+{
+  "parent": "b6a211be60b0962be41f173f38154477cc7f3af7",
+  "reservation": 7314785098,
+  "scope": "14 existing Mud Dogs cypress trunks; periodic vertex reflectance, same geometry and swamp draw groups; neutral color for other trunk material members",
+  "authority": "CANDIDATE_NOT_APPROVED",
+  "baseline": "1/2 expected missing vertex colors after pinned vendor restored",
+  "targeted_renderer": "17/17",
+  "broader_regression": "312/312 after updating root test to require neutral colors plus original bark texture and UV; first run 311/312",
+  "node": "24.14.0",
+  "build": {
+    "file": "observer.html",
+    "bytes": 3249748,
+    "sha256": "c5151a836db38c38660435c4e970ea38736c8244ff949048564bccd2b6e6f25f",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "sourceStateAsOf": "end_of_week_3_2026",
+    "originalJPEGs": 0,
+    "linkedLocations": 0,
+    "publicationAuthorized": false,
+    "renderer": "PINNED_THREE_R187_WITH_EXISTING_FALLBACK",
+    "geometry": "REGIONAL_CANDIDATE_NOT_APPROVED",
+    "visualAcceptance": "NOT_REVIEWED",
+    "dependencies": {
+      "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  },
+  "smoke": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 538,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": null,
+    "displayDensityObservations": [],
+    "candidateCaptures": [
+      "01-unlabeled-world.png",
+      "02-country-club-jackson.png",
+      "03-waterfall-temple.png",
+      "04-mud-dogs-swamp.png"
+    ],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "capture_hash_dimensions_verified": 4,
+  "committed_capture": "04-mud-dogs-swamp.png",
+  "limitations": "Historical catalog not live; synthetic global calm; not independent artistic acceptance or pixel-isolated bark comparison. Other three captures local only."
+}
