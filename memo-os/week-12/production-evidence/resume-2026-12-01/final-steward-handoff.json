@@ -9,8 +9,8 @@
   "artifact": "memo-os/week-12/production-evidence/resume-2026-12-01/sports.json",
   "artifact_sha256": "4a1f24c2cd8cf48080574b2b4ce8486dc8bf91ccc0ebc39b6c250b214661f8ce",
   "artifact_version": 2,
-  "status": "HANDOFF_READY",
-  "ack_state": "ASSIGNED_UNACKNOWLEDGED",
+  "status": "ASSIGNED",
+  "ack_state": "ASSIGNED",
   "receiver_identity": null,
   "receiver_signature": null,
   "receiver_validated_at": null,
@@ -80,7 +80,7 @@
     "Prior missing durable score coverage resolved."
   ],
   "unresolved": [
-    "Authenticated independent receiver ACK/signature not observed.",
+    "Authenticated ECS routing and receiver ACK/signature not observed.",
     "Independent Fact Lock not issued."
   ],
   "prohibited_inferences": [
@@ -92,5 +92,64 @@
   ],
   "publication_state": "HOLD",
   "next_gate": "CANONICAL_SNAPSHOT_LOCK",
-  "next_required_action": "Existing assigned Data Release Steward validate exact source and issue authenticated acceptance or rejection; no reharvest unless source correction identified."
+  "next_required_action": "ECS route existing assignment to authenticated independent Data Release Steward; verify protected source and fresh corroboration, issue actual signed ACK lifecycle events or reject with reason code; do not promote Fact Lock without independent validation.",
+  "producer_artifact_status": "HANDOFF_READY",
+  "envelope_revision": 3,
+  "previous_envelope": {
+    "status": "HANDOFF_READY",
+    "ack_state": "ASSIGNED_UNACKNOWLEDGED",
+    "artifact_version": 2,
+    "previous_blob": "8eb7acb565f1e897725a82cd22db12aa7575817c",
+    "previous_head": "d28332e436d0e6d73c9e1d1ff95d042e883c663e"
+  },
+  "source_snapshot": {
+    "prior_durable_snapshot": {
+      "branch": "data/live",
+      "commit": "272ba8976c7cdbfe869a820291f2c3068882163f",
+      "manifest_fetched_at": "2026-12-01T12:02:35.480053+00:00",
+      "latest_json_sha256": "1bd90bdbe259cb718c89957ae7556e1b24510fa9124341bebc51211dc3a5d50f",
+      "score_coverage": "12/12",
+      "winner_flags": "6/6 final"
+    },
+    "fresh_direct_recheck": {
+      "captured_at": "2026-12-01T14:32:53.884806+00:00",
+      "body_sha256": "04860fbbde5ebb62c099befaeada6f12f6384962bb3628b5aca374efdaa21041",
+      "byte_count": 434228,
+      "protected_vault_readback": true
+    },
+    "corroborating_receipt": {
+      "path": "memo-os/week-12/production-evidence/resume-2026-12-01/scheduled-final-recheck-and-folio-audit.json",
+      "commit": "d28332e436d0e6d73c9e1d1ff95d042e883c663e",
+      "git_blob_sha": "3cf9b24415948b0ecf5f6725b0fd602ae004c316"
+    }
+  },
+  "interpretations": [
+    "Six final results and standings agree at producer level; no stat-correction driven reopening indicated.",
+    "G02 elimination and G03 score threshold verified separately; selected story cuts remain candidates."
+  ],
+  "assumptions": [
+    "Existing assignment is retained; no new receiver or independent approval inferred.",
+    "Recompute freshness at receiver consumption; raw bytes retained only within existing protected vault."
+  ],
+  "unavailable": [
+    "Authenticated independent receiver acknowledgment/signature",
+    "Independent Fact Lock",
+    "Current-head full collaboration acceptance"
+  ],
+  "confidence": "Direct ESPN and Flaim corroborated at producer level; independent acceptance pending",
+  "qa_already_performed": [
+    "Direct HTTP 200; protected raw digest readback",
+    "Six final flags and twelve scores agree with fresh Flaim and earlier direct capture",
+    "Twelve direct active-lineup sums and 120 slots reconciled",
+    "Week 11 final score correction recheck unchanged",
+    "34 stable folio source hashes checked; no official native masters"
+  ],
+  "dependencies": [
+    "AUTHENTICATED_ECS_ROUTING",
+    "INDEPENDENT_STEWARD_RECEIVER",
+    "SIGNED_VALIDATION_RECEIPT",
+    "FRESHNESS_RECHECK_AT_CONSUMPTION"
+  ],
+  "workflow_state": "BLOCKED",
+  "producer_repair_note": "Restored required cross-OS envelope fields and aligned lifecycle status with last evidenced ASSIGNED state. This is producer-side contract repair only, not authenticated ECS dispatch or receiver validation."
 }
