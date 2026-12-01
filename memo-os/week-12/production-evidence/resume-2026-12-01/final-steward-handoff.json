@@ -1,0 +1,96 @@
+{
+  "schema": "schemin26.sck_typed_handoff.v52rc",
+  "run_id": "S26-MEMO-W12-20261201-FINAL",
+  "trace_id": "TRACE-S26-MEMO-20261201-1417621-FINAL",
+  "work_key": "league=1417621/season=2026/week=12/final-observation=2026-12-01",
+  "assignment_id": "ECS-DATA-STEWARD-1417621-20261125",
+  "from": "ECS/LEAGUE_DATA_PLATFORM",
+  "to": "DATA_RELEASE_STEWARD",
+  "artifact": "memo-os/week-12/production-evidence/resume-2026-12-01/sports.json",
+  "artifact_sha256": "4a1f24c2cd8cf48080574b2b4ce8486dc8bf91ccc0ebc39b6c250b214661f8ce",
+  "artifact_version": 2,
+  "status": "HANDOFF_READY",
+  "ack_state": "ASSIGNED_UNACKNOWLEDGED",
+  "receiver_identity": null,
+  "receiver_signature": null,
+  "receiver_validated_at": null,
+  "source_authority": "ESPN direct protected raw capture, Flaim observed parity, durable data/live replay; not authenticated independent Fact Lock",
+  "durable_snapshot": {
+    "branch": "data/live",
+    "commit": "272ba8976c7cdbfe869a820291f2c3068882163f",
+    "manifest_fetched_at": "2026-12-01T12:02:35.480053+00:00",
+    "latest_json_sha256": "1bd90bdbe259cb718c89957ae7556e1b24510fa9124341bebc51211dc3a5d50f",
+    "score_coverage": "12/12",
+    "winner_flags": "6/6 final"
+  },
+  "direct_body_sha256": "193cf5a94e75cb58609000d642cae21be37f37d0dbdcab96ce920e0cfe466aa8",
+  "verified_final_games": [
+    {
+      "id": 67,
+      "winner": "HOME",
+      "home_id": 5,
+      "home_points": "117.04",
+      "away_id": 1,
+      "away_points": "99.12"
+    },
+    {
+      "id": 68,
+      "winner": "AWAY",
+      "home_id": 10,
+      "home_points": "118.62",
+      "away_id": 6,
+      "away_points": "168.75"
+    },
+    {
+      "id": 69,
+      "winner": "AWAY",
+      "home_id": 2,
+      "home_points": "167.12",
+      "away_id": 12,
+      "away_points": "208.44"
+    },
+    {
+      "id": 70,
+      "winner": "HOME",
+      "home_id": 3,
+      "home_points": "155.24",
+      "away_id": 7,
+      "away_points": "131.07"
+    },
+    {
+      "id": 71,
+      "winner": "AWAY",
+      "home_id": 4,
+      "home_points": "135.14",
+      "away_id": 8,
+      "away_points": "223.14"
+    },
+    {
+      "id": 72,
+      "winner": "AWAY",
+      "home_id": 9,
+      "home_points": "130.54",
+      "away_id": 11,
+      "away_points": "144.26"
+    }
+  ],
+  "verified_facts": [
+    "Direct/durable six winner flags and all twelve scores agree; saved Flaim producer parity agrees.",
+    "12 starter sums reconcile; 34 exact-copy packets compiled.",
+    "Prior missing durable score coverage resolved."
+  ],
+  "unresolved": [
+    "Authenticated independent receiver ACK/signature not observed.",
+    "Independent Fact Lock not issued."
+  ],
+  "prohibited_inferences": [
+    "CI_IS_STEWARD_APPROVAL",
+    "PENDING_IS_COMPLETED",
+    "PROVISIONAL_IS_FACT_LOCK",
+    "MERCER_AS_SOURCE",
+    "RC_IS_PERMANENT"
+  ],
+  "publication_state": "HOLD",
+  "next_gate": "CANONICAL_SNAPSHOT_LOCK",
+  "next_required_action": "Existing assigned Data Release Steward validate exact source and issue authenticated acceptance or rejection; no reharvest unless source correction identified."
+}

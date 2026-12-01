@@ -1,0 +1,149 @@
+{
+  "status": "PRODUCER_RESOLUTION_PROPOSALS__AUTHORITY_ACCEPTANCE_PENDING",
+  "scope": "Use existing 34 folios; no manuscript or renderer authority changed.",
+  "editorial": {
+    "P03": {
+      "recommendation": "Use the already written Sports Desk editorial alternative A Seat at the Table; not a Commissioner quotation.",
+      "copy": "The schedule has finished offering second chances in generous portions. Two divisional weeks remain, and the standings are no longer a distant abstraction. Whatever the stories tell us about the Commonwealth, the ledger is what decides who advances. Read this week’s results, remember the rivalries that produced them, and keep the next six fixtures in view. Nobody gets to write Week Thirteen’s ending today."
+    },
+    "P05_P06": {
+      "recommendation": "Retain exact existing proposed editorial order, distinct from ESPN seeds and P30 scoring form.",
+      "ranks": [
+        {
+          "editorial_rank": 1,
+          "team_id": 8,
+          "team": "His Majesty's Blood",
+          "prior_published_rank": 3,
+          "movement": 2,
+          "record": "8–4",
+          "reason": "League-high 223.14; eight wins."
+        },
+        {
+          "editorial_rank": 2,
+          "team_id": 12,
+          "team": "Dr. Duckhook",
+          "prior_published_rank": 1,
+          "movement": -1,
+          "record": "8–4",
+          "reason": "208.44; elite scoring ceiling."
+        },
+        {
+          "editorial_rank": 3,
+          "team_id": 3,
+          "team": "Slob on my Dobb",
+          "prior_published_rank": 2,
+          "movement": -1,
+          "record": "8–4",
+          "reason": "League-leading season points; eight wins."
+        },
+        {
+          "editorial_rank": 4,
+          "team_id": 5,
+          "team": "D0nkey K0ng",
+          "prior_published_rank": 4,
+          "movement": 0,
+          "record": "7–5",
+          "reason": "Burgers leader; seventh victory."
+        },
+        {
+          "editorial_rank": 5,
+          "team_id": 11,
+          "team": "Seven Deadly Chins",
+          "prior_published_rank": 7,
+          "movement": 2,
+          "record": "7–5",
+          "reason": "Monday comeback; seventh victory."
+        },
+        {
+          "editorial_rank": 6,
+          "team_id": 6,
+          "team": "Three Dreaded Snake",
+          "prior_published_rank": 8,
+          "movement": 2,
+          "record": "6–6",
+          "reason": "Two straight victories; six wins."
+        },
+        {
+          "editorial_rank": 7,
+          "team_id": 9,
+          "team": "El Niño",
+          "prior_published_rank": 5,
+          "movement": -2,
+          "record": "6–6",
+          "reason": "Six wins; strong season scoring."
+        },
+        {
+          "editorial_rank": 8,
+          "team_id": 7,
+          "team": "The Chili Cheesers",
+          "prior_published_rank": 6,
+          "movement": -2,
+          "record": "6–6",
+          "reason": "Seventh seed; six wins."
+        },
+        {
+          "editorial_rank": 9,
+          "team_id": 2,
+          "team": "Red Leopards",
+          "prior_published_rank": 9,
+          "movement": 0,
+          "record": "5–7",
+          "reason": "167.12 in defeat; three-game skid."
+        },
+        {
+          "editorial_rank": 10,
+          "team_id": 4,
+          "team": "The LLC",
+          "prior_published_rank": 10,
+          "movement": 0,
+          "record": "4–8",
+          "reason": "Strong scoring total, four wins."
+        },
+        {
+          "editorial_rank": 11,
+          "team_id": 1,
+          "team": "ObiWan Jacoby",
+          "prior_published_rank": 12,
+          "movement": 1,
+          "record": "4–8",
+          "reason": "Seven straight defeats; four wins."
+        },
+        {
+          "editorial_rank": 12,
+          "team_id": 10,
+          "team": "Mud Dogs",
+          "prior_published_rank": 11,
+          "movement": -1,
+          "record": "3–9",
+          "reason": "Mathematically eliminated; three wins."
+        }
+      ]
+    },
+    "P30": {
+      "recommendation": "Retain prior 70/30 scoring-form method and exact 12 values.",
+      "method": "70% season average including Week 12 + 30% Week 12 score; not editorial power rankings"
+    },
+    "week12_feature": {
+      "recommendation": "Seven Deadly Chins at El Niño; verified pregame Week 11 feature candidate and closest Week 12 final, 144.26–130.54 (13.72 margin). Keep cover HMB and Week 13 Red at Chili separate.",
+      "selection_status": "RECOMMENDED_NOT_FOUNDER_SELECTED"
+    }
+  },
+  "atlas": {
+    "P01_P23": {
+      "recommendation": "Use the existing League Chamber as the later public scorecard reveal; distinct temporal cut from the private office, only true score and fictional caption shown, no private deal or envelope.",
+      "existing_location": "LOC-LEAGUE-CHAMBER",
+      "exact_staging_accepted": false
+    },
+    "P24_P26": {
+      "recommendation": "Bounded off-venue weather vignette within Chins Road Commons; official matchup home remains Storm Bowl. Do not depict a named travel route, introduce registered truck transport or claim travel to Playoff Island.",
+      "scene_parent": "LOC-CHINS-ROAD-COMMONS",
+      "fixture_home": "LOC-STORM-BOWL",
+      "exception_accepted": false
+    }
+  },
+  "character": {
+    "D0nkey K0ng": "Use the already Commissioner-approved October 18 four-hoof presentation as proposed current source; never attach historical biped primary as current identity. Actual primary supersession decision required by character authority."
+  },
+  "visual_shell": "UNSELECTED; three cover audition treatments prepared, Founder chooses after actual audition.",
+  "acceptance": "No independent or personal Commissioner signature inferred from this producer routing."
+}
