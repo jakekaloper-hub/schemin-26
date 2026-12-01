@@ -150,7 +150,11 @@ and captures two moving hardware-WebGL2 PNG frames from a settled, consistent
 camera approximately one second apart while ordinary water time advances despite
 global weather calm. It then captures two more frames at that same Temple view
 after the explicit pause control, requiring identical whole-scene PNG hashes
-and unchanged water time. A changed paused scene fails closed: no evidence is
+and unchanged water time. The optional harness holds the browser Date at a
+recorded UTC instant only during temporal comparisons, so a live Eastern minute
+rollover cannot confound the strict pixel comparison. The ordinary live-clock
+journey runs first; native Date is restored before evidence is emitted. This does
+not change the runtime clock or pause behavior. A changed paused scene fails closed: no evidence is
 written. The source-revision-pinned manifest records each frame's phase,
 hash, water time, actual GPU and source location.
 

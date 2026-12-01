@@ -44,3 +44,34 @@ export function verifyWetlandsTemporalSequences(captures){
   return {placeId:site.placeId,...verifyTemporalSceneSequence(group)};
  });
 }
+
+/** An opt-in CDP page fixture, never part of the observer runtime. The shared
+ * Eastern clock may change the light while motion is paused. Hold only browser
+ * Date during temporal comparison; real performance/animation clocks remain live.
+ */
+export function temporalClockInstallExpression(utc){
+ assert.equal(new Date(utc).toISOString(),utc,'Expected canonical UTC clock sample');
+ return '('+function(fixedUtc){
+  const key='__observerTemporalNativeDate';
+  if(Object.hasOwn(globalThis,key))throw Error('TEMPORAL_CLOCK_ALREADY_INSTALLED');
+  const Native=globalThis.Date,fixed=Native.parse(fixedUtc);
+  const Fixed=new Proxy(Native,{
+   apply(){return new Native(fixed).toString();},
+   construct(target,args,newTarget){return Reflect.construct(target,args.length?args:[fixed],newTarget);},
+   get(target,prop,receiver){return prop==='now'?()=>fixed:Reflect.get(target,prop,receiver);}
+  });
+  globalThis[key]={Native,Fixed};
+  globalThis.Date=Fixed;
+  return new Date().toISOString();
+ }.toString()+')('+JSON.stringify(utc)+')';
+}
+
+export function temporalClockRestoreExpression(){
+ return '('+function(){
+  const key='__observerTemporalNativeDate',record=globalThis[key];
+  if(!record||globalThis.Date!==record.Fixed)throw Error('TEMPORAL_CLOCK_OWNERSHIP_LOST');
+  globalThis.Date=record.Native;
+  delete globalThis[key];
+  return globalThis.Date===record.Native&&!Object.hasOwn(globalThis,key);
+ }.toString()+')()';
+}

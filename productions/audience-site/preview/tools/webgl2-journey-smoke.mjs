@@ -5,7 +5,7 @@
  */
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {verifyTemporalSceneSequence,verifyWetlandsTemporalSequences,WETLAND_TEMPORAL_SITES} from './temporal-evidence.mjs';
+import {verifyTemporalSceneSequence,verifyWetlandsTemporalSequences,WETLAND_TEMPORAL_SITES,temporalClockInstallExpression,temporalClockRestoreExpression} from './temporal-evidence.mjs';
 import {atlasViewPlan,verifyAtlasCandidateCaptures,atlasContactSheetHtml} from './atlas-view-evidence.mjs';
 import {tapVisibleControl} from './mobile-touch.mjs';
 import {spawn} from 'node:child_process';
@@ -51,7 +51,7 @@ const historySweep=[],dprObservations=[],dprCaptures=[];
 let dprCamera=null;
 const lightCaptures=[];
 const captured=[],temporalCaptures=[],wetlandTemporalCaptures=[],wetlandCloseupCaptures=[],closeupCameras=[],atlasCaptures=[];
-let atlasPlan=null;
+let atlasPlan=null,temporalClockUtc=null,temporalClockRestored=false;
 const observer=resolve(process.argv[2]||'');
 assert.ok(process.argv[2]&&existsSync(observer),'Usage: node webgl2-journey-smoke.mjs /path/to/observer.html');
 const chrome=process.env.CHROME_BIN||(process.platform==='darwin'
@@ -120,6 +120,8 @@ async function captureCandidate(file,placeId,sink=captured){
 }
 async function captureTemporalFrame(file,waterTime,motionState,placeId='LOC-TDS-WATERFALL-TEMPLE',sink=temporalCaptures){
  assert.ok(['MOVING','PAUSED'].includes(motionState),'Unsupported temporal capture state');
+ assert.ok(temporalClockUtc,'Temporal evidence requires an isolated illustrative clock');
+ assert.equal(await evaluate('new Date().toISOString()'),temporalClockUtc,'Temporal evidence clock drift before capture');
  const s=await snapshot();
  assert.equal(s.stats.renderer,'three-webgl2','Temporal evidence requires physical WebGL2');
  assert.equal(s.state.locationId,placeId,'Temporal evidence changed source site');
@@ -129,7 +131,8 @@ async function captureTemporalFrame(file,waterTime,motionState,placeId='LOC-TDS-
  assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
  const width=bytes.readUInt32BE(16),height=bytes.readUInt32BE(20);
  assert.ok(width>=1000&&height>=600,'Unexpected temporal screenshot dimensions');
- sink.push({file,placeId,waterTime,motionState,frames:s.stats.frames,bytes,width,height});
+ assert.equal(await evaluate('new Date().toISOString()'),temporalClockUtc,'Temporal evidence clock drift after capture');
+ sink.push({file,placeId,waterTime,motionState,frames:s.stats.frames,bytes,width,height,clockUtc:temporalClockUtc});
 }
 const domClick=selector=>evaluate('(()=>{const n=document.querySelector('+JSON.stringify(selector)+');if(!n||n.hidden||n.disabled)throw Error("MISSING_CONTROL: "+'+JSON.stringify(selector)+');n.click();return true})()');
 const click=async selector=>{
@@ -349,6 +352,13 @@ async function main(){
   }
   assert.equal(lightCaptures.length,6);
  }
+ if(temporalDir||wetlandsDir||closeupDir){
+  // Hold the illustrative clock only for temporal evidence, after the ordinary
+  // live-clock journey. Exact paused hashes must not conflate minute rollover
+  // with environmental motion. This is not a runtime pause-policy change.
+  temporalClockUtc=await evaluate('new Date().toISOString()');
+  assert.equal(await evaluate(temporalClockInstallExpression(temporalClockUtc)),temporalClockUtc);
+ }
  if(temporalDir){
   // Evidence-only: inspect two real Temple frames under global calm from the same settled viewpoint.
   await click('#placesToggle');
@@ -447,6 +457,10 @@ async function main(){
   await captureTemporalFrame('04-temple-paused-b.png',stopped.stats.waterTime,'PAUSED');
   verifyTemporalSceneSequence(temporalCaptures);
   await click('#inspectorWorld');
+ }
+ if(temporalClockUtc){
+  temporalClockRestored=await evaluate(temporalClockRestoreExpression());
+  assert.equal(temporalClockRestored,true,'Live browser clock was not restored');
  }
  if(dprCheck){
   // Change display density only, while ordinary motion is explicitly paused.
@@ -549,13 +563,14 @@ async function main(){
   writeFileSync(join(temporalDir,'manifest.json'),JSON.stringify({
    status:'CANDIDATE_NOT_APPROVED',publicationAuthorized:false,
    evidenceType:'PHYSICAL_GPU_MOVING_AND_PAUSED_SCENE_FRAMES_NOT_ISOLATED_WATER_PIXEL_PROOF',
+   evidenceClock:{mode:'FIXED_BROWSER_UTC_FOR_TEMPORAL_COMPARISON',utc:temporalClockUtc,liveClockRestored:temporalClockRestored},
    syntheticScenario:'verified El Nino loss to GLOBAL_CALM',
    weatherStatus:calm.status,renderer:first.stats.renderer,gpu:first.gpu,
    sourceRevision:await evaluate('JSON.parse(document.querySelector("#catalog").textContent).sourceRevision'),
    placeId:'LOC-TDS-WATERFALL-TEMPLE',cameraViewHeld:true,
    ordinaryWaterAdvanced:true,pausedSceneHashesEqual:true,sourceUnchanged:true,
-   captures:temporalCaptures.map(({file,waterTime,motionState,frames,bytes,width,height})=>
-    ({file,waterTime,motionState,frames,bytes:bytes.length,width,height,sha256:createHash('sha256').update(bytes).digest('hex')}))
+   captures:temporalCaptures.map(({file,waterTime,motionState,frames,bytes,width,height,clockUtc})=>
+    ({file,waterTime,motionState,frames,bytes:bytes.length,width,height,clockUtc,sha256:createHash('sha256').update(bytes).digest('hex')}))
   },null,2)+'\n',{flag:'wx'});
  }
  if(wetlandsDir){
@@ -566,12 +581,13 @@ async function main(){
   writeFileSync(join(wetlandsDir,'manifest.json'),JSON.stringify({
    status:'CANDIDATE_NOT_APPROVED',publicationAuthorized:false,
    evidenceType:'PHYSICAL_GPU_THREE_SITE_MOVING_AND_PAUSED_SCENE_FRAMES_NOT_ISOLATED_WATER_PIXEL_PROOF',
+   evidenceClock:{mode:'FIXED_BROWSER_UTC_FOR_TEMPORAL_COMPARISON',utc:temporalClockUtc,liveClockRestored:temporalClockRestored},
    syntheticScenario:'verified El Nino loss to GLOBAL_CALM',weatherStatus:calm.status,
    renderer:first.stats.renderer,gpu:first.gpu,
    sourceRevision:await evaluate('JSON.parse(document.querySelector("#catalog").textContent).sourceRevision'),
    cameraViewHeld:true,ordinaryWaterAdvanced:true,pausedSceneHashesEqual:true,sourceUnchanged:true,
-   sites,captures:wetlandTemporalCaptures.map(({file,placeId,waterTime,motionState,frames,bytes,width,height})=>
-    ({file,placeId,waterTime,motionState,frames,bytes:bytes.length,width,height,sha256:createHash('sha256').update(bytes).digest('hex')}))
+   sites,captures:wetlandTemporalCaptures.map(({file,placeId,waterTime,motionState,frames,bytes,width,height,clockUtc})=>
+    ({file,placeId,waterTime,motionState,frames,bytes:bytes.length,width,height,clockUtc,sha256:createHash('sha256').update(bytes).digest('hex')}))
   },null,2)+'\n',{flag:'wx'});
  }
  if(closeupDir){
@@ -583,6 +599,7 @@ async function main(){
   writeFileSync(join(closeupDir,'manifest.json'),JSON.stringify({
    status:'CANDIDATE_NOT_APPROVED',publicationAuthorized:false,
    evidenceType:'PHYSICAL_GPU_THREE_SITE_CLOSE_PERSPECTIVE_MOVING_AND_PAUSED_WHOLE_SCENE_FRAMES_NOT_ISOLATED_WATER_PIXEL_PROOF',
+   evidenceClock:{mode:'FIXED_BROWSER_UTC_FOR_TEMPORAL_COMPARISON',utc:temporalClockUtc,liveClockRestored:temporalClockRestored},
    syntheticScenario:'verified El Nino loss to GLOBAL_CALM',weatherStatus:calm.status,
    renderer:first.stats.renderer,gpu:first.gpu,
    sourceRevision:await evaluate('JSON.parse(document.querySelector("#catalog").textContent).sourceRevision'),
@@ -590,8 +607,8 @@ async function main(){
    cameraApproachVia:'Chrome CDP mouseWheel on spectator canvas event handler',
    cameraViewHeld:true,ordinaryWaterAdvanced:true,pausedSceneHashesEqual:true,sourceUnchanged:true,
    sites,closeupCameras,
-   captures:wetlandCloseupCaptures.map(({file,placeId,waterTime,motionState,frames,bytes,width,height})=>
-    ({file,placeId,waterTime,motionState,frames,bytes:bytes.length,width,height,sha256:createHash('sha256').update(bytes).digest('hex')}))
+   captures:wetlandCloseupCaptures.map(({file,placeId,waterTime,motionState,frames,bytes,width,height,clockUtc})=>
+    ({file,placeId,waterTime,motionState,frames,bytes:bytes.length,width,height,clockUtc,sha256:createHash('sha256').update(bytes).digest('hex')}))
   },null,2)+'\n',{flag:'wx'});
  }
  if(atlasDir){
