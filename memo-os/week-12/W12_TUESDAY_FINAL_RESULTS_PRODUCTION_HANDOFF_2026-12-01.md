@@ -15,3 +15,6 @@ G01 preserve four-hoof Wilson, clipped saber at arrival, nonfatal left-leg outco
 
 ## Next actual gates
 Data Release Steward: authenticated source acceptance and Fact Lock, including durable provider capture disposition. Story/Character/Atlas: accept selected copy, fictional consequences, DK reference conflict, G05 public-venue temporal cut and G06 bounded off-venue staging. Production: exact subject/reference attachments and deterministic lettering. Editorial: Commissioner P03 note, ordered P05/P06 rankings, P30 method approval, P31 dated estimates, P01 cover and Game of the Week, P33 treatment, P34 closing. Umpire/Closer: independent native/phone proof and full 34-ID inventory. No new PNGs, no release, no permanent world-state mutation. Mercer excluded.
+
+## December 1 — Founder cover decision
+P01: Founder selects Option B, **The House of Lies**. The editorial concept is approved, not native art. His Majesty’s Blood retains the Belt and presents the fictional altered caption with the genuine Week 4 scorecard. The private agreement and envelope remain private. Keep Thanksgiving and The Reckoning as the edition identity; headline hierarchy is a proposed execution detail. Exact cover composition, public venue, references and copy remain gated. Week 13 Game of the Week is not yet Founder-selected.
