@@ -1,7 +1,7 @@
 {
   "page_id": "W12-P33",
-  "title": "The Snake Bites Back",
-  "layout": "Two-column compact settlement detail, with distinct pending futures block below; all data preserved. Exact typography and geometry await shell selection.",
+  "title": "Back to the Futures",
+  "layout": "Film homage hero reserve plus compact settled weekly and futures tables; all posted data retained.",
   "settled_wager_groups": [
     {
       "bettor": "Qwilly",
@@ -130,44 +130,54 @@
     "house_profit": 79.5,
     "house_bet_record": "9–4",
     "house_record": "3–4",
-    "house_season_balance": -172.51
+    "house_season_balance": -24.51,
+    "house_season_balance_before_futures": -172.51
   },
   "season_bettor_standings": [
     {
+      "rank": 1,
       "name": "ZEEK",
-      "profit": 109.21
+      "profit": "109.21"
     },
     {
+      "rank": 2,
       "name": "BYARS",
-      "profit": 103.11
+      "profit": "95.11"
     },
     {
+      "rank": 3,
       "name": "HOLLI",
-      "profit": 35.57
+      "profit": "35.57"
     },
     {
+      "rank": 4,
       "name": "Pryor",
-      "profit": -2.75
+      "profit": "-2.75"
     },
     {
-      "name": "Zwilson",
-      "profit": -3.07
-    },
-    {
+      "rank": 5,
       "name": "Kaloper",
-      "profit": -8.73
+      "profit": "-8.73"
     },
     {
+      "rank": 6,
       "name": "Babb",
-      "profit": -18.33
+      "profit": "-18.33"
     },
     {
-      "name": "Wilson",
-      "profit": -20.0
-    },
-    {
+      "rank": 7,
       "name": "QWhips",
-      "profit": -22.5
+      "profit": "-32.50"
+    },
+    {
+      "rank": 8,
+      "name": "Qwilly (Wilson)",
+      "profit": "-50.00"
+    },
+    {
+      "rank": 9,
+      "name": "Zwilson",
+      "profit": "-103.07"
     }
   ],
   "house_ledger": {
@@ -177,11 +187,12 @@
     "4": "116.00",
     "8": "-132.42",
     "11": "-27.88",
-    "12": "79.50"
+    "12": "79.50",
+    "Futures": "148.00"
   },
   "futures": {
     "source": "Commissioner supplied proprietor futures update, December 1",
-    "settlement_status": "PENDING_OFFICIAL_SETTLEMENT",
+    "settlement_status": "POSTED_IN_OWNER_LEDGER",
     "markets": [
       {
         "market": "Three Dreaded Snake finishes dead last by regular-season record",
@@ -222,20 +233,21 @@
     ],
     "total_wagered": "148.00",
     "house_record": "3–0",
-    "projected_profit": "148.00",
-    "current_official_house_balance": "-172.51",
-    "projected_house_balance_after_settlement": "-24.51",
-    "official_ledger_mutated": false,
-    "official_bettor_standings_mutated": false,
+    "current_official_house_balance": "-24.51",
+    "official_ledger_mutated": true,
+    "official_bettor_standings_mutated": true,
     "closing_quote": "Don't turn that rock over or you will get bit.",
     "announcement_verbatim": "Parlays are back. Over/Unders are back. MLs under 10 points are back.",
-    "publication_note": "Owner announcement, not additional settled wagers; MLs means moneylines, preserve original in source, use full word in editorial paraphrase."
+    "publication_note": "Owner announcement, not additional settled wagers; MLs means moneylines, preserve original in source, use full word in editorial paraphrase.",
+    "settled_profit": "148.00",
+    "prior_house_balance": "-172.51",
+    "settlement_source": "pittsys-settled-futures-standings.json"
   },
   "weekly_quote_excerpt": "The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!",
-  "source_note": "Full original commentary remains in the reading manuscript and the source record. Grouped candidate is not a measured phone proof or final layout.",
+  "source_note": "Full owner text and historical balances retained in source receipts. Latest posted balances control display.",
   "native_render_authorized": false,
   "copyfit_receipt": {
-    "bottom": 526.84375,
+    "bottom": 646.9375,
     "right": 378,
     "fit": true,
     "viewport": [
@@ -243,10 +255,11 @@
       693
     ],
     "minimum_data_font": 12,
-    "scope": "Internal compact exact-text geometry proof; no final shell or native art approved."
+    "hero_art_reserve_px": 130,
+    "scope": "Internal neutral exact-text geometry with placeholder hero; no actual art, shell or native authorization."
   },
   "exact_display_copy": {
-    "title": "Pittsy’s Book — The Snake Bites Back",
+    "title": "Pittsy’s Book — Back to the Futures",
     "settled_summary": "Settled Week 12: $128.00 wagered · House +$79.50 · 9–4 wagers · 3–4 weeks.",
     "weekly_quote": "“The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!” — Pittsy",
     "weekly_groups": [
@@ -291,14 +304,14 @@
     ],
     "season_standings": [
       "ZEEK · +$109.21",
-      "BYARS · +$103.11",
+      "BYARS · +$95.11",
       "HOLLI · +$35.57",
       "Pryor · −$2.75",
-      "Zwilson · −$3.07",
       "Kaloper · −$8.73",
       "Babb · −$18.33",
-      "Wilson · −$20.00",
-      "QWhips · −$22.50"
+      "QWhips · −$32.50",
+      "Qwilly (Wilson) · −$50.00",
+      "Zwilson · −$103.07"
     ],
     "house_ledger": [
       "Week 1 · +$63.00",
@@ -307,15 +320,16 @@
       "Week 4 · +$116.00",
       "Week 8 · −$132.42",
       "Week 11 · −$27.88",
-      "Week 12 · +$79.50"
+      "Week 12 · +$79.50",
+      "Futures · +$148.00"
     ],
-    "futures_heading": "Futures — pending settlement",
+    "futures_heading": "Settled futures",
     "futures_lines": [
-      "Three Dreaded Snake finishes last: YES +250 / NO −350. Qwilly $40.00 YES; Zwilson $100.00 YES. Both lose under the regular-season record rule; House +$140.00.",
-      "ChiliSnake: at least 12 regular-season wins. Byars $8.00 NO loses; The Chili Cheesers 6 + Three Dreaded Snake 6 = 12. House +$8.00.",
-      "$148.00 wagered · House 3–0 · projected +$148.00.",
-      "Official −$172.51 · projected after settlement −$24.51.",
-      "“Don't turn that rock over or you will get bit.” — Pittsy",
+      "Three Dreaded Snake finishes last: YES +250 / NO −350. Qwilly $40.00 YES; Zwilson $100.00 YES. Both lost; House +$140.00.",
+      "ChiliSnake: at least 12 regular-season wins. Byars $8.00 NO lost; The Chili Cheesers 6 + Three Dreaded Snake 6 = 12. House +$8.00.",
+      "$148.00 wagered · House 3–0 · +$148.00 settled.",
+      "Official Book overall −$24.51.",
+      "“Never bet against the Snake.” — Pittsy",
       "Pittsy announces the return of parlays, over/unders and moneylines under 10 points."
     ]
   }

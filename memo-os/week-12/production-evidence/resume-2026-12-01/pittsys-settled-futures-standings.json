@@ -1,0 +1,79 @@
+{
+  "source": "Latest owner-supplied updated overall standings including futures, December 1",
+  "supersedes": "pittsys-futures.json pending settlement status and sports.json pre-futures season standings; historical inputs remain immutable",
+  "settlement_status": "POSTED_IN_OWNER_LEDGER",
+  "standings": [
+    {
+      "rank": 1,
+      "name": "ZEEK",
+      "profit": "109.21"
+    },
+    {
+      "rank": 2,
+      "name": "BYARS",
+      "profit": "95.11"
+    },
+    {
+      "rank": 3,
+      "name": "HOLLI",
+      "profit": "35.57"
+    },
+    {
+      "rank": 4,
+      "name": "Pryor",
+      "profit": "-2.75"
+    },
+    {
+      "rank": 5,
+      "name": "Kaloper",
+      "profit": "-8.73"
+    },
+    {
+      "rank": 6,
+      "name": "Babb",
+      "profit": "-18.33"
+    },
+    {
+      "rank": 7,
+      "name": "QWhips",
+      "profit": "-32.50"
+    },
+    {
+      "rank": 8,
+      "name": "Qwilly (Wilson)",
+      "profit": "-50.00"
+    },
+    {
+      "rank": 9,
+      "name": "Zwilson",
+      "profit": "-103.07"
+    }
+  ],
+  "house_ledger": {
+    "1": "63.00",
+    "2": "-132.66",
+    "3": "-138.05",
+    "4": "116.00",
+    "8": "-132.42",
+    "11": "-27.88",
+    "12": "79.50",
+    "Futures": "148.00"
+  },
+  "official_house_balance": "-24.51",
+  "prior_house_balance": "-172.51",
+  "settled_futures_profit": "148.00",
+  "futures_wager_record": "3–0",
+  "weekly_result_unchanged": true,
+  "closing_quote": "Never bet against the Snake.",
+  "visual_request_verbatim": "Need a back to the future post for the book this week with the car and TDS in the Marty McFly getup with the clock tower in the back.",
+  "reconciliation": {
+    "aggregate_bettor_net": "24.51",
+    "aggregate_house_net": "-24.51",
+    "byars_delta": "-8.00",
+    "zwilson_delta": "-100.00",
+    "qwilly_wilson_and_qwhips_combined_delta": "-40.00",
+    "allocation_exception": "Earlier Wilson -20.00 to Qwilly (Wilson) -50.00 is -30.00; QWhips -22.50 to -32.50 is -10.00. Combined -40.00 matches Qwilly ticket; individual allocation unexplained. Do not change names, infer transfer or overwrite posted balances.",
+    "owner_post_is_controlling_display": true,
+    "independent_steward_acceptance": "NOT_EVIDENCED"
+  }
+}

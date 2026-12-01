@@ -4,8 +4,8 @@
   "story_copy": 18,
   "support_copy": 16,
   "povs": 12,
-  "deterministic_pass": "32/32",
-  "neutral_geometry": "34/34 after compact P33 repair; provisional and shell-neutral",
+  "deterministic_pass": "32/32 prior closure; 14/14 revised P33 checks; independent acceptance pending",
+  "neutral_geometry": "34/34 neutral geometry: 33 prior unaffected folios, revised P33 placeholder pass",
   "independent_fact_lock": "NOT_EVIDENCED",
   "native_pngs_authorized": 0,
   "shell": "UNSELECTED",
@@ -582,21 +582,22 @@
     {
       "page_id": "W12-P33",
       "copy": "COMPLETE_PRODUCER_CANDIDATE",
-      "headline": "The Snake Bites Back",
+      "headline": "Back to the Futures",
       "copy_source": "complete-reader-copy.json#/pages/32",
-      "body_words": 35,
+      "body_words": 31,
       "body_budget": 75,
-      "neutral_geometry": "PASS_COMPACT_EXACT_TEXT",
+      "neutral_geometry": "PASS_130PX_HERO_PLACEHOLDER_12PX_DATA",
       "native_authorized": false,
       "remaining_gates": [
         "AUTHENTICATED_FACT_LOCK",
         "INDEPENDENT_COPY_REVIEW",
         "SHELL_SELECTION_AND_NATIVE_QA",
         "DENSE_TABLE_PHONE_COPYFIT",
-        "FUTURES_OFFICIAL_SETTLEMENT_NOT_REQUIRED_TO_REPORT_PENDING_UPDATE"
+        "THREE_DREADED_SNAKE_REFERENCE_MOUNT",
+        "ART_HERO_AND_LEDGER_COPYFIT"
       ],
-      "fact_and_editorial_note": "Owner-supplied original recap quote; futures data separated; all market reopening announcements attributed, no settlement until confirmed.",
-      "p33_settlement_status": "PENDING_OFFICIAL_SETTLEMENT"
+      "fact_and_editorial_note": "Futures posted per latest owner ledger; aggregate verified, $10 individual Qwilly/QWhips allocation exception documented. Independent review remains pending.",
+      "p33_settlement_status": "POSTED_IN_OWNER_LEDGER"
     },
     {
       "page_id": "W12-P34",

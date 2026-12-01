@@ -705,18 +705,20 @@
       "source_packet": "W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json",
       "prior_state": "PLANNED",
       "render_authorized": false,
-      "binding": "sports.json Pittsys owner ledger and arithmetic; house copy available, final treatment approval pending.",
+      "binding": "Latest posted futures and bettor standings; Back to the Future theme; P33 single-folio candidate; no final art.",
       "status": "CANDIDATE_PENDING_APPLICABLE_GATE",
       "editorial_closure": {
         "source": "editorial-closure/complete-reader-copy.json",
         "pointer": "/pages/32",
         "status": "COMPLETE_PRODUCER_COPY_PENDING_ACCEPTANCE",
         "native_render_authorized": false,
-        "body_word_count": 35,
-        "pending_futures_source": "pittsys-futures.json",
+        "body_word_count": 31,
         "compact_display_source": "editorial-closure/p33-compact-display-candidate.json",
-        "compact_geometry": "PASS_390x693_12px_MIN_DATA_FONT",
-        "official_futures_settlement": "PENDING"
+        "compact_geometry": "PASS_390x693_130PX_HERO_12PX_MIN_DATA_FONT",
+        "official_futures_settlement": "POSTED_IN_OWNER_LEDGER",
+        "settlement_source": "pittsys-settled-futures-standings.json",
+        "art_contract": "editorial-closure/p33-back-to-the-futures-art-contract.json",
+        "review_receipt": "editorial-closure/p33-back-to-the-futures-review.json"
       }
     },
     {

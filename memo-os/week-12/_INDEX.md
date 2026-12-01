@@ -6,6 +6,10 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## December 1 · Pittsy posted futures and cinematic theme
+
+[Current posted House ledger](production-evidence/resume-2026-12-01/pittsys-settled-futures-standings.json) · [P33 Back to the Futures art contract](production-evidence/resume-2026-12-01/editorial-closure/p33-back-to-the-futures-art-contract.json) · [Scoped review](production-evidence/resume-2026-12-01/editorial-closure/p33-back-to-the-futures-review.json). Supersedes earlier pending figures for reader display; 34 folios unchanged, native art remains held.
+
 ## December 1 · Revised manuscript and futures update
 
 [Complete revised manuscript](W12_COMPLETE_REVISED_MANUSCRIPT_2026-12-01.md) · [34-folio readiness register](production-evidence/resume-2026-12-01/editorial-closure/readiness-register.json) · [Pittsy futures update](production-evidence/resume-2026-12-01/pittsys-futures.json) · [Shell audition contract](production-evidence/resume-2026-12-01/editorial-closure/cover-shell-audition-contract.json). Producer editorial work complete; formal approvals and final artwork held.

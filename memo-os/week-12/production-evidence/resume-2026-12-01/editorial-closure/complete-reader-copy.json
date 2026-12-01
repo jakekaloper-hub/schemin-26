@@ -5469,14 +5469,14 @@
     },
     {
       "page_id": "W12-P33",
-      "headline": "The Snake Bites Back",
-      "deck": "Pittsy’s Book · Week 12 and futures",
-      "body": "Byars loses his crown, Zeek takes the throne, and Qwilly is the only gambler to escape Thanksgiving with a profit. The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!",
+      "headline": "Back to the Futures",
+      "deck": "Pittsy’s Book · Week 12 and settled futures",
+      "body": "The House recovered $148.00 on three futures wagers, bringing its official season balance to −$24.51. Zeek remains in front, and the Snake has the last word: “Never bet against the Snake.”",
       "copy_status": "PRODUCER_EDITORIAL_CANDIDATE",
-      "gate_note": "Owner-supplied original recap quote; futures data separated; all market reopening announcements attributed, no settlement until confirmed.",
-      "source": "Owner-provided Week 12 recap and December 1 futures update; original wording stored in pittsys-futures.json.",
+      "gate_note": "Futures posted per latest owner ledger; aggregate verified, $10 individual Qwilly/QWhips allocation exception documented. Independent review remains pending.",
+      "source": "Owner Week 12 recap, original futures update, latest posted overall standings.",
       "image_brief": {
-        "source": "Existing page register; shell neutral; no invented visual asset",
+        "source": "p33-back-to-the-futures-art-contract.json",
         "native_render_authorized": false
       },
       "rows": {
@@ -5639,7 +5639,7 @@
         },
         "futures": {
           "source": "Commissioner supplied proprietor futures update, December 1",
-          "settlement_status": "PENDING_OFFICIAL_SETTLEMENT",
+          "settlement_status": "POSTED_IN_OWNER_LEDGER",
           "markets": [
             {
               "market": "Three Dreaded Snake finishes dead last by regular-season record",
@@ -5680,46 +5680,106 @@
           ],
           "total_wagered": "148.00",
           "house_record": "3–0",
-          "projected_profit": "148.00",
-          "current_official_house_balance": "-172.51",
-          "projected_house_balance_after_settlement": "-24.51",
-          "official_ledger_mutated": false,
-          "official_bettor_standings_mutated": false,
+          "current_official_house_balance": "-24.51",
+          "official_ledger_mutated": true,
+          "official_bettor_standings_mutated": true,
           "closing_quote": "Don't turn that rock over or you will get bit.",
           "announcement_verbatim": "Parlays are back. Over/Unders are back. MLs under 10 points are back.",
-          "publication_note": "Owner announcement, not additional settled wagers; MLs means moneylines, preserve original in source, use full word in editorial paraphrase."
+          "publication_note": "Owner announcement, not additional settled wagers; MLs means moneylines, preserve original in source, use full word in editorial paraphrase.",
+          "settled_profit": "148.00",
+          "prior_house_balance": "-172.51",
+          "settlement_source": "pittsys-settled-futures-standings.json"
         },
         "reader_labels": {
           "week12": "SETTLED WEEK 12",
-          "futures": "FUTURES — PENDING OFFICIAL SETTLEMENT",
-          "current": "Current official House balance",
-          "projected": "Projected after futures settlement"
+          "futures": "SETTLED FUTURES",
+          "current": "Official Book overall"
         },
         "owner_futures_quote": "Don't turn that rock over or you will get bit.",
-        "owner_market_announcement": "Pittsy announces the return of parlays, over/unders and moneylines under 10 points."
+        "owner_market_announcement": "Pittsy announces the return of parlays, over/unders and moneylines under 10 points.",
+        "current_overall_standings": [
+          {
+            "rank": 1,
+            "name": "ZEEK",
+            "profit": "109.21"
+          },
+          {
+            "rank": 2,
+            "name": "BYARS",
+            "profit": "95.11"
+          },
+          {
+            "rank": 3,
+            "name": "HOLLI",
+            "profit": "35.57"
+          },
+          {
+            "rank": 4,
+            "name": "Pryor",
+            "profit": "-2.75"
+          },
+          {
+            "rank": 5,
+            "name": "Kaloper",
+            "profit": "-8.73"
+          },
+          {
+            "rank": 6,
+            "name": "Babb",
+            "profit": "-18.33"
+          },
+          {
+            "rank": 7,
+            "name": "QWhips",
+            "profit": "-32.50"
+          },
+          {
+            "rank": 8,
+            "name": "Qwilly (Wilson)",
+            "profit": "-50.00"
+          },
+          {
+            "rank": 9,
+            "name": "Zwilson",
+            "profit": "-103.07"
+          }
+        ],
+        "current_house_ledger": {
+          "1": "63.00",
+          "2": "-132.66",
+          "3": "-138.05",
+          "4": "116.00",
+          "8": "-132.42",
+          "11": "-27.88",
+          "12": "79.50",
+          "Futures": "148.00"
+        },
+        "current_official_house_balance": "-24.51"
       },
       "layout_note": "Dense two-block data folio; preserve official weekly and futures totals separately; complete typeset copy/table fit not yet verified at phone scale. Do not remove financial rows or add a folio without owner decision.",
       "native_render_authorized": false,
-      "word_count_body": 35,
+      "word_count_body": 31,
       "copy_budget_words": 75,
       "remaining_gates": [
         "AUTHENTICATED_FACT_LOCK",
         "INDEPENDENT_COPY_REVIEW",
         "SHELL_SELECTION_AND_NATIVE_QA",
         "DENSE_TABLE_PHONE_COPYFIT",
-        "FUTURES_OFFICIAL_SETTLEMENT_NOT_REQUIRED_TO_REPORT_PENDING_UPDATE"
+        "THREE_DREADED_SNAKE_REFERENCE_MOUNT",
+        "ART_HERO_AND_LEDGER_COPYFIT"
       ],
       "owner_quotes": {
         "weekly": "Byars loses his crown, Zeek takes the throne, and Qwilly is the only gambler to escape Thanksgiving with a profit. The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!",
         "futures": "The league doubted the Snake. Qwilly and Zwilson put $140 on his downfall, and Byars doubted the ChiliSnake. Don't turn that rock over or you will get bit.",
         "announcement": "Parlays are back. Over/Unders are back. MLs under 10 points are back.",
-        "futures_commentary": "Huge win for the book, we are almost back to even. Happy Tuesday, today is a good day for the book."
+        "futures_commentary": "Huge win for the book, we are almost back to even. Happy Tuesday, today is a good day for the book.",
+        "latest": "Never bet against the Snake."
       },
       "owner_market_announcement_display": "Pittsy announces the return of parlays, over/unders and moneylines under 10 points.",
       "production_contract": {
         "page_role": "book",
         "source_register_pointer": "/pages/32",
-        "camera_and_composition": "portrait editorial layout; avoid repeating adjacent grammar",
+        "camera_and_composition": "Founder-requested film homage with protected ledger area; see P33 art contract",
         "foreground": "protected typography safe zone",
         "midground": "department-specific information hierarchy",
         "background": "restrained design shell; no new location asserted",
@@ -5727,9 +5787,14 @@
           "previous": "W12-P32",
           "next": "W12-P34"
         },
-        "characters_present": [],
+        "characters_present": [
+          "CHAR-PHILLIP-PITTS"
+        ],
         "reference_assets": [],
-        "encounter": null,
+        "encounter": {
+          "status": "FILM_HOMAGE_NON_CANONICAL_STAGING",
+          "atlas_mutation": false
+        },
         "deterministic_data_fields": [
           "week",
           "owner_ledger_source",
@@ -5753,7 +5818,8 @@
           1920
         ],
         "shell": "UNSELECTED",
-        "density_gate": "All exact rows retained in manuscript and data source; compact data-heavy layout requires measured phone proof before approval."
+        "density_gate": "Recheck hero reserve plus current compact tables.",
+        "reference_note": "Mount approved post-haircut Three Dreaded Snake identity; no provider receipt yet."
       }
     },
     {
@@ -5821,6 +5887,7 @@
     "production-evidence/resume-2026-12-01/ffhub-chrome.json": "2b77327149fbfac5e67d11d3887d57045f6a3c01da59dcd53044d37945d3ac8f",
     "production-evidence/resume-2026-12-01/pittsys-futures.json": "e2f654a82650eb599c0825c4b9079c003598160aa3ad37bc203dc27d49260c7b",
     "W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json": "5bff91b2225946d2e25dd87f7289121b6d2414c6d83f4e3dec325fd8faefdc55",
-    "W12_ATLAS_LOCATION_CONTINUITY_GATE_2026-11-30.json": "6d75a030e907f849c015a1b00b69a723f1912939445109119c32b0a89a88630f"
+    "W12_ATLAS_LOCATION_CONTINUITY_GATE_2026-11-30.json": "6d75a030e907f849c015a1b00b69a723f1912939445109119c32b0a89a88630f",
+    "production-evidence/resume-2026-12-01/pittsys-settled-futures-standings.json": "e6b350e1e5f043fb0af025316445e7d246bd0c19a6b93e5acb04bfe05b3da261"
   }
 }

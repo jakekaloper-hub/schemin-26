@@ -1,0 +1,53 @@
+{
+  "status": "PRODUCER_RECONCILIATION_NOT_INDEPENDENT_APPROVAL",
+  "directors": [
+    "the_closer",
+    "the_beat_writer",
+    "the_pitching_coach",
+    "the_umpire"
+  ],
+  "grouped_panels": [
+    {
+      "name": "Inklings",
+      "lens_count": 8
+    },
+    {
+      "name": "Production specialists",
+      "lens_count": 12
+    }
+  ],
+  "raw_director_receipt_sha256": "d210c391b2c272bdd94f723dd5e3db3cc490d4603381a9465572b789202e6439",
+  "raw_panel_receipt_sha256": "6e368d56b79602438707ec18e3b785a81416d4e2b19a8ba2d23b11171060425b",
+  "retained": [
+    "Recognizable DeLorean, clock tower and costume; restrained static light effects confined to scene, protected data typography.",
+    "One body, three heads and exact identity; avoid glowing-eye change unless established reference supports it.",
+    "Preserve posted House balance and all ledger rows."
+  ],
+  "rejected": [
+    "No flickering or animation in static PNG; no actual render now; no new canon or unrelated cover."
+  ],
+  "checks": {
+    "nine current bettor balances": true,
+    "eight House ledger entries": true,
+    "posted futures and balance": true,
+    "13 weekly wagers unchanged": true,
+    "3 futures wagers": true,
+    "current displays match source": true,
+    "no stale pending labels in P33 reader section": true,
+    "exact updated owner quote": true,
+    "34 stable folios": true,
+    "130px hero plus ledger fits": true,
+    "no render authority or shell selection": true,
+    "identity allocation exception preserved": true,
+    "four local director calls returned": true,
+    "two modeled panels returned": true
+  },
+  "passed": 14,
+  "source_hashes": {
+    "production-evidence/resume-2026-12-01/pittsys-settled-futures-standings.json": "e6b350e1e5f043fb0af025316445e7d246bd0c19a6b93e5acb04bfe05b3da261",
+    "production-evidence/resume-2026-12-01/editorial-closure/complete-reader-copy.json": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+    "production-evidence/resume-2026-12-01/editorial-closure/p33-compact-display-candidate.json": "dc37b95bde31f9320a2e0919ce4346cc78e843412462ef3c56b22731bdfa336a",
+    "production-evidence/resume-2026-12-01/editorial-closure/p33-back-to-the-futures-art-contract.json": "97be8029d8005f4534fa8b2d8fc9eb72a726ede75e207d8dc68a8f577286227b",
+    "W12_COMPLETE_REVISED_MANUSCRIPT_2026-12-01.md": "57d7747a56ffcdea20ec1fcf02b5d312deb528e62aca6105e307c066250066f4"
+  }
+}

@@ -343,17 +343,17 @@ Red won by ninety-one in Week Two. Now he returns after three defeats. Chili hol
 | His Majesty's Blood | El Niño |
 | The LLC | Seven Deadly Chins |
 
-## W12-P33 — The Snake Bites Back
+## W12-P33 — Back to the Futures
 
-*Pittsy’s Book · Week 12 and futures*
+*Pittsy’s Book · Week 12 and settled futures*
 
-“Byars loses his crown, Zeek takes the throne, and Qwilly is the only gambler to escape Thanksgiving with a profit. The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!” — Pittsy, Week 12 recap
+The House recovered $148.00 on three futures wagers, bringing its official season balance to −$24.51. Zeek remains in front, and the Snake has the last word: “Never bet against the Snake.”
 
 **Settled Week 12**
 
-$128.00 wagered · House +$79.50 · House record on wagers 9–4 · House winning/losing weeks 3–4.
+Settled Week 12: $128.00 wagered · House +$79.50 · 9–4 wagers · 3–4 weeks.
 
-| Bettor | Settled market | Stake | Outcome |
+| Bettor | Market | Stake | Outcome |
 |---|---|---|---|
 | Qwilly | D0nkey K0ng +2.5 | $13.00 | Win |
 | Byars | Mud Dogs +9.5 | $11.00 | Loss |
@@ -377,45 +377,50 @@ $128.00 wagered · House +$79.50 · House record on wagers 9–4 · House winnin
 | Pryor | −$25.00 |
 | Kaloper | −$6.83 |
 
-| Season bettor | Net |
+“Byars loses his crown, Zeek takes the throne, and Qwilly is the only gambler to escape Thanksgiving with a profit. The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!” — Pittsy, Week 12 recap
+
+**Overall standings — including settled futures**
+
+| Rank | Bettor | Net |
+|---|---|---|
+| 1 | ZEEK | +$109.21 |
+| 2 | BYARS | +$95.11 |
+| 3 | HOLLI | +$35.57 |
+| 4 | Pryor | −$2.75 |
+| 5 | Kaloper | −$8.73 |
+| 6 | Babb | −$18.33 |
+| 7 | QWhips | −$32.50 |
+| 8 | Qwilly (Wilson) | −$50.00 |
+| 9 | Zwilson | −$103.07 |
+
+**House ledger**
+
+| Period | House net |
 |---|---|
-| ZEEK | +$109.21 |
-| BYARS | +$103.11 |
-| HOLLI | +$35.57 |
-| Pryor | −$2.75 |
-| Zwilson | −$3.07 |
-| Kaloper | −$8.73 |
-| Babb | −$18.33 |
-| Wilson | −$20.00 |
-| QWhips | −$22.50 |
+| Week 1 | +$63.00 |
+| Week 2 | −$132.66 |
+| Week 3 | −$138.05 |
+| Week 4 | +$116.00 |
+| Week 8 | −$132.42 |
+| Week 11 | −$27.88 |
+| Week 12 | +$79.50 |
+| Futures | +$148.00 |
 
-| House ledger week | Net |
-|---|---|
-| 1 | +$63.00 |
-| 2 | −$132.66 |
-| 3 | −$138.05 |
-| 4 | +$116.00 |
-| 8 | −$132.42 |
-| 11 | −$27.88 |
-| 12 | +$79.50 |
+**Settled futures**
 
-**Futures — pending official settlement**
+Three Dreaded Snake finishes last: YES +250 / NO −350. Qwilly $40.00 YES; Zwilson $100.00 YES. Both lost; House +$140.00.
 
-Three Dreaded Snake finishes last by regular-season record: original YES (+250), NO (−350). Three Dreaded Snake has six wins; Mud Dogs can finish with at most five. The Chili Cheesers and Three Dreaded Snake already have twelve combined regular-season wins.
+ChiliSnake: at least 12 regular-season wins. Byars $8.00 NO lost; The Chili Cheesers 6 + Three Dreaded Snake 6 = 12. House +$8.00.
 
-| Market | Bettor | Stake | Selection | Outcome under stated rule |
-|---|---|---|---|---|
-| Snake finishes last | Qwilly | $40.00 | YES | Loss |
-| Snake finishes last | Zwilson | $100.00 | YES | Loss |
-| ChiliSnake at least 12 wins | Byars | $8.00 | NO | Loss |
+$148.00 wagered · House 3–0 · +$148.00 settled.
 
-House +$140.00 on the last-place future; +$8.00 on ChiliSnake. Total wagered $148.00; projected futures record 3–0; projected profit +$148.00.
-
-**Official House balance −$172.51. Projected after futures settlement −$24.51.** The futures are not yet posted to the official ledger.
+Official Book overall −$24.51.
 
 “The league doubted the Snake. Qwilly and Zwilson put $140 on his downfall, and Byars doubted the ChiliSnake. Don't turn that rock over or you will get bit.” — Pittsy
 
 “Huge win for the book, we are almost back to even. Happy Tuesday, today is a good day for the book.” — Pittsy
+
+“Never bet against the Snake.” — Pittsy
 
 Pittsy announces the return of parlays, over/unders and moneylines under 10 points.
 
