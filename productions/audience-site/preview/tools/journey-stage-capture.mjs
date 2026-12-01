@@ -92,9 +92,11 @@ async function main(){
  assert.ok(ready.stats.siteLocations===23&&ready.places===23&&ready.unchanged&&!ready.fallback,'SOURCE_DRIFT');
  assert.doesNotMatch(ready.stats.gpuRenderer||'',/SwiftShader|Software Rasterizer|llvmpipe|UNAVAILABLE/i,'SOFTWARE_RENDERER');
  if(ready.state.phase==='REVEALING')await click('#skipReveal');
- await until(async()=>{const s=await state();return s.state.phase==='EXPLORING'&&s.stats.frames>1?s:null;},'EXPLORING',15000);
- // Begin ordinary water motion before testing historical replay isolation.
+ // Readiness may be reached on one paused frame (e.g. reduced-motion preference).
+ await until(async()=>{const s=await state();return s.state.phase==='EXPLORING'?s:null;},'EXPLORING',15000);
+ // Exercise the visitor's motion control before requiring another rendered frame.
  if(await evaluate('document.querySelector("#motionToggle").getAttribute("aria-pressed")')==='true')await click('#motionToggle');
+ await until(async()=>{const s=await state();return s.state.phase==='EXPLORING'&&s.stats.frames>1?s:null;},'EXPLORING_MOVING_FRAME',15000);
  const initialWater=(await state()).stats.waterTime;
  await until(async()=>{const s=await state();return s.stats.waterTime>initialWater?s:null;},'MOVING_WATER_BEFORE_HISTORY',12000);
  await sleep(850);

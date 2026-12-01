@@ -1,0 +1,28 @@
+{
+  "checkoutRevision": "a7b773b50c9176603154c837e46c00c71653684f",
+  "embeddedCatalogRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+  "checkoutDiffFromCatalogRevision": "evidence-only",
+  "observerSha256": "3d5ad452ace863ae2788e6adb47d1b72e533bdf5d2113d4ca67c583fbbb958a1",
+  "observerBytes": 3245665,
+  "byteIdenticalToPriorSourceOnlyBuild": true,
+  "captureToolSha256": "8f85c9ad4418f224a6a89545bd97f09da694c56ff6b02272dd0821f52f8d9454",
+  "captureToolWorkingTreeChange": "wait for exploring readiness, resume motion through existing user control, then require additional frame",
+  "priorCaptureResult": "TIMEOUT_EXPLORING",
+  "correctedCaptureResult": {
+    "sourceSha": "a7b773b50c9176603154c837e46c00c71653684f",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 6,
+    "historyCount": 1,
+    "stages": [
+      "WORLD",
+      "PLACE",
+      "HISTORY",
+      "SAME_PLACE_RETURN",
+      "WORLD_RETURN",
+      "CALM_WATERFALL"
+    ]
+  },
+  "verifiedPngCount": 6,
+  "publicationAuthorized": false,
+  "visualAcceptance": "NOT_REVIEWED"
+}
