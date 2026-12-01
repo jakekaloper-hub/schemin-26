@@ -50,7 +50,8 @@ test('controlled pond footprints retain moving broad highlights and cap signed p
     for(const h of [.001,.035,.25]){
       const [before,after]=optics(x,y,t,h);
       assert.ok(after>=before-1e-12&&after<=1+1e-12);
-      if(r>=.97){assert.equal(relief,0);assert.equal(after,0);}
+      // Signed displacement may be IEEE-754 -0 at the fixed rim; its magnitude must be exactly zero.
+      if(r>=.97){assert.equal(Math.abs(relief),0);assert.equal(after,0);}
       if(h===.035){samples++;if(after>before+.01)added++;motion=Math.max(motion,Math.abs(after-optics(x,y,t+.37,h)[1]));}
       if(h===.25&&after<1e-12)coarse++;
     }
