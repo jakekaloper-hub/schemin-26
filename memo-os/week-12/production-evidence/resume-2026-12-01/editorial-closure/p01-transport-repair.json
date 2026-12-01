@@ -1,0 +1,62 @@
+{
+  "status": "LOCAL_HANDOFF_FIXED__EXTERNAL_RENDERER_CAPABILITY_UNRESOLVED",
+  "commands_executed_at_runtime": [
+    "incident",
+    "debug",
+    "strengthen"
+  ],
+  "command_scope": "Native command-plan routing; implementation and tests performed locally; three actual modeled consultations; no independent authority claimed.",
+  "directors": [
+    "the_setup_man",
+    "the_architect",
+    "the_umpire"
+  ],
+  "private_consultation_sha256": "4b70a6b2160de40e13a1ac1a19175437c96bffc825d17e009fd9f09abc112480",
+  "staging_script": "memo-os/week-12/prepare_p01_sentinel.py",
+  "staged_manifest": {
+    "state": "LOCAL_INPUTS_STAGED__HOST_ATTACHMENT_REQUIRED",
+    "scope": "ONE NON-PUBLICATION AUDITION ONLY",
+    "subject": "CHAR-AUSTIN-BYARS",
+    "request_id": "W12-P01-RECOVERY-A",
+    "recovery_sha256": "df6a2f02c3390557299b06c4d1615762bee3c95db2bc03982be6c1c2ed31150c",
+    "source_packet_sha256": "9a5157bd6589a9cb1ee8e20437525117522f8ebc9c20450ecbc50f55ad406f3e",
+    "assets": [
+      {
+        "file": "01-primary_identity.jpeg",
+        "role": "primary_identity",
+        "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+      },
+      {
+        "file": "02-approved_presentation.png",
+        "role": "approved_presentation",
+        "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3"
+      },
+      {
+        "file": "03-Commissioner_correction.png",
+        "role": "Commissioner_correction",
+        "sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade"
+      }
+    ],
+    "prompt_file": "P01-SENTINEL-PROMPT.txt",
+    "prompt_sha256": "cedca99f571edf01070b0b811188f769c94ddca3cc66e7506746b0550272a9cf",
+    "queue": [
+      "A (sentinel)",
+      "B–E held until actual A inspection"
+    ],
+    "provider_attachment_verified": false,
+    "provider_submission_allowed": false,
+    "official_render_authorized": false
+  },
+  "local_regression_tests": "23/23 PASS",
+  "native_packet_verification": "34/34 PASS",
+  "prior_week_comparison": "W6, W9, W11 explicitly retained native provider/reference holds; W4 non-publication sandbox precedent and V5.5 anti-bureaucracy retained. No change to governance or release authority.",
+  "fixed": [
+    "Isolated real image bytes from lengthy chat context",
+    "Single A-only source-bound prompt with exact scorecard fields",
+    "Verified byte integrity and exact prompt at staging and replay",
+    "Rejects missing/substituted source, stale or altered copy, false authorization and silent overwrite"
+  ],
+  "unresolved": "Actual host attachment and precise renderer prompt handoff cannot be programmatically established in current interface; no new image attempts. Local source retrieval is not provider mount.",
+  "scope_limit": "Only non-publication concept input staging; no clearance for actual character-bound render or publication. B–E held until actual A passes.",
+  "next": "Present three staged reference files to a supported native image attachment context along with the exact staged prompt; verify host receipt and one sentinel before continuing. Do not restart manuscript, OS or preflight."
+}
