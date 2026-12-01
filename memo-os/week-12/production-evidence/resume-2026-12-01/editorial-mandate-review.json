@@ -1,0 +1,22 @@
+{
+  "runtime_head": "9fea7bd815e2caaefab5e2258f28f54b3cdf267d",
+  "model": "qwen2.5-coder:7b",
+  "director_responses": 4,
+  "directors": [
+    "the_beat_writer",
+    "the_closer",
+    "the_umpire",
+    "the_pitching_coach"
+  ],
+  "raw_receipt_sha256": "26e565720b06c68578c6d19504a19817d6bc052e95ce81ace722499ad37390d5",
+  "reconciliation": {
+    "accepted": [
+      "Exact-copy rewrite, historical benchmark, all support folios, source checks, shell auditions after editorial readiness."
+    ],
+    "rejected": [
+      "Do not repeat every score on every folio; only relevant deterministic data. Closer cannot approve shell; Commissioner selects. Six endings are outcome-selected editorial candidates, not independent Story Lock. No invented deadline."
+    ]
+  },
+  "status": "MODELED_ADVISORY_NOT_APPROVAL",
+  "prompt": "W12_MANUSCRIPT_CLOSURE_EXECUTION_PROMPT_2026-12-01.md"
+}

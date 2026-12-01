@@ -27,3 +27,6 @@ The selected Red Leopards at The Chili Cheesers feature has result-neutral copy 
 
 ## December 1 — Week 13 teaser review
 Six local modeled panels covered the eight registered literary lenses and twelve production specialty lenses. The source-adjudicated decision retains the existing stable yard, restrained dusk/pit light and separate silhouettes; rejects animation and premature new construction. Internal 390×693 Chrome geometry-only proof passes with six fixtures and reserved hero area; no native art or independent acceptance. [Review receipt](production-evidence/resume-2026-12-01/w13-teaser-review.json).
+
+## December 1 — Founder manuscript quality and shell direction
+[Execution prompt](W12_MANUSCRIPT_CLOSURE_EXECUTION_PROMPT_2026-12-01.md) records the next production order: literary and exact-copy closure across 34 folios before Founder-led cover-shell auditions. Four local Bullpen directors supplied advisory clauses, reconciled against source authority. [Review receipt](production-evidence/resume-2026-12-01/editorial-mandate-review.json). No shell, final copy, independent Fact Lock or PNG release approval inferred.
