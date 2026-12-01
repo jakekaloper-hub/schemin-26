@@ -9,7 +9,7 @@
   "source_packet_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/png-preflight-packets.json",
   "source_packet_sha256": "9a5157bd6589a9cb1ee8e20437525117522f8ebc9c20450ecbc50f55ad406f3e",
   "prompt_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/p01-sentinel/P01-SENTINEL-PROMPT.txt",
-  "prompt_sha256": "4a578854c47adc31278b1b90f436941b039be64069782910956e5c72b37d870c",
+  "prompt_sha256": "e080c65b4c09f6507f9478e19cc940cc01beb4ab130c239f82f044322fbd37a3",
   "references": [
     {
       "role": "primary_identity",
@@ -35,5 +35,33 @@
   "provider_submission_allowed": false,
   "official_render_authorized": false,
   "effective_visual_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/effective-visual-render-inputs.json",
-  "effective_visual_sha256": "c4b18adf3d3e06e627c96fde5a5d509eed81c387539ba643f15ed441dd4b98c5"
+  "effective_visual_sha256": "2ea627788130d5cfd10f9b067f3ed2001af9d27eb747622d1280c772e7baedfa",
+  "environment_evidence": [
+    {
+      "path": "world/location-control-plane/locations/LOC-LEAGUE-CHAMBER/CARD.json",
+      "sha256": "54dea38ead7662dfe7dbf3b36e0118f27f1b1ff729c56d640ad32a7d43e8282e"
+    },
+    {
+      "path": "world/environment-references/plates/LOC-LEAGUE-CHAMBER/STRUCTURAL_PLATE.svg",
+      "sha256": "90454ae21c882d34a41384468e6916f83c2334df4ab59a107544264fc7f58f28"
+    },
+    {
+      "path": "memo-os/week-12/environment-references/LOC-LEAGUE-CHAMBER/W10-P26-PUBLISHED-REFERENCE.jpg",
+      "sha256": "d4c4c532599a8da236ca47300dffb15be981c061d840361852ae0e044a1a6082",
+      "role": "W10_P26_PUBLISHED_PAGE_CONTEXT_ONLY",
+      "provider_mount": false
+    },
+    {
+      "path": "memo-os/week-12/environment-references/LOC-LEAGUE-CHAMBER/W10-P26-ARCADE-CROP.png",
+      "sha256": "70d643b5ed03e1f7a2df3537037eb61f0a26231c1a1cc52cb6f15405961a639e",
+      "role": "W10_P26_ARCADE_MATERIAL_CROP_ONLY",
+      "provider_mount": false
+    },
+    {
+      "path": "memo-os/week-11/WEEK10_NATIVE_PNG_REFERENCE_MAP.json",
+      "sha256": "37d34421dea6c791b731ba257ab371209f7b191d2240c0e0d3469888fbd0f70a",
+      "role": "PUBLISHED_PAGE_PROVENANCE",
+      "provider_mount": false
+    }
+  ]
 }

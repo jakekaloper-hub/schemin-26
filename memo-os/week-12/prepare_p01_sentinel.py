@@ -56,6 +56,10 @@ def load_inputs(root):
     a = dict(a, visual_commission=effective["packets"][0]["visual_commission"])
     return d, a
 
+def environment_evidence(a):
+    loc = a["visual_commission"]["location"]
+    return [loc["location_card"], loc["structural_plate"], *loc["historical_visual_evidence"]]
+
 def brief(a):
     c = a["exact_copy"]
     h = c["historical_score_panel"]
@@ -83,7 +87,11 @@ reference are cleared. Current proposed League Chamber source anchors are
 the records desk and map wall. These must match P23; do not invent a tribunal,
 castle, audience gallery, banners, signage or architecture. Do not depict the
 private archive, envelope, football, crown, trophy or unrelated lead character.
-If no exact accepted environment reference is available, STOP before rendering.
+Historical context files 04–08 contain the location card, structural plate,
+Week 10 published page, arcade material crop, and provenance. These are
+reference evidence, not a newly approved cinematic plate. Do not reproduce
+Week 10 lettering, figures or banner. If no exact accepted environment
+reference is available, STOP before rendering.
 
 Bound visual commission: {a["visual_commission"]["visual_direction"]}
 Lettering: {a["visual_commission"]["lettering_direction"]}
@@ -118,6 +126,7 @@ def verify_public(root):
     require(m["source_packet_path"] == str(PACKETS) and m["source_packet_sha256"] == d["current_packet_sha256"], "public packet drift")
     require(m["request_id"] == a["request_id"] and m["subject"] == SUBJECT, "public subject drift")
     require(m["references"] == a["reference_candidates"], "public reference drift")
+    require(m["environment_evidence"] == environment_evidence(a), "public environment evidence drift")
     require(m["effective_visual_path"] == str(EFFECTIVE_VISUAL_INPUTS) and m["effective_visual_sha256"] == digest(root / EFFECTIVE_VISUAL_INPUTS), "public visual commission drift")
     p = root / m["prompt_path"]
     require(p.resolve() == (root / PUBLIC_MANIFEST.parent / "P01-SENTINEL-PROMPT.txt").resolve(), "unexpected public prompt path")
@@ -139,6 +148,13 @@ def stage(root, out):
             shutil.copyfile(p, target)
             require(digest(target) == r["sha256"], "copy corruption")
             assets.append({"file": target.name, "role": r["role"], "sha256": r["sha256"]})
+        environment = []
+        for i, r in enumerate(environment_evidence(a), 4):
+            p = root / r["path"]
+            target = tmp / f"{i:02d}-{p.name}"
+            shutil.copyfile(p, target)
+            require(digest(target) == r["sha256"], "environment evidence copy corruption")
+            environment.append({"file":target.name,"source_path":r["path"],"sha256":r["sha256"]})
         text = tmp / "P01-SENTINEL-PROMPT.txt"
         text.write_text(brief(a), encoding="utf-8")
         manifest = {
@@ -148,7 +164,7 @@ def stage(root, out):
             "recovery_sha256": digest(root / RECOVERY),
             "source_packet_sha256": d["current_packet_sha256"],
             "effective_visual_sha256": digest(root / EFFECTIVE_VISUAL_INPUTS),
-            "assets": assets, "prompt_file": text.name, "prompt_sha256": digest(text),
+            "assets": assets, "environment_evidence": environment, "prompt_file": text.name, "prompt_sha256": digest(text),
             "queue": ["A (sentinel)", "B–E held until actual A inspection"],
             "provider_attachment_verified": False, "provider_submission_allowed": False,
             "official_render_authorized": False
@@ -174,6 +190,12 @@ def verify(root, out):
         f = out / item["file"]
         require(f.resolve().is_relative_to(out.resolve()), "unsafe staged reference")
         require(item["role"] == r["role"] and item["sha256"] == r["sha256"] and digest(f) == r["sha256"], "staged asset drift")
+    evidence = environment_evidence(a)
+    require(len(m["environment_evidence"]) == len(evidence), "incomplete environment evidence")
+    for item, r in zip(m["environment_evidence"], evidence):
+        f = out / item["file"]
+        require(f.resolve().is_relative_to(out.resolve()), "unsafe staged environment evidence")
+        require(item["source_path"] == r["path"] and item["sha256"] == r["sha256"] and digest(f) == r["sha256"], "staged environment drift")
     p = out / m["prompt_file"]
     require(p.resolve().is_relative_to(out.resolve()) and digest(p) == m["prompt_sha256"] and p.read_text() == brief(a), "staged prompt drift")
     require(not any(m[k] for k in ("provider_attachment_verified","provider_submission_allowed","official_render_authorized")), "false authority")

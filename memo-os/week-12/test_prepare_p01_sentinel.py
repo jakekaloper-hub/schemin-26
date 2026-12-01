@@ -70,3 +70,12 @@ class SentinelStagingTests(unittest.TestCase):
         m=s.verify_public(s.ROOT)
         self.assertEqual(len(m["references"]),3)
         self.assertFalse(m["provider_submission_allowed"])
+
+    def test_missing_environment_evidence_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out=Path(tmp)/"stage"
+            m=s.stage(s.ROOT,out)
+            self.assertEqual(len(m["environment_evidence"]),5)
+            (out/m["environment_evidence"][3]["file"]).unlink()
+            with self.assertRaises(OSError):
+                s.verify(s.ROOT,out)

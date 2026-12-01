@@ -43,7 +43,7 @@
       "page_id": "W12-P01",
       "page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
       "visual_family": "Cover reveal",
-      "visual_direction": "P23 later public reveal, foreground Belt Keeper holds separate strip and card, middle records desk, rear map wall in existing League Chamber proposal. Tight medium portrait with both hands and Belt legible; no throne, tribunal banners, castle, or unrelated architecture.",
+      "visual_direction": "P23 later public reveal, foreground Belt Keeper holds separate strip and card, middle records desk, rear map wall in existing League Chamber proposal. Tight medium portrait with both hands and Belt legible; no throne, tribunal banners, castle, or unrelated architecture. Historical visual control: match the published Week 10 League Chamber rain-wet stone arcade, lamps and working civic character; use the registered records desk/map wall only within an accepted camera. Do not reproduce old lettering or invent a grand tribunal.",
       "lettering_direction": "Portrait hero; reserved masthead/deck above and exact body plus separate Week12 result below. Scorecard and removable strip are individually typeset; no generated numerals.",
       "continuity_rule": "P23 public-reveal scene key; not the private archive.",
       "source_copy_preserved": true,
@@ -83,7 +83,34 @@
         ],
         "status": "EXISTING_PROVISIONAL_PARENT__EXACT_SITE_AND_CINEMATIC_REFERENCE_UNAPPROVED",
         "temporal_boundary": "Later than private archive. No private negotiation or envelope visible. No tribunal banners, royal throne, invented civic institution or extrapolated building geometry.",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "historical_visual_evidence": [
+          {
+            "path": "memo-os/week-12/environment-references/LOC-LEAGUE-CHAMBER/W10-P26-PUBLISHED-REFERENCE.jpg",
+            "sha256": "d4c4c532599a8da236ca47300dffb15be981c061d840361852ae0e044a1a6082",
+            "role": "W10_P26_PUBLISHED_PAGE_CONTEXT_ONLY",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/environment-references/LOC-LEAGUE-CHAMBER/W10-P26-ARCADE-CROP.png",
+            "sha256": "70d643b5ed03e1f7a2df3537037eb61f0a26231c1a1cc52cb6f15405961a639e",
+            "role": "W10_P26_ARCADE_MATERIAL_CROP_ONLY",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-11/WEEK10_NATIVE_PNG_REFERENCE_MAP.json",
+            "sha256": "37d34421dea6c791b731ba257ab371209f7b191d2240c0e0d3469888fbd0f70a",
+            "role": "PUBLISHED_PAGE_PROVENANCE",
+            "provider_mount": false
+          }
+        ],
+        "published_precedent": {
+          "physical_pdf_page": 26,
+          "source_folio": "W10-P25",
+          "source_pdf_sha256": "520fa19c5881623c74c5052d36ba09fefbc793592917e523ec9f4114cf84f2b2",
+          "visible": "Rain-wet stone arcade, warm hanging lamps, working attendants and open river-valley/bridge outlook. A foreground records board. The map wall is registered but not established by this frame.",
+          "limits": "Preserve visible architecture and material language; no claim of exact records-desk/map-wall arrangement, camera match or new scene acceptance. No Week10 banners, copy or figures automatically reused."
+        }
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -487,7 +514,27 @@
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
-      "selected_visual_branch": "shared"
+      "selected_visual_branch": "shared",
+      "additional_character_evidence": [
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p09-detail.jpg",
+          "sha256": "9fd54165ba8951c057b597f33b284e07123158db21c79eb2592927e73f892b07",
+          "role": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+          "provider_mount": false
+        },
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p11-detail.jpg",
+          "sha256": "f1e8d10c848848bd983fcd7869749a86591a326ac96d2f9af53adff59639cefc",
+          "role": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+          "provider_mount": false
+        },
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/dk-reference-review.json",
+          "sha256": "ef4ef9165e8f0540af066ef687e1a0ad3d2e4f8715f51fb598fe2a4bfda99a97",
+          "role": "PUBLISHED_ANATOMY_PROVENANCE",
+          "provider_mount": false
+        }
+      ]
     },
     {
       "page_id": "W12-P10",
@@ -552,7 +599,27 @@
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
-      "selected_visual_branch": "shared"
+      "selected_visual_branch": "shared",
+      "additional_character_evidence": [
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p09-detail.jpg",
+          "sha256": "9fd54165ba8951c057b597f33b284e07123158db21c79eb2592927e73f892b07",
+          "role": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+          "provider_mount": false
+        },
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p11-detail.jpg",
+          "sha256": "f1e8d10c848848bd983fcd7869749a86591a326ac96d2f9af53adff59639cefc",
+          "role": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+          "provider_mount": false
+        },
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/dk-reference-review.json",
+          "sha256": "ef4ef9165e8f0540af066ef687e1a0ad3d2e4f8715f51fb598fe2a4bfda99a97",
+          "role": "PUBLISHED_ANATOMY_PROVENANCE",
+          "provider_mount": false
+        }
+      ]
     },
     {
       "page_id": "W12-P11",
@@ -617,7 +684,27 @@
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
-      "selected_visual_branch": "home"
+      "selected_visual_branch": "home",
+      "additional_character_evidence": [
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p09-detail.jpg",
+          "sha256": "9fd54165ba8951c057b597f33b284e07123158db21c79eb2592927e73f892b07",
+          "role": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+          "provider_mount": false
+        },
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p11-detail.jpg",
+          "sha256": "f1e8d10c848848bd983fcd7869749a86591a326ac96d2f9af53adff59639cefc",
+          "role": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+          "provider_mount": false
+        },
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/dk-reference-review.json",
+          "sha256": "ef4ef9165e8f0540af066ef687e1a0ad3d2e4f8715f51fb598fe2a4bfda99a97",
+          "role": "PUBLISHED_ANATOMY_PROVENANCE",
+          "provider_mount": false
+        }
+      ]
     },
     {
       "page_id": "W12-P12",
@@ -678,7 +765,21 @@
         "geometry": "Raised bank/cabin, dock, single pale plank, old half-sunken skiff tethered on one side and separate costly Snake custom launch approaching the other; rope, wake direction and waterline fixed.",
         "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
         "unresolved": "FALLS_PATH_CONNECTS_PARENT; CUSTOM_LAUNCH_CHANNEL_AND_DOCK_ACCESS_UNVERIFIED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "additional_source_evidence": [
+          {
+            "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_CABIN_TIMBER.png",
+            "sha256": "b59d0e1876d5a2050d44f418048e2c54a1b6e73a62bc0942513b9a156f3dfb7c",
+            "role": "CURRENT_CANDIDATE_TIMBER_MATERIAL",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_DOCK_AND_TETHER.png",
+            "sha256": "388cba5f867a6c87b7c56b51d202a8dba51bb4d0ef0c13b8b936da7d2fca2de5",
+            "role": "CURRENT_CANDIDATE_DOCK_TETHER_DETAIL",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -743,7 +844,21 @@
         "geometry": "Raised bank/cabin, dock, single pale plank, old half-sunken skiff tethered on one side and separate costly Snake custom launch approaching the other; rope, wake direction and waterline fixed.",
         "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
         "unresolved": "FALLS_PATH_CONNECTS_PARENT; CUSTOM_LAUNCH_CHANNEL_AND_DOCK_ACCESS_UNVERIFIED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "additional_source_evidence": [
+          {
+            "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_CABIN_TIMBER.png",
+            "sha256": "b59d0e1876d5a2050d44f418048e2c54a1b6e73a62bc0942513b9a156f3dfb7c",
+            "role": "CURRENT_CANDIDATE_TIMBER_MATERIAL",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_DOCK_AND_TETHER.png",
+            "sha256": "388cba5f867a6c87b7c56b51d202a8dba51bb4d0ef0c13b8b936da7d2fca2de5",
+            "role": "CURRENT_CANDIDATE_DOCK_TETHER_DETAIL",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -808,7 +923,21 @@
         "geometry": "Raised bank/cabin, dock, single pale plank, old half-sunken skiff tethered on one side and separate costly Snake custom launch approaching the other; rope, wake direction and waterline fixed.",
         "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
         "unresolved": "FALLS_PATH_CONNECTS_PARENT; CUSTOM_LAUNCH_CHANNEL_AND_DOCK_ACCESS_UNVERIFIED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "additional_source_evidence": [
+          {
+            "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_CABIN_TIMBER.png",
+            "sha256": "b59d0e1876d5a2050d44f418048e2c54a1b6e73a62bc0942513b9a156f3dfb7c",
+            "role": "CURRENT_CANDIDATE_TIMBER_MATERIAL",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_DOCK_AND_TETHER.png",
+            "sha256": "388cba5f867a6c87b7c56b51d202a8dba51bb4d0ef0c13b8b936da7d2fca2de5",
+            "role": "CURRENT_CANDIDATE_DOCK_TETHER_DETAIL",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -873,7 +1002,21 @@
         "geometry": "Birthday cabin entrance, fixed hearth/table/dark window, Red's monogrammed golf bag and Duckhook's loose green-gripped six-iron; attached driver arm is a different object.",
         "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
         "unresolved": "PRIVATE_CABIN_SITING_AND_INTERIOR_REVERSE_UNVERIFIED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "additional_source_evidence": [
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg",
+            "sha256": "e78b8d63d108ef5dc47c4ad5b2d52b2f8cf01fa36e203b9fdf020141e1693f73",
+            "role": "CURRENT_STRUCTURAL_BLOCKING_NOT_CINEMATIC",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior.json",
+            "sha256": "fb310658bdeb72dcbf841a5e19c64a23328f62e3143e43f33c2dcd2af7a13f5b",
+            "role": "BLOCKING_PROVENANCE",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -938,7 +1081,21 @@
         "geometry": "Birthday cabin entrance, fixed hearth/table/dark window, Red's monogrammed golf bag and Duckhook's loose green-gripped six-iron; attached driver arm is a different object.",
         "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
         "unresolved": "PRIVATE_CABIN_SITING_AND_INTERIOR_REVERSE_UNVERIFIED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "additional_source_evidence": [
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg",
+            "sha256": "e78b8d63d108ef5dc47c4ad5b2d52b2f8cf01fa36e203b9fdf020141e1693f73",
+            "role": "CURRENT_STRUCTURAL_BLOCKING_NOT_CINEMATIC",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior.json",
+            "sha256": "fb310658bdeb72dcbf841a5e19c64a23328f62e3143e43f33c2dcd2af7a13f5b",
+            "role": "BLOCKING_PROVENANCE",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -1003,7 +1160,21 @@
         "geometry": "Birthday cabin entrance, fixed hearth/table/dark window, Red's monogrammed golf bag and Duckhook's loose green-gripped six-iron; attached driver arm is a different object.",
         "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
         "unresolved": "PRIVATE_CABIN_SITING_AND_INTERIOR_REVERSE_UNVERIFIED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "additional_source_evidence": [
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg",
+            "sha256": "e78b8d63d108ef5dc47c4ad5b2d52b2f8cf01fa36e203b9fdf020141e1693f73",
+            "role": "CURRENT_STRUCTURAL_BLOCKING_NOT_CINEMATIC",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior.json",
+            "sha256": "fb310658bdeb72dcbf841a5e19c64a23328f62e3143e43f33c2dcd2af7a13f5b",
+            "role": "BLOCKING_PROVENANCE",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -1263,7 +1434,21 @@
         "geometry": "Candidate Babb private old stone archive/office within LLC Mercantile Boardroom property (Inner Sea), NOT Jackson. Chair, lamp, desk, hidden guarantee date, Week 4 score and rival board remain fixed; depth/entrance unverified.",
         "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
         "unresolved": "PARENT_APPROACH_INNER_SEA_QUAY; PRIVATE_OFFICE_INTERIOR_THRESHOLD_UNVERIFIED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "additional_source_evidence": [
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g05-office-sightlines.png",
+            "sha256": "7248eae81a9c4cec99fde2b5661da79d293928d145e6d04832baa6c54e553d27",
+            "role": "CURRENT_STRUCTURAL_SIGHTLINE_NOT_CINEMATIC",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g05-office-sightlines.json",
+            "sha256": "b754b04f0e540b5a390e9782839a6814f31f5138bc57eff53bf6257b3d88abf5",
+            "role": "SIGHTLINE_PROVENANCE",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -1333,7 +1518,21 @@
         "geometry": "Candidate Babb private old stone archive/office within LLC Mercantile Boardroom property (Inner Sea), NOT Jackson. Chair, lamp, desk, hidden guarantee date, Week 4 score and rival board remain fixed; depth/entrance unverified.",
         "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
         "unresolved": "PARENT_APPROACH_INNER_SEA_QUAY; PRIVATE_OFFICE_INTERIOR_THRESHOLD_UNVERIFIED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "additional_source_evidence": [
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g05-office-sightlines.png",
+            "sha256": "7248eae81a9c4cec99fde2b5661da79d293928d145e6d04832baa6c54e553d27",
+            "role": "CURRENT_STRUCTURAL_SIGHTLINE_NOT_CINEMATIC",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g05-office-sightlines.json",
+            "sha256": "b754b04f0e540b5a390e9782839a6814f31f5138bc57eff53bf6257b3d88abf5",
+            "role": "SIGHTLINE_PROVENANCE",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -1343,7 +1542,7 @@
       "page_id": "W12-P23",
       "page_source_sha256": "9f0cfde754a25f99dcd0778c2777587b82ad450b65ff387f2d056c53aebca0dc",
       "visual_family": "Public reveal payoff",
-      "visual_direction": "First small private threshold frame: Babb releases card and strip, sealed envelope stays behind. Explicit time-cut to dominant public reveal at proposed League Chamber records desk/map wall; Austin displays both pieces to witness.",
+      "visual_direction": "First small private threshold frame: Babb releases card and strip, sealed envelope stays behind. Explicit time-cut to dominant public reveal at proposed League Chamber records desk/map wall; Austin displays both pieces to witness. Historical visual control: match the published Week 10 League Chamber rain-wet stone arcade, lamps and working civic character; use the registered records desk/map wall only within an accepted camera. Do not reproduce old lettering or invent a grand tribunal.",
       "lettering_direction": "Public reveal hero plus clearly separate private cut; full prose and final score; no invented tribunal architecture, no private envelope in public.",
       "continuity_rule": "Same public scene contract as P01. Public site remains unapproved.",
       "source_copy_preserved": true,
@@ -1398,7 +1597,21 @@
         "geometry": "Candidate Babb private old stone archive/office within LLC Mercantile Boardroom property (Inner Sea), NOT Jackson. Chair, lamp, desk, hidden guarantee date, Week 4 score and rival board remain fixed; depth/entrance unverified.",
         "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
         "unresolved": "PARENT_APPROACH_INNER_SEA_QUAY; PRIVATE_OFFICE_INTERIOR_THRESHOLD_UNVERIFIED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "additional_source_evidence": [
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g05-office-sightlines.png",
+            "sha256": "7248eae81a9c4cec99fde2b5661da79d293928d145e6d04832baa6c54e553d27",
+            "role": "CURRENT_STRUCTURAL_SIGHTLINE_NOT_CINEMATIC",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/production-evidence/resume-2026-11-30/g05-office-sightlines.json",
+            "sha256": "b754b04f0e540b5a390e9782839a6814f31f5138bc57eff53bf6257b3d88abf5",
+            "role": "SIGHTLINE_PROVENANCE",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
@@ -1421,7 +1634,34 @@
         ],
         "status": "EXISTING_PROVISIONAL_PARENT__EXACT_SITE_AND_CINEMATIC_REFERENCE_UNAPPROVED",
         "temporal_boundary": "Later than private archive. No private negotiation or envelope visible. No tribunal banners, royal throne, invented civic institution or extrapolated building geometry.",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "historical_visual_evidence": [
+          {
+            "path": "memo-os/week-12/environment-references/LOC-LEAGUE-CHAMBER/W10-P26-PUBLISHED-REFERENCE.jpg",
+            "sha256": "d4c4c532599a8da236ca47300dffb15be981c061d840361852ae0e044a1a6082",
+            "role": "W10_P26_PUBLISHED_PAGE_CONTEXT_ONLY",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-12/environment-references/LOC-LEAGUE-CHAMBER/W10-P26-ARCADE-CROP.png",
+            "sha256": "70d643b5ed03e1f7a2df3537037eb61f0a26231c1a1cc52cb6f15405961a639e",
+            "role": "W10_P26_ARCADE_MATERIAL_CROP_ONLY",
+            "provider_mount": false
+          },
+          {
+            "path": "memo-os/week-11/WEEK10_NATIVE_PNG_REFERENCE_MAP.json",
+            "sha256": "37d34421dea6c791b731ba257ab371209f7b191d2240c0e0d3469888fbd0f70a",
+            "role": "PUBLISHED_PAGE_PROVENANCE",
+            "provider_mount": false
+          }
+        ],
+        "published_precedent": {
+          "physical_pdf_page": 26,
+          "source_folio": "W10-P25",
+          "source_pdf_sha256": "520fa19c5881623c74c5052d36ba09fefbc793592917e523ec9f4114cf84f2b2",
+          "visible": "Rain-wet stone arcade, warm hanging lamps, working attendants and open river-valley/bridge outlook. A foreground records board. The map wall is registered but not established by this frame.",
+          "limits": "Preserve visible architecture and material language; no claim of exact records-desk/map-wall arrangement, camera match or new scene acceptance. No Week10 banners, copy or figures automatically reused."
+        }
       }
     },
     {
@@ -1736,7 +1976,15 @@
           "sha256": "78c12f377fcce3ea28a8fab1ee9c6551de144cd13ef1ec34ca17f0c4e36083ad"
         },
         "status": "EXACT_STABLE_YARD_UNAPPROVED",
-        "provider_environment_mount": false
+        "provider_environment_mount": false,
+        "historical_candidate_evidence": [
+          {
+            "path": "world/environment-references/candidates/week-6/LOC-CHILI-STABLE/CINEMATIC_CANDIDATE_V1.png",
+            "sha256": "ef1c2a1063eed6ce2b8b4af38da4e2a5ebcabb051f0b4dbb0b22f181a2246365",
+            "role": "OLDER_UNAPPROVED_PARENT_CANDIDATE_NOT_EXACT_YARD",
+            "provider_mount": false
+          }
+        ]
       },
       "render_authorized": false,
       "provider_submission_allowed": false

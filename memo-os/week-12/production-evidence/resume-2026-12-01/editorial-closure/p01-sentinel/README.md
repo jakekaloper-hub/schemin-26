@@ -10,6 +10,10 @@
 - [approved_presentation](../../../../../../canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png) — SHA-256 `e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3`.
 - [Commissioner_correction](../../../../../../canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png) — SHA-256 `ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade`.
 
+## Historical environment references
+
+[Published Week 10 League Chamber page](../../../../environment-references/LOC-LEAGUE-CHAMBER/W10-P26-PUBLISHED-REFERENCE.jpg) · [Arcade material crop](../../../../environment-references/LOC-LEAGUE-CHAMBER/W10-P26-ARCADE-CROP.png). The manifest and export now include these, the registered location card, structural plate and original published-page provenance. They are historical visual evidence, not acceptance of a new camera or exact site.
+
 ## Reconstruct from any repository checkout
 
 Run from the repository root, using Python 3 and Pillow (see [pinned QA dependency](../../../../requirements-png-qa.txt)):
