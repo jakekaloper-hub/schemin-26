@@ -808,6 +808,13 @@ export function buildRegionalAssets(THREE, bindings, height) {
       float impactCoordinate=impactRadius*34.-uTime*2.8+sin(vUv.x*19.+uTime*.3)*.28;
       float impactCrest=pow(max(sin(impactCoordinate),0.),9.)
         *(1.-smoothstep(.35,1.15,fwidth(impactCoordinate)));
+      // Follow the broader physical impact crest on the same receiving pool.
+      // Filter its lower-frequency phase independently before max compositing;
+      // unresolved fine foam must not erase resolved, ordinary water motion.
+      float impactBroadCoordinate=impactRadius*13.-uTime*2.8+sin(vUv.x*19.+uTime*.3)*.28;
+      float impactBroadOptical=pow(max(sin(impactBroadCoordinate),0.),2.)
+        *(1.-smoothstep(.35,1.15,fwidth(impactBroadCoordinate)));
+      impactCrest=max(impactCrest,.38*impactBroadOptical);
       float impactBreakupPhase=vUv.x*27.-vUv.y*17.+uTime*.57;
       float impactBreakup=.45+.55*(.5+.5*sin(impactBreakupPhase));
       // Fade only unresolved modulation to its mean, not the moving crest.
