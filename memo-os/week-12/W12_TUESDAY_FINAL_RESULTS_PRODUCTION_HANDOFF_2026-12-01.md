@@ -1,0 +1,17 @@
+# Week 12 — December 1 final-results production continuation
+
+**Existing PR #313 / Issue #268. Producer final-score corroboration and selected editorial candidates; independent Fact Lock and native PNG authorization remain HOLD.** This is a dated overlay on the existing November 30 34-folio board, not a replacement OS, new page count, or a published memo.
+
+## Evidence and branch selection
+- Direct ESPN period-12 response and Flaim agree on 12 scores and six winner flags. All 12 direct ESPN starter sums, 120 starting slots and 12 season scoring totals independently reconcile. Raw response retained in the existing protected Mac vault; no credentials or raw owner metadata committed. [Sports evidence](production-evidence/resume-2026-12-01/sports.json).
+- Chrome FFHub: baseline, 15 named experiments and restored baseline, all 12 team rows per scenario. Sampled simulation values are not mathematical clinches. [Scenario receipt](production-evidence/resume-2026-12-01/ffhub-chrome.json).
+- Owner-submitted Pittsy recap: 13 spreads, $128 stakes, $79.50 house profit, 9–4 bet record and −$172.51 cumulative balance all reconciled; reported bettor net amounts retained. Per-wager payout schedule not independently provided.
+- [Six selected manuscript candidates](production-evidence/resume-2026-12-01/selected-manuscripts.json): G01 home; G02 away plus verified Mud Dogs elimination; G03 away above 200; G04 home; G05 away; G06 away. Do not overwrite conditional archival drafts.
+- [34-folio overlay](production-evidence/resume-2026-12-01/folio-overlay.json) binds each stable page ID to final inputs or specific remaining gates. P30 carries the 70/30 formula as a scoring-form candidate, not power rankings.
+- [Local Bullpen consultation review](production-evidence/resume-2026-12-01/bullpen-review.json): six real local model responses; source-inconsistent recommendations explicitly rejected; no human or independent approval inferred.
+
+## Production directions
+G01 preserve four-hoof Wilson, clipped saber at arrival, nonfatal left-leg outcome. G02 use cased crossbow, two separate vessels and the elimination coda. G03 keep the attached driver and loose green-grip six-iron visibly distinct; use the 200-burger line. G04 Thanksgiving table stays intact; chili stain, clean napkin. G05 retain Belt and public reveal of fictional HOUSE VICTORY caption beside genuine Week 4 score 177.32–138.87; private agreement and envelope stay private; no real-world fraud claim. G06 truck on unpaved ground; local progress only, no automatic route approval. Existing Atlas authority and scene/character approvals remain binding.
+
+## Next actual gates
+Data Release Steward: authenticated source acceptance and Fact Lock, including durable provider capture disposition. Story/Character/Atlas: accept selected copy, fictional consequences, DK reference conflict, G05 public-venue temporal cut and G06 bounded off-venue staging. Production: exact subject/reference attachments and deterministic lettering. Editorial: Commissioner P03 note, ordered P05/P06 rankings, P30 method approval, P31 dated estimates, P01 cover and Game of the Week, P33 treatment, P34 closing. Umpire/Closer: independent native/phone proof and full 34-ID inventory. No new PNGs, no release, no permanent world-state mutation. Mercer excluded.

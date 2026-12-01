@@ -1,0 +1,29 @@
+{
+  "runtime_head": "9fea7bd815e2caaefab5e2258f28f54b3cdf267d",
+  "model": "qwen2.5-coder:7b",
+  "directors": [
+    "the_closer",
+    "the_scout",
+    "the_beat_writer",
+    "the_pitching_coach",
+    "the_analyst",
+    "the_umpire"
+  ],
+  "responses_received": 6,
+  "receipt_sha256": "67bcb4078399099218aafa62150df20673fc9b1c22653119645d1dc6120690f5",
+  "producer_reconciliation": {
+    "retained": [
+      "Scout and Umpire source integrity question is answered by independent direct ESPN/Flaim score comparison and 12 starter sums; independent Steward still required.",
+      "Analyst: FFHub conditional estimates distinct from official seed and editorial rankings.",
+      "Pitching Coach: continuity inspection is appropriate; no art authority conferred."
+    ],
+    "rejected": [
+      "Scout suggestion of potential score manipulation based on a 200+ score is unsupported and rejected.",
+      "Closer G23 phrasing and Pittsy ownership confusion are rejected; G05/P23 and the existing manuscript govern.",
+      "Beat Writer omitted G05/G06 and proposed Pittsy approval of all manuscripts; role confusion rejected.",
+      "Steward is sports source authority, not promotional art approver."
+    ],
+    "scope": "Local AI director outputs only, not human or independent gate approvals."
+  },
+  "acceptance": "MODELED_ADVISORY_NOT_INDEPENDENT_SIGNOFF"
+}

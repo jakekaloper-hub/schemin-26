@@ -1,0 +1,1945 @@
+{
+  "schema": "schemin26.week12.postweek.producer_evidence.v1",
+  "date": "2026-12-01",
+  "source_head": "642742137f7b71e85c05b6e0df1fc62fc191a877",
+  "league_id": 1417621,
+  "week": 12,
+  "direct_espn_sha256": "193cf5a94e75cb58609000d642cae21be37f37d0dbdcab96ce920e0cfe466aa8",
+  "direct_espn_bytes": 434128,
+  "direct_espn_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mMatchupScore&view=mTeam&scoringPeriodId=12",
+  "provider_final_flags": 6,
+  "flaim_score_parity": 12,
+  "starter_sum_checks": [
+    {
+      "team_id": 5,
+      "starter_sum": "117.04",
+      "result": "PASS"
+    },
+    {
+      "team_id": 1,
+      "starter_sum": "99.12",
+      "result": "PASS"
+    },
+    {
+      "team_id": 10,
+      "starter_sum": "118.62",
+      "result": "PASS"
+    },
+    {
+      "team_id": 6,
+      "starter_sum": "168.75",
+      "result": "PASS"
+    },
+    {
+      "team_id": 2,
+      "starter_sum": "167.12",
+      "result": "PASS"
+    },
+    {
+      "team_id": 12,
+      "starter_sum": "208.44",
+      "result": "PASS"
+    },
+    {
+      "team_id": 3,
+      "starter_sum": "155.24",
+      "result": "PASS"
+    },
+    {
+      "team_id": 7,
+      "starter_sum": "131.07",
+      "result": "PASS"
+    },
+    {
+      "team_id": 4,
+      "starter_sum": "135.14",
+      "result": "PASS"
+    },
+    {
+      "team_id": 8,
+      "starter_sum": "223.14",
+      "result": "PASS"
+    },
+    {
+      "team_id": 9,
+      "starter_sum": "130.54",
+      "result": "PASS"
+    },
+    {
+      "team_id": 11,
+      "starter_sum": "144.26",
+      "result": "PASS"
+    }
+  ],
+  "games": [
+    {
+      "chapter": "G01",
+      "matchup_id": 67,
+      "winner": "HOME",
+      "sides": {
+        "home": {
+          "team_id": 5,
+          "team": "D0nkey K0ng",
+          "points": "117.04",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 2,
+              "points": "30.00",
+              "started": true
+            },
+            {
+              "slot_id": 23,
+              "points": "18.70",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 2,
+              "points": "3.40",
+              "started": true
+            },
+            {
+              "slot_id": 0,
+              "points": "29.74",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "12.60",
+              "started": true
+            },
+            {
+              "slot_id": 17,
+              "points": "10.00",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 6,
+              "points": "1.90",
+              "started": true
+            },
+            {
+              "slot_id": 16,
+              "points": "3.10",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "2.30",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "5.90",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "16.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "2.95",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "2.70",
+              "started": false
+            },
+            {
+              "slot_id": 5,
+              "points": "5.50",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "2.10",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            }
+          ],
+          "flaim_team_total_parity": true
+        },
+        "away": {
+          "team_id": 1,
+          "team": "ObiWan Jacoby",
+          "points": "99.12",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 2,
+              "points": "11.60",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 5,
+              "points": "10.30",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "16.70",
+              "started": false
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "3.70",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "4.00",
+              "started": false
+            },
+            {
+              "slot_id": 4,
+              "points": "17.40",
+              "started": true
+            },
+            {
+              "slot_id": 16,
+              "points": "17.00",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "3.90",
+              "started": true
+            },
+            {
+              "slot_id": 0,
+              "points": "16.62",
+              "started": true
+            },
+            {
+              "slot_id": 2,
+              "points": "16.90",
+              "started": true
+            },
+            {
+              "slot_id": 6,
+              "points": "2.10",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "25.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "5.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "10.80",
+              "started": false
+            },
+            {
+              "slot_id": 17,
+              "points": "2.00",
+              "started": true
+            },
+            {
+              "slot_id": 23,
+              "points": "1.30",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "12.20",
+              "started": false
+            }
+          ],
+          "flaim_team_total_parity": true
+        }
+      },
+      "margin": "17.92"
+    },
+    {
+      "chapter": "G02",
+      "matchup_id": 68,
+      "winner": "AWAY",
+      "sides": {
+        "home": {
+          "team_id": 10,
+          "team": "Mud Dogs",
+          "points": "118.62",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 2,
+              "points": "1.20",
+              "started": true
+            },
+            {
+              "slot_id": 2,
+              "points": "15.30",
+              "started": true
+            },
+            {
+              "slot_id": 6,
+              "points": "14.40",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "7.60",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "1.70",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "6.30",
+              "started": false
+            },
+            {
+              "slot_id": 5,
+              "points": "13.50",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "12.00",
+              "started": true
+            },
+            {
+              "slot_id": 0,
+              "points": "19.12",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "9.50",
+              "started": false
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 23,
+              "points": "7.80",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "3.30",
+              "started": true
+            },
+            {
+              "slot_id": 17,
+              "points": "13.00",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "2.80",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "14.80",
+              "started": false
+            },
+            {
+              "slot_id": 16,
+              "points": "19.00",
+              "started": true
+            }
+          ],
+          "flaim_team_total_parity": true
+        },
+        "away": {
+          "team_id": 6,
+          "team": "Three Dreaded Snake",
+          "points": "168.75",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 20,
+              "points": "16.10",
+              "started": false
+            },
+            {
+              "slot_id": 2,
+              "points": "37.20",
+              "started": true
+            },
+            {
+              "slot_id": 0,
+              "points": "32.60",
+              "started": true
+            },
+            {
+              "slot_id": 6,
+              "points": "18.30",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "15.62",
+              "started": false
+            },
+            {
+              "slot_id": 4,
+              "points": "7.60",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 16,
+              "points": "21.80",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 5,
+              "points": "11.75",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "5.80",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "1.40",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "2.40",
+              "started": false
+            },
+            {
+              "slot_id": 17,
+              "points": "10.00",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "6.80",
+              "started": false
+            },
+            {
+              "slot_id": 2,
+              "points": "5.00",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "7.60",
+              "started": false
+            },
+            {
+              "slot_id": 23,
+              "points": "18.70",
+              "started": true
+            }
+          ],
+          "flaim_team_total_parity": true
+        }
+      },
+      "margin": "50.13"
+    },
+    {
+      "chapter": "G03",
+      "matchup_id": 69,
+      "winner": "AWAY",
+      "sides": {
+        "home": {
+          "team_id": 2,
+          "team": "Red Leopards",
+          "points": "167.12",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 5,
+              "points": "2.50",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "49.00",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "25.20",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 2,
+              "points": "16.20",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "7.50",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "2.85",
+              "started": false
+            },
+            {
+              "slot_id": 6,
+              "points": "3.30",
+              "started": true
+            },
+            {
+              "slot_id": 23,
+              "points": "11.50",
+              "started": true
+            },
+            {
+              "slot_id": 2,
+              "points": "17.70",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "2.90",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "11.70",
+              "started": false
+            },
+            {
+              "slot_id": 17,
+              "points": "14.00",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "1.10",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "29.20",
+              "started": false
+            },
+            {
+              "slot_id": 0,
+              "points": "14.92",
+              "started": true
+            },
+            {
+              "slot_id": 16,
+              "points": "12.80",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "1.56",
+              "started": false
+            }
+          ],
+          "flaim_team_total_parity": true
+        },
+        "away": {
+          "team_id": 12,
+          "team": "Dr. Duckhook",
+          "points": "208.44",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 2,
+              "points": "54.30",
+              "started": true
+            },
+            {
+              "slot_id": 23,
+              "points": "44.80",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "4.90",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 4,
+              "points": "6.30",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 2,
+              "points": "19.90",
+              "started": true
+            },
+            {
+              "slot_id": 5,
+              "points": "20.90",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "5.20",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "0.90",
+              "started": false
+            },
+            {
+              "slot_id": 16,
+              "points": "5.20",
+              "started": true
+            },
+            {
+              "slot_id": 17,
+              "points": "11.00",
+              "started": true
+            },
+            {
+              "slot_id": 0,
+              "points": "30.04",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "-1.50",
+              "started": false
+            },
+            {
+              "slot_id": 6,
+              "points": "11.10",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "6.15",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "1.20",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "19.80",
+              "started": false
+            }
+          ],
+          "flaim_team_total_parity": true
+        }
+      },
+      "margin": "41.32"
+    },
+    {
+      "chapter": "G04",
+      "matchup_id": 70,
+      "winner": "HOME",
+      "sides": {
+        "home": {
+          "team_id": 3,
+          "team": "Slob on my Dobb",
+          "points": "155.24",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 2,
+              "points": "20.40",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "21.40",
+              "started": true
+            },
+            {
+              "slot_id": 0,
+              "points": "4.24",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "13.70",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 6,
+              "points": "11.00",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "7.05",
+              "started": false
+            },
+            {
+              "slot_id": 16,
+              "points": "13.80",
+              "started": true
+            },
+            {
+              "slot_id": 2,
+              "points": "34.20",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "17.50",
+              "started": false
+            },
+            {
+              "slot_id": 17,
+              "points": "4.00",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "28.70",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "11.00",
+              "started": false
+            },
+            {
+              "slot_id": 5,
+              "points": "17.80",
+              "started": true
+            },
+            {
+              "slot_id": 23,
+              "points": "14.70",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "2.00",
+              "started": false
+            }
+          ],
+          "flaim_team_total_parity": true
+        },
+        "away": {
+          "team_id": 7,
+          "team": "The Chili Cheesers",
+          "points": "131.07",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 4,
+              "points": "22.60",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "11.70",
+              "started": true
+            },
+            {
+              "slot_id": 2,
+              "points": "8.60",
+              "started": true
+            },
+            {
+              "slot_id": 2,
+              "points": "8.20",
+              "started": true
+            },
+            {
+              "slot_id": 23,
+              "points": "16.50",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "4.90",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "8.90",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "32.90",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "8.80",
+              "started": false
+            },
+            {
+              "slot_id": 6,
+              "points": "18.30",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "6.40",
+              "started": false
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 16,
+              "points": "7.40",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "5.60",
+              "started": false
+            },
+            {
+              "slot_id": 17,
+              "points": "4.00",
+              "started": true
+            },
+            {
+              "slot_id": 5,
+              "points": "16.05",
+              "started": true
+            },
+            {
+              "slot_id": 0,
+              "points": "17.72",
+              "started": true
+            }
+          ],
+          "flaim_team_total_parity": true
+        }
+      },
+      "margin": "24.17"
+    },
+    {
+      "chapter": "G05",
+      "matchup_id": 71,
+      "winner": "AWAY",
+      "sides": {
+        "home": {
+          "team_id": 4,
+          "team": "The LLC",
+          "points": "135.14",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 2,
+              "points": "36.00",
+              "started": true
+            },
+            {
+              "slot_id": 23,
+              "points": "23.10",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "13.40",
+              "started": false
+            },
+            {
+              "slot_id": 4,
+              "points": "11.40",
+              "started": true
+            },
+            {
+              "slot_id": 5,
+              "points": "3.50",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 0,
+              "points": "21.94",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 6,
+              "points": "-0.50",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "4.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "3.30",
+              "started": false
+            },
+            {
+              "slot_id": 4,
+              "points": "6.80",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "10.72",
+              "started": false
+            },
+            {
+              "slot_id": 16,
+              "points": "11.10",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "4.10",
+              "started": false
+            },
+            {
+              "slot_id": 2,
+              "points": "9.80",
+              "started": true
+            },
+            {
+              "slot_id": 17,
+              "points": "12.00",
+              "started": true
+            }
+          ],
+          "flaim_team_total_parity": true
+        },
+        "away": {
+          "team_id": 8,
+          "team": "His Majesty's Blood",
+          "points": "223.14",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 5,
+              "points": "29.80",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "14.10",
+              "started": true
+            },
+            {
+              "slot_id": 23,
+              "points": "47.50",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "23.10",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "3.00",
+              "started": false
+            },
+            {
+              "slot_id": 2,
+              "points": "23.00",
+              "started": true
+            },
+            {
+              "slot_id": 6,
+              "points": "10.80",
+              "started": true
+            },
+            {
+              "slot_id": 16,
+              "points": "21.90",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "14.90",
+              "started": false
+            },
+            {
+              "slot_id": 2,
+              "points": "16.70",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "7.65",
+              "started": false
+            },
+            {
+              "slot_id": 17,
+              "points": "15.00",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "10.90",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "15.30",
+              "started": false
+            },
+            {
+              "slot_id": 0,
+              "points": "21.24",
+              "started": true
+            }
+          ],
+          "flaim_team_total_parity": true
+        }
+      },
+      "margin": "88.00"
+    },
+    {
+      "chapter": "G06",
+      "matchup_id": 72,
+      "winner": "AWAY",
+      "sides": {
+        "home": {
+          "team_id": 9,
+          "team": "El Niño",
+          "points": "130.54",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 2,
+              "points": "23.70",
+              "started": true
+            },
+            {
+              "slot_id": 2,
+              "points": "5.20",
+              "started": true
+            },
+            {
+              "slot_id": 4,
+              "points": "11.70",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "5.90",
+              "started": false
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "3.40",
+              "started": false
+            },
+            {
+              "slot_id": 4,
+              "points": "13.60",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "3.20",
+              "started": false
+            },
+            {
+              "slot_id": 5,
+              "points": "17.20",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "3.40",
+              "started": false
+            },
+            {
+              "slot_id": 17,
+              "points": "18.00",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "11.70",
+              "started": false
+            },
+            {
+              "slot_id": 23,
+              "points": "21.30",
+              "started": true
+            },
+            {
+              "slot_id": 0,
+              "points": "11.74",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "5.00",
+              "started": false
+            },
+            {
+              "slot_id": 16,
+              "points": "8.10",
+              "started": true
+            },
+            {
+              "slot_id": 6,
+              "points": "0.00",
+              "started": true
+            }
+          ],
+          "flaim_team_total_parity": true
+        },
+        "away": {
+          "team_id": 11,
+          "team": "Seven Deadly Chins",
+          "points": "144.26",
+          "starter_slots": 10,
+          "direct_espn_slot_score_rows": [
+            {
+              "slot_id": 4,
+              "points": "15.40",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 2,
+              "points": "30.10",
+              "started": true
+            },
+            {
+              "slot_id": 2,
+              "points": "7.60",
+              "started": true
+            },
+            {
+              "slot_id": 5,
+              "points": "20.40",
+              "started": true
+            },
+            {
+              "slot_id": 0,
+              "points": "7.46",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "12.30",
+              "started": false
+            },
+            {
+              "slot_id": 23,
+              "points": "32.70",
+              "started": true
+            },
+            {
+              "slot_id": 16,
+              "points": "7.90",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "9.70",
+              "started": false
+            },
+            {
+              "slot_id": 4,
+              "points": "7.90",
+              "started": true
+            },
+            {
+              "slot_id": 6,
+              "points": "6.80",
+              "started": true
+            },
+            {
+              "slot_id": 20,
+              "points": "14.76",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "10.50",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "-2.50",
+              "started": false
+            },
+            {
+              "slot_id": 17,
+              "points": "8.00",
+              "started": true
+            },
+            {
+              "slot_id": 21,
+              "points": "0.00",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "1.70",
+              "started": false
+            },
+            {
+              "slot_id": 20,
+              "points": "8.20",
+              "started": false
+            }
+          ],
+          "flaim_team_total_parity": true
+        }
+      },
+      "margin": "13.72"
+    }
+  ],
+  "standings": [
+    {
+      "team_id": 8,
+      "team": "His Majesty's Blood",
+      "division_id": 2,
+      "seed": 1,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "points_for": "1843.29",
+      "points_against": "1611.50",
+      "division_record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 3,
+      "team": "Slob on my Dobb",
+      "division_id": 3,
+      "seed": 2,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "points_for": "1894.09",
+      "points_against": "1670.59",
+      "division_record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 5,
+      "team": "D0nkey K0ng",
+      "division_id": 1,
+      "seed": 3,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "points_for": "1658.61",
+      "points_against": "1599.11",
+      "division_record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 12,
+      "team": "Dr. Duckhook",
+      "division_id": 3,
+      "seed": 4,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "points_for": "1833.60",
+      "points_against": "1788.55",
+      "division_record": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 11,
+      "team": "Seven Deadly Chins",
+      "division_id": 2,
+      "seed": 5,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "points_for": "1618.54",
+      "points_against": "1510.42",
+      "division_record": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 6,
+      "team": "Three Dreaded Snake",
+      "division_id": 1,
+      "seed": 6,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "points_for": "1573.95",
+      "points_against": "1615.60",
+      "division_record": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 7,
+      "team": "The Chili Cheesers",
+      "division_id": 3,
+      "seed": 7,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "points_for": "1649.38",
+      "points_against": "1695.30",
+      "division_record": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 9,
+      "team": "El Niño",
+      "division_id": 2,
+      "seed": 8,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "points_for": "1715.17",
+      "points_against": "1638.75",
+      "division_record": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 2,
+      "team": "Red Leopards",
+      "division_id": 3,
+      "seed": 9,
+      "wins": 5,
+      "losses": 7,
+      "ties": 0,
+      "points_for": "1666.43",
+      "points_against": "1680.90",
+      "division_record": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 4,
+      "team": "The LLC",
+      "division_id": 2,
+      "seed": 10,
+      "wins": 4,
+      "losses": 8,
+      "ties": 0,
+      "points_for": "1711.99",
+      "points_against": "1903.57",
+      "division_record": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 1,
+      "team": "ObiWan Jacoby",
+      "division_id": 1,
+      "seed": 11,
+      "wins": 4,
+      "losses": 8,
+      "ties": 0,
+      "points_for": "1567.42",
+      "points_against": "1672.45",
+      "division_record": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 0
+      }
+    },
+    {
+      "team_id": 10,
+      "team": "Mud Dogs",
+      "division_id": 1,
+      "seed": 12,
+      "wins": 3,
+      "losses": 9,
+      "ties": 0,
+      "points_for": "1451.23",
+      "points_against": "1796.96",
+      "division_record": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0
+      }
+    }
+  ],
+  "next_schedule": [
+    {
+      "week": 13,
+      "home": "Mud Dogs",
+      "away": "ObiWan Jacoby"
+    },
+    {
+      "week": 13,
+      "home": "Three Dreaded Snake",
+      "away": "D0nkey K0ng"
+    },
+    {
+      "week": 13,
+      "home": "Slob on my Dobb",
+      "away": "Dr. Duckhook"
+    },
+    {
+      "week": 13,
+      "home": "The Chili Cheesers",
+      "away": "Red Leopards"
+    },
+    {
+      "week": 13,
+      "home": "El Niño",
+      "away": "His Majesty's Blood"
+    },
+    {
+      "week": 13,
+      "home": "Seven Deadly Chins",
+      "away": "The LLC"
+    },
+    {
+      "week": 14,
+      "home": "Three Dreaded Snake",
+      "away": "ObiWan Jacoby"
+    },
+    {
+      "week": 14,
+      "home": "Mud Dogs",
+      "away": "D0nkey K0ng"
+    },
+    {
+      "week": 14,
+      "home": "The Chili Cheesers",
+      "away": "Dr. Duckhook"
+    },
+    {
+      "week": 14,
+      "home": "Slob on my Dobb",
+      "away": "Red Leopards"
+    },
+    {
+      "week": 14,
+      "home": "Seven Deadly Chins",
+      "away": "His Majesty's Blood"
+    },
+    {
+      "week": 14,
+      "home": "El Niño",
+      "away": "The LLC"
+    }
+  ],
+  "scoring_form_candidate": {
+    "method": "70% season average including Week 12 + 30% Week 12 score; not editorial power rankings",
+    "approval": "PENDING_EDITORIAL",
+    "rows": [
+      {
+        "team_id": 8,
+        "team": "His Majesty's Blood",
+        "season_avg": "153.61",
+        "week12_points": "223.14",
+        "form_index": "174.47",
+        "form_rank": 1
+      },
+      {
+        "team_id": 12,
+        "team": "Dr. Duckhook",
+        "season_avg": "152.80",
+        "week12_points": "208.44",
+        "form_index": "169.49",
+        "form_rank": 2
+      },
+      {
+        "team_id": 3,
+        "team": "Slob on my Dobb",
+        "season_avg": "157.84",
+        "week12_points": "155.24",
+        "form_index": "157.06",
+        "form_rank": 3
+      },
+      {
+        "team_id": 2,
+        "team": "Red Leopards",
+        "season_avg": "138.87",
+        "week12_points": "167.12",
+        "form_index": "147.34",
+        "form_rank": 4
+      },
+      {
+        "team_id": 6,
+        "team": "Three Dreaded Snake",
+        "season_avg": "131.16",
+        "week12_points": "168.75",
+        "form_index": "142.44",
+        "form_rank": 5
+      },
+      {
+        "team_id": 4,
+        "team": "The LLC",
+        "season_avg": "142.67",
+        "week12_points": "135.14",
+        "form_index": "140.41",
+        "form_rank": 6
+      },
+      {
+        "team_id": 9,
+        "team": "El Niño",
+        "season_avg": "142.93",
+        "week12_points": "130.54",
+        "form_index": "139.21",
+        "form_rank": 7
+      },
+      {
+        "team_id": 11,
+        "team": "Seven Deadly Chins",
+        "season_avg": "134.88",
+        "week12_points": "144.26",
+        "form_index": "137.69",
+        "form_rank": 8
+      },
+      {
+        "team_id": 7,
+        "team": "The Chili Cheesers",
+        "season_avg": "137.45",
+        "week12_points": "131.07",
+        "form_index": "135.53",
+        "form_rank": 9
+      },
+      {
+        "team_id": 5,
+        "team": "D0nkey K0ng",
+        "season_avg": "138.22",
+        "week12_points": "117.04",
+        "form_index": "131.86",
+        "form_rank": 10
+      },
+      {
+        "team_id": 1,
+        "team": "ObiWan Jacoby",
+        "season_avg": "130.62",
+        "week12_points": "99.12",
+        "form_index": "121.17",
+        "form_rank": 11
+      },
+      {
+        "team_id": 10,
+        "team": "Mud Dogs",
+        "season_avg": "120.94",
+        "week12_points": "118.62",
+        "form_index": "120.24",
+        "form_rank": 12
+      }
+    ]
+  },
+  "ffhub": {
+    "capture_sha256": "0eec27975c4f7a582cfa93d29a41e62cca84feda91c251d5eb2ee95309da449b",
+    "browser": "Existing Chrome league; no TinyFish",
+    "scenario_count": 15,
+    "status": "SAMPLED_ESTIMATES_NOT_CLINCHES"
+  },
+  "pittsys_book": {
+    "source": "Commissioner pasted Week 12 recap",
+    "stakes": 128,
+    "bettor_profits": {
+      "Qwilly": "10.00",
+      "Byars": "-32.67",
+      "Zwilson": "-25.00",
+      "Pryor": "-25.00",
+      "Kaloper": "-6.83"
+    },
+    "house_profit": 79.5,
+    "house_bet_record": "9–4",
+    "house_record": "3–4",
+    "house_season_balance": -172.51,
+    "wagers": [
+      {
+        "bettor": "Qwilly",
+        "team": "D0nkey K0ng",
+        "spread": "2.5",
+        "stake": "13",
+        "won": true
+      },
+      {
+        "bettor": "Byars",
+        "team": "Mud Dogs",
+        "spread": "9.5",
+        "stake": "11",
+        "won": false
+      },
+      {
+        "bettor": "Byars",
+        "team": "Red Leopards",
+        "spread": "1.5",
+        "stake": "9",
+        "won": false
+      },
+      {
+        "bettor": "Byars",
+        "team": "El Niño",
+        "spread": "2.5",
+        "stake": "8.50",
+        "won": false
+      },
+      {
+        "bettor": "Byars",
+        "team": "ObiWan Jacoby",
+        "spread": "-2.5",
+        "stake": "7.50",
+        "won": false
+      },
+      {
+        "bettor": "Byars",
+        "team": "His Majesty's Blood",
+        "spread": "2.5",
+        "stake": "4",
+        "won": true
+      },
+      {
+        "bettor": "Zwilson",
+        "team": "The Chili Cheesers",
+        "spread": "11.5",
+        "stake": "25",
+        "won": false
+      },
+      {
+        "bettor": "Pryor",
+        "team": "The Chili Cheesers",
+        "spread": "11.5",
+        "stake": "25",
+        "won": false
+      },
+      {
+        "bettor": "Kaloper",
+        "team": "His Majesty's Blood",
+        "spread": "2.5",
+        "stake": "5",
+        "won": true
+      },
+      {
+        "bettor": "Kaloper",
+        "team": "El Niño",
+        "spread": "2.5",
+        "stake": "5",
+        "won": false
+      },
+      {
+        "bettor": "Kaloper",
+        "team": "Three Dreaded Snake",
+        "spread": "-9.5",
+        "stake": "5",
+        "won": true
+      },
+      {
+        "bettor": "Kaloper",
+        "team": "Red Leopards",
+        "spread": "1.5",
+        "stake": "5",
+        "won": false
+      },
+      {
+        "bettor": "Kaloper",
+        "team": "ObiWan Jacoby",
+        "spread": "-2.5",
+        "stake": "5",
+        "won": false
+      }
+    ],
+    "season_bettor_standings": [
+      {
+        "name": "ZEEK",
+        "profit": 109.21
+      },
+      {
+        "name": "BYARS",
+        "profit": 103.11
+      },
+      {
+        "name": "HOLLI",
+        "profit": 35.57
+      },
+      {
+        "name": "Pryor",
+        "profit": -2.75
+      },
+      {
+        "name": "Zwilson",
+        "profit": -3.07
+      },
+      {
+        "name": "Kaloper",
+        "profit": -8.73
+      },
+      {
+        "name": "Babb",
+        "profit": -18.33
+      },
+      {
+        "name": "Wilson",
+        "profit": -20.0
+      },
+      {
+        "name": "QWhips",
+        "profit": -22.5
+      }
+    ],
+    "house_ledger": {
+      "1": "63.00",
+      "2": "-132.66",
+      "3": "-138.05",
+      "4": "116.00",
+      "8": "-132.42",
+      "11": "-27.88",
+      "12": "79.50"
+    },
+    "closing_copy": "Byars loses his crown, Zeek takes the throne, and Qwilly is the only gambler to escape Thanksgiving with a profit. The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!",
+    "scope": "Settlement and arithmetic verified; wager-by-wager payout schedule not separately supplied; original submission governs."
+  },
+  "player_highlights_flaim": {
+    "starter_leaders": [
+      {
+        "name": "Jahmyr Gibbs",
+        "team_id": 12,
+        "points": 54.3
+      },
+      {
+        "name": "DeVonta Smith",
+        "team_id": 2,
+        "points": 49
+      },
+      {
+        "name": "Chuba Hubbard",
+        "team_id": 8,
+        "points": 47.5
+      },
+      {
+        "name": "Rhamondre Stevenson",
+        "team_id": 12,
+        "points": 44.8
+      },
+      {
+        "name": "Javonte Williams",
+        "team_id": 6,
+        "points": 37.2
+      },
+      {
+        "name": "Jonathan Taylor",
+        "team_id": 4,
+        "points": 36
+      },
+      {
+        "name": "Bucky Irving",
+        "team_id": 3,
+        "points": 34.2
+      },
+      {
+        "name": "Blake Corum",
+        "team_id": 11,
+        "points": 32.7
+      },
+      {
+        "name": "Caleb Williams",
+        "team_id": 6,
+        "points": 32.6
+      }
+    ],
+    "bench_highlights": [
+      {
+        "name": "Steelers D/ST",
+        "team_id": 7,
+        "points": 32.9
+      },
+      {
+        "name": "Jalen Coker",
+        "team_id": 2,
+        "points": 29.2
+      },
+      {
+        "name": "Rome Odunze",
+        "team_id": 3,
+        "points": 28.7
+      },
+      {
+        "name": "Malachi Fields",
+        "team_id": 1,
+        "points": 25
+      }
+    ],
+    "source": "Flaim final player detail six matchups; ESPN direct slot sum independent check; direct payload lacks player names."
+  },
+  "transactions": {
+    "source": "Flaim structured mTransactions2; 24 rows, 18 completed; 6 other rows not reported as acquisitions",
+    "status": "PENDING_STEWARD"
+  },
+  "gate": "PRODUCER_EVIDENCE_ONLY; no independent Steward receipt or Fact Lock"
+}
