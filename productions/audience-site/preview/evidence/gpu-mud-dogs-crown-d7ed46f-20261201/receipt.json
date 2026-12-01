@@ -1,0 +1,252 @@
+{
+  "sourceCommit": "d7ed46fe3249ff565fd930eff7d4563b516dc43f",
+  "parent": "c7b92a5e1eb792f8df3cdade3ad953426e2d5206",
+  "reservation": 7309236963,
+  "build": {
+    "file": "candidate.html",
+    "bytes": 3247341,
+    "sha256": "43fea63e03285b2153350961b99fce38a5d42b1d8f10d6cc8bfc6dc3ae9d68b7",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "sourceStateAsOf": "end_of_week_3_2026",
+    "originalJPEGs": 0,
+    "linkedLocations": 0,
+    "publicationAuthorized": false,
+    "renderer": "PINNED_THREE_R187_WITH_EXISTING_FALLBACK",
+    "geometry": "REGIONAL_CANDIDATE_NOT_APPROVED",
+    "visualAcceptance": "NOT_REVIEWED",
+    "dependencies": {
+      "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  },
+  "tests": {
+    "baseline": "4/4",
+    "negative": "4/5 (expected assertion material.vertexColors false)",
+    "candidate": "5/5",
+    "regionalSubset": "108/108",
+    "vertices": 30240,
+    "greenMultiplier": [
+      0.700366735458374,
+      0.9696931838989258
+    ],
+    "opaqueBatches": 3
+  },
+  "gpuFirstAttempt": {
+    "result": "FAIL",
+    "error": "WEBGL2_JOURNEY_SMOKE_FAIL AssertionError [ERR_ASSERTION]: PAUSED_SCENE_VISUAL_DRIFT: GPU scene changed while water was paused\n+ actual - expected\n\n+ 'f8f454202521f329da1ab9b1dc190eb8606d7f1a35618ab5994da4fc66f1e595'\n- '1acb869c7c98f5debfd4569ac6132dab14f220f393f3085294331d67996afddd'\n\n    at verifyTemporalSceneSequence (file:///private/tmp/cw-swamp-crown-7309236963.wl0JhD/productions/audience-site/preview/tools/temporal-evidence.mjs:20:9)\n    at main (file:///private/tmp/cw-swamp-crown-7309236963.wl0JhD/productions/audience-site/preview/tools/webgl2-journey-smoke.mjs:390:4)\n    at async file:///private/tmp/cw-swamp-crown-7309236963.wl0JhD/productions/audience-site/preview/tools/webgl2-journey-smoke.mjs:656:5\n",
+    "limitation": "Pause hash drift not diagnosed; bounded unchanged retry passed. Do not infer stability across all runs."
+  },
+  "gpuRetry": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 174,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": null,
+    "displayDensityObservations": [],
+    "candidateCaptures": [],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [
+      "jackson-01-moving.png",
+      "jackson-02-moving.png",
+      "jackson-03-paused-a.png",
+      "jackson-04-paused-b.png",
+      "temple-01-moving.png",
+      "temple-02-moving.png",
+      "temple-03-paused-a.png",
+      "temple-04-paused-b.png",
+      "mud-dogs-01-moving.png",
+      "mud-dogs-02-moving.png",
+      "mud-dogs-03-paused-a.png",
+      "mud-dogs-04-paused-b.png"
+    ],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "verifiedTemporalManifest": {
+    "status": "CANDIDATE_NOT_APPROVED",
+    "publicationAuthorized": false,
+    "evidenceType": "PHYSICAL_GPU_THREE_SITE_MOVING_AND_PAUSED_SCENE_FRAMES_NOT_ISOLATED_WATER_PIXEL_PROOF",
+    "syntheticScenario": "verified El Nino loss to GLOBAL_CALM",
+    "weatherStatus": "GLOBAL_CALM",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "cameraViewHeld": true,
+    "ordinaryWaterAdvanced": true,
+    "pausedSceneHashesEqual": true,
+    "sourceUnchanged": true,
+    "sites": [
+      {
+        "placeId": "LOC-COUNTRY-CLUB-JACKSON",
+        "movingSceneChanged": true,
+        "pausedSceneHashesEqual": true
+      },
+      {
+        "placeId": "LOC-TDS-WATERFALL-TEMPLE",
+        "movingSceneChanged": true,
+        "pausedSceneHashesEqual": true
+      },
+      {
+        "placeId": "LOC-MUD-DOGS-SWAMP",
+        "movingSceneChanged": true,
+        "pausedSceneHashesEqual": true
+      }
+    ],
+    "captures": [
+      {
+        "file": "jackson-01-moving.png",
+        "placeId": "LOC-COUNTRY-CLUB-JACKSON",
+        "waterTime": 6.079900000190753,
+        "motionState": "MOVING",
+        "frames": 367,
+        "bytes": 548011,
+        "width": 1440,
+        "height": 813,
+        "sha256": "41bff889bf5f757399e988d3386bfeeee19e5096079115ee370ace644a50ef8a"
+      },
+      {
+        "file": "jackson-02-moving.png",
+        "placeId": "LOC-COUNTRY-CLUB-JACKSON",
+        "waterTime": 7.246500000190766,
+        "motionState": "MOVING",
+        "frames": 437,
+        "bytes": 547879,
+        "width": 1440,
+        "height": 813,
+        "sha256": "efba2dcfe782ad95c50bfae955111d68e7861649377d742b80a927c416023b9a"
+      },
+      {
+        "file": "jackson-03-paused-a.png",
+        "placeId": "LOC-COUNTRY-CLUB-JACKSON",
+        "waterTime": 7.413200000190769,
+        "motionState": "PAUSED",
+        "frames": 448,
+        "bytes": 547843,
+        "width": 1440,
+        "height": 813,
+        "sha256": "6857e7d6765fb950f492416d472f49f848425b7fc95b793000528f637ead9e6e"
+      },
+      {
+        "file": "jackson-04-paused-b.png",
+        "placeId": "LOC-COUNTRY-CLUB-JACKSON",
+        "waterTime": 7.413200000190769,
+        "motionState": "PAUSED",
+        "frames": 448,
+        "bytes": 547843,
+        "width": 1440,
+        "height": 813,
+        "sha256": "6857e7d6765fb950f492416d472f49f848425b7fc95b793000528f637ead9e6e"
+      },
+      {
+        "file": "temple-01-moving.png",
+        "placeId": "LOC-TDS-WATERFALL-TEMPLE",
+        "waterTime": 10.613100000190723,
+        "motionState": "MOVING",
+        "frames": 640,
+        "bytes": 488563,
+        "width": 1440,
+        "height": 813,
+        "sha256": "0958bd15307ebd56780ac52b430460886d08d6e0add924178e59a86846cafbd0"
+      },
+      {
+        "file": "temple-02-moving.png",
+        "placeId": "LOC-TDS-WATERFALL-TEMPLE",
+        "waterTime": 11.779700000190706,
+        "motionState": "MOVING",
+        "frames": 710,
+        "bytes": 488680,
+        "width": 1440,
+        "height": 813,
+        "sha256": "e6a416568999c03a1390b422b323f8f743349965e5a95ed305b44d0a22a44672"
+      },
+      {
+        "file": "temple-03-paused-a.png",
+        "placeId": "LOC-TDS-WATERFALL-TEMPLE",
+        "waterTime": 11.929700000190703,
+        "motionState": "PAUSED",
+        "frames": 720,
+        "bytes": 488711,
+        "width": 1440,
+        "height": 813,
+        "sha256": "88fa11f65c81d3dd6e4689940bcfabb8730ab0a05e3710e3b180bc80cc5b9362"
+      },
+      {
+        "file": "temple-04-paused-b.png",
+        "placeId": "LOC-TDS-WATERFALL-TEMPLE",
+        "waterTime": 11.929700000190703,
+        "motionState": "PAUSED",
+        "frames": 720,
+        "bytes": 488711,
+        "width": 1440,
+        "height": 813,
+        "sha256": "88fa11f65c81d3dd6e4689940bcfabb8730ab0a05e3710e3b180bc80cc5b9362"
+      },
+      {
+        "file": "mud-dogs-01-moving.png",
+        "placeId": "LOC-MUD-DOGS-SWAMP",
+        "waterTime": 15.129500000190642,
+        "motionState": "MOVING",
+        "frames": 912,
+        "bytes": 526926,
+        "width": 1440,
+        "height": 813,
+        "sha256": "80bfca935a2277d081d0d7a2254b868860e1c937fb9f1b301e3ce3f1632254dc"
+      },
+      {
+        "file": "mud-dogs-02-moving.png",
+        "placeId": "LOC-MUD-DOGS-SWAMP",
+        "waterTime": 16.296100000190624,
+        "motionState": "MOVING",
+        "frames": 982,
+        "bytes": 526260,
+        "width": 1440,
+        "height": 813,
+        "sha256": "1cf13d2fe08c0f932848050261ee9a619715c3e263b53ac6bdd90c534c223f7c"
+      },
+      {
+        "file": "mud-dogs-03-paused-a.png",
+        "placeId": "LOC-MUD-DOGS-SWAMP",
+        "waterTime": 16.46280000019062,
+        "motionState": "PAUSED",
+        "frames": 993,
+        "bytes": 526817,
+        "width": 1440,
+        "height": 813,
+        "sha256": "f6dd1dbc3457f04a09b38fe68ab361752f56f17e66c73ce4f14147904dcc940f"
+      },
+      {
+        "file": "mud-dogs-04-paused-b.png",
+        "placeId": "LOC-MUD-DOGS-SWAMP",
+        "waterTime": 16.46280000019062,
+        "motionState": "PAUSED",
+        "frames": 993,
+        "bytes": 526817,
+        "width": 1440,
+        "height": 813,
+        "sha256": "f6dd1dbc3457f04a09b38fe68ab361752f56f17e66c73ce4f14147904dcc940f"
+      }
+    ]
+  },
+  "persistedFrames": [
+    "mud-dogs-01-moving.png"
+  ],
+  "scope": "Candidate optical material only, not independent art approval; whole scene motion is not isolated water pixel attribution; only focused image persisted, all 12 verified locally."
+}
