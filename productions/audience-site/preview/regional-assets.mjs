@@ -595,6 +595,24 @@ export function buildRegionalAssets(THREE, bindings, height) {
         float channelBankBroadOptical=.32*channelBankBroadRidge*channelBankBroadGain*channelBankBroadHold;
         contactLight=max(contactLight,vec3(.09,.12,.073)*channelBankBroadOptical*bankBreakup*uBankContact);
       }
+      // Mud Dogs' broad optical lap follows its existing physical bank wave.
+      // Use local polar gradients rather than differentiating the atan seam.
+      if(uRootSiteCount>.5){
+        float swampLapPhase=bankRadius*55.-uTime*2.15-1.7
+          +.43*sin(bankAngle*7.+uTime*.27)-(bankRadius-.90)*37.;
+        vec2 swampLapGradient=36.*bankDelta/max(length(bankDelta),.00001)
+          +(.43*7./13.)*cos(bankAngle*7.+uTime*.27)*bankBreakGradient;
+        float swampLapFootprint=abs(dot(swampLapGradient,dFdx(vUv)))
+          +abs(dot(swampLapGradient,dFdy(vUv)));
+        float swampLapCrest=pow(max(sin(swampLapPhase),0.),2.)
+          *(1.-smoothstep(.35,1.15,swampLapFootprint));
+        float swampLapBreak=.55+.45*sin(bankAngle*11.-uTime*.43);
+        swampLapBreak=mix(swampLapBreak,.55,smoothstep(.35,1.15,bankBreakFootprint*11./13.));
+        float swampLapHold=smoothstep(.76,.84,bankRadius)
+          *(1.-smoothstep(.94,.99,bankRadius));
+        float swampLapOptical=.32*swampLapCrest*swampLapBreak*swampLapHold;
+        contactLight=max(contactLight,vec3(.09,.12,.073)*swampLapOptical*uBankContact);
+      }
       // Illustrative surface reflectance grows at grazing view angles.
       // Camera-facing tint affects only the EXISTING wetland material branch;
       // no water boundary, current, clock input, or lighting authority changes.
