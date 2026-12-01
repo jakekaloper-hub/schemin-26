@@ -59,3 +59,15 @@ class VisualRenderInputTests(unittest.TestCase):
         with patch.object(c,"read",side_effect=mutate):
             with self.assertRaisesRegex(ValueError,"conditional scene drift"):
                 c.compile_visual(c.ROOT)
+
+    def test_targeted_repairs_are_effective(self):
+        p=self.result["packets"]
+        self.assertIn("private business meeting",p[1]["exact_reader_copy"]["body"])
+        self.assertIn("After three straight losses",p[31]["exact_reader_copy"]["body"])
+        self.assertEqual(p[31]["special_direction"]["display_copy"],p[31]["exact_reader_copy"]["body"])
+        self.assertEqual([x["id"] for x in p[0]["special_direction"]["auditions"]],list("ABCDE"))
+        self.assertIn("case is closed",p[11]["composition"])
+        self.assertEqual(p[21]["exact_reader_copy"]["historical_player_panel"]["points"],"17.20")
+        self.assertIn("−13.5",p[21]["exact_reader_copy"]["private_ticket_label"])
+        self.assertEqual(len(p[27]["exact_reader_copy"]["rows"]["completed_events"]),18)
+        self.assertTrue(all(x["status"]=="complete" for x in p[27]["exact_reader_copy"]["rows"]["completed_events"]))

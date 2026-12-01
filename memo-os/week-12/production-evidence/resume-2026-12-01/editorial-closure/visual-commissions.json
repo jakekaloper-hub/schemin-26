@@ -45,7 +45,7 @@
       "visual_family": "Cover reveal",
       "visual_direction": "P23 later public reveal, foreground Belt Keeper holds separate strip and card, middle records desk, rear map wall in existing League Chamber proposal. Tight medium portrait with both hands and Belt legible; no throne, tribunal banners, castle, or unrelated architecture. Historical visual control: match the published Week 10 League Chamber rain-wet stone arcade, lamps and working civic character; use the registered records desk/map wall only within an accepted camera. Do not reproduce old lettering or invent a grand tribunal.",
       "lettering_direction": "Portrait hero; reserved masthead/deck above and exact body plus separate Week12 result below. Scorecard and removable strip are individually typeset; no generated numerals.",
-      "continuity_rule": "P23 public-reveal scene key; not the private archive.",
+      "continuity_rule": "P23 public-reveal scene key; not the private archive. Five recovery treatments A–E control current audition queue; supersede historic three-treatment plan without changing concept.",
       "source_copy_preserved": true,
       "character_references": [
         {
@@ -710,9 +710,9 @@
       "page_id": "W12-P12",
       "page_source_sha256": "3fc121afe190c76faa0b16012eff3f5199792d30c1b03cddc0d49c2ab51f698a",
       "visual_family": "Swamp arrival",
-      "visual_direction": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank.",
+      "visual_direction": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank. The fitted crossbow case is closed from arrival onward; do not depict an open case.",
       "lettering_direction": "Setup masthead, body, image emphasizes distinct hulls and bank; no final score.",
-      "continuity_rule": "G02 arrival; crossbow stays cased aboard.",
+      "continuity_rule": "Case closed throughout arrival and landing; three heads look toward the closed case. No weapon drawn. Two distinct boats, fixed dock and pale plank. Earlier open-case/closing shot directions are historical, not active.",
       "source_copy_preserved": true,
       "character_references": [
         {
@@ -789,9 +789,9 @@
       "page_id": "W12-P13",
       "page_source_sha256": "8192fef96807c93977b04a09a470eb736b4be787ff816074808f7b5f99bb1ef1",
       "visual_family": "Swamp pressure",
-      "visual_direction": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank.",
+      "visual_direction": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank. All heads glance toward the already closed case; no opening or closing action.",
       "lettering_direction": "Action hero with optional detail of rope/plank; full body text, no result yet.",
-      "continuity_rule": "G02 pressure; no crossbow drawn or second Snake body.",
+      "continuity_rule": "Case closed throughout arrival and landing; three heads look toward the closed case. No weapon drawn. Two distinct boats, fixed dock and pale plank. Earlier open-case/closing shot directions are historical, not active.",
       "source_copy_preserved": true,
       "character_references": [
         {
@@ -1459,7 +1459,7 @@
       "page_source_sha256": "89fae291b52915ef3f8294cdb730f08dd708f8448cc3f9a08a476aa8872deaa8",
       "visual_family": "Private archive negotiation",
       "visual_direction": "Same lamp/desk/office: Austin lifts caption, real Week4 score, separately unfolds losing Week11 ticket; sealed envelope remains on Babb's desk.",
-      "lettering_direction": "Private image with deterministic separate historical box score and ticket details only from selected shots; preserve all current body.",
+      "lettering_direction": "Private scene: exact Week 4 historical scorecard, separate Jameson Williams 17.20-point Week 4 starter inset and Week 11 Austin Byars The LLC −13.5 $14.00 losing ticket. No envelope lettering or disclosure on P23.",
       "continuity_rule": "G05 private scene; never present deal as real wrongdoing.",
       "source_copy_preserved": true,
       "character_references": [
@@ -1879,9 +1879,9 @@
       "page_id": "W12-P28",
       "page_source_sha256": "9b37c9d90e01728db7a47ce9d493750bba673bf332316ffd483febd5ee2a5a46",
       "visual_family": "Transactions",
-      "visual_direction": "Editorial transaction ledger with three categories and counts; no simulated trade handshake, generic player portraits or fictional completed deal.",
-      "lettering_direction": "18 completed / 24 captured / 6 excluded clearly distinguished; exact categories and copy. Detailed rows not implied beyond verified source.",
-      "continuity_rule": "No trade completed; latest event IDs not independently recaptured.",
+      "visual_direction": "Editorial ledger grouped by franchise; show all 18 completed event rows (13 free-agent acquisitions, three executed waivers, two standalone drops). Separate add/drop legs; omit six non-completed rows.",
+      "lettering_direction": "24 captured, 18 complete, six excluded; exact team/player names and transaction type; retain editorial body. Actual phone fit must be retested.",
+      "continuity_rule": "Source-bound current 18 rows; do not infer trades or pending outcomes. Dense event ledger needs native copyfit.",
       "source_copy_preserved": true,
       "character_references": [],
       "source_selected_shots": [],
@@ -2043,5 +2043,9 @@
   "transaction_category_source": {
     "path": "memo-os/week-12/production-evidence/pre-png-audit-2026-11-30/transactions_reconciliation.json",
     "sha256": "29a67c30cb5a14c361cbee4b41037fb29936bb33b932f554244cc5f8a0d10a83"
+  },
+  "targeted_amendments": {
+    "path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/targeted-production-amendments.json",
+    "sha256": "fde618679073ccab980fa7cef48f3cadab8d87f5e699ff6347c88a23b90ace22"
   }
 }

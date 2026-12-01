@@ -2,7 +2,7 @@
   "schema": "schemin.week12.effective.visual.render.inputs.v1",
   "status": "VISUAL_COMMISSION_BOUND__GENERATION_HOLD",
   "preflight_sha256": "9a5157bd6589a9cb1ee8e20437525117522f8ebc9c20450ecbc50f55ad406f3e",
-  "visual_commission_sha256": "2d22c855ba7f11faf6465b946a9744d3b2e7f474a3cc78ce0378beafb69cd25b",
+  "visual_commission_sha256": "3f95306a8327744a8bdbf6f466b7e828a28116234ac0731082438fea60a09d3d",
   "packets": [
     {
       "page_id": "W12-P01",
@@ -124,7 +124,7 @@
       "provider_submission_allowed": false,
       "render_authorized": false,
       "special_direction": {
-        "status": "PREPARED_NOT_GENERATED_NOT_SELECTED",
+        "status": "FIVE_RECOVERY_TREATMENTS_PREPARED_NOT_SELECTED",
         "cover_subject": "His Majesty’s Blood; House of Lies, genuine Week 4 scorecard 177.32–138.87, fictional HOUSE VICTORY caption, Belt retained; private deal and envelope excluded",
         "format": "1080×1920 PNG portrait",
         "source_copy": "editorial-closure/complete-reader-copy.json#/pages/0",
@@ -138,22 +138,33 @@
           {
             "id": "A",
             "name": "Grand Chronicle",
-            "visual_treatment": "Restrained bronze/gold accents, deep autumn neutrals, stately serif typography, monumental cinematic realism, structured text fields."
+            "visual_treatment": "Monumental serif, restrained bronze/gold, autumn neutrals, architectural hierarchy."
           },
           {
             "id": "B",
             "name": "Heritage Editorial",
-            "visual_treatment": "Warm ivory and burgundy, print-like editorial hierarchy, refined typography, photographic hero framed by generous margins."
+            "visual_treatment": "Warm ivory and burgundy, print-like editorial framing, generous margins."
           },
           {
             "id": "C",
             "name": "Cinematic Prestige",
-            "visual_treatment": "Full-bleed cinematic hero, high contrast autumn atmosphere, understated ornamentation, strong protected headline and manuscript zones."
+            "visual_treatment": "Full-bleed photographic hero, restrained typography, dramatic negative space."
+          },
+          {
+            "id": "D",
+            "name": "Gothic Tribunal",
+            "visual_treatment": "Cool stone, charcoal, narrow shafts of natural light, sober silver/ivory lettering, strong public-reveal silhouette."
+          },
+          {
+            "id": "E",
+            "name": "Autumn Noir",
+            "visual_treatment": "Restrained amber sidelight, deep brown/black, tight editorial typography, documentary investigative atmosphere."
           }
         ],
-        "selection": "Commissioner chooses after eligible cover auditions. Then derive shell from selected reference and test a story folio and data-heavy P33 before scaling.",
+        "selection": "One controlled A audition first, inspect before B–E; Commissioner selects only after eligible auditions.",
         "native_render_authorized": false
       },
+      "targeted_amendment_sha256": "fde618679073ccab980fa7cef48f3cadab8d87f5e699ff6347c88a23b90ace22",
       "source_selected_shots": [],
       "visual_commission": {
         "page_id": "W12-P01",
@@ -161,7 +172,7 @@
         "visual_family": "Cover reveal",
         "visual_direction": "P23 later public reveal, foreground Belt Keeper holds separate strip and card, middle records desk, rear map wall in existing League Chamber proposal. Tight medium portrait with both hands and Belt legible; no throne, tribunal banners, castle, or unrelated architecture. Historical visual control: match the published Week 10 League Chamber rain-wet stone arcade, lamps and working civic character; use the registered records desk/map wall only within an accepted camera. Do not reproduce old lettering or invent a grand tribunal.",
         "lettering_direction": "Portrait hero; reserved masthead/deck above and exact body plus separate Week12 result below. Scorecard and removable strip are individually typeset; no generated numerals.",
-        "continuity_rule": "P23 public-reveal scene key; not the private archive.",
+        "continuity_rule": "P23 public-reveal scene key; not the private archive. Five recovery treatments A–E control current audition queue; supersede historic three-treatment plan without changing concept.",
         "source_copy_preserved": true,
         "character_references": [
           {
@@ -249,7 +260,7 @@
       "exact_reader_copy": {
         "headline": "The Weight of the Table",
         "deck": "Opening Drive",
-        "body": "Thanksgiving was supposed to be about gratitude. Instead, we got an underground business meeting, a birthday burger with a scorecard, and an eliminated dog carrying a towel. His Majesty’s Blood and Dr. Duckhook both broke two hundred. D0nkey K0ng, Three Dreaded Snake, Slob on my Dobb and Seven Deadly Chins also won. Excellent material for a group chat. Less excellent for Mud Dogs."
+        "body": "Thanksgiving was supposed to be about gratitude. Instead, we got an private business meeting, a birthday burger with a scorecard, and an eliminated dog carrying a towel. His Majesty’s Blood and Dr. Duckhook both broke two hundred. D0nkey K0ng, Three Dreaded Snake, Slob on my Dobb and Seven Deadly Chins also won. Excellent material for a group chat. Less excellent for Mud Dogs."
       },
       "character_reference_candidates": [],
       "selected_visual_branch": null,
@@ -275,6 +286,7 @@
       "shell": "UNSELECTED",
       "provider_submission_allowed": false,
       "render_authorized": false,
+      "targeted_amendment_sha256": "fde618679073ccab980fa7cef48f3cadab8d87f5e699ff6347c88a23b90ace22",
       "source_selected_shots": [],
       "visual_commission": {
         "page_id": "W12-P02",
@@ -1949,7 +1961,7 @@
         {
           "id": "effective-commission",
           "shot": "Swamp arrival",
-          "direction": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank."
+          "direction": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank. The fitted crossbow case is closed from arrival onward; do not depict an open case."
         }
       ],
       "scene_context": {
@@ -1991,7 +2003,7 @@
           }
         ]
       },
-      "composition": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank.",
+      "composition": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank. The fitted crossbow case is closed from arrival onward; do not depict an open case.",
       "required_qa": [
         "FACT_WHERE_APPLICABLE",
         "CHARACTER_WHERE_APPLICABLE",
@@ -2010,6 +2022,7 @@
       "shell": "UNSELECTED",
       "provider_submission_allowed": false,
       "render_authorized": false,
+      "targeted_amendment_sha256": "fde618679073ccab980fa7cef48f3cadab8d87f5e699ff6347c88a23b90ace22",
       "source_selected_shots": [
         {
           "id": "arrive",
@@ -2026,9 +2039,9 @@
         "page_id": "W12-P12",
         "page_source_sha256": "3fc121afe190c76faa0b16012eff3f5199792d30c1b03cddc0d49c2ab51f698a",
         "visual_family": "Swamp arrival",
-        "visual_direction": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank.",
+        "visual_direction": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank. The fitted crossbow case is closed from arrival onward; do not depict an open case.",
         "lettering_direction": "Setup masthead, body, image emphasizes distinct hulls and bank; no final score.",
-        "continuity_rule": "G02 arrival; crossbow stays cased aboard.",
+        "continuity_rule": "Case closed throughout arrival and landing; three heads look toward the closed case. No weapon drawn. Two distinct boats, fixed dock and pale plank. Earlier open-case/closing shot directions are historical, not active.",
         "source_copy_preserved": true,
         "character_references": [
           {
@@ -2142,7 +2155,7 @@
         {
           "id": "effective-commission",
           "shot": "Swamp pressure",
-          "direction": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank."
+          "direction": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank. All heads glance toward the already closed case; no opening or closing action."
         }
       ],
       "scene_context": {
@@ -2184,7 +2197,7 @@
           }
         ]
       },
-      "composition": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank.",
+      "composition": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank. All heads glance toward the already closed case; no opening or closing action.",
       "required_qa": [
         "FACT_WHERE_APPLICABLE",
         "CHARACTER_WHERE_APPLICABLE",
@@ -2203,6 +2216,7 @@
       "shell": "UNSELECTED",
       "provider_submission_allowed": false,
       "render_authorized": false,
+      "targeted_amendment_sha256": "fde618679073ccab980fa7cef48f3cadab8d87f5e699ff6347c88a23b90ace22",
       "source_selected_shots": [
         {
           "id": "wake",
@@ -2219,9 +2233,9 @@
         "page_id": "W12-P13",
         "page_source_sha256": "8192fef96807c93977b04a09a470eb736b4be787ff816074808f7b5f99bb1ef1",
         "visual_family": "Swamp pressure",
-        "visual_direction": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank.",
+        "visual_direction": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank. All heads glance toward the already closed case; no opening or closing action.",
         "lettering_direction": "Action hero with optional detail of rope/plank; full body text, no result yet.",
-        "continuity_rule": "G02 pressure; no crossbow drawn or second Snake body.",
+        "continuity_rule": "Case closed throughout arrival and landing; three heads look toward the closed case. No weapon drawn. Two distinct boats, fixed dock and pale plank. Earlier open-case/closing shot directions are historical, not active.",
         "source_copy_preserved": true,
         "character_references": [
           {
@@ -3812,7 +3826,13 @@
           "caption": "HOUSE VICTORY",
           "caption_is_fictional": true
         },
-        "private_ticket_label": "Week 11 — Austin Byars — The LLC — $14.00 stake (lost)"
+        "private_ticket_label": "Week 11 — Austin Byars — The LLC −13.5 — $14.00 stake (lost)",
+        "historical_player_panel": {
+          "week": 4,
+          "team": "His Majesty's Blood",
+          "player": "Jameson Williams",
+          "points": "17.20"
+        }
       },
       "character_reference_candidates": [
         {
@@ -3896,6 +3916,7 @@
       "shell": "UNSELECTED",
       "provider_submission_allowed": false,
       "render_authorized": false,
+      "targeted_amendment_sha256": "fde618679073ccab980fa7cef48f3cadab8d87f5e699ff6347c88a23b90ace22",
       "source_selected_shots": [
         {
           "id": "strip",
@@ -3918,7 +3939,7 @@
         "page_source_sha256": "89fae291b52915ef3f8294cdb730f08dd708f8448cc3f9a08a476aa8872deaa8",
         "visual_family": "Private archive negotiation",
         "visual_direction": "Same lamp/desk/office: Austin lifts caption, real Week4 score, separately unfolds losing Week11 ticket; sealed envelope remains on Babb's desk.",
-        "lettering_direction": "Private image with deterministic separate historical box score and ticket details only from selected shots; preserve all current body.",
+        "lettering_direction": "Private scene: exact Week 4 historical scorecard, separate Jameson Williams 17.20-point Week 4 starter inset and Week 11 Austin Byars The LLC −13.5 $14.00 losing ticket. No envelope lettering or disclosure on P23.",
         "continuity_rule": "G05 private scene; never present deal as real wrongdoing.",
         "source_copy_preserved": true,
         "character_references": [
@@ -4981,7 +5002,200 @@
             "executed_waiver": 3,
             "standalone_drop": 2
           },
-          "completed_trade_count_at_source_cutoff": 0
+          "completed_trade_count_at_source_cutoff": 0,
+          "completed_events": [
+            {
+              "team": "Three Dreaded Snake",
+              "type": "add",
+              "added": [
+                "Tyler Allgeier"
+              ],
+              "dropped": [],
+              "status": "complete"
+            },
+            {
+              "team": "Three Dreaded Snake",
+              "type": "drop",
+              "added": [],
+              "dropped": [
+                "Wan'Dale Robinson"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "The Chili Cheesers",
+              "type": "add",
+              "added": [
+                "Geno Smith"
+              ],
+              "dropped": [
+                "Cam Ward"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "His Majesty's Blood",
+              "type": "add",
+              "added": [
+                "Sam Darnold"
+              ],
+              "dropped": [],
+              "status": "complete"
+            },
+            {
+              "team": "Seven Deadly Chins",
+              "type": "add",
+              "added": [
+                "Pat Bryant"
+              ],
+              "dropped": [
+                "Roman Wilson"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "Seven Deadly Chins",
+              "type": "add",
+              "added": [
+                "Brian Thomas Jr."
+              ],
+              "dropped": [
+                "Ja'Kobi Lane"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "Dr. Duckhook",
+              "type": "add",
+              "added": [
+                "Deshaun Watson"
+              ],
+              "dropped": [
+                "Bryce Young"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "El Niño",
+              "type": "add",
+              "added": [
+                "Evan Engram"
+              ],
+              "dropped": [
+                "Juwan Johnson"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "ObiWan Jacoby",
+              "type": "add",
+              "added": [
+                "Mack Hollins"
+              ],
+              "dropped": [
+                "Austin Ekeler"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "Dr. Duckhook",
+              "type": "add",
+              "added": [
+                "Brandon Aiyuk"
+              ],
+              "dropped": [
+                "Elic Ayomanor"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "Dr. Duckhook",
+              "type": "add",
+              "added": [
+                "Bryce Young"
+              ],
+              "dropped": [
+                "De'Zhaun Stribling"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "Dr. Duckhook",
+              "type": "add",
+              "added": [
+                "Tai Felton"
+              ],
+              "dropped": [
+                "Myles Price"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "Three Dreaded Snake",
+              "type": "add",
+              "added": [
+                "Ted Hurst III"
+              ],
+              "dropped": [
+                "Dalton Schultz"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "Three Dreaded Snake",
+              "type": "add",
+              "added": [
+                "Kaleb Johnson"
+              ],
+              "dropped": [
+                "Emari Demercado"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "ObiWan Jacoby",
+              "type": "waiver",
+              "added": [
+                "Austin Ekeler"
+              ],
+              "dropped": [
+                "Mack Hollins"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "His Majesty's Blood",
+              "type": "waiver",
+              "added": [
+                "Justice Hill"
+              ],
+              "dropped": [
+                "Lions D/ST"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "ObiWan Jacoby",
+              "type": "waiver",
+              "added": [
+                "Jack Bech"
+              ],
+              "dropped": [
+                "Chargers D/ST"
+              ],
+              "status": "complete"
+            },
+            {
+              "team": "Slob on my Dobb",
+              "type": "drop",
+              "added": [],
+              "dropped": [
+                "Cade Otton"
+              ],
+              "status": "complete"
+            }
+          ],
+          "latest_observation": "Flaim ESPN structured mTransactions2, explicit matchup week 12, December 1 refresh"
         }
       },
       "character_reference_candidates": [],
@@ -4990,7 +5204,7 @@
       "scene_context": {
         "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
       },
-      "composition": "Editorial transaction ledger with three categories and counts; no simulated trade handshake, generic player portraits or fictional completed deal.",
+      "composition": "Editorial ledger grouped by franchise; show all 18 completed event rows (13 free-agent acquisitions, three executed waivers, two standalone drops). Separate add/drop legs; omit six non-completed rows.",
       "required_qa": [
         "FACT_WHERE_APPLICABLE",
         "CHARACTER_WHERE_APPLICABLE",
@@ -5008,14 +5222,15 @@
       "shell": "UNSELECTED",
       "provider_submission_allowed": false,
       "render_authorized": false,
+      "targeted_amendment_sha256": "fde618679073ccab980fa7cef48f3cadab8d87f5e699ff6347c88a23b90ace22",
       "source_selected_shots": [],
       "visual_commission": {
         "page_id": "W12-P28",
         "page_source_sha256": "9b37c9d90e01728db7a47ce9d493750bba673bf332316ffd483febd5ee2a5a46",
         "visual_family": "Transactions",
-        "visual_direction": "Editorial transaction ledger with three categories and counts; no simulated trade handshake, generic player portraits or fictional completed deal.",
-        "lettering_direction": "18 completed / 24 captured / 6 excluded clearly distinguished; exact categories and copy. Detailed rows not implied beyond verified source.",
-        "continuity_rule": "No trade completed; latest event IDs not independently recaptured.",
+        "visual_direction": "Editorial ledger grouped by franchise; show all 18 completed event rows (13 free-agent acquisitions, three executed waivers, two standalone drops). Separate add/drop legs; omit six non-completed rows.",
+        "lettering_direction": "24 captured, 18 complete, six excluded; exact team/player names and transaction type; retain editorial body. Actual phone fit must be retested.",
+        "continuity_rule": "Source-bound current 18 rows; do not infer trades or pending outcomes. Dense event ledger needs native copyfit.",
         "source_copy_preserved": true,
         "character_references": [],
         "source_selected_shots": [],
@@ -5594,7 +5809,7 @@
       "exact_reader_copy": {
         "headline": "The Battle for the Seventh Seat",
         "deck": "Week 13 · Game of the Week",
-        "body": "Red won by ninety-one in Week Two. Three losses later, he visits seventh-place Chili. Probably not bringing a hostess gift.",
+        "body": "Red won by ninety-one in Week Two. After three straight losses, he visits seventh-place Chili. Probably not bringing a hostess gift.",
         "rows": [
           {
             "week": 13,
@@ -5690,9 +5905,9 @@
       "special_direction": {
         "status": "FOUNDER_MATCHUP_APPROVED_TEASER_AND_SITE_STAGING_PROPOSED",
         "headline": "The Battle for the Seventh Seat",
-        "display_copy": "Red won by ninety-one in Week Two. Three losses later, he visits seventh-place Chili. Probably not bringing a hostess gift.",
+        "display_copy": "Red won by ninety-one in Week Two. After three straight losses, he visits seventh-place Chili. Probably not bringing a hostess gift.",
         "fixture_copy": "Week 13 · Visitors listed first\nObiWan Jacoby at Mud Dogs\nD0nkey K0ng at Three Dreaded Snake\nDr. Duckhook at Slob on my Dobb\nRed Leopards at The Chili Cheesers\nHis Majesty’s Blood at El Niño\nThe LLC at Seven Deadly Chins",
-        "combined_word_count": 68,
+        "combined_word_count": 69,
         "page_budget": 75,
         "placement": "W12-P32 full-width hero feature above compact six-fixture list; P31 owns odds and projections. Existing 34 folios unchanged.",
         "week13": {
@@ -5745,6 +5960,7 @@
         "composition_proof": "GEOMETRY_PASS_PLACEHOLDER_ONLY",
         "visual_refinement": "Separate motivated dusk and warm pit light, clear rival silhouettes and readable Dark Horse; no action outcome, no new architecture."
       },
+      "targeted_amendment_sha256": "fde618679073ccab980fa7cef48f3cadab8d87f5e699ff6347c88a23b90ace22",
       "source_selected_shots": [],
       "visual_commission": {
         "page_id": "W12-P32",

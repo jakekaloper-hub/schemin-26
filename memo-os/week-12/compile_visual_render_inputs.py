@@ -45,6 +45,15 @@ def compile_visual(root):
     need(len({x["visual_direction"] for x in v["pages"]})==34,"generic duplicate visual commissions")
     rankrefs=[a["id"] for n in (4,5) for a in v["pages"][n]["character_references"]]
     need(len(rankrefs)==len(set(rankrefs))==12,"rank portrait coverage")
+    amendments=read(root/v["targeted_amendments"]["path"])
+    need(amendments["source_preflight"]["sha256"]==sha(root/BASE),"amendment baseline drift")
+    for ref in refs_in(amendments):verify_ref(root,ref)
+    tx=read(root/amendments["source_transactions"]["path"])
+    need(len(tx["completed_rows"])==18 and tx["returned_rows"]==24 and not tx["truncated"],"transaction coverage")
+    need(all(x["status"]=="complete" for x in tx["completed_rows"]),"noncompleted transaction")
+    need({k:sum(x["type"]==k for x in tx["completed_rows"]) for k in ("add","waiver","drop")}=={"add":13,"waiver":3,"drop":2},"transaction categories")
+    recovery=read(root/amendments["source_five_auditions"]["path"])
+    need([x["request_id"][-1] for x in recovery["requests"]]==list("ABCDE"),"five audition queue")
     sports=read(root/v["sports_source"]["path"])
     names={x["team_id"]:x["team"] for x in sports["standings"]}
     packets=[]
@@ -57,12 +66,28 @@ def compile_visual(root):
             need(q["location"]["parent"] and q["location"]["packet"] and not q["location"]["provider_environment_mount"],"unresolved scene source")
         out=copy.deepcopy(p)
         out["composition"]=q["visual_direction"]
+        change=amendments["copy_amendments"].get(p["page_id"])
+        if change:
+            original=out["exact_reader_copy"]["body"]
+            need(original.count(change["old"])==1 and original.replace(change["old"],change["new"])==change["body"],"copy amendment drift")
+            out["exact_reader_copy"]["body"]=change["body"]
+            if n==32:
+                out["special_direction"]["display_copy"]=change["body"]
+                out["special_direction"]["combined_word_count"]=len((out["special_direction"]["headline"]+" "+change["body"]+" "+out["special_direction"]["fixture_copy"]).split())
+                need(out["special_direction"]["combined_word_count"]<=75,"teaser word budget")
+        if n==1:
+            out["special_direction"]["auditions"]=[{"id":x["request_id"][-1],"name":x["name"],"visual_treatment":x["prompt"].split(" Visual treatment:")[-1].strip()} for x in recovery["requests"]]
+            out["special_direction"]["status"]="FIVE_RECOVERY_TREATMENTS_PREPARED_NOT_SELECTED"
+            out["special_direction"]["selection"]="One controlled A audition first, inspect before B–E; Commissioner selects only after eligible auditions."
+        if change or n in (1,12,13,22,28):
+            out["targeted_amendment_sha256"]=sha(root/v["targeted_amendments"]["path"])
         if 9<=n<=26:
             g=sports["games"][(n-9)//3]
             out["exact_reader_copy"]["matchup_masthead"]=g["sides"]["away"]["team"]+" at "+g["sides"]["home"]["team"]
         if n==22:
             out["exact_reader_copy"]["historical_score_panel"]=b["packets"][22]["exact_reader_copy"]["historical_score_panel"]
-            out["exact_reader_copy"]["private_ticket_label"]="Week 11 — Austin Byars — The LLC — $14.00 stake (lost)"
+            out["exact_reader_copy"]["private_ticket_label"]=amendments["P22"]["private_ticket_label"]
+            out["exact_reader_copy"]["historical_player_panel"]=amendments["P22"]["historical_player_panel"]
         if n==27:
             for key in ("starter_leaders","bench_highlights"):
                 for row in out["exact_reader_copy"]["rows"][key]:
@@ -71,6 +96,8 @@ def compile_visual(root):
             t=read(root/v["transaction_category_source"]["path"])["confirmed_completed"]
             out["exact_reader_copy"]["rows"]["category_counts"]=t["by_type"]
             out["exact_reader_copy"]["rows"]["completed_trade_count_at_source_cutoff"]=t["trade_events_in_matched_completed_subset"]
+            out["exact_reader_copy"]["rows"]["completed_events"]=tx["completed_rows"]
+            out["exact_reader_copy"]["rows"]["latest_observation"]=tx["source"]
         out["character_reference_candidates"]=q["character_references"]
         out["scene_context"]=q["location"] if n!=23 else {"private_scene":q["location"],"later_public_scene":q["public_scene"],"temporal_cut_required":True}
         out["selected_shots"]= [{"id":"effective-commission","shot":q["visual_family"],"direction":q["visual_direction"]}] if 9<=n<=26 else []

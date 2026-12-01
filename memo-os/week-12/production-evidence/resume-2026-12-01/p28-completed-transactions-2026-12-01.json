@@ -1,0 +1,207 @@
+{
+  "source": "Flaim ESPN structured mTransactions2, explicit matchup week 12, December 1 refresh",
+  "week": 12,
+  "league_id": "1417621",
+  "returned_rows": 24,
+  "truncated": false,
+  "limitations": {},
+  "completed_count": 18,
+  "excluded_status_counts": {
+    "failed": 3,
+    "pending": 2,
+    "canceled": 1
+  },
+  "completed_rows": [
+    {
+      "team": "Three Dreaded Snake",
+      "type": "add",
+      "added": [
+        "Tyler Allgeier"
+      ],
+      "dropped": [],
+      "status": "complete"
+    },
+    {
+      "team": "Three Dreaded Snake",
+      "type": "drop",
+      "added": [],
+      "dropped": [
+        "Wan'Dale Robinson"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "The Chili Cheesers",
+      "type": "add",
+      "added": [
+        "Geno Smith"
+      ],
+      "dropped": [
+        "Cam Ward"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "His Majesty's Blood",
+      "type": "add",
+      "added": [
+        "Sam Darnold"
+      ],
+      "dropped": [],
+      "status": "complete"
+    },
+    {
+      "team": "Seven Deadly Chins",
+      "type": "add",
+      "added": [
+        "Pat Bryant"
+      ],
+      "dropped": [
+        "Roman Wilson"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "Seven Deadly Chins",
+      "type": "add",
+      "added": [
+        "Brian Thomas Jr."
+      ],
+      "dropped": [
+        "Ja'Kobi Lane"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "Dr. Duckhook",
+      "type": "add",
+      "added": [
+        "Deshaun Watson"
+      ],
+      "dropped": [
+        "Bryce Young"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "El Niño",
+      "type": "add",
+      "added": [
+        "Evan Engram"
+      ],
+      "dropped": [
+        "Juwan Johnson"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "ObiWan Jacoby",
+      "type": "add",
+      "added": [
+        "Mack Hollins"
+      ],
+      "dropped": [
+        "Austin Ekeler"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "Dr. Duckhook",
+      "type": "add",
+      "added": [
+        "Brandon Aiyuk"
+      ],
+      "dropped": [
+        "Elic Ayomanor"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "Dr. Duckhook",
+      "type": "add",
+      "added": [
+        "Bryce Young"
+      ],
+      "dropped": [
+        "De'Zhaun Stribling"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "Dr. Duckhook",
+      "type": "add",
+      "added": [
+        "Tai Felton"
+      ],
+      "dropped": [
+        "Myles Price"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "Three Dreaded Snake",
+      "type": "add",
+      "added": [
+        "Ted Hurst III"
+      ],
+      "dropped": [
+        "Dalton Schultz"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "Three Dreaded Snake",
+      "type": "add",
+      "added": [
+        "Kaleb Johnson"
+      ],
+      "dropped": [
+        "Emari Demercado"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "ObiWan Jacoby",
+      "type": "waiver",
+      "added": [
+        "Austin Ekeler"
+      ],
+      "dropped": [
+        "Mack Hollins"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "His Majesty's Blood",
+      "type": "waiver",
+      "added": [
+        "Justice Hill"
+      ],
+      "dropped": [
+        "Lions D/ST"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "ObiWan Jacoby",
+      "type": "waiver",
+      "added": [
+        "Jack Bech"
+      ],
+      "dropped": [
+        "Chargers D/ST"
+      ],
+      "status": "complete"
+    },
+    {
+      "team": "Slob on my Dobb",
+      "type": "drop",
+      "added": [],
+      "dropped": [
+        "Cade Otton"
+      ],
+      "status": "complete"
+    }
+  ],
+  "scope": "Current read-only provider observation; source-reconciled aggregate from preceding ESPN comparison. No new independent event-ID parity or Steward acceptance inferred."
+}

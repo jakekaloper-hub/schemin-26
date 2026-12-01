@@ -1,0 +1,64 @@
+{
+  "status": "SCOPED_REPAIR_VERIFICATION_NOT_NATIVE_APPROVAL",
+  "directors": [
+    "the_closer",
+    "the_beat_writer",
+    "the_scout",
+    "the_umpire"
+  ],
+  "director_scope": "Modeled local consultations, not independent authority",
+  "staff_results": [
+    {
+      "staff": "InventoryAuditStaff",
+      "status": "succeeded",
+      "output": {
+        "expectedCount": 34,
+        "observedCount": 34,
+        "missing": [],
+        "unexpected": [],
+        "duplicates": [],
+        "aligned": true
+      }
+    },
+    {
+      "staff": "OutputReviewStaff",
+      "status": "succeeded",
+      "output": {
+        "passed": true,
+        "failures": [],
+        "requirementCount": 4,
+        "evidenceCount": 0
+      }
+    },
+    {
+      "staff": "CodeQualityStaff",
+      "status": "succeeded",
+      "output": {
+        "totalFilesScanned": 2,
+        "p0Files": [],
+        "warningFiles": [],
+        "p0Count": 0,
+        "warningCount": 0,
+        "thresholds": {
+          "warning": 500,
+          "p0": 1000
+        },
+        "reviewRequired": false
+      }
+    },
+    {
+      "staff": "SecretScanStaff",
+      "status": "succeeded",
+      "output": {
+        "filesScanned": 4,
+        "findings": [],
+        "findingCount": 0,
+        "safe": true,
+        "note": "Findings intentionally exclude matched secret values."
+      }
+    }
+  ],
+  "source_sha256": "08ea66204a766a827c430a7281f66bc92e0917ff6f3e674ccec05de7c7ca879a",
+  "local_tests": "32/32",
+  "render_authorized": 0
+}

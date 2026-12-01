@@ -6,6 +6,10 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## December 1 · Targeted folio corrections — current reader copy
+
+[Current amended manuscript](W12_CURRENT_READER_MANUSCRIPT_2026-12-01.md) · [Effective production inputs](production-evidence/resume-2026-12-01/editorial-closure/effective-visual-render-inputs.json) · [Targeted amendments](production-evidence/resume-2026-12-01/editorial-closure/targeted-production-amendments.json). The previous third-pass manuscript remains an immutable historical checkpoint; the effective inputs and amended manuscript control these seven corrected folios.
+
 ## December 1 · Full-issue visual recovery — current art handoff
 
 [34 effective visual render inputs](production-evidence/resume-2026-12-01/editorial-closure/effective-visual-render-inputs.json) · [Page-specific commissions and source benchmarks](production-evidence/resume-2026-12-01/editorial-closure/visual-commissions.json) · [Recovery disposition](production-evidence/resume-2026-12-01/editorial-closure/full-visual-recovery-receipt.json). These extend the current exact-copy packets, replace generic visual directions and bind P01 to the same proposed public scene as P23. All rendering remains held; these are not final visual clearances.
