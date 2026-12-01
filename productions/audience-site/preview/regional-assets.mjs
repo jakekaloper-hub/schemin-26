@@ -2162,6 +2162,18 @@ export function buildRegionalAssets(THREE, bindings, height) {
     }
     const geometry=new THREE.BufferGeometry();
     geometry.name='Candidate Jackson bounded golf-ground relief';
+    // Broad muted turf variation is illustrative, not an assertion of a
+    // maintained/cleaned course. Fade to the exact inherited base at the edge.
+    const colors=[];
+    for(let i=0;i<pos.length;i+=3){
+      const x=pos[i],y=pos[i+1],r2=x*x+y*y;
+      const hold=Math.max(0,1-r2)**2;
+      const band=.5+.5*Math.sin(13*(x*.36+y*.93)+index*.43);
+      const mottling=.5+.5*Math.sin(x*5.1-y*4.3+index*.91)*Math.cos(y*7.2+x*3.4);
+      const shade=hold*(.055+.16*band+.055*mottling);
+      colors.push(1-shade,1-shade*.94,1-shade*.82);
+    }
+    geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
     geometry.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
     geometry.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
     geometry.setIndex(indices);
@@ -2594,6 +2606,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
     for(let x=-3;x<=3;x+=1.5){jacksonWindowGlass(g,x,glass);box(g,x-.38,.78,2.16,.12,1.23,.06,roof);box(g,x+.38,.78,2.16,.12,1.23,.06,roof);}
     jacksonEntranceDoor(g,roof);for(let i=0;i<3;i++)jacksonEntranceStep(g,i,edge);
     // Candidate course massing does not certify a pristine post-contamination state.
+    grass.vertexColors=true; // Exclusive to the three existing course discs.
     for(let i=0;i<3;i++){
       const o=mesh(g,estateSculptedCourseGrass(i),grass,-4+i*4,.02,7.5+(i%2));
       o.name='Candidate Jackson sculpted course grass';
