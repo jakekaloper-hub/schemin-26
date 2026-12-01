@@ -806,6 +806,15 @@ export function buildRegionalAssets(THREE, bindings, height) {
       // Preserve broad pool foam while fading unresolved narrow radial crests.
       float ring=pow(max(moving,0.),10.)
         *(1.-smoothstep(.35,1.15,fwidth(plungeRingCoordinate)));
+      // Ambient pool glints follow the existing physical radial displacement.
+      // Keep the narrow ornamental ring and its ceiling; the independently
+      // filtered broader crest remains visible where the fine ring is unresolved.
+      float poolPhysicalRadius=length(p);
+      float poolPhysicalCoordinate=poolPhysicalRadius*29.-uTime*1.75+sin(vUv.x*13.)*.23;
+      float poolPhysicalCrest=pow(max(sin(poolPhysicalCoordinate),0.),2.)
+        *(1.-smoothstep(.35,1.15,fwidth(poolPhysicalCoordinate)));
+      float poolPhysicalHold=1.-smoothstep(.64,.96,poolPhysicalRadius);
+      ring=max(ring,.36*poolPhysicalCrest*poolPhysicalHold);
       float plungeCore=1.-smoothstep(.08,.45,r);
       float scatterPhaseX=p.x*34.+uTime*1.1;
       float scatterPhaseY=p.y*29.-uTime*.87;
