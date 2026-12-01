@@ -1,0 +1,304 @@
+{
+  "status": "STOPPED_BEFORE_SENTINEL__RENDERER_GATE_NOT_MET",
+  "source_request_sha256": "cbc08e2b6a72eb331e3827439fe508f9977748caa870ce5b9e3b492f6af31136",
+  "current_packet_sha256": "9a5157bd6589a9cb1ee8e20437525117522f8ebc9c20450ecbc50f55ad406f3e",
+  "source_incident_sha256": "8ef7b6332bd263fd23fe349b5d435558af9ad6debd10c8fb2a76de75de7b011b",
+  "ten_rejected_hashes_rechecked_in_current_conversation_container": true,
+  "reference_bytes_locally_verified": 3,
+  "canonical_subject": "CHAR-AUSTIN-BYARS",
+  "requests": [
+    {
+      "request_id": "W12-P01-RECOVERY-A",
+      "stage": "PREPARED_NOT_SUBMITTED__PROVIDER_HOLD",
+      "name": "Grand Chronicle",
+      "canvas": [
+        1080,
+        1920
+      ],
+      "prompt": "One integrated hyperreal portrait editorial cover, 1080 × 1920 native PNG target. His Majesty’s Blood, fully hooded red eyes, black armor, gold championship Belt and crimson-black cape, raises the fictional HOUSE VICTORY strip from the genuine Week 4 scorecard before the league. Use the three exact local reference assets only as identity inputs when the selected adapter can bind them. No human face, no exposed hair, no Babb secret office or private agreement, no envelope, no implication of real-world fraud. Existing League Chamber as proposed bounded setting, not approved new canon. Preserve the identical hero moment across variants. Image generation must reserve quiet lettering zones; exact reader text and scorecards are supplied separately for deterministic typesetting. Visual treatment: Monumental serif, restrained bronze/gold, autumn neutrals, architectural hierarchy.",
+      "exact_copy": {
+        "headline": "THE HOUSE OF LIES",
+        "deck": "The Reckoning · Week 12",
+        "body": "His Majesty’s Blood lifts a fictional caption from a very real scorecard. It’s hard to sell a victory when the other guy’s number is bigger.",
+        "score_panel": {
+          "chapter": "G05",
+          "winner": "His Majesty's Blood",
+          "away": "His Majesty's Blood",
+          "away_points": "223.14",
+          "home": "The LLC",
+          "home_points": "135.14",
+          "margin": "88.00"
+        },
+        "historical_score_panel": {
+          "His Majesty’s Blood": "177.32",
+          "The LLC": "138.87",
+          "week": 4,
+          "caption": "HOUSE VICTORY",
+          "caption_is_fictional": true
+        }
+      },
+      "reference_candidates": [
+        {
+          "role": "primary_identity",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "role": "approved_presentation",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3"
+        },
+        {
+          "role": "Commissioner_correction",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png",
+          "sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade"
+        }
+      ],
+      "copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+      "page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
+      "provider_subject_binding_verified": false,
+      "provider_submission_allowed": false,
+      "final_native_approval": false,
+      "sentinel": true
+    },
+    {
+      "request_id": "W12-P01-RECOVERY-B",
+      "stage": "PREPARED_NOT_SUBMITTED__PROVIDER_HOLD",
+      "name": "Heritage Editorial",
+      "canvas": [
+        1080,
+        1920
+      ],
+      "prompt": "One integrated hyperreal portrait editorial cover, 1080 × 1920 native PNG target. His Majesty’s Blood, fully hooded red eyes, black armor, gold championship Belt and crimson-black cape, raises the fictional HOUSE VICTORY strip from the genuine Week 4 scorecard before the league. Use the three exact local reference assets only as identity inputs when the selected adapter can bind them. No human face, no exposed hair, no Babb secret office or private agreement, no envelope, no implication of real-world fraud. Existing League Chamber as proposed bounded setting, not approved new canon. Preserve the identical hero moment across variants. Image generation must reserve quiet lettering zones; exact reader text and scorecards are supplied separately for deterministic typesetting. Visual treatment: Warm ivory and burgundy, print-like editorial framing, generous margins.",
+      "exact_copy": {
+        "headline": "THE HOUSE OF LIES",
+        "deck": "The Reckoning · Week 12",
+        "body": "His Majesty’s Blood lifts a fictional caption from a very real scorecard. It’s hard to sell a victory when the other guy’s number is bigger.",
+        "score_panel": {
+          "chapter": "G05",
+          "winner": "His Majesty's Blood",
+          "away": "His Majesty's Blood",
+          "away_points": "223.14",
+          "home": "The LLC",
+          "home_points": "135.14",
+          "margin": "88.00"
+        },
+        "historical_score_panel": {
+          "His Majesty’s Blood": "177.32",
+          "The LLC": "138.87",
+          "week": 4,
+          "caption": "HOUSE VICTORY",
+          "caption_is_fictional": true
+        }
+      },
+      "reference_candidates": [
+        {
+          "role": "primary_identity",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "role": "approved_presentation",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3"
+        },
+        {
+          "role": "Commissioner_correction",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png",
+          "sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade"
+        }
+      ],
+      "copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+      "page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
+      "provider_subject_binding_verified": false,
+      "provider_submission_allowed": false,
+      "final_native_approval": false,
+      "sentinel": false
+    },
+    {
+      "request_id": "W12-P01-RECOVERY-C",
+      "stage": "PREPARED_NOT_SUBMITTED__PROVIDER_HOLD",
+      "name": "Cinematic Prestige",
+      "canvas": [
+        1080,
+        1920
+      ],
+      "prompt": "One integrated hyperreal portrait editorial cover, 1080 × 1920 native PNG target. His Majesty’s Blood, fully hooded red eyes, black armor, gold championship Belt and crimson-black cape, raises the fictional HOUSE VICTORY strip from the genuine Week 4 scorecard before the league. Use the three exact local reference assets only as identity inputs when the selected adapter can bind them. No human face, no exposed hair, no Babb secret office or private agreement, no envelope, no implication of real-world fraud. Existing League Chamber as proposed bounded setting, not approved new canon. Preserve the identical hero moment across variants. Image generation must reserve quiet lettering zones; exact reader text and scorecards are supplied separately for deterministic typesetting. Visual treatment: Full-bleed photographic hero, restrained typography, dramatic negative space.",
+      "exact_copy": {
+        "headline": "THE HOUSE OF LIES",
+        "deck": "The Reckoning · Week 12",
+        "body": "His Majesty’s Blood lifts a fictional caption from a very real scorecard. It’s hard to sell a victory when the other guy’s number is bigger.",
+        "score_panel": {
+          "chapter": "G05",
+          "winner": "His Majesty's Blood",
+          "away": "His Majesty's Blood",
+          "away_points": "223.14",
+          "home": "The LLC",
+          "home_points": "135.14",
+          "margin": "88.00"
+        },
+        "historical_score_panel": {
+          "His Majesty’s Blood": "177.32",
+          "The LLC": "138.87",
+          "week": 4,
+          "caption": "HOUSE VICTORY",
+          "caption_is_fictional": true
+        }
+      },
+      "reference_candidates": [
+        {
+          "role": "primary_identity",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "role": "approved_presentation",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3"
+        },
+        {
+          "role": "Commissioner_correction",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png",
+          "sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade"
+        }
+      ],
+      "copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+      "page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
+      "provider_subject_binding_verified": false,
+      "provider_submission_allowed": false,
+      "final_native_approval": false,
+      "sentinel": false
+    },
+    {
+      "request_id": "W12-P01-RECOVERY-D",
+      "stage": "PREPARED_NOT_SUBMITTED__PROVIDER_HOLD",
+      "name": "Gothic Tribunal",
+      "canvas": [
+        1080,
+        1920
+      ],
+      "prompt": "One integrated hyperreal portrait editorial cover, 1080 × 1920 native PNG target. His Majesty’s Blood, fully hooded red eyes, black armor, gold championship Belt and crimson-black cape, raises the fictional HOUSE VICTORY strip from the genuine Week 4 scorecard before the league. Use the three exact local reference assets only as identity inputs when the selected adapter can bind them. No human face, no exposed hair, no Babb secret office or private agreement, no envelope, no implication of real-world fraud. Existing League Chamber as proposed bounded setting, not approved new canon. Preserve the identical hero moment across variants. Image generation must reserve quiet lettering zones; exact reader text and scorecards are supplied separately for deterministic typesetting. Visual treatment: Cool stone, charcoal, narrow shafts of natural light, sober silver/ivory lettering, strong public-reveal silhouette.",
+      "exact_copy": {
+        "headline": "THE HOUSE OF LIES",
+        "deck": "The Reckoning · Week 12",
+        "body": "His Majesty’s Blood lifts a fictional caption from a very real scorecard. It’s hard to sell a victory when the other guy’s number is bigger.",
+        "score_panel": {
+          "chapter": "G05",
+          "winner": "His Majesty's Blood",
+          "away": "His Majesty's Blood",
+          "away_points": "223.14",
+          "home": "The LLC",
+          "home_points": "135.14",
+          "margin": "88.00"
+        },
+        "historical_score_panel": {
+          "His Majesty’s Blood": "177.32",
+          "The LLC": "138.87",
+          "week": 4,
+          "caption": "HOUSE VICTORY",
+          "caption_is_fictional": true
+        }
+      },
+      "reference_candidates": [
+        {
+          "role": "primary_identity",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "role": "approved_presentation",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3"
+        },
+        {
+          "role": "Commissioner_correction",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png",
+          "sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade"
+        }
+      ],
+      "copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+      "page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
+      "provider_subject_binding_verified": false,
+      "provider_submission_allowed": false,
+      "final_native_approval": false,
+      "sentinel": false
+    },
+    {
+      "request_id": "W12-P01-RECOVERY-E",
+      "stage": "PREPARED_NOT_SUBMITTED__PROVIDER_HOLD",
+      "name": "Autumn Noir",
+      "canvas": [
+        1080,
+        1920
+      ],
+      "prompt": "One integrated hyperreal portrait editorial cover, 1080 × 1920 native PNG target. His Majesty’s Blood, fully hooded red eyes, black armor, gold championship Belt and crimson-black cape, raises the fictional HOUSE VICTORY strip from the genuine Week 4 scorecard before the league. Use the three exact local reference assets only as identity inputs when the selected adapter can bind them. No human face, no exposed hair, no Babb secret office or private agreement, no envelope, no implication of real-world fraud. Existing League Chamber as proposed bounded setting, not approved new canon. Preserve the identical hero moment across variants. Image generation must reserve quiet lettering zones; exact reader text and scorecards are supplied separately for deterministic typesetting. Visual treatment: Restrained amber sidelight, deep brown/black, tight editorial typography, documentary investigative atmosphere.",
+      "exact_copy": {
+        "headline": "THE HOUSE OF LIES",
+        "deck": "The Reckoning · Week 12",
+        "body": "His Majesty’s Blood lifts a fictional caption from a very real scorecard. It’s hard to sell a victory when the other guy’s number is bigger.",
+        "score_panel": {
+          "chapter": "G05",
+          "winner": "His Majesty's Blood",
+          "away": "His Majesty's Blood",
+          "away_points": "223.14",
+          "home": "The LLC",
+          "home_points": "135.14",
+          "margin": "88.00"
+        },
+        "historical_score_panel": {
+          "His Majesty’s Blood": "177.32",
+          "The LLC": "138.87",
+          "week": 4,
+          "caption": "HOUSE VICTORY",
+          "caption_is_fictional": true
+        }
+      },
+      "reference_candidates": [
+        {
+          "role": "primary_identity",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "role": "approved_presentation",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3"
+        },
+        {
+          "role": "Commissioner_correction",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png",
+          "sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade"
+        }
+      ],
+      "copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+      "page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
+      "provider_subject_binding_verified": false,
+      "provider_submission_allowed": false,
+      "final_native_approval": false,
+      "sentinel": false
+    }
+  ],
+  "submission_sequence": "A only after verified applicable authorization, actual prompt and attachment route; inspect actual A before B–E.",
+  "modeled_bullpen": {
+    "directors": [
+      "the_closer",
+      "the_umpire",
+      "the_pitching_coach"
+    ],
+    "receipt_sha256": "66206c8725fad5b36c46be374d616368f2dcc5810b19dc869bc0c01db7950136",
+    "scope": "Three local ConsultEngine advisory calls; not independent approval."
+  },
+  "provider_gate": {
+    "registered_route": "CURRENT_CHATGPT_IMAGE_RENDERER",
+    "status": "PROVIDER_CAPABILITY_BLOCKED",
+    "trusted_mount_hash_receipt": false,
+    "trusted_subject_binding_receipt": false,
+    "actual_reference_transfer_verified": false,
+    "actual_prompt_transfer_verified": false,
+    "alternate_routes": "Exposed external provider interfaces accept references but no approved trusted subject-binding adapter has been demonstrated; no external upload, credit spend or provider generation performed."
+  },
+  "sentinel_submitted": false,
+  "eligible_auditions": 0,
+  "global_shell": "UNSELECTED",
+  "native_render_authorized": 0
+}
