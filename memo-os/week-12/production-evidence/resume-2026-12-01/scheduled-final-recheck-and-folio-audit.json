@@ -1,0 +1,1008 @@
+{
+  "schema": "schemin26.week12.producer_recheck.v1",
+  "trace_id": "TRACE-S26-MEMO-20261201-1417621-RECHECK",
+  "work_key": "league=1417621/season=2026/week=12/final-recheck=2026-12-01",
+  "reviewed_head": "f2548a81c6e5c8d2f6ad74046c29c7e0f414851e",
+  "head_at_write_preflight": "f2548a81c6e5c8d2f6ad74046c29c7e0f414851e",
+  "request_contract": {
+    "class": "SCOPED_WEEK12_RESUME",
+    "deliverables": [
+      "Final result recheck",
+      "existing Steward assignment review",
+      "34-folio inventory and proof dispositions"
+    ],
+    "constraints": [
+      "V5.2-RC",
+      "No new issue or Thanksgiving special",
+      "No release or native generation before authorized gates",
+      "No Mercer"
+    ],
+    "source_policy": "Direct ESPN protected vault; Flaim corroboration; exact-head committed producer receipts; no raw public redistribution",
+    "required_domains": [
+      "League Data Platform",
+      "ECS",
+      "Data Release Steward",
+      "Editorial",
+      "Atlas",
+      "Character",
+      "Independent QA"
+    ],
+    "release_criteria": "Authenticated acceptance, all mandatory locks, exact 34 native masters and independent native/mobile QA, Blind Release Audit"
+  },
+  "workflow_graph": {
+    "source_recheck": {
+      "state": "RUNNING",
+      "producer_checks_complete": true,
+      "independent_acceptance": false
+    },
+    "steward": {
+      "state": "BLOCKED",
+      "depends_on": [
+        "source_recheck"
+      ],
+      "reason_codes": [
+        "MISSING_DEPENDENCY",
+        "QA_NOT_PERFORMED",
+        "CONTRACT_VIOLATION"
+      ]
+    },
+    "story_character_copy": {
+      "state": "WAITING",
+      "depends_on": [
+        "steward"
+      ]
+    },
+    "render": {
+      "state": "BLOCKED",
+      "depends_on": [
+        "story_character_copy",
+        "reference_attachment",
+        "shell_selection"
+      ]
+    },
+    "release": {
+      "state": "WAITING",
+      "depends_on": [
+        "render",
+        "independent_page_qa",
+        "release_data_freeze",
+        "blind_audit"
+      ]
+    }
+  },
+  "runtime_scope": "Host-side contract and graph; no authenticated ECS dispatch/ACK claimed",
+  "source": {
+    "direct_url": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mMatchupScore&view=mTeam&scoringPeriodId=12",
+    "week12": {
+      "captured_at": "2026-12-01T14:32:53.884806+00:00",
+      "sha256": "04860fbbde5ebb62c099befaeada6f12f6384962bb3628b5aca374efdaa21041",
+      "bytes": 434228,
+      "http": 200,
+      "protected_vault_readback": true
+    },
+    "week11": {
+      "captured_at": "2026-12-01T14:32:54.185612+00:00",
+      "sha256": "05f71954708db71d351d000ffc8d09a7d7b20f27408d15459d9caa7b3e4ce9ae",
+      "bytes": 400361,
+      "http": 200,
+      "protected_vault_readback": true,
+      "all_six_prior_finals_unchanged": true
+    },
+    "freshness": "Fresh at acquisition; recompute on consumption",
+    "week12_games": [
+      {
+        "id": 67,
+        "chapter": "G01",
+        "winner": "HOME",
+        "home": {
+          "id": 5,
+          "score": "117.04"
+        },
+        "away": {
+          "id": 1,
+          "score": "99.12"
+        },
+        "flaim_parity": true,
+        "earlier_direct_parity": true,
+        "starter_sum_parity": true
+      },
+      {
+        "id": 68,
+        "chapter": "G02",
+        "winner": "AWAY",
+        "home": {
+          "id": 10,
+          "score": "118.62"
+        },
+        "away": {
+          "id": 6,
+          "score": "168.75"
+        },
+        "flaim_parity": true,
+        "earlier_direct_parity": true,
+        "starter_sum_parity": true
+      },
+      {
+        "id": 69,
+        "chapter": "G03",
+        "winner": "AWAY",
+        "home": {
+          "id": 2,
+          "score": "167.12"
+        },
+        "away": {
+          "id": 12,
+          "score": "208.44"
+        },
+        "flaim_parity": true,
+        "earlier_direct_parity": true,
+        "starter_sum_parity": true
+      },
+      {
+        "id": 70,
+        "chapter": "G04",
+        "winner": "HOME",
+        "home": {
+          "id": 3,
+          "score": "155.24"
+        },
+        "away": {
+          "id": 7,
+          "score": "131.07"
+        },
+        "flaim_parity": true,
+        "earlier_direct_parity": true,
+        "starter_sum_parity": true
+      },
+      {
+        "id": 71,
+        "chapter": "G05",
+        "winner": "AWAY",
+        "home": {
+          "id": 4,
+          "score": "135.14"
+        },
+        "away": {
+          "id": 8,
+          "score": "223.14"
+        },
+        "flaim_parity": true,
+        "earlier_direct_parity": true,
+        "starter_sum_parity": true
+      },
+      {
+        "id": 72,
+        "chapter": "G06",
+        "winner": "AWAY",
+        "home": {
+          "id": 9,
+          "score": "130.54"
+        },
+        "away": {
+          "id": 11,
+          "score": "144.26"
+        },
+        "flaim_parity": true,
+        "earlier_direct_parity": true,
+        "starter_sum_parity": true
+      }
+    ],
+    "active_slots": 120,
+    "starter_sums_matched": 12,
+    "standings_parity": 12,
+    "raw_owner_metadata_published": false
+  },
+  "branch_candidates": [
+    {
+      "chapter": "G01",
+      "branch": "home",
+      "approval": "CANDIDATE_FOR_FACT_AND_STORY_LOCK"
+    },
+    {
+      "chapter": "G02",
+      "branch": "away",
+      "approval": "CANDIDATE_FOR_FACT_AND_STORY_LOCK"
+    },
+    {
+      "chapter": "G03",
+      "branch": "away",
+      "approval": "CANDIDATE_FOR_FACT_AND_STORY_LOCK"
+    },
+    {
+      "chapter": "G04",
+      "branch": "home",
+      "approval": "CANDIDATE_FOR_FACT_AND_STORY_LOCK"
+    },
+    {
+      "chapter": "G05",
+      "branch": "away",
+      "approval": "CANDIDATE_FOR_FACT_AND_STORY_LOCK"
+    },
+    {
+      "chapter": "G06",
+      "branch": "away",
+      "approval": "CANDIDATE_FOR_FACT_AND_STORY_LOCK"
+    }
+  ],
+  "separate_checks": {
+    "mud_dogs": {
+      "wins": 3,
+      "remaining": 2,
+      "max_wins": 5,
+      "opponents_with_6_or_more": 8,
+      "berths": 7,
+      "division_title_impossible": true,
+      "producer_math_eliminated": true
+    },
+    "duckhook": {
+      "score": 208.44,
+      "threshold": 200,
+      "passes": true
+    },
+    "g05": "Selected away-win cut keeps private prospective Duckhook arrangement and sealed envelope outside public scene; fee is right to show fictional caption with genuine score at HMB timing; no cash fee."
+  },
+  "steward": {
+    "assignment_id": "ECS-DATA-STEWARD-1417621-20261125",
+    "existing_artifact": "memo-os/week-12/production-evidence/resume-2026-12-01/final-steward-handoff.json",
+    "authenticated_ack": "ASSIGNED only; no authenticated receiver/signature observed",
+    "producer_envelope_review": "Return to ECS for missing source_snapshot, interpretations, assumptions, unavailable, confidence, qa_already_performed and dependencies fields; HANDOFF_READY producer status cannot advance unacknowledged lifecycle.",
+    "reason_code": "CONTRACT_VIOLATION",
+    "security_pr_344": {
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true
+    },
+    "independent_fact_lock": false
+  },
+  "inventory": {
+    "expected": 34,
+    "ids_exact": true,
+    "unique_source_page_hashes": 34,
+    "geometry_pass": 34,
+    "matchup_proofs": 18,
+    "support_proofs": 16,
+    "native_authorized": 0,
+    "official_native_masters": 0,
+    "independent_native_qa": 0,
+    "source_copy_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+    "pages": [
+      {
+        "page_id": "W12-P01",
+        "page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P01",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": {
+          "native_sha256": "07184a830c4fd015b5d46bb30f88050a0909298256fd5d89cd16ca215aea6b8d",
+          "phone_sha256": "aed7f46e73020ac5a59c71de9f4a0a662e19a21fc51a7e2bfcd62b435c81e898",
+          "source_page_matches": true,
+          "disposition": "NEUTRAL_PLACEHOLDER_NOT_ART"
+        },
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P02",
+        "page_source_sha256": "2f471ece9b308c17f9587034b943060c9227e4471b57c18b75affcc7c6dbff9f",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P02",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P03",
+        "page_source_sha256": "241e2ba64264588bb22e6c108922445a1241103d8c63ce449a64f34b67cac90a",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P03",
+        "owner_hold": "COMMISSIONER_NOTE_OR_APPROVED_ALTERNATE",
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P04",
+        "page_source_sha256": "5f000a8446ab51a00b8e2f289fc42e5158f3640feb75d685b11dcd4ab017b81c",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P04",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P05",
+        "page_source_sha256": "c12dcca2fb1400cae7238631c15af9bf2e179d32723808269667f8c263fd0d3a",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P05",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P06",
+        "page_source_sha256": "b1d6e2ca23aa8ad4a5ddf0a7b6413e1e7a7b0f72f689eca8aaf7865014305300",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P06",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P07",
+        "page_source_sha256": "39c20e2c774276a03dbe5b083b2c3bbbf4b0ae08cb2b0cd775030519c260e54d",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P07",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P08",
+        "page_source_sha256": "3c9fda197b5843d4f0f88cf46f9d7641f35177e6f492e78ba669e95a705ab48a",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P08",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P09",
+        "page_source_sha256": "6d00b3480de164c8eb9774be2e0443b1ad655e4a52e0f49b249788b7040237ee",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P09",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P10",
+        "page_source_sha256": "c0b3d08ec8610190ac6d8b1065335b870f2f4e9b9a9e8634ba76b8845d8e8c30",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P10",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P11",
+        "page_source_sha256": "ff351c07ed27ebab7276e09964ee2700183e9e15f6979d882b97836747cedf4d",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P11",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": {
+          "native_sha256": "d8a0f1b3b89d66364f9b24b553cfc4b13f78993de1cdb8686b98066951d572e8",
+          "phone_sha256": "0947d50fa4d3e8ef883a34f97436421cd37ebdc63653257f7223ab73367f5b11",
+          "source_page_matches": true,
+          "disposition": "NEUTRAL_PLACEHOLDER_NOT_ART"
+        },
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P12",
+        "page_source_sha256": "3fc121afe190c76faa0b16012eff3f5199792d30c1b03cddc0d49c2ab51f698a",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P12",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P13",
+        "page_source_sha256": "8192fef96807c93977b04a09a470eb736b4be787ff816074808f7b5f99bb1ef1",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P13",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P14",
+        "page_source_sha256": "89b9c06f3f833347fe884b2ce908a3b5bd7739e44783c6b88ec278d409c5380c",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P14",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P15",
+        "page_source_sha256": "b94303d0b173f68e77ce06c94ead7471a25dfda5caab15a4c6aa5c79735a7493",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P15",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P16",
+        "page_source_sha256": "a03049b33aee29a34c38ff8fa9ab31a6a247a5c52201a38f6bd6f5641079629b",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P16",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P17",
+        "page_source_sha256": "6c4d86764fa335d2555f963a56ab1cbe740e410f87559f9d331abe7fe0116a43",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P17",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P18",
+        "page_source_sha256": "18c62654d8da6643832bfa1a4c4ba7a803e1e1163772bf3ed25460835f8edeb7",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P18",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P19",
+        "page_source_sha256": "83c3b44c63de82489a97b9db15139e995a483394f4cf62b0a3fd95c90517d5cd",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P19",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P20",
+        "page_source_sha256": "a20481050366a392aae6a69d78eb02b0dd91886cae69cb866c6a494f4fff173b",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P20",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P21",
+        "page_source_sha256": "90bfaa68c6dadf4a380a598ef478dd6dcb06db1d7708d1b2473ee6f9b8b4a483",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P21",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P22",
+        "page_source_sha256": "89fae291b52915ef3f8294cdb730f08dd708f8448cc3f9a08a476aa8872deaa8",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P22",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P23",
+        "page_source_sha256": "9f0cfde754a25f99dcd0778c2777587b82ad450b65ff387f2d056c53aebca0dc",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P23",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P24",
+        "page_source_sha256": "34f50dcb94a5a6bf5080bcf41adfc445fdb47895ef758104cfd88b572336dce3",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P24",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P25",
+        "page_source_sha256": "c9a3c7931d31b3d7fcf4b01be42eb13e6099446afc7391b4bc5fd3dcf3736b50",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P25",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P26",
+        "page_source_sha256": "0d07cb2980a8650e2d2e269ac1b276c49d78be1759a697cad4a071a89a1e5879",
+        "proof_type": "MATCHUP_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P26",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P27",
+        "page_source_sha256": "ef6e5a72d8e1d29c72fbe152a684138874d2dec792b0ee6cf5297323b2610b9f",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P27",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P28",
+        "page_source_sha256": "9b37c9d90e01728db7a47ce9d493750bba673bf332316ffd483febd5ee2a5a46",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P28",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P29",
+        "page_source_sha256": "109250f5851ea403abd4c1a8d02b754221e41ac6a884fe884c854cdd9f76d6bd",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P29",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P30",
+        "page_source_sha256": "61dedc5c937f3c6d20b8f7dd4b6a994d7c5dd793da352a0414c17cf8d6d6c4a6",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P30",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P31",
+        "page_source_sha256": "6f2d220ac97d86e437a431865c52b9998be95c33da45fcbbe78fa37884202c93",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P31",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P32",
+        "page_source_sha256": "f89adad91bcc91874dea509af06e9ea77cfbe6a5dd5359369621a0b152078a39",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P32",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P33",
+        "page_source_sha256": "7edb5503a7be69f5e3fbe9f1398bf1f14de464b61807b24dc7d0e09c51c6bb71",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P33",
+        "owner_hold": "POSTED_OWNER_LEDGER_SUPERSEDES_PENDING_TREATMENT; ART_AND_ALLOCATION_REVIEW_HELD",
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "DENSE_TABLE_PHONE_COPYFIT",
+          "THREE_DREADED_SNAKE_REFERENCE_MOUNT",
+          "ART_HERO_AND_LEDGER_COPYFIT"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": {
+          "native_sha256": "5312e258932671ed4a8cb4fcce14cc5147d005da375ce9c7198139cfbfe35818",
+          "phone_sha256": "1a8dd3b8a4c9a424b5c57a63ac956f78b0549853fea8ee6d159484d99070c57c",
+          "source_page_matches": true,
+          "disposition": "NEUTRAL_PLACEHOLDER_NOT_ART"
+        },
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      },
+      {
+        "page_id": "W12-P34",
+        "page_source_sha256": "991eed2237d82eb8bc1a4f64f9d3061b6982bb5a524858dabf74d825e4d8ae51",
+        "proof_type": "SUPPORT_390PX_COMPOSITION",
+        "current_neutral_geometry": true,
+        "composition_source": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P34",
+        "owner_hold": null,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "provider_submission_allowed": false,
+        "render_authorized": false,
+        "native_sha256": null,
+        "native_390_sha256": null,
+        "independent_native_inspection": null,
+        "synthetic_rehearsal": null,
+        "disposition": "BLOCKED_NO_AUTHORIZED_NATIVE_MASTER"
+      }
+    ]
+  },
+  "p28": "Use documented 18 completed events: 13 free agent, 3 waivers, 2 drops; 34 lineup-only direct events excluded, failed/canceled/pending excluded. Recheck cutoff before publication.",
+  "references": "Current custody receipt: 12 presentation crops, 4 originals, 8 unavailable, 2 Atlas ZIPs unavailable; no provider subject binding. DK four-hoof presentation vs old biped primary remains authority exception. G05 public venue and G06 bounded corridor remain held.",
+  "engineering": {
+    "pr_mergeable": false,
+    "mergeable_state": "dirty",
+    "reviewed_head_runtime_ci": "PASSED",
+    "netlify_checks": "3 failed",
+    "full_collab_acceptance": "UNVERIFIED"
+  },
+  "release_state": "HOLD",
+  "permanent_promotion": false,
+  "mercer_used": false,
+  "metrics": "Not measurable without authenticated SCK events; no estimated Jake Intervention Rate."
+}
