@@ -121,3 +121,42 @@ test('No extra drawables; inherited batching, calm-water animation, pause and on
   assert.equal(JSON.stringify(atlas),sourceBefore);
   assert.equal(JSON.stringify(bindings),bindingsBefore);
 });
+
+test('Sand reflectance is deterministic, bounded, perimeter neutral and restricted to the two inherited discs',()=>{
+  const a=build(),b=build(),s=sands(a),other=sands(b);
+  for(let j=0;j<s.length;j++){
+    const o=s[j],p=o.geometry.getAttribute('position'),c=o.geometry.getAttribute('color');
+    assert.equal(o.material.vertexColors,true);
+    assert.equal(o.material.color.getHexString(),'c7ad76');
+    assert.equal(c.count,p.count);
+    assert.deepEqual(c.array,other[j].geometry.getAttribute('color').array);
+    const expected=[0,0,-.024];
+    for(let ring=1;ring<=8;ring++){
+      const r=ring/8,hold=(1-r)*(1-r);
+      for(let k=0;k<20;k++){
+        const angle=k*Math.PI*2/20;
+        expected.push(r*Math.cos(angle),r*Math.sin(angle),
+          -(.024*hold+.0035*Math.pow(Math.sin(angle*5+r*24+j*.77),2)*r*(1-r)));
+      }
+    }
+    assert.deepEqual(p.array,new Float32Array(expected));
+    let lo=1,hi=0;
+    for(let i=0;i<c.count;i++){
+      const rgb=[c.getX(i),c.getY(i),c.getZ(i)];
+      assert.ok(rgb.every(v=>Number.isFinite(v)&&v>=.76&&v<=1));
+      if(i>=141)assert.deepEqual(rgb,[1,1,1]);
+      else{lo=Math.min(lo,rgb[1]);hi=Math.max(hi,rgb[1]);}
+    }
+    assert.ok(hi-lo>.09,'Interior material has readable tonal variation');
+  }
+  assert.notDeepEqual(s[0].geometry.getAttribute('color').array,s[1].geometry.getAttribute('color').array);
+  const users=[];
+  for(const l of a.locations)l.group.traverse(o=>{if(o.material===s[0].material)users.push(o);});
+  assert.deepEqual(users,s);
+  const batch=batchStaticGeometry(THREE,estate(a));
+  let matching=0;
+  estate(a).traverse(o=>{if(o.material===s[0].material)matching++;});
+  assert.equal(matching,1,'Existing exclusive sand batch stays a single drawable');
+  for(const geo of batch.geometries)geo.dispose();
+  a.dispose();b.dispose();
+});

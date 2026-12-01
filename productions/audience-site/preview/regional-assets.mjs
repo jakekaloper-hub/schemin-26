@@ -2226,6 +2226,18 @@ export function buildRegionalAssets(THREE, bindings, height) {
     }
     const geometry=new THREE.CircleGeometry(1,segments);
     geometry.name='Candidate Jackson recessed sand surface';
+    // Shallow granular tonal variation on the inherited disc only. The exact
+    // perimeter stays neutral; this is not evidence of course cleanup.
+    const colors=[];
+    for(let i=0;i<pos.length;i+=3){
+      const x=pos[i],y=pos[i+1],r2=x*x+y*y;
+      const hold=Math.max(0,1-r2)**2;
+      const fine=.5+.5*Math.sin(x*19.7+y*13.1+index*.91)*Math.cos(y*17.3-x*7.2);
+      const broad=.5+.5*Math.cos(x*7.1-y*5.3+index*1.37);
+      const shade=hold*(.035+.115*fine+.08*broad);
+      colors.push(1-shade*.83,1-shade*.94,1-shade);
+    }
+    geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
     geometry.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
     geometry.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
     geometry.setIndex(indices);
@@ -2635,6 +2647,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
         navigable:false,routeIds:[],principalCharacters:[]};
       o.rotation.x=-Math.PI/2;o.scale.set(2.7,1.8,1);o.castShadow=false;
     }
+    sand.vertexColors=true; // Exclusive to the two inherited sand discs.
     for(const [index,[x,z]] of [[-6,6],[3,9]].entries()){
       const o=mesh(g,estateRecessedSand(index),sand,x,.03,z);
       o.name='Candidate Jackson recessed sand surface';

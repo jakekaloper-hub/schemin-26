@@ -1,0 +1,66 @@
+{
+  "parent": "48bb5da06463bfac4ef4a0da21bb30390fb9a56d",
+  "reservation": 7316870988,
+  "scope": "Two inherited Jackson sand discs, 322 original vertices, bounded granular reflectance and exact neutral perimeter, original geometry and single material batch retained",
+  "authority": "CANDIDATE_NOT_APPROVED",
+  "baseline": "3/4, expected missing vertexColors",
+  "targeted_renderer": "19/19",
+  "broader_regression": "396/396",
+  "node": "v24.14.0",
+  "build": {
+    "file": "observer.html",
+    "bytes": 3250438,
+    "sha256": "345805d6f5640e7fb126b7bdcdeea580a68e92aa5ee79aee79916167a5686130",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "sourceStateAsOf": "end_of_week_3_2026",
+    "originalJPEGs": 0,
+    "linkedLocations": 0,
+    "publicationAuthorized": false,
+    "renderer": "PINNED_THREE_R187_WITH_EXISTING_FALLBACK",
+    "geometry": "REGIONAL_CANDIDATE_NOT_APPROVED",
+    "visualAcceptance": "NOT_REVIEWED",
+    "dependencies": {
+      "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  },
+  "smoke": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 517,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": null,
+    "displayDensityObservations": [],
+    "candidateCaptures": [
+      "01-unlabeled-world.png",
+      "02-country-club-jackson.png",
+      "03-waterfall-temple.png",
+      "04-mud-dogs-swamp.png"
+    ],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "capture_hash_dimensions_verified": 4,
+  "committed_capture": "02-country-club-jackson.png",
+  "limitations": "Historical catalog not live; synthetic GLOBAL_CALM; candidate whole-frame screenshot, not pixel-isolated sand comparison or artistic acceptance. Other three captures local only. First build lacked src in isolated archive; restored exact parent src and passed."
+}
