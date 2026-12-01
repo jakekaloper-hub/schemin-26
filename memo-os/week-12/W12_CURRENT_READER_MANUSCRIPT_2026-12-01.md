@@ -124,15 +124,15 @@ Running lights emerged from the swamp fog, then brass trim, oxblood upholstery a
 
 ## W12-P13 — The Bank Knows Its Own
 
-*Money buys the boat. It does not buy the bank.*
+*A wake, a wreck, and a special delivery.*
 
-Two heads turned toward the crossbow. Bobby planted his paws on the pale plank. “Bring that and you can swim.” The third head studied the water; the case stayed shut. “Last one to supper buys,” said the Snake. “You still owe me lunch from Losers Beach in ’24.” The launch’s wake caught the tethered skiff, flooding the dark boards. Bobby stepped ashore without wetting his paws. “I put that board in.”
+Phillip swung the airboat around the landing. The wake swallowed the old skiff and tore loose the aging dock boards. Bobby’s chains rattled as he scrambled back. From the passing boat, Phillip tossed a sealed parcel onto the surviving planks. All three heads turned toward open water as the engine roared away. Bobby stared at the package. The delivery, apparently, was not finished.
 
-## W12-P14 — The Old Towel
+## W12-P14 — Special Delivery
 
-*The supper bell rings for one last time.*
+*A one-way ticket and a departing shot.*
 
-Phillip abandoned the launch and crossed by the pale plank. When the supper bell rang, Bobby saw three muddy chins beneath the cabin eaves. “All that money, and you came up dirty.” “Worth it.” Bobby let the last note fade. There would be no postseason journey for Mud Dogs. He took the old towel from its nail and followed the bank toward Losers Beach. Sand shook from its folds.
+Bobby dragged the sealed parcel toward him and tore through the wrapping. Inside lay a one-way ticket to Losers Island and a $10 Pittsy’s Book free-play voucher. Before Bobby could answer, Phillip drew his crossbow from the receding airboat. The dock lantern shattered, glass scattering across the water. Then the engine faded into the swamp.
 
 **Final result:** Three Dreaded Snake 168.75 — Mud Dogs 118.62.
 

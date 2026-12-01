@@ -710,9 +710,9 @@
       "page_id": "W12-P12",
       "page_source_sha256": "3fc121afe190c76faa0b16012eff3f5199792d30c1b03cddc0d49c2ab51f698a",
       "visual_family": "Swamp arrival",
-      "visual_direction": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank. The fitted crossbow case is closed from arrival onward; do not depict an open case.",
+      "visual_direction": "Wide rear perspective of one brass-trimmed mahogany airboat driving toward the raised hunting cabin, chained swamp canine distant on dock, separate half-sunken tethered skiff, pale plank, case is closed.",
       "lettering_direction": "Setup masthead, body, image emphasizes distinct hulls and bank; no final score.",
-      "continuity_rule": "Case closed throughout arrival and landing; three heads look toward the closed case. No weapon drawn. Two distinct boats, fixed dock and pale plank. Earlier open-case/closing shot directions are historical, not active.",
+      "continuity_rule": "P12 approved arrival, P13 wake and package delivery; case is closed throughout P12/P13, no weapon drawn. One airboat plus one tethered old skiff. Lantern strike only P14 after package reveal.",
       "source_copy_preserved": true,
       "character_references": [
         {
@@ -788,10 +788,10 @@
     {
       "page_id": "W12-P13",
       "page_source_sha256": "8192fef96807c93977b04a09a470eb736b4be787ff816074808f7b5f99bb1ef1",
-      "visual_family": "Swamp pressure",
-      "visual_direction": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank. All heads glance toward the already closed case; no opening or closing action.",
-      "lettering_direction": "Action hero with optional detail of rope/plank; full body text, no result yet.",
-      "continuity_rule": "Case closed throughout arrival and landing; three heads look toward the closed case. No weapon drawn. Two distinct boats, fixed dock and pale plank. Earlier open-case/closing shot directions are historical, not active.",
+      "visual_family": "Swamp wake and parcel delivery",
+      "visual_direction": "One airboat only: fast sweeping turn past the raised cabin. Show the curved wake striking the tethered half-sunken skiff visible beside the dock. Low waterline detail of the same skiff flooding and aging dock boards breaking; Bobby, the shaggy chain-draped quadruped, recoils. Lantern intact. Reverse dock-side angle, same single airboat, one three-headed reptilian warrior throws sealed parcel onto remaining planks and speeds away; no duplicate airboat, no open parcel, no crossbow fired.",
+      "lettering_direction": "Compact masthead and integrated title. Distribute exact manuscript passages beside their corresponding shots. Text-only sports panel; Week 12 player performance only. No pregame figures, results, ticket, voucher, lantern strike, or elimination. No team logos in data panel.",
+      "continuity_rule": "Use Commissioner-reviewed P12 as sole visual continuity anchor; same amber grade, elevated cabin, one airboat, skiff, dock and chain-draped quadruped. Case stays closed, lantern intact, parcel sealed. No P14 content.",
       "source_copy_preserved": true,
       "character_references": [
         {
@@ -862,15 +862,32 @@
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
-      "selected_visual_branch": "shared"
+      "selected_visual_branch": "shared",
+      "founder_shots": [
+        {
+          "id": "turn",
+          "shot": "Hard turn past the dock",
+          "direction": "One airboat only: fast sweeping turn past the raised cabin. Show the curved wake striking the tethered half-sunken skiff visible beside the dock."
+        },
+        {
+          "id": "wake",
+          "shot": "The dock gives way",
+          "direction": "Low waterline detail of the same skiff flooding and aging dock boards breaking; Bobby, the shaggy chain-draped quadruped, recoils. Lantern intact."
+        },
+        {
+          "id": "parcel",
+          "shot": "Sealed delivery",
+          "direction": "Reverse dock-side angle, same single airboat, one three-headed reptilian warrior throws sealed parcel onto remaining planks and speeds away; no duplicate airboat, no open parcel, no crossbow fired."
+        }
+      ]
     },
     {
       "page_id": "W12-P14",
       "page_source_sha256": "89b9c06f3f833347fe884b2ce908a3b5bd7739e44783c6b88ec278d409c5380c",
-      "visual_family": "Swamp elimination",
-      "visual_direction": "Same bank-to-door axis: Snake's muddy three heads reach supper by pale plank; separate coda of Mud Dogs taking old towel and following bank, no mapped beach arrival.",
-      "lettering_direction": "Two linked images only if readable; quiet emotional coda with final score; no away victory alternative or newly invented route.",
-      "continuity_rule": "G02 elimination branch, no teleport to Losers Beach.",
+      "visual_family": "Swamp package reveal and departure",
+      "visual_direction": "Same damaged dock; Bobby opens the parcel, preserving the approved P12 shaggy chain-draped quadruped. Detail of paws and wrapping if identity cannot be held in closeup. Close-up of the ticket to Losers Island and the separate $10 Pittsy’s Book free-play voucher. Exact text, no extra claim of actual travel. One airboat receding in the same swamp, exactly three serpent heads, fictional crossbow discharge shatters the dock lantern; glass debris, no injury. Mud Dogs remains on dock.",
+      "lettering_direction": "Compact masthead and integrated title. Distribute exact manuscript passages beside their corresponding shots. Text-only sports panel; Final score and sampled playoff odds; explicitly Mud Dogs eliminated. No reused Week 4 scores. No team logos in data panel.",
+      "continuity_rule": "Use Commissioner-reviewed P12 as sole visual continuity anchor; same amber grade, elevated cabin, one airboat, skiff, dock and chain-draped quadruped. Open parcel, reveal ticket and voucher, then distant lantern strike. No second airboat or travel to island.",
       "source_copy_preserved": true,
       "character_references": [
         {
@@ -941,7 +958,24 @@
       },
       "render_authorized": false,
       "provider_submission_allowed": false,
-      "selected_visual_branch": "elimination"
+      "selected_visual_branch": "elimination",
+      "founder_shots": [
+        {
+          "id": "open",
+          "shot": "The parcel",
+          "direction": "Same damaged dock; Bobby opens the parcel, preserving the approved P12 shaggy chain-draped quadruped. Detail of paws and wrapping if identity cannot be held in closeup."
+        },
+        {
+          "id": "ticket",
+          "shot": "One-way delivery",
+          "direction": "Close-up of the ticket to Losers Island and the separate $10 Pittsy’s Book free-play voucher. Exact text, no extra claim of actual travel."
+        },
+        {
+          "id": "lantern",
+          "shot": "The departing shot",
+          "direction": "One airboat receding in the same swamp, exactly three serpent heads, fictional crossbow discharge shatters the dock lantern; glass debris, no injury. Mud Dogs remains on dock."
+        }
+      ]
     },
     {
       "page_id": "W12-P15",
@@ -2046,6 +2080,6 @@
   },
   "targeted_amendments": {
     "path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/targeted-production-amendments.json",
-    "sha256": "d1809d60f8bd8b8d9d0713d332483b90f5535106a17d809ab8c435c2b3021f45"
+    "sha256": "895aa7de5c35bf75cee45c35346abcbe45eb55af40936d4e0f7d6b736f96f634"
   }
 }

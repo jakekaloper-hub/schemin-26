@@ -71,6 +71,11 @@ def compile_visual(root):
             original=out["exact_reader_copy"]["body"]
             need(original.count(change["old"])==1 and original.replace(change["old"],change["new"])==change["body"],"copy amendment drift")
             out["exact_reader_copy"]["body"]=change["body"]
+            for field in ("headline","deck"):
+                if field in change:
+                    item=change[field]
+                    need(out["exact_reader_copy"][field]==item["old"],"editorial field drift")
+                    out["exact_reader_copy"][field]=item["new"]
             if n==32:
                 out["special_direction"]["display_copy"]=change["body"]
                 out["special_direction"]["combined_word_count"]=len((out["special_direction"]["headline"]+" "+change["body"]+" "+out["special_direction"]["fixture_copy"]).split())
@@ -101,6 +106,9 @@ def compile_visual(root):
         out["character_reference_candidates"]=q["character_references"]
         out["scene_context"]=q["location"] if n!=23 else {"private_scene":q["location"],"later_public_scene":q["public_scene"],"temporal_cut_required":True}
         out["selected_shots"]= [{"id":"effective-commission","shot":q["visual_family"],"direction":q["visual_direction"]}] if 9<=n<=26 else []
+        if "founder_shots" in q:
+            need(n in (13,14) and len(q["founder_shots"])==3,"invalid G02 Founder sequence")
+            out["selected_shots"]=copy.deepcopy(q["founder_shots"])
         out["source_selected_shots"]=p["selected_shots"]
         out["visual_commission"]=q
         out["stage"]="VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED"

@@ -71,3 +71,13 @@ class VisualRenderInputTests(unittest.TestCase):
         self.assertIn("−13.5",p[21]["exact_reader_copy"]["private_ticket_label"])
         self.assertEqual(len(p[27]["exact_reader_copy"]["rows"]["completed_events"]),18)
         self.assertTrue(all(x["status"]=="complete" for x in p[27]["exact_reader_copy"]["rows"]["completed_events"]))
+
+    def test_g02_founder_sequence_isolated(self):
+        p=self.result["packets"]
+        self.assertEqual(p[12]["exact_reader_copy"]["headline"],"The Bank Knows Its Own")
+        self.assertNotIn("score_panel",p[12]["exact_reader_copy"])
+        self.assertEqual([s["id"] for s in p[12]["selected_shots"]],["turn","wake","parcel"])
+        self.assertEqual(p[13]["exact_reader_copy"]["headline"],"Special Delivery")
+        self.assertIn("Losers Island",p[13]["exact_reader_copy"]["body"])
+        self.assertEqual([s["id"] for s in p[13]["selected_shots"]],["open","ticket","lantern"])
+        self.assertEqual(p[13]["exact_reader_copy"]["score_panel"]["away_points"],"168.75")

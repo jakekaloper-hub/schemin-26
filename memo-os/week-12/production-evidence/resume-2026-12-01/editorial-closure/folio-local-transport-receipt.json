@@ -1,5 +1,5 @@
 {
-  "status": "LOCAL_BYTES_STAGED__PROVIDER_HOLD",
+  "status": "HISTORICAL_LOCAL_STAGE__G02_AMENDMENT_RESTAGE_REQUIRED",
   "source_effective_sha256": "8f1b79b95fca0e8eb4e443d2bdf420077210df27d10eb63fea0ee66cebe515e4",
   "characters": {
     "CHAR-BOBBY-MITCHELL": {
@@ -3656,5 +3656,6 @@
     }
   ],
   "provider_attachment_count": 0,
-  "native_render_authorized": 0
+  "native_render_authorized": 0,
+  "superseded_by_effective_sha256": "6915cd772de83ae471705b00ca30438f256523e7fbe992d7b3c2becb4bffab27"
 }
