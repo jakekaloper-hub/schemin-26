@@ -1,0 +1,137 @@
+{
+  "status": "ALL_ATTEMPTS_REJECTED__RECOVERY_PROMPT_PREPARED__NO_RENDER_AUTHORIZATION",
+  "requested": 5,
+  "returned": 10,
+  "accepted": 0,
+  "required_dimensions": [
+    1080,
+    1920
+  ],
+  "failed_images": [
+    {
+      "generation_id": "ca61c130-2b63-4940-95bf-3c6161afaa8e",
+      "sha256": "f0322ac1478637d1636d944f3d0724f933abb61f36937b4f0c646250d8cc486c",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    },
+    {
+      "generation_id": "c50f52fc-bb23-4a25-95df-98bc12858271",
+      "sha256": "f68302097fac50e59dd1f4cb1b73c62ea696a89a8bbdbf81300c4f5e7a7e36dd",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    },
+    {
+      "generation_id": "d741ff1d-664f-41ae-9368-b3069be98b45",
+      "sha256": "a1aa28209d1b58614b33274c3cc5d8235da0e81e0c3ad936abca6c55aa7cd7c9",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    },
+    {
+      "generation_id": "2cb14576-61c0-4fa6-84df-01d81af15042",
+      "sha256": "6defca7bdf76cf783155132ad02c5c2296e1c1124a71d8968271c48ccc211816",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    },
+    {
+      "generation_id": "c19d076f-06c2-4974-aca3-4d6a6c06429d",
+      "sha256": "9a97ae8a4c13449908ad9a206247bb60174ad50e66ada5a573a9ab2a9695c0bb",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    },
+    {
+      "generation_id": "61973fe3-d84b-49c4-90ad-ae66c5c87361",
+      "sha256": "a1600406fc94ba4a1cf1391cc3a0fdae260b027b8e589b56c77b9b9496bd6fec",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    },
+    {
+      "generation_id": "8d95f0be-307a-47f9-b7c5-dc3131920fc1",
+      "sha256": "4310a3fe51e62997d2553083c496a19222f48ede79391e278e0784a237fe5462",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    },
+    {
+      "generation_id": "85b665e0-1972-4970-8dd9-91d379dbec2c",
+      "sha256": "2b2fd6c64c7fbf8e2750b31a260485ea57fda194ce3aa8be5bfaa24036e4aaf6",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    },
+    {
+      "generation_id": "6ec211b8-cf3f-4c1f-a752-b6d6479eb2a2",
+      "sha256": "80ed657b5fa99e31f3c714cda8ffa13f195dabdeab839f586b42df7cfb157e70",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    },
+    {
+      "generation_id": "b90029c6-def4-480d-a4d1-6f5fde28ac56",
+      "sha256": "4fbe1ffafa73710cc450e3703e64097cc8346f4fc2612dcf50047a772acd4ee9",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "status": "REJECTED",
+      "reason": "Missing canonical Belt Keeper public scorecard reveal; incorrect native dimensions"
+    }
+  ],
+  "source_request_sha256": "cbc08e2b6a72eb331e3827439fe508f9977748caa870ce5b9e3b492f6af31136",
+  "observed_failure": "No verified actual reference mount or prompt transfer; repository submission hold was not honored. Exact internal cause unverified.",
+  "modeled_bullpen": {
+    "runtime_head": "9fea7bd815e2caaefab5e2258f28f54b3cdf267d",
+    "model": "qwen2.5-coder:7b",
+    "directors": [
+      "the_closer",
+      "the_pitching_coach",
+      "the_umpire",
+      "the_beat_writer"
+    ],
+    "raw_receipt_sha256": "8ebead78b3e924a83cc4c3ebc3f5b1af6b06b2dc42848224adcb4abba78a5bb0",
+    "scope": "Four actual local modeled consultations; reconciled execution prompt, not independent acceptance.",
+    "rejected_suggestions": [
+      "Conflating fictional HOUSE VICTORY prop with genuine score label",
+      "Fixed font sizes before shell selection",
+      "Assigning Closer responsibility to Librarian",
+      "Generating all five before sentinel inspection"
+    ]
+  },
+  "prompt": "W12_P01_BULLPEN_GENERATION_RECOVERY_PROMPT_2026-12-01.md",
+  "prompt_sha256": "c194787fb948db3fadafd40563e62e82cd95f8edf7e334b2fd70ff5633b15f82",
+  "global_shell": "UNSELECTED",
+  "provider_submission_allowed": false,
+  "native_render_authorized": 0
+}
