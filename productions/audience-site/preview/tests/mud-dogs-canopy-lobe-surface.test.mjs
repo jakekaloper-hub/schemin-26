@@ -140,3 +140,46 @@ test('all Mud Dogs crown vertices share area-weighted lighting across coincident
     assert.ok(maxDiscontinuity<1e-6,'no artificial split-face lighting');
   }finally{a.dispose();}
 });
+
+test('swamp crowns retain three opaque batches with continuous bounded needle-cluster reflectance',()=>{
+  const a=build(),b=build();try{
+    const ca=lobes(a),cb=lobes(b),materials=new Set(ca.map(o=>o.material));
+    assert.equal(materials.size,3);
+    const group=swamp(a);
+    let lo=1,hi=0,vertices=0;
+    const expected=new Map();
+    for(let i=0;i<ca.length;i++){
+      const o=ca[i],p=o.geometry.attributes.position,c=o.geometry.attributes.color;
+      assert.equal(o.material.vertexColors,true);
+      assert.ok(c,'existing crown lacks optical detail');
+      assert.equal(c.count,p.count);
+      assert.deepEqual(c.array,cb[i].geometry.attributes.color.array);
+      const corners=new Map();
+      let localLo=1,localHi=0;
+      for(let k=0;k<p.count;k++){
+        const rgb=[c.getX(k),c.getY(k),c.getZ(k)];
+        assert.ok(rgb.every(v=>Number.isFinite(v)&&v>=.56&&v<=1));
+        const key=[p.getX(k),p.getY(k),p.getZ(k)].join(',');
+        if(corners.has(key))assert.deepEqual(rgb,corners.get(key));
+        else corners.set(key,rgb);
+        lo=Math.min(lo,rgb[1]);hi=Math.max(hi,rgb[1]);
+        localLo=Math.min(localLo,rgb[1]);localHi=Math.max(localHi,rgb[1]);vertices++;
+      }
+      assert.ok(localHi-localLo>.12,'each existing crown has readable tonal variation');
+      if(!expected.has(o.material))expected.set(o.material,[]);
+      expected.get(o.material).push(...c.array);
+    }
+    assert.equal(vertices,30240);
+    assert.ok(hi-lo>.2);
+    for(const o of group.children.filter(o=>o.isMesh&&materials.has(o.material)))
+      assert.equal(o.userData.wetlandPart,'canopy-lobe','exclusive foliage material');
+    const batches=batchStaticGeometry(THREE,group);
+    for(const m of materials){
+      const meshes=group.children.filter(o=>o.isMesh&&o.material===m);
+      assert.equal(meshes.length,1,'no new opaque draw');
+      assert.deepEqual(meshes[0].geometry.attributes.color.array,new Float32Array(expected.get(m)));
+    }
+    for(const geo of batches.geometries)geo.dispose();
+    console.log('MUD_DOGS_CROWN_REFLECTANCE',JSON.stringify({vertices,lo,hi,batches:materials.size}));
+  }finally{a.dispose();b.dispose();}
+});

@@ -1975,18 +1975,28 @@ export function buildRegionalAssets(THREE, bindings, height) {
   function sculptMudDogsCanopyLobe(lobe,standIndex,lobeIndex){
     // Inward-only physical relief on the 56 EXISTING candidate crown meshes.
     // Their transforms, enclosing radii, materials and triangle counts stay fixed.
-    const geo=lobe.geometry,p=geo.getAttribute('position');
+    const geo=lobe.geometry,p=geo.getAttribute('position'),colors=[];
     for(let k=0;k<p.count;k++){
       const x=p.getX(k),y=p.getY(k),z=p.getZ(k),radius=Math.hypot(x,y,z);
-      if(radius<.000001)continue;
+      if(radius<.000001){colors.push(.74,.78,.70);continue;}
       const azimuth=Math.atan2(z,x);
       const belt=Math.sqrt(Math.max(0,1-y*y/(radius*radius)));
       const grain=Math.sin(azimuth*7+standIndex*.41+lobeIndex*.67+y*4.2);
       const fold=Math.pow(.5+.5*grain,2);
       const inset=.086*(.28+.72*belt)*fold;
       p.setXYZ(k,x*(1-inset),y*(1-inset),z*(1-inset));
+      // Continuous Cartesian, vertically layered needle-cluster reflectance.
+      // Dark inner foliage and muted upper tips preserve the inherited swamp palette.
+      const seed=standIndex*.41+lobeIndex*.67;
+      const upper=.5+.5*y/radius;
+      const spray=.5+.5*Math.sin(5.2*x+2.4*z+seed)*Math.cos(7.1*y-2.8*z);
+      const detail=.5+.5*Math.sin(10.3*x-6.4*y-seed)*Math.cos(8.2*z+4.7*y);
+      const tone=.67+.14*upper+.13*spray+.06*detail;
+      colors.push(tone*(.92+.06*upper),tone,tone*(.86+.12*spray));
     }
-    p.needsUpdate=true;geo.name='Candidate Mud Dogs inward-scalloped canopy lobe';
+    p.needsUpdate=true;
+    geo.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+    geo.name='Candidate Mud Dogs inward-scalloped canopy lobe';
     smoothSculptedCrownNormals(geo);
     lobe.userData={...lobe.userData,visualAuthority:'CANDIDATE_NOT_APPROVED',
       sourceEnvironment:['cypress-like wetlands'],originalLobeEnvelopePreserved:true,
@@ -2065,6 +2075,9 @@ export function buildRegionalAssets(THREE, bindings, height) {
     wetlandShoreline(g,landformMaterial);wetlandEmergentVegetation(g);
     const islands=[[1,.1,1,4,1.2,3],[-6,.1,-3,3,.9,2.7],[6,.2,-4,3.5,1,2.8],[-4,.1,5,2.7,.8,2]];
     wetlandRaisedGround(g,islands,landformMaterial);
+    // These three base foliage materials are exclusive to the swamp crowns;
+    // Temple canopy uses independent clones. Keep exactly three opaque batches.
+    for(const m of [leaf,leafLight,leafDark])m.vertexColors=true;
     const illustratedTreeStands=[],illustratedTreeCrowns=[];
     for(let i=0;i<14;i++){
       // Two candidate cypress-like crown profiles break the old flat, repeated tree-disc silhouette.
