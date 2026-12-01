@@ -53,6 +53,18 @@ class FolioExecutionTests(unittest.TestCase):
                     self.assertEqual(p.sha(d/filename),c[key])
                 for a in c["attachments"]:
                     self.assertEqual(p.sha(d/a["path"]),a["sha256"])
+    def test_g03_original_authority_and_prop_continuity(self):
+        expected={"CHAR-ZACH-WILSON":"file_00000000684c81f88ac9e7373dbf8479",
+                  "CHAR-KEVIN-ZEEK":"file_0000000029fc820d8dd998b4b0d7d3d2"}
+        for packet,row in zip(self.e["packets"][14:17],self.rows[14:17]):
+            c=p.story_contract(packet,row,self.a)
+            self.assertEqual({x["subject"]:x["registered_primary_handle"]["file_id"] for x in c["character_locks"]},expected)
+            self.assertTrue(all(not x["registered_primary_handle"]["provider_received"] and not x["registered_primary_handle"]["current_raw_bytes_verified"] for x in c["character_locks"]))
+            self.assertIn("anatomical RIGHT arm is a fused golf driver",c["art_brief"])
+            self.assertIn("separate object",c["art_brief"])
+            self.assertIn("hearth left, birthday table center, dark shuttered window right",c["art_brief"])
+        for idx,phrase in [(14,"yellow gift tag face down"),(15,"next-recipient line blank"),(16,"turn yellow tag to reveal Kevin")]:
+            self.assertIn(phrase,p.story_contract(self.e["packets"][idx],self.rows[idx],self.a)["art_brief"])
     def test_reference_drift(self):
         with self.assertRaises(ValueError):p.check(p.ROOT,{"path":str(p.H),"sha256":"0"*64})
     def test_path_escape(self):

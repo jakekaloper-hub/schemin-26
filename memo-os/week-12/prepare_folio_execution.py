@@ -65,6 +65,8 @@ def story_contract(p,row,authority):
             marker="## "+title+"\n"
             if marker in spec:blocks.append(marker+spec.split(marker,1)[1].split("\n## ",1)[0].strip())
         locks.append({"subject":cid,"constraints":"\n\n".join(blocks),"presentation":authority[cid]["presentation"]})
+        if 15<=n<=17:
+            locks[-1]["registered_primary_handle"]=authority[cid]["registered_primary_handle"]
     attachments=[]
     for r in row["references"]:
         if Path(r["path"]).suffix.lower() not in (".png",".jpg",".jpeg"):continue
@@ -83,6 +85,13 @@ def story_contract(p,row,authority):
          "Use only the current subject-bound reference images; do not use rejected renders or a previous matchup as a character source.",
          p["composition"],p["visual_commission"]["continuity_rule"],layout["imagery"]]
     for lock in locks:art.append(lock["subject"]+"\n"+lock["constraints"])
+    if 15<=n<=17:
+        layout["manuscript_placement"]="integrate each narrative beat into its matching image zone; no repetitive footer block"
+        art.append("G03 fixed set: weathered hillside cabin; hearth left, birthday table center, dark shuttered window right. Maintain same door, window, table and bag between camera angles. Cold sunset outside, warm candlelight and hearth inside. No trapdoor.")
+        art.append("Zach's original owner portrait controls equipment: anatomical RIGHT arm is a fused golf driver, not a held club, and his LEFT hand holds the glass. White duck, orange bill, floral camouflage golf attire, bucket hat. Kevin is a red feline with black rosettes, amber eyes, natural claws and tribal armor. The green-gripped loose six-iron is a separate object beside Kevin's monogrammed bag beneath the window. Do not mirror the prosthesis on a reverse angle.")
+        art.append({15:"Arrival: ribboned silver dome stays closed; yellow gift tag face down; two glasses raised. No burger, scorecard or recipient reveal.",
+                    16:"Escalation: reveal burger under dome then grease-stained Week 10 scorecard beneath plate; next-recipient line blank, separate yellow gift tag stays face down. No Week 12 final.",
+                    17:"Resolution: turn yellow tag to reveal Kevin; brief non-graphic scuffle, bag buckles, Kevin sees green grip behind him in dark window reflection. No graphic wound or trap. Preserve fused right driver on Zach."}[n])
     return {"layout":layout,"character_locks":locks,"attachments":attachments,
             "art_brief":"\n\n".join(art),
             "lettering":{"issue":"SCHEMIN’ ’26 · WEEK 12","folio":p["page_id"],"exact_reader_copy":c,
@@ -98,6 +107,13 @@ def build(root):
         presentation={"path":r["presentation_crop"],"sha256":r["presentation_sha256"]};check(root,presentation)
         authority[cid]={"spec":ref(root,spec),"specification":(root/spec).read_text(),"presentation":presentation,"primary_conflict":r["primary_conflict"],"prior_primary_custody":r["primary_custody"],"provider_binding":False}
     need(len(authority)==12,"character coverage");panels=sports(root);pages=[]
+    native_register=Path("canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json")
+    primary_receipt=W/"production-evidence/resume-2026-11-30/character-preparation.json"
+    native={x["character_id"]:x for x in load(root/native_register)["characters"]}
+    for cid in ("CHAR-ZACH-WILSON","CHAR-KEVIN-ZEEK"):
+        x=native[cid]
+        need(x["binding_state"]=="DIRECT_CANONICAL_HANDLE_READY","G03 primary handle authority drift")
+        authority[cid]["registered_primary_handle"]={"file_id":x["renderer_reference_id"],"expected_sha256":x["expected_sha256"],"filename":x["filename"],"registry":ref(root,native_register),"historical_receipt":ref(root,primary_receipt),"current_raw_bytes_verified":False,"provider_received":False}
     for p in effective["packets"]:
         pid=p["page_id"];subjects=[];refs={}
         for r in p["character_reference_candidates"]:
@@ -107,6 +123,9 @@ def build(root):
             check(root,r);refs[r["path"]]=r
         for k in subjects:
             a=authority[k];refs[a["spec"]["path"]]=a["spec"]
+            if 15<=int(pid[-2:])<=17 and "registered_primary_handle" in a:
+                for field in ("registry","historical_receipt"):
+                    rr=a["registered_primary_handle"][field];refs[rr["path"]]=rr
         need(not p["provider_submission_allowed"] and not p["render_authorized"],"false authorization")
         pages.append({"page_id":pid,"source_page_sha256":p["page_source_sha256"],"subjects":subjects,"references":list(refs.values()),"sports_panel":panels.get(pid),"native_canvas":p["native_canvas"],"phone_canvas":p["phone_canvas"],"provider_attachment_verified":False,"provider_submission_allowed":False,"render_authorized":False})
     need([p["page_id"] for p in pages]==[f"W12-P{i:02d}" for i in range(1,35)],"folio sequence")

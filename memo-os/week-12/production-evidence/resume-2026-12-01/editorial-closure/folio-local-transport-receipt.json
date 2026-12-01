@@ -1,6 +1,6 @@
 {
-  "status": "HISTORICAL_LOCAL_STAGE__G02_AMENDMENT_RESTAGE_REQUIRED",
-  "source_effective_sha256": "8f1b79b95fca0e8eb4e443d2bdf420077210df27d10eb63fea0ee66cebe515e4",
+  "status": "LOCAL_BYTES_STAGED__PROVIDER_HOLD",
+  "source_effective_sha256": "6915cd772de83ae471705b00ca30438f256523e7fbe992d7b3c2becb4bffab27",
   "characters": {
     "CHAR-BOBBY-MITCHELL": {
       "spec": {
@@ -39,7 +39,22 @@
       },
       "primary_conflict": false,
       "prior_primary_custody": "UNAVAILABLE_CURRENT_SESSION",
-      "provider_binding": false
+      "provider_binding": false,
+      "registered_primary_handle": {
+        "file_id": "file_0000000029fc820d8dd998b4b0d7d3d2",
+        "expected_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+        "filename": "4369C44E-C5C8-46E9-B99F-04A97CEBEC13.jpeg",
+        "registry": {
+          "path": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "sha256": "0d77e5530a139044c8a844d2ad5bd2011c9f85450d9db373220ddac9b131a2f8"
+        },
+        "historical_receipt": {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/character-preparation.json",
+          "sha256": "d1e804beda7247024b3ece0a111638027b639003b051f9d7d75121d7f140ad58"
+        },
+        "current_raw_bytes_verified": false,
+        "provider_received": false
+      }
     },
     "CHAR-MANNING-WELTY": {
       "spec": {
@@ -78,7 +93,22 @@
       },
       "primary_conflict": false,
       "prior_primary_custody": "UNAVAILABLE_CURRENT_SESSION",
-      "provider_binding": false
+      "provider_binding": false,
+      "registered_primary_handle": {
+        "file_id": "file_00000000684c81f88ac9e7373dbf8479",
+        "expected_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+        "filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+        "registry": {
+          "path": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "sha256": "0d77e5530a139044c8a844d2ad5bd2011c9f85450d9db373220ddac9b131a2f8"
+        },
+        "historical_receipt": {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/character-preparation.json",
+          "sha256": "d1e804beda7247024b3ece0a111638027b639003b051f9d7d75121d7f140ad58"
+        },
+        "current_raw_bytes_verified": false,
+        "provider_received": false
+      }
     },
     "CHAR-JAKE-KALOPER": {
       "spec": {
@@ -225,7 +255,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "29d0ff275d5ae4d754852f37eb7b10bf5a63872450895677d271111cad09456a"
+      "request_sha256": "d3523f59b900ddea9a0442c54c33db9d20c5719c4a9028e3727167390b479412"
     },
     {
       "page_id": "W12-P02",
@@ -244,7 +274,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "7591932654bb00453cef81c48970140d8e4ea8af266ec3134a103f6bab628f66"
+      "request_sha256": "2bba5515e181a4ee3c1c12e4eb9ca8adf69d1bf2265c318f3164c96388e73061"
     },
     {
       "page_id": "W12-P03",
@@ -375,7 +405,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "9966280a374c3fb215d9e0a7a6808ce1af3ccf8b41f172cd02e5fa987e6f07f9"
+      "request_sha256": "08ab27f8f13f4c14fe47c3b8d84a145bd5f6c75f4754ff2173ae4b4f66571425"
     },
     {
       "page_id": "W12-P06",
@@ -468,7 +498,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "79612fbd4d0dc93c8528cd8a61680d6cc8a361d3f53903956af5147ea21ed858"
+      "request_sha256": "55b5b0e1d3a422a9399fcaea1bbcadfb04dacc9a4ee143b7e5ab34116a9a0e81"
     },
     {
       "page_id": "W12-P07",
@@ -671,7 +701,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "6faf80fea448efb81009aec98bfc39ed3d34e485ff4d1069c28dcdf0d1d1a796",
+      "request_sha256": "065db4d69671002c48477490dde70a53673df112ff6cbe252f2b04ed56c0b867",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -848,7 +878,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "956eb1f35f2dbcd8c8134ce4360dd9b9b8806efcc610a1201681d715689a7960",
+      "request_sha256": "cdaca87f2ef32570e745b121f3d96689476f0b40c2dd0849c3aa61e72284e4be",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -1023,7 +1053,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "bcedcef4a16ec7d13d028c26f8f4b8985065a2f218cffc9a2f018d1da117568c",
+      "request_sha256": "6cc1e064dfec3d3766992b9e07907a3dc986f07cca09917c84011dc4ac0e6c3d",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -1194,7 +1224,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "414956434daba9cadee0142a26b018190b0f434f37f115b27760bf579cadae03",
+      "request_sha256": "68c872051fe645827b519f9b06fe526e46186a60c30cf5dfdddda8a81940ca6b",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -1252,9 +1282,9 @@
             "provider_received": false
           }
         ],
-        "art_brief_sha256": "41e1f58d1746b69a312c88b88594dccd20838f2bb35d109944791c2d1ffa6bab",
+        "art_brief_sha256": "153ff1bb3a69d01abf744953b0cbe43e06d8da1dbc222a04f82f5c37dd0c4fa2",
         "lettering_sha256": "98c2cd9533db2083d2589f37a3dc1504899e84e534a89611c53374de964df95f",
-        "contract_sha256": "da8c214ca06e1da7259b2cd246253f85f8910e4fbcbc662bd7d22df448e0d04b"
+        "contract_sha256": "7a0fdc2a24dc201e4db13cb1da2d358080ad7016eb0f31e58006821c6d0a1921"
       }
     },
     {
@@ -1366,7 +1396,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "2879a44423561f042599b9718fa93a4dcc9fbcd1752783b4dd2389d15a2b411d",
+      "request_sha256": "b47aa04fd13e988df449b779dec853f27d0d4f6fe192dfbc821a7f7c0bf1c713",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -1424,9 +1454,9 @@
             "provider_received": false
           }
         ],
-        "art_brief_sha256": "3ed853bd11097345615561b8dc9d3ccf6b19e0a2373c518710dd0f2db6321457",
-        "lettering_sha256": "07b8756ffe18a530b4da3401e7a815d30c2f4af2031b7c8ca4fc81ea46853b92",
-        "contract_sha256": "60313c090a26f4b91f5ad4405a6447a0578d6df8e0b016d1b241dbb2d0bca1e7"
+        "art_brief_sha256": "b1d50151db04f1c07576afb5a957af0a65210d112961e80809dfe34bfa2cf7de",
+        "lettering_sha256": "48709eddd68b86f7be48d11eee9b28beba0a7c45f009ac8ccedd747d0c029140",
+        "contract_sha256": "6fe7716bf2d7dcf4f434b908ad0a9e4200c1065e28e43300009386c5ca899587"
       }
     },
     {
@@ -1531,7 +1561,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "914b9cd7d960ccfa12976fe9216ce892836472553ae051fc8e7b0aceadcf9f46",
+      "request_sha256": "d9c6dbfdcf02f6f0fd07922deba7732978babf5d7938ef32a88e875fcdba8149",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -1589,9 +1619,9 @@
             "provider_received": false
           }
         ],
-        "art_brief_sha256": "220c4dcf761610bfadafa4c35c444f1e8505d0733ceb75d4d8251b75fd9c784d",
-        "lettering_sha256": "842413b9cbf5245b4d2d0b5d97baeaaab66569a4e55d2389ed0dcc093da31f0f",
-        "contract_sha256": "e53ef3a399af047440df9da238465abec74381cbf3ccbd306077ce754966cc04"
+        "art_brief_sha256": "ba9d5c47ea3b949c02b4d3dff69e7f6f8046fb7fee762455207cb1f523a73c1f",
+        "lettering_sha256": "207a480819e920c5e6c2ce820c9d37e409ba945045ca70cc7f7d1388bb461158",
+        "contract_sha256": "c0ad786e8e0f8d23e45737e2a64d9821dd27e25b9df6dc45c4670e37e528b70f"
       }
     },
     {
@@ -1649,6 +1679,14 @@
           "sha256": "f19bab6265e51b0ce317a6733b38969c6f7d033db7a4f2e41a599f6d14f32153"
         },
         {
+          "path": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "sha256": "0d77e5530a139044c8a844d2ad5bd2011c9f85450d9db373220ddac9b131a2f8"
+        },
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/character-preparation.json",
+          "sha256": "d1e804beda7247024b3ece0a111638027b639003b051f9d7d75121d7f140ad58"
+        },
+        {
           "path": "canon/characters/CHAR-ZACH-WILSON/T04_CHARACTER_SPEC.md",
           "sha256": "049b0a20d9c2584c78f54f4aae15d5f2d62cf8b8df04b79214a8baf957de9d64"
         }
@@ -1698,7 +1736,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "fe8daebf8a6f7218fa90d38307d7824645a4657509042fa933b03bc93e0ff288",
+      "request_sha256": "73d410ca1ed8b94f26e6493e2281d54a3f69c50987112c0578981d1c65eb51dc",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -1716,7 +1754,8 @@
             390,
             693
           ],
-          "prior_rejected_art_allowed": false
+          "prior_rejected_art_allowed": false,
+          "manuscript_placement": "integrate each narrative beat into its matching image zone; no repetitive footer block"
         },
         "attachments": [
           {
@@ -1748,9 +1787,9 @@
             "provider_received": false
           }
         ],
-        "art_brief_sha256": "29aa73dc4a9f2847eb821d5524ff4a1bf4324cda0c11f81e642dbd51bbc85734",
+        "art_brief_sha256": "0b9111eaf4fde9f818cf8a726b03303127945a80141fa3c8306682944f6f6faf",
         "lettering_sha256": "349c176b3168f1f2231145c6140222b6731c72fd86895bc6356027120d7d0315",
-        "contract_sha256": "d577037aad5c188dcb07ff4165b5848398c0bee910c8664e5907a21602b435fa"
+        "contract_sha256": "cc28ba948490b293d56b3dfd279cdfec69618fbf4396f2ce1259796a3e4b3691"
       }
     },
     {
@@ -1806,6 +1845,14 @@
         {
           "path": "canon/characters/CHAR-KEVIN-ZEEK/T04_CHARACTER_SPEC.md",
           "sha256": "f19bab6265e51b0ce317a6733b38969c6f7d033db7a4f2e41a599f6d14f32153"
+        },
+        {
+          "path": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "sha256": "0d77e5530a139044c8a844d2ad5bd2011c9f85450d9db373220ddac9b131a2f8"
+        },
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/character-preparation.json",
+          "sha256": "d1e804beda7247024b3ece0a111638027b639003b051f9d7d75121d7f140ad58"
         },
         {
           "path": "canon/characters/CHAR-ZACH-WILSON/T04_CHARACTER_SPEC.md",
@@ -1873,7 +1920,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "d0b23bad1c3512240fa078788d4c4de35339eda24159bd26c72f072950ae10fc",
+      "request_sha256": "9b0ed0989bbfb0e7d106b8613c8a80bcb1cb6987415a2a4d3979a5d3bd9d19a1",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -1891,7 +1938,8 @@
             390,
             693
           ],
-          "prior_rejected_art_allowed": false
+          "prior_rejected_art_allowed": false,
+          "manuscript_placement": "integrate each narrative beat into its matching image zone; no repetitive footer block"
         },
         "attachments": [
           {
@@ -1923,9 +1971,9 @@
             "provider_received": false
           }
         ],
-        "art_brief_sha256": "5cfe676dd5874bbabd01509cc387b8645eb654934968850591856abe9cfd1c3c",
+        "art_brief_sha256": "86b696190451ae3eeedb12d2c7df53a678807b91fc2d81dbe9fcda99943c5db1",
         "lettering_sha256": "17a7a75a996f38751f7bbf9c8c00fe8de2792543bb1308e13db187e17e7a8e6a",
-        "contract_sha256": "7ba45305572de386708a7760599c5690d341f0047ea13d7c800e7b770df82b6f"
+        "contract_sha256": "461c89f2508fc961ece3aaeff772c5dbf12c4537abaec4d96006c978411dc8d3"
       }
     },
     {
@@ -1983,6 +2031,14 @@
           "sha256": "f19bab6265e51b0ce317a6733b38969c6f7d033db7a4f2e41a599f6d14f32153"
         },
         {
+          "path": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "sha256": "0d77e5530a139044c8a844d2ad5bd2011c9f85450d9db373220ddac9b131a2f8"
+        },
+        {
+          "path": "memo-os/week-12/production-evidence/resume-2026-11-30/character-preparation.json",
+          "sha256": "d1e804beda7247024b3ece0a111638027b639003b051f9d7d75121d7f140ad58"
+        },
+        {
           "path": "canon/characters/CHAR-ZACH-WILSON/T04_CHARACTER_SPEC.md",
           "sha256": "049b0a20d9c2584c78f54f4aae15d5f2d62cf8b8df04b79214a8baf957de9d64"
         }
@@ -2030,7 +2086,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "8d241494dc792761bddc551b5ab9213aa7e0ccd00e080e60c22ee0eaf06324bc",
+      "request_sha256": "0a40ab70da6a1c4a473ebf6b5201fa9fc8a38867eba57016baba2225e81c395d",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -2048,7 +2104,8 @@
             390,
             693
           ],
-          "prior_rejected_art_allowed": false
+          "prior_rejected_art_allowed": false,
+          "manuscript_placement": "integrate each narrative beat into its matching image zone; no repetitive footer block"
         },
         "attachments": [
           {
@@ -2080,9 +2137,9 @@
             "provider_received": false
           }
         ],
-        "art_brief_sha256": "cabe949b77c0279996e64aa8dd9e9cac1a86a551e7994fc4b0d889f9c296c936",
+        "art_brief_sha256": "f51e682d84a5fc7c9980d33d0860c883ca20b745e3a1a845646bb6dae2613598",
         "lettering_sha256": "f5edf2d2040ff31a099ff7dbda6d1f99a410d70735cac01d5d8b4985cc27589c",
-        "contract_sha256": "8e70e15890fa9b20008cc332e332e972bc0e5a983a39bb9bcb1a73b972125214"
+        "contract_sha256": "c1249dd040e5a2f4f98b31d313a567e9397a7183fc986428e7ddf4e6cb8f5e21"
       }
     },
     {
@@ -2177,7 +2234,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "cf1e3da4d1cf2a57e1f3cf539abe044be22914995fc316f0ad41686b71b679bb",
+      "request_sha256": "e31505187b0ff7b4647dc2c6e1f6561c766083f1d53e848afb061212029016aa",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -2327,7 +2384,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "766391e09b43dc290b27e2c8b745c40f5aede02fcac299c25e4d66b300d70abb",
+      "request_sha256": "9a426191c99727bb911cd8f066edf31a38ba36c6743598e8756f8f8329d89076",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -2464,7 +2521,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "8b04273a24b27f68859daa6f90172457ffc9ba0e156b0d0cc3a5dc9d94d287f2",
+      "request_sha256": "515323e7c388940cbd1d3920bc3d7ef515164d1cd0bcc2936784df35985e536a",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -2779,7 +2836,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "01ca61bfa2d390b9bedb64794dbbdf3d82168157de2c8e2191500b2c6ef55667",
+      "request_sha256": "7f5063d390dfbca6ee1e2420fe2a4fb16e37f3f5cfd6966456474ce2f1aed0d8",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -3125,7 +3182,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "c1fa15f0cada0b8b1d6f209a71b057000242ebd41cd3cfef76fbd4252fd719a1",
+      "request_sha256": "7ce17d0fc3da1da86c0231657204cc57d912994c8f29f98ccbc4679c686edf9d",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -3264,7 +3321,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "c7fba2a3542e592d09827dd105960495459981e0c85deddc781b312c9a15348e",
+      "request_sha256": "97df59f439742d3c4ec05cb929024a270ce7dc3bbcfb8317cf3667ce596f0d1d",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -3401,7 +3458,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "f00d3e1c4dbc2480c440bf8b28db86e8eb641f1922d7ce736fb88091d1065c17",
+      "request_sha256": "7779118b56bc847f39458ccea788a5566b8a0824316205d16f2669faf9beac50",
       "story_contract": {
         "layout": {
           "benchmark": "Commissioner-reviewed P09–P11 sequence",
@@ -3484,7 +3541,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "666772d8ebe7ed72b4e6075fa7e7272f0aec8b0e5656f5598b929b254e878179"
+      "request_sha256": "4d52145cb126326a8adbe35d667db8c546c1f78b693652a48cd311d929b8a240"
     },
     {
       "page_id": "W12-P29",
@@ -3600,7 +3657,7 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "369c4f06c30b9e442688901ed9bf90585b9101e220860e01837615098f63a753"
+      "request_sha256": "146cf0e26265cb0ee0f8b215cf6c167543348d98444defba9d5b621ba3719cef"
     },
     {
       "page_id": "W12-P33",
@@ -3656,6 +3713,5 @@
     }
   ],
   "provider_attachment_count": 0,
-  "native_render_authorized": 0,
-  "superseded_by_effective_sha256": "6915cd772de83ae471705b00ca30438f256523e7fbe992d7b3c2becb4bffab27"
+  "native_render_authorized": 0
 }
