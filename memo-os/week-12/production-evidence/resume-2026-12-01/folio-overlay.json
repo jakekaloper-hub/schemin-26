@@ -352,7 +352,18 @@
         "source": "ffhub-chrome.json, December 1",
         "proposed_feature_title": "The Battle for the Seventh Seat",
         "qualification_claim": "sampled estimates, not mathematical elimination or clinching proof",
-        "scope": "Week 13 featured fixture only; no outcome, new setting, final title or rendering authorization"
+        "scope": "Week 13 featured fixture only; no outcome, new setting, final title or rendering authorization",
+        "early_espn_projection": {
+          "away_points": 132.49,
+          "home_points": 102.61,
+          "margin": 29.88,
+          "source": "December 1 ESPN direct snapshot; mutable lineup projection, not outcome"
+        },
+        "week2_result": {
+          "away_points": 191.9,
+          "home_points": 100.9,
+          "margin": 91.0
+        }
       }
     },
     {
@@ -360,7 +371,7 @@
       "source_packet": "W12_PROVISIONAL_PAGE_PACKET_REGISTER_2026-11-25.json",
       "prior_state": "PLANNED",
       "render_authorized": false,
-      "binding": "sports.json next_schedule, Week 13 six fixtures.",
+      "binding": "Week 13 six fixtures plus proposed full-width Game of the Week teaser; pending copyfit and editorial approval.",
       "status": "CANDIDATE_PENDING_APPLICABLE_GATE",
       "week13_game_of_the_week": {
         "status": "FOUNDER_MATCHUP_APPROVED",
@@ -387,6 +398,61 @@
         "proposed_feature_title": "The Battle for the Seventh Seat",
         "qualification_claim": "sampled estimates, not mathematical elimination or clinching proof",
         "scope": "Week 13 featured fixture only; no outcome, new setting, final title or rendering authorization"
+      },
+      "teaser": {
+        "status": "FOUNDER_MATCHUP_APPROVED_TEASER_AND_SITE_STAGING_PROPOSED",
+        "headline": "The Battle for the Seventh Seat",
+        "display_copy": "Red won by ninety-one in Week Two. Now he returns after three defeats. Chili holds seventh. The outlaw is waiting.",
+        "fixture_copy": "Week 13 · Visitors listed first\nObiWan Jacoby at Mud Dogs\nD0nkey K0ng at Three Dreaded Snake\nDr. Duckhook at Slob on my Dobb\nRed Leopards at The Chili Cheesers\nHis Majesty’s Blood at El Niño\nThe LLC at Seven Deadly Chins",
+        "combined_word_count": 68,
+        "page_budget": 75,
+        "placement": "W12-P32 full-width hero feature above compact six-fixture list; P31 owns odds and projections. Existing 34 folios unchanged.",
+        "week13": {
+          "away_team_id": 2,
+          "home_team_id": 7,
+          "away_record": "5–7",
+          "home_record": "6–6",
+          "away_seed": 9,
+          "home_seed": 7,
+          "week2_result": {
+            "away_points": 191.9,
+            "home_points": 100.9,
+            "margin": 91.0
+          },
+          "early_espn_projection": {
+            "away_points": 132.49,
+            "home_points": 102.61,
+            "margin": 29.88,
+            "source": "December 1 ESPN direct snapshot; mutable lineup projection, not outcome"
+          },
+          "conditional_odds": {
+            "away_win": 25.61,
+            "away_loss": 0.38,
+            "home_win": 80.18,
+            "home_loss": 21.01,
+            "source": "ffhub-chrome.json; separate 10,000-draw simulations"
+          }
+        },
+        "location": {
+          "parent_id": "LOC-CHILI-STABLE",
+          "name": "Chili Outlaw Stable",
+          "region": "REG-WESTERN-TABLELANDS",
+          "existing_access_route": "ROUTE-WESTERN-RANGE",
+          "candidate_scene": "exterior stable yard at dusk, dry unpaved ground, pit smoke and Dark Horse enclosure; no new ID or exact arrival chain asserted",
+          "approval": "EXACT_SITE_STAGING_AND_REFERENCE_PENDING"
+        },
+        "storyline": "Red approaches after birthday humiliation and three straight defeats. Chili returns home after Thanksgiving defeat, holding seventh ESPN seed. Week Two 91-point defeat motivates the rematch. Red approaches the stable; Chili waits beside Dark Horse. Neither outcome, contest mechanism, injury persistence nor dialogue fixed.",
+        "visual": "Hyperreal establishing shot; canon giant red leopard, black rosettes, amber eyes, tribal armor; bearded Chili Outlaw, black hat, sunglasses, chili-red duster; Dark Horse distinct. Dusk shadows, pit smoke, unpaved terrain. No Belt, no Playoff Island, no permanent new structure.",
+        "sources": [
+          "world/data/locations.json",
+          "world/data/encounter_venue_policy.json",
+          "canon/SCHEMIN_26_MASTER_CHARACTER_CANON.md",
+          "memo-os/week-6/WEEK_7_GOTW_HISTORICAL_HYPE_PAGE_REVIEW.md",
+          "memo-os/week-11/preproduction/W11_POST_MNF_ALL_35_FOLIO_SELECTED_CUTS_2026-11-24.json",
+          "sports.json",
+          "ffhub-chrome.json"
+        ],
+        "native_render_authorized": false
       }
     },
     {

@@ -21,3 +21,6 @@ P01: Founder selects Option B, **The House of Lies**. The editorial concept is a
 
 ## December 1 — Founder Week 13 Game of the Week decision
 Red Leopards (5–7) at The Chili Cheesers (6–6), Wings division, is approved as the Week 13 Game of the Week. The combined sampled playoff-probability swing is 84.40 percentage points: Red 25.61% win / 0.38% loss; Chili 80.18% win / 21.01% loss. Bind the existing Week 12 playoff watch, next-six preview and closing editorial to this choice. The Battle for the Seventh Seat is proposed copy, not approved final lettering. No prediction is a result, and this does not select Week 12 Game of the Week, approve Week 13 staging, or unlock rendering.
+
+## December 1 — Week 13 feature teaser candidate
+The selected Red Leopards at The Chili Cheesers feature has result-neutral copy and a location candidate on P32, with P31 retaining sampled odds and early projections. Historical Week 2: Red won 191.90–100.90. Early Week 13 ESPN projection: Red 132.49, Chili 102.61. Existing Chili Outlaw Stable in Western Tablelands is the parent, exterior yard proposed staging only. Preserve six fixtures and 34 folios; full-width feature copyfit needs phone proof. Exact scene, reference, final wording and rendering remain unapproved.
