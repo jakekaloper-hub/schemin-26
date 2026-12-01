@@ -1,6 +1,6 @@
 # Schemin’ ’26 — Week 12: The Reckoning
 
-**Complete revised manuscript · December 1, 2026**
+**Third-pass revised manuscript · December 1, 2026**
 
 Editorial reading proof, not a published issue. Fictional scenes dramatize verified fantasy-football results; invented character dialogue is not a real-owner quotation. The Pittsy’s Book statements are owner-provided. The Week 12 results are corroborated, but independent Fact Lock, editorial acceptance and native art authorization remain separate gates.
 
@@ -8,7 +8,7 @@ Editorial reading proof, not a published issue. Fictional scenes dramatize verif
 
 *The Reckoning · Week 12*
 
-His Majesty’s Blood lifts the caption. The numbers beneath it tell their own story.
+His Majesty’s Blood lifts a fictional caption from a very real scorecard. It’s hard to sell a victory when the other guy’s number is bigger.
 
 **Final result:** His Majesty's Blood 223.14 — The LLC 135.14.
 
@@ -18,19 +18,19 @@ His Majesty’s Blood lifts the caption. The numbers beneath it tell their own s
 
 *Opening Drive*
 
-Thanksgiving found twelve rivals at six very different tables. One chair concealed a date; one birthday plate carried a receipt; one supper bell marked a season’s end. His Majesty’s Blood and Dr. Duckhook both crossed two hundred. Slob on my Dobb, D0nkey K0ng, Three Dreaded Snake and Seven Deadly Chins won elsewhere. Mud Dogs cannot reach the seven. The remaining seats have never looked smaller.
+Thanksgiving was supposed to be about gratitude. Instead, we got an underground business meeting, a birthday burger with a scorecard, and an eliminated dog carrying a towel. His Majesty’s Blood and Dr. Duckhook both broke two hundred. D0nkey K0ng, Three Dreaded Snake, Slob on my Dobb and Seven Deadly Chins also won. Excellent material for a group chat. Less excellent for Mud Dogs.
 
 ## W12-P03 — A Seat at the Table
 
 *From the Sports Desk*
 
-The schedule has finished offering second chances in generous portions. Two divisional weeks remain, and the standings are no longer a distant abstraction. Whatever the stories tell us about the Commonwealth, the ledger is what decides who advances. Read this week’s results, remember the rivalries that produced them, and keep the next six fixtures in view. Nobody gets to write Week Thirteen’s ending today.
+There are seven chairs and twelve teams that have spent all season explaining why they deserve one. Mud Dogs is already out. The rest of the league gets two more divisional weeks to make its case. Enjoy the stories, read the actual scores, and remember that the standings do not award extra points for a really convincing explanation.
 
 ## W12-P04 — Six Receipts
 
 *Week 12 scoreboard*
 
-The champion’s eighty-eight-point victory stands at the top of the ledger. Seven Deadly Chins won the closest contest, by 13.72. Two teams cleared two hundred; one team’s postseason hopes ended. The scores below are the final provider results.
+The scoreboard does not care how convincing the speech was on Sunday. His Majesty’s Blood won by 88.00; Seven Deadly Chins took the closest contest, by 13.72. Two teams broke two hundred. Mud Dogs lost its playoff path. Six results, and somehow there will still be twelve explanations.
 
 | Visitor | Points | Home | Points | Margin |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ The champion’s eighty-eight-point victory stands at the top of the ledger. Sev
 
 *Sports Desk editorial Power Rankings*
 
-His Majesty’s Blood takes the lead in the editorial rankings after a 223.14-point week. Dr. Duckhook and Slob on my Dobb remain close behind. The next three places balance record, recent result and divisional pressure. This is a judgment of competitive strength, not the playoff seeding table.
+His Majesty’s Blood put up 223.14 and takes our top spot. Dr. Duckhook answered with 208.44; Slob on my Dobb still leads the league in season scoring. These rankings are the Sports Desk’s assessment of strength, not ESPN’s seeding. Any objections may be addressed to the scoreboard, which does not have feelings.
 
 | Rank | Team | Record | Movement | Editorial rationale |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ His Majesty’s Blood takes the lead in the editorial rankings after a 223.14-po
 
 *Sports Desk editorial Power Rankings*
 
-Three teams across the divisions sit at six wins; their path is far from settled. Red Leopards has a dangerous scoring ceiling despite three straight defeats. The LLC and ObiWan Jacoby face narrow paths. Mud Dogs has run out of regular-season wins to reach the field. Power rankings do not award playoff places.
+Six wins is an uncomfortable place to be with two weeks left. Red Leopards has lost three straight but can still put up a number. The LLC and ObiWan Jacoby are running out of road. Mud Dogs is out. Power rankings will not get anyone into the playoffs, even if the accompanying complaint is excellent.
 
 | Rank | Team | Record | Movement | Editorial rationale |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Three teams across the divisions sit at six wins; their path is far from settled
 
 *The postseason field today*
 
-Three division berths and four remaining places lead to the championship. The Chili Cheesers currently holds seventh; El Niño sits eighth with the same six wins. Mud Dogs cannot reach the field. Everyone else’s route must be read through the remaining fixtures and the applicable tiebreakers, not a single simulated percentage.
+Seven tickets: three for division winners and four for the remaining field. The Chili Cheesers sits seventh; El Niño is eighth, both with six wins. Mud Dogs cannot reach the field. The rest have to work through the remaining fixtures and the applicable tiebreakers. Unfortunately, tiebreakers do not listen to closing arguments.
 
 | Division | Seed | Team | Record | Division record | Points for |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@ Three division berths and four remaining places lead to the championship. The Ch
 
 *Commonwealth Atlas*
 
-The forest clearing gives way to a swamp landing, then a birthday cabin on Red’s territory. From the Thanksgiving yard we descend into Babb’s private office. Finally, rain erases the road before Seven Deadly Chins. Six familiar worlds, six different consequences. Each scene belongs to its established territory or a bounded proposed staging area.
+Six ways to ruin a perfectly good Thanksgiving: a forest clearing, a swamp landing, a birthday cabin, a football argument in a yard, a private office, and a storm across an unpaved track. The Commonwealth is a beautiful place until you invite somebody from your fantasy league over. Each encounter has its own territory or bounded staging proposal.
 
 **Atlas anchors:** Highland Stronghold; Mud Dogs Swamp; Red Leopards Ruins; Slob Foothill Camp; The LLC Boardroom; Seven Deadly Chins Road Commons (bounded staging proposal; Storm Bowl remains the home anchor).
 
@@ -100,19 +100,19 @@ The forest clearing gives way to a swamp landing, then a birthday cabin on Red�
 
 *A visitor seeking silence finds an old rival.*
 
-Wilson’s axe kept time with the stream. Four hooves had worn the training ground bare, and the old stones caught the first light. ObiWan Jacoby emerged beneath his hood, still carrying the noise of last week’s carnival. He kept his lightsaber clipped. “You picked a fine morning to interrupt,” Wilson said. “I was looking for somewhere nobody wanted anything.” The axe rose. “Then you took the wrong path.”
+Wilson Look’s axe kept time with the stream. Four hooves had worn the clearing bare. ObiWan Jacoby emerged beneath his hood, still hearing last week’s carnival crowd. His lightsaber stayed clipped. A gorilla-centaur practicing axe swings was an ambitious choice of company for a man seeking peace. “You picked a fine morning to interrupt,” Wilson said. “I was looking for somewhere nobody wanted anything.” The axe rose. “Then you took the wrong path.”
 
 ## W12-P10 — The Wrong Path
 
 *Silence was the last thing either could afford.*
 
-A leaf turned in the current. Neither rival looked away from the other. ObiWan Jacoby had come to escape the indignity of the carnival, not collect another defeat. “I didn’t come here for another fight.” Wilson’s grin widened. “Then why are you still standing here?” The click at ObiWan’s belt answered first. Green light climbed the ruin wall, and the quiet clearing held two shadows where there had been one.
+A leaf went down the stream, apparently the only thing in the clearing with somewhere better to be. ObiWan Jacoby watched Wilson. “I didn’t come here for another fight.” Wilson grinned. “Then why are you still standing here?” The click at ObiWan’s belt supplied an answer his mouth had been trying to avoid. Green light reached the old wall. So much for the quiet morning.
 
 ## W12-P11 — The Price of Quiet
 
 *Victory does not require another humiliation.*
 
-The green light went out. ObiWan Jacoby tried to stand, but his left leg folded beneath him. Wilson lowered the axe into the leaves. He had won the encounter; there was nothing left to prove to the trees. “Going to tell anybody?” ObiWan asked. “You came out here for quiet.” The gorilla-centaur settled beside the wall. For once, ObiWan let someone else keep watch.
+The green light went out. ObiWan Jacoby tried to stand; his left leg folded beneath him. Wilson lowered the axe into the leaves. He had won and had the rare good sense to stop winning. “Going to tell anybody?” ObiWan asked. “You came out here for quiet.” The gorilla-centaur settled beside the wall. For once, ObiWan let somebody else keep watch.
 
 **Final result:** ObiWan Jacoby 99.12 — D0nkey K0ng 117.04.
 
@@ -120,19 +120,19 @@ The green light went out. ObiWan Jacoby tried to stand, but his left leg folded 
 
 *An expensive arrival meets a cheap plank.*
 
-The fog surrendered the running lights one by one. Three Dreaded Snake’s new launch emerged, brass nameplate gleaming above oxblood upholstery and a three-scalloped windscreen. His crossbow lay in its fitted case. At the cabin dock, an old skiff sat half full of water. Mud Dogs stood on a single pale plank, paws dry. “Beautiful boat,” he called. “Shame about the last six feet.”
+Three Dreaded Snake’s running lights emerged from the fog, followed by brass trim, oxblood upholstery and a three-scalloped windscreen. Phillip Pitts had bought a very serious amount of windshield. His crossbow lay in its fitted case. An old skiff sat half full at the cabin dock. Mud Dogs stood on one dry, pale plank. “Beautiful boat,” he called. “Shame about the last six feet.”
 
 ## W12-P13 — The Bank Knows Its Own
 
 *Money buys the boat. It does not buy the bank.*
 
-Two heads glanced at the crossbow. Mud Dogs planted his paws on the plank. “Bring that and you can swim.” The third head studied the water; the case stayed shut. “Last one to supper buys,” the Snake said. “You still owe me lunch from Losers Beach in ’24.” The launch’s wake pulled the tethered wreck sideways. Water washed over the dark boards. Mud Dogs stepped ashore. “I put that board in.”
+Two heads glanced at the crossbow. Mud Dogs planted his paws on the pale plank. “Bring that and you can swim.” The third head looked at the water; the case stayed shut. “Last one to supper buys,” said the Snake. “You still owe me lunch from Losers Beach in ’24.” The launch’s wake tugged the tethered wreck sideways, flooding the dark boards. Mud Dogs stepped ashore. “I put that board in.”
 
 ## W12-P14 — The Old Towel
 
 *The supper bell rings for one last time.*
 
-Three Dreaded Snake left the expensive launch and took the pale plank. At the supper bell, Mud Dogs turned to find all three chins muddy. “All that money, and you came up dirty.” Three heads considered it. “Worth it.” Mud Dogs waited for the last note to fade. Then he took his old towel from the cabin nail and followed the bank toward Losers Beach. Sand shook from its folds.
+Three Dreaded Snake left the expensive launch and took the pale plank. A boat with a custom windscreen had been beaten by a piece of wood. At the supper bell, Mud Dogs saw all three muddy chins. “All that money, and you came up dirty.” “Worth it.” Mud Dogs let the last note fade, took his old towel from the cabin nail and followed the bank toward Losers Beach. Sand shook from its folds.
 
 **Final result:** Three Dreaded Snake 168.75 — Mud Dogs 118.62.
 
@@ -140,13 +140,13 @@ Three Dreaded Snake left the expensive launch and took the pale plank. At the su
 
 *A birthday invitation comes with a receipt.*
 
-Kevin had set out the good candles for his birthday and the new chairman’s toast. Dr. Duckhook arrived carrying a silver dome tied in ribbon. He rested his loose green-gripped six-iron beside Kevin’s monogrammed golf bag. Two glasses waited on the table. “To the chairman,” Kevin said. Zach touched rims. “Birthday boy gets the first look.” A shutter rattled. Kevin began untying the bow.
+Kevin Zeek had set out the good candles for his own birthday and a toast to the new chairman. Dr. Duckhook arrived with a silver dome tied in ribbon, then set his loose green-gripped six-iron beside Kevin’s monogrammed golf bag. Two glasses waited. “To the chairman,” Kevin said. Zach touched rims. “Birthday boy gets the first look.” In this league, that much courtesy was a bad sign. Kevin untied the bow.
 
 ## W12-P16 — A Blank Line
 
 *Some receipts are too useful to throw away.*
 
-Beneath the dome sat a burger. Beneath the china lay the grease-stained Week 10 scorecard: His Majesty’s Blood, 208.76; Dr. Duckhook, 127.67. Kevin lifted it by one corner. “You kept the receipt?” Zach watched him turn it over. “I’ve been waiting for somewhere to send the plate.” The next recipient’s line was blank. The birthday toast had suddenly become a business transaction.
+Beneath the dome sat a burger; beneath the china, a grease-stained Week Ten scorecard: His Majesty’s Blood, 208.76; Dr. Duckhook, 127.67. Kevin lifted it by one corner. “You kept the receipt?” Zach watched him turn it over. “I’ve been waiting for somewhere to send the plate.” The recipient’s line was blank. Kevin had invited a guest to his birthday who apparently ran a humiliation forwarding service.
 
 **Week 10 scorecard:** His Majesty’s Blood 208.76 — Dr. Duckhook 127.67.
 
@@ -154,7 +154,7 @@ Beneath the dome sat a burger. Beneath the china lay the grease-stained Week 10 
 
 *A two-hundred-point gift, with consequences.*
 
-Kevin turned the yellow tag over. His own name. “A two-hundred burger. On my birthday.” Zach smiled. Kevin caught his lapel; the table shifted, the candle died, and Zach shoved him back into the clubs. The monogrammed bag buckled. In the dark window Kevin saw the loose six-iron’s green grip jutting behind his backside. He stood, sore and furious. “You’re paying for the bag.” Zach stopped smiling.
+Kevin turned over the yellow tag. His own name. “A two-hundred burger. On my birthday.” Zach smiled. Kevin caught his lapel; the table shifted, the candle died, and Zach shoved him into the clubs. The monogrammed bag buckled. In the dark window Kevin spotted the loose six-iron’s green grip sticking out behind his backside. He stood, sore and furious. “You’re paying for the bag.” Zach stopped smiling. There went the profit margin.
 
 **Final result:** Dr. Duckhook 208.44 — Red Leopards 167.12.
 
@@ -162,19 +162,19 @@ Kevin turned the yellow tag over. His own name. “A two-hundred burger. On my b
 
 *Thanksgiving offers no immunity from football arguments.*
 
-Jordan had checked the Dutch oven before the first game began. Brandon rode in on Dark Horse, counted the places and asked whether the whole conference was expected. “Only the part that knows how football works,” Jordan said, handing him a drink. From the covered patio came the television crowd’s roar. Brandon pulled out a chair with a clear view of the screen. “Then explain that guest list.”
+Jordan had checked the Dutch oven before kickoff. Brandon arrived on Dark Horse, counted the places and asked whether the whole conference was coming. “Only the part that knows how football works,” Jordan said, handing him a drink. The television crowd roared from the covered patio. Brandon chose a chair with a good view. “Then explain that guest list.” Thanksgiving had barely survived the greeting before becoming a football argument.
 
 ## W12-P19 — The Argument on Mute
 
 *The remote and the ladle become competing instruments.*
 
-“Who did they beat?” Jordan asked. Brandon had endured the question through his first helping. “Who did they play? You keep leaving that part out.” Jordan seized the remote; Brandon took the ladle. The television analyst drew circles around teams still in contention, looking no less certain when muted. “Pass the chili,” Jordan said. Brandon held the ladle just beyond the bowl. “Say schedule first.”
+“Who did they beat?” Jordan asked. Brandon had heard this through an entire helping. “Who did they play? You keep leaving that part out.” Jordan seized the remote; Brandon took the ladle. The television analyst drew circles around teams in contention, somehow just as convincing with the sound off. “Pass the chili,” Jordan said. Brandon held the ladle just beyond the bowl. “Say schedule first.”
 
 ## W12-P20 — A Costly Reach
 
 *The host wins. The guest needs another shirt.*
 
-Jordan reached for the ladle. Chili splashed across Brandon’s shirt. On the muted television the analyst continued explaining the world to himself. Jordan offered a clean Thanksgiving napkin. “You did ask about strength of schedule.” Brandon inspected the stain. “I’m adding laundry to yours.” Jordan left the remote on the table and went to find his guest another shirt. Even victory had its housekeeping.
+Jordan reached for the ladle. Chili splashed across Brandon’s shirt. On the muted television, the analyst kept explaining the world to himself. Jordan offered a clean napkin. “You did ask about strength of schedule.” Brandon inspected the stain. “I’m adding laundry to yours.” Jordan left the remote on the table and went to find a shirt. Winning an argument at your own house comes with a surprising amount of housekeeping.
 
 **Final result:** The Chili Cheesers 131.07 — Slob on my Dobb 155.24.
 
@@ -182,19 +182,19 @@ Jordan reached for the ladle. Chili splashed across Brandon’s shirt. On the mu
 
 *The chair was positioned to hide the date.*
 
-Babb had placed a visitor’s chair precisely beneath the lamp. From the seat, THE CHAIRMAN’S GUARANTEE looked magnificent. Standing, Austin could read the small date beneath Babb’s signature. The championship Belt rested at his hip. “The board had already named Duckhook when you signed this.” Babb pulled the chair out farther. “Sit down. You can see it better.” Austin remained standing. “I can see it fine.”
+Babb had designed an entire meeting around one chair. From the seat, THE CHAIRMAN’S GUARANTEE looked magnificent; standing, Austin could read the small date beneath Babb’s signature. The championship Belt rested at his hip. “The board had already named Duckhook when you signed this.” Babb pulled out the chair. “Sit down. You can see it better.” Austin stayed standing. “I can see it fine.” Terrible news for the chair.
 
 ## W12-P22 — The Price of the Job
 
 *A private offer meets a demand for public evidence.*
 
-Austin lifted the HOUSE VICTORY strip from the Week Four card, then unfolded his own losing fourteen-dollar Week Eleven ticket. Babb smiled and placed a sealed envelope beside the pitch book. “If you draw Duckhook on Playoff Island, put him out of the playoffs for me.” Austin left the envelope untouched. “My fee is this page. I show the league your caption and the score you covered. I choose when.”
+Austin lifted the HOUSE VICTORY strip from the Week Four card and unfolded his own losing fourteen-dollar Week Eleven ticket. Babb smiled and placed a sealed envelope beside the pitch book. “If you draw Duckhook on Playoff Island, put him out of the playoffs for me.” Austin left the envelope untouched. Apparently it had been asked to do the talking. “My fee is this page. I show the league your caption and the score you covered. I choose when.”
 
 ## W12-P23 — Check My Work
 
 *The caption and the score tell different stories.*
 
-“Give me till morning,” Babb said. Austin reached for the door. Babb tore the page free. “Take it.” Austin took the strip, too. “If I draw Duckhook, you’ve got me.” The envelope stayed behind. Later, facing the league, Austin raised HOUSE VICTORY over the genuine Week Four card. “If the house won, why is my number the larger one?” He lifted the strip and offered both pieces to a witness. “Here. Check my work.”
+“Give me till morning,” Babb said. Austin reached for the door. Babb tore the page free. “Take it.” Austin took the strip. “If I draw Duckhook, you’ve got me.” The envelope stayed behind. Later, facing the league, Austin raised HOUSE VICTORY over the genuine Week Four card. “If the house won, why is my number the larger one?” He lifted the strip and offered both pieces to a witness. “Here. Check my work.” For once, the evidence did not need a slide deck.
 
 **Final result:** His Majesty's Blood 223.14 — The LLC 135.14.
 
@@ -204,19 +204,19 @@ Austin lifted the HOUSE VICTORY strip from the Week Four card, then unfolded his
 
 *A familiar track is not a promise.*
 
-Rain reached the windshield before daylight reached the track. Ben remembered last week’s wrong turn: how familiar the road had looked until it wasn’t. Now the tree line and a few yards of unpaved earth were the only things he could trust. Beyond them, the landscape disappeared. Two crooked trails of rain crossed the glass. The truck idled, and Ben listened to the weather instead of his own certainty.
+Rain reached the windshield before daylight reached the track. Last week Ben Whipple had discovered the perils of letting a confident guy navigate, especially when the confident guy was himself. Now the tree line and a few yards of unpaved earth were the only things he trusted. Beyond them, the landscape disappeared. Two trails of rain crossed the glass. The truck idled; Ben listened to the weather instead of his own certainty.
 
 ## W12-P25 — Ground Behind Him
 
 *The safest direction is not always the right one.*
 
-“Not the same mistake again,” Ben said to the cab. A gust lifted the wet leaves in a sheet. For an instant the bend appeared beyond them; then rain swallowed it. He checked the mirror. The stretch behind the truck was still visible, a comforting invitation to retreat. The road ahead offered no such reassurance. He waited for something he could recognize rather than something he wanted to believe.
+“Not the same mistake again,” Ben told the cab. A gust lifted the wet leaves; for an instant the bend appeared. Rain swallowed it. He checked the mirror. It was a rough morning when the rearview mirror was the most persuasive thing in the truck. The stretch behind him was still visible; the road ahead was not. He waited for something he recognized instead of something he wanted to believe.
 
 ## W12-P26 — Ordinary Dirt
 
 *The storm yields no trophy. It yields a road.*
 
-The rain opened briefly. First came the bend, then the patch of bare ground Ben remembered. He took the familiar stretch while it was visible. A little later, the trees behind him still bowed beneath the weather, but rain no longer drummed against the roof. He checked the mirror once. Ahead lay another stretch of ordinary dirt. After last week, ordinary was more than enough.
+A break in the rain revealed the bend, then the patch of bare ground Ben remembered. He took the familiar stretch while it was visible. The trees behind him still bowed beneath the weather, but rain no longer drummed on the roof. He checked the mirror once. Ahead lay another stretch of ordinary dirt. For once, the great accomplishment of a lifted truck was getting somewhere. Ben was perfectly happy with that.
 
 **Final result:** Seven Deadly Chins 144.26 — El Niño 130.54.
 
@@ -224,7 +224,7 @@ The rain opened briefly. First came the bend, then the patch of bare ground Ben 
 
 *Sports Desk*
 
-Jahmyr Gibbs led all starters with 54.30. DeVonta Smith scored 49.00 in defeat; Chuba Hubbard delivered 47.50 for the champion. Dr. Duckhook had two of the four highest scorers. On the bench, Pittsburgh’s defense and special teams produced 32.90 for The Chili Cheesers. Those points never entered the starting total.
+Jahmyr Gibbs led all starters with 54.30. DeVonta Smith scored 49.00 for Red Leopards and still got the privilege of losing. Chuba Hubbard delivered 47.50 for the champion. Dr. Duckhook had two of the top four. Pittsburgh’s defense and special teams posted 32.90 on The Chili Cheesers’ bench. Fantastic performance. Wrong chair.
 
 **Starting lineup highlights**
 
@@ -253,7 +253,7 @@ Jahmyr Gibbs led all starters with 54.30. DeVonta Smith scored 49.00 in defeat; 
 
 *Transactions*
 
-Eighteen completed transactions appear in the captured Week Twelve window. Thirteen were free-agent acquisitions, three executed waivers and two standalone drops. Three Dreaded Snake added Tyler Allgeier; His Majesty’s Blood added Sam Darnold. Six other records are excluded from completed activity. A pending or failed claim is not a completed acquisition.
+Eighteen completed roster moves: thirteen free-agent acquisitions, three executed waivers and two standalone drops. Three Dreaded Snake added Tyler Allgeier; His Majesty’s Blood added Sam Darnold. Six other records are excluded from completed activity. It is hard enough getting the players you actually claimed without taking credit for the ones you didn’t.
 
 | Completed event type | Count |
 |---|---|
@@ -267,7 +267,7 @@ Eighteen completed transactions appear in the captured Week Twelve window. Thirt
 
 *Through Week 12*
 
-D0nkey K0ng leads Burgers at seven wins; His Majesty’s Blood leads Pizza at eight; Slob on my Dobb holds the Wings division lead over Dr. Duckhook. Three Dreaded Snake still has a path to divisional authority. In Pizza and Wings, the final two weeks will decide how much the current positions are worth.
+Burgers, Pizza and Wings: a fine menu and a very serious divisional race. D0nkey K0ng leads Burgers at seven wins. His Majesty’s Blood leads Pizza at eight. Slob on my Dobb leads Wings over Dr. Duckhook. Three Dreaded Snake can still challenge for Burgers. Two weeks remain to settle the rest of the bill.
 
 | Division | Seed | Team | Record | Division record | Points for |
 |---|---|---|---|---|---|
@@ -288,7 +288,7 @@ D0nkey K0ng leads Burgers at seven wins; His Majesty’s Blood leads Pizza at ei
 
 *A different lens on the league*
 
-The scoring-form index combines seventy percent of each team’s season scoring average with thirty percent of its Week Twelve total. His Majesty’s Blood leads at 174.47, followed by Dr. Duckhook at 169.49. This is a scoring measure, not a forecast, playoff seed or editorial power ranking.
+Seventy percent season scoring average, thirty percent Week Twelve score. His Majesty’s Blood leads the scoring-form index at 174.47; Dr. Duckhook follows at 169.49. It measures scoring, not playoff seeding, editorial power rankings or what a guy insists his team would have done if everybody had stayed healthy.
 
 | Rank | Team | Season average | Week 12 | Index |
 |---|---|---|---|---|
@@ -309,7 +309,7 @@ The scoring-form index combines seventy percent of each team’s season scoring 
 
 *Playoff Watch*
 
-The biggest Week Thirteen qualification swing belongs to Red Leopards and The Chili Cheesers. In the captured simulations, Red’s chances rise to 25.61 percent with victory; Chili’s rise to 80.18. ObiWan Jacoby’s two-win scenario reaches just 8.95 percent. These are conditional estimates, not promises. Mud Dogs’ elimination is arithmetic, not simulation.
+The biggest Week Thirteen qualification swing belongs to Red Leopards and The Chili Cheesers. With victory, the captured simulations give Red 25.61 percent and Chili 80.18 percent. ObiWan Jacoby winning both remaining games reaches just 8.95 percent. These are conditional estimates, not guarantees. Mud Dogs’ elimination does not require a simulation, unfortunately.
 
 | Team | Baseline | If win | If lose |
 |---|---|---|---|
@@ -332,7 +332,7 @@ The biggest Week Thirteen qualification swing belongs to Red Leopards and The Ch
 
 *Week 13 · Game of the Week*
 
-Red won by ninety-one in Week Two. Now he returns after three defeats. Chili holds seventh. The outlaw is waiting.
+Red won by ninety-one in Week Two. Three losses later, he visits seventh-place Chili. Probably not bringing a hostess gift.
 
 | Visitor | Home |
 |---|---|
@@ -347,7 +347,7 @@ Red won by ninety-one in Week Two. Now he returns after three defeats. Chili hol
 
 *Pittsy’s Book · Week 12 and settled futures*
 
-The House recovered $148.00 on three futures wagers, bringing its official season balance to −$24.51. Zeek remains in front, and the Snake has the last word: “Never bet against the Snake.”
+Two futures markets paid the House $148.00. The Book is now down $24.51, which in this league is basically a victory parade. Zeek still leads. Pittsy has the last word: “Never bet against the Snake.”
 
 **Settled Week 12**
 
@@ -428,7 +428,7 @@ Pittsy announces the return of parlays, over/unders and moneylines under 10 poin
 
 *The Final Word*
 
-The table has been cleared, but the argument has not. Mud Dogs carries his towel toward Losers Beach. The champion has made his point; the outlaw has another visitor coming. Red Leopards remembers what he did in Week Two, and The Chili Cheesers remembers it too. Two divisional weeks remain. Seven chairs await their occupants. Nobody has the right to move one yet.
+Thanksgiving is over, but nobody appears to have stopped arguing about football. Mud Dogs carries his towel toward Losers Beach. His Majesty’s Blood has made his point. The Chili Cheesers has Red Leopards coming over, and both remember Week Two. Two divisional weeks remain. Seven places. If nothing else, this league is going to get its money’s worth out of the argument.
 
 ## Twelve character perspectives — supplemental manuscript layer
 
@@ -436,48 +436,48 @@ Separate narrative development; no new folios or mandatory display text.
 
 ### G01 — Wilson Look
 
-After the bridge, Wilson wanted a place where the axe and the earth made sense. The clearing asked nothing of him but effort. The hooded visitor brought last week’s disappointments into that quiet. Wilson could test his rival without needing the carnival crowd to see him win.
+Wilson wanted a clearing where the axe, the stream and the earth all made sense. After the bridge, he had earned a morning without an audience. The hooded visitor brought an argument with him. Winning in the woods did not require winning again in front of a crowd.
 
 ### G01 — Jake Kaloper
 
-Jake wanted the sound of the stream to drown out the carnival. Instead, the clearing offered a challenge. His hand found the lightsaber, and the old habit of answering every defeat took over. When his left leg failed him, accepting Wilson’s quiet company proved harder than drawing the blade.
+Jake had gone looking for peace and found a man practicing with an axe. The lightsaber was the easy answer. With his left leg unable to carry him, he had to accept a different kind of answer: the guy who beat him was also the guy who stayed.
 
 ### G02 — Bobby Mitchell
 
-Bobby understood the pale plank better than the visitor understood the new launch. He watched the wake tug at the wreck and took pleasure in his dry paws. By the time the bell rang, the familiar little victory of knowing his bank had become the last comfort of a lost season.
+Bobby knew the bank. The dry plank was his, and the visitor’s expensive boat could not buy that little advantage. He had spent the season finding small reasons to be proud. At the last bell, even a good joke could not make the playoff math change.
 
 ### G02 — Phillip Pitts
 
-Phillip had paid for a windscreen that suited three heads. None of them had paid enough attention to the landing. The dry board was Bobby’s advantage, and the expensive boat was no answer to it. Reaching supper muddy mattered less than reaching it first.
+Phillip had paid for three heads’ worth of windshield. All three had failed to account for a board. Bobby knew the landing, and that was worth respecting. Phillip could arrive muddy and still reach supper first; his dignity was an expense he could live with.
 
 ### G03 — Kevin Zeek
 
-Kevin could afford a good bottle, good candles and a custom golf bag. For one evening he expected his own celebration to be about him. The chairman’s silver dome troubled him before the ribbon came off. The yellow tag left him with the most expensive birthday joke in the room.
+Kevin had chosen the good candles, the birthday table and a toast to somebody else’s promotion. He wanted one evening where being a good sport did not come with a scorecard. The yellow tag was a pretty efficient reminder of which league he belonged to.
 
 ### G03 — Zach Wilson
 
-Zach had kept the Week Ten receipt because losing by more than eighty points was bad enough without throwing away the evidence. He set the old humiliation beneath a new plate. Kevin’s name on the gift tag made the joke complete; the damaged bag made the joke considerably less profitable.
+Zach kept the Week Ten receipt because throwing it away felt like losing twice. The new plate gave the old joke a new address. He had enjoyed the chairman’s part of the evening until Kevin reminded him that a birthday joke could have a replacement cost.
 
 ### G04 — Jordan Hollingshead
 
-Jordan had made the yard ready for a good Thanksgiving and an argument he intended to win. The television, the Dutch oven and the carefully set table all belonged to the host. Once the ladle became a debating instrument, he discovered that being right could still mean finding someone a clean shirt.
+Jordan had prepared a Dutch oven, a television and a table full of good intentions. He was perfectly ready to win the football argument. He had not planned on the host’s other responsibility: the guest’s shirt. Sometimes a win just leaves you with more chores.
 
 ### G04 — Brandon Pryor
 
-Brandon came as a guest, not as a disciple of Jordan’s football opinions. Every answer seemed to omit the schedule. He held the ladle just beyond the bowl and waited for the concession. The chili on his shirt was not the concession he had been expecting.
+Brandon rode in as a guest and found a debate he had not agreed to concede. Every answer seemed to leave out the schedule. Holding the ladle gave him a little leverage, right up until it gave him something else to wear.
 
 ### G05 — David Babb
 
-David had placed the chair to make the guarantee look larger than its date. Austin refused the seat. When the caption came loose, the arrangement stopped serving its purpose. The page was the price of keeping the private proposal alive; he could no longer choose when the evidence would be seen.
+David had put the chair under the lamp to make his guarantee look larger than its date. Austin stayed standing. Once the scorecard was visible, the arrangement had stopped working. Giving up the page was the price of keeping the private offer on the table.
 
 ### G05 — Austin Byars
 
-Austin had earned the larger number on the Week Four card. He wanted the caption and the score seen together, not another private explanation from Babb. He left the envelope on the desk. Whatever happened to the proposal later, he could already make good on the demand for public evidence.
+Austin knew the larger number because he had earned it. He did not need another explanation in Babb’s office. The caption and score belonged in front of the league; the envelope and the prospective agreement did not. The difference was the whole point of taking the page.
 
 ### G06 — Ben Whipple
 
-Last week Ben had trusted the appearance of a familiar road and lost his way. This morning he watched the actual ground rather than the road he hoped was there. The bend eventually returned. He took only the stretch he could see and left the weather behind without claiming more than he had earned.
+Ben remembered being very sure about a road that had turned out to be the wrong road. This time he waited for the bend he could actually see. Getting a little farther on the dirt track was enough. He could leave the big explanations to somebody else.
 
 ### G06 — Manning Welty
 
-The rain darkened the earth and hid the bend, then opened a brief window across the track. The trees remained bent in the gusts beyond the truck. The weather continued to move through the scene; Ben’s passage was a local change in visibility, not the defeat or disappearance of the storm.
+The rain hid the bend and then briefly revealed it. Wind still bent the trees beyond the truck. Ben found a local opening, not the end of the storm. The weather remained what it was; a few clear yards were all that changed.

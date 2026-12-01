@@ -2,6 +2,7 @@
 This is a non-rendering source handoff; it never grants provider or release authority.
 """
 import argparse
+import copy
 import hashlib
 import json
 from pathlib import Path
@@ -11,6 +12,7 @@ WEEK = Path("memo-os/week-12")
 EVIDENCE = WEEK / "production-evidence/resume-2026-12-01"
 CLOSURE = EVIDENCE / "editorial-closure"
 PRIOR = "01f8b5567f2b8ece48bd418fd753d5cdb64416fa"
+SECOND_PASS = "3f395b3e18b521fccfd9dd9d5f54e55bd626b50b"
 IDS = [f"W12-P{i:02d}" for i in range(1, 35)]
 CROP = Path("canon/characters/assets/lineups/2026-10-18-crops")
 SPECIAL = {1: ["CHAR-AUSTIN-BYARS"], 32: ["CHAR-KEVIN-ZEEK", "CHAR-BRANDON-PRYOR"], 33: ["CHAR-PHILLIP-PITTS"]}
@@ -41,13 +43,43 @@ def compile_packets(root):
     pages = current["pages"]
     require([p["page_id"] for p in pages] == IDS, "exact folio count/order")
     require([p["page_id"] for p in prior["pages"]] == IDS, "historical folio identity")
-    changed = [p["page_id"] for p, q in zip(pages, prior["pages"]) if canonical(p) != canonical(q)]
-    require(changed == ["W12-P33"], "unreviewed page changes")
+    # Verify the historical P33 delta at its own exact checkpoint, not against
+    # the newly revised manuscript. Then reconcile the separate prose-only pass.
+    second_bytes = subprocess.check_output(["git", "show", f"{SECOND_PASS}:{copy_path}"], cwd=root)
+    second = json.loads(second_bytes)
+    require([p["page_id"] for p in second["pages"]] == IDS, "second-pass folio identity")
+    changed = [p["page_id"] for p, q in zip(second["pages"], prior["pages"]) if canonical(p) != canonical(q)]
+    require(changed == ["W12-P33"], "unreviewed historical page changes")
     for path, expected in current["source_files"].items():
         require(sha((root / WEEK / path).read_bytes()) == expected, f"source hash drift: {path}")
     revised = read(root, CLOSURE / "p33-back-to-the-futures-review.json")
     for path, expected in revised["source_hashes"].items():
-        require(sha((root / WEEK / path).read_bytes()) == expected, f"revised P33 receipt drift: {path}")
+        historic = subprocess.check_output(["git", "show", f"{SECOND_PASS}:{WEEK / path}"], cwd=root)
+        require(sha(historic) == expected, f"historical P33 receipt drift: {path}")
+    third = read(root, CLOSURE / "third-pass-verification.json")
+    require(third["source_base_commit"] == SECOND_PASS and third["previous_copy_sha256"] == sha(second_bytes), "third-pass ancestor mismatch")
+    require(third["source_sha256"] == copy_sha, "third-pass copy receipt stale")
+    for file, key in [(WEEK / "W12_COMPLETE_REVISED_MANUSCRIPT_2026-12-01.md","manuscript_sha256"),
+                      (CLOSURE / "twelve-perspectives.json","perspectives_sha256"),
+                      (CLOSURE / "p33-compact-display-candidate.json","compact_sha256"),
+                      (CLOSURE / "third-pass-geometry.json","geometry_sha256")]:
+        require(sha((root/file).read_bytes()) == third[key], f"third-pass evidence drift: {file}")
+    def without_prose(page):
+        page = copy.deepcopy(page)
+        page.pop("body", None)
+        page.pop("word_count_body", None)
+        if page["page_id"] == "W12-P32":
+            page["teaser"].pop("display_copy", None)
+            page["teaser"].pop("combined_word_count", None)
+        return page
+    require(third["changed_folios"] == IDS, "third-pass folio coverage")
+    for p, q in zip(pages, second["pages"]):
+        require(without_prose(p) == without_prose(q), f"non-prose drift: {p['page_id']}")
+        require(p["body"] != q["body"], f"third-pass body not revised: {p['page_id']}")
+        require(sha(canonical(p)) == third["page_source_sha256"][p["page_id"]], f"unreviewed copy: {p['page_id']}")
+    geometry = read(root, CLOSURE / "third-pass-geometry.json")
+    require(geometry["source_sha256"] == copy_sha and geometry["passed"] == 34 and not geometry["holds"], "third-pass geometry incomplete")
+    require([x["page"] for x in geometry["results"]] == list(range(1,35)) and all(x["pass"] for x in geometry["results"]), "third-pass geometry folio mismatch")
     require(revised["passed"] == 14 and all(revised["checks"].values()), "P33 audit incomplete")
     compact = read(root, CLOSURE / "p33-compact-display-candidate.json")
     settled = read(root, EVIDENCE / "pittsys-settled-futures-standings.json")
@@ -117,7 +149,7 @@ def compile_packets(root):
         packets.append(q)
     return {"status":"34_PREPARATION_PACKETS_VALIDATED__RENDER_HOLD","current_copy_sha256":copy_sha,"historical_copy_sha256":old_sha,
             "revision_reconciliation":{"unchanged_folios":33,"changed_folios":changed,"revised_p33_receipt":str(CLOSURE/"p33-back-to-the-futures-review.json"),
-             "historical_receipts_are_not_current_whole_issue_approvals":True},"packets":packets,"native_render_authorized":0,
+             "historical_receipts_are_not_current_whole_issue_approvals":True,"third_pass_changed_folios":third["changed_folios"],"third_pass_receipt":str(CLOSURE/"third-pass-verification.json"),"non_prose_contracts_unchanged":True},"packets":packets,"native_render_authorized":0,
             "release_note":"Actual approvals, shell selection, reference mounts, provider submission and native inspection are still required."}
 
 if __name__ == "__main__":

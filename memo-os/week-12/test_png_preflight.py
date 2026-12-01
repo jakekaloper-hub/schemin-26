@@ -57,6 +57,19 @@ class PNGPreflightTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     c.compile_packets(ROOT)
 
+    def test_third_pass_revision_bound(self):
+        self.assertEqual(self.result["revision_reconciliation"]["third_pass_changed_folios"], c.IDS)
+        self.assertTrue(self.result["revision_reconciliation"]["non_prose_contracts_unchanged"])
+        original = c.read
+        def mutate(root, path):
+            value = original(root, path)
+            if path == c.CLOSURE / "third-pass-verification.json":
+                value["source_sha256"] = "0"*64
+            return value
+        with patch.object(c, "read", side_effect=mutate):
+            with self.assertRaisesRegex(ValueError, "third-pass copy receipt stale"):
+                c.compile_packets(ROOT)
+
     def test_latest_book_exact_display(self):
         p = self.result["packets"][32]["exact_reader_copy"]
         self.assertEqual(len(p["season_standings"]), 9)

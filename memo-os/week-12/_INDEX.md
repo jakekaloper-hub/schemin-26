@@ -6,6 +6,10 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## December 1 · Third-pass manuscript
+
+[Full current manuscript](W12_COMPLETE_REVISED_MANUSCRIPT_2026-12-01.md) · [Third-pass review](production-evidence/resume-2026-12-01/editorial-closure/third-pass-verification.json) · [Current PNG preparation packets](production-evidence/resume-2026-12-01/editorial-closure/png-preflight-packets.json). All 34 prose bodies and 12 perspectives revised; factual contracts unchanged; shell and native approval remain held.
+
 ## December 1 · PNG production preflight
 
 [Production audit and gates](W12_PNG_PRODUCTION_PREFLIGHT_2026-12-01.md) · [34 preparation packets](production-evidence/resume-2026-12-01/editorial-closure/png-preflight-packets.json). Source revision and native inventory controls hardened; provider submission remains held.

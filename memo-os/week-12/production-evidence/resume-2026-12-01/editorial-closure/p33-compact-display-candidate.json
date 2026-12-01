@@ -247,16 +247,18 @@
   "source_note": "Full owner text and historical balances retained in source receipts. Latest posted balances control display.",
   "native_render_authorized": false,
   "copyfit_receipt": {
-    "bottom": 646.9375,
+    "page": 33,
+    "bottom": 660.1,
     "right": 378,
+    "pass": true,
+    "minimum_data_font": 12,
     "fit": true,
     "viewport": [
       390,
       693
     ],
-    "minimum_data_font": 12,
     "hero_art_reserve_px": 130,
-    "scope": "Internal neutral exact-text geometry with placeholder hero; no actual art, shell or native authorization."
+    "scope": "Third-pass compact exact-text geometry with placeholder hero; no native approval."
   },
   "exact_display_copy": {
     "title": "Pittsy’s Book — Back to the Futures",
@@ -331,6 +333,7 @@
       "Official Book overall −$24.51.",
       "“Never bet against the Snake.” — Pittsy",
       "Pittsy announces the return of parlays, over/unders and moneylines under 10 points."
-    ]
+    ],
+    "editorial_lead": "The future arrived. The Book is $24.51 from even."
   }
 }
