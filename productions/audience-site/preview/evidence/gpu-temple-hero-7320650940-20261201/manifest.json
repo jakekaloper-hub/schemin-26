@@ -1,0 +1,104 @@
+{
+  "status": "CANDIDATE_NOT_APPROVED",
+  "publicationAuthorized": false,
+  "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+  "observerSha256": "54c5b197c9e0d0e1a9d7bfdfb185b5d8a7fbca5ebb07c7a762451cdd953637cb",
+  "fixtureSha256": "2d1cafd7adffd7807dc89f01af5e86f308d8955cba50803848310815721c2b4f",
+  "fixtureOnlyFrameHook": true,
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+  "fixedUtc": "2026-12-01T17:00:00.000Z",
+  "waterTime": 10,
+  "sourceUnchanged": true,
+  "externalRequests": 0,
+  "browserErrors": 0,
+  "captures": [
+    {
+      "file": "baseline-view-1.png",
+      "variant": "baseline",
+      "view": 1,
+      "pose": {
+        "target": [
+          -36,
+          8.374296887967935,
+          42
+        ],
+        "distance": 51.65952832509551,
+        "pitch": 0.65,
+        "yaw": 0.12
+      },
+      "waterTime": 10,
+      "triangles": 230670,
+      "drawCalls": 142,
+      "width": 1440,
+      "height": 813,
+      "sha256": "ab94604cbb8a8e91c372b0f66998f4b5894764951a0b006f3a385b6a44ccd902",
+      "bytes": 772738
+    },
+    {
+      "file": "baseline-view-2.png",
+      "variant": "baseline",
+      "view": 2,
+      "pose": {
+        "target": [
+          -36,
+          8.374296887967935,
+          42
+        ],
+        "distance": 36.67826511081781,
+        "pitch": 0.46,
+        "yaw": 0.5800000000000001
+      },
+      "waterTime": 10,
+      "triangles": 341600,
+      "drawCalls": 101,
+      "width": 1440,
+      "height": 813,
+      "sha256": "af505063b753d48dc30a59f0d3bdb0779c361a826a220f87cea5c80344edccdf",
+      "bytes": 733807
+    },
+    {
+      "file": "hero-view-1.png",
+      "variant": "hero",
+      "view": 1,
+      "pose": {
+        "target": [
+          -36,
+          8.374296887967935,
+          42
+        ],
+        "distance": 51.65952832509551,
+        "pitch": 0.65,
+        "yaw": 0.12
+      },
+      "waterTime": 10,
+      "triangles": 548082,
+      "drawCalls": 190,
+      "width": 1440,
+      "height": 813,
+      "sha256": "aff04c10fe3ec06d69e21403f15ab0f354c261fd09612bd550fb65628cd156ec",
+      "bytes": 833568
+    },
+    {
+      "file": "hero-view-2.png",
+      "variant": "hero",
+      "view": 2,
+      "pose": {
+        "target": [
+          -36,
+          8.374296887967935,
+          42
+        ],
+        "distance": 36.67826511081781,
+        "pitch": 0.46,
+        "yaw": 0.5800000000000001
+      },
+      "waterTime": 10,
+      "triangles": 395736,
+      "drawCalls": 95,
+      "width": 1440,
+      "height": 813,
+      "sha256": "3c043a3594fd4ecd23b0c19f0ef7beb0c2a662312f27698283f888664aab1a35",
+      "bytes": 842004
+    }
+  ]
+}

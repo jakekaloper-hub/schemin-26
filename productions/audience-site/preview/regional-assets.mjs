@@ -38,7 +38,7 @@ export function regionalSurfaceVariation(u,v){
   const fine=Math.sin(turn*(23*u+17*v)+.4)*Math.cos(turn*(19*u-21*v)+.2);
   return .60*broad+.25*mid+.15*fine;
 }
-export function buildRegionalAssets(THREE, bindings, height) {
+export function buildRegionalAssets(THREE, bindings, height, {templeHero=false}={}) {
   const root=new THREE.Group(); root.name='Southern Wetlands · candidate environment';
   const locations=[],water=[],ambientMotion=[],materials=new Map(),geometries=new Set(),textures=new Set(); let disposed=false;
   // Shared illumination for the four unlit, animated Wetlands plant materials.
@@ -1398,9 +1398,158 @@ export function buildRegionalAssets(THREE, bindings, height) {
       navigable:false,routeIds:[],principalCharacters:[]};
     return o;
   }
+  // Opt-in integrated Temple structural candidate. Authored meshes, no imported
+  // assets or new landmarks. The Atlas anchor and existing moving water are unchanged.
+  function templeHeroLandforms(g){
+    const material=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.94});
+    const plantMaterial=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.83,side:THREE.DoubleSide});
+    materials.set('temple-hero-landform',material);
+    materials.set('temple-hero-foliage',plantMaterial);
+    const palette=['#434b41','#66685a','#77766a','#505e45','#897e64'].map(c=>new THREE.Color(c));
+    const green=['#314c32','#53713d','#6f8245','#264638'].map(c=>new THREE.Color(c));
+    const noise=(a,b,c)=>.5+.5*Math.sin(a*12.9898+b*78.233+c*37.719);
+    const make=(name,landmark,positions,colors,uvs,indices,mat)=>{
+      const geo=new THREE.BufferGeometry();
+      geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
+      geo.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+      geo.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));
+      geo.setIndex(indices);geo.computeVertexNormals();geo.computeBoundingSphere();
+      const o=mesh(g,geo,mat,0,0,0);o.name=geo.name=name;
+      o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:landmark,
+        heroStructuralCandidate:true,navigable:false,routeIds:[],principalCharacters:[]};
+      return o;
+    };
+    // A continuous irregular escarpment, rather than three isolated ellipsoids.
+    // The upper shelf sits beneath the inherited river (7.2), the front face
+    // behind the inherited falling sheet (z=1.8). Closed, stepped ring mesh.
+    const rp=[],rc=[],ru=[],ri=[],sides=48,levels=18;
+    for(let j=0;j<=levels;j++){
+      const t=j/levels,y=.12+7.02*t;
+      const shelf=1-.16*t+.024*Math.cos(t*9*Math.PI)+.023*Math.sin(t*27);
+      for(let i=0;i<=sides;i++){
+        const a=i/sides*Math.PI*2,cs=Math.cos(a),sn=Math.sin(a);
+        const fracture=.105*Math.sin(a*7+t*1.6)+.062*Math.sin(a*13-t*3.2)+.018*Math.sin(a*23+j*.9);
+        const edge=shelf+fracture;
+        const x=-6.35+4.45*cs*edge+.16*Math.sin(t*9);
+        let z=-2.8+3.45*sn*edge+.13*Math.cos(t*12+a*5)+Math.pow(Math.max(0,sn),6)*(1.02+.35*t);
+        // Clearance for the inherited falling sheet including its moving crest.
+        if(x>-7.15&&x<-4.45)z=Math.min(z,1.61);
+        const yy=y+(j===0||j===levels?0:.12*Math.sin(a*5+j*.6));
+        rp.push(x,yy,z);ru.push(i/sides,j/levels);
+        const seam=Math.pow(.5+.5*Math.cos(t*13*Math.PI),5);
+        const col=palette[1].clone().lerp(palette[0],.62*seam)
+          .lerp(palette[3],.44*Math.max(0,Math.sin(a*4+t*8)))
+          .lerp(palette[2],.28*noise(cs,sn,j));
+        rc.push(col.r,col.g,col.b);
+        if(i<sides&&j<levels){const k=j*(sides+1)+i;ri.push(k,k+sides+1,k+1,k+1,k+sides+1,k+sides+2);}
+      }
+    }
+    // Close both ends; the top is a rocky shelf rather than a hole.
+    for(const [j,up] of [[0,false],[levels,true]]){
+      const center=rp.length/3;rp.push(-6.35,.12+7.02*j/levels,-2.8);
+      rc.push(palette[1].r,palette[1].g,palette[1].b);ru.push(.5,.5);
+      for(let i=0;i<sides;i++){const k=j*(sides+1)+i;ri.push(...(up?[center,k+1,k]:[center,k,k+1]));}
+    }
+    make('Temple hero connected escarpment','waterfall',rp,rc,ru,ri,material);
+    // Raised, scalloped sediment/stone shelves around the original pool;
+    // open at the falls and the approach to the existing temple steps.
+    const bp=[],bc=[],bu=[],bi=[],segments=72,rings=5;
+    const soil=new THREE.Color('#6a6248'),wet=new THREE.Color('#454d3f');
+    for(let i=0;i<=segments;i++){
+      const a=.12+i/segments*(Math.PI*1.83),ca=Math.cos(a),sa=Math.sin(a);
+      for(let j=0;j<rings;j++){
+        const t=j/(rings-1),r=1.015+t*.26+.035*Math.sin(a*7)*t;
+        const x=-5.8+3.8*r*ca,z=3+2.8*r*sa;
+        const y=.22+.38*Math.sin(Math.PI*t)+.045*Math.sin(a*9+j)*Math.sin(Math.PI*t);
+        bp.push(x,y,z);bu.push(i/segments,t);
+        const col=wet.clone().lerp(soil,t).lerp(palette[3],.32*noise(ca,sa,j));
+        bc.push(col.r,col.g,col.b);
+        if(i<segments&&j<rings-1){const k=i*rings+j;bi.push(k,k+rings,k+1,k+1,k+rings,k+rings+1);}
+      }
+    }
+    make('Temple hero scalloped plunge-bank shelves','waterfall',bp,bc,bu,bi,material);
+    // Actual leaf silhouettes on branching fern fronds, not shaded rock crowns.
+    // All clumps avoid the falling sheet, entrance and existing stairs.
+    const fp=[],fc=[],fu=[],fi=[];
+    const clumps=[[-9.9,0,1.9],[-8.9,0,5.8],[-5.4,0,6.6],[-3.1,0,6.3],
+      [-10.3,0,-.5],[-2.7,0,-5.7],[5.9,0,-3.9],[6.7,0,2.1],[5.8,0,5.8]];
+    for(let k=0;k<clumps.length;k++){
+      const [x,y,z]=clumps[k];
+      for(let f=0;f<8;f++){
+        const angle=f*Math.PI/4+k*.62,dx=Math.cos(angle),dz=Math.sin(angle);
+        const len=.65+.48*noise(k,f,1);
+        for(let j=1;j<=9;j++){
+          const t=j/10,reach=t*len,h=.12+Math.sin(t*Math.PI*.86)*(.43+.14*noise(k,f,2));
+          for(const sign of [-1,1]){
+            const width=(.19*Math.sin(Math.PI*t)+.025)*(1+.15*noise(k,f,j));
+            const cx=x+dx*reach,cz=z+dz*reach,cy=y+h;
+            const px=-dz*sign,pz=dx*sign,idx=fp.length/3;
+            fp.push(cx,cy,cz,cx+dx*.08+px*width*.53,cy+.035,cz+dz*.08+pz*width*.53,
+              cx+dx*.12+px*width,cy+.025,cz+dz*.12+pz*width,
+              cx-dx*.05+px*width*.50,cy-.015,cz-dz*.05+pz*width*.50);
+            const col=green[(k+f+j)%green.length];
+            for(let v=0;v<4;v++){const c=col.clone().multiplyScalar(v===0?.72:1);fc.push(c.r,c.g,c.b);}
+            fu.push(0,0,.5,1,1,0,.5,0);fi.push(idx,idx+1,idx+2,idx,idx+2,idx+3);
+          }
+        }
+      }
+    }
+    make('Temple hero articulated fern understory','dense vegetation',fp,fc,fu,fi,plantMaterial);
+  }
+  function templeHeroCanopies(g,stands){
+    const material=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.78,side:THREE.DoubleSide});
+    materials.set('temple-hero-tree-leaves',material);
+    const positions=[],colors=[],uvs=[],indices=[];
+    const palette=['#263f2c','#385532','#50723c','#6a8447','#879650'].map(c=>new THREE.Color(c));
+    // Deterministic bounded pseudo-random samples, no procedural geography writes.
+    const sample=(a,b,c)=>{const v=Math.sin(a*127.1+b*311.7+c*74.7)*43758.5453;return v-Math.floor(v);};
+    const leaf=(center,sz,angle,tilt,col)=>{
+      const [x,y,z]=center,dx=Math.cos(angle),dz=Math.sin(angle),wx=-dz,wz=dx;
+      const half=sz*.36,idx=positions.length/3;
+      positions.push(x-dx*sz*.56,y-tilt*.4*sz,z-dz*sz*.56,
+        x+wx*half,y,z+wz*half,x,y+sz*.16,z,
+        x+dx*sz*.62,y+tilt*.6*sz,z+dz*sz*.62,x-wx*half,y,z-wz*half);
+      for(let j=0;j<5;j++){const c=col.clone().multiplyScalar(j===2?1.10:j===0?.76:.94);colors.push(c.r,c.g,c.b);}
+      uvs.push(0,.5,.5,0,.5,.5,1,.5,.5,1);
+      indices.push(idx,idx+1,idx+2,idx+1,idx+3,idx+2,idx+3,idx+4,idx+2,idx+4,idx,idx+2);
+    };
+    stands.forEach(([x,z,s],i)=>{
+      const h=2.75*s,top=[x+.13*s,h,z-.1*s];
+      branch(g,[x,0,z],[x+.05*s,h*.58,z+.08*s],.24*s);
+      branch(g,[x+.05*s,h*.58,z+.08*s],top,.14*s);
+      for(let b=0;b<6;b++){
+        const angle=b*2.399+i*.37,dist=(.52+.36*sample(i,b,1))*s;
+        const attach=[x+.04*s,h*(.47+.055*b),z];
+        const end=[x+Math.cos(angle)*dist,h*(.84+.045*(b%3)),z+Math.sin(angle)*dist];
+        branch(g,attach,end,.09*s);
+        for(let f=0;f<3;f++){
+          const a=angle+(f-1)*.86,tip=[end[0]+Math.cos(a)*.51*s,end[1]+(.21+.16*sample(i,b,f))*s,end[2]+Math.sin(a)*.51*s];
+          branch(g,end,tip,.037*s);
+          // Distributed articulated leaf geometry across irregular branch-tip volumes.
+          for(let n=0;n<54;n++){
+            const u=sample(i*17+b,f*31+n,2),v=sample(i+b*9,f+n*3,3),w=sample(i+b,f+n*9,4);
+            const r=Math.cbrt(u)*(.49+.16*sample(i,b,f))*s,az=v*Math.PI*2,yy=2*w-1;
+            const horizontal=r*Math.sqrt(Math.max(0,1-yy*yy));
+            const center=[tip[0]+Math.cos(az)*horizontal,tip[1]+yy*r*.78,tip[2]+Math.sin(az)*horizontal];
+            const size=(.20+.13*sample(i+n,b,f))*s;
+            leaf(center,size,az+n*.7,(sample(i,b,n)-.5)*1.4,palette[Math.floor(sample(i+n,b,f+1)*palette.length)]);
+          }
+        }
+      }
+    });
+    const geo=new THREE.BufferGeometry();
+    geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
+    geo.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+    geo.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));geo.setIndex(indices);
+    geo.computeVertexNormals();geo.computeBoundingSphere();
+    const o=mesh(g,geo,material,0,0,0);o.name=geo.name='Temple hero branching tree crowns';
+    o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:'dense vegetation',
+      heroStructuralCandidate:true,navigable:false,routeIds:[],principalCharacters:[]};
+  }
   function temple(g){
     // Source-supported raised stone temple, vegetation and falling water; exact forms are candidates.
-    templeCliff(g,-6,3,-3,4,6,3,mat('#677163'),0);templeCliff(g,-8,2,-4,3.6,4.8,3.2,mat('#777b6a'),1);templeCliff(g,-5,1,-5,4,4,3.6,mat('#596955'),2);
+    if(templeHero)templeHeroLandforms(g);
+    else {templeCliff(g,-6,3,-3,4,6,3,mat('#677163'),0);templeCliff(g,-8,2,-4,3.6,4.8,3.2,mat('#777b6a'),1);templeCliff(g,-5,1,-5,4,4,3.6,mat('#596955'),2);}
     for(let j=0;j<4;j++)templeSteppedTier(g,j);
     for(let j=0;j<9;j++)templeStoneTread(g,j);
     templeEntranceHallWall(g);
@@ -1409,8 +1558,10 @@ export function buildRegionalAssets(THREE, bindings, height) {
     templeEntranceDoor(g);
     for(let i=0;i<15;i++)box(g,-2.1+i*.44,5.52,2.43,.16,.25,.15,dark);
     for(let i=0;i<12;i++){const a=i*2.399;rock(g,Math.cos(a)*(5+i%3),.3,Math.sin(a)*(4+i%2),.7,.45,.6,i%3?stone:moss);}
-    pool(g,'river',-5.8,7.2,-1.5,2.2,2.6,'#458c7d');waterfall(g,-5.8,7.2,1.8,2.15,6.9);pool(g,'pool',-5.8,.30,3,3.8,2.8,'#3b8c7e');waterfallMist(g,-5.8,7.2,1.8,6.9);
-    for(const [x,z,s]of[[-10,-1,1.5],[-9,5,1.25],[-2,-6,1.4],[6,-4,1.5],[7,1,1.3],[6,6,1.1],[-2,7,.9]])canopy(g,x,0,z,s);
+    pool(g,'river',-5.8,7.2,-1.5,2.2,templeHero?3.35:2.6,'#458c7d');waterfall(g,-5.8,7.2,1.8,2.15,6.9);pool(g,'pool',-5.8,.30,3,3.8,2.8,'#3b8c7e');waterfallMist(g,-5.8,7.2,1.8,6.9);
+    const stands=[[-10,-1,1.5],[-9,5,1.25],[-2,-6,1.4],[6,-4,1.5],[7,1,1.3],[6,6,1.1],[-2,7,.9]];
+    if(templeHero)templeHeroCanopies(g,stands);
+    else for(const [x,z,s]of stands)canopy(g,x,0,z,s);
     box(g,2.7,2.31,1.9,.8,.05,.6,moss);box(g,-1.8,1.16,2.2,1.1,.04,.8,moss);
   }
   function wetlandShoreline(g,landformMaterial){

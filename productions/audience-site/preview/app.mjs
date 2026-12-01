@@ -3,7 +3,7 @@ const {createObserver,transitionObserver}=ObserverWorld;
 const {observerClock,resolveObserverWeather}=ObserverWeather;
 const {spatialBindings,defaultCamera,cameraStep,modeCamera,locationCamera,regionOverviewCamera,nearestObserverViewYaw,illustrativeLight,previewMetadata}=Spatial;
 const createWorldRenderer=(canvas,bindings,options)=>{
- if(THREE){try{return ThreeWorldRenderer.createThreeWorldRenderer(THREE,canvas,bindings,{...options,buildWorldGeometry:WorldRenderer.buildWorldGeometry,buildRegionalAssets:RegionalAssets.buildRegionalAssets,buildAtlasSiteAssets:AtlasSites.buildAtlasSiteAssets,atlasSiteIds:AtlasSites.supportedAtlasSiteIds()});}catch(e){if(e.message!=='WEBGL2_UNAVAILABLE')throw e;}}
+ if(THREE){try{return ThreeWorldRenderer.createThreeWorldRenderer(THREE,canvas,bindings,{...options,buildWorldGeometry:WorldRenderer.buildWorldGeometry,buildRegionalAssets:(T,b,h)=>RegionalAssets.buildRegionalAssets(T,b,h,{templeHero:new URLSearchParams(window.location.search).get('templeHero')==='1'}),buildAtlasSiteAssets:AtlasSites.buildAtlasSiteAssets,atlasSiteIds:AtlasSites.supportedAtlasSiteIds()});}catch(e){if(e.message!=='WEBGL2_UNAVAILABLE')throw e;}}
  return WorldRenderer.createWorldRenderer(canvas,bindings,options);
 };
 const $=s=>document.querySelector(s);

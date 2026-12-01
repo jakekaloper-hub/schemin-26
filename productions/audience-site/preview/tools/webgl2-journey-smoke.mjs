@@ -163,7 +163,9 @@ async function main(){
   await cdp('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
   await cdp('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:2});
  }
- const navigation=await cdp('Page.navigate',{url:pathToFileURL(observer).href});
+ const observerUrl=pathToFileURL(observer);
+ if(process.env.CW_TEMPLE_HERO==='1')observerUrl.searchParams.set('templeHero','1');
+ const navigation=await cdp('Page.navigate',{url:observerUrl.href});
  if(navigation.errorText)throw Error('BROWSER_NAVIGATION_FAILED: '+navigation.errorText);
  const first=await until(async()=>{try{const s=await snapshot();return(s?.stats?.frames>0||s?.fallback)?s:null;}catch{return null;}},'WebGL2 first frame');
  if(mobileCheck){
@@ -659,7 +661,7 @@ async function main(){
   writeFileSync(join(captureDir,'manifest.json'),JSON.stringify(manifest,null,2)+'\n',{flag:'wx'});
  }
  console.log(JSON.stringify({
-  result:'WEBGL2_JOURNEY_SMOKE_PASS',
+  result:'WEBGL2_JOURNEY_SMOKE_PASS',templeHero:process.env.CW_TEMPLE_HERO==='1',
   sourceRevision:await evaluate('JSON.parse(document.querySelector("#catalog").textContent).sourceRevision'),
   renderer:first.stats.renderer,gpu:first.gpu,frames:b.stats.frames,places:first.places,
   jacksonHistory:await evaluate('__observerHistoryDebug.entries("LOC-COUNTRY-CLUB-JACKSON").length'),
