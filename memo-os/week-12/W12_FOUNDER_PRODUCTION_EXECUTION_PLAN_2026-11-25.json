@@ -196,7 +196,8 @@
       "nov30_resume_evidence": [
         "production-evidence/resume-2026-11-30/editorial-acceptance.json",
         "production-evidence/resume-2026-11-30/scene-readback.json"
-      ]
+      ],
+      "dec1_editorial_closure_evidence": "production-evidence/resume-2026-12-01/editorial-closure/readiness-register.json"
     },
     {
       "id": "W12-04",
@@ -277,7 +278,8 @@
       "nov30_resume_evidence": [
         "production-evidence/resume-2026-11-30/composition-pass.json",
         "production-evidence/resume-2026-11-30/scoring-form.json"
-      ]
+      ],
+      "dec1_editorial_closure_evidence": "production-evidence/resume-2026-12-01/editorial-closure/readiness-register.json"
     },
     {
       "id": "W12-07",
@@ -293,7 +295,8 @@
       "nov30_resume_evidence": [
         "production-evidence/resume-2026-11-30/second-reader.json",
         "production-evidence/resume-2026-11-30/composition-pass.json"
-      ]
+      ],
+      "dec1_editorial_closure_evidence": "production-evidence/resume-2026-12-01/editorial-closure/readiness-register.json"
     },
     {
       "id": "W12-08",
@@ -327,7 +330,16 @@
       "nov30_resume_evidence": [
         "production-evidence/resume-2026-11-30/sports.json",
         "production-evidence/resume-2026-11-30/gateway-repair.json"
-      ]
+      ],
+      "dec1_editorial_closure_evidence": "production-evidence/resume-2026-12-01/editorial-closure/readiness-register.json",
+      "latest_final_observation": {
+        "source": "production-evidence/resume-2026-12-01/sports.json",
+        "winner_flags": 6,
+        "score_parity": "12/12",
+        "starter_sums": "12/12",
+        "steward": "ACK_NOT_EVIDENCED",
+        "fact_lock": false
+      }
     },
     {
       "id": "W12-09",
@@ -340,7 +352,8 @@
       ],
       "status": "NOT_STARTED",
       "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/story.md",
-      "next_action": "After verified outcomes, select only the supported ending or tie/status revision. Check Mud elimination and the Duckhook 200 threshold separately."
+      "next_action": "After verified outcomes, select only the supported ending or tie/status revision. Check Mud elimination and the Duckhook 200 threshold separately.",
+      "dec1_editorial_closure_evidence": "production-evidence/resume-2026-12-01/editorial-closure/readiness-register.json"
     },
     {
       "id": "W12-10",
@@ -352,7 +365,8 @@
       ],
       "status": "NOT_STARTED",
       "nov30_week_specific_checkpoint": "production-evidence/memo-os-readiness-2026-11-30/physical.json",
-      "next_action": "Once a page is eligible, render and inspect actual 1080×1920 and phone-size pixels with independent QA and preserve the hash-linked page receipt."
+      "next_action": "Once a page is eligible, render and inspect actual 1080×1920 and phone-size pixels with independent QA and preserve the hash-linked page receipt.",
+      "dec1_editorial_closure_evidence": "production-evidence/resume-2026-12-01/editorial-closure/readiness-register.json"
     },
     {
       "id": "W12-11",
@@ -467,5 +481,14 @@
     "current_scores": "production-evidence/resume-2026-11-30/sports.json",
     "gateway_rehearsal": "production-evidence/resume-2026-11-30/gateway-repair.json",
     "native_folios_expected": 34
+  },
+  "dec1_editorial_closure_checkpoint": {
+    "status": "PRODUCER_COPY_COMPLETE__FORMAL_GATE_HOLD",
+    "copy": "production-evidence/resume-2026-12-01/editorial-closure/complete-reader-copy.json",
+    "register": "production-evidence/resume-2026-12-01/editorial-closure/readiness-register.json",
+    "futures": "production-evidence/resume-2026-12-01/pittsys-futures.json",
+    "native_render_authorized": 0,
+    "task_state_note": "Existing task state machine is preserved; source/copy results are preparation evidence, not acceptance of dependencies.",
+    "next": "Commissioner decisions and real source, story, Atlas and reference approvals; stop before artwork."
   }
 }

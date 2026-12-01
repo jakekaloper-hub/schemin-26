@@ -1,0 +1,322 @@
+{
+  "page_id": "W12-P33",
+  "title": "The Snake Bites Back",
+  "layout": "Two-column compact settlement detail, with distinct pending futures block below; all data preserved. Exact typography and geometry await shell selection.",
+  "settled_wager_groups": [
+    {
+      "bettor": "Qwilly",
+      "net": "10.00",
+      "wagers": [
+        {
+          "bettor": "Qwilly",
+          "team": "D0nkey K0ng",
+          "spread": "2.5",
+          "stake": "13",
+          "won": true
+        }
+      ]
+    },
+    {
+      "bettor": "Byars",
+      "net": "-32.67",
+      "wagers": [
+        {
+          "bettor": "Byars",
+          "team": "Mud Dogs",
+          "spread": "9.5",
+          "stake": "11",
+          "won": false
+        },
+        {
+          "bettor": "Byars",
+          "team": "Red Leopards",
+          "spread": "1.5",
+          "stake": "9",
+          "won": false
+        },
+        {
+          "bettor": "Byars",
+          "team": "El Niño",
+          "spread": "2.5",
+          "stake": "8.50",
+          "won": false
+        },
+        {
+          "bettor": "Byars",
+          "team": "ObiWan Jacoby",
+          "spread": "-2.5",
+          "stake": "7.50",
+          "won": false
+        },
+        {
+          "bettor": "Byars",
+          "team": "His Majesty's Blood",
+          "spread": "2.5",
+          "stake": "4",
+          "won": true
+        }
+      ]
+    },
+    {
+      "bettor": "Zwilson",
+      "net": "-25.00",
+      "wagers": [
+        {
+          "bettor": "Zwilson",
+          "team": "The Chili Cheesers",
+          "spread": "11.5",
+          "stake": "25",
+          "won": false
+        }
+      ]
+    },
+    {
+      "bettor": "Pryor",
+      "net": "-25.00",
+      "wagers": [
+        {
+          "bettor": "Pryor",
+          "team": "The Chili Cheesers",
+          "spread": "11.5",
+          "stake": "25",
+          "won": false
+        }
+      ]
+    },
+    {
+      "bettor": "Kaloper",
+      "net": "-6.83",
+      "wagers": [
+        {
+          "bettor": "Kaloper",
+          "team": "His Majesty's Blood",
+          "spread": "2.5",
+          "stake": "5",
+          "won": true
+        },
+        {
+          "bettor": "Kaloper",
+          "team": "El Niño",
+          "spread": "2.5",
+          "stake": "5",
+          "won": false
+        },
+        {
+          "bettor": "Kaloper",
+          "team": "Three Dreaded Snake",
+          "spread": "-9.5",
+          "stake": "5",
+          "won": true
+        },
+        {
+          "bettor": "Kaloper",
+          "team": "Red Leopards",
+          "spread": "1.5",
+          "stake": "5",
+          "won": false
+        },
+        {
+          "bettor": "Kaloper",
+          "team": "ObiWan Jacoby",
+          "spread": "-2.5",
+          "stake": "5",
+          "won": false
+        }
+      ]
+    }
+  ],
+  "settled_week_summary": {
+    "stakes": 128,
+    "house_profit": 79.5,
+    "house_bet_record": "9–4",
+    "house_record": "3–4",
+    "house_season_balance": -172.51
+  },
+  "season_bettor_standings": [
+    {
+      "name": "ZEEK",
+      "profit": 109.21
+    },
+    {
+      "name": "BYARS",
+      "profit": 103.11
+    },
+    {
+      "name": "HOLLI",
+      "profit": 35.57
+    },
+    {
+      "name": "Pryor",
+      "profit": -2.75
+    },
+    {
+      "name": "Zwilson",
+      "profit": -3.07
+    },
+    {
+      "name": "Kaloper",
+      "profit": -8.73
+    },
+    {
+      "name": "Babb",
+      "profit": -18.33
+    },
+    {
+      "name": "Wilson",
+      "profit": -20.0
+    },
+    {
+      "name": "QWhips",
+      "profit": -22.5
+    }
+  ],
+  "house_ledger": {
+    "1": "63.00",
+    "2": "-132.66",
+    "3": "-138.05",
+    "4": "116.00",
+    "8": "-132.42",
+    "11": "-27.88",
+    "12": "79.50"
+  },
+  "futures": {
+    "source": "Commissioner supplied proprietor futures update, December 1",
+    "settlement_status": "PENDING_OFFICIAL_SETTLEMENT",
+    "markets": [
+      {
+        "market": "Three Dreaded Snake finishes dead last by regular-season record",
+        "original_odds": {
+          "YES": "+250",
+          "NO": "-350"
+        },
+        "wagers": [
+          {
+            "bettor": "Qwilly",
+            "stake": "40.00",
+            "selection": "YES",
+            "outcome_under_stated_rule": "LOSS"
+          },
+          {
+            "bettor": "Zwilson",
+            "stake": "100.00",
+            "selection": "YES",
+            "outcome_under_stated_rule": "LOSS"
+          }
+        ],
+        "house_profit": "140.00",
+        "proof": "Three Dreaded Snake minimum six wins; Mud Dogs maximum five wins; cannot finish last by regular-season record."
+      },
+      {
+        "market": "The Chili Cheesers and Three Dreaded Snake combine for at least 12 regular-season wins",
+        "wagers": [
+          {
+            "bettor": "Byars",
+            "stake": "8.00",
+            "selection": "NO",
+            "outcome_under_stated_rule": "LOSS"
+          }
+        ],
+        "house_profit": "8.00",
+        "proof": "Six plus six equals twelve; threshold already achieved."
+      }
+    ],
+    "total_wagered": "148.00",
+    "house_record": "3–0",
+    "projected_profit": "148.00",
+    "current_official_house_balance": "-172.51",
+    "projected_house_balance_after_settlement": "-24.51",
+    "official_ledger_mutated": false,
+    "official_bettor_standings_mutated": false,
+    "closing_quote": "Don't turn that rock over or you will get bit.",
+    "announcement_verbatim": "Parlays are back. Over/Unders are back. MLs under 10 points are back.",
+    "publication_note": "Owner announcement, not additional settled wagers; MLs means moneylines, preserve original in source, use full word in editorial paraphrase."
+  },
+  "weekly_quote_excerpt": "The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!",
+  "source_note": "Full original commentary remains in the reading manuscript and the source record. Grouped candidate is not a measured phone proof or final layout.",
+  "native_render_authorized": false,
+  "copyfit_receipt": {
+    "bottom": 526.84375,
+    "right": 378,
+    "fit": true,
+    "viewport": [
+      390,
+      693
+    ],
+    "minimum_data_font": 12,
+    "scope": "Internal compact exact-text geometry proof; no final shell or native art approved."
+  },
+  "exact_display_copy": {
+    "title": "Pittsy’s Book — The Snake Bites Back",
+    "settled_summary": "Settled Week 12: $128.00 wagered · House +$79.50 · 9–4 wagers · 3–4 weeks.",
+    "weekly_quote": "“The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!” — Pittsy",
+    "weekly_groups": [
+      {
+        "heading": "Qwilly · +$10.00",
+        "lines": [
+          "D0nkey K0ng +2.5 · $13.00 · Won"
+        ]
+      },
+      {
+        "heading": "Byars · −$32.67",
+        "lines": [
+          "Mud Dogs +9.5 · $11.00 · Lost",
+          "Red Leopards +1.5 · $9.00 · Lost",
+          "El Niño +2.5 · $8.50 · Lost",
+          "ObiWan Jacoby -2.5 · $7.50 · Lost",
+          "His Majesty's Blood +2.5 · $4.00 · Won"
+        ]
+      },
+      {
+        "heading": "Zwilson · −$25.00",
+        "lines": [
+          "The Chili Cheesers +11.5 · $25.00 · Lost"
+        ]
+      },
+      {
+        "heading": "Pryor · −$25.00",
+        "lines": [
+          "The Chili Cheesers +11.5 · $25.00 · Lost"
+        ]
+      },
+      {
+        "heading": "Kaloper · −$6.83",
+        "lines": [
+          "His Majesty's Blood +2.5 · $5.00 · Won",
+          "El Niño +2.5 · $5.00 · Lost",
+          "Three Dreaded Snake -9.5 · $5.00 · Won",
+          "Red Leopards +1.5 · $5.00 · Lost",
+          "ObiWan Jacoby -2.5 · $5.00 · Lost"
+        ]
+      }
+    ],
+    "season_standings": [
+      "ZEEK · +$109.21",
+      "BYARS · +$103.11",
+      "HOLLI · +$35.57",
+      "Pryor · −$2.75",
+      "Zwilson · −$3.07",
+      "Kaloper · −$8.73",
+      "Babb · −$18.33",
+      "Wilson · −$20.00",
+      "QWhips · −$22.50"
+    ],
+    "house_ledger": [
+      "Week 1 · +$63.00",
+      "Week 2 · −$132.66",
+      "Week 3 · −$138.05",
+      "Week 4 · +$116.00",
+      "Week 8 · −$132.42",
+      "Week 11 · −$27.88",
+      "Week 12 · +$79.50"
+    ],
+    "futures_heading": "Futures — pending settlement",
+    "futures_lines": [
+      "Three Dreaded Snake finishes last: YES +250 / NO −350. Qwilly $40.00 YES; Zwilson $100.00 YES. Both lose under the regular-season record rule; House +$140.00.",
+      "ChiliSnake: at least 12 regular-season wins. Byars $8.00 NO loses; The Chili Cheesers 6 + Three Dreaded Snake 6 = 12. House +$8.00.",
+      "$148.00 wagered · House 3–0 · projected +$148.00.",
+      "Official −$172.51 · projected after settlement −$24.51.",
+      "“Don't turn that rock over or you will get bit.” — Pittsy",
+      "Pittsy announces the return of parlays, over/unders and moneylines under 10 points."
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "Actual local Bullpen ConsultEngine and separate bounded modeled second-reader; neither is authenticated independent release authority.",
+  "runtime_head": "9fea7bd815e2caaefab5e2258f28f54b3cdf267d",
+  "model": "qwen2.5-coder:7b",
+  "director_calls": [
+    {
+      "director": "the_beat_writer",
+      "pages": 18,
+      "returned": true
+    },
+    {
+      "director": "the_pitching_coach",
+      "pages": 34,
+      "returned": true
+    },
+    {
+      "director": "the_scout",
+      "pages": 16,
+      "returned": true
+    },
+    {
+      "director": "the_umpire",
+      "pages": 34,
+      "returned": true
+    },
+    {
+      "director": "the_closer",
+      "pages": 16,
+      "returned": true
+    }
+  ],
+  "raw_receipt_sha256": "7f6d21910ed90ca498fdbed4cb52cece88cf8a2eb64cca1f1156dbf1df0a29d3",
+  "bounded_review_sha256": "777ad13a3ac7d96cb3904597a245555a19d9f2df47da7894bdbebb38cd274920",
+  "bounded_groups": 8,
+  "exact_page_ids_reviewed": 34,
+  "bounded_blocking_flags": 0,
+  "quality_limit": "The first Umpire response was generic and unusable as approval; Pitching Coach and Scout included unrelated or erroneous statements. Discard those claims. The bounded reader returned OK for every page, demonstrating page coverage but limited qualitative discrimination; this cannot replace the deterministic source audit or actual authorized Umpire acceptance.",
+  "remediation": [
+    "Rephrased P06 to avoid implying three six-win teams are in one division.",
+    "Clarified P14 launch remains intact and P17 distinct six-iron.",
+    "Kept P23 actual Week 4 score separate from fictional caption and private arrangement.",
+    "Reconstructed exact reader tables and preserved full futures submission; repaired P33 geometry with compact grouping and normalized monetary notation."
+  ],
+  "source_sha256": "40e71e78734799999b51d891031a647b1ef9462c97375b15345c8f92d8ad08f0",
+  "independent_authority": "PENDING"
+}

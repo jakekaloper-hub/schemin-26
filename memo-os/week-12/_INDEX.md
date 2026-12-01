@@ -6,6 +6,10 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## December 1 · Revised manuscript and futures update
+
+[Complete revised manuscript](W12_COMPLETE_REVISED_MANUSCRIPT_2026-12-01.md) · [34-folio readiness register](production-evidence/resume-2026-12-01/editorial-closure/readiness-register.json) · [Pittsy futures update](production-evidence/resume-2026-12-01/pittsys-futures.json) · [Shell audition contract](production-evidence/resume-2026-12-01/editorial-closure/cover-shell-audition-contract.json). Producer editorial work complete; formal approvals and final artwork held.
+
 ## December 1 · Final-result producer continuation
 
 [December 1 final-results handoff](W12_TUESDAY_FINAL_RESULTS_PRODUCTION_HANDOFF_2026-12-01.md) · [Sports evidence](production-evidence/resume-2026-12-01/sports.json) · [Chrome FFHub experiments](production-evidence/resume-2026-12-01/ffhub-chrome.json) · [34-folio selected-candidate overlay](production-evidence/resume-2026-12-01/folio-overlay.json). All six ESPN winners confirmed and corroborated; independent Fact Lock and native release remain HOLD. Earlier entries remain historical observations.
