@@ -6,6 +6,10 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## December 1 · GitHub-first PNG handoff
+
+[Start here — P01 sentinel](production-evidence/resume-2026-12-01/editorial-closure/p01-sentinel/README.md) · [Exact prompt](production-evidence/resume-2026-12-01/editorial-closure/p01-sentinel/P01-SENTINEL-PROMPT.txt) · [Manifest and canonical references](production-evidence/resume-2026-12-01/editorial-closure/p01-sentinel/MANIFEST.json). Public GitHub is the authoritative production source; local folders are reconstructable caches. No provider submission or native approval inferred.
+
 ## December 1 · Native lettering rehearsal
 
 [Three-family raster proof](production-evidence/resume-2026-12-01/editorial-closure/lettering-raster-rehearsal.json) · [Executable rehearsal](rehearse_png_lettering.py). P01/P11/P33 synthetic neutral raster tests passed; P33 overflow repaired; no artwork approval.

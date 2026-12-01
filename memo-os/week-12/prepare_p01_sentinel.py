@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[2]
 E = Path("memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure")
 RECOVERY = E / "p01-recovery-five-requests-and-gate.json"
 PACKETS = E / "png-preflight-packets.json"
+PUBLIC_MANIFEST = E / "p01-sentinel/MANIFEST.json"
 SUBJECT = "CHAR-AUSTIN-BYARS"
 EXPECTED_ROLES = ("primary_identity", "approved_presentation", "Commissioner_correction")
 
@@ -99,8 +100,23 @@ If unavailable, do not substitute memory, filenames, or prompt-only guesses.
 One image only. Stop after the first return for visual inspection.
 """
 
+def verify_public(root):
+    """Verify the ready-to-use public handoff, independently of any cache."""
+    d, a = load_inputs(root)
+    m = json.loads((root / PUBLIC_MANIFEST).read_text())
+    require(m["recovery_path"] == str(RECOVERY) and m["recovery_sha256"] == digest(root / RECOVERY), "public recovery drift")
+    require(m["source_packet_path"] == str(PACKETS) and m["source_packet_sha256"] == d["current_packet_sha256"], "public packet drift")
+    require(m["request_id"] == a["request_id"] and m["subject"] == SUBJECT, "public subject drift")
+    require(m["references"] == a["reference_candidates"], "public reference drift")
+    p = root / m["prompt_path"]
+    require(p.resolve() == (root / PUBLIC_MANIFEST.parent / "P01-SENTINEL-PROMPT.txt").resolve(), "unexpected public prompt path")
+    require(digest(p) == m["prompt_sha256"] and p.read_text() == brief(a), "public prompt drift")
+    require(not any(m[k] for k in ("provider_attachment_verified","provider_submission_allowed","official_render_authorized")), "false public authority")
+    return m
+
 def stage(root, out):
     d, a = load_inputs(root)
+    verify_public(root)
     require(not out.exists(), "output directory exists; verify rather than overwrite")
     out.parent.mkdir(parents=True, exist_ok=True)
     tmp = Path(tempfile.mkdtemp(prefix=".p01-stage-", dir=out.parent))
@@ -135,6 +151,7 @@ def stage(root, out):
 
 def verify(root, out):
     d, a = load_inputs(root)
+    verify_public(root)
     m = json.loads((out / "MANIFEST.json").read_text())
     require(m["recovery_sha256"] == digest(root / RECOVERY) and
             m["source_packet_sha256"] == d["current_packet_sha256"], "stale staged input")

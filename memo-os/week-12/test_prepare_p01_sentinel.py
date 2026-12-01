@@ -65,3 +65,8 @@ class SentinelStagingTests(unittest.TestCase):
         q["exact_copy"]["score_panel"]["away_points"]="999.99"
         self.assertIn("His Majesty’s Blood 999.99",s.brief(q))
         self.assertNotIn("223.14",s.brief(q))
+
+    def test_public_handoff_matches_current_packet(self):
+        m=s.verify_public(s.ROOT)
+        self.assertEqual(len(m["references"]),3)
+        self.assertFalse(m["provider_submission_allowed"])

@@ -1,0 +1,37 @@
+{
+  "state": "REPOSITORY_SOURCE_READY__HOST_ATTACHMENT_REQUIRED",
+  "authority": "Public Schemin-26 GitHub repository; this manifest references canonical tracked bytes without duplicating them. Local working copies are disposable.",
+  "request_id": "W12-P01-RECOVERY-A",
+  "subject": "CHAR-AUSTIN-BYARS",
+  "scope": "One non-publication concept audition; no approval or renderer submission inferred.",
+  "recovery_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/p01-recovery-five-requests-and-gate.json",
+  "recovery_sha256": "df6a2f02c3390557299b06c4d1615762bee3c95db2bc03982be6c1c2ed31150c",
+  "source_packet_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/png-preflight-packets.json",
+  "source_packet_sha256": "9a5157bd6589a9cb1ee8e20437525117522f8ebc9c20450ecbc50f55ad406f3e",
+  "prompt_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/p01-sentinel/P01-SENTINEL-PROMPT.txt",
+  "prompt_sha256": "cedca99f571edf01070b0b811188f769c94ddca3cc66e7506746b0550272a9cf",
+  "references": [
+    {
+      "role": "primary_identity",
+      "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+      "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+    },
+    {
+      "role": "approved_presentation",
+      "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+      "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3"
+    },
+    {
+      "role": "Commissioner_correction",
+      "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png",
+      "sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade"
+    }
+  ],
+  "queue": [
+    "A sentinel",
+    "B–E held pending actual A inspection"
+  ],
+  "provider_attachment_verified": false,
+  "provider_submission_allowed": false,
+  "official_render_authorized": false
+}
