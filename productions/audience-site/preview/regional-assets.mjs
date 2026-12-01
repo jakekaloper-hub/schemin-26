@@ -1309,11 +1309,11 @@ export function buildRegionalAssets(THREE, bindings, height) {
     const w=1.25,h=2.3,d=.15;
     const geo=new THREE.BoxGeometry(w,h,d,40,48,1);
     geo.name='Candidate Temple inward-carved entrance door geometry';
-    const p=geo.getAttribute('position');
+    const p=geo.getAttribute('position'),colors=[];
     for(let i=0;i<p.count;i++){
       const x=p.getX(i),y=p.getY(i),z=p.getZ(i);
       if(Math.abs(z-d/2)>1e-6||Math.abs(x)>=w/2-1e-6||Math.abs(y)>=h/2-1e-6)
-        continue; // back, sides, cap, corners and original perimeter stay untouched
+        {colors.push(1,1,1);continue;} // back, sides, cap and original perimeter stay neutral
       let inset=0;
       for(const cx of [-.28,.28])for(const cy of [-.54,.54]){
         const inside=Math.min(.205-Math.abs(x-cx),.38-Math.abs(y-cy));
@@ -1323,9 +1323,17 @@ export function buildRegionalAssets(THREE, bindings, height) {
         inset=Math.max(inset,.027*eased);
       }
       if(inset>0)p.setZ(i,z-inset);
+      // The actual carved panel depth controls reflectance; subtle broad and
+      // fine tonal variation follows the surface, not a new material or joinery claim.
+      const hold=Math.min(1,(w/2-Math.abs(x))/.09,(h/2-Math.abs(y))/.09);
+      const wear=.5+.5*Math.sin(x*15.7+y*3.2)*Math.cos(y*17.1-x*2.4);
+      const tone=1-hold*(.22*inset/.027+.055*wear);
+      colors.push(tone,tone,tone*(1-.025*hold*wear));
     }
-    p.needsUpdate=true;geo.computeVertexNormals();geo.computeBoundingSphere();
-    const o=mesh(g,geo,mat('#263c35'),1,2.32+h/2,1.02);
+    p.needsUpdate=true;geo.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+    geo.computeVertexNormals();geo.computeBoundingSphere();
+    const material=mat('#263c35');material.vertexColors=true; // existing exclusive entrance slot
+    const o=mesh(g,geo,material,1,2.32+h/2,1.02);
     o.name='Candidate Temple recessed entrance door panels';
     o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',
       sourceLandmark:'temple stone',originalDimensions:[w,h,d],
