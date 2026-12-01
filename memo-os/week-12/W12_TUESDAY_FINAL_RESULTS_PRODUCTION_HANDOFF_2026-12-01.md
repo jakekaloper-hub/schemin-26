@@ -24,3 +24,6 @@ Red Leopards (5–7) at The Chili Cheesers (6–6), Wings division, is approved 
 
 ## December 1 — Week 13 feature teaser candidate
 The selected Red Leopards at The Chili Cheesers feature has result-neutral copy and a location candidate on P32, with P31 retaining sampled odds and early projections. Historical Week 2: Red won 191.90–100.90. Early Week 13 ESPN projection: Red 132.49, Chili 102.61. Existing Chili Outlaw Stable in Western Tablelands is the parent, exterior yard proposed staging only. Preserve six fixtures and 34 folios; full-width feature copyfit needs phone proof. Exact scene, reference, final wording and rendering remain unapproved.
+
+## December 1 — Week 13 teaser review
+Six local modeled panels covered the eight registered literary lenses and twelve production specialty lenses. The source-adjudicated decision retains the existing stable yard, restrained dusk/pit light and separate silhouettes; rejects animation and premature new construction. Internal 390×693 Chrome geometry-only proof passes with six fixtures and reserved hero area; no native art or independent acceptance. [Review receipt](production-evidence/resume-2026-12-01/w13-teaser-review.json).
