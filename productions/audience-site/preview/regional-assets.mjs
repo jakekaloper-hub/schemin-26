@@ -305,6 +305,13 @@ export function buildRegionalAssets(THREE, bindings, height) {
             float pondHold=1.-smoothstep(.66,.97,pondRadius);
             float pondA=sin(length((pondP-vec2(-.19,.08))*vec2(1.,1.25))*33.-uTime*2.4);
             float pondB=sin(length((pondP-vec2(.25,-.18))*vec2(1.2,1.))*25.-uTime*1.75);
+            // Low-frequency signed components reach the existing coarse disk
+            // between fine radial crests. Convex mixing retains the displacement
+            // ceiling, phase at each existing center and fixed outer bank.
+            float pondBroadA=sin(length((pondP-vec2(-.19,.08))*vec2(1.,1.25))*12.-uTime*2.4);
+            float pondBroadB=sin(length((pondP-vec2(.25,-.18))*vec2(1.2,1.))*9.-uTime*1.75);
+            pondA=mix(pondA,pondBroadA,.35);
+            pondB=mix(pondB,pondBroadB,.35);
             p.z+=(.012*pondA+.007*pondB)*pondHold;
             // Two existing illustrated Week 9 bridge facades meet this same pond:
             // candidate local x=-.88,+.71, inherited pond radius x=3.8 and z=2.3.
@@ -712,6 +719,16 @@ export function buildRegionalAssets(THREE, bindings, height) {
         *(1.-smoothstep(.35,1.15,fwidth(pondWaveCoordinateA)));
       float wave2=pow(max(sin(pondWaveCoordinateB),0.),12.)
         *(1.-smoothstep(.35,1.15,fwidth(pondWaveCoordinateB)));
+      // Match the two lower-frequency physical pond components with separately
+      // filtered broad glints. Fine optical crests and their peak cap survive.
+      float pondBroadCoordinateA=r1*12.-uTime*2.4;
+      float pondBroadCoordinateB=r2*9.-uTime*1.75;
+      float pondBroadGlintA=pow(max(sin(pondBroadCoordinateA),0.),2.)
+        *(1.-smoothstep(.35,1.15,fwidth(pondBroadCoordinateA)));
+      float pondBroadGlintB=pow(max(sin(pondBroadCoordinateB),0.),2.)
+        *(1.-smoothstep(.35,1.15,fwidth(pondBroadCoordinateB)));
+      wave1=max(wave1,.35*pondBroadGlintA);
+      wave2=max(wave2,.35*pondBroadGlintB);
       float bank=1.-smoothstep(.68,.95,length(p));
       float ripple=(wave1*.6+wave2*.4)*bank;
       float micro=.5+.5*sin(p.x*7.3+sin(p.y*8.2+uTime*.17));
