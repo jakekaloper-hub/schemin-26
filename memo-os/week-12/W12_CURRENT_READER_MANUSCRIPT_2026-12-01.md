@@ -18,7 +18,7 @@ His Majesty’s Blood lifts a fictional caption from a very real scorecard. It�
 
 *Opening Drive*
 
-Thanksgiving was supposed to be about gratitude. Instead, we got an private business meeting, a birthday burger with a scorecard, and an eliminated dog carrying a towel. His Majesty’s Blood and Dr. Duckhook both broke two hundred. D0nkey K0ng, Three Dreaded Snake, Slob on my Dobb and Seven Deadly Chins also won. Excellent material for a group chat. Less excellent for Mud Dogs.
+Thanksgiving was supposed to be about gratitude. Instead, a private business meeting produced a disputed caption, a birthday dinner delivered a two-hundred-point burger, and Mud Dogs packed his towel. His Majesty’s Blood and Dr. Duckhook both cleared two hundred. D0nkey K0ng, Three Dreaded Snake, Slob on my Dobb and Seven Deadly Chins also won. The table shrinks, and nobody has volunteered to wash dishes.
 
 ## W12-P03 — A Seat at the Table
 
@@ -100,19 +100,19 @@ Six ways to ruin a perfectly good Thanksgiving: a forest clearing, a swamp landi
 
 *A visitor seeking silence finds an old rival.*
 
-Wilson Look’s axe kept time with the stream. Four hooves had worn the clearing bare. ObiWan Jacoby emerged beneath his hood, still hearing last week’s carnival crowd. His lightsaber stayed clipped. A gorilla-centaur practicing axe swings was an ambitious choice of company for a man seeking peace. “You picked a fine morning to interrupt,” Wilson said. “I was looking for somewhere nobody wanted anything.” The axe rose. “Then you took the wrong path.”
+Six defeats in succession had sent ObiWan Jacoby looking for a place without a scoreboard. Beyond the stream, Wilson Look was still fighting last week’s bridge defeat, one axe swing at a time. Four hooves stood in earth worn bare by practice. ObiWan left his green saber clipped. “Come to remind me about Week Four?” Wilson asked. “I came for some peace.” Wilson raised his axe. “Then you took the wrong path.”
 
 ## W12-P10 — The Wrong Path
 
 *Silence was the last thing either could afford.*
 
-A leaf went down the stream, apparently the only thing in the clearing with somewhere better to be. ObiWan Jacoby watched Wilson. “I didn’t come here for another fight.” Wilson grinned. “Then why are you still standing here?” The click at ObiWan’s belt supplied an answer his mouth had been trying to avoid. Green light reached the old wall. So much for the quiet morning.
+The stream carried a leaf between them. ObiWan had beaten Wilson in Week Four; that memory was little comfort after six straight losses. He watched the axe turn in Wilson’s hands. “I didn’t come here for another fight.” “Then why are you still standing here?” The green blade snapped awake, throwing light across the old stones. Wilson grinned. At least one of them had found what he came for.
 
 ## W12-P11 — The Price of Quiet
 
 *Victory does not require another humiliation.*
 
-The green light went out. ObiWan Jacoby tried to stand; his left leg folded beneath him. Wilson lowered the axe into the leaves. He had won and had the rare good sense to stop winning. “Going to tell anybody?” ObiWan asked. “You came out here for quiet.” The gorilla-centaur settled beside the wall. For once, ObiWan let somebody else keep watch.
+The green light went out. ObiWan tried to rise, but his left leg folded. Wilson lowered the axe into the leaves. Last week he had been the one on the receiving end; he knew there was nothing left to prove. “Going to tell anybody?” ObiWan asked. “You came out here for quiet.” Wilson settled beside the wall, watching the trees. A seventh defeat did not need an audience.
 
 **Final result:** ObiWan Jacoby 99.12 — D0nkey K0ng 117.04.
 
@@ -120,19 +120,19 @@ The green light went out. ObiWan Jacoby tried to stand; his left leg folded bene
 
 *An expensive arrival meets a cheap plank.*
 
-Three Dreaded Snake’s running lights emerged from the fog, followed by brass trim, oxblood upholstery and a three-scalloped windscreen. Phillip Pitts had bought a very serious amount of windshield. His crossbow lay in its fitted case. An old skiff sat half full at the cabin dock. Mud Dogs stood on one dry, pale plank. “Beautiful boat,” he called. “Shame about the last six feet.”
+Running lights emerged from the swamp fog, then brass trim, oxblood upholstery and a windscreen built for three heads. Phillip Pitts had spared no expense getting to Bobby’s hunting cabin. His crossbow stayed in its fitted case. An old skiff lay half submerged at the dock; Mud Dogs occupied its one dry plank. “Beautiful boat,” Bobby called. “Shame about the last six feet.” Phillip looked at the bank. None of his three heads liked the answer.
 
 ## W12-P13 — The Bank Knows Its Own
 
 *Money buys the boat. It does not buy the bank.*
 
-Two heads glanced at the crossbow. Mud Dogs planted his paws on the pale plank. “Bring that and you can swim.” The third head looked at the water; the case stayed shut. “Last one to supper buys,” said the Snake. “You still owe me lunch from Losers Beach in ’24.” The launch’s wake tugged the tethered wreck sideways, flooding the dark boards. Mud Dogs stepped ashore. “I put that board in.”
+Two heads turned toward the crossbow. Bobby planted his paws on the pale plank. “Bring that and you can swim.” The third head studied the water; the case stayed shut. “Last one to supper buys,” said the Snake. “You still owe me lunch from Losers Beach in ’24.” The launch’s wake caught the tethered skiff, flooding the dark boards. Bobby stepped ashore without wetting his paws. “I put that board in.”
 
 ## W12-P14 — The Old Towel
 
 *The supper bell rings for one last time.*
 
-Three Dreaded Snake left the expensive launch and took the pale plank. A boat with a custom windscreen had been beaten by a piece of wood. At the supper bell, Mud Dogs saw all three muddy chins. “All that money, and you came up dirty.” “Worth it.” Mud Dogs let the last note fade, took his old towel from the cabin nail and followed the bank toward Losers Beach. Sand shook from its folds.
+Phillip abandoned the launch and crossed by the pale plank. When the supper bell rang, Bobby saw three muddy chins beneath the cabin eaves. “All that money, and you came up dirty.” “Worth it.” Bobby let the last note fade. There would be no postseason journey for Mud Dogs. He took the old towel from its nail and followed the bank toward Losers Beach. Sand shook from its folds.
 
 **Final result:** Three Dreaded Snake 168.75 — Mud Dogs 118.62.
 
@@ -140,13 +140,13 @@ Three Dreaded Snake left the expensive launch and took the pale plank. A boat wi
 
 *A birthday invitation comes with a receipt.*
 
-Kevin Zeek had set out the good candles for his own birthday and a toast to the new chairman. Dr. Duckhook arrived with a silver dome tied in ribbon, then set his loose green-gripped six-iron beside Kevin’s monogrammed golf bag. Two glasses waited. “To the chairman,” Kevin said. Zach touched rims. “Birthday boy gets the first look.” In this league, that much courtesy was a bad sign. Kevin untied the bow.
+Kevin Zeek had invited the league’s new chairman to his birthday, an act of diplomacy that deserved better than what arrived beneath the silver dome. Dr. Duckhook set his loose green-gripped six-iron beside Kevin’s monogrammed golf bag. The two glasses were already poured. “To the chairman,” Kevin said. Zach touched rims. “Birthday boy gets the first look.” The duck watched Kevin untie the ribbon.
 
 ## W12-P16 — A Blank Line
 
 *Some receipts are too useful to throw away.*
 
-Beneath the dome sat a burger; beneath the china, a grease-stained Week Ten scorecard: His Majesty’s Blood, 208.76; Dr. Duckhook, 127.67. Kevin lifted it by one corner. “You kept the receipt?” Zach watched him turn it over. “I’ve been waiting for somewhere to send the plate.” The recipient’s line was blank. Kevin had invited a guest to his birthday who apparently ran a humiliation forwarding service.
+Beneath the dome sat a burger; beneath the china lay a grease-stained Week Ten scorecard: His Majesty’s Blood 208.76, Dr. Duckhook 127.67. Kevin held it by one corner. “You kept the receipt?” Zach nodded toward the blank recipient’s line. “I’ve been waiting for somewhere to send the plate.” Kevin had been generous enough to invite the new chairman. He began to suspect the generosity had been misplaced.
 
 **Week 10 scorecard:** His Majesty’s Blood 208.76 — Dr. Duckhook 127.67.
 
@@ -154,7 +154,7 @@ Beneath the dome sat a burger; beneath the china, a grease-stained Week Ten scor
 
 *A two-hundred-point gift, with consequences.*
 
-Kevin turned over the yellow tag. His own name. “A two-hundred burger. On my birthday.” Zach smiled. Kevin caught his lapel; the table shifted, the candle died, and Zach shoved him into the clubs. The monogrammed bag buckled. In the dark window Kevin spotted the loose six-iron’s green grip sticking out behind his backside. He stood, sore and furious. “You’re paying for the bag.” Zach stopped smiling. There went the profit margin.
+Kevin turned over the yellow tag. His own name. “A two-hundred burger. On my birthday.” Zach smiled. Kevin caught his lapel; the table shifted, the candle died, and Zach shoved him into the clubs. Kevin’s monogrammed bag buckled. In the dark window he caught sight of the loose six-iron’s green grip sticking out behind his backside. Sore and furious, he stood. “You’re paying for the bag.” Zach stopped smiling.
 
 **Final result:** Dr. Duckhook 208.44 — Red Leopards 167.12.
 
@@ -162,19 +162,19 @@ Kevin turned over the yellow tag. His own name. “A two-hundred burger. On my b
 
 *Thanksgiving offers no immunity from football arguments.*
 
-Jordan had checked the Dutch oven before kickoff. Brandon arrived on Dark Horse, counted the places and asked whether the whole conference was coming. “Only the part that knows how football works,” Jordan said, handing him a drink. The television crowd roared from the covered patio. Brandon chose a chair with a good view. “Then explain that guest list.” Thanksgiving had barely survived the greeting before becoming a football argument.
+Jordan had been tending the Dutch oven since before kickoff. Brandon arrived on Dark Horse, took one look at the television and asked whether the whole conference was coming for Thanksgiving. “Only the part that knows how football works.” Jordan handed him a drink. Brandon chose the chair with the best view. “Then explain that guest list.” The table was set; the football argument was already underway.
 
 ## W12-P19 — The Argument on Mute
 
 *The remote and the ladle become competing instruments.*
 
-“Who did they beat?” Jordan asked. Brandon had heard this through an entire helping. “Who did they play? You keep leaving that part out.” Jordan seized the remote; Brandon took the ladle. The television analyst drew circles around teams in contention, somehow just as convincing with the sound off. “Pass the chili,” Jordan said. Brandon held the ladle just beyond the bowl. “Say schedule first.”
+“Who did they beat?” Jordan asked. Brandon had heard the question through an entire helping. “Who did they play? You keep leaving that part out.” Jordan took the remote; Brandon took the ladle. The analyst on the muted television circled teams in contention. Jordan held out his bowl. “Pass the chili.” Brandon held the ladle just beyond reach. “Say schedule first.”
 
 ## W12-P20 — A Costly Reach
 
 *The host wins. The guest needs another shirt.*
 
-Jordan reached for the ladle. Chili splashed across Brandon’s shirt. On the muted television, the analyst kept explaining the world to himself. Jordan offered a clean napkin. “You did ask about strength of schedule.” Brandon inspected the stain. “I’m adding laundry to yours.” Jordan left the remote on the table and went to find a shirt. Winning an argument at your own house comes with a surprising amount of housekeeping.
+Jordan reached for the ladle. Chili landed on Brandon’s shirt. On the muted television, the analyst continued making his case to nobody. Jordan offered a clean napkin. “You did ask about strength of schedule.” Brandon examined the stain. “I’m adding laundry to yours.” Jordan left the remote on the table and went to find a shirt. The host had won; the guest was still coming to supper.
 
 **Final result:** The Chili Cheesers 131.07 — Slob on my Dobb 155.24.
 
@@ -206,19 +206,19 @@ Austin lifted the HOUSE VICTORY strip from the Week Four card and unfolded his o
 
 *A familiar track is not a promise.*
 
-Rain reached the windshield before daylight reached the track. Last week Ben Whipple had discovered the perils of letting a confident guy navigate, especially when the confident guy was himself. Now the tree line and a few yards of unpaved earth were the only things he trusted. Beyond them, the landscape disappeared. Two trails of rain crossed the glass. The truck idled; Ben listened to the weather instead of his own certainty.
+Rain reached Ben Whipple’s windshield before dawn reached the track. Last week he had learned what happened when confidence did the navigating. Now even the familiar trees disappeared beyond a few yards of unpaved ground. El Niño’s weather pressed against the cab. Ben let the truck idle. The sound of the storm was enough to make him reconsider the value of his own advice.
 
 ## W12-P25 — Ground Behind Him
 
 *The safest direction is not always the right one.*
 
-“Not the same mistake again,” Ben told the cab. A gust lifted the wet leaves; for an instant the bend appeared. Rain swallowed it. He checked the mirror. It was a rough morning when the rearview mirror was the most persuasive thing in the truck. The stretch behind him was still visible; the road ahead was not. He waited for something he recognized instead of something he wanted to believe.
+“Not the same mistake again.” Ben watched a gust clear the wet leaves from the windshield. For an instant the bend appeared; rain swallowed it. In the mirror the track behind him remained visible. He waited for something he recognized rather than something he wanted to believe. After last week, even a man in a lifted truck could appreciate the difference between a route and a guess.
 
 ## W12-P26 — Ordinary Dirt
 
 *The storm yields no trophy. It yields a road.*
 
-A break in the rain revealed the bend, then the patch of bare ground Ben remembered. He took the familiar stretch while it was visible. The trees behind him still bowed beneath the weather, but rain no longer drummed on the roof. He checked the mirror once. Ahead lay another stretch of ordinary dirt. For once, the great accomplishment of a lifted truck was getting somewhere. Ben was perfectly happy with that.
+A break in the rain exposed the bend and the patch of bare ground Ben remembered. He took the familiar stretch while it was visible. In the mirror the trees still bowed beneath El Niño’s weather, but rain no longer drummed on the roof. Ahead lay ordinary dirt. The man who had spent last week losing his way had earned a victory by recognizing the road in front of him.
 
 **Final result:** Seven Deadly Chins 144.26 — El Niño 130.54.
 
