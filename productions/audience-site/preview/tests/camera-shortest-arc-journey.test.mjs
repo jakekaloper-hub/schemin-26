@@ -75,6 +75,6 @@ test('real observer rebases only explicit navigation destinations, not manual dr
  assert.match(app,/if\(memorySession\|\|historySession\)\{lastTime=t;return;\}/);
  assert.match(app,/dispatch\(\{type:'world_view'\}\)/);
  assert.match(app,/const clock=observerClock\(new Date\(\)\.toISOString\(\)\)/);
- assert.match(app,/renderer\.render\(camera,animationTime,\{strength:light\.strength,storm:demo\|\|0,paused\}\)/);
+ assert.match(app,/renderer\.render\(camera,animationTime,\{strength:light\.strength,storm:demo\|\|0,paused,locationId:selected\?\.id\}\)/);
  assert.doesNotMatch(spatial,/fetch\(|publishObserver|writeWorldState|createPrincipalCharacter/);
 });

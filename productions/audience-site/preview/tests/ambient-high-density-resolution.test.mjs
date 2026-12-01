@@ -56,7 +56,7 @@ test('invalid viewport and DPR stay finite without exceeding the backing budget'
 test('the existing atmospheric weather gate and ordinary-water render path stay independent',()=>{
  assert.match(source,/sizeAmbientCanvas\(ambient,ambientCtx,innerWidth,innerHeight,window\.devicePixelRatio\)/);
  assert.match(source,/if\(demo>0\)for\(const id of weather\.affectedZoneIds\)/);
- assert.match(source,/renderer\.render\(camera,animationTime,\{strength:light\.strength,storm:demo\|\|0,paused\}\)/);
+ assert.match(source,/renderer\.render\(camera,animationTime,\{strength:light\.strength,storm:demo\|\|0,paused,locationId:selected\?\.id\}\)/);
  assert.match(source,/if\(!paused&&!document\.hidden\)animationTime\+=dt/);
  assert.doesNotMatch(source,/ambient\.width!==w\|\|ambient\.height!==h/);
 });

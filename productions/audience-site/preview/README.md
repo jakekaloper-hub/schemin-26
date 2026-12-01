@@ -288,3 +288,13 @@ two (or three in channel-comparison mode) exact poses at the same viewport, fixe
 for baseline and hero, and writes hashes, observed GPU and sampled renderer
 counts. This fixture is never a production build or public release. The
 counts may include shadow refreshes and are not a warmed-frame benchmark.
+
+## Opt-in Temple location context (unapproved)
+
+For the existing source-only observer, append `?templeHero=1&templeImmersion=1` to the local observer URL. The previous terrain hero is still `?templeHero=1`; the default is unchanged. The separate visual context is active only while inspecting the source Temple near its anchor. It reuses its existing structure and animated water, and replaces map-scale surroundings with local relief and an instanced forest candidate. World return restores the Atlas presentation and its established locations. This is not canonical terrain, cinematic acceptance, or a new place. A source location without exact history keeps the existing absence notice.
+
+For reproducible private evidence on the authorized GPU:
+```sh
+CW_TEMPLE_COMPARE_IMMERSION=1 node tools/temple-hero-comparison.mjs /path/to/observer.html /new/comparison
+CW_TEMPLE_HERO=1 CW_TEMPLE_IMMERSION=1 node tools/webgl2-journey-smoke.mjs /path/to/observer.html
+```

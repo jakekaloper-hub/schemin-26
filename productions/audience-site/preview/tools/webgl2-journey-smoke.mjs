@@ -165,6 +165,7 @@ async function main(){
  }
  const observerUrl=pathToFileURL(observer);
  if(process.env.CW_TEMPLE_HERO==='1')observerUrl.searchParams.set('templeHero','1');
+ if(process.env.CW_TEMPLE_IMMERSION==='1')observerUrl.searchParams.set('templeImmersion','1');
  const navigation=await cdp('Page.navigate',{url:observerUrl.href});
  if(navigation.errorText)throw Error('BROWSER_NAVIGATION_FAILED: '+navigation.errorText);
  const first=await until(async()=>{try{const s=await snapshot();return(s?.stats?.frames>0||s?.fallback)?s:null;}catch{return null;}},'WebGL2 first frame');
@@ -238,6 +239,22 @@ async function main(){
  assertHistoricalViewRestored(beforeHistory,await evaluate('__observerDebug.camera()'));
  await click('#inspectorWorld');
  assert.equal(await evaluate('document.querySelector("#inspector").hidden'),true);
+ if(process.env.CW_TEMPLE_IMMERSION==='1'){
+  await click('#placesToggle');await click('[data-place="LOC-TDS-WATERFALL-TEMPLE"]');
+  const view=await until(async()=>{const s=await snapshot();return s.stats.presentation==='TEMPLE_LOCATION_CANDIDATE'?s:null;},'location-scale Temple entry',15000);
+  await delay(2300);
+  const c=await evaluate('__observerDebug.camera()');
+  if(!await evaluate('document.querySelector("#openHistory").hidden')){
+   await click('#openHistory');const held=await snapshot();await delay(600);
+   assert.equal((await snapshot()).stats.waterTime,held.stats.waterTime);
+   await click('#historyBack');assertHistoricalViewRestored(c,await evaluate('__observerDebug.camera()'));
+   assert.equal((await snapshot()).stats.presentation,'TEMPLE_LOCATION_CANDIDATE');
+  }
+  await click('#inspectorWorld');
+  await until(async()=>{const s=await snapshot();return s.stats.presentation==='ATLAS_WORLD'?s:null;},'restored world presentation',15000);
+  assert.equal((await snapshot()).state.locationId,null);
+  assert.equal((await snapshot()).places,23);
+ }
  if(historyDir){
   // Compare the actual spectator UI against the embedded, immutable source catalog,
   // including places with no exact record. Never synthesize historical entries.
@@ -661,7 +678,7 @@ async function main(){
   writeFileSync(join(captureDir,'manifest.json'),JSON.stringify(manifest,null,2)+'\n',{flag:'wx'});
  }
  console.log(JSON.stringify({
-  result:'WEBGL2_JOURNEY_SMOKE_PASS',templeHero:process.env.CW_TEMPLE_HERO==='1',
+  result:'WEBGL2_JOURNEY_SMOKE_PASS',templeImmersion:process.env.CW_TEMPLE_IMMERSION==='1',templeHero:process.env.CW_TEMPLE_HERO==='1',
   sourceRevision:await evaluate('JSON.parse(document.querySelector("#catalog").textContent).sourceRevision'),
   renderer:first.stats.renderer,gpu:first.gpu,frames:b.stats.frames,places:first.places,
   jacksonHistory:await evaluate('__observerHistoryDebug.entries("LOC-COUNTRY-CLUB-JACKSON").length'),

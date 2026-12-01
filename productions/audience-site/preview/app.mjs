@@ -3,7 +3,7 @@ const {createObserver,transitionObserver}=ObserverWorld;
 const {observerClock,resolveObserverWeather}=ObserverWeather;
 const {spatialBindings,defaultCamera,cameraStep,modeCamera,locationCamera,regionOverviewCamera,nearestObserverViewYaw,illustrativeLight,previewMetadata}=Spatial;
 const createWorldRenderer=(canvas,bindings,options)=>{
- if(THREE){try{return ThreeWorldRenderer.createThreeWorldRenderer(THREE,canvas,bindings,{...options,buildWorldGeometry:WorldRenderer.buildWorldGeometry,templeTerrain:new URLSearchParams(window.location.search).get('templeHero')==='1',buildRegionalAssets:(T,b,h,visualGround)=>RegionalAssets.buildRegionalAssets(T,b,h,{visualGround,templeTerrain:new URLSearchParams(window.location.search).get('templeHero')==='1',templeHero:['1','previous','channel'].includes(new URLSearchParams(window.location.search).get('templeHero')),templeChannel:['1','channel'].includes(new URLSearchParams(window.location.search).get('templeHero'))}),buildAtlasSiteAssets:AtlasSites.buildAtlasSiteAssets,atlasSiteIds:AtlasSites.supportedAtlasSiteIds()});}catch(e){if(e.message!=='WEBGL2_UNAVAILABLE')throw e;}}
+ if(THREE){try{return ThreeWorldRenderer.createThreeWorldRenderer(THREE,canvas,bindings,{...options,buildWorldGeometry:WorldRenderer.buildWorldGeometry,templeImmersion:new URLSearchParams(window.location.search).get('templeImmersion')==='1'&&new URLSearchParams(window.location.search).get('templeHero')==='1',templeTerrain:new URLSearchParams(window.location.search).get('templeHero')==='1',buildRegionalAssets:(T,b,h,visualGround)=>RegionalAssets.buildRegionalAssets(T,b,h,{visualGround,templeTerrain:new URLSearchParams(window.location.search).get('templeHero')==='1',templeHero:['1','previous','channel'].includes(new URLSearchParams(window.location.search).get('templeHero')),templeChannel:['1','channel'].includes(new URLSearchParams(window.location.search).get('templeHero'))}),buildAtlasSiteAssets:AtlasSites.buildAtlasSiteAssets,atlasSiteIds:AtlasSites.supportedAtlasSiteIds()});}catch(e){if(e.message!=='WEBGL2_UNAVAILABLE')throw e;}}
  return WorldRenderer.createWorldRenderer(canvas,bindings,options);
 };
 const $=s=>document.querySelector(s);
@@ -367,7 +367,7 @@ function draw(t){if(!$('#fallback').hidden||!renderer)return;frameId=requestAnim
  else if(state.phase==='EXPLORING'&&!paused){const f=1-Math.exp(-dt*6);for(const k of ['distance','pitch','yaw'])camera[k]+=(target[k]-camera[k])*f;camera.target=camera.target.map((v,i)=>v+(target.target[i]-v)*f);}
  const clock=observerClock(new Date().toISOString()),light=illustrativeLight(clock.hour+clock.minute/60);
  try{
-  renderer.render(camera,animationTime,{strength:light.strength,storm:demo||0,paused});if(!$('#fallback').hidden)return;drawAmbient(animationTime);
+  renderer.render(camera,animationTime,{strength:light.strength,storm:demo||0,paused,locationId:selected?.id});if(!$('#fallback').hidden)return;drawAmbient(animationTime);
  }catch(e){
   // A later frame can fail even after readiness; retire its queued successor.
   // Preserve a synchronous context-loss fallback rather than replacing its cause.

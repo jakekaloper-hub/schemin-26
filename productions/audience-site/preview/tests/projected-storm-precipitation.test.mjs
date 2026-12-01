@@ -76,7 +76,7 @@ test('rain camera eye matches the existing physical-renderer portrait and landsc
 test('existing world, history and weather authority remain independent of preview optical rain',()=>{
  assert.match(source,/if\(demo>0\)for\(const id of weather\.affectedZoneIds\)/);
  assert.match(source,/projectedStormRain\(bounds,t,\(x,z\)=>renderer\.height\(x,z\),point=>renderer\.project\(point\),110,rainEye\)/);
- assert.match(source,/renderer\.render\(camera,animationTime,\{strength:light\.strength,storm:demo\|\|0,paused\}\)/);
+ assert.match(source,/renderer\.render\(camera,animationTime,\{strength:light\.strength,storm:demo\|\|0,paused,locationId:selected\?\.id\}\)/);
  assert.match(source,/if\(!paused&&!document\.hidden\)animationTime\+=dt/);
  assert.match(source,/function syntheticWeather\(wins\)/);
  assert.doesNotMatch(source,/\(\(i\*127\.3\+t\*12\)%w/,'screen-anchored moving rain must be removed');

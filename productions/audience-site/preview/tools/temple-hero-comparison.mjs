@@ -22,7 +22,7 @@ assert.equal(source.split(needle).length,2,'Exact fixture anchor required');
 const hook=`window.__templeComparison=(pose,waterTime)=>{
  if(!ready||state.locationId!=='LOC-TDS-WATERFALL-TEMPLE'||!renderer||!$('#fallback').hidden)throw Error('TEMPLE_NOT_READY');
  cancelAnimationFrame(frameId);camera=structuredClone(pose);
- const light=illustrativeLight(12);renderer.render(camera,waterTime,{strength:light.strength,storm:0,paused:false});
+ const light=illustrativeLight(12);renderer.render(camera,waterTime,{strength:light.strength,storm:0,paused:false,locationId:state.locationId});
  drawAmbient(waterTime);
  return {pose:structuredClone(camera),stats:structuredClone(renderer.stats),sourceUnchanged:JSON.stringify(catalog)===original};
 };\n`;
@@ -50,6 +50,7 @@ try{
  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:`(()=>{const Native=Date,fixed=Native.parse(${JSON.stringify(fixedUtc)});globalThis.Date=class extends Native{constructor(...a){super(...(a.length?a:[fixed]));}static now(){return fixed;}};})()`});
  for(const variant of ['baseline','hero']){
   const url=pathToFileURL(fixturePath);url.searchParams.set('templeHero',variant==='hero'?'1':process.env.CW_TEMPLE_COMPARE_CHANNEL==='1'?'channel':process.env.CW_TEMPLE_COMPARE_PREVIOUS==='1'?'previous':'0');
+  if(process.env.CW_TEMPLE_COMPARE_IMMERSION==='1'){url.searchParams.set('templeHero','1');if(variant==='hero')url.searchParams.set('templeImmersion','1');}
   const nav=await cdp('Page.navigate',{url:url.href});assert.ok(!nav.errorText);
   const initial=await until(async()=>{const s=await evalJs('window.__observerDebug?.stats()');return s?.frames>0&&s;},'first frame');
   assert.equal(initial.renderer,'three-webgl2');assert.equal(initial.siteLocations,23);assert.doesNotMatch(initial.gpuRenderer,/SwiftShader|Software Rasterizer|llvmpipe/i);
@@ -60,10 +61,10 @@ try{
   await wait(4000);
   assert.equal(await evalJs('__observerDebug.state().locationId'),'LOC-TDS-WATERFALL-TEMPLE');
   const rev=await evalJs('JSON.parse(document.querySelector("#catalog").textContent).sourceRevision');sourceRevision??=rev;assert.equal(rev,sourceRevision);
-  if(!poses){const p=await evalJs('__observerDebug.camera()');poses=[p,{...p,distance:p.distance*.71,yaw:p.yaw+.46,pitch:.46},...(process.env.CW_TEMPLE_COMPARE_CHANNEL==='1'?[{...p,target:[p.target[0]-1.3,p.target[1]-1.7,p.target[2]+.5],distance:p.distance*.57,yaw:p.yaw+.22,pitch:.26}]:[])];}
+  if(!poses){const p=await evalJs('__observerDebug.camera()');if(process.env.CW_TEMPLE_COMPARE_IMMERSION==='1'){const a=await evalJs('__observerDebug.bindings().find(b=>b.id==="LOC-TDS-WATERFALL-TEMPLE").anchor');p.target=[a[0]-2.7,p.target[1]-.2,a[2]+1];p.distance=25;p.pitch=.20;p.yaw=.24;}poses=[p,{...p,distance:p.distance*.71,yaw:p.yaw+.46,pitch:.46},...(process.env.CW_TEMPLE_COMPARE_CHANNEL==='1'?[{...p,target:[p.target[0]-1.3,p.target[1]-1.7,p.target[2]+.5],distance:p.distance*.57,yaw:p.yaw+.22,pitch:.26}]:[])];}
   for(let i=0;i<poses.length;i++){
    const actual=await evalJs(`__templeComparison(${JSON.stringify(poses[i])},${waterTime})`);
-   assert.deepEqual(actual.pose,poses[i]);assert.equal(actual.stats.waterTime,waterTime);assert.equal(actual.sourceUnchanged,true);
+   assert.deepEqual(actual.pose,poses[i]);assert.equal(actual.stats.waterTime,waterTime);if(process.env.CW_TEMPLE_COMPARE_IMMERSION==='1')assert.equal(actual.stats.presentation,variant==='hero'?'TEMPLE_LOCATION_CANDIDATE':'ATLAS_WORLD');assert.equal(actual.sourceUnchanged,true);
    assert.equal(await evalJs('new Date().toISOString()'),fixedUtc);
    const shot=await cdp('Page.captureScreenshot',{format:'png',fromSurface:true,captureBeyondViewport:false});
    const bytes=Buffer.from(shot.data,'base64');assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.equal(bytes.readUInt32BE(16),1440);assert.equal(bytes.readUInt32BE(20),813);
@@ -74,6 +75,6 @@ try{
  for(let i=0;i<poses.length;i++){assert.deepEqual(capture[i].pose,capture[i+poses.length].pose);assert.notEqual(capture[i].sha256,capture[i+poses.length].sha256,'No visible comparison difference');}
  mkdirSync(destination,{recursive:true});
  for(const c of capture)writeFileSync(join(destination,c.file),c.bytes,{flag:'wx'});
- const manifest={status:'CANDIDATE_NOT_APPROVED',publicationAuthorized:false,sourceRevision,observerSha256:hash(source),fixtureSha256:hash(fixture),fixtureOnlyFrameHook:true,baselineVariant:process.env.CW_TEMPLE_COMPARE_CHANNEL==='1'?'channel-hero':process.env.CW_TEMPLE_COMPARE_PREVIOUS==='1'?'previous-hero':'default',gpu,fixedUtc,waterTime,sourceUnchanged:true,externalRequests:0,browserErrors:0,captures:capture.map(({bytes,...c})=>({...c,bytes:bytes.length}))};
+ const manifest={status:'CANDIDATE_NOT_APPROVED',publicationAuthorized:false,sourceRevision,observerSha256:hash(source),fixtureSha256:hash(fixture),fixtureOnlyFrameHook:true,baselineVariant:process.env.CW_TEMPLE_COMPARE_IMMERSION==='1'?'terrain-hero':process.env.CW_TEMPLE_COMPARE_CHANNEL==='1'?'channel-hero':process.env.CW_TEMPLE_COMPARE_PREVIOUS==='1'?'previous-hero':'default',gpu,fixedUtc,waterTime,sourceUnchanged:true,externalRequests:0,browserErrors:0,captures:capture.map(({bytes,...c})=>({...c,bytes:bytes.length}))};
  writeFileSync(join(destination,'manifest.json'),JSON.stringify(manifest,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify(manifest));
 }finally{try{ws?.close();}catch{}if(child&&!child.killed){child.kill('SIGTERM');await wait(500);}rmSync(scratch,{recursive:true,force:true});}

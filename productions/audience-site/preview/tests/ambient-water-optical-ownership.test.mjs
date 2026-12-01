@@ -85,7 +85,7 @@ test('weather demonstration, ordinary water time, and physical shader remain unc
  const fallback=readFileSync(new URL('../renderer.mjs',import.meta.url),'utf8');
  assert.match(source,/if\(demo>0\)for\(const id of weather\.affectedZoneIds\)/);
  assert.match(source,/if\(!paused&&!document\.hidden\)animationTime\+=dt/);
- assert.match(source,/renderer\.render\(camera,animationTime,\{strength:light\.strength,storm:demo\|\|0,paused\}\)/);
+ assert.match(source,/renderer\.render\(camera,animationTime,\{strength:light\.strength,storm:demo\|\|0,paused,locationId:selected\?\.id\}\)/);
  assert.match(physical,/oceanMaterial\.uniforms\.uTime\.value=lastTime/);
  assert.match(fallback,/renderer:'canvas2d-spatial-fallback'/);
 });

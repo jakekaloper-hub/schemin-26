@@ -338,7 +338,57 @@ export function createWetlandWaterHaze(THREE){
  points.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',locationId:'LOC-MUD-DOGS-SWAMP',sourceEnvironment:['existing swamp water disc'],waterAndWeatherAuthority:'NONE',navigable:false};
  return points;
 }
-export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeometry,buildRegionalAssets,buildAtlasSiteAssets=null,atlasSiteIds=[],templeTerrain=false,onContextLost=()=>{}}={}){
+/** Isolated visual context; never a source terrain or location change. */
+export function templeImmersionActive(enabled,locationId,c,anchor){
+ return Boolean(enabled&&locationId==='LOC-TDS-WATERFALL-TEMPLE'&&anchor&&c.distance<=65&&Math.hypot(c.target[0]-anchor[0],c.target[2]-anchor[2])<=16);
+}
+export function templeImmersionGround(x,z,coreHeight){
+ const r=Math.hypot(x,z),t=Math.max(0,Math.min(1,(r-9)/7)),blend=t*t*(3-2*t);
+ const rear=Math.exp(-Math.pow((z+24)/13,2)),sides=Math.exp(-Math.pow((Math.abs(x)-24)/12,2));
+ const undulation=.5*Math.sin(x*.23+z*.16)+.4*Math.cos(z*.39-x*.13)+.15*Math.sin(x*1.11+z*.91);
+ const outer=.15+rear*(8+2*Math.sin(x*.18))+sides*(4+1.8*Math.cos(z*.17))+undulation;
+ return coreHeight*(1-blend)+outer*blend;
+}
+export function buildTempleImmersion(THREE,site,visualHeight,texture,normalTexture){
+ const root=new THREE.Group();root.name='Temple location-scale visual context';
+ root.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLocationId:site.name,routeIds:[],principalCharacters:[]};
+ const anchor=site.position.clone(),ground=(x,z)=>templeImmersionGround(x,z,Math.hypot(x,z)<16?visualHeight(anchor.x+x,anchor.z+z)-anchor.y:0);
+ const local=new THREE.Group();local.position.copy(anchor);root.add(local);
+ const geometry=new THREE.PlaneGeometry(112,112,224,224);geometry.rotateX(-Math.PI/2);
+ const pos=geometry.attributes.position,colors=new Float32Array(pos.count*3);
+ const soil=new THREE.Color('#504c37'),moss=new THREE.Color('#344b30'),stone=new THREE.Color('#777567'),c=new THREE.Color();
+ for(let i=0;i<pos.count;i++){
+  const x=pos.getX(i),z=pos.getZ(i),h=ground(x,z);pos.setY(i,h);
+  const slope=Math.min(1,Math.hypot(ground(x+.3,z)-ground(x-.3,z),ground(x,z+.3)-ground(x,z-.3))*.9);
+  const grain=.5+.25*Math.sin(x*.73+z*.51)+.25*Math.cos(z*.67-x*.29);
+  c.copy(soil).lerp(moss,grain*.8).lerp(stone,slope*.65);colors.set([c.r,c.g,c.b],i*3);
+ }
+ geometry.computeVertexNormals();geometry.setAttribute('color',new THREE.BufferAttribute(colors,3));applyTerrainPlanarUVs(THREE,geometry,4.5);
+ const groundMat=new THREE.MeshStandardMaterial({vertexColors:true,map:texture,normalMap:normalTexture,normalScale:new THREE.Vector2(.45,.45),roughness:.94});
+ const terrain=new THREE.Mesh(geometry,groundMat);terrain.receiveShadow=true;terrain.castShadow=true;local.add(terrain);
+ // Irregular reusable foliage silhouettes with instancing outside the core.
+ const stemGeo=new THREE.CylinderGeometry(.16,.34,1,7),crownGeo=new THREE.IcosahedronGeometry(1,2),cp=crownGeo.attributes.position;
+ for(let i=0;i<cp.count;i++){const x=cp.getX(i),y=cp.getY(i),z=cp.getZ(i);const f=1+.12*Math.sin(x*16+y*11+z*7)+.08*Math.cos(x*31-z*17);cp.setXYZ(i,x*f,y*f,z*f);}
+ crownGeo.computeVertexNormals();
+ const stemMat=new THREE.MeshStandardMaterial({color:'#514638',roughness:.96}),leafMat=new THREE.MeshStandardMaterial({color:'#ffffff',roughness:.88});
+ let seed=314306;const rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
+ const stands=[];
+ for(let i=0;i<430;i++){const x=(rand()-.5)*100,z=(rand()-.5)*100,r=Math.hypot(x,z);if(r<13||r>52||(z>8&&z<30&&Math.abs(x)<9))continue;
+  const h=4.5+rand()*6.5;stands.push({x,z,y:ground(x,z),h,rot:rand()*Math.PI*2,tone:rand()});}
+ const trunks=new THREE.InstancedMesh(stemGeo,stemMat,stands.length),crowns=new THREE.InstancedMesh(crownGeo,leafMat,stands.length*4);
+ const dummy=new THREE.Object3D(),leafA=new THREE.Color('#233d29'),leafB=new THREE.Color('#54704a');
+ stands.forEach((v,i)=>{
+  dummy.position.set(v.x,v.y+v.h*.44,v.z);dummy.rotation.set(0,v.rot,0);dummy.scale.set(v.h*.25,v.h*.88,v.h*.25);dummy.updateMatrix();trunks.setMatrixAt(i,dummy.matrix);
+  for(let j=0;j<4;j++){const a=v.rot+j*2.4,r=j===0?0:v.h*.11;
+   dummy.position.set(v.x+Math.cos(a)*r,v.y+v.h*(.65+j*.10),v.z+Math.sin(a)*r);dummy.rotation.set(.12*Math.sin(a),a,.12*Math.cos(a));dummy.scale.set(v.h*(.24-j*.025),v.h*(.30-j*.03),v.h*(.23-j*.02));dummy.updateMatrix();crowns.setMatrixAt(i*4+j,dummy.matrix);
+   c.copy(leafA).lerp(leafB,Math.min(1,v.tone*.85+j*.05));crowns.setColorAt(i*4+j,c);}
+ });
+ trunks.castShadow=true;crowns.castShadow=true;trunks.receiveShadow=true;crowns.receiveShadow=true;local.add(trunks,crowns);
+ // Clone already-batched source objects; water uniforms and asset ownership shared.
+ root.add(site.clone(true));root.visible=false;
+ return {root,anchor:anchor.toArray(),ground,treeCount:stands.length,dispose(){for(const g of [geometry,stemGeo,crownGeo])g.dispose();for(const m of [groundMat,stemMat,leafMat])m.dispose();trunks.dispose();crowns.dispose();root.clear();}};
+}
+export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeometry,buildRegionalAssets,buildAtlasSiteAssets=null,atlasSiteIds=[],templeTerrain=false,templeImmersion=false,onContextLost=()=>{}}={}){
  if(!THREE||typeof buildWorldGeometry!=='function'||typeof buildRegionalAssets!=='function')throw Error('RENDERER_DEPENDENCY_REQUIRED');
  const context=canvas.getContext('webgl2',{alpha:false,antialias:true,powerPreference:'low-power'});
  if(!context)throw Error('WEBGL2_UNAVAILABLE');
@@ -382,10 +432,13 @@ export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeomet
  const swampSite=regional.locations.find(l=>l.id==='LOC-MUD-DOGS-SWAMP');
  const swampHaze=swampSite?createWetlandWaterHaze(THREE):null;
  if(swampHaze)swampSite.group.add(swampHaze);
+ const templeSite=regional.locations.find(l=>l.id==='LOC-TDS-WATERFALL-TEMPLE');
+ const immersion=templeImmersion&&templeSite?buildTempleImmersion(THREE,templeSite.group,visualTerrainHeight,terrainTexture,terrainNormalTexture):null;
+ if(immersion){scene.add(immersion.root);const frame=framesBySite[templeSite.id];frame.target=[immersion.anchor[0]-2.7,immersion.anchor[1]+3.0,immersion.anchor[2]+1];frame.distance=25;frame.pitch=.20;frame.yaw=.24;}
  const shorelineTexture=createWaterShorelineTexture(THREE,height);
  const oceanMaterial=createBaseWaterMaterial(THREE,shorelineTexture);
  const oceanGeo=new THREE.PlaneGeometry(800,800,70,70),ocean=new THREE.Mesh(oceanGeo,oceanMaterial);ocean.rotation.x=-Math.PI/2;ocean.position.y=-.4;ocean.name='Moving base water';scene.add(ocean);
- let disposed=false,prepared=false,lastSignature='',lastShadowKey='',frames=0,lastTime=0,lastWidth=0,lastHeight=0,lastPixelRatio=0;
+ let disposed=false,prepared=false,lastSignature='',lastShadowKey='',frames=0,lastTime=0,lastWidth=0,lastHeight=0,lastPixelRatio=0,immersed=false;
  const debugExt=context.getExtension('WEBGL_debug_renderer_info');
  const stats={renderer:'three-webgl2',engine:'three@'+THREE.REVISION,locations:bindings.length,regionalLocations:regional.locations.length,siteLocations:siteLocations.length,siteIds:[...siteIds],genericLandmarks:bindings.filter(b=>!siteIds.includes(b.id)).length,geometry:'SOURCE_BOUND_CANDIDATE_NOT_APPROVED',gpuRenderer:debugExt?context.getParameter(debugExt.UNMASKED_RENDERER_WEBGL):'UNAVAILABLE',prepared:false,frames:0,waterTime:0,shadowRefreshes:0};
  function setCamera(c){
@@ -408,10 +461,17 @@ export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeomet
   camera.position.set(t[0]+Math.sin(c.yaw)*Math.cos(c.pitch)*d,t[1]+Math.sin(c.pitch)*d,t[2]+Math.cos(c.yaw)*Math.cos(c.pitch)*d);camera.lookAt(...t);camera.updateMatrixWorld(true);sky.position.copy(camera.position);
  }
  async function prepare(c){setCamera(c);await renderer.compileAsync(scene,camera);renderer.shadowMap.needsUpdate=true;prepared=true;stats.prepared=true;}
- function render(c,time,{strength=1,storm=0,paused=false}={}){
+ function render(c,time,{strength=1,storm=0,paused=false,locationId=null}={}){
   if(disposed||context.isContextLost())return;
   if(!Number.isFinite(time)||!Number.isFinite(strength))throw Error('INVALID_RENDER_TIME');
-  const signature=JSON.stringify([c,paused?lastTime:time,strength,storm,canvas.clientWidth,canvas.clientHeight,rendererQuality(Math.max(1,canvas.clientWidth),globalThis.devicePixelRatio||1).pixelRatio]);if(signature===lastSignature)return;lastSignature=signature;setCamera(c);
+  const active=templeImmersionActive(!!immersion,locationId,c,immersion?.anchor);
+  const signature=JSON.stringify([active,c,paused?lastTime:time,strength,storm,canvas.clientWidth,canvas.clientHeight,rendererQuality(Math.max(1,canvas.clientWidth),globalThis.devicePixelRatio||1).pixelRatio]);if(signature===lastSignature)return;lastSignature=signature;setCamera(c);
+  if(immersion&&active!==immersed){
+   immersed=active;immersion.root.visible=active;terrain.visible=!active;regional.root.visible=!active;
+   if(atlasSites)atlasSites.root.visible=!active;ocean.visible=!active;
+   scene.fog.density=active?.018:.0018;lastShadowKey='';renderer.shadowMap.needsUpdate=true;
+  }
+  stats.presentation=immersed?'TEMPLE_LOCATION_CANDIDATE':'ATLAS_WORLD';
   if(!paused)lastTime=time;regional.tick(lastTime,{paused});atlasSites?.tick(lastTime,{paused});oceanMaterial.uniforms.uTime.value=lastTime;if(swampHaze){swampHaze.material.uniforms.uTime.value=lastTime;swampHaze.material.uniforms.uLightLevel.value=strength;}oceanMaterial.uniforms.uStrength.value=strength;oceanMaterial.uniforms.uStorm.value=storm;
   if(templeMist)templeMist.material.uniforms.uLightLevel.value=strength;
   regional.setAmbientLight?.(strength);
@@ -438,6 +498,7 @@ export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeomet
   if(!Number.isFinite(x)||!Number.isFinite(y)||x<0||y<0||x>canvas.clientWidth||y>canvas.clientHeight||!(canvas.clientWidth>0&&canvas.clientHeight>0))return null;
   let best=null,distance=32;
   for(const p of bindings){
+   if(immersed&&p.id!=='LOC-TDS-WATERFALL-TEMPLE')continue;
    const q=project(framesBySite[p.id]?.target||p.renderAnchor||[p.anchor[0],height(p.anchor[0],p.anchor[2])+2,p.anchor[2]]);
    if(!q||![q.x,q.y,q.depth].every(Number.isFinite)||q.depth< -1||q.depth>1)continue;
    const d=Math.hypot(q.x-x,q.y-y);if(d<distance){best=p;distance=d;}
@@ -447,7 +508,7 @@ export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeomet
  const lost=e=>{e.preventDefault();onContextLost();};canvas.addEventListener('webglcontextlost',lost);
  return {prepare,render,project,pick,height,stats,siteView(id){return framesBySite[id]?structuredClone(framesBySite[id]):null;},
   loseContext(){renderer.forceContextLoss();},
-  dispose(){if(disposed)return;disposed=true;canvas.removeEventListener('webglcontextlost',lost);regional.dispose();atlasSites?.dispose();for(const g of batches)g.dispose();geometry.dispose();terrainMaterial.dispose();terrainTexture.dispose();terrainNormalTexture.dispose();oceanGeo.dispose();oceanMaterial.dispose();shorelineTexture.dispose();if(swampHaze){swampHaze.geometry.dispose();swampHaze.material.dispose();}sky.geometry.dispose();sky.material.dispose();sun.shadow.map?.dispose();renderer.dispose();scene.clear();stats.disposed=true;}
+  dispose(){if(disposed)return;disposed=true;canvas.removeEventListener('webglcontextlost',lost);immersion?.dispose();regional.dispose();atlasSites?.dispose();for(const g of batches)g.dispose();geometry.dispose();terrainMaterial.dispose();terrainTexture.dispose();terrainNormalTexture.dispose();oceanGeo.dispose();oceanMaterial.dispose();shorelineTexture.dispose();if(swampHaze){swampHaze.geometry.dispose();swampHaze.material.dispose();}sky.geometry.dispose();sky.material.dispose();sun.shadow.map?.dispose();renderer.dispose();scene.clear();stats.disposed=true;}
  };
 }
 
