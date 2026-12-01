@@ -42,9 +42,11 @@ test('floating contact displacement shares the exact twelve existing light sites
   assert.match(vertex,/padBroadEnvelope=1\.-smoothstep\(\.45,1\.65,padDistance\)/);
   assert.match(vertex,/padBroadCrest=pow\(max\(sin\(padDistance\*3\.2-uTime\*2\.05\),0\.\),2\.\)/);
   assert.match(vertex,/padRelief=max\(padRelief,max\(padInterior\*padCrest,\.65\*padBroadEnvelope\*padBroadCrest\)\)/);
-  assert.doesNotMatch(fragment,/padBroadEnvelope|padBroadCrest/);
+  assert.match(fragment,/padBroadEnvelope=1\.-smoothstep\(\.45,1\.65,padDistance\)/);
+  assert.match(fragment,/padBroadCoordinate=padDistance\*3\.2-uTime\*2\.05/);
+  assert.match(fragment,/padBroadCrest=pow\(max\(sin\(padBroadCoordinate\),0\.\),2\.\)\*padBroadGain/);
   assert.match(vertex,/p\.z\+=\.0045\*padRelief\*shoreHold/);
-  assert.match(fragment,/padContactWake=max\(padContactWake,padInterior\*padCrest\)/);
+  assert.match(fragment,/padContactWake=max\(padContactWake,max\(padInterior\*padCrest,\.32\*padBroadEnvelope\*padBroadCrest\)\)/);
   assert.equal(swamp.material.uniforms.uPadSiteCount.value,12);
   assert.equal(swamp.material.uniforms.uPadSites.value.length,12);
   assert.ok(a.water.filter(x=>x.kind!=='swamp').every(x=>(x.material.uniforms.uPadSiteCount?.value??0)===0));

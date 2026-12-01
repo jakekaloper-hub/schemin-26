@@ -44,7 +44,7 @@ test('wake field is low-contrast, finite, bank masked, and only on inherited swa
  assert.match(shader,/uniform float uPadSiteCount;uniform vec2 uPadSites\[12\]/);
  assert.match(shader,/if\(uPadSiteCount>\.5\)/);
  assert.match(shader,/padDelta=\(vUv-uPadSites\[i\]\)\*vec2\(21\.,16\.4\)/);
- assert.match(shader,/padDistance<1\.05/);
+ assert.match(shader,/padDistance<1\.65/);
  assert.match(shader,/padInterior=1\.-smoothstep\(\.32,1\.05,padDistance\)/);
  assert.match(shader,/padDistance\*12\.-uTime\*2\.05/);
  assert.match(shader,/padContactSheen=vec3\(\.10,\.14,\.11\)\*\(padContactWake\*\.42\*bankFade\)/);
@@ -58,12 +58,13 @@ test('wake field is low-contrast, finite, bank masked, and only on inherited swa
  assert.deepEqual([w.mesh.scale.x,w.mesh.scale.y],[10.5,8.2]);
  const smooth=(lo,hi,x)=>{let q=Math.max(0,Math.min(1,(x-lo)/(hi-lo)));return q*q*(3-2*q);};
  const signal=(dist,time,bank=1)=>{
-   if(dist>=1.05)return [0,0,0];
+   if(dist>=1.65)return [0,0,0];
    const interior=1-smooth(.32,1.05,dist);
    const crest=Math.pow(Math.max(0,Math.sin(dist*12-time*2.05)),8);
-   return [.10,.14,.11].map(c=>c*interior*crest*.42*bank);
+   const broad=(1-smooth(.45,1.65,dist))*Math.max(0,Math.sin(dist*3.2-time*2.05))**2;
+   return [.10,.14,.11].map(c=>c*Math.max(interior*crest,.32*broad)*.42*bank);
  };
- for(const d of [0,.1,.3,.6,1.04,1.05,4])for(const t of [0,1.2,17,101]){
+ for(const d of [0,.1,.3,.6,1.04,1.05,1.4,1.65,4])for(const t of [0,1.2,17,101]){
    const v=signal(d,t);
    assert.ok(v.every((x,i)=>Number.isFinite(x)&&x>=0&&x<=[.042,.0588,.0462][i]+1e-9));
    assert.deepEqual(signal(d,t,0),[0,0,0]);

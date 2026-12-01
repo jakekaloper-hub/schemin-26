@@ -488,10 +488,16 @@ export function buildRegionalAssets(THREE, bindings, height) {
           // Derivatives require uniform control flow; evaluate before the varying radius guard.
           float padWakeCoordinate=padDistance*12.-uTime*2.05;
           float padWakeGain=1.-smoothstep(.35,1.15,fwidth(padWakeCoordinate));
-          if(padDistance<1.05){
+          // Match existing broad physical pad crests, filtering both phases
+          // before varying control flow and retaining the original fine peaks.
+          float padBroadCoordinate=padDistance*3.2-uTime*2.05;
+          float padBroadGain=1.-smoothstep(.35,1.15,fwidth(padBroadCoordinate));
+          if(padDistance<1.65){
             float padInterior=1.-smoothstep(.32,1.05,padDistance);
             float padCrest=pow(max(sin(padWakeCoordinate),0.),8.)*padWakeGain;
-            padContactWake=max(padContactWake,padInterior*padCrest);
+            float padBroadEnvelope=1.-smoothstep(.45,1.65,padDistance);
+            float padBroadCrest=pow(max(sin(padBroadCoordinate),0.),2.)*padBroadGain;
+            padContactWake=max(padContactWake,max(padInterior*padCrest,.32*padBroadEnvelope*padBroadCrest));
           }
         }
       }
