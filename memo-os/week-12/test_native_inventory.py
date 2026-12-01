@@ -32,7 +32,7 @@ class NativeInventoryTests(unittest.TestCase):
             phone = cls.root / f"{page}-390.png"
             im = Image.new("RGB", (1080, 1920), (index, 90, 102))
             im.save(native)
-            im.resize((390, 693)).save(phone)
+            im.resize((390, 693), Image.Resampling.BICUBIC).save(phone)
             digest = sha256(native.read_bytes()).hexdigest()
             receipt = cls.root / f"{page}-review.json"
             review_hash = write_json(receipt, {
@@ -65,6 +65,23 @@ class NativeInventoryTests(unittest.TestCase):
                 self.assertEqual(inspect(self.root, self.register, {"folios": rows})["state"], "HOLD")
         truncated = {"folios": self.fixture["folios"][:1]}
         self.assertEqual(inspect(self.root, {"issue_id": ISSUE, "pages": self.register["pages"][:1]}, truncated)["state"], "HOLD")
+
+    def test_extra_folio_and_unrelated_mobile_rejected(self):
+        register = copy.deepcopy(self.register)
+        inventory = copy.deepcopy(self.fixture)
+        register["pages"].append({"page_id": "W12-P35", "render_authorized": True})
+        inventory["folios"].append(dict(inventory["folios"][0], page_id="W12-P35"))
+        self.assertEqual(inspect(self.root, register, inventory)["state"], "HOLD")
+        from validate_native_inventory import verify_page
+        row = dict(self.fixture["folios"][0])
+        receipt = json.loads((self.root / row["independent_native_inspection_receipt"]).read_text())
+        other = self.root / f"{BASE_IDS[1]}-390.png"
+        receipt.update(mobile_file=other.name, mobile_sha256=sha256(other.read_bytes()).hexdigest())
+        ref = self.root / "unrelated-mobile.json"
+        row.update(independent_native_inspection_receipt=ref.name,
+                   inspection_receipt_sha256=write_json(ref, receipt))
+        self.assertIn("not the deterministic derivative",
+                      verify_page(self.root, row, self.register["pages"][0], set()))
 
     def test_individual_invalid_files_and_receipts(self):
         from validate_native_inventory import verify_page

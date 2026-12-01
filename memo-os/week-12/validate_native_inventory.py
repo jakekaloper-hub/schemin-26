@@ -33,6 +33,7 @@ def read_object(path):
 
 
 def asset(root, ref):
+    root = root.resolve()
     if not isinstance(ref, str) or not ref or Path(ref).is_absolute():
         raise ValueError("missing or invalid file reference")
     path = (root / ref).resolve()
@@ -49,8 +50,8 @@ def image_digest(path, native):
         if native:
             if image.format != "PNG" or image.size != (1080, 1920):
                 raise ValueError("expected a native 1080x1920 PNG")
-        elif image.width != 390 or image.height not in (693, 694):
-            raise ValueError("expected a proportional 390px proof")
+        elif image.format != "PNG" or image.width != 390 or image.height not in (693, 694):
+            raise ValueError("expected a proportional 390px PNG proof")
         if getattr(image, "n_frames", 1) != 1:
             raise ValueError("expected one flattened frame")
         image.verify()
@@ -93,6 +94,11 @@ def verify_page(root, row, packet, seen):
         mobile = asset(root, receipt.get("mobile_file"))
         if image_digest(mobile, native=False) != receipt.get("mobile_sha256"):
             raise ValueError("phone proof digest mismatch")
+        from PIL import Image, ImageChops
+        with Image.open(asset(root, row["native_file"])) as master, Image.open(mobile) as phone:
+            expected = master.convert("RGB").resize(phone.size, Image.Resampling.BICUBIC)
+            if ImageChops.difference(expected, phone.convert("RGB")).getbbox():
+                raise ValueError("phone proof is not the deterministic derivative of the native image")
     except (ImportError, OSError, ValueError, SyntaxError) as exc:
         return str(exc)
     return None
@@ -114,7 +120,7 @@ def inspect(root, register, inventory):
             errors.append(f"{name} contains an invalid page ID")
         elif len(ids[name]) != len(set(ids[name])):
             errors.append(f"{name} contains duplicate page IDs")
-    if register.get("issue_id") != ISSUE or [i for i in ids["register"] if i in BASE_IDS] != BASE_IDS:
+    if register.get("issue_id") != ISSUE or ids["register"] != BASE_IDS:
         errors.append("register does not preserve the Week 12 base folios in order")
     if ids["register"] != ids["inventory"]:
         errors.append("physical folio order or coverage differs from register")

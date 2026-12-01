@@ -1,0 +1,3395 @@
+{
+  "status": "34_PREPARATION_PACKETS_VALIDATED__RENDER_HOLD",
+  "current_copy_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+  "historical_copy_sha256": "40e71e78734799999b51d891031a647b1ef9462c97375b15345c8f92d8ad08f0",
+  "revision_reconciliation": {
+    "unchanged_folios": 33,
+    "changed_folios": [
+      "W12-P33"
+    ],
+    "revised_p33_receipt": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/p33-back-to-the-futures-review.json",
+    "historical_receipts_are_not_current_whole_issue_approvals": true
+  },
+  "packets": [
+    {
+      "page_id": "W12-P01",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "884d8d351067ed6df8775e852c01a607c4329f5eee88b87010ef35f838d96663",
+      "exact_reader_copy": {
+        "headline": "THE HOUSE OF LIES",
+        "deck": "The Reckoning · Week 12",
+        "body": "His Majesty’s Blood lifts the caption. The numbers beneath it tell their own story.",
+        "score_panel": {
+          "chapter": "G05",
+          "winner": "His Majesty's Blood",
+          "away": "His Majesty's Blood",
+          "away_points": "223.14",
+          "home": "The LLC",
+          "home_points": "135.14",
+          "margin": "88.00"
+        },
+        "historical_score_panel": {
+          "His Majesty’s Blood": "177.32",
+          "The LLC": "138.87",
+          "week": 4,
+          "caption": "HOUSE VICTORY",
+          "caption_is_fictional": true
+        }
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "authority": "COMMISSIONER_APPROVED_PRESENTATION_CANDIDATE_NOT_PRIMARY_SUPERSESSION",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": {
+        "candidate_parent": "LOC-LEAGUE-CHAMBER",
+        "status": "EXACT_SITE_STAGING_PENDING"
+      },
+      "composition": "Owner-selected subject; existing site candidate; shell-neutral hero staging, exact art/reference gate pending.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false,
+      "special_direction": {
+        "status": "PREPARED_NOT_GENERATED_NOT_SELECTED",
+        "cover_subject": "His Majesty’s Blood; House of Lies, genuine Week 4 scorecard 177.32–138.87, fictional HOUSE VICTORY caption, Belt retained; private deal and envelope excluded",
+        "format": "1080×1920 PNG portrait",
+        "source_copy": "editorial-closure/complete-reader-copy.json#/pages/0",
+        "constant_controls": [
+          "Same approved hero subject and exact scorecard; source-bound identity and Belt.",
+          "Same issue identity The Reckoning and feature title The House of Lies; hierarchy subject to Commissioner visual selection.",
+          "No new venue or art authorization inferred; exact subject/reference attachments required before generation.",
+          "Keep all copy, scores and narrative consequences constant; vary design only."
+        ],
+        "auditions": [
+          {
+            "id": "A",
+            "name": "Grand Chronicle",
+            "visual_treatment": "Restrained bronze/gold accents, deep autumn neutrals, stately serif typography, monumental cinematic realism, structured text fields."
+          },
+          {
+            "id": "B",
+            "name": "Heritage Editorial",
+            "visual_treatment": "Warm ivory and burgundy, print-like editorial hierarchy, refined typography, photographic hero framed by generous margins."
+          },
+          {
+            "id": "C",
+            "name": "Cinematic Prestige",
+            "visual_treatment": "Full-bleed cinematic hero, high contrast autumn atmosphere, understated ornamentation, strong protected headline and manuscript zones."
+          }
+        ],
+        "selection": "Commissioner chooses after eligible cover auditions. Then derive shell from selected reference and test a story folio and data-heavy P33 before scaling.",
+        "native_render_authorized": false
+      }
+    },
+    {
+      "page_id": "W12-P02",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "735a58f6705720def9ac381efed9c7c5b21cf6c0c788f934f9816232b08d494b",
+      "exact_reader_copy": {
+        "headline": "The Weight of the Table",
+        "deck": "Opening Drive",
+        "body": "Thanksgiving found twelve rivals at six very different tables. One chair concealed a date; one birthday plate carried a receipt; one supper bell marked a season’s end. His Majesty’s Blood and Dr. Duckhook both crossed two hundred. Slob on my Dobb, D0nkey K0ng, Three Dreaded Snake and Seven Deadly Chins won elsewhere. Mud Dogs cannot reach the seven. The remaining seats have never looked smaller."
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "editorial portrait; deliberate safe zones; no character by default",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P03",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "497d4adaaa34d76aa98c12a1d46263cf5b1efdb734ac586516d8f8e3a89c9f7a",
+      "exact_reader_copy": {
+        "headline": "A Seat at the Table",
+        "deck": "From the Sports Desk",
+        "body": "The schedule has finished offering second chances in generous portions. Two divisional weeks remain, and the standings are no longer a distant abstraction. Whatever the stories tell us about the Commonwealth, the ledger is what decides who advances. Read this week’s results, remember the rivalries that produced them, and keep the next six fixtures in view. Nobody gets to write Week Thirteen’s ending today."
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "editorial portrait; deliberate safe zones; no character by default",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "EDITORIAL_APPROVAL"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P04",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "aab5a385861c23b5caba82d75a6a0f9c70ef791beb9fe55e341788569d8f999d",
+      "exact_reader_copy": {
+        "headline": "Six Receipts",
+        "deck": "Week 12 scoreboard",
+        "body": "The champion’s eighty-eight-point victory stands at the top of the ledger. Seven Deadly Chins won the closest contest, by 13.72. Two teams cleared two hundred; one team’s postseason hopes ended. The scores below are the final provider results.",
+        "rows": [
+          {
+            "chapter": "G01",
+            "winner": "D0nkey K0ng",
+            "away": "ObiWan Jacoby",
+            "away_points": "99.12",
+            "home": "D0nkey K0ng",
+            "home_points": "117.04",
+            "margin": "17.92"
+          },
+          {
+            "chapter": "G02",
+            "winner": "Three Dreaded Snake",
+            "away": "Three Dreaded Snake",
+            "away_points": "168.75",
+            "home": "Mud Dogs",
+            "home_points": "118.62",
+            "margin": "50.13"
+          },
+          {
+            "chapter": "G03",
+            "winner": "Dr. Duckhook",
+            "away": "Dr. Duckhook",
+            "away_points": "208.44",
+            "home": "Red Leopards",
+            "home_points": "167.12",
+            "margin": "41.32"
+          },
+          {
+            "chapter": "G04",
+            "winner": "Slob on my Dobb",
+            "away": "The Chili Cheesers",
+            "away_points": "131.07",
+            "home": "Slob on my Dobb",
+            "home_points": "155.24",
+            "margin": "24.17"
+          },
+          {
+            "chapter": "G05",
+            "winner": "His Majesty's Blood",
+            "away": "His Majesty's Blood",
+            "away_points": "223.14",
+            "home": "The LLC",
+            "home_points": "135.14",
+            "margin": "88.00"
+          },
+          {
+            "chapter": "G06",
+            "winner": "Seven Deadly Chins",
+            "away": "Seven Deadly Chins",
+            "away_points": "144.26",
+            "home": "El Niño",
+            "home_points": "130.54",
+            "margin": "13.72"
+          }
+        ]
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "editorial portrait; deliberate safe zones; no character by default",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P05",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "eda5da83074e43ffe0c6038a2636683e6d0d7bc08939de28459b1c6821884b87",
+      "exact_reader_copy": {
+        "headline": "The Twelve: The Front Six",
+        "deck": "Sports Desk editorial Power Rankings",
+        "body": "His Majesty’s Blood takes the lead in the editorial rankings after a 223.14-point week. Dr. Duckhook and Slob on my Dobb remain close behind. The next three places balance record, recent result and divisional pressure. This is a judgment of competitive strength, not the playoff seeding table.",
+        "rows": [
+          {
+            "editorial_rank": 1,
+            "team_id": 8,
+            "team": "His Majesty's Blood",
+            "prior_published_rank": 3,
+            "movement": 2,
+            "record": "8–4",
+            "reason": "League-high 223.14; eight wins."
+          },
+          {
+            "editorial_rank": 2,
+            "team_id": 12,
+            "team": "Dr. Duckhook",
+            "prior_published_rank": 1,
+            "movement": -1,
+            "record": "8–4",
+            "reason": "208.44; elite scoring ceiling."
+          },
+          {
+            "editorial_rank": 3,
+            "team_id": 3,
+            "team": "Slob on my Dobb",
+            "prior_published_rank": 2,
+            "movement": -1,
+            "record": "8–4",
+            "reason": "League-leading season points; eight wins."
+          },
+          {
+            "editorial_rank": 4,
+            "team_id": 5,
+            "team": "D0nkey K0ng",
+            "prior_published_rank": 4,
+            "movement": 0,
+            "record": "7–5",
+            "reason": "Burgers leader; seventh victory."
+          },
+          {
+            "editorial_rank": 5,
+            "team_id": 11,
+            "team": "Seven Deadly Chins",
+            "prior_published_rank": 7,
+            "movement": 2,
+            "record": "7–5",
+            "reason": "Monday comeback; seventh victory."
+          },
+          {
+            "editorial_rank": 6,
+            "team_id": 6,
+            "team": "Three Dreaded Snake",
+            "prior_published_rank": 8,
+            "movement": 2,
+            "record": "6–6",
+            "reason": "Two straight victories; six wins."
+          }
+        ]
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "editorial portrait; deliberate safe zones; no character by default",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "EDITORIAL_APPROVAL"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P06",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "e94249b7c964c1b48aeb43466a7cca18f9d07901a73259dcc50316ca0913e942",
+      "exact_reader_copy": {
+        "headline": "The Twelve: The Chase",
+        "deck": "Sports Desk editorial Power Rankings",
+        "body": "Three teams across the divisions sit at six wins; their path is far from settled. Red Leopards has a dangerous scoring ceiling despite three straight defeats. The LLC and ObiWan Jacoby face narrow paths. Mud Dogs has run out of regular-season wins to reach the field. Power rankings do not award playoff places.",
+        "rows": [
+          {
+            "editorial_rank": 7,
+            "team_id": 9,
+            "team": "El Niño",
+            "prior_published_rank": 5,
+            "movement": -2,
+            "record": "6–6",
+            "reason": "Six wins; strong season scoring."
+          },
+          {
+            "editorial_rank": 8,
+            "team_id": 7,
+            "team": "The Chili Cheesers",
+            "prior_published_rank": 6,
+            "movement": -2,
+            "record": "6–6",
+            "reason": "Seventh seed; six wins."
+          },
+          {
+            "editorial_rank": 9,
+            "team_id": 2,
+            "team": "Red Leopards",
+            "prior_published_rank": 9,
+            "movement": 0,
+            "record": "5–7",
+            "reason": "167.12 in defeat; three-game skid."
+          },
+          {
+            "editorial_rank": 10,
+            "team_id": 4,
+            "team": "The LLC",
+            "prior_published_rank": 10,
+            "movement": 0,
+            "record": "4–8",
+            "reason": "Strong scoring total, four wins."
+          },
+          {
+            "editorial_rank": 11,
+            "team_id": 1,
+            "team": "ObiWan Jacoby",
+            "prior_published_rank": 12,
+            "movement": 1,
+            "record": "4–8",
+            "reason": "Seven straight defeats; four wins."
+          },
+          {
+            "editorial_rank": 12,
+            "team_id": 10,
+            "team": "Mud Dogs",
+            "prior_published_rank": 11,
+            "movement": -1,
+            "record": "3–9",
+            "reason": "Mathematically eliminated; three wins."
+          }
+        ]
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "editorial portrait; deliberate safe zones; no character by default",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "EDITORIAL_APPROVAL"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P07",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "602f78e13fb5240f3e312210ae3be4ed0126b9f4b6dedcc46bfaf5c6439e4423",
+      "exact_reader_copy": {
+        "headline": "Seven Places",
+        "deck": "The postseason field today",
+        "body": "Three division berths and four remaining places lead to the championship. The Chili Cheesers currently holds seventh; El Niño sits eighth with the same six wins. Mud Dogs cannot reach the field. Everyone else’s route must be read through the remaining fixtures and the applicable tiebreakers, not a single simulated percentage.",
+        "rows": [
+          {
+            "team_id": 8,
+            "team": "His Majesty's Blood",
+            "division_id": 2,
+            "seed": 1,
+            "wins": 8,
+            "losses": 4,
+            "ties": 0,
+            "points_for": "1843.29",
+            "points_against": "1611.50",
+            "division_record": {
+              "wins": 3,
+              "losses": 1,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 3,
+            "team": "Slob on my Dobb",
+            "division_id": 3,
+            "seed": 2,
+            "wins": 8,
+            "losses": 4,
+            "ties": 0,
+            "points_for": "1894.09",
+            "points_against": "1670.59",
+            "division_record": {
+              "wins": 3,
+              "losses": 1,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 5,
+            "team": "D0nkey K0ng",
+            "division_id": 1,
+            "seed": 3,
+            "wins": 7,
+            "losses": 5,
+            "ties": 0,
+            "points_for": "1658.61",
+            "points_against": "1599.11",
+            "division_record": {
+              "wins": 3,
+              "losses": 1,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 12,
+            "team": "Dr. Duckhook",
+            "division_id": 3,
+            "seed": 4,
+            "wins": 8,
+            "losses": 4,
+            "ties": 0,
+            "points_for": "1833.60",
+            "points_against": "1788.55",
+            "division_record": {
+              "wins": 1,
+              "losses": 3,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 11,
+            "team": "Seven Deadly Chins",
+            "division_id": 2,
+            "seed": 5,
+            "wins": 7,
+            "losses": 5,
+            "ties": 0,
+            "points_for": "1618.54",
+            "points_against": "1510.42",
+            "division_record": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 6,
+            "team": "Three Dreaded Snake",
+            "division_id": 1,
+            "seed": 6,
+            "wins": 6,
+            "losses": 6,
+            "ties": 0,
+            "points_for": "1573.95",
+            "points_against": "1615.60",
+            "division_record": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 7,
+            "team": "The Chili Cheesers",
+            "division_id": 3,
+            "seed": 7,
+            "wins": 6,
+            "losses": 6,
+            "ties": 0,
+            "points_for": "1649.38",
+            "points_against": "1695.30",
+            "division_record": {
+              "wins": 1,
+              "losses": 3,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 9,
+            "team": "El Niño",
+            "division_id": 2,
+            "seed": 8,
+            "wins": 6,
+            "losses": 6,
+            "ties": 0,
+            "points_for": "1715.17",
+            "points_against": "1638.75",
+            "division_record": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 0
+            }
+          }
+        ]
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "editorial portrait; deliberate safe zones; no character by default",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P08",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "001ee57a4544254889bb5d75ff6924055c92741568c9833e1fb96eb435d76c4f",
+      "exact_reader_copy": {
+        "headline": "Six Roads, Six Reckonings",
+        "deck": "Commonwealth Atlas",
+        "body": "The forest clearing gives way to a swamp landing, then a birthday cabin on Red’s territory. From the Thanksgiving yard we descend into Babb’s private office. Finally, rain erases the road before Seven Deadly Chins. Six familiar worlds, six different consequences. Each scene belongs to its established territory or a bounded proposed staging area.",
+        "location_labels": [
+          "Highland Stronghold",
+          "Mud Dogs Swamp",
+          "Red Leopards Ruins",
+          "Slob Foothill Camp",
+          "The LLC Boardroom",
+          "Seven Deadly Chins Road Commons (proposed staging; Storm Bowl home anchor)"
+        ]
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "editorial portrait; deliberate safe zones; no character by default",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P09",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "4cef956a8e480105a71fc63b60014d2af0c6088265b7396c77aba9069c618063",
+      "exact_reader_copy": {
+        "headline": "The Clearing Remembers",
+        "deck": "A visitor seeking silence finds an old rival.",
+        "body": "Wilson’s axe kept time with the stream. Four hooves had worn the training ground bare, and the old stones caught the first light. ObiWan Jacoby emerged beneath his hood, still carrying the noise of last week’s carnival. He kept his lightsaber clipped. “You picked a fine morning to interrupt,” Wilson said. “I was looking for somewhere nobody wanted anything.” The axe rose. “Then you took the wrong path.”"
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "clear",
+          "shot": "Two approaches",
+          "direction": "Dawn wide with stream left, wall behind and two separate arrivals. Wilson has one four-hoof body. Jake arrives hooded with his saber clipped."
+        },
+        {
+          "id": "hoof",
+          "shot": "Ground worn bare",
+          "direction": "Foot-level insert of four hooves and the worn earth beside the stream. Preserve the same bank and wall behind."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-UPPER-VALLEYS",
+        "division_context": "DIV-BURGERS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "stream",
+          "old ruin wall",
+          "boulders",
+          "training clearing"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-DK-FOREST-TRAINING",
+        "planning_parent_context": "LOC-DK-HIGHLAND-STRONGHOLD",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Wide sunrise clearing with stream and ruin wall, distinct approaches",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P10",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "6c670cd1b8e6a3f0b3a3cc832554433927682ca458d0cae3d524bdd097e4d1bc",
+      "exact_reader_copy": {
+        "headline": "The Wrong Path",
+        "deck": "Silence was the last thing either could afford.",
+        "body": "A leaf turned in the current. Neither rival looked away from the other. ObiWan Jacoby had come to escape the indignity of the carnival, not collect another defeat. “I didn’t come here for another fight.” Wilson’s grin widened. “Then why are you still standing here?” The click at ObiWan’s belt answered first. Green light climbed the ruin wall, and the quiet clearing held two shadows where there had been one."
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "leaf",
+          "shot": "A pause at the wall",
+          "direction": "A falling leaf divides the two figures. Wilson waits opposite Jake. The stream stays left."
+        },
+        {
+          "id": "saber",
+          "shot": "The light on the stones",
+          "direction": "Jake’s green blade lights the stones. Wilson’s stance opens into a grin. Hold as they face each other."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-UPPER-VALLEYS",
+        "division_context": "DIV-BURGERS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "stream",
+          "old ruin wall",
+          "boulders",
+          "training clearing"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-DK-FOREST-TRAINING",
+        "planning_parent_context": "LOC-DK-HIGHLAND-STRONGHOLD",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Medium-wide opposing silhouettes, visible grounded four-hoof stance and weapon contrast",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P11",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "e34e86811bb6195583eb68cc31f669f3cc699cddea300057bc4f389a0b21c173",
+      "exact_reader_copy": {
+        "headline": "The Price of Quiet",
+        "deck": "Victory does not require another humiliation.",
+        "body": "The green light went out. ObiWan Jacoby tried to stand, but his left leg folded beneath him. Wilson lowered the axe into the leaves. He had won the encounter; there was nothing left to prove to the trees. “Going to tell anybody?” ObiWan asked. “You came out here for quiet.” The gorilla-centaur settled beside the wall. For once, ObiWan let someone else keep watch.",
+        "score_panel": {
+          "chapter": "G01",
+          "winner": "D0nkey K0ng",
+          "away": "ObiWan Jacoby",
+          "away_points": "99.12",
+          "home": "D0nkey K0ng",
+          "home_points": "117.04",
+          "margin": "17.92"
+        }
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "home",
+      "selected_shots": [
+        {
+          "id": "hand",
+          "shot": "Jake tries to stand",
+          "direction": "At the ruin wall, Jake tries to rise. His left leg gives way. Keep the stream on its established side."
+        },
+        {
+          "id": "woods",
+          "shot": "Wilson keeps watch",
+          "direction": "Widen on Jake seated against the wall. The axe rests in the leaves and four-hoofed Wilson stays with him, facing the trees."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-UPPER-VALLEYS",
+        "division_context": "DIV-BURGERS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "stream",
+          "old ruin wall",
+          "boulders",
+          "training clearing"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-DK-FOREST-TRAINING",
+        "planning_parent_context": "LOC-DK-HIGHLAND-STRONGHOLD",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Conditional medium-wide aftermath retaining same stream, wall and boulders",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P12",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "d3e6d8d223a61cab45a9f93451087def8b17913a2841e960802f6ddf8ad50e9c",
+      "exact_reader_copy": {
+        "headline": "The Last Six Feet",
+        "deck": "An expensive arrival meets a cheap plank.",
+        "body": "The fog surrendered the running lights one by one. Three Dreaded Snake’s new launch emerged, brass nameplate gleaming above oxblood upholstery and a three-scalloped windscreen. His crossbow lay in its fitted case. At the cabin dock, an old skiff sat half full of water. Mud Dogs stood on a single pale plank, paws dry. “Beautiful boat,” he called. “Shame about the last six feet.”"
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "arrive",
+          "shot": "The last six feet",
+          "direction": "Water-level wide. The new boat holds frame left, Bobby stands on the pale dock plank, and the tied wreck lies below the higher cabin."
+        },
+        {
+          "id": "rig",
+          "shot": "Built for three",
+          "direction": "The fitted case stands open inside the launch. Three scallops and the brass plate identify the commissioned hull."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-SOUTHERN-WETLANDS",
+        "division_context": "DIV-BURGERS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "raised hunting cabin",
+          "weathered dock",
+          "tethered partly flooded boat",
+          "raised bank"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-MUD-HUNTING-CABIN",
+        "planning_parent_context": "LOC-MUD-DOGS-SWAMP",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Water-level wide. Hold the launch on the open-water side throughout the sequence.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P13",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "3cf6ba1d15a1939c1cd844c916858f61fba6ae778e06518ac23a1bab42e87450",
+      "exact_reader_copy": {
+        "headline": "The Bank Knows Its Own",
+        "deck": "Money buys the boat. It does not buy the bank.",
+        "body": "Two heads glanced at the crossbow. Mud Dogs planted his paws on the plank. “Bring that and you can swim.” The third head studied the water; the case stayed shut. “Last one to supper buys,” the Snake said. “You still owe me lunch from Losers Beach in ’24.” The launch’s wake pulled the tethered wreck sideways. Water washed over the dark boards. Mud Dogs stepped ashore. “I put that board in.”"
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "wake",
+          "shot": "The cost of the landing",
+          "direction": "Bobby sets the landing condition. Two heads glance at the case and the third at Bobby’s dry feet. Phillip closes the case before the wake arrives."
+        },
+        {
+          "id": "perspective",
+          "shot": "I put that board in",
+          "direction": "Only after the wake rocks the old skiff and the tether draws taut do we isolate the pale replacement plank. Bobby steps from the dry board onto his bank."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-SOUTHERN-WETLANDS",
+        "division_context": "DIV-BURGERS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "raised hunting cabin",
+          "weathered dock",
+          "tethered partly flooded boat",
+          "raised bank"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-MUD-HUNTING-CABIN",
+        "planning_parent_context": "LOC-MUD-DOGS-SWAMP",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Bank-height reverse toward the launch. Preserve the screen direction and dock edge established on P12.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P14",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "429b13580c5b115e0c598497fc424a0116383a66293ceab87e0f51c32ecd58b8",
+      "exact_reader_copy": {
+        "headline": "The Old Towel",
+        "deck": "The supper bell rings for one last time.",
+        "body": "Three Dreaded Snake left the expensive launch and took the pale plank. At the supper bell, Mud Dogs turned to find all three chins muddy. “All that money, and you came up dirty.” Three heads considered it. “Worth it.” Mud Dogs waited for the last note to fade. Then he took his old towel from the cabin nail and followed the bank toward Losers Beach. Sand shook from its folds.",
+        "score_panel": {
+          "chapter": "G02",
+          "winner": "Three Dreaded Snake",
+          "away": "Three Dreaded Snake",
+          "away_points": "168.75",
+          "home": "Mud Dogs",
+          "home_points": "118.62",
+          "margin": "50.13"
+        }
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "elimination",
+      "selected_shots": [
+        {
+          "id": "bellsnake",
+          "shot": "Phillip goes on foot",
+          "direction": "Keep the launch on the left. The three heads reach the cabin on the same dry route Bobby used."
+        },
+        {
+          "id": "towel",
+          "shot": "The old towel",
+          "direction": "Conditional coda. Bobby takes his towel and follows the bank toward Losers Beach. Keep the cut on the bank."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-SOUTHERN-WETLANDS",
+        "division_context": "DIV-BURGERS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "raised hunting cabin",
+          "weathered dock",
+          "tethered partly flooded boat",
+          "raised bank"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-MUD-HUNTING-CABIN",
+        "planning_parent_context": "LOC-MUD-DOGS-SWAMP",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Hold the bank-to-door diagonal for either ending. For a Mud win reveal Bobby at the bell first. For a Snake win reveal the empty launch, then Phillip at the door.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P15",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "0c57fc8e6a8872c0eb695bd21027c985459f07a2ae52c79bf87b772ac1dddac0",
+      "exact_reader_copy": {
+        "headline": "A Toast in the Hills",
+        "deck": "A birthday invitation comes with a receipt.",
+        "body": "Kevin had set out the good candles for his birthday and the new chairman’s toast. Dr. Duckhook arrived carrying a silver dome tied in ribbon. He rested his loose green-gripped six-iron beside Kevin’s monogrammed golf bag. Two glasses waited on the table. “To the chairman,” Kevin said. Zach touched rims. “Birthday boy gets the first look.” A shutter rattled. Kevin began untying the bow."
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "door",
+          "shot": "Kevin’s invitation",
+          "direction": "Open on Zach crossing the cabin threshold with Kevin’s birthday invitation as a private text insert or reader caption. Fire left, table center, dark window right as established. Kevin already has two glasses ready."
+        },
+        {
+          "id": "markers",
+          "shot": "Two owners",
+          "direction": "The covered dish with face-down yellow tag stays on the table. Zach leaves his loose green-gripped iron beside Kevin’s monogrammed bag on the window side. Two glasses touch ahead of the ribbon opening."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-EASTERN-STORM-COAST",
+        "division_context": "DIV-WINGS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "hillside cabin",
+          "shuttered windows",
+          "hearth",
+          "old table"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-RED-SPECIAL-CABIN",
+        "planning_parent_context": "LOC-RED-RUINS",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Doorway two-shot from the guest’s side. Establish the host, the gift and both owners’ equipment in one portrait.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P16",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "439c705eecc0d25831645b1da76e09149d9dd768ebd5febaa03eb8394cd9113d",
+      "exact_reader_copy": {
+        "headline": "A Blank Line",
+        "deck": "Some receipts are too useful to throw away.",
+        "body": "Beneath the dome sat a burger. Beneath the china lay the grease-stained Week 10 scorecard: His Majesty’s Blood, 208.76; Dr. Duckhook, 127.67. Kevin lifted it by one corner. “You kept the receipt?” Zach watched him turn it over. “I’ve been waiting for somewhere to send the plate.” The next recipient’s line was blank. The birthday toast had suddenly become a business transaction.",
+        "historical_score_panel": {
+          "week": 10,
+          "His Majesty’s Blood": "208.76",
+          "Dr. Duckhook": "127.67"
+        }
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "gift",
+          "shot": "Under the dome",
+          "direction": "Table-height reveal. The birthday host sees the burger before he unfolds Zach’s old receipt."
+        },
+        {
+          "id": "receipt",
+          "shot": "A blank line",
+          "direction": "Paper insert. The printed W10 scores stay large. The empty next-recipient line carries the sting."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-EASTERN-STORM-COAST",
+        "division_context": "DIV-WINGS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "hillside cabin",
+          "shuttered windows",
+          "hearth",
+          "old table"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-RED-SPECIAL-CABIN",
+        "planning_parent_context": "LOC-RED-RUINS",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Begin on the china and scorecard. Keep Kevin’s ear and Zach’s orange bill in the same frame above the gift.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P17",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "cd12d7a54a43d286fcf88806b2956050c5a82817481fc2746ab5308252e97fde",
+      "exact_reader_copy": {
+        "headline": "Return to Sender",
+        "deck": "A two-hundred-point gift, with consequences.",
+        "body": "Kevin turned the yellow tag over. His own name. “A two-hundred burger. On my birthday.” Zach smiled. Kevin caught his lapel; the table shifted, the candle died, and Zach shoved him back into the clubs. The monogrammed bag buckled. In the dark window Kevin saw the loose six-iron’s green grip jutting behind his backside. He stood, sore and furious. “You’re paying for the bag.” Zach stopped smiling.",
+        "score_panel": {
+          "chapter": "G03",
+          "winner": "Dr. Duckhook",
+          "away": "Dr. Duckhook",
+          "away_points": "208.44",
+          "home": "Red Leopards",
+          "home_points": "167.12",
+          "margin": "41.32"
+        }
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "away",
+      "selected_shots": [
+        {
+          "id": "knock",
+          "shot": "The bag takes the fall",
+          "direction": "Wide on the dark window and monogrammed bag. Keep Zach’s loose green-gripped six-iron beside Kevin’s clubs. The equipment buckles."
+        },
+        {
+          "id": "reflection",
+          "shot": "The green grip in the glass",
+          "direction": "Kevin rises hurt and sees the green grip behind him in the dark glass. Zach’s attached golf-driver arm remains visible on Zach. The loose iron reads separately from Kevin’s tail."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-EASTERN-STORM-COAST",
+        "division_context": "DIV-WINGS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "hillside cabin",
+          "shuttered windows",
+          "hearth",
+          "old table"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-RED-SPECIAL-CABIN",
+        "planning_parent_context": "LOC-RED-RUINS",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Duckhook branch: wide through the toppled chair and broken bag to Red rising, then use the window reflection for his realization. Red branch: stay at table height and let him return the parcel.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P18",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "927c9eea23b5516209f14296e62ae2de35fbeb82073af154621cada0040c8efb",
+      "exact_reader_copy": {
+        "headline": "The Good Table",
+        "deck": "Thanksgiving offers no immunity from football arguments.",
+        "body": "Jordan had checked the Dutch oven before the first game began. Brandon rode in on Dark Horse, counted the places and asked whether the whole conference was expected. “Only the part that knows how football works,” Jordan said, handing him a drink. From the covered patio came the television crowd’s roar. Brandon pulled out a chair with a clear view of the screen. “Then explain that guest list.”"
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "hospitality",
+          "shot": "An extra place",
+          "direction": "Wide garden and covered patio. Brandon rides in on Dark Horse. Jordan has dinner waiting."
+        },
+        {
+          "id": "settings",
+          "shot": "The host’s work",
+          "direction": "Dutch oven, laid table and two settings. Keep the television under the existing cover."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-UPPER-VALLEYS",
+        "division_context": "DIV-WINGS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "mature garden",
+          "covered gathering area",
+          "cooking area",
+          "Thanksgiving table",
+          "open lawn"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-SLOB-BACKYARD-RETREAT",
+        "planning_parent_context": "LOC-SLOB-FOOTHILL-CAMP",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Wide V2 yard, cooking/table and Dark Horse arrival",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P19",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "c120115de5ca8ddbda8aabfab6b8ec37ef3c10fc0e089488689c1132750d7a33",
+      "exact_reader_copy": {
+        "headline": "The Argument on Mute",
+        "deck": "The remote and the ladle become competing instruments.",
+        "body": "“Who did they beat?” Jordan asked. Brandon had endured the question through his first helping. “Who did they play? You keep leaving that part out.” Jordan seized the remote; Brandon took the ladle. The television analyst drew circles around teams still in contention, looking no less certain when muted. “Pass the chili,” Jordan said. Brandon held the ladle just beyond the bowl. “Say schedule first.”"
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "debatetv",
+          "shot": "The argument on mute",
+          "direction": "Two hosts’ perspectives across the table. The TV is visible without readable names, graphic rankings or invented results."
+        },
+        {
+          "id": "ladle",
+          "shot": "Say schedule first",
+          "direction": "A remote rests on the table. Brandon keeps the ladle just beyond the waiting bowl."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-UPPER-VALLEYS",
+        "division_context": "DIV-WINGS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "mature garden",
+          "covered gathering area",
+          "cooking area",
+          "Thanksgiving table",
+          "open lawn"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-SLOB-BACKYARD-RETREAT",
+        "planning_parent_context": "LOC-SLOB-FOOTHILL-CAMP",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Medium-wide table/cooking axis with covered gathering area",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P20",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "907bc0b393e48bfba7830bdf2a77d7b06851c88fee3a86a49cb032696cccb5c5",
+      "exact_reader_copy": {
+        "headline": "A Costly Reach",
+        "deck": "The host wins. The guest needs another shirt.",
+        "body": "Jordan reached for the ladle. Chili splashed across Brandon’s shirt. On the muted television the analyst continued explaining the world to himself. Jordan offered a clean Thanksgiving napkin. “You did ask about strength of schedule.” Brandon inspected the stain. “I’m adding laundry to yours.” Jordan left the remote on the table and went to find his guest another shirt. Even victory had its housekeeping.",
+        "score_panel": {
+          "chapter": "G04",
+          "winner": "Slob on my Dobb",
+          "away": "The Chili Cheesers",
+          "away_points": "131.07",
+          "home": "Slob on my Dobb",
+          "home_points": "155.24",
+          "margin": "24.17"
+        }
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "home",
+      "selected_shots": [
+        {
+          "id": "shirt",
+          "shot": "A costly reach",
+          "direction": "Sudden bright stain on Brandon’s shirt. Keep the splash on cloth and maintain table geography."
+        },
+        {
+          "id": "napkin",
+          "shot": "A clean napkin",
+          "direction": "Jordan hands Brandon the holiday napkin and goes to find a spare shirt. The mounted arrival is over."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": "REG-UPPER-VALLEYS",
+        "division_context": "DIV-WINGS",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "mature garden",
+          "covered gathering area",
+          "cooking area",
+          "Thanksgiving table",
+          "open lawn"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-SLOB-BACKYARD-RETREAT",
+        "planning_parent_context": "LOC-SLOB-FOOTHILL-CAMP",
+        "planning_region_status": "CANDIDATE_CONTEXT_NOT_LOCKED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Conditional comic reaction with same yard footprint",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P21",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "196a9f12d92cd339100cd47433eb0b18036d30f8338bb3781554ff61b6e0d963",
+      "exact_reader_copy": {
+        "headline": "The Other Office",
+        "deck": "The chair was positioned to hide the date.",
+        "body": "Babb had placed a visitor’s chair precisely beneath the lamp. From the seat, THE CHAIRMAN’S GUARANTEE looked magnificent. Standing, Austin could read the small date beneath Babb’s signature. The championship Belt rested at his hip. “The board had already named Duckhook when you signed this.” Babb pulled the chair out farther. “Sit down. You can see it better.” Austin remained standing. “I can see it fine.”"
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-DAVID-BABB",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "offerchair",
+          "shot": "An offered seat and a brass plaque",
+          "direction": "Private master. In the lamp light Babb offers the visitor’s chair. Austin stands with the Belt. On the desk the brass spotlight plaque reads ACQUISITIONS. NOT EXCUSES."
+        },
+        {
+          "id": "guarantee",
+          "shot": "What the chair conceals",
+          "direction": "Look from Austin’s standing height. The invented guarantee is signed after the LLC board installed Duckhook; no exact date is fabricated."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": null,
+        "division_context": "DIV-PIZZA",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "old stone and archive furniture",
+          "desk",
+          "rivalry board"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-LLC-HIDDEN-DUNGEON",
+        "planning_parent_context": "LOC-LLC-BOARDROOM",
+        "planning_region_status": "UNRESOLVED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Wide low on the visitor’s chair; cut to the framed guarantee from the standing champion’s eyeline.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P22",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "6012d015998c7dd94fc70190cf12ee5517a9ed4188da8859ce969e0f1089777c",
+      "exact_reader_copy": {
+        "headline": "The Price of the Job",
+        "deck": "A private offer meets a demand for public evidence.",
+        "body": "Austin lifted the HOUSE VICTORY strip from the Week Four card, then unfolded his own losing fourteen-dollar Week Eleven ticket. Babb smiled and placed a sealed envelope beside the pitch book. “If you draw Duckhook on Playoff Island, put him out of the playoffs for me.” Austin left the envelope untouched. “My fee is this page. I show the league your caption and the score you covered. I choose when.”"
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-DAVID-BABB",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "strip",
+          "shot": "A caption and the score",
+          "direction": "Overhead. Austin slides HOUSE VICTORY below the Week 4 totals. Keep the sealed envelope beside the book. A separate box-score enlargement reads HMB · JAMESON WILLIAMS 17.20. Set the enlargement outside the historical prop. Keep the envelope sealed."
+        },
+        {
+          "id": "price",
+          "shot": "Austin shows his own ticket",
+          "direction": "Separately from the Week 4 card, Austin unfolds his losing Week 11 Pittsy’s ticket. Label WEEK 11, BYARS, LLC –13.5 and $14 STAKE. The small paper is Austin’s. Keep the envelope on Babb’s desk."
+        },
+        {
+          "id": "reaction",
+          "shot": "The price of the job",
+          "direction": "Babb leaves the envelope beside the pitch book. Standing across the desk, Austin names the right to show the Week 4 evidence on his own timing. Keep their agreement private."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": null,
+        "division_context": "DIV-PIZZA",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "old stone and archive furniture",
+          "desk",
+          "rivalry board"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-LLC-HIDDEN-DUNGEON",
+        "planning_parent_context": "LOC-LLC-BOARDROOM",
+        "planning_region_status": "UNRESOLVED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Over Austin’s shoulder: the caption lifts, historical scores appear, then cut to Babb listening to Austin name his fee.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P23",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "af54b2f0875ae3ef1f8bce756acbe318fe9a982362f0735aebb62001dc80febc",
+      "exact_reader_copy": {
+        "headline": "Check My Work",
+        "deck": "The caption and the score tell different stories.",
+        "body": "“Give me till morning,” Babb said. Austin reached for the door. Babb tore the page free. “Take it.” Austin took the strip, too. “If I draw Duckhook, you’ve got me.” The envelope stayed behind. Later, facing the league, Austin raised HOUSE VICTORY over the genuine Week Four card. “If the house won, why is my number the larger one?” He lifted the strip and offered both pieces to a witness. “Here. Check my work.”",
+        "score_panel": {
+          "chapter": "G05",
+          "winner": "His Majesty's Blood",
+          "away": "His Majesty's Blood",
+          "away_points": "223.14",
+          "home": "The LLC",
+          "home_points": "135.14",
+          "margin": "88.00"
+        },
+        "historical_score_panel": {
+          "His Majesty’s Blood": "177.32",
+          "The LLC": "138.87",
+          "week": 4,
+          "caption": "HOUSE VICTORY",
+          "caption_is_fictional": true
+        }
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-DAVID-BABB",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "away",
+      "selected_shots": [
+        {
+          "id": "threshold",
+          "shot": "The price of the page",
+          "direction": "Private office. Babb releases the scorecard. Austin takes the loose caption and card. The sealed envelope stays on the desk."
+        },
+        {
+          "id": "expose",
+          "shot": "Check my work",
+          "direction": "Hard cut to the league. Austin lifts HOUSE VICTORY. Keep WEEK 4, HMB 177.32 and LLC 138.87 legible together as a front-row hand receives the evidence. The office and its envelope stay offscreen."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": null,
+        "division_context": "DIV-PIZZA",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "old stone and archive furniture",
+          "desk",
+          "rivalry board"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-LLC-HIDDEN-DUNGEON",
+        "planning_parent_context": "LOC-LLC-BOARDROOM",
+        "planning_region_status": "UNRESOLVED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "LLC win: push in as Babb signs the reverse. HMB win: hard cut from the private settlement to a front-on field report. Hold the lifted strip and both Week 4 numbers in the public frame.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P24",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "8abd9d503a547758e95eadf18a8919fb3c2d0ac1851eb993a04e40c793c1b29c",
+      "exact_reader_copy": {
+        "headline": "What the Road Remembers",
+        "deck": "A familiar track is not a promise.",
+        "body": "Rain reached the windshield before daylight reached the track. Ben remembered last week’s wrong turn: how familiar the road had looked until it wasn’t. Now the tree line and a few yards of unpaved earth were the only things he could trust. Beyond them, the landscape disappeared. Two crooked trails of rain crossed the glass. The truck idled, and Ben listened to the weather instead of his own certainty."
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "glass",
+          "shot": "Rain at first light",
+          "direction": "Inside a schematic vehicle looking out. Keep the unpaved track unnamed and the tree line indistinct. No model, badge or route inferred."
+        },
+        {
+          "id": "earth",
+          "shot": "The edge Ben knows",
+          "direction": "A brief exterior fragment of ordinary wet earth and leaves. No signs, pavement, mapped junction or storm figure."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": null,
+        "division_context": "DIV-PIZZA",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "natural unpaved track",
+          "wet vegetation",
+          "obscured horizon"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-CHINS-STORM-HIGHWAY",
+        "planning_parent_context": "LOC-CHINS-ROAD-COMMONS",
+        "planning_region_status": "UNRESOLVED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Unplaced natural track master or cab view only when exact truck and corridor cleared",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P25",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "f81ec4b7a831e86ee437917e9d00e195c62d04d2b00122e867026455f91ba6c0",
+      "exact_reader_copy": {
+        "headline": "Ground Behind Him",
+        "deck": "The safest direction is not always the right one.",
+        "body": "“Not the same mistake again,” Ben said to the cab. A gust lifted the wet leaves in a sheet. For an instant the bend appeared beyond them; then rain swallowed it. He checked the mirror. The stretch behind the truck was still visible, a comforting invitation to retreat. The road ahead offered no such reassurance. He waited for something he could recognize rather than something he wanted to believe."
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "shared",
+      "selected_shots": [
+        {
+          "id": "bend",
+          "shot": "The bend returns",
+          "direction": "Lifted leaves briefly reveal the bend through the same windshield. Hold El Niño as exterior weather."
+        },
+        {
+          "id": "mirror",
+          "shot": "Ground behind him",
+          "direction": "Tight on a generic mirror. Ben can read the known stretch behind. The route ahead stays obscured."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": null,
+        "division_context": "DIV-PIZZA",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "natural unpaved track",
+          "wet vegetation",
+          "obscured horizon"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-CHINS-STORM-HIGHWAY",
+        "planning_parent_context": "LOC-CHINS-ROAD-COMMONS",
+        "planning_region_status": "UNRESOLVED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Same corridor under fog/rain; no mapped junction or substitute vehicle",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P26",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "b41fc602ffe8ae8bc9203161bc62a5e7ebf32f61eb6adbbc2400fe3ff37d7c06",
+      "exact_reader_copy": {
+        "headline": "Ordinary Dirt",
+        "deck": "The storm yields no trophy. It yields a road.",
+        "body": "The rain opened briefly. First came the bend, then the patch of bare ground Ben remembered. He took the familiar stretch while it was visible. A little later, the trees behind him still bowed beneath the weather, but rain no longer drummed against the roof. He checked the mirror once. Ahead lay another stretch of ordinary dirt. After last week, ordinary was more than enough.",
+        "score_panel": {
+          "chapter": "G06",
+          "winner": "Seven Deadly Chins",
+          "away": "Seven Deadly Chins",
+          "away_points": "144.26",
+          "home": "El Niño",
+          "home_points": "130.54",
+          "margin": "13.72"
+        }
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": "away",
+      "selected_shots": [
+        {
+          "id": "break",
+          "shot": "A patch of ground",
+          "direction": "Rain breaks locally. Earth beyond the reappearing bend provides enough visibility to move."
+        },
+        {
+          "id": "dirt",
+          "shot": "Ordinary dirt",
+          "direction": "Forward view keeps Ben within the same unplaced track. Weather falls behind him without a mapped destination."
+        }
+      ],
+      "scene_context": {
+        "venue_id": null,
+        "local_handle": null,
+        "physical_region": null,
+        "division_context": "DIV-PIZZA",
+        "world_state_in": "RECONCILIATION_REQUIRED",
+        "persistent_landmarks": [
+          "natural unpaved track",
+          "wet vegetation",
+          "obscured horizon"
+        ],
+        "route_required": "REVIEW_REQUIRED",
+        "venue_status": "CANDIDATE_HOLD",
+        "venue_type": "unpromoted candidate; active venue unresolved",
+        "provisional_location": true,
+        "planning_candidate_id": "CAND-W12-CHINS-STORM-HIGHWAY",
+        "planning_parent_context": "LOC-CHINS-ROAD-COMMONS",
+        "planning_region_status": "UNRESOLVED",
+        "planning_packet": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+        "legacy_encounter_source_blob": "9e271962e87ed92fc6527fa7c84ea0fd15ba9ce3"
+      },
+      "composition": "Conditional continuation or turnback, same unpaved terrain",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P27",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "3d25ea596f937e1c562e949c9bd30697a74d83af6c0754b2ba53712585befbe3",
+      "exact_reader_copy": {
+        "headline": "The Men Who Moved the Ledger",
+        "deck": "Sports Desk",
+        "body": "Jahmyr Gibbs led all starters with 54.30. DeVonta Smith scored 49.00 in defeat; Chuba Hubbard delivered 47.50 for the champion. Dr. Duckhook had two of the four highest scorers. On the bench, Pittsburgh’s defense and special teams produced 32.90 for The Chili Cheesers. Those points never entered the starting total.",
+        "rows": {
+          "starter_leaders": [
+            {
+              "name": "Jahmyr Gibbs",
+              "team_id": 12,
+              "points": 54.3
+            },
+            {
+              "name": "DeVonta Smith",
+              "team_id": 2,
+              "points": 49
+            },
+            {
+              "name": "Chuba Hubbard",
+              "team_id": 8,
+              "points": 47.5
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "team_id": 12,
+              "points": 44.8
+            },
+            {
+              "name": "Javonte Williams",
+              "team_id": 6,
+              "points": 37.2
+            },
+            {
+              "name": "Jonathan Taylor",
+              "team_id": 4,
+              "points": 36
+            },
+            {
+              "name": "Bucky Irving",
+              "team_id": 3,
+              "points": 34.2
+            },
+            {
+              "name": "Blake Corum",
+              "team_id": 11,
+              "points": 32.7
+            },
+            {
+              "name": "Caleb Williams",
+              "team_id": 6,
+              "points": 32.6
+            }
+          ],
+          "bench_highlights": [
+            {
+              "name": "Steelers D/ST",
+              "team_id": 7,
+              "points": 32.9
+            },
+            {
+              "name": "Jalen Coker",
+              "team_id": 2,
+              "points": 29.2
+            },
+            {
+              "name": "Rome Odunze",
+              "team_id": 3,
+              "points": 28.7
+            },
+            {
+              "name": "Malachi Fields",
+              "team_id": 1,
+              "points": 25
+            }
+          ],
+          "source": "Flaim final player detail six matchups; ESPN direct slot sum independent check; direct payload lacks player names."
+        }
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "portrait editorial layout; avoid repeating adjacent grammar",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P28",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "e920a8ff40f2bb2734e4394843a6956b627e14cde82149cfc0c0d2ce56aca1f2",
+      "exact_reader_copy": {
+        "headline": "The Last Adjustments",
+        "deck": "Transactions",
+        "body": "Eighteen completed transactions appear in the captured Week Twelve window. Thirteen were free-agent acquisitions, three executed waivers and two standalone drops. Three Dreaded Snake added Tyler Allgeier; His Majesty’s Blood added Sam Darnold. Six other records are excluded from completed activity. A pending or failed claim is not a completed acquisition.",
+        "rows": {
+          "captured": 24,
+          "complete": 18,
+          "excluded": 6,
+          "source": "Flaim mTransactions2; earlier 18-completed reconciliation; status details not independently recaptured in this run",
+          "reconciliation_source": "production-evidence/pre-png-audit-2026-11-30/transactions_reconciliation.json"
+        }
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "portrait editorial layout; avoid repeating adjacent grammar",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P29",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "cf9b6a70487bc6cea43f92e7442476d62b779adc7a145490bd6fdfba9cccc2ca",
+      "exact_reader_copy": {
+        "headline": "Three Divisions",
+        "deck": "Through Week 12",
+        "body": "D0nkey K0ng leads Burgers at seven wins; His Majesty’s Blood leads Pizza at eight; Slob on my Dobb holds the Wings division lead over Dr. Duckhook. Three Dreaded Snake still has a path to divisional authority. In Pizza and Wings, the final two weeks will decide how much the current positions are worth.",
+        "rows": [
+          {
+            "team_id": 5,
+            "team": "D0nkey K0ng",
+            "division_id": 1,
+            "seed": 3,
+            "wins": 7,
+            "losses": 5,
+            "ties": 0,
+            "points_for": "1658.61",
+            "points_against": "1599.11",
+            "division_record": {
+              "wins": 3,
+              "losses": 1,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 6,
+            "team": "Three Dreaded Snake",
+            "division_id": 1,
+            "seed": 6,
+            "wins": 6,
+            "losses": 6,
+            "ties": 0,
+            "points_for": "1573.95",
+            "points_against": "1615.60",
+            "division_record": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 1,
+            "team": "ObiWan Jacoby",
+            "division_id": 1,
+            "seed": 11,
+            "wins": 4,
+            "losses": 8,
+            "ties": 0,
+            "points_for": "1567.42",
+            "points_against": "1672.45",
+            "division_record": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 10,
+            "team": "Mud Dogs",
+            "division_id": 1,
+            "seed": 12,
+            "wins": 3,
+            "losses": 9,
+            "ties": 0,
+            "points_for": "1451.23",
+            "points_against": "1796.96",
+            "division_record": {
+              "wins": 1,
+              "losses": 3,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 8,
+            "team": "His Majesty's Blood",
+            "division_id": 2,
+            "seed": 1,
+            "wins": 8,
+            "losses": 4,
+            "ties": 0,
+            "points_for": "1843.29",
+            "points_against": "1611.50",
+            "division_record": {
+              "wins": 3,
+              "losses": 1,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 11,
+            "team": "Seven Deadly Chins",
+            "division_id": 2,
+            "seed": 5,
+            "wins": 7,
+            "losses": 5,
+            "ties": 0,
+            "points_for": "1618.54",
+            "points_against": "1510.42",
+            "division_record": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 9,
+            "team": "El Niño",
+            "division_id": 2,
+            "seed": 8,
+            "wins": 6,
+            "losses": 6,
+            "ties": 0,
+            "points_for": "1715.17",
+            "points_against": "1638.75",
+            "division_record": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 4,
+            "team": "The LLC",
+            "division_id": 2,
+            "seed": 10,
+            "wins": 4,
+            "losses": 8,
+            "ties": 0,
+            "points_for": "1711.99",
+            "points_against": "1903.57",
+            "division_record": {
+              "wins": 1,
+              "losses": 3,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 3,
+            "team": "Slob on my Dobb",
+            "division_id": 3,
+            "seed": 2,
+            "wins": 8,
+            "losses": 4,
+            "ties": 0,
+            "points_for": "1894.09",
+            "points_against": "1670.59",
+            "division_record": {
+              "wins": 3,
+              "losses": 1,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 12,
+            "team": "Dr. Duckhook",
+            "division_id": 3,
+            "seed": 4,
+            "wins": 8,
+            "losses": 4,
+            "ties": 0,
+            "points_for": "1833.60",
+            "points_against": "1788.55",
+            "division_record": {
+              "wins": 1,
+              "losses": 3,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 7,
+            "team": "The Chili Cheesers",
+            "division_id": 3,
+            "seed": 7,
+            "wins": 6,
+            "losses": 6,
+            "ties": 0,
+            "points_for": "1649.38",
+            "points_against": "1695.30",
+            "division_record": {
+              "wins": 1,
+              "losses": 3,
+              "ties": 0
+            }
+          },
+          {
+            "team_id": 2,
+            "team": "Red Leopards",
+            "division_id": 3,
+            "seed": 9,
+            "wins": 5,
+            "losses": 7,
+            "ties": 0,
+            "points_for": "1666.43",
+            "points_against": "1680.90",
+            "division_record": {
+              "wins": 3,
+              "losses": 1,
+              "ties": 0
+            }
+          }
+        ]
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "portrait editorial layout; avoid repeating adjacent grammar",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P30",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "294e878ea31803b40878c03c8a3c38fba484617c7ebf8106ee364e44d64ab73e",
+      "exact_reader_copy": {
+        "headline": "Scoring Form",
+        "deck": "A different lens on the league",
+        "body": "The scoring-form index combines seventy percent of each team’s season scoring average with thirty percent of its Week Twelve total. His Majesty’s Blood leads at 174.47, followed by Dr. Duckhook at 169.49. This is a scoring measure, not a forecast, playoff seed or editorial power ranking.",
+        "rows": {
+          "method": "70% season average including Week 12 + 30% Week 12 score; not editorial power rankings",
+          "approval": "PENDING_EDITORIAL",
+          "rows": [
+            {
+              "team_id": 8,
+              "team": "His Majesty's Blood",
+              "season_avg": "153.61",
+              "week12_points": "223.14",
+              "form_index": "174.47",
+              "form_rank": 1
+            },
+            {
+              "team_id": 12,
+              "team": "Dr. Duckhook",
+              "season_avg": "152.80",
+              "week12_points": "208.44",
+              "form_index": "169.49",
+              "form_rank": 2
+            },
+            {
+              "team_id": 3,
+              "team": "Slob on my Dobb",
+              "season_avg": "157.84",
+              "week12_points": "155.24",
+              "form_index": "157.06",
+              "form_rank": 3
+            },
+            {
+              "team_id": 2,
+              "team": "Red Leopards",
+              "season_avg": "138.87",
+              "week12_points": "167.12",
+              "form_index": "147.34",
+              "form_rank": 4
+            },
+            {
+              "team_id": 6,
+              "team": "Three Dreaded Snake",
+              "season_avg": "131.16",
+              "week12_points": "168.75",
+              "form_index": "142.44",
+              "form_rank": 5
+            },
+            {
+              "team_id": 4,
+              "team": "The LLC",
+              "season_avg": "142.67",
+              "week12_points": "135.14",
+              "form_index": "140.41",
+              "form_rank": 6
+            },
+            {
+              "team_id": 9,
+              "team": "El Niño",
+              "season_avg": "142.93",
+              "week12_points": "130.54",
+              "form_index": "139.21",
+              "form_rank": 7
+            },
+            {
+              "team_id": 11,
+              "team": "Seven Deadly Chins",
+              "season_avg": "134.88",
+              "week12_points": "144.26",
+              "form_index": "137.69",
+              "form_rank": 8
+            },
+            {
+              "team_id": 7,
+              "team": "The Chili Cheesers",
+              "season_avg": "137.45",
+              "week12_points": "131.07",
+              "form_index": "135.53",
+              "form_rank": 9
+            },
+            {
+              "team_id": 5,
+              "team": "D0nkey K0ng",
+              "season_avg": "138.22",
+              "week12_points": "117.04",
+              "form_index": "131.86",
+              "form_rank": 10
+            },
+            {
+              "team_id": 1,
+              "team": "ObiWan Jacoby",
+              "season_avg": "130.62",
+              "week12_points": "99.12",
+              "form_index": "121.17",
+              "form_rank": 11
+            },
+            {
+              "team_id": 10,
+              "team": "Mud Dogs",
+              "season_avg": "120.94",
+              "week12_points": "118.62",
+              "form_index": "120.24",
+              "form_rank": 12
+            }
+          ]
+        }
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "portrait editorial layout; avoid repeating adjacent grammar",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "EDITORIAL_APPROVAL"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P31",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "e938dc2bb77404102ea4e2ed12828373bc29e9cf14a0dca630b682e9e1b2bb4e",
+      "exact_reader_copy": {
+        "headline": "The Narrowing Road",
+        "deck": "Playoff Watch",
+        "body": "The biggest Week Thirteen qualification swing belongs to Red Leopards and The Chili Cheesers. In the captured simulations, Red’s chances rise to 25.61 percent with victory; Chili’s rise to 80.18. ObiWan Jacoby’s two-win scenario reaches just 8.95 percent. These are conditional estimates, not promises. Mud Dogs’ elimination is arithmetic, not simulation.",
+        "conditional_display": [
+          {
+            "team": "His Majesty's Blood",
+            "baseline_percent": "100",
+            "win_percent": "100",
+            "loss_percent": "100"
+          },
+          {
+            "team": "Slob on my Dobb",
+            "baseline_percent": "100",
+            "win_percent": "100",
+            "loss_percent": "100"
+          },
+          {
+            "team": "Dr. Duckhook",
+            "baseline_percent": "100",
+            "win_percent": "100",
+            "loss_percent": "100"
+          },
+          {
+            "team": "D0nkey K0ng",
+            "baseline_percent": "98.81",
+            "win_percent": "100",
+            "loss_percent": "97.33"
+          },
+          {
+            "team": "Seven Deadly Chins",
+            "baseline_percent": "98.47",
+            "win_percent": "100",
+            "loss_percent": "97.38"
+          },
+          {
+            "team": "Three Dreaded Snake",
+            "baseline_percent": "66.55",
+            "win_percent": "93.91",
+            "loss_percent": "47.17"
+          },
+          {
+            "team": "El Niño",
+            "baseline_percent": "61.89",
+            "win_percent": "87.41",
+            "loss_percent": "45.77"
+          },
+          {
+            "team": "The Chili Cheesers",
+            "baseline_percent": "48.64",
+            "win_percent": "80.18",
+            "loss_percent": "21.01"
+          },
+          {
+            "team": "Red Leopards",
+            "baseline_percent": "14.26",
+            "win_percent": "25.61",
+            "loss_percent": "0.38"
+          },
+          {
+            "team": "The LLC",
+            "baseline_percent": "8.25",
+            "win_percent": "13.53",
+            "loss_percent": "0"
+          },
+          {
+            "team": "ObiWan Jacoby",
+            "baseline_percent": "3.13",
+            "win_percent": "4.62",
+            "loss_percent": "0"
+          },
+          {
+            "team": "Mud Dogs",
+            "baseline_percent": "0",
+            "win_percent": "0",
+            "loss_percent": "0"
+          }
+        ],
+        "two_win_obiwan_estimate": "8.95%"
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "portrait editorial layout; avoid repeating adjacent grammar",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    },
+    {
+      "page_id": "W12-P32",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "7731f4c1031c85333c22786c8711b1efbb49aa01ac5bcaf3cabea44b145a62fc",
+      "exact_reader_copy": {
+        "headline": "The Battle for the Seventh Seat",
+        "deck": "Week 13 · Game of the Week",
+        "body": "Red won by ninety-one in Week Two. Now he returns after three defeats. Chili holds seventh. The outlaw is waiting.",
+        "rows": [
+          {
+            "week": 13,
+            "home": "Mud Dogs",
+            "away": "ObiWan Jacoby"
+          },
+          {
+            "week": 13,
+            "home": "Three Dreaded Snake",
+            "away": "D0nkey K0ng"
+          },
+          {
+            "week": 13,
+            "home": "Slob on my Dobb",
+            "away": "Dr. Duckhook"
+          },
+          {
+            "week": 13,
+            "home": "The Chili Cheesers",
+            "away": "Red Leopards"
+          },
+          {
+            "week": 13,
+            "home": "El Niño",
+            "away": "His Majesty's Blood"
+          },
+          {
+            "week": 13,
+            "home": "Seven Deadly Chins",
+            "away": "The LLC"
+          }
+        ]
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "authority": "COMMISSIONER_APPROVED_PRESENTATION_CANDIDATE_NOT_PRIMARY_SUPERSESSION",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "authority": "COMMISSIONER_APPROVED_PRESENTATION_CANDIDATE_NOT_PRIMARY_SUPERSESSION",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": {
+        "candidate_parent": "LOC-CHILI-STABLE",
+        "status": "EXACT_SITE_STAGING_PENDING"
+      },
+      "composition": "Owner-selected subject; existing site candidate; shell-neutral hero staging, exact art/reference gate pending.",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false,
+      "special_direction": {
+        "status": "FOUNDER_MATCHUP_APPROVED_TEASER_AND_SITE_STAGING_PROPOSED",
+        "headline": "The Battle for the Seventh Seat",
+        "display_copy": "Red won by ninety-one in Week Two. Now he returns after three defeats. Chili holds seventh. The outlaw is waiting.",
+        "fixture_copy": "Week 13 · Visitors listed first\nObiWan Jacoby at Mud Dogs\nD0nkey K0ng at Three Dreaded Snake\nDr. Duckhook at Slob on my Dobb\nRed Leopards at The Chili Cheesers\nHis Majesty’s Blood at El Niño\nThe LLC at Seven Deadly Chins",
+        "combined_word_count": 68,
+        "page_budget": 75,
+        "placement": "W12-P32 full-width hero feature above compact six-fixture list; P31 owns odds and projections. Existing 34 folios unchanged.",
+        "week13": {
+          "away_team_id": 2,
+          "home_team_id": 7,
+          "away_record": "5–7",
+          "home_record": "6–6",
+          "away_seed": 9,
+          "home_seed": 7,
+          "week2_result": {
+            "away_points": 191.9,
+            "home_points": 100.9,
+            "margin": 91.0
+          },
+          "early_espn_projection": {
+            "away_points": 132.49,
+            "home_points": 102.61,
+            "margin": 29.88,
+            "source": "December 1 ESPN direct snapshot; mutable lineup projection, not outcome"
+          },
+          "conditional_odds": {
+            "away_win": 25.61,
+            "away_loss": 0.38,
+            "home_win": 80.18,
+            "home_loss": 21.01,
+            "source": "ffhub-chrome.json; separate 10,000-draw simulations"
+          }
+        },
+        "location": {
+          "parent_id": "LOC-CHILI-STABLE",
+          "name": "Chili Outlaw Stable",
+          "region": "REG-WESTERN-TABLELANDS",
+          "existing_access_route": "ROUTE-WESTERN-RANGE",
+          "candidate_scene": "exterior stable yard at dusk, dry unpaved ground, pit smoke and Dark Horse enclosure; no new ID or exact arrival chain asserted",
+          "approval": "EXACT_SITE_STAGING_AND_REFERENCE_PENDING"
+        },
+        "storyline": "Red approaches after birthday humiliation and three straight defeats. Chili returns home after Thanksgiving defeat, holding seventh ESPN seed. Week Two 91-point defeat motivates the rematch. Red approaches the stable; Chili waits beside Dark Horse. Neither outcome, contest mechanism, injury persistence nor dialogue fixed.",
+        "visual": "Hyperreal establishing shot; canon giant red leopard, black rosettes, amber eyes, tribal armor; bearded Chili Outlaw, black hat, sunglasses, chili-red duster; Dark Horse distinct. Dusk shadows, pit smoke, unpaved terrain. No Belt, no Playoff Island, no permanent new structure.",
+        "sources": [
+          "world/data/locations.json",
+          "world/data/encounter_venue_policy.json",
+          "canon/SCHEMIN_26_MASTER_CHARACTER_CANON.md",
+          "memo-os/week-6/WEEK_7_GOTW_HISTORICAL_HYPE_PAGE_REVIEW.md",
+          "memo-os/week-11/preproduction/W11_POST_MNF_ALL_35_FOLIO_SELECTED_CUTS_2026-11-24.json",
+          "sports.json",
+          "ffhub-chrome.json"
+        ],
+        "native_render_authorized": false,
+        "review_receipt": "w13-teaser-review.json",
+        "composition_proof": "GEOMETRY_PASS_PLACEHOLDER_ONLY",
+        "visual_refinement": "Separate motivated dusk and warm pit light, clear rival silhouettes and readable Dark Horse; no action outcome, no new architecture."
+      }
+    },
+    {
+      "page_id": "W12-P33",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "0a7d134ba3e521998bf5790edcc6d81c198f44e364995a83c55d088c999a75d4",
+      "exact_reader_copy": {
+        "title": "Pittsy’s Book — Back to the Futures",
+        "settled_summary": "Settled Week 12: $128.00 wagered · House +$79.50 · 9–4 wagers · 3–4 weeks.",
+        "weekly_quote": "“The turkey was stuffed, Chili got cooked, and the Snake finally ate. PAY ME, GENTLEMEN!” — Pittsy",
+        "weekly_groups": [
+          {
+            "heading": "Qwilly · +$10.00",
+            "lines": [
+              "D0nkey K0ng +2.5 · $13.00 · Won"
+            ]
+          },
+          {
+            "heading": "Byars · −$32.67",
+            "lines": [
+              "Mud Dogs +9.5 · $11.00 · Lost",
+              "Red Leopards +1.5 · $9.00 · Lost",
+              "El Niño +2.5 · $8.50 · Lost",
+              "ObiWan Jacoby -2.5 · $7.50 · Lost",
+              "His Majesty's Blood +2.5 · $4.00 · Won"
+            ]
+          },
+          {
+            "heading": "Zwilson · −$25.00",
+            "lines": [
+              "The Chili Cheesers +11.5 · $25.00 · Lost"
+            ]
+          },
+          {
+            "heading": "Pryor · −$25.00",
+            "lines": [
+              "The Chili Cheesers +11.5 · $25.00 · Lost"
+            ]
+          },
+          {
+            "heading": "Kaloper · −$6.83",
+            "lines": [
+              "His Majesty's Blood +2.5 · $5.00 · Won",
+              "El Niño +2.5 · $5.00 · Lost",
+              "Three Dreaded Snake -9.5 · $5.00 · Won",
+              "Red Leopards +1.5 · $5.00 · Lost",
+              "ObiWan Jacoby -2.5 · $5.00 · Lost"
+            ]
+          }
+        ],
+        "season_standings": [
+          "ZEEK · +$109.21",
+          "BYARS · +$95.11",
+          "HOLLI · +$35.57",
+          "Pryor · −$2.75",
+          "Kaloper · −$8.73",
+          "Babb · −$18.33",
+          "QWhips · −$32.50",
+          "Qwilly (Wilson) · −$50.00",
+          "Zwilson · −$103.07"
+        ],
+        "house_ledger": [
+          "Week 1 · +$63.00",
+          "Week 2 · −$132.66",
+          "Week 3 · −$138.05",
+          "Week 4 · +$116.00",
+          "Week 8 · −$132.42",
+          "Week 11 · −$27.88",
+          "Week 12 · +$79.50",
+          "Futures · +$148.00"
+        ],
+        "futures_heading": "Settled futures",
+        "futures_lines": [
+          "Three Dreaded Snake finishes last: YES +250 / NO −350. Qwilly $40.00 YES; Zwilson $100.00 YES. Both lost; House +$140.00.",
+          "ChiliSnake: at least 12 regular-season wins. Byars $8.00 NO lost; The Chili Cheesers 6 + Three Dreaded Snake 6 = 12. House +$8.00.",
+          "$148.00 wagered · House 3–0 · +$148.00 settled.",
+          "Official Book overall −$24.51.",
+          "“Never bet against the Snake.” — Pittsy",
+          "Pittsy announces the return of parlays, over/unders and moneylines under 10 points."
+        ]
+      },
+      "character_reference_candidates": [
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "authority": "COMMISSIONER_APPROVED_PRESENTATION_CANDIDATE_NOT_PRIMARY_SUPERSESSION",
+          "provider_mount": false
+        }
+      ],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": {
+        "status": "FILM_HOMAGE_NON_CANONICAL_STAGING",
+        "atlas_mutation": false
+      },
+      "composition": "Founder-requested film homage with protected ledger area; see P33 art contract",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA",
+        "DENSE_TABLE_PHONE_COPYFIT",
+        "THREE_DREADED_SNAKE_REFERENCE_MOUNT",
+        "ART_HERO_AND_LEDGER_COPYFIT"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false,
+      "special_direction": {
+        "page_id": "W12-P33",
+        "status": "FOUNDER_REQUESTED_THEME__PRODUCER_ART_DIRECTION_CANDIDATE",
+        "feature_title": "Back to the Futures",
+        "department": "Pittsy’s Book",
+        "homage": "Back to the Future (1985), Marty McFly costume, DeLorean time machine, clock tower",
+        "composition": {
+          "hero": "One integrated Three Dreaded Snake body with exactly three serpent heads; approved post-haircut identity, Marty-inspired red-orange puffer vest over denim jacket, checked shirt, jeans and sneakers fitted to existing anatomy. No human actor likeness substitution.",
+          "car": "Stainless-steel DeLorean time machine, recognizable gull-wing door and temporal hardware; parked beside Snake.",
+          "background": "Clock tower and town-square silhouette, blue dusk, lightning and restrained amber tire-track glow. Film-homage setting only, not mapped Commonwealth geography.",
+          "camera": "Low three-quarter wide cinematic frame; Snake and DeLorean both identifiable, tower legible behind, keep clear lettering reserve.",
+          "layout": "Single P33 candidate: upper cinematic hero band and compact grouped ledger below; preserve settled weekly and futures totals, nine updated bettors and eight ledger entries. If exact copy and art cannot coexist legibly, return two-folio option for Founder approval rather than silently changing 34 IDs."
+        },
+        "copy": {
+          "headline": "BACK TO THE FUTURES",
+          "deck": "Pittsy’s Book · Week 12",
+          "closing_owner_quote": "Never bet against the Snake.",
+          "data_fields": [
+            "Week 12 +$79.50",
+            "Futures +$148.00",
+            "Book overall −$24.51"
+          ]
+        },
+        "continuity": {
+          "shell": "UNSELECTED; thematic treatment within later Founder-selected global shell",
+          "no_new_atlas_location": true,
+          "no_permanent_vehicle_or_time_travel_canon": true,
+          "reference_mount": "Existing Three Dreaded Snake approved reference and actual provider attachment required",
+          "native_render_authorized": false
+        },
+        "negative_controls": [
+          "Not three separate snakes or a human Marty McFly",
+          "No change to canonical anatomy or post-haircut appearance",
+          "No generated financial text; deterministic typesetting",
+          "No pending/projection labels for posted futures",
+          "No new permanent location, technology, or timeline event",
+          "No final image generation before approval"
+        ]
+      }
+    },
+    {
+      "page_id": "W12-P34",
+      "stage": "PREPARED_NOT_AUTHORIZED",
+      "native_canvas": [
+        1080,
+        1920
+      ],
+      "phone_canvas": [
+        390,
+        693
+      ],
+      "copy_source_sha256": "e21559410c599032c33bd805ba2180a304106d5fe0682ba96d8c024b1973c889",
+      "page_source_sha256": "a7c24f2fdd560cd5d8479aa797997773b7b0f4b5251b851a35670eaa53254535",
+      "exact_reader_copy": {
+        "headline": "The Company Changes",
+        "deck": "The Final Word",
+        "body": "The table has been cleared, but the argument has not. Mud Dogs carries his towel toward Losers Beach. The champion has made his point; the outlaw has another visitor coming. Red Leopards remembers what he did in Week Two, and The Chili Cheesers remembers it too. Two divisional weeks remain. Seven chairs await their occupants. Nobody has the right to move one yet."
+      },
+      "character_reference_candidates": [],
+      "selected_visual_branch": null,
+      "selected_shots": [],
+      "scene_context": null,
+      "composition": "portrait editorial layout; avoid repeating adjacent grammar",
+      "required_qa": [
+        "FACT_WHERE_APPLICABLE",
+        "CHARACTER_WHERE_APPLICABLE",
+        "WORLD_WHERE_APPLICABLE",
+        "COPY",
+        "MOBILE_390PX",
+        "NATIVE_PNG",
+        "INDEPENDENT_PAGE_LOCK"
+      ],
+      "remaining_gates": [
+        "AUTHENTICATED_FACT_LOCK",
+        "INDEPENDENT_COPY_REVIEW",
+        "SHELL_SELECTION_AND_NATIVE_QA"
+      ],
+      "shell": "UNSELECTED",
+      "provider_submission_allowed": false,
+      "render_authorized": false
+    }
+  ],
+  "native_render_authorized": 0,
+  "release_note": "Actual approvals, shell selection, reference mounts, provider submission and native inspection are still required."
+}
