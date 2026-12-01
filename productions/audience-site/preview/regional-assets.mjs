@@ -652,6 +652,12 @@ export function buildRegionalAssets(THREE, bindings, height) {
        // The broad physical displacement and geometry-derived light remain.
        float runGlint=pow(max(broken,0.),11.)
          *(1.-smoothstep(.35,1.15,fwidth(runCoordinate)));
+       // A resolved broader glint follows the actual upstream displacement crest.
+       // Keep the fine running texture; each frequency has its own pixel footprint.
+       float riverPhysicalCoordinate=vUv.y*26.-uTime*1.9+sin(vUv.x*8.)*.35;
+       float riverPhysicalGlint=pow(max(sin(riverPhysicalCoordinate),0.),2.)
+         *(1.-smoothstep(.35,1.15,fwidth(riverPhysicalCoordinate)));
+       runGlint=max(runGlint,.34*riverPhysicalGlint);
        float riverInterior=1.-smoothstep(.72,.96,length((vUv-vec2(.5))*2.));
        // Geometry-informed, two-sided glints follow the EXISTING displaced water.
         // This changes no river boundary or authoritative physical flow.
