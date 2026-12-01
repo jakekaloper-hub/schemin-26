@@ -49,7 +49,7 @@ try{
  await cdp('Emulation.setDeviceMetricsOverride',{width:1440,height:813,deviceScaleFactor:1,mobile:false});
  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:`(()=>{const Native=Date,fixed=Native.parse(${JSON.stringify(fixedUtc)});globalThis.Date=class extends Native{constructor(...a){super(...(a.length?a:[fixed]));}static now(){return fixed;}};})()`});
  for(const variant of ['baseline','hero']){
-  const url=pathToFileURL(fixturePath);url.searchParams.set('templeHero',variant==='hero'?'1':'0');
+  const url=pathToFileURL(fixturePath);url.searchParams.set('templeHero',variant==='hero'?'1':process.env.CW_TEMPLE_COMPARE_PREVIOUS==='1'?'previous':'0');
   const nav=await cdp('Page.navigate',{url:url.href});assert.ok(!nav.errorText);
   const initial=await until(async()=>{const s=await evalJs('window.__observerDebug?.stats()');return s?.frames>0&&s;},'first frame');
   assert.equal(initial.renderer,'three-webgl2');assert.equal(initial.siteLocations,23);assert.doesNotMatch(initial.gpuRenderer,/SwiftShader|Software Rasterizer|llvmpipe/i);
@@ -74,6 +74,6 @@ try{
  for(let i=0;i<2;i++){assert.deepEqual(capture[i].pose,capture[i+2].pose);assert.notEqual(capture[i].sha256,capture[i+2].sha256,'No visible comparison difference');}
  mkdirSync(destination,{recursive:true});
  for(const c of capture)writeFileSync(join(destination,c.file),c.bytes,{flag:'wx'});
- const manifest={status:'CANDIDATE_NOT_APPROVED',publicationAuthorized:false,sourceRevision,observerSha256:hash(source),fixtureSha256:hash(fixture),fixtureOnlyFrameHook:true,gpu,fixedUtc,waterTime,sourceUnchanged:true,externalRequests:0,browserErrors:0,captures:capture.map(({bytes,...c})=>({...c,bytes:bytes.length}))};
+ const manifest={status:'CANDIDATE_NOT_APPROVED',publicationAuthorized:false,sourceRevision,observerSha256:hash(source),fixtureSha256:hash(fixture),fixtureOnlyFrameHook:true,baselineVariant:process.env.CW_TEMPLE_COMPARE_PREVIOUS==='1'?'previous-hero':'default',gpu,fixedUtc,waterTime,sourceUnchanged:true,externalRequests:0,browserErrors:0,captures:capture.map(({bytes,...c})=>({...c,bytes:bytes.length}))};
  writeFileSync(join(destination,'manifest.json'),JSON.stringify(manifest,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify(manifest));
 }finally{try{ws?.close();}catch{}if(child&&!child.killed){child.kill('SIGTERM');await wait(500);}rmSync(scratch,{recursive:true,force:true});}

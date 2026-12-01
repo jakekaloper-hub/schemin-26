@@ -268,8 +268,10 @@ on a GPU host, not a physical phone, a screenshot artifact, or art acceptance.
 Use the same source-only offline build, then open `observer.html?templeHero=1`.
 No query (or `templeHero=0`) retains the existing environment. The opt-in
 rebuilds the escarpment, bank, and branching vegetation around the source
-Temple and extends its illustrative upstream water surface to the existing
-fall. All geometry remains CANDIDATE_NOT_APPROVED; this does not establish
+Temple. The current opt-in adds a continuous tapered upstream channel whose
+crest matches the inherited falling sheet, adjoining rocky shoulders, and an
+irregular receiving basin with a coordinated terrain skirt. The previous
+integrated hero is retained at `templeHero=previous` for direct comparison. All geometry remains CANDIDATE_NOT_APPROVED; this does not establish
 new canon or a final cinematic environment.
 
 ```sh
@@ -277,6 +279,8 @@ CW_TEMPLE_HERO=1 node productions/audience-site/preview/tools/webgl2-journey-smo
 node productions/audience-site/preview/tools/temple-hero-comparison.mjs /tmp/commonwealth-preview/observer.html /tmp/temple-hero-comparison
 ```
 
+Set `CW_TEMPLE_COMPARE_PREVIOUS=1` on the comparison command to use the
+previous integrated hero rather than the original default as the baseline.
 The second command requires a new destination and a physical WebGL2 Chrome
 host. It creates a temporary evidence-only frame-control fixture, captures
 two exact poses at the same viewport, fixed Eastern noon and water phase

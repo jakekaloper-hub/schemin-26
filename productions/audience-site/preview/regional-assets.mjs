@@ -38,7 +38,7 @@ export function regionalSurfaceVariation(u,v){
   const fine=Math.sin(turn*(23*u+17*v)+.4)*Math.cos(turn*(19*u-21*v)+.2);
   return .60*broad+.25*mid+.15*fine;
 }
-export function buildRegionalAssets(THREE, bindings, height, {templeHero=false}={}) {
+export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,templeChannel=false}={}) {
   const root=new THREE.Group(); root.name='Southern Wetlands · candidate environment';
   const locations=[],water=[],ambientMotion=[],materials=new Map(),geometries=new Set(),textures=new Set(); let disposed=false;
   // Shared illumination for the four unlit, animated Wetlands plant materials.
@@ -937,6 +937,17 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false}=
   function pool(g,kind,x,y,z,rx,rz,color='#387e75'){
     const m=waterMaterial(kind,color);
     const geometry=kind==='swamp'||kind==='channel'?wetlandWaterDisk():kind==='river'?wetlandWaterDisk('Candidate Temple upstream river surface'):kind==='pool'?wetlandWaterDisk('Candidate Temple plunge pool surface',40):kind==='pond'?wetlandWaterDisk('Candidate Country Club pond surface',40):new THREE.CircleGeometry(1,40);
+    if(templeHero&&templeChannel&&kind==='pool'){
+      // Preserve inherited impact UVs and deform the candidate basin to meet its banks.
+      const p=geometry.attributes.position;
+      for(let i=0;i<p.count;i++){
+        const a=Math.atan2(-p.getY(i),p.getX(i)),r=Math.hypot(p.getX(i),p.getY(i));
+        const edge=1+(templeBasinEdge(a)-1)*r*r;
+        p.setXY(i,p.getX(i)*edge,p.getY(i)*edge);
+      }
+      geometry.computeVertexNormals();geometry.computeBoundingSphere();
+      geometry.name='Temple hero irregular receiving-water mesh';
+    }
     const o=mesh(g,geometry,m,x,y,z);o.rotation.x=-Math.PI/2;o.scale.set(rx,rz,1);o.castShadow=false;o.renderOrder=2;water.push({kind,material:m,mesh:o});return o;
   }
   function templeFallingSheetGeometry(width,drop){
@@ -1400,6 +1411,72 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false}=
   }
   // Opt-in integrated Temple structural candidate. Authored meshes, no imported
   // assets or new landmarks. The Atlas anchor and existing moving water are unchanged.
+  // Local visual representations only, not new hydrological or route records.
+  function templeBasinEdge(a){
+    return .95+.065*Math.sin(a*3+.3)+.041*Math.sin(a*5-1.1)+.024*Math.cos(a*9);
+  }
+  function templeChannelShape(t){
+    const hold=1-t;
+    return {x:-5.8+hold*(.42*Math.sin(t*4.8)-.36),
+      z:-5.65+7.45*t,half:1.075+hold*(.29+.38*Math.pow(Math.sin(t*Math.PI*1.25),2))};
+  }
+  function templeHeroChannel(g){
+    const steps=48,across=16,positions=[],uv=[],indices=[];
+    for(let j=0;j<=steps;j++){
+      const t=j/steps,{x,z,half}=templeChannelShape(t);
+      for(let i=0;i<=across;i++){
+        const u=i/across;
+        positions.push(x+(2*u-1)*half,-z,0);
+        // The v coordinate increases downstream; crest is the final row.
+        uv.push(u,t);
+        if(j<steps&&i<across){const k=j*(across+1)+i;indices.push(k,k+across+1,k+1,k+1,k+across+1,k+across+2);}
+      }
+    }
+    const geo=new THREE.BufferGeometry();
+    geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
+    geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(indices);
+    geo.computeVertexNormals();geo.computeBoundingSphere();
+    geo.name='Temple hero continuous upstream water channel';
+    const material=waterMaterial('river','#458c7d');
+    const waterMesh=mesh(g,geo,material,0,7.2,0);
+    waterMesh.name=geo.name;waterMesh.rotation.x=-Math.PI/2;
+    waterMesh.castShadow=false;waterMesh.renderOrder=2;
+    waterMesh.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:'waterfall',navigable:false,routeIds:[],principalCharacters:[]};
+    water.push({kind:'river',material,mesh:waterMesh});
+    // Continuous rocky shoulders follow the precise channel cross sections.
+    const p=[],c=[],u=[],ix=[],strips=7;
+    const wet=new THREE.Color('#414940'),dry=new THREE.Color('#777568'),green=new THREE.Color('#4c6542');
+    for(const sign of [-1,1]){
+      const base=p.length/3;
+      for(let j=0;j<=steps;j++){
+        const t=j/steps,{x,z,half}=templeChannelShape(t);
+        for(let k=0;k<strips;k++){
+          const f=k/(strips-1);
+          const spread=(1.12+.28*Math.sin(t*13+sign))*Math.pow(f,.9);
+          const xx=x+sign*(half-.018+spread);
+          const yy=7.17+(.46+.18*Math.sin(t*11+sign))*Math.sin(f*Math.PI)
+            +.11*Math.sin(t*26+f*9)*Math.sin(f*Math.PI)-.48*Math.pow(f,5);
+          p.push(xx,yy,z-(.17*Math.sin(f*Math.PI)*(1-t)));
+          u.push(xx*.42,z*.42);
+          const col=wet.clone().lerp(dry,Math.sin(f*Math.PI*.9)).lerp(green,.42*f*(.5+.5*Math.sin(t*23+sign)));
+          c.push(col.r,col.g,col.b);
+          if(j<steps&&k<strips-1){
+            const a=base+j*strips+k,b=a+1,cc=a+strips,dd=cc+1;
+            ix.push(...(sign>0?[a,cc,b,b,cc,dd]:[a,b,cc,b,dd,cc]));
+          }
+        }
+      }
+    }
+    const banks=new THREE.BufferGeometry();
+    banks.setAttribute('position',new THREE.Float32BufferAttribute(p,3));
+    banks.setAttribute('color',new THREE.Float32BufferAttribute(c,3));
+    banks.setAttribute('uv',new THREE.Float32BufferAttribute(u,2));banks.setIndex(ix);
+    banks.computeVertexNormals();banks.computeBoundingSphere();
+    const bankMaterial=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.91,bumpMap:stoneTexture,bumpScale:.10,side:THREE.DoubleSide});
+    materials.set('temple-hero-channel-banks',bankMaterial);
+    const o=mesh(g,banks,bankMaterial,0,0,0);o.name=banks.name='Temple hero contiguous rocky channel shoulders';
+    o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:'waterfall',heroStructuralCandidate:true,navigable:false,routeIds:[],principalCharacters:[]};
+  }
   function templeHeroLandforms(g){
     const material=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.94});
     const plantMaterial=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.83,side:THREE.DoubleSide});
@@ -1458,9 +1535,9 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false}=
     for(let i=0;i<=segments;i++){
       const a=.12+i/segments*(Math.PI*1.83),ca=Math.cos(a),sa=Math.sin(a);
       for(let j=0;j<rings;j++){
-        const t=j/(rings-1),r=1.015+t*.26+.035*Math.sin(a*7)*t;
+        const t=j/(rings-1),r=templeChannel?templeBasinEdge(a)-.009+t*.48+.045*Math.sin(a*7)*t:1.015+t*.26+.035*Math.sin(a*7)*t;
         const x=-5.8+3.8*r*ca,z=3+2.8*r*sa;
-        const y=.22+.38*Math.sin(Math.PI*t)+.045*Math.sin(a*9+j)*Math.sin(Math.PI*t);
+        const y=templeChannel?.275+.43*Math.sin(Math.PI*t)+.085*Math.sin(a*9+j)*Math.sin(Math.PI*t)-.30*Math.pow(t,3):.22+.38*Math.sin(Math.PI*t)+.045*Math.sin(a*9+j)*Math.sin(Math.PI*t);
         bp.push(x,y,z);bu.push(i/segments,t);
         const col=wet.clone().lerp(soil,t).lerp(palette[3],.32*noise(ca,sa,j));
         bc.push(col.r,col.g,col.b);
@@ -1558,7 +1635,7 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false}=
     templeEntranceDoor(g);
     for(let i=0;i<15;i++)box(g,-2.1+i*.44,5.52,2.43,.16,.25,.15,dark);
     for(let i=0;i<12;i++){const a=i*2.399;rock(g,Math.cos(a)*(5+i%3),.3,Math.sin(a)*(4+i%2),.7,.45,.6,i%3?stone:moss);}
-    pool(g,'river',-5.8,7.2,-1.5,2.2,templeHero?3.35:2.6,'#458c7d');waterfall(g,-5.8,7.2,1.8,2.15,6.9);pool(g,'pool',-5.8,.30,3,3.8,2.8,'#3b8c7e');waterfallMist(g,-5.8,7.2,1.8,6.9);
+    if(templeHero&&templeChannel)templeHeroChannel(g);else pool(g,'river',-5.8,7.2,-1.5,2.2,templeHero?3.35:2.6,'#458c7d');waterfall(g,-5.8,7.2,1.8,2.15,6.9);pool(g,'pool',-5.8,.30,3,3.8,2.8,'#3b8c7e');waterfallMist(g,-5.8,7.2,1.8,6.9);
     const stands=[[-10,-1,1.5],[-9,5,1.25],[-2,-6,1.4],[6,-4,1.5],[7,1,1.3],[6,6,1.1],[-2,7,.9]];
     if(templeHero)templeHeroCanopies(g,stands);
     else for(const [x,z,s]of stands)canopy(g,x,0,z,s);
