@@ -41,6 +41,54 @@ def sports(root):
         panels=[{"phase":"BEFORE_WEEK_12","teams":opening,"previous_meeting":{"week":p["week"],"teams":[a["team"],b["team"]],"points":[format(D(str(p["points"])),".2f"),format(D(str(p["against"])),".2f")]},"sources":[ref(root,H)]},{"phase":"WEEK_12_PLAYER_PERFORMANCE","selected_starters":[x for x in hi["starter_leaders"] if x["team_id"] in ids],"selected_bench":[x for x in hi["bench_highlights"] if x["team_id"] in ids],"slot_scores":slots,"note":"Selected highlights, not complete individual rankings; unnamed slots are not player identities.","sources":[ref(root,S)]},{"phase":"AFTER_WEEK_12","teams":final,"margin":g["margin"],"winner":g["winner"],"note":"December 1 FFHub sampled odds, not clinches.","sources":[ref(root,S),ref(root,F)]}]
         for j,panel in enumerate(panels):result[f"W12-P{9+3*i+j:02d}"]=panel
     return result
+def story_contract(p,row,authority):
+    """Bind visual identity and editorial data separately; never claim provider attachment."""
+    n=int(p["page_id"][-2:])
+    if not 9<=n<=26:return None
+    phase=("OPENING","ESCALATION","RESOLUTION")[(n-9)%3]
+    panel=row["sports_panel"];c=p["exact_reader_copy"]
+    source_label=("ESPN / FLAIM • THROUGH WEEK 11" if phase=="OPENING" else
+                  "ESPN / FLAIM" if phase=="ESCALATION" else "ESPN / FLAIM / FFHub")
+    layout={"benchmark":"Commissioner-reviewed P09–P11 sequence","phase":phase,
+            "sports_panel_logo_policy":"TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+            "masthead":"compact issue and matchup identifier; do not occupy top third",
+            "headline":"integrated into available negative space, not fixed top banner",
+            "imagery":("one immersive establishing composition" if phase=="OPENING" else
+                       "sequential multi-shot composition, preserve scene axis and character anatomy"),
+            "panel":"phase-specific exact data, integrated with scene, no decorative Atlas filler",
+            "native":[1080,1920],"phone":[390,693],"prior_rejected_art_allowed":False}
+    locks=[]
+    for cid in row["subjects"]:
+        spec=authority[cid]["specification"]
+        blocks=[]
+        for title in ("IMMUTABLE","Signature objects / companions","NEGATIVE LOCKS","HARD LOCKS"):
+            marker="## "+title+"\n"
+            if marker in spec:blocks.append(marker+spec.split(marker,1)[1].split("\n## ",1)[0].strip())
+        locks.append({"subject":cid,"constraints":"\n\n".join(blocks),"presentation":authority[cid]["presentation"]})
+    attachments=[]
+    for r in row["references"]:
+        if Path(r["path"]).suffix.lower() not in (".png",".jpg",".jpeg"):continue
+        subjects=[x["subject"] for x in locks if x["presentation"]["path"]==r["path"]]
+        if r.get("role","").startswith("PUBLISHED_ANATOMY"):subjects=["CHAR-WILSON-LOOK"]
+        attachments.append({"path":"sources/"+r["path"],"sha256":r["sha256"],"subjects":subjects,
+                            "role":"CHARACTER_REFERENCE" if subjects else "ENVIRONMENT_EVIDENCE",
+                            "scope":r.get("role",r.get("authority","CANDIDATE_ONLY")),
+                            "provider_received":False})
+    need(len(locks)==2,"story subject coverage")
+    for lock in locks:need(any(lock["subject"] in a["subjects"] for a in attachments),"subject image missing")
+    if phase=="OPENING":need(panel["phase"]=="BEFORE_WEEK_12" and "score_panel" not in c,"opening result leakage")
+    elif phase=="ESCALATION":need(panel["phase"]=="WEEK_12_PLAYER_PERFORMANCE" and "score_panel" not in c,"escalation result leakage")
+    else:need(panel["phase"]=="AFTER_WEEK_12" and "score_panel" in c,"missing resolution score")
+    art=["Create only the cinematic image composition for one Week 12 portrait folio; leave intentional scene-integrated negative space for exact deterministic editorial lettering. No generated text, numbers, signs, team logos in the sports panel, or new character designs.",
+         "Use only the current subject-bound reference images; do not use rejected renders or a previous matchup as a character source.",
+         p["composition"],p["visual_commission"]["continuity_rule"],layout["imagery"]]
+    for lock in locks:art.append(lock["subject"]+"\n"+lock["constraints"])
+    return {"layout":layout,"character_locks":locks,"attachments":attachments,
+            "art_brief":"\n\n".join(art),
+            "lettering":{"issue":"SCHEMIN’ ’26 · WEEK 12","folio":p["page_id"],"exact_reader_copy":c,
+                         "sports_panel":panel,"sports_source_label":source_label,"team_logos":[]},
+            "provider_attachment_verified":False,"provider_submission_allowed":False}
+
 def build(root):
     root=root.resolve();effective=compile_visual(root);need(load(root/OUTPUT)==effective,"effective packet drift")
     custody=load(root/C/"current-reference-custody-and-audition-inputs.json")
@@ -73,6 +121,17 @@ def stage(root,out):
         payload={"packet":p,"character_locks":{k:authority[k] for k in row["subjects"]},"handoff":row}
         (d/"REQUEST.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n")
         row["request_sha256"]=sha(d/"REQUEST.json")
+        contract=story_contract(p,row,authority)
+        if contract:
+            for attachment in contract["attachments"]:
+                need(sha(d/attachment["path"])==attachment["sha256"],"attachment byte drift")
+            (d/"ART_BRIEF.txt").write_text(contract["art_brief"]+"\n")
+            (d/"LETTERING.json").write_text(json.dumps(contract["lettering"],ensure_ascii=False,indent=2)+"\n")
+            (d/"STORY_CONTRACT.json").write_text(json.dumps(contract,ensure_ascii=False,indent=2)+"\n")
+            row["story_contract"]={"layout":contract["layout"],"attachments":contract["attachments"],
+                                   "art_brief_sha256":sha(d/"ART_BRIEF.txt"),
+                                   "lettering_sha256":sha(d/"LETTERING.json"),
+                                   "contract_sha256":sha(d/"STORY_CONTRACT.json")}
     receipt={"status":"LOCAL_BYTES_STAGED__PROVIDER_HOLD","source_effective_sha256":sha(root/OUTPUT),"characters":{k:{a:b for a,b in v.items() if a!="specification"} for k,v in authority.items()},"folios":pages,"provider_attachment_count":0,"native_render_authorized":0}
     (out/"RECEIPT.json").write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+"\n");return receipt
 if __name__=="__main__":

@@ -671,7 +671,72 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "6faf80fea448efb81009aec98bfc39ed3d34e485ff4d1069c28dcdf0d1d1a796"
+      "request_sha256": "6faf80fea448efb81009aec98bfc39ed3d34e485ff4d1069c28dcdf0d1d1a796",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "OPENING",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "one immersive establishing composition",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+            "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+            "subjects": [
+              "CHAR-WILSON-LOOK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "subjects": [
+              "CHAR-JAKE-KALOPER"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p09-detail.jpg",
+            "sha256": "9fd54165ba8951c057b597f33b284e07123158db21c79eb2592927e73f892b07",
+            "subjects": [
+              "CHAR-WILSON-LOOK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p11-detail.jpg",
+            "sha256": "f1e8d10c848848bd983fcd7869749a86591a326ac96d2f9af53adff59639cefc",
+            "subjects": [
+              "CHAR-WILSON-LOOK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "5363d97495f895d75fc700f418e7f7709cd307eb59e77dc7f8d5ef3e090b8556",
+        "lettering_sha256": "ec99f259cf67857ae3949cf46ff7c3d9b254377472fb8ccf43d7a5bd7e425761",
+        "contract_sha256": "5a182af8f12c3755a024141dfb34f552fb39409a68545e76751c0e669d263c97"
+      }
     },
     {
       "page_id": "W12-P10",
@@ -783,7 +848,72 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "956eb1f35f2dbcd8c8134ce4360dd9b9b8806efcc610a1201681d715689a7960"
+      "request_sha256": "956eb1f35f2dbcd8c8134ce4360dd9b9b8806efcc610a1201681d715689a7960",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "ESCALATION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+            "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+            "subjects": [
+              "CHAR-WILSON-LOOK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "subjects": [
+              "CHAR-JAKE-KALOPER"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p09-detail.jpg",
+            "sha256": "9fd54165ba8951c057b597f33b284e07123158db21c79eb2592927e73f892b07",
+            "subjects": [
+              "CHAR-WILSON-LOOK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p11-detail.jpg",
+            "sha256": "f1e8d10c848848bd983fcd7869749a86591a326ac96d2f9af53adff59639cefc",
+            "subjects": [
+              "CHAR-WILSON-LOOK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "34c0afa3cfe026812ceb91ef4224d800c1e6f286ad944344a356e459e6894455",
+        "lettering_sha256": "60e36c812f8c279e35c38050995b81fef1e61e4b72f76284249876a3794611e2",
+        "contract_sha256": "512f0eb92a71af9d96027a40d3f2cd4bae4ad4d0cd8a3ffad5a2234804b73f31"
+      }
     },
     {
       "page_id": "W12-P11",
@@ -893,7 +1023,72 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "bcedcef4a16ec7d13d028c26f8f4b8985065a2f218cffc9a2f018d1da117568c"
+      "request_sha256": "bcedcef4a16ec7d13d028c26f8f4b8985065a2f218cffc9a2f018d1da117568c",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "RESOLUTION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+            "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+            "subjects": [
+              "CHAR-WILSON-LOOK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "subjects": [
+              "CHAR-JAKE-KALOPER"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p09-detail.jpg",
+            "sha256": "9fd54165ba8951c057b597f33b284e07123158db21c79eb2592927e73f892b07",
+            "subjects": [
+              "CHAR-WILSON-LOOK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/dk-w11-p11-detail.jpg",
+            "sha256": "f1e8d10c848848bd983fcd7869749a86591a326ac96d2f9af53adff59639cefc",
+            "subjects": [
+              "CHAR-WILSON-LOOK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "PUBLISHED_ANATOMY_DETAIL_NOT_PRIMARY",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "60e4adf7a41eadc30d663d51e4800cdf787190067d1888c2bdaba8914dbf57af",
+        "lettering_sha256": "43f42868d86b5e527cb47c475280c94a0c7a47cf842eb4569dfb94ab65cc88ac",
+        "contract_sha256": "f79b8545038482620f294cd73ce46ba24967dffe5a3f9af3de849a3028c35bbf"
+      }
     },
     {
       "page_id": "W12-P12",
@@ -999,7 +1194,68 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "414956434daba9cadee0142a26b018190b0f434f37f115b27760bf579cadae03"
+      "request_sha256": "414956434daba9cadee0142a26b018190b0f434f37f115b27760bf579cadae03",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "OPENING",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "one immersive establishing composition",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "subjects": [
+              "CHAR-BOBBY-MITCHELL"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+            "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+            "subjects": [
+              "CHAR-PHILLIP-PITTS"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_CABIN_TIMBER.png",
+            "sha256": "b59d0e1876d5a2050d44f418048e2c54a1b6e73a62bc0942513b9a156f3dfb7c",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_CANDIDATE_TIMBER_MATERIAL",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_DOCK_AND_TETHER.png",
+            "sha256": "388cba5f867a6c87b7c56b51d202a8dba51bb4d0ef0c13b8b936da7d2fca2de5",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_CANDIDATE_DOCK_TETHER_DETAIL",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "41e1f58d1746b69a312c88b88594dccd20838f2bb35d109944791c2d1ffa6bab",
+        "lettering_sha256": "98c2cd9533db2083d2589f37a3dc1504899e84e534a89611c53374de964df95f",
+        "contract_sha256": "da8c214ca06e1da7259b2cd246253f85f8910e4fbcbc662bd7d22df448e0d04b"
+      }
     },
     {
       "page_id": "W12-P13",
@@ -1110,7 +1366,68 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "2879a44423561f042599b9718fa93a4dcc9fbcd1752783b4dd2389d15a2b411d"
+      "request_sha256": "2879a44423561f042599b9718fa93a4dcc9fbcd1752783b4dd2389d15a2b411d",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "ESCALATION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "subjects": [
+              "CHAR-BOBBY-MITCHELL"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+            "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+            "subjects": [
+              "CHAR-PHILLIP-PITTS"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_CABIN_TIMBER.png",
+            "sha256": "b59d0e1876d5a2050d44f418048e2c54a1b6e73a62bc0942513b9a156f3dfb7c",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_CANDIDATE_TIMBER_MATERIAL",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_DOCK_AND_TETHER.png",
+            "sha256": "388cba5f867a6c87b7c56b51d202a8dba51bb4d0ef0c13b8b936da7d2fca2de5",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_CANDIDATE_DOCK_TETHER_DETAIL",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "3ed853bd11097345615561b8dc9d3ccf6b19e0a2373c518710dd0f2db6321457",
+        "lettering_sha256": "07b8756ffe18a530b4da3401e7a815d30c2f4af2031b7c8ca4fc81ea46853b92",
+        "contract_sha256": "60313c090a26f4b91f5ad4405a6447a0578d6df8e0b016d1b241dbb2d0bca1e7"
+      }
     },
     {
       "page_id": "W12-P14",
@@ -1214,7 +1531,68 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "914b9cd7d960ccfa12976fe9216ce892836472553ae051fc8e7b0aceadcf9f46"
+      "request_sha256": "914b9cd7d960ccfa12976fe9216ce892836472553ae051fc8e7b0aceadcf9f46",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "RESOLUTION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "subjects": [
+              "CHAR-BOBBY-MITCHELL"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+            "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+            "subjects": [
+              "CHAR-PHILLIP-PITTS"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_CABIN_TIMBER.png",
+            "sha256": "b59d0e1876d5a2050d44f418048e2c54a1b6e73a62bc0942513b9a156f3dfb7c",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_CANDIDATE_TIMBER_MATERIAL",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/V3_DOCK_AND_TETHER.png",
+            "sha256": "388cba5f867a6c87b7c56b51d202a8dba51bb4d0ef0c13b8b936da7d2fca2de5",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_CANDIDATE_DOCK_TETHER_DETAIL",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "220c4dcf761610bfadafa4c35c444f1e8505d0733ceb75d4d8251b75fd9c784d",
+        "lettering_sha256": "842413b9cbf5245b4d2d0b5d97baeaaab66569a4e55d2389ed0dcc093da31f0f",
+        "contract_sha256": "e53ef3a399af047440df9da238465abec74381cbf3ccbd306077ce754966cc04"
+      }
     },
     {
       "page_id": "W12-P15",
@@ -1320,7 +1698,60 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "fe8daebf8a6f7218fa90d38307d7824645a4657509042fa933b03bc93e0ff288"
+      "request_sha256": "fe8daebf8a6f7218fa90d38307d7824645a4657509042fa933b03bc93e0ff288",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "OPENING",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "one immersive establishing composition",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+            "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+            "subjects": [
+              "CHAR-KEVIN-ZEEK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+            "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+            "subjects": [
+              "CHAR-ZACH-WILSON"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg",
+            "sha256": "e78b8d63d108ef5dc47c4ad5b2d52b2f8cf01fa36e203b9fdf020141e1693f73",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_STRUCTURAL_BLOCKING_NOT_CINEMATIC",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "29aa73dc4a9f2847eb821d5524ff4a1bf4324cda0c11f81e642dbd51bbc85734",
+        "lettering_sha256": "349c176b3168f1f2231145c6140222b6731c72fd86895bc6356027120d7d0315",
+        "contract_sha256": "d577037aad5c188dcb07ff4165b5848398c0bee910c8664e5907a21602b435fa"
+      }
     },
     {
       "page_id": "W12-P16",
@@ -1442,7 +1873,60 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "d0b23bad1c3512240fa078788d4c4de35339eda24159bd26c72f072950ae10fc"
+      "request_sha256": "d0b23bad1c3512240fa078788d4c4de35339eda24159bd26c72f072950ae10fc",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "ESCALATION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+            "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+            "subjects": [
+              "CHAR-KEVIN-ZEEK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+            "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+            "subjects": [
+              "CHAR-ZACH-WILSON"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg",
+            "sha256": "e78b8d63d108ef5dc47c4ad5b2d52b2f8cf01fa36e203b9fdf020141e1693f73",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_STRUCTURAL_BLOCKING_NOT_CINEMATIC",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "5cfe676dd5874bbabd01509cc387b8645eb654934968850591856abe9cfd1c3c",
+        "lettering_sha256": "17a7a75a996f38751f7bbf9c8c00fe8de2792543bb1308e13db187e17e7a8e6a",
+        "contract_sha256": "7ba45305572de386708a7760599c5690d341f0047ea13d7c800e7b770df82b6f"
+      }
     },
     {
       "page_id": "W12-P17",
@@ -1546,7 +2030,60 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "8d241494dc792761bddc551b5ab9213aa7e0ccd00e080e60c22ee0eaf06324bc"
+      "request_sha256": "8d241494dc792761bddc551b5ab9213aa7e0ccd00e080e60c22ee0eaf06324bc",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "RESOLUTION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+            "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+            "subjects": [
+              "CHAR-KEVIN-ZEEK"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+            "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+            "subjects": [
+              "CHAR-ZACH-WILSON"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/g03-cabin-interior-reverse.jpg",
+            "sha256": "e78b8d63d108ef5dc47c4ad5b2d52b2f8cf01fa36e203b9fdf020141e1693f73",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_STRUCTURAL_BLOCKING_NOT_CINEMATIC",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "cabe949b77c0279996e64aa8dd9e9cac1a86a551e7994fc4b0d889f9c296c936",
+        "lettering_sha256": "f5edf2d2040ff31a099ff7dbda6d1f99a410d70735cac01d5d8b4985cc27589c",
+        "contract_sha256": "8e70e15890fa9b20008cc332e332e972bc0e5a983a39bb9bcb1a73b972125214"
+      }
     },
     {
       "page_id": "W12-P18",
@@ -1640,7 +2177,52 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "cf1e3da4d1cf2a57e1f3cf539abe044be22914995fc316f0ad41686b71b679bb"
+      "request_sha256": "cf1e3da4d1cf2a57e1f3cf539abe044be22914995fc316f0ad41686b71b679bb",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "OPENING",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "one immersive establishing composition",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+            "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+            "subjects": [
+              "CHAR-JORDAN-HOLLINGSHEAD"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+            "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+            "subjects": [
+              "CHAR-BRANDON-PRYOR"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "27c5a0d2d21ae7fd1a3db6f88e3a9f312b8a8b986fbb4a587cc5ef137b14bf3e",
+        "lettering_sha256": "ce687406eefb1148857a60bfb818d7c58fa52c1c2aef1c75eef72b109aa0b703",
+        "contract_sha256": "4e19701a2301d88da952e08a827bb450e0fe7779fe1d24bd03443a9eba1f4627"
+      }
     },
     {
       "page_id": "W12-P19",
@@ -1745,7 +2327,52 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "766391e09b43dc290b27e2c8b745c40f5aede02fcac299c25e4d66b300d70abb"
+      "request_sha256": "766391e09b43dc290b27e2c8b745c40f5aede02fcac299c25e4d66b300d70abb",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "ESCALATION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+            "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+            "subjects": [
+              "CHAR-JORDAN-HOLLINGSHEAD"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+            "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+            "subjects": [
+              "CHAR-BRANDON-PRYOR"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "b53197859f69ff7d16dc9b7f3b8a1b112441525e112e6a15f6766d5dd2cd1a85",
+        "lettering_sha256": "d6afcaa69b365831b7f9c3661e174606ddf7906204d96b3676c84a174952e964",
+        "contract_sha256": "8b70a1b58dc3a2a8ccd47b813b518d7cf553112ebe7e0da19f4246a850e097ad"
+      }
     },
     {
       "page_id": "W12-P20",
@@ -1837,7 +2464,52 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "8b04273a24b27f68859daa6f90172457ffc9ba0e156b0d0cc3a5dc9d94d287f2"
+      "request_sha256": "8b04273a24b27f68859daa6f90172457ffc9ba0e156b0d0cc3a5dc9d94d287f2",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "RESOLUTION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+            "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+            "subjects": [
+              "CHAR-JORDAN-HOLLINGSHEAD"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+            "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+            "subjects": [
+              "CHAR-BRANDON-PRYOR"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "e3a24a05c9fcb5eea624c8fabfa6c8b2b3691b7cbf4e6d9d0702b5a91903a648",
+        "lettering_sha256": "edc046d8edb6ba9c736f645ac09fe7df7452e16b2316e07b4e7b85f2ba519a26",
+        "contract_sha256": "90d4053a92dd85a07a328773bca7211361b3067f7ad9e36927998a7bacc4b3a3"
+      }
     },
     {
       "page_id": "W12-P21",
@@ -1943,7 +2615,60 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "d7f5d68a33562fb42d7d6965a1bd2a478e5e8e02cd7737d483dbc4d9e82143a1"
+      "request_sha256": "d7f5d68a33562fb42d7d6965a1bd2a478e5e8e02cd7737d483dbc4d9e82143a1",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "OPENING",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "one immersive establishing composition",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+            "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+            "subjects": [
+              "CHAR-DAVID-BABB"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+            "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+            "subjects": [
+              "CHAR-AUSTIN-BYARS"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/g05-office-sightlines.png",
+            "sha256": "7248eae81a9c4cec99fde2b5661da79d293928d145e6d04832baa6c54e553d27",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_STRUCTURAL_SIGHTLINE_NOT_CINEMATIC",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "65fa407cf085cf758711234359ef726910254726af19e32cecb94057c56a6fac",
+        "lettering_sha256": "f9d9ab11d53b97ead25368997b1ca436f7414e359bbc27bba10bb2f731d12915",
+        "contract_sha256": "8b48bc26a595779b91bf89a58e58940c452ac9433284bb1adec0e19139a7cce1"
+      }
     },
     {
       "page_id": "W12-P22",
@@ -2054,7 +2779,60 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "01ca61bfa2d390b9bedb64794dbbdf3d82168157de2c8e2191500b2c6ef55667"
+      "request_sha256": "01ca61bfa2d390b9bedb64794dbbdf3d82168157de2c8e2191500b2c6ef55667",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "ESCALATION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+            "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+            "subjects": [
+              "CHAR-DAVID-BABB"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+            "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+            "subjects": [
+              "CHAR-AUSTIN-BYARS"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/g05-office-sightlines.png",
+            "sha256": "7248eae81a9c4cec99fde2b5661da79d293928d145e6d04832baa6c54e553d27",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_STRUCTURAL_SIGHTLINE_NOT_CINEMATIC",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "780e9016b42bc8e2226fa7232db46b718f4c77100333264662c7937ad12b3700",
+        "lettering_sha256": "a0df8d430c9ea04e3782b29ac7b7d065edde05d343090ecbc3c590a0ed0ee60a",
+        "contract_sha256": "8ac76164900cc3d917b555e5021fd461b5b76166789f61a9a581af4bfaa85c75"
+      }
     },
     {
       "page_id": "W12-P23",
@@ -2184,7 +2962,76 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "66e55dd74f51807b8b82f0eb32e892dd461b4e5f41e3a7909e3122d6e76154a2"
+      "request_sha256": "66e55dd74f51807b8b82f0eb32e892dd461b4e5f41e3a7909e3122d6e76154a2",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "RESOLUTION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+            "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+            "subjects": [
+              "CHAR-DAVID-BABB"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+            "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+            "subjects": [
+              "CHAR-AUSTIN-BYARS"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/production-evidence/resume-2026-11-30/g05-office-sightlines.png",
+            "sha256": "7248eae81a9c4cec99fde2b5661da79d293928d145e6d04832baa6c54e553d27",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "CURRENT_STRUCTURAL_SIGHTLINE_NOT_CINEMATIC",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/environment-references/LOC-LEAGUE-CHAMBER/W10-P26-PUBLISHED-REFERENCE.jpg",
+            "sha256": "d4c4c532599a8da236ca47300dffb15be981c061d840361852ae0e044a1a6082",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "W10_P26_PUBLISHED_PAGE_CONTEXT_ONLY",
+            "provider_received": false
+          },
+          {
+            "path": "sources/memo-os/week-12/environment-references/LOC-LEAGUE-CHAMBER/W10-P26-ARCADE-CROP.png",
+            "sha256": "70d643b5ed03e1f7a2df3537037eb61f0a26231c1a1cc52cb6f15405961a639e",
+            "subjects": [],
+            "role": "ENVIRONMENT_EVIDENCE",
+            "scope": "W10_P26_ARCADE_MATERIAL_CROP_ONLY",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "0cafec5133127c7b5be65288a19ee89021f694ffd421291d9aa2f5870a011073",
+        "lettering_sha256": "5eec75f2c1a37a8d4c05ce3f1c16d3fecd0aeef07451777d45d06e13ef776347",
+        "contract_sha256": "acd51c067cabfb16ac70f8521fee915831eb538fe6de75f508c0a15617019abf"
+      }
     },
     {
       "page_id": "W12-P24",
@@ -2278,7 +3125,52 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "c1fa15f0cada0b8b1d6f209a71b057000242ebd41cd3cfef76fbd4252fd719a1"
+      "request_sha256": "c1fa15f0cada0b8b1d6f209a71b057000242ebd41cd3cfef76fbd4252fd719a1",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "OPENING",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "one immersive establishing composition",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+            "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+            "subjects": [
+              "CHAR-MANNING-WELTY"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+            "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+            "subjects": [
+              "CHAR-BEN-WHIPPLE"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "d90581ad235900f343b491d503829dfe95c66d637a0658cb6c7e3cb45c7f2c1d",
+        "lettering_sha256": "02847a060e6a99ad7114242b488a14e0f5a07d591efb820cb192ce9195378590",
+        "contract_sha256": "dbfe23d72ead38c2b91a9cbaddcec736bad225d64446797d48aef783b6a3d776"
+      }
     },
     {
       "page_id": "W12-P25",
@@ -2372,7 +3264,52 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "c7fba2a3542e592d09827dd105960495459981e0c85deddc781b312c9a15348e"
+      "request_sha256": "c7fba2a3542e592d09827dd105960495459981e0c85deddc781b312c9a15348e",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "ESCALATION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+            "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+            "subjects": [
+              "CHAR-MANNING-WELTY"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+            "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+            "subjects": [
+              "CHAR-BEN-WHIPPLE"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "8ab4d4323a6c2421f7653c6d1cc74b87afbca5735f95d62a50c47ef35d7782aa",
+        "lettering_sha256": "b8784613131012f010a405e58c2f27c750740d30724eee31985a011f47abd29b",
+        "contract_sha256": "eadcfb7c6da47ac893dc1ff6d6b994437bc931baa3248fc6e552ca845cb706c4"
+      }
     },
     {
       "page_id": "W12-P26",
@@ -2464,7 +3401,52 @@
       "provider_attachment_verified": false,
       "provider_submission_allowed": false,
       "render_authorized": false,
-      "request_sha256": "f00d3e1c4dbc2480c440bf8b28db86e8eb641f1922d7ce736fb88091d1065c17"
+      "request_sha256": "f00d3e1c4dbc2480c440bf8b28db86e8eb641f1922d7ce736fb88091d1065c17",
+      "story_contract": {
+        "layout": {
+          "benchmark": "Commissioner-reviewed P09–P11 sequence",
+          "phase": "RESOLUTION",
+          "sports_panel_logo_policy": "TEXT_ONLY_NO_TEAM_LOGOS_OR_CRESTS",
+          "masthead": "compact issue and matchup identifier; do not occupy top third",
+          "headline": "integrated into available negative space, not fixed top banner",
+          "imagery": "sequential multi-shot composition, preserve scene axis and character anatomy",
+          "panel": "phase-specific exact data, integrated with scene, no decorative Atlas filler",
+          "native": [
+            1080,
+            1920
+          ],
+          "phone": [
+            390,
+            693
+          ],
+          "prior_rejected_art_allowed": false
+        },
+        "attachments": [
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+            "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+            "subjects": [
+              "CHAR-MANNING-WELTY"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          },
+          {
+            "path": "sources/canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+            "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+            "subjects": [
+              "CHAR-BEN-WHIPPLE"
+            ],
+            "role": "CHARACTER_REFERENCE",
+            "scope": "REGISTERED_PRESENTATION_CANDIDATE",
+            "provider_received": false
+          }
+        ],
+        "art_brief_sha256": "c0efe19467da94512a218d9b96a652caf8950b71de7c1da4f771fccd2ebbba90",
+        "lettering_sha256": "373a9d7db6808d426633f843ab40710396b7735c6f491995272f0c24563f9d2b",
+        "contract_sha256": "cd99f91ff25ac5e478c142eca9376f24db04cf2fa1811a2d7d47daf668ba2ea9"
+      }
     },
     {
       "page_id": "W12-P27",
