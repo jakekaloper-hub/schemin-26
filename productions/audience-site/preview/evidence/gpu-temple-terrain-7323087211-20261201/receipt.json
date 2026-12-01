@@ -1,0 +1,122 @@
+{
+  "parent": "6f4b45104881c3dfeacc8866d97e52df324087eb",
+  "reservation": 7323087211,
+  "status": "CANDIDATE_NOT_APPROVED",
+  "publicationAuthorized": false,
+  "build": {
+    "file": "/private/tmp/cw-temple-terrain-7323087211.av9A5I/site-final/observer.html",
+    "bytes": 3272368,
+    "sha256": "5c384262491d4be81116d267637e32a6fe3ef7e0e2507027e690adf42795d4eb",
+    "sourceRevision": "6f4b45104881c3dfeacc8866d97e52df324087eb",
+    "sourceStateAsOf": "end_of_week_3_2026",
+    "originalJPEGs": 0,
+    "linkedLocations": 0,
+    "publicationAuthorized": false,
+    "renderer": "PINNED_THREE_R187_WITH_EXISTING_FALLBACK",
+    "geometry": "REGIONAL_CANDIDATE_NOT_APPROVED",
+    "visualAcceptance": "NOT_REVIEWED",
+    "dependencies": {
+      "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  },
+  "targeted": {
+    "tests": 7,
+    "pass": 7,
+    "fail": 0
+  },
+  "previewRegression": {
+    "tests": 895,
+    "pass": 895,
+    "fail": 0
+  },
+  "physicalJourney": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "templeHero": true,
+    "sourceRevision": "6f4b45104881c3dfeacc8866d97e52df324087eb",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 173,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": null,
+    "displayDensityObservations": [],
+    "candidateCaptures": [],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "mobileEmulationJourney": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "templeHero": true,
+    "sourceRevision": "6f4b45104881c3dfeacc8866d97e52df324087eb",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 192,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "touchPoints": 2,
+        "coarse": true
+      },
+      "tappedControls": [
+        "#motionToggle",
+        "#placesToggle",
+        "[data-place=\"LOC-COUNTRY-CLUB-JACKSON\"]",
+        "#openHistory",
+        "#historyBack",
+        "#inspectorWorld",
+        "#infoToggle",
+        "#demoLoss",
+        "#infoClose",
+        "#motionToggle"
+      ],
+      "physicalPhoneTest": false
+    },
+    "displayDensityObservations": [],
+    "candidateCaptures": [],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "comparisonManifestSha256": "c40a91b4f59f87698a1a40d0dfeeee4c03a28483df0a1c29dfafd6d6b27e65fa",
+  "bullpenRevision": "1f83af41da99eb9a5c6c56d3c35d9d48b49e64b5",
+  "bullpenParticipation": "inline contract application only; no independent agents",
+  "visualReview": "All three pairs inspected. Actual local terrain now grounds the temple base and tree surroundings; rear relief rises above channel terminus, but the isolated mound is conspicuous. Added understory is visible yet reads as a regular ornamental ring. Primitive architecture, broad flat terrain, floating adjacent sites and map-scale composition remain dominant; closer matched view exposes rather than solves the mismatch. NOT cinematic or substantial visual quality acceptance. Preserve as reversible partial structural checkpoint. Next materially different approach: a source-bound location-scale immersion presentation within existing renderer, with scene-local terrain, reference-backed detailed environment assets, vegetation silhouettes, atmospheric depth and a return to unchanged world map. Do not continue incremental cosmetic polishing of miniature, or scale this art to other locations until quality gate. No warmed-frame benchmark; mobile is touch emulation on same GPU, not physical phone or Temple-specific art review.",
+  "privateArtworkIncluded": false,
+  "canonicalWrites": false
+}

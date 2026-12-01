@@ -38,7 +38,7 @@ export function regionalSurfaceVariation(u,v){
   const fine=Math.sin(turn*(23*u+17*v)+.4)*Math.cos(turn*(19*u-21*v)+.2);
   return .60*broad+.25*mid+.15*fine;
 }
-export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,templeChannel=false}={}) {
+export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,templeChannel=false,templeTerrain=false,visualGround=height}={}) {
   const root=new THREE.Group(); root.name='Southern Wetlands · candidate environment';
   const locations=[],water=[],ambientMotion=[],materials=new Map(),geometries=new Set(),textures=new Set(); let disposed=false;
   // Shared illumination for the four unlit, animated Wetlands plant materials.
@@ -1623,6 +1623,51 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
     o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:'dense vegetation',
       heroStructuralCandidate:true,navigable:false,routeIds:[],principalCharacters:[]};
   }
+  function templeGroundCover(g){
+    // Source-described dense vegetation, anchored to the exact candidate
+    // terrain sampler. A single mesh of folded leaves and arching fronds,
+    // no new trees/landmarks, routes, imported assets or state assertions.
+    const material=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.82,side:THREE.DoubleSide});
+    materials.set('temple-hero-ground-cover',material);
+    const p=[],c=[],uv=[],ix=[],colors=['#2c4932','#3f6341','#507345','#647b47','#839453'].map(v=>new THREE.Color(v));
+    const rand=(a,b,d)=>{const n=Math.sin(a*127.1+b*311.7+d*74.7)*43758.5453;return n-Math.floor(n);};
+    const leaf=(x,y,z,angle,len,w,tilt,col)=>{
+      const dx=Math.cos(angle),dz=Math.sin(angle),a=p.length/3;
+      p.push(x,y,z,x+dx*len*.44-dz*w,y+tilt*.46,z+dz*len*.44+dx*w,
+        x+dx*len*.47,y+tilt*.55+w*.2,z+dz*len*.47,
+        x+dx*len,y+tilt,z+dz*len,
+        x+dx*len*.44+dz*w,y+tilt*.46,z+dz*len*.44-dx*w);
+      for(let k=0;k<5;k++){const cc=col.clone().multiplyScalar(k===2?1.05:k===0?.72:.9);c.push(cc.r,cc.g,cc.b);}
+      uv.push(0,.5,.44,0,.47,.5,1,.5,.44,1);ix.push(a,a+1,a+2,a+1,a+3,a+2,a+3,a+4,a+2,a+4,a,a+2);
+    };
+    const centers=[[-10.3,1],[-9.8,3.8],[-8.9,6.1],[-7.4,7.6],[-5.6,8.4],[-3.6,9],[-1.5,9.2],[.9,8.7],[3.6,8.2],[5.7,7.6],[7.3,6.3],[8.4,4.2],[8.9,1.4],[8.9,-1.4],[8.0,-3.5],[7,-5.7],[5.5,-7.4],[3.2,-8.7],[.7,-9.2],[-1.6,-9],[-3.8,-8.8],[-7.6,-7.4],[-9.2,-5.5],[-10.4,-3.6]];
+    centers.forEach(([x,z],k)=>{
+      const y=visualGround(g.position.x+x,g.position.z+z)-g.position.y;
+      if(!Number.isFinite(y))throw Error('INVALID_TEMPLE_GROUND_COVER');
+      const scale=.72+.56*rand(k,1,1);
+      for(let f=0;f<9;f++){
+        const a=f*2.399+k*.63,dx=Math.cos(a),dz=Math.sin(a);
+        const len=(.52+.62*rand(k,f,2))*scale;
+        for(let j=1;j<=10;j++){
+          const t=j/10,h=Math.sin(t*Math.PI*.85)*.60*scale;
+          const cx=x+dx*t*len,cz=z+dz*t*len,cy=y+h+.02;
+          for(const side of [-1,1]){
+            const size=(.075+.24*Math.sin(t*Math.PI))*scale;
+            leaf(cx,cy,cz,a+side*1.14,size,size*.32,.03*scale,colors[(k+f+j)%colors.length]);
+          }
+        }
+        // Broad, rising basal leaves intermingle with finer fern silhouettes.
+        leaf(x,y+.025,z,a,len*.72,.12*scale,.34*scale,colors[(k+f)%colors.length]);
+      }
+    });
+    const geo=new THREE.BufferGeometry();
+    geo.setAttribute('position',new THREE.Float32BufferAttribute(p,3));
+    geo.setAttribute('color',new THREE.Float32BufferAttribute(c,3));
+    geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
+    geo.setIndex(ix);geo.computeVertexNormals();geo.computeBoundingSphere();
+    const o=mesh(g,geo,material,0,0,0);o.name=geo.name='Temple terrain-grounded layered understory';
+    o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:'dense vegetation',navigable:false,routeIds:[],principalCharacters:[]};
+  }
   function temple(g){
     // Source-supported raised stone temple, vegetation and falling water; exact forms are candidates.
     if(templeHero)templeHeroLandforms(g);
@@ -2949,7 +2994,7 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
     box(g,0,0,6,1.4,.025,.5,mat('#806f4c'));
   }
   const builders={'LOC-TDS-WATERFALL-TEMPLE':temple,'LOC-MUD-DOGS-SWAMP':swamp,'LOC-COUNTRY-CLUB-JACKSON':estate};
-  for(const p of bindings){if(!builders[p.id])continue;const g=new THREE.Group();g.name=p.id;g.userData={locationId:p.id,visualAuthority:'CANDIDATE_NOT_APPROVED',stateResolution:'UNRESOLVED_NOT_CURRENT_STATE',principalCharacters:[]};g.position.set(p.anchor[0],Math.max(.65,height(p.anchor[0],p.anchor[2])),p.anchor[2]);builders[p.id](g);root.add(g);locations.push({id:p.id,group:g,sourceStatus:p.canonStatus});}
+  for(const p of bindings){if(!builders[p.id])continue;const g=new THREE.Group();g.name=p.id;g.userData={locationId:p.id,visualAuthority:'CANDIDATE_NOT_APPROVED',stateResolution:'UNRESOLVED_NOT_CURRENT_STATE',principalCharacters:[]};g.position.set(p.anchor[0],Math.max(.65,height(p.anchor[0],p.anchor[2])),p.anchor[2]);builders[p.id](g);root.add(g);if(p.id==='LOC-TDS-WATERFALL-TEMPLE'&&templeHero&&templeChannel&&templeTerrain){const context=new THREE.Group();context.name='Temple local ground-cover context';context.position.copy(g.position);templeGroundCover(context);root.add(context);}locations.push({id:p.id,group:g,sourceStatus:p.canonStatus});}
   return {root,locations,water,worldMutationAllowed:false,principalCharacters:[],
     setAmbientLight(strength){if(!disposed)ambientLight.value=strength;},
     tick(time,{paused=false}={}){if(disposed||paused)return;if(!Number.isFinite(time))throw Error('INVALID_ANIMATION_TIME');syncFloatingContactSites(time);for(const w of water)w.material.uniforms.uTime.value=time;for(const m of ambientMotion)m.uniforms.uTime.value=time;},

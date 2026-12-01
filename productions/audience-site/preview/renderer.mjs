@@ -123,7 +123,34 @@ export function assertShadowFramebufferReady(gl,framebuffer){
  }
 }
 
-export function buildWorldGeometry(bindings,grid=200,treeCount=4300,{skipLandmarkIds=[],waterCellSize=16}={}){
+// Opt-in presentation relief only. The original height provider, Atlas anchors,
+ // routes and water remain untouched. A bounded rear escarpment and grounded
+ // approach integrate the inherited Temple geometry with the surrounding land.
+export function templeVisualRelief(x,z,base){
+ const smooth=(a,b,v)=>{const t=clamp((v-a)/(b-a),0,1);return t*t*(3-2*t);};
+ const r=Math.hypot(x,z),weight=1-smooth(8.5,11.7,r);
+ if(weight===0)return base;
+ const undulation=.12*Math.sin(x*.83+z*.31)+.08*Math.cos(z*1.2-x*.43);
+ const raised=.18+undulation+.65*gauss(x,z,5.7,-4.8,3.0,3.5)+.42*gauss(x,z,3.6,7.3,3.8,2.7);
+ let desired=Math.max(base,raised);
+ // A low, continuous terrace supports the existing foundation and stair foot.
+ const foundation=1-smooth(0,.85,Math.max(Math.abs(x-1)-4.5,Math.abs(z+.8)-3.5,0));
+ const approach=1-smooth(0,1.2,Math.max(Math.abs(x-1)-2.5,Math.abs(z-4.5)-2.0,0));
+ desired=mix(desired,-.035,Math.max(foundation,approach));
+ // Keep the original plunge-water footprint and immediate wet banks clear.
+ const basin=Math.hypot((x+5.8)/3.8,(z-3)/2.8);
+ desired=mix(desired,Math.min(base,.12),1-smooth(.97,1.47,basin));
+ // Extend the rock mass behind the inherited channel, never into its open crest.
+ const rear=smooth(5.10,6.05,-z)*gauss(x,z,-6.1,-6.8,3.35,2.3);
+ desired=Math.max(desired,9.35*rear);
+ // Preserve exposed trunk bases in the existing candidate stand.
+ for(const [tx,tz] of [[-10,-1],[-9,5],[-2,-6],[6,-4],[7,1],[6,6],[-2,7]]){
+  const a=1-smooth(.18,.95,Math.hypot(x-tx,z-tz));
+  desired=mix(desired,-.025,a);
+ }
+ return mix(base,desired,weight);
+}
+export function buildWorldGeometry(bindings,grid=200,treeCount=4300,{skipLandmarkIds=[],waterCellSize=16,templeTerrain=false}={}){
  if(waterCellSize!==8&&waterCellSize!==16)throw Error('INVALID_WATER_CELL_SIZE');
  const rand=rng(20261115),mesh=new MeshBuilder(),water=new MeshBuilder();
  function height(x,z){let h=rawHeight(x,z);for(const p of bindings){const d=Math.hypot(x-p.anchor[0],z-p.anchor[2]);if(d<3.2)h=mix(h,Math.max(2.6,rawHeight(p.anchor[0],p.anchor[2])),Math.pow(1-d/3.2,.6));}return h;}
@@ -139,12 +166,50 @@ export function buildWorldGeometry(bindings,grid=200,treeCount=4300,{skipLandmar
   terrainVertices.set(key,vertex);
   return vertex;
  }
- for(let ix=0;ix<N;ix++)for(let iz=0;iz<N;iz++){
-  const a=terrainVertex(ix,iz),b=terrainVertex(ix+1,iz),
-   c=terrainVertex(ix+1,iz+1),d=terrainVertex(ix,iz+1);
+ const templeAnchor=templeTerrain?bindings.find(p=>p.id==='LOC-TDS-WATERFALL-TEMPLE')?.anchor:null;
+ const templeBase=templeAnchor?Math.max(.65,height(templeAnchor[0],templeAnchor[2])):0;
+ // Refine only cells intersecting the candidate's local envelope. At the
+ // envelope edge, use the exact original triangle plane, avoiding overlaps,
+ // a floating patch or changes to untouched terrain.
+ function coarseHeight(x,z){
+  const gx=clamp((x+110)/step,0,N-1e-8),gz=clamp((z+110)/step,0,N-1e-8);
+  const ix=Math.floor(gx),iz=Math.floor(gz),u=gx-ix,v=gz-iz;
+  const a=terrainVertex(ix,iz).position[1],b=terrainVertex(ix+1,iz).position[1],
+    c=terrainVertex(ix+1,iz+1).position[1],d=terrainVertex(ix,iz+1).position[1];
+  return u>=v?a+(b-a)*u+(c-b)*v:a+(d-a)*v+(c-d)*u;
+ }
+ function visualHeight(x,z){
+  const base=coarseHeight(x,z);
+  return templeBase+templeVisualRelief(x-templeAnchor[0],z-templeAnchor[2],base-templeBase);
+ }
+ function fineVertex(x,z){
+  const y=visualHeight(x,z),normal=norm([visualHeight(x-.15,z)-visualHeight(x+.15,z),.30,visualHeight(x,z-.15)-visualHeight(x,z+.15)]);
+  const lx=x-templeAnchor[0],lz=z-templeAnchor[2],local=y-templeBase;
+  const weight=clamp((11.7-Math.hypot(lx,lz))/3.2,0,1);
+  const slope=clamp((1-normal[1])*1.6,0,1);
+  const grain=fbm(lx*.67,lz*.67);
+  const rockWeight=weight*clamp(Math.max(slope*.83,(local-1.8)/5),0,1);
+  const soilWeight=weight*(1-rockWeight)*clamp((grain-.33)*1.3,0,.48);
+  const color=terrainColor(x,y,z).map((v,i)=>mix(mix(v,[.40,.43,.34][i],soilWeight),[.45,.46,.40][i]*(.82+.32*grain),rockWeight));
+  return {position:[x,y,z],normal,color};
+ }
+ function emit(a,b,c,d){
   mesh.triSmooth(a.position,c.position,b.position,a.color,a.normal,c.normal,b.normal,c.color,b.color);
   mesh.triSmooth(a.position,d.position,c.position,a.color,a.normal,d.normal,c.normal,d.color,c.color);
  }
+ for(let ix=0;ix<N;ix++)for(let iz=0;iz<N;iz++){
+  const a=terrainVertex(ix,iz),b=terrainVertex(ix+1,iz),
+   c=terrainVertex(ix+1,iz+1),d=terrainVertex(ix,iz+1);
+  const x=a.position[0],z=a.position[2];
+  if(templeAnchor&&Math.hypot(x+step/2-templeAnchor[0],z+step/2-templeAnchor[2])<11.7+step*Math.SQRT1_2){
+   const n=4,vertices=[];
+   for(let i=0;i<=n;i++)for(let j=0;j<=n;j++)vertices.push(fineVertex(x+i*step/n,z+j*step/n));
+   for(let i=0;i<n;i++)for(let j=0;j<n;j++){
+    const k=i*(n+1)+j;emit(vertices[k],vertices[k+n+1],vertices[k+n+2],vertices[k+1]);
+   }
+  }else emit(a,b,c,d);
+ }
+ const terrainVertexCount=mesh.values.length/9;
  const stone=[.63,.60,.49],roof=[.23,.27,.25],gold=[.57,.43,.22],chalk=[.82,.77,.61];
  function house(x,y,z,w=2,h=1.6,d=2,color=stone){mesh.box(x,y,z,w,h,d,color);mesh.roof(x,y+h,z,w*1.1,h*.65,d*1.1,roof);}
  function tower(x,y,z,h=4){mesh.box(x,y,z,1.2,h,1.2,stone);for(let i=0;i<4;i++)mesh.box(x+(i%2-.5)*.85,y+h,z+(Math.floor(i/2)-.5)*.85,.32,.35,.32,chalk);}
@@ -170,7 +235,7 @@ export function buildWorldGeometry(bindings,grid=200,treeCount=4300,{skipLandmar
  for(let x=-320;x<320;x+=waterCellSize)for(let z=-320;z<320;z+=waterCellSize)
   water.quad([x,-.4,z],[x,-.4,z+waterCellSize],[x+waterCellSize,-.4,z+waterCellSize],[x+waterCellSize,-.4,z],[.115,.29,.31]);
 
-return {mesh,water,height};
+return {mesh,water,height,terrainVertexCount,visualTerrainHeight:templeAnchor?visualHeight:height};
 }
 /** Compatibility adapters receive viewport client coordinates from the observer,
  * while their projection and hit radius are expressed in canvas CSS pixels. */

@@ -52,8 +52,9 @@ test('only pre-existing terrain color changes, without geometry, normals, later 
 });
 test('the only live call is keyed to the exact source ID and first terrain-grid triangles',()=>{
  assert.match(source,/const swampBinding=bindings\.find\(b=>b\.id==='LOC-MUD-DOGS-SWAMP'\)/);
- assert.match(source,/if\(swampBinding\)applyWetlandGroundContact\(geometry,swampBinding\.anchor,terrainGrid\*terrainGrid\*6\)/);
+ assert.match(source,/if\(swampBinding\)applyWetlandGroundContact\(geometry,swampBinding\.anchor,terrainVertexCount\)/);
  assert.match(source,/const terrainGrid=160/);
+ assert.match(source,/terrainVertexCount=terrainGrid\*terrainGrid\*6/);
  assert.match(source,/const swampSite=regional\.locations\.find\(l=>l\.id==='LOC-MUD-DOGS-SWAMP'\)/);
  assert.doesNotMatch(wetlandGroundContactWeight.toString()+applyWetlandGroundContact.toString(),/Math\.random|Date\(|fetch\(|uStorm|weather|worldState/);
 });

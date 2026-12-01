@@ -338,7 +338,7 @@ export function createWetlandWaterHaze(THREE){
  points.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',locationId:'LOC-MUD-DOGS-SWAMP',sourceEnvironment:['existing swamp water disc'],waterAndWeatherAuthority:'NONE',navigable:false};
  return points;
 }
-export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeometry,buildRegionalAssets,buildAtlasSiteAssets=null,atlasSiteIds=[],onContextLost=()=>{}}={}){
+export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeometry,buildRegionalAssets,buildAtlasSiteAssets=null,atlasSiteIds=[],templeTerrain=false,onContextLost=()=>{}}={}){
  if(!THREE||typeof buildWorldGeometry!=='function'||typeof buildRegionalAssets!=='function')throw Error('RENDERER_DEPENDENCY_REQUIRED');
  const context=canvas.getContext('webgl2',{alpha:false,antialias:true,powerPreference:'low-power'});
  if(!context)throw Error('WEBGL2_UNAVAILABLE');
@@ -354,23 +354,29 @@ export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeomet
  sun.shadow.mapSize.set(quality.shadowSize,quality.shadowSize);Object.assign(sun.shadow.camera,{left:-140,right:140,top:140,bottom:-140,near:1,far:420});sun.shadow.bias=-.00035;sun.shadow.normalBias=.1;scene.add(sun);scene.add(sun.target);
  const specialIds=['LOC-TDS-WATERFALL-TEMPLE','LOC-MUD-DOGS-SWAMP','LOC-COUNTRY-CLUB-JACKSON',...(buildAtlasSiteAssets?atlasSiteIds:[])];
  const terrainGrid=160;
- const {mesh,water:oldWater,height}=buildWorldGeometry(bindings,terrainGrid,2600,{skipLandmarkIds:specialIds});
+ const {mesh,water:oldWater,height,terrainVertexCount=terrainGrid*terrainGrid*6,visualTerrainHeight=height}=buildWorldGeometry(bindings,terrainGrid,2600,{skipLandmarkIds:specialIds,templeTerrain});
  const geometry=new THREE.BufferGeometry(),interleaved=new THREE.InterleavedBuffer(new Float32Array(mesh.values),9);
  const color=new THREE.Color();for(let i=0;i<interleaved.array.length;i+=9){color.setRGB(interleaved.array[i+6],interleaved.array[i+7],interleaved.array[i+8],THREE.SRGBColorSpace);interleaved.array[i+6]=color.r;interleaved.array[i+7]=color.g;interleaved.array[i+8]=color.b;}
  geometry.setAttribute('position',new THREE.InterleavedBufferAttribute(interleaved,3,0));geometry.setAttribute('normal',new THREE.InterleavedBufferAttribute(interleaved,3,3));geometry.setAttribute('color',new THREE.InterleavedBufferAttribute(interleaved,3,6));
  const swampBinding=bindings.find(b=>b.id==='LOC-MUD-DOGS-SWAMP');
- if(swampBinding)applyWetlandGroundContact(geometry,swampBinding.anchor,terrainGrid*terrainGrid*6);
+ if(swampBinding)applyWetlandGroundContact(geometry,swampBinding.anchor,terrainVertexCount);
  geometry.computeBoundingSphere();
  applyTerrainPlanarUVs(THREE,geometry);
  const terrainTexture=createTerrainSurfaceTexture(THREE);
  const terrainNormalTexture=createTerrainSurfaceNormalTexture(THREE);
  const terrainMaterial=new THREE.MeshStandardMaterial({map:terrainTexture,normalMap:terrainNormalTexture,normalScale:new THREE.Vector2(.7,.7),vertexColors:true,roughness:.93,side:THREE.DoubleSide});
  const terrain=new THREE.Mesh(geometry,terrainMaterial);terrain.castShadow=true;terrain.receiveShadow=true;terrain.name='Atlas-aligned provisional terrain';scene.add(terrain);mesh.values=null;oldWater.values=null;
- const regional=buildRegionalAssets(THREE,bindings,height);scene.add(regional.root);
+ const regional=buildRegionalAssets(THREE,bindings,height,visualTerrainHeight);scene.add(regional.root);
  const atlasSites=buildAtlasSiteAssets?buildAtlasSiteAssets(THREE,bindings,height):null;if(atlasSites)scene.add(atlasSites.root);
  const siteLocations=[...regional.locations,...(atlasSites?.locations||[])];
  const siteIds=siteLocations.map(l=>l.id);if(new Set(siteIds).size!==siteIds.length)throw Error('DUPLICATE_RENDERED_SITE');
  const framesBySite=siteViewFrames(THREE,siteLocations);
+ // The candidate gets a closer, lower spectator arrival without changing
+ // the underlying anchor or history return mechanism.
+ if(templeTerrain&&framesBySite['LOC-TDS-WATERFALL-TEMPLE']){
+  const frame=framesBySite['LOC-TDS-WATERFALL-TEMPLE'];
+  frame.distance*=.78;frame.pitch=.39;frame.target[1]-=.7;
+ }
  const batches=siteLocations.flatMap(l=>batchStaticGeometry(THREE,l.group).geometries);
  const templeMist=regional.locations.find(l=>l.id==='LOC-TDS-WATERFALL-TEMPLE')?.group.getObjectByName('Candidate waterfall plunge mist');
  const swampSite=regional.locations.find(l=>l.id==='LOC-MUD-DOGS-SWAMP');

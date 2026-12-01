@@ -271,7 +271,7 @@ rebuilds the escarpment, bank, and branching vegetation around the source
 Temple. The current opt-in adds a continuous tapered upstream channel whose
 crest matches the inherited falling sheet, adjoining rocky shoulders, and an
 irregular receiving basin with a coordinated terrain skirt. The previous
-integrated hero is retained at `templeHero=previous` for direct comparison. All geometry remains CANDIDATE_NOT_APPROVED; this does not establish
+integrated hero is retained at `templeHero=previous`, and the channel-only hero at `templeHero=channel`. The current opt-in also tessellates the bounded Temple-local terrain, integrates the rear relief and ground contact, adds terrain-sampled understory, and uses a closer, lower arrival frame. The original height/anchor provider and other location frames are unchanged. All geometry remains CANDIDATE_NOT_APPROVED; this does not establish
 new canon or a final cinematic environment.
 
 ```sh
@@ -281,9 +281,10 @@ node productions/audience-site/preview/tools/temple-hero-comparison.mjs /tmp/com
 
 Set `CW_TEMPLE_COMPARE_PREVIOUS=1` on the comparison command to use the
 previous integrated hero rather than the original default as the baseline.
+Set `CW_TEMPLE_COMPARE_CHANNEL=1` to compare with the immediate channel-only predecessor and include a third, closer matched view.
 The second command requires a new destination and a physical WebGL2 Chrome
 host. It creates a temporary evidence-only frame-control fixture, captures
-two exact poses at the same viewport, fixed Eastern noon and water phase
+two (or three in channel-comparison mode) exact poses at the same viewport, fixed Eastern noon and water phase
 for baseline and hero, and writes hashes, observed GPU and sampled renderer
 counts. This fixture is never a production build or public release. The
 counts may include shadow refreshes and are not a warmed-frame benchmark.
