@@ -2183,10 +2183,10 @@ export function buildRegionalAssets(THREE, bindings, height) {
   function sculptJacksonAutumnGroveCrown(crown,treeIndex,lobeIndex){
     // Recess only the EXISTING folio-referenced crowns; never enlarge their original silhouette.
     // Illustrative leaf-cluster relief is not a permanent-season or botanical canon assertion.
-    const geometry=crown.geometry,p=geometry.getAttribute('position');
+    const geometry=crown.geometry,p=geometry.getAttribute('position'),colors=[];
     for(let k=0;k<p.count;k++){
       const x=p.getX(k),y=p.getY(k),z=p.getZ(k),radius=Math.hypot(x,y,z);
-      if(radius<1e-8)continue;
+      if(radius<1e-8){colors.push(.8,.8,.8);continue;}
       const azimuth=Math.atan2(z,x);
       const wave=.72*Math.sin(azimuth*8.5+treeIndex*.61+lobeIndex*.37)
         +.28*Math.cos(y*9.2+treeIndex*.27-lobeIndex*.44);
@@ -2194,8 +2194,18 @@ export function buildRegionalAssets(THREE, bindings, height) {
       const midCrown=1-Math.pow(Math.abs(y)/radius,4);
       const inset=.082*(.26+.74*midCrown)*scallop;
       p.setXYZ(k,x*(1-inset),y*(1-inset),z*(1-inset));
+      // Broad leaf-cluster reflectance with finer variation; Cartesian
+      // coordinates keep duplicate triangle vertices and poles continuous.
+      // Modulate the five inherited autumn tones, not their material identity.
+      const phase=treeIndex*.61+lobeIndex*.37;
+      const sunward=.5+.5*y/radius;
+      const cluster=.5+.5*Math.sin(4.8*x+3.1*z+phase)*Math.cos(4.2*y-2.5*z);
+      const grain=.5+.5*Math.sin(11*x+7*y-phase)*Math.cos(9*z-6*y);
+      const tone=.68+.15*sunward+.10*cluster+.07*grain;
+      colors.push(tone,tone*(.94+.06*sunward),tone*(.90+.10*cluster));
     }
     p.needsUpdate=true;
+    geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
     geometry.name='Candidate Jackson inward-scalloped autumn crown';
     smoothSculptedCrownNormals(geometry);
     crown.name='Candidate Jackson inward-scalloped autumn crown';
@@ -2611,6 +2621,8 @@ export function buildRegionalAssets(THREE, bindings, height) {
     // Irregular tree crowns echo the historical folio's autumn grove, without
     // asserting permanent season, tree species, or exact tree coordinates.
     const amber=[mat('#b77d39'),mat('#d1a052'),mat('#ad5937'),mat('#934d35'),mat('#a6a04b')];
+    // These five material slots are exclusive to the existing autumn crowns.
+    for(const m of amber)m.vertexColors=true;
     const grove=[[-9,-3,1.1],[-9,3,1.0],[-9,9,.9],[-5,11,1.08],[1,11,1.17],[10,1,1.05],[9,-4,1.25],[3,-8,.95],[-4,-8,1.12]];
     grove.forEach(([x,z,scale],i)=>{
       const y=0,h=(2.5+.24*(i%3))*scale;

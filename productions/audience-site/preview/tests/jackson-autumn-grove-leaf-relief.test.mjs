@@ -114,3 +114,42 @@ test('historical calm and explicit pause keep independent ordinary pond/swamp/Te
   a.dispose();a.dispose();a.tick(20);
   assert.equal(disposals,1);assert.equal(JSON.stringify(bindings),source);
 });
+
+test('Jackson autumn crowns carry bounded continuous leaf-cluster reflectance through the five existing batches',()=>{
+  const a=build(),b=build(),first=crowns(a),second=crowns(b),g=estate(a);
+  const materials=new Set(first.map(o=>o.material)),samples=new Map();
+  assert.equal(materials.size,5);
+  let count=0,min=1,max=0;
+  for(let i=0;i<first.length;i++){
+    const o=first[i],p=o.geometry.getAttribute('position'),c=o.geometry.getAttribute('color');
+    assert.ok(o.material.vertexColors&&c,'each inherited crown needs actual vertex reflectance');
+    assert.equal(c.count,p.count);assert.equal(c.itemSize,3);
+    assert.deepEqual(c.array,second[i].geometry.getAttribute('color').array);
+    const seen=new Map();let localMin=1,localMax=0;
+    for(let j=0;j<c.count;j++){
+      const rgb=[c.getX(j),c.getY(j),c.getZ(j)];
+      assert.ok(rgb.every(v=>Number.isFinite(v)&&v>=.60&&v<=1));
+      const tone=rgb[0];localMin=Math.min(localMin,tone);localMax=Math.max(localMax,tone);
+      const key=[p.getX(j),p.getY(j),p.getZ(j)].map(v=>Math.round(v*1e5)).join(',');
+      if(seen.has(key))rgb.forEach((v,k)=>assert.ok(Math.abs(v-seen.get(key)[k])<1e-5,'no face-edge color seam'));
+      else seen.set(key,rgb);
+    }
+    assert.ok(localMax-localMin>.14,'broad intra-lobe contrast must survive coarse viewing');
+    count+=c.count;min=Math.min(min,localMin);max=Math.max(max,localMax);
+    if(!samples.has(o.material))samples.set(o.material,[]);
+    samples.get(o.material).push(...c.array);
+  }
+  assert.ok(max-min>.19);assert.ok(count>20000);
+  for(const loc of a.locations.filter(l=>l.id!==ids[0]))
+    loc.group.traverse(o=>assert.ok(!materials.has(o.material),'no shared color slot outside Jackson'));
+  const batch=batchStaticGeometry(THREE,g);
+  for(const material of materials){
+    const meshes=g.children.filter(o=>o.isMesh&&o.material===material);
+    assert.equal(meshes.length,1,'one batch per existing tone');
+    const c=meshes[0].geometry.getAttribute('color');
+    assert.deepEqual(c.array,Float32Array.from(samples.get(material)));
+  }
+  console.log(JSON.stringify({crownVertices:count,redMin:min,redMax:max,opaqueBatches:materials.size}));
+  for(const geo of batch.geometries)geo.dispose();
+  a.dispose();b.dispose();
+});
