@@ -1,5 +1,5 @@
 {
-  "state": "REPOSITORY_SOURCE_READY__HOST_ATTACHMENT_REQUIRED",
+  "state": "REPOSITORY_SOURCE_READY__EXACT_ATLAS_AND_HOST_ATTACHMENT_REQUIRED",
   "authority": "Public Schemin-26 GitHub repository; this manifest references canonical tracked bytes without duplicating them. Local working copies are disposable.",
   "request_id": "W12-P01-RECOVERY-A",
   "subject": "CHAR-AUSTIN-BYARS",
@@ -9,7 +9,7 @@
   "source_packet_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/png-preflight-packets.json",
   "source_packet_sha256": "9a5157bd6589a9cb1ee8e20437525117522f8ebc9c20450ecbc50f55ad406f3e",
   "prompt_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/p01-sentinel/P01-SENTINEL-PROMPT.txt",
-  "prompt_sha256": "cedca99f571edf01070b0b811188f769c94ddca3cc66e7506746b0550272a9cf",
+  "prompt_sha256": "4a578854c47adc31278b1b90f436941b039be64069782910956e5c72b37d870c",
   "references": [
     {
       "role": "primary_identity",
@@ -33,5 +33,7 @@
   ],
   "provider_attachment_verified": false,
   "provider_submission_allowed": false,
-  "official_render_authorized": false
+  "official_render_authorized": false,
+  "effective_visual_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/effective-visual-render-inputs.json",
+  "effective_visual_sha256": "c4b18adf3d3e06e627c96fde5a5d509eed81c387539ba643f15ed441dd4b98c5"
 }

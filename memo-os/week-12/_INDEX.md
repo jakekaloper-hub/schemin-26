@@ -6,6 +6,10 @@
 **Founder direction:** Thanksgiving creative identity; continuous midweek preproduction; preserve existing approvals and use native 1080×1920 PNG masters.
 **Previous issue:** [Week 11 source index](../week-11/_INDEX.md). Founder reports completion; publication identity and physical/logical folio reconciliation remain separate.
 
+## December 1 · Full-issue visual recovery — current art handoff
+
+[34 effective visual render inputs](production-evidence/resume-2026-12-01/editorial-closure/effective-visual-render-inputs.json) · [Page-specific commissions and source benchmarks](production-evidence/resume-2026-12-01/editorial-closure/visual-commissions.json) · [Recovery disposition](production-evidence/resume-2026-12-01/editorial-closure/full-visual-recovery-receipt.json). These extend the current exact-copy packets, replace generic visual directions and bind P01 to the same proposed public scene as P23. All rendering remains held; these are not final visual clearances.
+
 ## December 1 · GitHub-first PNG handoff
 
 [Start here — P01 sentinel](production-evidence/resume-2026-12-01/editorial-closure/p01-sentinel/README.md) · [Exact prompt](production-evidence/resume-2026-12-01/editorial-closure/p01-sentinel/P01-SENTINEL-PROMPT.txt) · [Manifest and canonical references](production-evidence/resume-2026-12-01/editorial-closure/p01-sentinel/MANIFEST.json). Public GitHub is the authoritative production source; local folders are reconstructable caches. No provider submission or native approval inferred.

@@ -1,0 +1,1799 @@
+{
+  "schema": "schemin.week12.visual.commissions.v1",
+  "status": "34_PAGE_SPECIFIC_PRODUCER_COMMISSIONS__GENERATION_HOLD",
+  "source_preflight": {
+    "path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/png-preflight-packets.json",
+    "sha256": "9a5157bd6589a9cb1ee8e20437525117522f8ebc9c20450ecbc50f55ad406f3e"
+  },
+  "source_atlas": {
+    "path": "memo-os/week-12/W12_ATLAS_LOCATION_CONTINUITY_GATE_2026-11-30.json",
+    "sha256": "6d75a030e907f849c015a1b00b69a723f1912939445109119c32b0a89a88630f"
+  },
+  "source_copy": {
+    "path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/complete-reader-copy.json",
+    "sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813"
+  },
+  "visual_benchmarks": [
+    {
+      "path": "memo-os/week-9/production-evidence/convergence-2026-11-09/week8-contact-1.jpg",
+      "sha256": "ef8cd893c15c18ca038593891f2b1d74048716af2d855306f7bb025f7f067fa7"
+    },
+    {
+      "path": "memo-os/week-9/production-evidence/convergence-2026-11-09/week8-contact-2.jpg",
+      "sha256": "bab91c478b464ae8c3f93b43c6f0e9ccc9afee735c733c6481a97fc56ad26587"
+    },
+    {
+      "path": "memo-os/week-11/preproduction/portrait-rank-proofs-20261124/phone/F05.png",
+      "sha256": "fb8f26ff603c7a92bdca2f5dc9de6e7659db4b08897abbc59a42dc0f14d01f4d"
+    },
+    {
+      "path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/week10-published-page-benchmark.jpg",
+      "sha256": "d6231c0438e08b6a3b71fde84ddb9347969ce3d5665bc03e0e05f65060b75e26"
+    },
+    {
+      "path": "memo-os/week-11/WEEK10_NATIVE_PNG_REFERENCE_MAP.json",
+      "sha256": "37d34421dea6c791b731ba257ab371209f7b191d2240c0e0d3469888fbd0f70a"
+    }
+  ],
+  "benchmark_scope": "Visually inspected actual published Week 8 contact sheets and ten physical Week 10 pages (1,2,5,7,15,19,27,29,33,34), derived from a 35-page PDF whose SHA256 matches the existing Week11 source map. Also inspected Week11 internal portrait-ranking phone proof. Complete published Week9 raster set was not found; its production contracts remain available but are not a direct visual benchmark.",
+  "global_shell": "UNSELECTED",
+  "publication_authorized": false,
+  "pages": [
+    {
+      "page_id": "W12-P01",
+      "page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
+      "visual_family": "Cover reveal",
+      "visual_direction": "P23 later public reveal, foreground Belt Keeper holds separate strip and card, middle records desk, rear map wall in existing League Chamber proposal. Tight medium portrait with both hands and Belt legible; no throne, tribunal banners, castle, or unrelated architecture.",
+      "lettering_direction": "Portrait hero; reserved masthead/deck above and exact body plus separate Week12 result below. Scorecard and removable strip are individually typeset; no generated numerals.",
+      "continuity_rule": "P23 public-reveal scene key; not the private archive.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "role": "primary_identity",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "role": "approved_presentation",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3"
+        },
+        {
+          "role": "Commissioner_correction",
+          "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png",
+          "sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade"
+        }
+      ],
+      "source_selected_shots": [],
+      "location": {
+        "scene_key": "G05-LATER-PUBLIC-REVEAL",
+        "location_parent": "LOC-LEAGUE-CHAMBER",
+        "region": "REG-CENTRAL-BASIN",
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-LEAGUE-CHAMBER/CARD.json",
+          "sha256": "54dea38ead7662dfe7dbf3b36e0118f27f1b1ff729c56d640ad32a7d43e8282e"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-LEAGUE-CHAMBER/STRUCTURAL_PLATE.svg",
+          "sha256": "90454ae21c882d34a41384468e6916f83c2334df4ab59a107544264fc7f58f28"
+        },
+        "landmarks": [
+          "records desk",
+          "map wall"
+        ],
+        "status": "EXISTING_PROVISIONAL_PARENT__EXACT_SITE_AND_CINEMATIC_REFERENCE_UNAPPROVED",
+        "temporal_boundary": "Later than private archive. No private negotiation or envelope visible. No tribunal banners, royal throne, invented civic institution or extrapolated building geometry.",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "shared_public_scene_with": "W12-P23"
+    },
+    {
+      "page_id": "W12-P02",
+      "page_source_sha256": "2f471ece9b308c17f9587034b943060c9227e4471b57c18b75affcc7c6dbff9f",
+      "visual_family": "Opening Drive",
+      "visual_direction": "Editorial tableau of six separated memory vignettes, each cropped from its own eventually approved matchup scene; empty plate/receipt, towel, scorecard as distinct inserts, never a fabricated shared banquet location.",
+      "lettering_direction": "Masthead, issue title and generous full manuscript band; vignettes support prose without duplicating all results.",
+      "continuity_rule": "Use actual selected scene crops only after acceptance; no new cast or joint location.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P03",
+      "page_source_sha256": "241e2ba64264588bb22e6c108922445a1241103d8c63ce449a64f34b67cac90a",
+      "visual_family": "Editorial note",
+      "visual_direction": "Still life of paper and pen on neutral unlocated desk; no signature, no identifiable owner or fictional Commissioner portrait.",
+      "lettering_direction": "Quiet editorial typography, full unsigned Sports Desk copy, byline as Sports Desk only. Large body lettering and generous margin.",
+      "continuity_rule": "Editorial alternative awaiting approval.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P04",
+      "page_source_sha256": "5f000a8446ab51a00b8e2f289fc42e5158f3640feb75d685b11dcd4ab017b81c",
+      "visual_family": "Final results board",
+      "visual_direction": "Six horizontal matchup rows grouped by matchup, using each team full name and precise points; neutral thin editorial separators rather than invented landscape.",
+      "lettering_direction": "Dominant six-row scoreboard, distinct winner emphasis by typographic weight, headline plus concise editorial body.",
+      "continuity_rule": "All 6 source results; no generated lettering.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P05",
+      "page_source_sha256": "c12dcca2fb1400cae7238631c15af9bf2e179d32723808269667f8c263fd0d3a",
+      "visual_family": "Rank portraits 1–6",
+      "visual_direction": "Six separate portrait crops in current rank order; each portrait stays inside its own frame, no generated merged team montage.",
+      "lettering_direction": "Six horizontal rank cards: portrait, full name, record, movement and reason. Current manuscript retained; compare Week11 F05.",
+      "continuity_rule": "Rank order proposed, six verified existing presentation crops; D0nkey K0ng four-hoof conflict remains relevant to any new portrait.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "portrait_rows": [
+        {
+          "team": "His Majesty's Blood",
+          "rank": 1,
+          "character_id": "CHAR-AUSTIN-BYARS"
+        },
+        {
+          "team": "Dr. Duckhook",
+          "rank": 2,
+          "character_id": "CHAR-ZACH-WILSON"
+        },
+        {
+          "team": "Slob on my Dobb",
+          "rank": 3,
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD"
+        },
+        {
+          "team": "D0nkey K0ng",
+          "rank": 4,
+          "character_id": "CHAR-WILSON-LOOK"
+        },
+        {
+          "team": "Seven Deadly Chins",
+          "rank": 5,
+          "character_id": "CHAR-BEN-WHIPPLE"
+        },
+        {
+          "team": "Three Dreaded Snake",
+          "rank": 6,
+          "character_id": "CHAR-PHILLIP-PITTS"
+        }
+      ]
+    },
+    {
+      "page_id": "W12-P06",
+      "page_source_sha256": "b1d6e2ca23aa8ad4a5ddf0a7b6413e1e7a7b0f72f689eca8aaf7865014305300",
+      "visual_family": "Rank portraits 7–12",
+      "visual_direction": "Six separate portrait crops in current rank order; no inferred new poses or group gathering.",
+      "lettering_direction": "Mirror P05 row grid with six full names, records, movement, rationale and current prose; no repeated owner.",
+      "continuity_rule": "Rank order proposed; six verified existing presentation crops.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-DAVID-BABB",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "authority": "APPROVED_PRESENTATION_CROP_FOR_LAYOUT_ONLY",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "portrait_rows": [
+        {
+          "team": "El Niño",
+          "rank": 7,
+          "character_id": "CHAR-MANNING-WELTY"
+        },
+        {
+          "team": "The Chili Cheesers",
+          "rank": 8,
+          "character_id": "CHAR-BRANDON-PRYOR"
+        },
+        {
+          "team": "Red Leopards",
+          "rank": 9,
+          "character_id": "CHAR-KEVIN-ZEEK"
+        },
+        {
+          "team": "The LLC",
+          "rank": 10,
+          "character_id": "CHAR-DAVID-BABB"
+        },
+        {
+          "team": "ObiWan Jacoby",
+          "rank": 11,
+          "character_id": "CHAR-JAKE-KALOPER"
+        },
+        {
+          "team": "Mud Dogs",
+          "rank": 12,
+          "character_id": "CHAR-BOBBY-MITCHELL"
+        }
+      ]
+    },
+    {
+      "page_id": "W12-P07",
+      "page_source_sha256": "39c20e2c774276a03dbe5b083b2c3bbbf4b0ae08cb2b0cd775030519c260e54d",
+      "visual_family": "Playoff boundary",
+      "visual_direction": "Editorial top-eight seed ladder: visibly distinguish first seven from eighth; show actual source cutoff, no invented playoff island scenery.",
+      "lettering_direction": "Eight seed rows, clear division-winner distinction and cutoff rule; P29 carries complete twelve-team standings.",
+      "continuity_rule": "Top-eight display by existing packet, not the full standings; no guaranteed qualification from simulation.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P08",
+      "page_source_sha256": "3c9fda197b5843d4f0f88cf46f9d7641f35177e6f492e78ba669e95a705ab48a",
+      "visual_family": "Commonwealth Atlas",
+      "visual_direction": "Use official parent-region map and six location markers from source registry. Candidate subscene labels remain visibly distinct from established parent anchors. Public reveal is separate from LLC archive.",
+      "lettering_direction": "Map and numbered six location captions plus current manuscript. No guessed metric distances, routes or truck path.",
+      "continuity_rule": "Structural map only; exact site approvals remain held.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "STRUCTURAL_ATLAS_ONLY",
+        "locations": [
+          {
+            "parent": "LOC-DK-HIGHLAND-STRONGHOLD",
+            "plate": {
+              "path": "world/environment-references/plates/LOC-DK-HIGHLAND-STRONGHOLD/STRUCTURAL_PLATE.svg",
+              "sha256": "742c27a362ccdc6b89dec32cdb5c847ade16394cc10773a35dcf422e9087d0eb"
+            },
+            "card": {
+              "path": "world/location-control-plane/locations/LOC-DK-HIGHLAND-STRONGHOLD/CARD.json",
+              "sha256": "d1821b63c5516ca69b0697974b814e3d99f56131d030a27fe8a2f146edd3eb13"
+            }
+          },
+          {
+            "parent": "LOC-MUD-DOGS-SWAMP",
+            "plate": {
+              "path": "world/environment-references/plates/LOC-MUD-DOGS-SWAMP/STRUCTURAL_PLATE.svg",
+              "sha256": "e960e3de8ad67cbf2d23353648cdc0a5f0dcef05fafcdf121c97c21132877269"
+            },
+            "card": {
+              "path": "world/location-control-plane/locations/LOC-MUD-DOGS-SWAMP/CARD.json",
+              "sha256": "5fcc3466b6344f82b7a755e30b1b9a00f6616072099f4b5f47ac9f54c2be85f8"
+            }
+          },
+          {
+            "parent": "LOC-RED-RUINS",
+            "plate": {
+              "path": "world/environment-references/plates/LOC-RED-RUINS/STRUCTURAL_PLATE.svg",
+              "sha256": "2597395da72a87952e9ec00a7495137b0d1a91c6fa868a074908f793d067968e"
+            },
+            "card": {
+              "path": "world/location-control-plane/locations/LOC-RED-RUINS/CARD.json",
+              "sha256": "7b74097630d015ee780782bcce2002db34940e528809113e0df4c357cbbd1284"
+            }
+          },
+          {
+            "parent": "LOC-SLOB-FOOTHILL-CAMP",
+            "plate": {
+              "path": "world/environment-references/plates/LOC-SLOB-FOOTHILL-CAMP/STRUCTURAL_PLATE.svg",
+              "sha256": "c09e9c6c15f4325bf9308fa2579e35689f1f5bb4234bd20aea9e987551eb19e1"
+            },
+            "card": {
+              "path": "world/location-control-plane/locations/LOC-SLOB-FOOTHILL-CAMP/CARD.json",
+              "sha256": "6cdfc0139ac9fe698da6e833954effce06a000b176f3cd073f3aaf53ca52b57c"
+            }
+          },
+          {
+            "parent": "LOC-LLC-BOARDROOM",
+            "plate": {
+              "path": "world/environment-references/plates/LOC-LLC-BOARDROOM/STRUCTURAL_PLATE.svg",
+              "sha256": "f43c6fc9a05f4e209f4c19b8f984ab1c4c798297e67543c0cc79adb323e1a449"
+            },
+            "card": {
+              "path": "world/location-control-plane/locations/LOC-LLC-BOARDROOM/CARD.json",
+              "sha256": "7bbe51cbe2ec522ec6507633f9e67e9b3294888c579c5a80d542d520de25928f"
+            }
+          },
+          {
+            "parent": "LOC-CHINS-ROAD-COMMONS",
+            "plate": {
+              "path": "world/environment-references/plates/LOC-CHINS-ROAD-COMMONS/STRUCTURAL_PLATE.svg",
+              "sha256": "4739cb499c82903d9a1580915960b60ceae9ae57ea9a380dd84f8470abff0053"
+            },
+            "card": {
+              "path": "world/location-control-plane/locations/LOC-CHINS-ROAD-COMMONS/CARD.json",
+              "sha256": "cc2746ad1ad81e7f656c82bf28fb0607b5d4ff70abb48a893c804ff1b8ba2187"
+            }
+          }
+        ],
+        "fixture_home_exception": "G06 official Storm Bowl; Chins Road Commons proposed scene.",
+        "world_map": {
+          "path": "world/atlas/SCHEMIN_ATLAS_V1.svg",
+          "sha256": "4585b422c281376a42beeb6fb420034c423854438ce8953a585020a1a98266e1"
+        }
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P09",
+      "page_source_sha256": "6d00b3480de164c8eb9774be2e0443b1ad655e4a52e0f49b249788b7040237ee",
+      "visual_family": "Clearing arrival",
+      "visual_direction": "Dawn, stream camera-left, ruined wall rear, wet leaves foreground, four-hoofed Wilson in worn clearing and hooded ObiWan approaching with saber clipped. Wide hero plus optional hoof detail.",
+      "lettering_direction": "Full matchup masthead and setup title; body below in calm large type; no outcome score.",
+      "continuity_rule": "G01 arrival; same bank and wall P09–11.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "clear",
+          "shot": "Two approaches",
+          "direction": "Dawn wide with stream left, wall behind and two separate arrivals. Wilson has one four-hoof body. Jake arrives hooded with his saber clipped."
+        },
+        {
+          "id": "hoof",
+          "shot": "Ground worn bare",
+          "direction": "Foot-level insert of four hooves and the worn earth beside the stream. Preserve the same bank and wall behind."
+        }
+      ],
+      "location": {
+        "parent": "LOC-DK-HIGHLAND-STRONGHOLD",
+        "region": "REG-UPPER-VALLEYS",
+        "candidate": "CAND-W12-DK-FOREST-TRAINING",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+          "sha256": "d37f304ebdf3aa7e6cfde3e127fde2161f3187e15c9cab0ec4fd7da55fc48799"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-DK-HIGHLAND-STRONGHOLD/STRUCTURAL_PLATE.svg",
+          "sha256": "742c27a362ccdc6b89dec32cdb5c847ade16394cc10773a35dcf422e9087d0eb"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-DK-HIGHLAND-STRONGHOLD/CARD.json",
+          "sha256": "d1821b63c5516ca69b0697974b814e3d99f56131d030a27fe8a2f146edd3eb13"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/STRUCTURAL_PREVIS.svg",
+          "sha256": "ad90ba49316eda3d196c73664c17e805000239c7863619041268ddf78547a08c"
+        },
+        "geometry": "Stream stays camera-left; ruin wall behind bare clearing, boulders and two separate woodland approaches stable from P09 through P11; no real map bearing inferred.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "FOOT_NETWORK_TO_PARENT_ONLY; TWO_INTERNAL_APPROACHES_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P10",
+      "page_source_sha256": "c0b3d08ec8610190ac6d8b1065335b870f2f4e9b9a9e8634ba76b8845d8e8c30",
+      "visual_family": "Clearing escalation",
+      "visual_direction": "Medium-wide across the same stream axis, fallen leaf between opposing figures, green blade lights stone; Wilson four hooves visible, axe stance and grin.",
+      "lettering_direction": "Hero action takes priority, with prose zone below; no final score before payoff.",
+      "continuity_rule": "G01 pressure; no additional injury or relocated stream.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "leaf",
+          "shot": "A pause at the wall",
+          "direction": "A falling leaf divides the two figures. Wilson waits opposite Jake. The stream stays left."
+        },
+        {
+          "id": "saber",
+          "shot": "The light on the stones",
+          "direction": "Jake’s green blade lights the stones. Wilson’s stance opens into a grin. Hold as they face each other."
+        }
+      ],
+      "location": {
+        "parent": "LOC-DK-HIGHLAND-STRONGHOLD",
+        "region": "REG-UPPER-VALLEYS",
+        "candidate": "CAND-W12-DK-FOREST-TRAINING",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+          "sha256": "d37f304ebdf3aa7e6cfde3e127fde2161f3187e15c9cab0ec4fd7da55fc48799"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-DK-HIGHLAND-STRONGHOLD/STRUCTURAL_PLATE.svg",
+          "sha256": "742c27a362ccdc6b89dec32cdb5c847ade16394cc10773a35dcf422e9087d0eb"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-DK-HIGHLAND-STRONGHOLD/CARD.json",
+          "sha256": "d1821b63c5516ca69b0697974b814e3d99f56131d030a27fe8a2f146edd3eb13"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/STRUCTURAL_PREVIS.svg",
+          "sha256": "ad90ba49316eda3d196c73664c17e805000239c7863619041268ddf78547a08c"
+        },
+        "geometry": "Stream stays camera-left; ruin wall behind bare clearing, boulders and two separate woodland approaches stable from P09 through P11; no real map bearing inferred.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "FOOT_NETWORK_TO_PARENT_ONLY; TWO_INTERNAL_APPROACHES_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P11",
+      "page_source_sha256": "ff351c07ed27ebab7276e09964ee2700183e9e15f6979d882b97836747cedf4d",
+      "visual_family": "Clearing aftermath",
+      "visual_direction": "Same ruined wall: ObiWan seated after left leg gives way, Wilson lowers axe into leaves and remains beside him; no crowd, no triumphant humiliation.",
+      "lettering_direction": "Wide quieter scene and full prose; final score panel directly below, retain survivor posture.",
+      "continuity_rule": "G01 home result only; no alternative injury.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "hand",
+          "shot": "Jake tries to stand",
+          "direction": "At the ruin wall, Jake tries to rise. His left leg gives way. Keep the stream on its established side."
+        },
+        {
+          "id": "woods",
+          "shot": "Wilson keeps watch",
+          "direction": "Widen on Jake seated against the wall. The axe rests in the leaves and four-hoofed Wilson stays with him, facing the trees."
+        }
+      ],
+      "location": {
+        "parent": "LOC-DK-HIGHLAND-STRONGHOLD",
+        "region": "REG-UPPER-VALLEYS",
+        "candidate": "CAND-W12-DK-FOREST-TRAINING",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/PACKET.json",
+          "sha256": "d37f304ebdf3aa7e6cfde3e127fde2161f3187e15c9cab0ec4fd7da55fc48799"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-DK-HIGHLAND-STRONGHOLD/STRUCTURAL_PLATE.svg",
+          "sha256": "742c27a362ccdc6b89dec32cdb5c847ade16394cc10773a35dcf422e9087d0eb"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-DK-HIGHLAND-STRONGHOLD/CARD.json",
+          "sha256": "d1821b63c5516ca69b0697974b814e3d99f56131d030a27fe8a2f146edd3eb13"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-DK-FOREST-TRAINING/STRUCTURAL_PREVIS.svg",
+          "sha256": "ad90ba49316eda3d196c73664c17e805000239c7863619041268ddf78547a08c"
+        },
+        "geometry": "Stream stays camera-left; ruin wall behind bare clearing, boulders and two separate woodland approaches stable from P09 through P11; no real map bearing inferred.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "FOOT_NETWORK_TO_PARENT_ONLY; TWO_INTERNAL_APPROACHES_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "home"
+    },
+    {
+      "page_id": "W12-P12",
+      "page_source_sha256": "3fc121afe190c76faa0b16012eff3f5199792d30c1b03cddc0d49c2ab51f698a",
+      "visual_family": "Swamp arrival",
+      "visual_direction": "Water-level wide: expensive custom launch frame left, brass plate and triple windscreen, separate tethered half-sunken skiff below raised cabin, Mud Dogs four paws on pale plank.",
+      "lettering_direction": "Setup masthead, body, image emphasizes distinct hulls and bank; no final score.",
+      "continuity_rule": "G02 arrival; crossbow stays cased aboard.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "arrive",
+          "shot": "The last six feet",
+          "direction": "Water-level wide. The new boat holds frame left, Bobby stands on the pale dock plank, and the tied wreck lies below the higher cabin."
+        },
+        {
+          "id": "rig",
+          "shot": "Built for three",
+          "direction": "The fitted case stands open inside the launch. Three scallops and the brass plate identify the commissioned hull."
+        }
+      ],
+      "location": {
+        "parent": "LOC-MUD-DOGS-SWAMP",
+        "region": "REG-SOUTHERN-WETLANDS",
+        "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+          "sha256": "27fe4830dee92cf36e0371044c1fbca3cae6e0e4cc6f7d0acbd4749ef86d3f16"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-MUD-DOGS-SWAMP/STRUCTURAL_PLATE.svg",
+          "sha256": "e960e3de8ad67cbf2d23353648cdc0a5f0dcef05fafcdf121c97c21132877269"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-MUD-DOGS-SWAMP/CARD.json",
+          "sha256": "5fcc3466b6344f82b7a755e30b1b9a00f6616072099f4b5f47ac9f54c2be85f8"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/STRUCTURAL_PREVIS.svg",
+          "sha256": "7815e1c094797612847c26b862150095884b50ebe147236a32d31487c0367c9a"
+        },
+        "geometry": "Raised bank/cabin, dock, single pale plank, old half-sunken skiff tethered on one side and separate costly Snake custom launch approaching the other; rope, wake direction and waterline fixed.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "FALLS_PATH_CONNECTS_PARENT; CUSTOM_LAUNCH_CHANNEL_AND_DOCK_ACCESS_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P13",
+      "page_source_sha256": "8192fef96807c93977b04a09a470eb736b4be787ff816074808f7b5f99bb1ef1",
+      "visual_family": "Swamp pressure",
+      "visual_direction": "Bank-height reverse: two heads glance toward case, third at dry plank; wake tugs old skiff and rope, dark boards flood. Mud Dogs steps from pale board to bank.",
+      "lettering_direction": "Action hero with optional detail of rope/plank; full body text, no result yet.",
+      "continuity_rule": "G02 pressure; no crossbow drawn or second Snake body.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "wake",
+          "shot": "The cost of the landing",
+          "direction": "Bobby sets the landing condition. Two heads glance at the case and the third at Bobby’s dry feet. Phillip closes the case before the wake arrives."
+        },
+        {
+          "id": "perspective",
+          "shot": "I put that board in",
+          "direction": "Only after the wake rocks the old skiff and the tether draws taut do we isolate the pale replacement plank. Bobby steps from the dry board onto his bank."
+        }
+      ],
+      "location": {
+        "parent": "LOC-MUD-DOGS-SWAMP",
+        "region": "REG-SOUTHERN-WETLANDS",
+        "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+          "sha256": "27fe4830dee92cf36e0371044c1fbca3cae6e0e4cc6f7d0acbd4749ef86d3f16"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-MUD-DOGS-SWAMP/STRUCTURAL_PLATE.svg",
+          "sha256": "e960e3de8ad67cbf2d23353648cdc0a5f0dcef05fafcdf121c97c21132877269"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-MUD-DOGS-SWAMP/CARD.json",
+          "sha256": "5fcc3466b6344f82b7a755e30b1b9a00f6616072099f4b5f47ac9f54c2be85f8"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/STRUCTURAL_PREVIS.svg",
+          "sha256": "7815e1c094797612847c26b862150095884b50ebe147236a32d31487c0367c9a"
+        },
+        "geometry": "Raised bank/cabin, dock, single pale plank, old half-sunken skiff tethered on one side and separate costly Snake custom launch approaching the other; rope, wake direction and waterline fixed.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "FALLS_PATH_CONNECTS_PARENT; CUSTOM_LAUNCH_CHANNEL_AND_DOCK_ACCESS_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P14",
+      "page_source_sha256": "89b9c06f3f833347fe884b2ce908a3b5bd7739e44783c6b88ec278d409c5380c",
+      "visual_family": "Swamp elimination",
+      "visual_direction": "Same bank-to-door axis: Snake's muddy three heads reach supper by pale plank; separate coda of Mud Dogs taking old towel and following bank, no mapped beach arrival.",
+      "lettering_direction": "Two linked images only if readable; quiet emotional coda with final score; no away victory alternative or newly invented route.",
+      "continuity_rule": "G02 elimination branch, no teleport to Losers Beach.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "bellsnake",
+          "shot": "Phillip goes on foot",
+          "direction": "Keep the launch on the left. The three heads reach the cabin on the same dry route Bobby used."
+        },
+        {
+          "id": "towel",
+          "shot": "The old towel",
+          "direction": "Conditional coda. Bobby takes his towel and follows the bank toward Losers Beach. Keep the cut on the bank."
+        }
+      ],
+      "location": {
+        "parent": "LOC-MUD-DOGS-SWAMP",
+        "region": "REG-SOUTHERN-WETLANDS",
+        "candidate": "CAND-W12-MUD-HUNTING-CABIN",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/PACKET.json",
+          "sha256": "27fe4830dee92cf36e0371044c1fbca3cae6e0e4cc6f7d0acbd4749ef86d3f16"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-MUD-DOGS-SWAMP/STRUCTURAL_PLATE.svg",
+          "sha256": "e960e3de8ad67cbf2d23353648cdc0a5f0dcef05fafcdf121c97c21132877269"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-MUD-DOGS-SWAMP/CARD.json",
+          "sha256": "5fcc3466b6344f82b7a755e30b1b9a00f6616072099f4b5f47ac9f54c2be85f8"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-MUD-HUNTING-CABIN/STRUCTURAL_PREVIS.svg",
+          "sha256": "7815e1c094797612847c26b862150095884b50ebe147236a32d31487c0367c9a"
+        },
+        "geometry": "Raised bank/cabin, dock, single pale plank, old half-sunken skiff tethered on one side and separate costly Snake custom launch approaching the other; rope, wake direction and waterline fixed.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "FALLS_PATH_CONNECTS_PARENT; CUSTOM_LAUNCH_CHANNEL_AND_DOCK_ACCESS_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "elimination"
+    },
+    {
+      "page_id": "W12-P15",
+      "page_source_sha256": "b94303d0b173f68e77ce06c94ead7471a25dfda5caab15a4c6aa5c79735a7493",
+      "visual_family": "Birthday arrival",
+      "visual_direction": "Private cabin on Red's territory: fire left, table center, dark window right; Kevin with two glasses, Zach arrives carrying covered dish; loose green six-iron rests beside Kevin's bag.",
+      "lettering_direction": "Full matchup header, warm intimate setup, body below; no score yet.",
+      "continuity_rule": "G03 arrival; distinguish loose club from attached driver arm.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "door",
+          "shot": "Kevin’s invitation",
+          "direction": "Open on Zach crossing the cabin threshold with Kevin’s birthday invitation as a private text insert or reader caption. Fire left, table center, dark window right as established. Kevin already has two glasses ready."
+        },
+        {
+          "id": "markers",
+          "shot": "Two owners",
+          "direction": "The covered dish with face-down yellow tag stays on the table. Zach leaves his loose green-gripped iron beside Kevin’s monogrammed bag on the window side. Two glasses touch ahead of the ribbon opening."
+        }
+      ],
+      "location": {
+        "parent": "LOC-RED-RUINS",
+        "region": "REG-EASTERN-STORM-COAST",
+        "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+          "sha256": "780e689357392cd928cc124828c6fbc405c6d76be21bb2b1b6a037375c19a12c"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-RED-RUINS/STRUCTURAL_PLATE.svg",
+          "sha256": "2597395da72a87952e9ec00a7495137b0d1a91c6fa868a074908f793d067968e"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-RED-RUINS/CARD.json",
+          "sha256": "7b74097630d015ee780782bcce2002db34940e528809113e0df4c357cbbd1284"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/STRUCTURAL_PREVIS.svg",
+          "sha256": "5559f952a9e0717961db4207852efaa465365d3e04dd2f2b7cff19649b6326b6"
+        },
+        "geometry": "Birthday cabin entrance, fixed hearth/table/dark window, Red's monogrammed golf bag and Duckhook's loose green-gripped six-iron; attached driver arm is a different object.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "PRIVATE_CABIN_SITING_AND_INTERIOR_REVERSE_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P16",
+      "page_source_sha256": "a03049b33aee29a34c38ff8fa9ab31a6a247a5c52201a38f6bd6f5641079629b",
+      "visual_family": "Birthday pressure",
+      "visual_direction": "Table-height gift reveal: silver dome, burger, Week10 scorecard below china, blank next-recipient line; Kevin and Zach visible in same axis.",
+      "lettering_direction": "Hero photo and separate exact Week10 score inset with both names; no fabricated ticket or Week12 result yet.",
+      "continuity_rule": "G03 pressure; historical Week10 score distinct.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "gift",
+          "shot": "Under the dome",
+          "direction": "Table-height reveal. The birthday host sees the burger before he unfolds Zach’s old receipt."
+        },
+        {
+          "id": "receipt",
+          "shot": "A blank line",
+          "direction": "Paper insert. The printed W10 scores stay large. The empty next-recipient line carries the sting."
+        }
+      ],
+      "location": {
+        "parent": "LOC-RED-RUINS",
+        "region": "REG-EASTERN-STORM-COAST",
+        "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+          "sha256": "780e689357392cd928cc124828c6fbc405c6d76be21bb2b1b6a037375c19a12c"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-RED-RUINS/STRUCTURAL_PLATE.svg",
+          "sha256": "2597395da72a87952e9ec00a7495137b0d1a91c6fa868a074908f793d067968e"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-RED-RUINS/CARD.json",
+          "sha256": "7b74097630d015ee780782bcce2002db34940e528809113e0df4c357cbbd1284"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/STRUCTURAL_PREVIS.svg",
+          "sha256": "5559f952a9e0717961db4207852efaa465365d3e04dd2f2b7cff19649b6326b6"
+        },
+        "geometry": "Birthday cabin entrance, fixed hearth/table/dark window, Red's monogrammed golf bag and Duckhook's loose green-gripped six-iron; attached driver arm is a different object.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "PRIVATE_CABIN_SITING_AND_INTERIOR_REVERSE_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P17",
+      "page_source_sha256": "6c4d86764fa335d2555f963a56ab1cbe740e410f87559f9d331abe7fe0116a43",
+      "visual_family": "Birthday payoff",
+      "visual_direction": "Same window/table/bag axis: Kevin catches Zach's lapel, bag buckles; aftermath Kevin rises sore, green grip reflected behind him, attached driver stays on Zach.",
+      "lettering_direction": "Action/aftermath with full prose and current final score; no alternative ending, no medical diagnosis.",
+      "continuity_rule": "G03 away over-200 branch; 208.44.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "knock",
+          "shot": "The bag takes the fall",
+          "direction": "Wide on the dark window and monogrammed bag. Keep Zach’s loose green-gripped six-iron beside Kevin’s clubs. The equipment buckles."
+        },
+        {
+          "id": "reflection",
+          "shot": "The green grip in the glass",
+          "direction": "Kevin rises hurt and sees the green grip behind him in the dark glass. Zach’s attached golf-driver arm remains visible on Zach. The loose iron reads separately from Kevin’s tail."
+        }
+      ],
+      "location": {
+        "parent": "LOC-RED-RUINS",
+        "region": "REG-EASTERN-STORM-COAST",
+        "candidate": "CAND-W12-RED-SPECIAL-CABIN",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/PACKET.json",
+          "sha256": "780e689357392cd928cc124828c6fbc405c6d76be21bb2b1b6a037375c19a12c"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-RED-RUINS/STRUCTURAL_PLATE.svg",
+          "sha256": "2597395da72a87952e9ec00a7495137b0d1a91c6fa868a074908f793d067968e"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-RED-RUINS/CARD.json",
+          "sha256": "7b74097630d015ee780782bcce2002db34940e528809113e0df4c357cbbd1284"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-RED-SPECIAL-CABIN/STRUCTURAL_PREVIS.svg",
+          "sha256": "5559f952a9e0717961db4207852efaa465365d3e04dd2f2b7cff19649b6326b6"
+        },
+        "geometry": "Birthday cabin entrance, fixed hearth/table/dark window, Red's monogrammed golf bag and Duckhook's loose green-gripped six-iron; attached driver arm is a different object.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "PRIVATE_CABIN_SITING_AND_INTERIOR_REVERSE_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "away"
+    },
+    {
+      "page_id": "W12-P18",
+      "page_source_sha256": "18c62654d8da6643832bfa1a4c4ba7a803e1e1163772bf3ed25460835f8edeb7",
+      "visual_family": "Thanksgiving arrival",
+      "visual_direction": "Private foothill yard: covered patio television, Dutch oven, laid table, Brandon rides Dark Horse from open lawn, Jordan welcomes guest.",
+      "lettering_direction": "Warm wide hero and narrative masthead; only two relevant characters plus companion.",
+      "continuity_rule": "G04 arrival; no new club or stadium.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "hospitality",
+          "shot": "An extra place",
+          "direction": "Wide garden and covered patio. Brandon rides in on Dark Horse. Jordan has dinner waiting."
+        },
+        {
+          "id": "settings",
+          "shot": "The host’s work",
+          "direction": "Dutch oven, laid table and two settings. Keep the television under the existing cover."
+        }
+      ],
+      "location": {
+        "parent": "LOC-SLOB-FOOTHILL-CAMP",
+        "region": "REG-UPPER-VALLEYS",
+        "candidate": "CAND-W12-SLOB-BACKYARD-RETREAT",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+          "sha256": "441bdcac8572e362bd9cc2cc8e844a1b35405f1426c2ffebb64804032f17b20e"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-SLOB-FOOTHILL-CAMP/STRUCTURAL_PLATE.svg",
+          "sha256": "c09e9c6c15f4325bf9308fa2579e35689f1f5bb4234bd20aea9e987551eb19e1"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-SLOB-FOOTHILL-CAMP/CARD.json",
+          "sha256": "6cdfc0139ac9fe698da6e833954effce06a000b176f3cd073f3aaf53ca52b57c"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/STRUCTURAL_PREVIS.svg",
+          "sha256": "7c57f4636cae5f655062651fdbe9bc48f7a3aef4a75c6e6cb050d1e166bb5870"
+        },
+        "geometry": "Covered patio football TV, Dutch-oven cook station, Thanksgiving table and open lawn for Dark Horse arrival form one consistent scene; left/right must be established by actual references.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "YARD_APPROACH_WIDE_REVERSE_UNVERIFIED; EXISTING_SCOPED_TECH_APPROVAL_APPLIES",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P19",
+      "page_source_sha256": "83c3b44c63de82489a97b9db15139e995a483394f4cf62b0a3fd95c90517d5cd",
+      "visual_family": "Thanksgiving argument",
+      "visual_direction": "Medium table axis under same patio cover; remote, ladle just beyond bowl, TV muted, Jordan and Brandon eyelines preserved.",
+      "lettering_direction": "Comic tension hero and body, no readable generated TV rankings.",
+      "continuity_rule": "G04 pressure; table intact.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "debatetv",
+          "shot": "The argument on mute",
+          "direction": "Two hosts’ perspectives across the table. The TV is visible without readable names, graphic rankings or invented results."
+        },
+        {
+          "id": "ladle",
+          "shot": "Say schedule first",
+          "direction": "A remote rests on the table. Brandon keeps the ladle just beyond the waiting bowl."
+        }
+      ],
+      "location": {
+        "parent": "LOC-SLOB-FOOTHILL-CAMP",
+        "region": "REG-UPPER-VALLEYS",
+        "candidate": "CAND-W12-SLOB-BACKYARD-RETREAT",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+          "sha256": "441bdcac8572e362bd9cc2cc8e844a1b35405f1426c2ffebb64804032f17b20e"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-SLOB-FOOTHILL-CAMP/STRUCTURAL_PLATE.svg",
+          "sha256": "c09e9c6c15f4325bf9308fa2579e35689f1f5bb4234bd20aea9e987551eb19e1"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-SLOB-FOOTHILL-CAMP/CARD.json",
+          "sha256": "6cdfc0139ac9fe698da6e833954effce06a000b176f3cd073f3aaf53ca52b57c"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/STRUCTURAL_PREVIS.svg",
+          "sha256": "7c57f4636cae5f655062651fdbe9bc48f7a3aef4a75c6e6cb050d1e166bb5870"
+        },
+        "geometry": "Covered patio football TV, Dutch-oven cook station, Thanksgiving table and open lawn for Dark Horse arrival form one consistent scene; left/right must be established by actual references.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "YARD_APPROACH_WIDE_REVERSE_UNVERIFIED; EXISTING_SCOPED_TECH_APPROVAL_APPLIES",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P20",
+      "page_source_sha256": "a20481050366a392aae6a69d78eb02b0dd91886cae69cb866c6a494f4fff173b",
+      "visual_family": "Thanksgiving payoff",
+      "visual_direction": "Same table: splash of chili on Brandon's shirt, Jordan offers clean napkin, remote stays on table, television muted; no overturned table.",
+      "lettering_direction": "Comic reaction, full prose and final result panel.",
+      "continuity_rule": "G04 home win only; no away celebration.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "shirt",
+          "shot": "A costly reach",
+          "direction": "Sudden bright stain on Brandon’s shirt. Keep the splash on cloth and maintain table geography."
+        },
+        {
+          "id": "napkin",
+          "shot": "A clean napkin",
+          "direction": "Jordan hands Brandon the holiday napkin and goes to find a spare shirt. The mounted arrival is over."
+        }
+      ],
+      "location": {
+        "parent": "LOC-SLOB-FOOTHILL-CAMP",
+        "region": "REG-UPPER-VALLEYS",
+        "candidate": "CAND-W12-SLOB-BACKYARD-RETREAT",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/PACKET.json",
+          "sha256": "441bdcac8572e362bd9cc2cc8e844a1b35405f1426c2ffebb64804032f17b20e"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-SLOB-FOOTHILL-CAMP/STRUCTURAL_PLATE.svg",
+          "sha256": "c09e9c6c15f4325bf9308fa2579e35689f1f5bb4234bd20aea9e987551eb19e1"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-SLOB-FOOTHILL-CAMP/CARD.json",
+          "sha256": "6cdfc0139ac9fe698da6e833954effce06a000b176f3cd073f3aaf53ca52b57c"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-SLOB-BACKYARD-RETREAT/STRUCTURAL_PREVIS.svg",
+          "sha256": "7c57f4636cae5f655062651fdbe9bc48f7a3aef4a75c6e6cb050d1e166bb5870"
+        },
+        "geometry": "Covered patio football TV, Dutch-oven cook station, Thanksgiving table and open lawn for Dark Horse arrival form one consistent scene; left/right must be established by actual references.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "YARD_APPROACH_WIDE_REVERSE_UNVERIFIED; EXISTING_SCOPED_TECH_APPROVAL_APPLIES",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "home"
+    },
+    {
+      "page_id": "W12-P21",
+      "page_source_sha256": "90bfaa68c6dadf4a380a598ef478dd6dcb06db1d7708d1b2473ee6f9b8b4a483",
+      "visual_family": "Private archive arrival",
+      "visual_direction": "Older stone archive within LLC Mercantile property proposal: fixed desk, practical lamp, visitor chair obscures guarantee date, Austin stands with Belt, Babb across desk. No Jackson office.",
+      "lettering_direction": "Low master and standing-eyeline detail; full matchup title and body; fictional guarantee, no invented real date.",
+      "continuity_rule": "G05 private scene, no public audience.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-DAVID-BABB",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "offerchair",
+          "shot": "An offered seat and a brass plaque",
+          "direction": "Private master. In the lamp light Babb offers the visitor’s chair. Austin stands with the Belt. On the desk the brass spotlight plaque reads ACQUISITIONS. NOT EXCUSES."
+        },
+        {
+          "id": "guarantee",
+          "shot": "What the chair conceals",
+          "direction": "Look from Austin’s standing height. The invented guarantee is signed after the LLC board installed Duckhook; no exact date is fabricated."
+        }
+      ],
+      "location": {
+        "parent": "LOC-LLC-BOARDROOM",
+        "region": "REG-INNER-SEA-LITTORAL",
+        "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+          "sha256": "d6859687441850777057be33a4b5f630d8de5ff50411a2c948eb5833b3adf102"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-LLC-BOARDROOM/STRUCTURAL_PLATE.svg",
+          "sha256": "f43c6fc9a05f4e209f4c19b8f984ab1c4c798297e67543c0cc79adb323e1a449"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-LLC-BOARDROOM/CARD.json",
+          "sha256": "7bbe51cbe2ec522ec6507633f9e67e9b3294888c579c5a80d542d520de25928f"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/STRUCTURAL_PREVIS.svg",
+          "sha256": "b835e32c0c002cb396672624c391c78a2d660490272753dc42a32b02354cd953"
+        },
+        "geometry": "Candidate Babb private old stone archive/office within LLC Mercantile Boardroom property (Inner Sea), NOT Jackson. Chair, lamp, desk, hidden guarantee date, Week 4 score and rival board remain fixed; depth/entrance unverified.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "PARENT_APPROACH_INNER_SEA_QUAY; PRIVATE_OFFICE_INTERIOR_THRESHOLD_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P22",
+      "page_source_sha256": "89fae291b52915ef3f8294cdb730f08dd708f8448cc3f9a08a476aa8872deaa8",
+      "visual_family": "Private archive negotiation",
+      "visual_direction": "Same lamp/desk/office: Austin lifts caption, real Week4 score, separately unfolds losing Week11 ticket; sealed envelope remains on Babb's desk.",
+      "lettering_direction": "Private image with deterministic separate historical box score and ticket details only from selected shots; preserve all current body.",
+      "continuity_rule": "G05 private scene; never present deal as real wrongdoing.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-DAVID-BABB",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "strip",
+          "shot": "A caption and the score",
+          "direction": "Overhead. Austin slides HOUSE VICTORY below the Week 4 totals. Keep the sealed envelope beside the book. A separate box-score enlargement reads HMB · JAMESON WILLIAMS 17.20. Set the enlargement outside the historical prop. Keep the envelope sealed."
+        },
+        {
+          "id": "price",
+          "shot": "Austin shows his own ticket",
+          "direction": "Separately from the Week 4 card, Austin unfolds his losing Week 11 Pittsy’s ticket. Label WEEK 11, BYARS, LLC –13.5 and $14 STAKE. The small paper is Austin’s. Keep the envelope on Babb’s desk."
+        },
+        {
+          "id": "reaction",
+          "shot": "The price of the job",
+          "direction": "Babb leaves the envelope beside the pitch book. Standing across the desk, Austin names the right to show the Week 4 evidence on his own timing. Keep their agreement private."
+        }
+      ],
+      "location": {
+        "parent": "LOC-LLC-BOARDROOM",
+        "region": "REG-INNER-SEA-LITTORAL",
+        "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+          "sha256": "d6859687441850777057be33a4b5f630d8de5ff50411a2c948eb5833b3adf102"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-LLC-BOARDROOM/STRUCTURAL_PLATE.svg",
+          "sha256": "f43c6fc9a05f4e209f4c19b8f984ab1c4c798297e67543c0cc79adb323e1a449"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-LLC-BOARDROOM/CARD.json",
+          "sha256": "7bbe51cbe2ec522ec6507633f9e67e9b3294888c579c5a80d542d520de25928f"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/STRUCTURAL_PREVIS.svg",
+          "sha256": "b835e32c0c002cb396672624c391c78a2d660490272753dc42a32b02354cd953"
+        },
+        "geometry": "Candidate Babb private old stone archive/office within LLC Mercantile Boardroom property (Inner Sea), NOT Jackson. Chair, lamp, desk, hidden guarantee date, Week 4 score and rival board remain fixed; depth/entrance unverified.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "PARENT_APPROACH_INNER_SEA_QUAY; PRIVATE_OFFICE_INTERIOR_THRESHOLD_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P23",
+      "page_source_sha256": "9f0cfde754a25f99dcd0778c2777587b82ad450b65ff387f2d056c53aebca0dc",
+      "visual_family": "Public reveal payoff",
+      "visual_direction": "First small private threshold frame: Babb releases card and strip, sealed envelope stays behind. Explicit time-cut to dominant public reveal at proposed League Chamber records desk/map wall; Austin displays both pieces to witness.",
+      "lettering_direction": "Public reveal hero plus clearly separate private cut; full prose and final score; no invented tribunal architecture, no private envelope in public.",
+      "continuity_rule": "Same public scene contract as P01. Public site remains unapproved.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-DAVID-BABB",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "threshold",
+          "shot": "The price of the page",
+          "direction": "Private office. Babb releases the scorecard. Austin takes the loose caption and card. The sealed envelope stays on the desk."
+        },
+        {
+          "id": "expose",
+          "shot": "Check my work",
+          "direction": "Hard cut to the league. Austin lifts HOUSE VICTORY. Keep WEEK 4, HMB 177.32 and LLC 138.87 legible together as a front-row hand receives the evidence. The office and its envelope stay offscreen."
+        }
+      ],
+      "location": {
+        "parent": "LOC-LLC-BOARDROOM",
+        "region": "REG-INNER-SEA-LITTORAL",
+        "candidate": "CAND-W12-LLC-HIDDEN-DUNGEON",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/PACKET.json",
+          "sha256": "d6859687441850777057be33a4b5f630d8de5ff50411a2c948eb5833b3adf102"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-LLC-BOARDROOM/STRUCTURAL_PLATE.svg",
+          "sha256": "f43c6fc9a05f4e209f4c19b8f984ab1c4c798297e67543c0cc79adb323e1a449"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-LLC-BOARDROOM/CARD.json",
+          "sha256": "7bbe51cbe2ec522ec6507633f9e67e9b3294888c579c5a80d542d520de25928f"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-LLC-HIDDEN-DUNGEON/STRUCTURAL_PREVIS.svg",
+          "sha256": "b835e32c0c002cb396672624c391c78a2d660490272753dc42a32b02354cd953"
+        },
+        "geometry": "Candidate Babb private old stone archive/office within LLC Mercantile Boardroom property (Inner Sea), NOT Jackson. Chair, lamp, desk, hidden guarantee date, Week 4 score and rival board remain fixed; depth/entrance unverified.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "PARENT_APPROACH_INNER_SEA_QUAY; PRIVATE_OFFICE_INTERIOR_THRESHOLD_UNVERIFIED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "away",
+      "public_scene": {
+        "scene_key": "G05-LATER-PUBLIC-REVEAL",
+        "location_parent": "LOC-LEAGUE-CHAMBER",
+        "region": "REG-CENTRAL-BASIN",
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-LEAGUE-CHAMBER/CARD.json",
+          "sha256": "54dea38ead7662dfe7dbf3b36e0118f27f1b1ff729c56d640ad32a7d43e8282e"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-LEAGUE-CHAMBER/STRUCTURAL_PLATE.svg",
+          "sha256": "90454ae21c882d34a41384468e6916f83c2334df4ab59a107544264fc7f58f28"
+        },
+        "landmarks": [
+          "records desk",
+          "map wall"
+        ],
+        "status": "EXISTING_PROVISIONAL_PARENT__EXACT_SITE_AND_CINEMATIC_REFERENCE_UNAPPROVED",
+        "temporal_boundary": "Later than private archive. No private negotiation or envelope visible. No tribunal banners, royal throne, invented civic institution or extrapolated building geometry.",
+        "provider_environment_mount": false
+      }
+    },
+    {
+      "page_id": "W12-P24",
+      "page_source_sha256": "34f50dcb94a5a6bf5080bcf41adfc445fdb47895ef758104cfd88b572336dce3",
+      "visual_family": "Storm arrival",
+      "visual_direction": "Interior lifted truck candidate, same windshield and indistinct tree line, unpaved wet earth; Manning expressed as exterior weather only.",
+      "lettering_direction": "Cab-view hero and short earth detail, manuscript zone; no model badge, signage or mapped route.",
+      "continuity_rule": "G06 bounded off-venue candidate; Storm Bowl remains fixture home.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "glass",
+          "shot": "Rain at first light",
+          "direction": "Inside a schematic vehicle looking out. Keep the unpaved track unnamed and the tree line indistinct. No model, badge or route inferred."
+        },
+        {
+          "id": "earth",
+          "shot": "The edge Ben knows",
+          "direction": "A brief exterior fragment of ordinary wet earth and leaves. No signs, pavement, mapped junction or storm figure."
+        }
+      ],
+      "location": {
+        "parent": "LOC-CHINS-ROAD-COMMONS",
+        "region": "REG-CENTRAL-BASIN",
+        "candidate": "CAND-W12-CHINS-STORM-HIGHWAY",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+          "sha256": "1f5113c1f62d5acc203a5b7fe20ae976cb901a3b98602187d432ba42b8089dee"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-CHINS-ROAD-COMMONS/STRUCTURAL_PLATE.svg",
+          "sha256": "4739cb499c82903d9a1580915960b60ceae9ae57ea9a380dd84f8470abff0053"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-CHINS-ROAD-COMMONS/CARD.json",
+          "sha256": "cc2746ad1ad81e7f656c82bf28fb0607b5d4ff70abb48a893c804ff1b8ba2187"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/STRUCTURAL_PREVIS.svg",
+          "sha256": "97341ad60ac3d6ef16d0326af6755ed6e9d2ee867d6a4de8150a994cdf04b26a"
+        },
+        "geometry": "Unplaced natural earth/gravel corridor and same bend, trees, mirror line P24–P26; Central Basin Basin Market is only preferred research route, NOT chosen; no asphalt or Island horizon.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "REGION_OF_PARENT_CENTRAL_BASIN; ROUTE_BASIN_MARKET_PREFERRED_UNSELECTED; TRUCK_MODE_UNREGISTERED; HOME_VENUE_EXCEPTION_PENDING",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P25",
+      "page_source_sha256": "c9a3c7931d31b3d7fcf4b01be42eb13e6099446afc7391b4bc5fd3dcf3736b50",
+      "visual_family": "Storm pressure",
+      "visual_direction": "Same windshield reveals bend momentarily, wet leaves then obscure it; mirror shows known stretch behind.",
+      "lettering_direction": "Cab/road visual tension, full prose; no supernatural human figure or alternate junction.",
+      "continuity_rule": "G06 pressure; same unpaved corridor.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "bend",
+          "shot": "The bend returns",
+          "direction": "Lifted leaves briefly reveal the bend through the same windshield. Hold El Niño as exterior weather."
+        },
+        {
+          "id": "mirror",
+          "shot": "Ground behind him",
+          "direction": "Tight on a generic mirror. Ben can read the known stretch behind. The route ahead stays obscured."
+        }
+      ],
+      "location": {
+        "parent": "LOC-CHINS-ROAD-COMMONS",
+        "region": "REG-CENTRAL-BASIN",
+        "candidate": "CAND-W12-CHINS-STORM-HIGHWAY",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+          "sha256": "1f5113c1f62d5acc203a5b7fe20ae976cb901a3b98602187d432ba42b8089dee"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-CHINS-ROAD-COMMONS/STRUCTURAL_PLATE.svg",
+          "sha256": "4739cb499c82903d9a1580915960b60ceae9ae57ea9a380dd84f8470abff0053"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-CHINS-ROAD-COMMONS/CARD.json",
+          "sha256": "cc2746ad1ad81e7f656c82bf28fb0607b5d4ff70abb48a893c804ff1b8ba2187"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/STRUCTURAL_PREVIS.svg",
+          "sha256": "97341ad60ac3d6ef16d0326af6755ed6e9d2ee867d6a4de8150a994cdf04b26a"
+        },
+        "geometry": "Unplaced natural earth/gravel corridor and same bend, trees, mirror line P24–P26; Central Basin Basin Market is only preferred research route, NOT chosen; no asphalt or Island horizon.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "REGION_OF_PARENT_CENTRAL_BASIN; ROUTE_BASIN_MARKET_PREFERRED_UNSELECTED; TRUCK_MODE_UNREGISTERED; HOME_VENUE_EXCEPTION_PENDING",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "shared"
+    },
+    {
+      "page_id": "W12-P26",
+      "page_source_sha256": "0d07cb2980a8650e2d2e269ac1b276c49d78be1759a697cad4a071a89a1e5879",
+      "visual_family": "Storm payoff",
+      "visual_direction": "Same bend and familiar bare ground, local rain break allows travel; trees still bend behind, forward view of ordinary dirt.",
+      "lettering_direction": "Relief image and final score; no global storm defeat or destination.",
+      "continuity_rule": "G06 away win; local passage only.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "authority": "REGISTERED_PRESENTATION_CANDIDATE",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [
+        {
+          "id": "break",
+          "shot": "A patch of ground",
+          "direction": "Rain breaks locally. Earth beyond the reappearing bend provides enough visibility to move."
+        },
+        {
+          "id": "dirt",
+          "shot": "Ordinary dirt",
+          "direction": "Forward view keeps Ben within the same unplaced track. Weather falls behind him without a mapped destination."
+        }
+      ],
+      "location": {
+        "parent": "LOC-CHINS-ROAD-COMMONS",
+        "region": "REG-CENTRAL-BASIN",
+        "candidate": "CAND-W12-CHINS-STORM-HIGHWAY",
+        "packet": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/PACKET.json",
+          "sha256": "1f5113c1f62d5acc203a5b7fe20ae976cb901a3b98602187d432ba42b8089dee"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-CHINS-ROAD-COMMONS/STRUCTURAL_PLATE.svg",
+          "sha256": "4739cb499c82903d9a1580915960b60ceae9ae57ea9a380dd84f8470abff0053"
+        },
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-CHINS-ROAD-COMMONS/CARD.json",
+          "sha256": "cc2746ad1ad81e7f656c82bf28fb0607b5d4ff70abb48a893c804ff1b8ba2187"
+        },
+        "candidate_structural_previs": {
+          "path": "memo-os/week-12/environment-references/CAND-W12-CHINS-STORM-HIGHWAY/STRUCTURAL_PREVIS.svg",
+          "sha256": "97341ad60ac3d6ef16d0326af6755ed6e9d2ee867d6a4de8150a994cdf04b26a"
+        },
+        "geometry": "Unplaced natural earth/gravel corridor and same bend, trees, mirror line P24–P26; Central Basin Basin Market is only preferred research route, NOT chosen; no asphalt or Island horizon.",
+        "status": "PARENT_AND_CANDIDATE_SOURCE_BOUND__EXACT_SITE_UNAPPROVED",
+        "unresolved": "REGION_OF_PARENT_CENTRAL_BASIN; ROUTE_BASIN_MARKET_PREFERRED_UNSELECTED; TRUCK_MODE_UNREGISTERED; HOME_VENUE_EXCEPTION_PENDING",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false,
+      "selected_visual_branch": "away"
+    },
+    {
+      "page_id": "W12-P27",
+      "page_source_sha256": "ef6e5a72d8e1d29c72fbe152a684138874d2dec792b0ee6cf5297323b2610b9f",
+      "visual_family": "Sports Desk",
+      "visual_direction": "Sports-editorial feature led by the top starter performance, exact name/team/points; distinct lower bench strip. Use abstract field lines, not invented player likenesses.",
+      "lettering_direction": "Top starters list and separate bench highlights; actual score data plus manuscript.",
+      "continuity_rule": "All captured player rows; no team-ID-only display.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P28",
+      "page_source_sha256": "9b37c9d90e01728db7a47ce9d493750bba673bf332316ffd483febd5ee2a5a46",
+      "visual_family": "Transactions",
+      "visual_direction": "Editorial transaction ledger with three categories and counts; no simulated trade handshake, generic player portraits or fictional completed deal.",
+      "lettering_direction": "18 completed / 24 captured / 6 excluded clearly distinguished; exact categories and copy. Detailed rows not implied beyond verified source.",
+      "continuity_rule": "No trade completed; latest event IDs not independently recaptured.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P29",
+      "page_source_sha256": "109250f5851ea403abd4c1a8d02b754221e41ac6a884fe884c854cdd9f76d6bd",
+      "visual_family": "Three Divisions",
+      "visual_direction": "Three distinct panels Burgers, Pizza, Wings, using established division labels and exact four-team standings each; no new coats of arms.",
+      "lettering_direction": "12 source rows with record, division record, points and seed; keep full names and sorting.",
+      "continuity_rule": "Do not confuse divisional order with power ranks.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P30",
+      "page_source_sha256": "61dedc5c937f3c6d20b8f7dd4b6a994d7c5dd793da352a0414c17cf8d6d6c4a6",
+      "visual_family": "Scoring Form",
+      "visual_direction": "Twelve-row editorial chart with horizontal index bars and exact values; lead marker for first two; neutral non-predictive framing.",
+      "lettering_direction": "Formula, exact season averages, Week12 scores and index; body remains. Do not conflate with standings.",
+      "continuity_rule": "70/30 proposed method remains unapproved.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P31",
+      "page_source_sha256": "6f2d220ac97d86e437a431865c52b9998be95c33da45fcbbe78fa37884202c93",
+      "visual_family": "Playoff Watch",
+      "visual_direction": "Conditional probability table with baseline/if win/if lose, visual emphasis on Red/Chili and ObiWan two-win scenario; no fictional bracket or guaranteed clinch.",
+      "lettering_direction": "12 rows, explicit dated simulated probabilities and distinct mathematical elimination note; body retained.",
+      "continuity_rule": "Separate qualification estimates from game-win probability.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P32",
+      "page_source_sha256": "f89adad91bcc91874dea509af06e9ea77cfbe6a5dd5359369621a0b152078a39",
+      "visual_family": "Week 13 Game of the Week",
+      "visual_direction": "Chili Outlaw Stable exterior proposal: Red Leopards approaches in tribal armor; Chili beside Dark Horse; stable/pit smoke/enclosure, unpaved Western Tablelands. No invented arena or result.",
+      "lettering_direction": "Hero with two full names and exact teaser; six upcoming fixtures below, no predictive outcome art.",
+      "continuity_rule": "Existing stable parent; exact site and current costume refs held.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "authority": "COMMISSIONER_APPROVED_PRESENTATION_CANDIDATE_NOT_PRIMARY_SUPERSESSION",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "authority": "COMMISSIONER_APPROVED_PRESENTATION_CANDIDATE_NOT_PRIMARY_SUPERSESSION",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [],
+      "location": {
+        "parent": "LOC-CHILI-STABLE",
+        "region": "REG-WESTERN-TABLELANDS",
+        "location_card": {
+          "path": "world/location-control-plane/locations/LOC-CHILI-STABLE/CARD.json",
+          "sha256": "467ddddd030b46fd751ab180d0409efe235d1ab83a0edc8c7a8c8d23cd76700c"
+        },
+        "structural_plate": {
+          "path": "world/environment-references/plates/LOC-CHILI-STABLE/STRUCTURAL_PLATE.svg",
+          "sha256": "78c12f377fcce3ea28a8fab1ee9c6551de144cd13ef1ec34ca17f0c4e36083ad"
+        },
+        "status": "EXACT_STABLE_YARD_UNAPPROVED",
+        "provider_environment_mount": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P33",
+      "page_source_sha256": "7edb5503a7be69f5e3fbe9f1398bf1f14de464b61807b24dc7d0e09c51c6bb71",
+      "visual_family": "Pittsy’s Book",
+      "visual_direction": "Noncanonical Back to the Future homage: one body/three heads in Marty-inspired costume, DeLorean beside him, clock tower behind; no permanent Commonwealth technology or new location.",
+      "lettering_direction": "130px phone hero reserve and compact exact ledger, all 13+3 wagers, 9 standings and 8 House rows; official −$24.51, no pending labels.",
+      "continuity_rule": "Department-specific film homage; shell not selected; actual reference binding held.",
+      "source_copy_preserved": true,
+      "character_references": [
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "authority": "COMMISSIONER_APPROVED_PRESENTATION_CANDIDATE_NOT_PRIMARY_SUPERSESSION",
+          "provider_mount": false
+        }
+      ],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NON_CANONICAL_FILM_HOMAGE",
+        "atlas_mutation": false
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    },
+    {
+      "page_id": "W12-P34",
+      "page_source_sha256": "991eed2237d82eb8bc1a4f64f9d3061b6982bb5a524858dabf74d825e4d8ae51",
+      "visual_family": "Final Word",
+      "visual_direction": "Quiet editorial closing image of the established Commonwealth map or isolated accepted scene details: Mud Dogs towel, scorecard and stable teaser kept separate, not a fabricated gathering.",
+      "lettering_direction": "Full final-word manuscript, seven-seat motif purely editorial, restrained closing hierarchy.",
+      "continuity_rule": "No invented future route, pairing or playoff island arrival.",
+      "source_copy_preserved": true,
+      "character_references": [],
+      "source_selected_shots": [],
+      "location": {
+        "status": "NO_DIEGETIC_SITE_REQUIRED_EDITORIAL_DESIGN"
+      },
+      "render_authorized": false,
+      "provider_submission_allowed": false
+    }
+  ],
+  "benchmark_observations": [
+    "W8 location-specific character covers, full matchup names, large narrative image, readable prose columns and distinct final score panel.",
+    "W10 cover uses two actual narrative locations, opening uses established world atlas, story pages vary hero and insert panels, data departments retain location-based editorial art, feature teaser leads with the future venue, final book uses the waterfall district.",
+    "W11 rank proof uses exact six individual portrait rows and deterministic rank text; do not replace with generated group art."
+  ],
+  "sports_source": {
+    "path": "memo-os/week-12/production-evidence/resume-2026-12-01/sports.json",
+    "sha256": "4a1f24c2cd8cf48080574b2b4ce8486dc8bf91ccc0ebc39b6c250b214661f8ce"
+  },
+  "transaction_category_source": {
+    "path": "memo-os/week-12/production-evidence/pre-png-audit-2026-11-30/transactions_reconciliation.json",
+    "sha256": "29a67c30cb5a14c361cbee4b41037fb29936bb33b932f554244cc5f8a0d10a83"
+  }
+}

@@ -11,6 +11,7 @@ import shutil
 import tempfile
 
 from PIL import Image
+from compile_visual_render_inputs import compile_visual, OUTPUT as EFFECTIVE_VISUAL_INPUTS
 
 ROOT = Path(__file__).resolve().parents[2]
 E = Path("memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure")
@@ -50,6 +51,9 @@ def load_inputs(root):
         require(digest(source) == r["sha256"], "reference hash mismatch")
         with Image.open(source) as im:
             im.verify()
+    effective = compile_visual(root)
+    require(json.loads((root / EFFECTIVE_VISUAL_INPUTS).read_text()) == effective, "effective visual input drift")
+    a = dict(a, visual_commission=effective["packets"][0]["visual_commission"])
     return d, a
 
 def brief(a):
@@ -74,9 +78,15 @@ not a still life, not a generic sports poster. Center the Belt Keeper
 personally raising a separate removable rectangular caption strip with one
 hand, and holding the exposed Week 4 scorecard with the other. Both hands,
 the scorecard, strip, hood, red eyes and Belt must remain visible.
-Use the League Chamber only as proposed non-canon audition staging:
-a restrained public chamber, distant indistinct witnesses. No unrelated
-private boardroom, envelope, football, crown, trophy or other lead character.
+Use the P23 later public reveal scene ONLY after its exact site and cinematic
+reference are cleared. Current proposed League Chamber source anchors are
+the records desk and map wall. These must match P23; do not invent a tribunal,
+castle, audience gallery, banners, signage or architecture. Do not depict the
+private archive, envelope, football, crown, trophy or unrelated lead character.
+If no exact accepted environment reference is available, STOP before rendering.
+
+Bound visual commission: {a["visual_commission"]["visual_direction"]}
+Lettering: {a["visual_commission"]["lettering_direction"]}
 Grand Chronicle: monumental photographic hero, restrained bronze and gold,
 deep autumn neutrals, purposeful negative space for editorial typography.
 Keep the upper masthead area and bottom reader-copy area clear. Do not
@@ -108,6 +118,7 @@ def verify_public(root):
     require(m["source_packet_path"] == str(PACKETS) and m["source_packet_sha256"] == d["current_packet_sha256"], "public packet drift")
     require(m["request_id"] == a["request_id"] and m["subject"] == SUBJECT, "public subject drift")
     require(m["references"] == a["reference_candidates"], "public reference drift")
+    require(m["effective_visual_path"] == str(EFFECTIVE_VISUAL_INPUTS) and m["effective_visual_sha256"] == digest(root / EFFECTIVE_VISUAL_INPUTS), "public visual commission drift")
     p = root / m["prompt_path"]
     require(p.resolve() == (root / PUBLIC_MANIFEST.parent / "P01-SENTINEL-PROMPT.txt").resolve(), "unexpected public prompt path")
     require(digest(p) == m["prompt_sha256"] and p.read_text() == brief(a), "public prompt drift")
@@ -136,6 +147,7 @@ def stage(root, out):
             "subject": SUBJECT, "request_id": a["request_id"],
             "recovery_sha256": digest(root / RECOVERY),
             "source_packet_sha256": d["current_packet_sha256"],
+            "effective_visual_sha256": digest(root / EFFECTIVE_VISUAL_INPUTS),
             "assets": assets, "prompt_file": text.name, "prompt_sha256": digest(text),
             "queue": ["A (sentinel)", "B–E held until actual A inspection"],
             "provider_attachment_verified": False, "provider_submission_allowed": False,
@@ -156,6 +168,7 @@ def verify(root, out):
     require(m["recovery_sha256"] == digest(root / RECOVERY) and
             m["source_packet_sha256"] == d["current_packet_sha256"], "stale staged input")
     require(m["request_id"] == a["request_id"] and m["subject"] == SUBJECT, "wrong subject or request")
+    require(m["effective_visual_sha256"] == digest(root / EFFECTIVE_VISUAL_INPUTS), "stale visual handoff")
     require(len(m["assets"]) == 3, "incomplete reference set")
     for item, r in zip(m["assets"], a["reference_candidates"]):
         f = out / item["file"]

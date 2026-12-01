@@ -20,6 +20,6 @@ python memo-os/week-12/prepare_p01_sentinel.py --out ./p01-sentinel-inputs
 python memo-os/week-12/prepare_p01_sentinel.py --out ./p01-sentinel-inputs --verify
 ```
 
-The exported directory is a disposable working copy, not another authority. Submit only after the three actual references and exact prompt are present in an eligible host. Stop after A for visual inspection; B–E remain held. No publication or final rendering approval is granted by this package.
+The exported directory is a disposable working copy, not another authority. Submit only after the three actual references, exact prompt, and approved P01/P23 shared public-site cinematic reference are present in an eligible host. The records desk and map wall are the registered anchors; no invented tribunal or signage. [Current visual render inputs](../effective-visual-render-inputs.json). Stop after A for visual inspection; B–E remain held. No publication or final rendering approval is granted by this package.
 
 No private consultations, local vault contents, account credentials or unpublished personal source files are included.
