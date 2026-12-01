@@ -1161,7 +1161,7 @@ export function buildRegionalAssets(THREE, bindings, height) {
     // Bedding is illustrative relief, not a geological or new-landmark claim.
     const geo=new THREE.IcosahedronGeometry(1,4);
     geo.name='Candidate Temple cliff strata geometry';
-    const p=geo.getAttribute('position');
+    const p=geo.getAttribute('position'),colors=[];
     for(let i=0;i<p.count;i++){
       const px=p.getX(i),py=p.getY(i),pz=p.getZ(i);
       const bedding=(py+.08*Math.sin(px*5.+pz*2.3+index*.4))*22.;
@@ -1170,8 +1170,15 @@ export function buildRegionalAssets(THREE, bindings, height) {
       const inset=.009+.048*seam+.013*chipped;
       const radius=1-inset;
       p.setXYZ(i,px*radius,py*radius,pz*radius);
+      // Color follows the actual recessed bedding; a broad moisture-like
+      // field and fine chips break uniform reflectance without new relief.
+      const damp=.5+.5*Math.sin(px*3.7+pz*4.2+index*.8)*Math.cos(py*4.6-pz*2.1);
+      const tone=.98-.18*seam-.13*damp-.07*chipped;
+      colors.push(tone*(.96+.04*damp),tone,tone*(.93+.07*damp));
     }
-    p.needsUpdate=true;geo.computeVertexNormals();geo.computeBoundingSphere();
+    p.needsUpdate=true;geo.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+    m.vertexColors=true; // All three existing cliff material slots are exclusive.
+    geo.computeVertexNormals();geo.computeBoundingSphere();
     const o=mesh(g,geo,m,x,y,z);
     o.scale.set(sx,sy,sz);o.rotation.set(.19+x*.07,z*.16,.1);
     o.name='Candidate Temple cliff strata relief';

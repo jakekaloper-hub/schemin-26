@@ -94,3 +94,47 @@ test('Cliff geometry remains static while ordinary water advances during global 
   assert.equal(geoDisposals,1);assert.equal(materialDisposals,1);
   assert.equal(JSON.stringify(bindings),before);
 });
+
+test('Temple cliff reflectance follows the existing recessed bedding, with continuous bounded color and three exclusive opaque batches',async()=>{
+  const {batchStaticGeometry}=await import('../three-world.mjs');
+  const a=build(),b=build(),c=cliffs(a),d=cliffs(b),base=new THREE.IcosahedronGeometry(1,4);
+  const p0=base.getAttribute('position');let samples=0,min=1,max=0,strong=0,weak=0,strongN=0,weakN=0;
+  try{
+    for(let k=0;k<c.length;k++){
+      const o=c[k],p=o.geometry.getAttribute('position'),color=o.geometry.getAttribute('color');
+      assert.equal(o.material.vertexColors,true);
+      assert.equal(o.material.transparent,false);
+      assert.equal(color.count,p.count);
+      assert.deepEqual(color.array,d[k].geometry.getAttribute('color').array);
+      for(let i=0;i<p.count;i++){
+        const x=p0.getX(i),y=p0.getY(i),z=p0.getZ(i);
+        const bedding=(y+.08*Math.sin(x*5.+z*2.3+k*.4))*22.;
+        const seam=Math.pow(Math.max(0,Math.cos(bedding)),10);
+        const tone=color.getY(i);
+        for(const v of [color.getX(i),tone,color.getZ(i)])assert.ok(Number.isFinite(v)&&v>=.59&&v<=1);
+        min=Math.min(min,tone);max=Math.max(max,tone);
+        if(seam>.85){strong+=tone;strongN++;}
+        if(seam<.05){weak+=tone;weakN++;}
+        // Original geometry expression is unchanged, down to Float32 rounding.
+        const radius=1-(.009+.048*seam+.013*(.5+.5*Math.sin(x*11.7+y*8.9+z*13.5+k*1.5)));
+        assert.equal(p.getX(i),Math.fround(x*radius));
+        assert.equal(p.getY(i),Math.fround(y*radius));
+        assert.equal(p.getZ(i),Math.fround(z*radius));
+        samples++;
+      }
+    }
+    assert.ok(max-min>.22);assert.ok(weak/weakN-strong/strongN>.10);
+    const group=a.locations.find(l=>l.id===ids[0]).group;
+    const mats=new Set(c.map(o=>o.material));assert.equal(mats.size,3);
+    for(const m of mats)assert.equal(group.children.filter(o=>o.material===m).length,1);
+    const batches=batchStaticGeometry(THREE,group);
+    try{
+      for(const m of mats){
+        const objects=group.children.filter(o=>o.material===m);assert.equal(objects.length,1);
+        assert.equal(objects[0].geometry.getAttribute('color').count,p0.count);
+      }
+    }finally{for(const g of batches.geometries)g.dispose();}
+    assert.equal(JSON.stringify(bindings),before);
+    console.log(JSON.stringify({samples,min,max,strongMean:strong/strongN,weakMean:weak/weakN,strongN,weakN}));
+  }finally{base.dispose();a.dispose();b.dispose();}
+});
