@@ -74,7 +74,14 @@ inventory is an asset handoff, **not a second release registry**. It contains
 `week`, `selected` in numeric folio order, `missing`, and each selected
 entry's `folio`, `filename`, `sha256`, `dimensions`, `bytes`, and
 `status`. Only mark a folio `approved` after actual existing Page Lock and
-independent page-review evidence; the compiler does not authenticate approval.
+independent page-review evidence. Each forward entry must also reference a
+`page_lock_receipt` object with `path` and `sha256`, relative to the approved
+PNG root. The referenced JSON must contain `week`, `folio`, `page_state: LOCKED`,
+`page_sha256`, and exactly two `review_receipts` (visual and mobile); each
+review must bind `decision: PASS`, `page_sha256`, reviewer ID, review time,
+evidence path and evidence SHA-256. This is pre-assembly artifact binding,
+not authentication of reviewers and not the existing final-PDF review.
+Never manufacture these receipts; missing evidence blocks forward assembly.
 The expected week and page count must come from the locked flatplan.
 
 ```bash
@@ -85,9 +92,12 @@ python3 memo-os/compile_memo_pdf.py --root /path/to/approved-pngs \
 
 Requires macOS `sips`, `swiftc`, and Python 3.10+. No model, network service
 or third-party dependency is needed. The output and adjacent receipt are
-exclusive new files; approved masters are never modified. The compiler
+exclusive new files; the receipt is linked first, so a process interruption
+may leave a receipt without a PDF, never a PDF without a receipt from this
+compiler. Treat an orphan receipt as HOLD and retry with a fresh output name; approved masters are never modified. The compiler
 verifies all selected bytes, exact forward-native geometry, coverage/order,
-draft exclusion, delivery size, and rendered source fidelity at full and
+draft exclusion, delivery size, exact DCT JPEG identity through actual PDF page resource references,
+uniform blank-source rejection, and rendered source fidelity at full and
 390px widths. It uses the recovered Week 12 compression settings (97, 94,
 90, 85; strict 95,000,000-byte cap). The receipt is technical evidence only,
 not a semantic or visual readability sign-off.
@@ -105,7 +115,7 @@ Umpire, or substitute a replay for the actual published bytes.
 
 Run `python3 -m unittest discover -s memo-os/tests -p test_compile_memo_pdf.py -v`.
 The existing Ubuntu guardrail job runs structural regressions; the actual
-native export and rendered-swap/blank tests run on macOS.
+native export and rendered-swap/blank tests also have a dedicated macOS CI job.
 
 ## Release-candidate artifact gate (Week 5 learning patch)
 

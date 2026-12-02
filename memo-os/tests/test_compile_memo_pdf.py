@@ -4,10 +4,10 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 import compile_memo_pdf as c
 
-def png(path,w,h,rgb):
+def png(path,w,h,rgb,uniform=False):
     def chunk(k,d):
         return struct.pack(">I",len(d))+k+d+struct.pack(">I",zlib.crc32(k+d)&0xffffffff)
-    path.write_bytes(b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">IIBBBBB",w,h,8,2,0,0,0))+chunk(b"IDAT",zlib.compress((b"\x00"+bytes(rgb)*w)*h))+chunk(b"IEND",b""))
+    path.write_bytes(b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">IIBBBBB",w,h,8,2,0,0,0))+chunk(b"IDAT",zlib.compress((b"\x00"+bytes(rgb)*w)*h if uniform else (b"\x00"+bytes(rgb)*(w//2)+bytes((20,210,80))*(w-w//2))*h))+chunk(b"IEND",b""))
 
 class CompilerTests(unittest.TestCase):
     def setUp(self):
@@ -21,7 +21,15 @@ class CompilerTests(unittest.TestCase):
             self.manifest["selected"].append(self.entry(f,i))
         self.m=self.root/"manifest.json";self.write()
     def entry(self,f,i,dim=(1080,1920),status="approved"):
-        return {"folio":f"P{i:02d}","filename":f.name,"sha256":c.sha(f),"dimensions":list(dim),"bytes":f.stat().st_size,"status":status}
+        h=c.sha(f)
+        evidence=self.input/"reviews";evidence.mkdir(exist_ok=True)
+        lock=evidence/f"P{i:02d}.json"
+        rel=f"reviews/P{i:02d}.json"
+        lock.write_text(json.dumps({"week":12,"folio":f"P{i:02d}","page_state":"LOCKED","page_sha256":h,
+             "review_receipts":[{"scope":scope,"decision":"PASS","page_sha256":h,"reviewer_id":"synthetic-test-reviewer",
+               "reviewed_at":"2026-12-02T00:00:00Z","evidence_path":f.name,"evidence_sha256":h} for scope in ("visual","mobile")]}))
+        return {"folio":f"P{i:02d}","filename":f.name,"sha256":h,"dimensions":list(dim),"bytes":f.stat().st_size,"status":status,
+                "page_lock_receipt":{"path":rel,"sha256":c.sha(lock)}}
     def write(self):self.m.write_text(json.dumps(self.manifest))
     def load(self,replay=False):return c.load_inputs(self.input,self.manifest,12,2,replay)
     def blocked(self,reason,replay=False):
@@ -73,6 +81,29 @@ class CompilerTests(unittest.TestCase):
         with patch.object(c,"build",fake_build),patch.object(c,"verify",side_effect=ValueError("RASTER_MISMATCH")),self.assertRaisesRegex(ValueError,"RASTER_MISMATCH"):
             c.compile_issue(self.input,self.m,p,12,2)
         self.assertFalse(p.exists())
+    def test_self_asserted_approval_rejected(self):
+        self.manifest["selected"][0].pop("page_lock_receipt");self.blocked("PAGE_LOCK_RECEIPT_REQUIRED")
+    def test_tampered_receipt_rejected(self):
+        lock=self.input/"reviews/P01.json";lock.write_text("{}");self.blocked("PAGE_LOCK_RECEIPT_HASH_MISMATCH")
+    def test_wrong_page_receipt_rejected(self):
+        self.manifest["selected"][0]["page_lock_receipt"]=self.manifest["selected"][1]["page_lock_receipt"];self.blocked("PAGE_LOCK_RECEIPT_SCOPE_MISMATCH")
+    def test_orphan_receipt_protects_output(self):
+        p=self.root/"x.pdf";p.with_suffix(".receipt.json").write_text("{}")
+        with self.assertRaisesRegex(ValueError,"RECEIPT_EXISTS"):c.compile_issue(self.input,self.m,p,12,2)
+        self.assertFalse(p.exists())
+    @unittest.skipUnless(platform.system()=="Darwin","native macOS export")
+    def test_near_identical_swap_rejected(self):
+        f=self.input/self.manifest["selected"][1]["filename"];png(f,1080,1920,(201,20,10));self.manifest["selected"][1]=self.entry(f,2)
+        files=self.load();scratch=self.root/"similar";scratch.mkdir()
+        c.build(list(reversed(files)),scratch/"bad.pdf",97,scratch)
+        with self.assertRaises(subprocess.CalledProcessError) as e:c.verify(scratch/"bad.pdf",files,scratch)
+        self.assertIn("EXACT_IMAGE_IDENTITY",e.exception.stderr)
+    @unittest.skipUnless(platform.system()=="Darwin","native macOS export")
+    def test_blank_selected_master_rejected(self):
+        f=self.input/self.manifest["selected"][0]["filename"];png(f,1080,1920,(0,0,0),uniform=True);self.manifest["selected"][0]=self.entry(f,1);self.write()
+        p=self.root/"blank.pdf"
+        with self.assertRaises(subprocess.CalledProcessError) as e:c.compile_issue(self.input,self.m,p,12,2)
+        self.assertIn("BLANK_SOURCE",e.exception.stderr);self.assertFalse(p.exists())
     @unittest.skipUnless(platform.system()=="Darwin","native macOS export")
     def test_actual_export_reproducible_and_swapped_raster_rejected(self):
         p=self.root/"one.pdf";q=self.root/"two.pdf"
@@ -83,7 +114,7 @@ class CompilerTests(unittest.TestCase):
         c.build(list(reversed(files)),scratch/"bad.pdf",97,scratch)
         with self.assertRaises(subprocess.CalledProcessError):c.verify(scratch/"bad.pdf",files,scratch)
         # A black replacement cannot masquerade as a correctly ordered approved source.
-        blank=scratch/"blank.png";png(blank,1080,1920,(0,0,0))
+        blank=scratch/"blank.png";png(blank,1080,1920,(0,0,0),uniform=True)
         c.build([(blank,c.sha(blank),(1080,1920)),files[1]],scratch/"blank.pdf",97,scratch)
         with self.assertRaises(subprocess.CalledProcessError):c.verify(scratch/"blank.pdf",files,scratch)
 

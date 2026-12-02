@@ -36,6 +36,36 @@ def replay_dimensions(path):
     require(min(dims) > 0 and abs(dims[1] - dims[0]*16/9) / (dims[0]*16/9) <= 0.003, "WRONG_REPLAY_RATIO")
     return dims
 
+def page_lock_evidence(root, entry, week, folio, h):
+    # Pre-assembly evidence, not a replacement for authenticated release review.
+    ref=entry.get("page_lock_receipt")
+    require(isinstance(ref,dict),"PAGE_LOCK_RECEIPT_REQUIRED")
+    name=ref.get("path")
+    require(isinstance(name,str) and name and not Path(name).is_absolute(),"UNSAFE_PAGE_LOCK_RECEIPT")
+    path=(root/name).resolve()
+    require(path.is_relative_to(root) and path.is_file(),"PAGE_LOCK_RECEIPT_MISSING")
+    raw=path.read_bytes()
+    require(hashlib.sha256(raw).hexdigest()==ref.get("sha256"),"PAGE_LOCK_RECEIPT_HASH_MISMATCH")
+    lock=json.loads(raw)
+    require(isinstance(lock,dict) and lock.get("page_state")=="LOCKED" and lock.get("week")==week
+            and lock.get("folio")==folio and lock.get("page_sha256")==h,"PAGE_LOCK_RECEIPT_SCOPE_MISMATCH")
+    reviews=lock.get("review_receipts")
+    require(isinstance(reviews,list),"PAGE_LOCK_REVIEWS_REQUIRED")
+    scopes=set()
+    for review in reviews:
+        require(isinstance(review,dict),"INVALID_PAGE_LOCK_REVIEW")
+        scope=review.get("scope")
+        require(scope in {"visual","mobile"} and scope not in scopes,"PAGE_LOCK_REVIEW_SCOPE")
+        require(review.get("decision")=="PASS" and review.get("page_sha256")==h
+                and all(isinstance(review.get(k),str) and review[k].strip() for k in ("reviewer_id","reviewed_at","evidence_path")),"PAGE_LOCK_REVIEW_UNBOUND")
+        relative=Path(review["evidence_path"])
+        evidence=(root/relative).resolve()
+        require(not relative.is_absolute() and evidence.is_relative_to(root) and evidence.is_file()
+                and sha(evidence)==review.get("evidence_sha256"),"PAGE_LOCK_REVIEW_EVIDENCE_MISMATCH")
+        scopes.add(scope)
+    require(scopes=={"visual","mobile"},"PAGE_LOCK_REVIEWS_INCOMPLETE")
+    return ref["sha256"]
+
 def load_inputs(root, manifest, week, count, replay=False):
     require(type(week) is int and 1 <= week <= 18 and type(count) is int and 1 <= count <= 99, "INVALID_ISSUE")
     require(type(manifest.get("week")) is int and manifest["week"] == week, "WRONG_WEEK")
@@ -56,6 +86,7 @@ def load_inputs(root, manifest, week, count, replay=False):
         require(h == entry.get("sha256"), "SOURCE_HASH_MISMATCH")
         require(h not in hashes, "DUPLICATE_SOURCE_HASH")
         hashes.add(h)
+        if not replay: page_lock_evidence(root,entry,week,folio,h)
         if replay:
             dims = replay_dimensions(path)
         else:
@@ -67,6 +98,12 @@ def load_inputs(root, manifest, week, count, replay=False):
     actual = {x.name for x in root.iterdir() if x.is_file() and x.suffix.lower()==".png"}
     require(actual == {x[0].name for x in files}, "UNREGISTERED_TOP_LEVEL_PNG")
     return files
+
+def encode_jpeg(f, jpg, quality):
+    subprocess.run(["sips","-s","format","jpeg","-s","formatOptions",str(quality),str(f),"--out",str(jpg)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,timeout=60)
+    j=jpg.read_bytes()
+    require(j[:2]==b"\xff\xd8" and j[-2:]==b"\xff\xd9","INVALID_JPEG")
+    return j
 
 def build(files, path, quality, scratch):
     offsets=[0]
@@ -82,9 +119,7 @@ def build(files, path, quality, scratch):
         obj(2,f"<< /Type /Pages /Count {len(files)} /Kids [{kids}] >>".encode())
         for i,(f,_,(x,y)) in enumerate(files):
             jpg=scratch/f"{i:02}.jpg"
-            subprocess.run(["sips","-s","format","jpeg","-s","formatOptions",str(quality),str(f),"--out",str(jpg)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
-            j=jpg.read_bytes()
-            require(j[:2]==b"\xff\xd8" and j[-2:]==b"\xff\xd9","INVALID_JPEG")
+            j=encode_jpeg(f,jpg,quality)
             n=3+i*3
             scale=min(540/x,960/y);iw=x*scale;ih=y*scale;dx=(540-iw)/2;dy=(960-ih)/2
             obj(n,f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 540 960] /Resources << /XObject << /Im0 {n+2} 0 R >> >> /Contents {n+1} 0 R >>".encode())
@@ -96,10 +131,15 @@ def build(files, path, quality, scratch):
         w.write(b"".join(f"{o:010d} 00000 n \n".encode() for o in offsets[1:]))
         w.write(f"trailer\n<< /Size {len(offsets)} /Root 1 0 R >>\nstartxref\n{start}\n%%EOF\n".encode())
 
-def verify(pdf, files, scratch):
+def verify(pdf, files, scratch, quality=97):
     exe=scratch/"verify"
     subprocess.run(["swiftc","-O",str(Path(__file__).with_name("verify_memo_pdf.swift")),"-o",str(exe)],check=True,capture_output=True)
-    output=subprocess.run([str(exe),str(pdf),*[str(f[0]) for f in files]],check=True,capture_output=True,text=True)
+    # Independently encode each expected source in manifest order, not the builder order.
+    expected=[]
+    for i,(f,_,_) in enumerate(files):
+        j=encode_jpeg(f,scratch/f"expected-{i:02}.jpg",quality)
+        expected.extend([str(f),hashlib.sha256(j).hexdigest()])
+    output=subprocess.run([str(exe),str(pdf),*expected],check=True,capture_output=True,text=True,timeout=180)
     rows=json.loads(output.stdout)
     require(len(rows)==len(files), "VERIFICATION_COUNT")
     return rows
@@ -120,20 +160,26 @@ def compile_issue(root, manifest_path, output, week, count, replay=False, limit=
             attempts.append({"quality":quality,"bytes":size})
             if size < limit: break
         else: raise ValueError("DELIVERY_SIZE_LIMIT")
-        rows=verify(candidate,files,scratch)
+        rows=verify(candidate,files,scratch,quality)
         require(sha(manifest_path)==manifest_digest and all(sha(f)==h for f,h,_ in files),"SOURCE_CHANGED_DURING_EXPORT")
+        # Recheck all approval evidence and selected source identities immediately before commit.
+        load_inputs(root,json.loads(manifest_path.read_text()),week,count,replay)
         record={"week":week,"mode":"historical_replay" if replay else "candidate_export",
                 "release_authority":"HOLD_REQUIRES_EXISTING_RELEASE_GATE",
                 "historical_aspect_tolerance":0.003 if replay else 0,
-                "manifest_sha256":manifest_digest,"pdf_sha256":sha(candidate),"pdf_bytes":size,
+                "manifest_sha256":manifest_digest,"approval_evidence":"HISTORICAL_UNCERTIFIED" if replay else "STRUCTURALLY_BOUND_NOT_AUTHENTICATED","pdf_sha256":sha(candidate),"pdf_bytes":size,
                 "quality_attempts":attempts,"page_count":count,"pages":[{"folio":f"P{i:02d}","source":f.name,"sha256":h,"dimensions":list(dim),**row} for i,((f,h,dim),row) in enumerate(zip(files,rows),1)]}
         temp_receipt=scratch/"receipt.json"
         temp_receipt.write_text(json.dumps(record,indent=2)+"\n")
-        # Atomic, exclusive publication of candidate files. Never replace another export.
-        os.link(candidate,output)
-        try: os.link(temp_receipt,receipt)
+        # Receipt first: interruption can leave an orphan receipt, never an unreceipted
+        # PDF. Existing receipts/outputs are not overwritten. An orphan is a HOLD;
+        # retry using a fresh output name, preserving previous evidence.
+        for f in (candidate,temp_receipt):
+            with f.open("rb") as stream: os.fsync(stream.fileno())
+        os.link(temp_receipt,receipt)
+        try: os.link(candidate,output)
         except Exception:
-            output.unlink()
+            receipt.unlink()
             raise
     return record
 

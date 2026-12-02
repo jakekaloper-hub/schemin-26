@@ -16,3 +16,21 @@ Recovered original successful compiler and verifier from Mac temporary storage. 
 
 ## Bullpen direction
 Actual local consultation in mission #180 routed Setup Man primary with Complexity Warrant; Closer recommended actual evidence before engineering. Reuse existing compiler method, no queue expansion, no separate release registry. Prior local consultation is modeled, not independent authenticated acceptance.
+
+
+## Lifecycle audit and correction (same mission)
+The local Bullpen lifecycle audit found three reproduced failures: near-identical
+swapped pages passed aggregate MAE, uniform blank selected masters passed, and
+self-asserted approval passed without evidence. Actual local Director consultations
+(Architect, Umpire, Closer; qwen2.5-coder:7b) recommended exact JPEG resource
+hash verification, blank rejection, evidence-bound Page Lock and macOS CI.
+All three failure fixtures now reject; also tested tampered and wrong-page
+receipts and orphan receipt handling. 26 compiler tests + 7 existing targeted
+tests passed on the actual Mac. Replayed all 34 original pages again; byte-for-byte
+identical SHA-256 and size as above (7.38 s). Each actual PDF page image stream
+is checked against a separately encoded expected JPEG in manifest order.
+Forward Page Lock receipt references and underlying visual/mobile evidence
+must match source SHA-256; these checks are structural, not identity authentication.
+The receipt-first commit reduces the interruption window to a safely blocked
+orphan receipt. Dedicated native macOS CI added; exact-head remote results
+and independent acceptance remain outstanding. Original PDF and sources unchanged.
