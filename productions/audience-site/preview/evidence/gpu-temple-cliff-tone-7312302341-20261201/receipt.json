@@ -1,0 +1,79 @@
+{
+  "parent": "948759a11c57ae56f4317a9a87ed24c5806b74e5",
+  "reservation": 7312302341,
+  "scope": "three existing Temple cliff materials only; geometry, transform, base color, and batch count preserved",
+  "status": "CANDIDATE_NOT_APPROVED",
+  "publicationAuthorized": false,
+  "node": "24.14.0",
+  "parentTargeted": "3/4 (new vertex-color test fails as expected)",
+  "candidateTargeted": "19/19 including regional renderer",
+  "regionalTempleRegression": "152/152; first isolated run 149/151 with 2 missing historical evidence fixtures, restored exact parent fixtures and reran",
+  "samples": 4500,
+  "greenMultiplier": [
+    0.6250817775726318,
+    0.975577712059021
+  ],
+  "deepSeamMean": 0.7073313854634762,
+  "weakSeamMean": 0.8757951418683785,
+  "geometryExactFloat32": true,
+  "build": {
+    "file": "observer.html",
+    "bytes": 3247856,
+    "sha256": "b01a081595d418ab7a282988e6c89004f8e27508d717fa12c4e771385b6417be",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "sourceStateAsOf": "end_of_week_3_2026",
+    "originalJPEGs": 0,
+    "linkedLocations": 0,
+    "publicationAuthorized": false,
+    "renderer": "PINNED_THREE_R187_WITH_EXISTING_FALLBACK",
+    "geometry": "REGIONAL_CANDIDATE_NOT_APPROVED",
+    "visualAcceptance": "NOT_REVIEWED",
+    "dependencies": {
+      "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  },
+  "gpu": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 175,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": null,
+    "displayDensityObservations": [],
+    "candidateCaptures": [],
+    "temporalCaptures": [
+      "01-temple-global-calm.png",
+      "02-temple-global-calm.png",
+      "03-temple-paused-a.png",
+      "04-temple-paused-b.png"
+    ],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "verifiedPngs": 4,
+  "limitations": [
+    "whole-frame motion evidence not isolated water pixel attribution",
+    "historical source catalog recovered unchanged from preceding verified source-only HTML; no current feed",
+    "not independent art acceptance",
+    "inline Bullpen role challenge, not authenticated independent review"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "parent": "fe3f5db282af48b2333809b98a491e2e5b262636",
+  "reservation": 7313507687,
+  "scope": "Three existing Jackson golf ground discs; vertex reflectance only; no new topology, draw batches or cleanup assertion",
+  "authority": "CANDIDATE_NOT_APPROVED",
+  "node": "24.14.0",
+  "baseline": "1/2 (expected missing color attribute)",
+  "targeted_renderer": "17/17",
+  "broader_regression": "154/154",
+  "unchanged_local_source_blobs_verified": 67,
+  "vertex_count": 633,
+  "new_batches": 0,
+  "build": {
+    "file": "observer.html",
+    "bytes": 3248560,
+    "sha256": "019435574e206d828f3a941883881302e9a0d1831b0e5945c97891827c9f6655",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "sourceStateAsOf": "end_of_week_3_2026",
+    "originalJPEGs": 0,
+    "linkedLocations": 0,
+    "publicationAuthorized": false,
+    "renderer": "PINNED_THREE_R187_WITH_EXISTING_FALLBACK",
+    "geometry": "REGIONAL_CANDIDATE_NOT_APPROVED",
+    "visualAcceptance": "NOT_REVIEWED",
+    "dependencies": {
+      "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  },
+  "smoke": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 539,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": null,
+    "displayDensityObservations": [],
+    "candidateCaptures": [
+      "01-unlabeled-world.png",
+      "02-country-club-jackson.png",
+      "03-waterfall-temple.png",
+      "04-mud-dogs-swamp.png"
+    ],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "verified_capture_count": 4,
+  "committed_captures": [
+    "02-country-club-jackson.png"
+  ],
+  "other_captures": "hash and dimension verified locally; not duplicated in Git",
+  "limits": "No before/after isolated pixel attribution or independent artistic acceptance. Source catalog is historical, not live."
+}

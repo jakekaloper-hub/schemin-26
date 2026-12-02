@@ -1,0 +1,120 @@
+{
+  "parent": "60b133217a2306cb5d4337c6d755500d80f1dc77",
+  "reservation": 7334786572,
+  "status": "CANDIDATE_NOT_APPROVED",
+  "option": "templeHero=1&templeImmersion=1&templeForest=1&templeMasonry=1&templeCascade=1",
+  "sourceHashes": {
+    "regional-assets.mjs": "40d92d668a2ae9452b2d8ba85678886366c56115211c00bfe551e01c1e95e773",
+    "app.mjs": "b393c73cdf4facf78cb31972849ba6c2e9bc71f4278f19707b3180d256f6d199",
+    "tests/temple-cascade.test.mjs": "aab5cf51b1c3b12666b049c20a3a237ba33b883a92f8d7a0a28aa5fe6566cc12",
+    "tools/temple-hero-comparison.mjs": "82b04c2781e6524f5a4faf5e44ac68bfd748e302282b11483f3354b5464f84ee",
+    "tools/webgl2-journey-smoke.mjs": "61fe4c6d0662118fd166d1c39a25803ec2543943eae754d33d17ac7dd1024563"
+  },
+  "manifestSha256": "5c02de942e2f915d0089bb1b54bc0ac3f158fc4c24085cd48a28af068e3b3f35",
+  "observerSha256": "b67d796873c86b87bcb05137ceaa1388eaee043332c7f1bd5701e18d522e267b",
+  "observerBytes": 3298003,
+  "originalJPEGs": 0,
+  "tests": {
+    "renderer": 904,
+    "audience": 76,
+    "python": 17,
+    "targetedCascade": 2
+  },
+  "desktop": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "templeImmersion": true,
+    "templeHero": true,
+    "sourceRevision": "60b133217a2306cb5d4337c6d755500d80f1dc77",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 325,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": null,
+    "displayDensityObservations": [],
+    "candidateCaptures": [],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "mobileEmulation": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "templeImmersion": true,
+    "templeHero": true,
+    "sourceRevision": "60b133217a2306cb5d4337c6d755500d80f1dc77",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 367,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "touchPoints": 2,
+        "coarse": true
+      },
+      "tappedControls": [
+        "#motionToggle",
+        "#placesToggle",
+        "[data-place=\"LOC-COUNTRY-CLUB-JACKSON\"]",
+        "#openHistory",
+        "#historyBack",
+        "#inspectorWorld",
+        "#placesToggle",
+        "[data-place=\"LOC-TDS-WATERFALL-TEMPLE\"]",
+        "#inspectorWorld",
+        "#infoToggle",
+        "#demoLoss",
+        "#infoClose",
+        "#motionToggle"
+      ],
+      "physicalPhoneTest": false
+    },
+    "displayDensityObservations": [],
+    "candidateCaptures": [],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "visualInspection": {
+    "method": "Both matched pairs inspected from resized copies of actual GPU screenshots; original files preserved.",
+    "finding": "The sheet is replaced with a visibly irregular thick cascade, surface filaments and darker receiving water with irregular contact foam; no ornamental concentric rings. It still reads as an amateur miniature: cliff and hall shapes, ground texture, sparse tree crowns, upstream abrupt termination and weak spray are visible. No cinematic acceptance.",
+    "next": "Change structural approach to whole-scene composition and reference-backed terrain/architecture assets rather than more isolated shader iterations. Prioritize grounded natural rock silhouettes, integrated terrain transitions, near/medium/far vegetation massing, architectural source fidelity and spectator-scale framing. Do not roll out yet."
+  },
+  "authority": "local illustrative geometry; analytic sky/woodland optical approximation, not actual scene reflection, no geographic or live weather change",
+  "independentAcceptance": false,
+  "physicalPhoneTest": false,
+  "warmedFrameTimeMeasured": false,
+  "publicationAuthorized": false
+}

@@ -1,0 +1,230 @@
+{
+  "kind": "UNPUBLISHED_GPU_JACKSON_CROWN_MATERIAL_CANDIDATE",
+  "parentSourceSha": "7561177a75fba48d942960178caef9ce422791cb",
+  "candidateSourceSha": "c4bd034b6cb8a3f790462cd6af19a54bfa5a07db",
+  "catalogProvenance": "Reused unchanged verified source-only catalog; no Atlas or current-world update; source revision predates evidence-only/capture and reflectance changes.",
+  "catalogSha256": "ea742e8e3e9b62f5c2a416fb858e5630251ba974274148d77181d9d24c257d8a",
+  "build": {
+    "bytes": 3246485,
+    "sha256": "52ed0bd2a35094fc133b37256f232abad8d974a822ee43e35926e0a8c0ac1a8a",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "sourceStateAsOf": "end_of_week_3_2026",
+    "originalJPEGs": 0,
+    "linkedLocations": 0,
+    "publicationAuthorized": false,
+    "renderer": "PINNED_THREE_R187_WITH_EXISTING_FALLBACK",
+    "geometry": "REGIONAL_CANDIDATE_NOT_APPROVED",
+    "visualAcceptance": "NOT_REVIEWED",
+    "dependencies": {
+      "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  },
+  "localNodeVersion": "24.14.0",
+  "parentRegression": {
+    "priorTestsPassed": 3,
+    "newRegressionFailed": 1
+  },
+  "candidateRegression": {
+    "passed": 4,
+    "failed": 0
+  },
+  "broaderRegionalRegression": {
+    "passed": 107,
+    "failed": 0
+  },
+  "materialEvidence": {
+    "existingCrowns": 49,
+    "vertices": 26460,
+    "redMultiplierMin": 0.7189510464668274,
+    "redMultiplierMax": 0.9610084891319275,
+    "existingOpaqueBatches": 5
+  },
+  "retainedScreenshot": {
+    "file": "02-country-club-jackson.png",
+    "stage": "PLACE",
+    "locationId": "LOC-COUNTRY-CLUB-JACKSON",
+    "camera": {
+      "target": [
+        13.999985781159406,
+        4.998228964765018,
+        51.99994718716351
+      ],
+      "distance": 60.84199329854085,
+      "yaw": 0.11999964452898514,
+      "pitch": 0.6500001320320913
+    },
+    "waterTime": 3.749899999999996,
+    "width": 1440,
+    "height": 813,
+    "sha256": "299422aa5ffc27782da2032785b1e2ed3b2535aa16ccbfec4aa6e2e85bef72a8"
+  },
+  "priorScreenshot": {
+    "repositoryCommit": "7561177a75fba48d942960178caef9ce422791cb",
+    "repositoryPath": "productions/audience-site/preview/evidence/gpu-journey-a7b773b-20261201/02-country-club-jackson.png",
+    "stage": {
+      "file": "02-country-club-jackson.png",
+      "stage": "PLACE",
+      "locationId": "LOC-COUNTRY-CLUB-JACKSON",
+      "camera": {
+        "target": [
+          13.999987129113665,
+          4.998229446007223,
+          51.99995219385077
+        ],
+        "distance": 60.841972197450254,
+        "yaw": 0.11999967822784162,
+        "pitch": 0.6500001195153731
+      },
+      "waterTime": 3.733199999999996,
+      "width": 1440,
+      "height": 813,
+      "sha256": "313a6e50b5e459efdbd4184daee0e426ccb75f8cb8aaf9ebd8433ef27afae415"
+    }
+  },
+  "comparisonLimit": "Screenshots are separately timed live captures, not a controlled pixel-difference attribution. Only Jackson frame retained; other stages verified locally and their hashes recorded below, not duplicated in repository.",
+  "observedJourney": {
+    "kind": "UNPUBLISHED_REAL_GPU_JOURNEY_EVIDENCE",
+    "sourceSha": "c4bd034b6cb8a3f790462cd6af19a54bfa5a07db",
+    "sourceStateAsOf": "end_of_week_3_2026",
+    "historyStatus": "RELEASE_CANDIDATE",
+    "publicationAuthorized": false,
+    "originalMemoImages": 0,
+    "visualAcceptance": "NOT_REVIEWED",
+    "browser": "Chrome headless physical WebGL2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "atlasLocations": 23,
+    "historyLocationId": "LOC-COUNTRY-CLUB-JACKSON",
+    "historyEntryCount": 1,
+    "historyCameraPreserved": true,
+    "historyWaterPaused": true,
+    "historyPausedWaterSampleStart": 3.933199999999996,
+    "historyPausedWaterSampleEnd": 3.933199999999996,
+    "preHistoryWaterAdvanced": true,
+    "resumedWaterAfterHistory": true,
+    "elNinoSyntheticLossStatus": "GLOBAL_CALM",
+    "stormZonesDuringCalm": [],
+    "ordinaryWaterAdvancedDuringCalm": true,
+    "externalRequests": [],
+    "errors": [],
+    "stages": [
+      {
+        "file": "01-unlabeled-world.png",
+        "stage": "WORLD",
+        "locationId": null,
+        "camera": {
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "distance": 280,
+          "yaw": -0.23,
+          "pitch": 0.78
+        },
+        "waterTime": 1.1999999999999997,
+        "width": 1440,
+        "height": 813,
+        "sha256": "82700ae50a77bffb26cde14c9895ab05665b3cc12da8ebc0df9520a8a5c033de"
+      },
+      {
+        "file": "02-country-club-jackson.png",
+        "stage": "PLACE",
+        "locationId": "LOC-COUNTRY-CLUB-JACKSON",
+        "camera": {
+          "target": [
+            13.999985781159406,
+            4.998228964765018,
+            51.99994718716351
+          ],
+          "distance": 60.84199329854085,
+          "yaw": 0.11999964452898514,
+          "pitch": 0.6500001320320913
+        },
+        "waterTime": 3.749899999999996,
+        "width": 1440,
+        "height": 813,
+        "sha256": "299422aa5ffc27782da2032785b1e2ed3b2535aa16ccbfec4aa6e2e85bef72a8"
+      },
+      {
+        "file": "03-recorded-jackson-history.png",
+        "stage": "HISTORY",
+        "locationId": "LOC-COUNTRY-CLUB-JACKSON",
+        "camera": {
+          "target": [
+            13.99999526601242,
+            4.998232351016106,
+            51.99998241661756
+          ],
+          "distance": 60.84184482114145,
+          "yaw": 0.11999988165031047,
+          "pitch": 0.6500000439584561
+        },
+        "waterTime": 3.933199999999996,
+        "width": 1440,
+        "height": 813,
+        "sha256": "5ff6b25042b54f709a849ac27a7c8d4b373e13600d522612da17b380e7d19469"
+      },
+      {
+        "file": "04-return-same-jackson-view.png",
+        "stage": "SAME_PLACE_RETURN",
+        "locationId": "LOC-COUNTRY-CLUB-JACKSON",
+        "camera": {
+          "target": [
+            13.999998193903503,
+            4.998233396322169,
+            51.99999329164159
+          ],
+          "distance": 60.84179898746822,
+          "yaw": 0.11999995484758755,
+          "pitch": 0.650000016770896
+        },
+        "waterTime": 4.093800000381466,
+        "width": 1440,
+        "height": 813,
+        "sha256": "a75592bbe2edc3823ebf18406783c1f61025fb2e285b6caf32f7bed6b2b913ca"
+      },
+      {
+        "file": "05-return-unlabeled-world.png",
+        "stage": "WORLD_RETURN",
+        "locationId": null,
+        "camera": {
+          "target": [
+            0.0017287741285932881,
+            0.0006172012642112688,
+            0.006421161049060782
+          ],
+          "distance": 279.9729374945102,
+          "yaw": -0.22995678064678518,
+          "pitch": 0.7799839470973772
+        },
+        "waterTime": 5.760400000381485,
+        "width": 1440,
+        "height": 813,
+        "sha256": "f2a2bac534c9a461cf8e4bcb1a420aaf6d838ba4fef5cb2c55a3af467becfdcb"
+      },
+      {
+        "file": "06-waterfall-temple-global-calm.png",
+        "stage": "CALM_WATERFALL",
+        "locationId": "LOC-TDS-WATERFALL-TEMPLE",
+        "camera": {
+          "target": [
+            -35.99996690325896,
+            8.374289189129161,
+            41.999961387995356
+          ],
+          "distance": 51.659738246927404,
+          "yaw": 0.11999967823224598,
+          "pitch": 0.6500001195137373
+        },
+        "waterTime": 8.443600000381505,
+        "width": 1440,
+        "height": 813,
+        "sha256": "2787bf9d33f9ef6ce22b1107d13adada8be7d3e1e9221c66b7f97abec3fc710d"
+      }
+    ]
+  },
+  "visualAcceptance": "NOT_REVIEWED",
+  "publicationAuthorized": false
+}

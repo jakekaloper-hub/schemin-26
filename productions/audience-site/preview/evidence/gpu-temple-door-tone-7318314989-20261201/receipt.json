@@ -1,0 +1,99 @@
+{
+  "parentRevision": "b3c0fff883c75b3072927535277eb078645f7caf",
+  "reservationComment": 7318314989,
+  "scope": "Inherited Temple entrance candidate reflectance only",
+  "visualAuthority": "CANDIDATE_NOT_APPROVED",
+  "publicationAuthorized": false,
+  "baseline": {
+    "tests": 4,
+    "pass": 3,
+    "fail": 1
+  },
+  "targeted": {
+    "tests": 4,
+    "pass": 4,
+    "fail": 0
+  },
+  "regionalFirst": {
+    "tests": 154,
+    "pass": 152,
+    "fail": 2
+  },
+  "regionalFirstFailure": "Two historic evidence directories omitted from isolated archive; restored exact parent paths",
+  "regionalFinal": {
+    "tests": 155,
+    "pass": 155,
+    "fail": 0
+  },
+  "vertexMeasurements": {
+    "vertices": 4378,
+    "neutral": 2545,
+    "deepSamples": 616,
+    "plainSamples": 1001,
+    "min": 0.7250292897224426,
+    "max": 0.9999895095825195,
+    "deepMean": 0.75249999955103,
+    "plainMean": 0.9758918391955601
+  },
+  "build": {
+    "bytes": 3251040,
+    "sha256": "58bbf1e28eb5fcddbaf46c8c14a0a60273b72bb430a952b0a36b3d54b3a7c19f",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "sourceStateAsOf": "end_of_week_3_2026",
+    "originalJPEGs": 0,
+    "linkedLocations": 0,
+    "publicationAuthorized": false,
+    "renderer": "PINNED_THREE_R187_WITH_EXISTING_FALLBACK",
+    "geometry": "REGIONAL_CANDIDATE_NOT_APPROVED",
+    "visualAcceptance": "NOT_REVIEWED",
+    "dependencies": {
+      "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  },
+  "gpuJourney": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 542,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": null,
+    "displayDensityObservations": [],
+    "candidateCaptures": [
+      "01-unlabeled-world.png",
+      "02-country-club-jackson.png",
+      "03-waterfall-temple.png",
+      "04-mud-dogs-swamp.png"
+    ],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "allFourCapturesHashAndDimensionsVerified": true,
+  "committedCapture": "03-waterfall-temple.png",
+  "remainingCapturesLocalOnly": true,
+  "limitations": [
+    "Historical source catalog; no current feed claim",
+    "No pixel-isolated comparison or independent artistic acceptance",
+    "Bullpen contracts applied inline, no independent Director invocation"
+  ],
+  "counterweightImpact": "Retained exclusive original material slot and all geometry; no extra mesh, dependency, or architecture."
+}

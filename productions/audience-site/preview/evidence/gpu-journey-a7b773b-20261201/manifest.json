@@ -1,0 +1,141 @@
+{
+  "kind": "UNPUBLISHED_REAL_GPU_JOURNEY_EVIDENCE",
+  "sourceSha": "a7b773b50c9176603154c837e46c00c71653684f",
+  "sourceStateAsOf": "end_of_week_3_2026",
+  "historyStatus": "RELEASE_CANDIDATE",
+  "publicationAuthorized": false,
+  "originalMemoImages": 0,
+  "visualAcceptance": "NOT_REVIEWED",
+  "browser": "Chrome headless physical WebGL2",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+  "atlasLocations": 23,
+  "historyLocationId": "LOC-COUNTRY-CLUB-JACKSON",
+  "historyEntryCount": 1,
+  "historyCameraPreserved": true,
+  "historyWaterPaused": true,
+  "historyPausedWaterSampleStart": 3.933099999999996,
+  "historyPausedWaterSampleEnd": 3.933099999999996,
+  "preHistoryWaterAdvanced": true,
+  "resumedWaterAfterHistory": true,
+  "elNinoSyntheticLossStatus": "GLOBAL_CALM",
+  "stormZonesDuringCalm": [],
+  "ordinaryWaterAdvancedDuringCalm": true,
+  "externalRequests": [],
+  "errors": [],
+  "stages": [
+    {
+      "file": "01-unlabeled-world.png",
+      "stage": "WORLD",
+      "locationId": null,
+      "camera": {
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "distance": 280,
+        "yaw": -0.23,
+        "pitch": 0.78
+      },
+      "waterTime": 1.1999000000000002,
+      "width": 1440,
+      "height": 813,
+      "sha256": "7b51f6f2d9eb49817fbdefb0446519411e3f02c5897d4b1098d973fde703aeff"
+    },
+    {
+      "file": "02-country-club-jackson.png",
+      "stage": "PLACE",
+      "locationId": "LOC-COUNTRY-CLUB-JACKSON",
+      "camera": {
+        "target": [
+          13.999987129113665,
+          4.998229446007223,
+          51.99995219385077
+        ],
+        "distance": 60.841972197450254,
+        "yaw": 0.11999967822784162,
+        "pitch": 0.6500001195153731
+      },
+      "waterTime": 3.733199999999996,
+      "width": 1440,
+      "height": 813,
+      "sha256": "313a6e50b5e459efdbd4184daee0e426ccb75f8cb8aaf9ebd8433ef27afae415"
+    },
+    {
+      "file": "03-recorded-jackson-history.png",
+      "stage": "HISTORY",
+      "locationId": "LOC-COUNTRY-CLUB-JACKSON",
+      "camera": {
+        "target": [
+          13.999996121036853,
+          4.998232656274121,
+          51.999985592422604
+        ],
+        "distance": 60.84183143645282,
+        "yaw": 0.11999990302592137,
+        "pitch": 0.6500000360189435
+      },
+      "waterTime": 3.933099999999996,
+      "width": 1440,
+      "height": 813,
+      "sha256": "73378be74877092072876fff1c58b9291fa044a46f4bd5aa8b2e242392842ae1"
+    },
+    {
+      "file": "04-return-same-jackson-view.png",
+      "stage": "SAME_PLACE_RETURN",
+      "locationId": "LOC-COUNTRY-CLUB-JACKSON",
+      "camera": {
+        "target": [
+          13.999998568149183,
+          4.998233529934131,
+          51.99999468169696
+        ],
+        "distance": 60.84179312896678,
+        "yaw": 0.11999996420372952,
+        "pitch": 0.6500000132957576
+      },
+      "waterTime": 4.0992000001907325,
+      "width": 1440,
+      "height": 813,
+      "sha256": "a6faff2e432b4b9270d0c628347194600ae479e7887df830e9bba676510c9733"
+    },
+    {
+      "file": "05-return-unlabeled-world.png",
+      "stage": "WORLD_RETURN",
+      "locationId": null,
+      "camera": {
+        "target": [
+          0.0017287741455908213,
+          0.0006172012702796725,
+          0.006421161112194479
+        ],
+        "distance": 279.9729374942441,
+        "yaw": -0.22995678064636021,
+        "pitch": 0.7799839470972196
+      },
+      "waterTime": 5.765800000190753,
+      "width": 1440,
+      "height": 813,
+      "sha256": "d57a102bf2149b31e3b6c6f95062840f658822bb8b6c0cd6348b7c7fd06c7080"
+    },
+    {
+      "file": "06-waterfall-temple-global-calm.png",
+      "stage": "CALM_WATERFALL",
+      "locationId": "LOC-TDS-WATERFALL-TEMPLE",
+      "camera": {
+        "target": [
+          -35.99996688339506,
+          8.374289184508436,
+          41.999961364820805
+        ],
+        "distance": 51.659738372919946,
+        "yaw": 0.11999967803912476,
+        "pitch": 0.6500001195854681
+      },
+      "waterTime": 8.449000000190777,
+      "width": 1440,
+      "height": 813,
+      "sha256": "7bbef6582653b00564dc50f2716a027e8f85fcfa8d8a2773f93351245c97af0c"
+    }
+  ]
+}

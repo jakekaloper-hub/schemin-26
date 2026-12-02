@@ -1,0 +1,50 @@
+{
+  "status": "CANDIDATE_NOT_APPROVED",
+  "parent": "a7dd1410549bcdd256a29c54914bb8a4a536208d",
+  "reservation": 7311058377,
+  "observerSha256": "43fea63e03285b2153350961b99fce38a5d42b1d8f10d6cc8bfc6dc3ae9d68b7",
+  "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+  "productionRuntimeChanged": false,
+  "clockFixtureOnly": true,
+  "liveClockRestored": true,
+  "priorIntermittentCauseProven": false,
+  "controlledSourceMinuteBoundary": {
+    "utcBefore": "2026-12-01T12:59:59.999Z",
+    "utcAfter": "2026-12-01T13:00:00.001Z",
+    "strengthBefore": 0.6574272224991415,
+    "strengthAfter": 0.6599999999999999
+  },
+  "baselineTestsPassed": 9,
+  "candidateTestsPassed": 17,
+  "tests": "\u2714 every inherited regional water material has base-water-equivalent RGB-only light response (144.009833ms)\n\u2714 primary renderer binds existing shared clock to regional water outside the motion gate (0.295417ms)\n\u2714 moving then visually frozen GPU frame sequence produces bounded proof (0.8585ms)\n\u2714 rejects falsified moving-frame change despite clock progression (0.413584ms)\n\u2714 rejects paused visual drift even when water clock is frozen (0.314ms)\n\u2714 rejects paused clock drift and reordered phase claims (0.302208ms)\n\u2714 rejects absent frames and made-up water measurements (0.128917ms)\n\u2714 temporal evidence fixes only the browser Date fixture and restores native ownership (1.481792ms)\n\u2714 the actual Eastern-clock lighting changes at a dawn minute boundary even with fixed water time (25.706084ms)\n\u2714 closeup optical evidence refuses existing output directories before launching Chrome (32.125417ms)\n\u2714 closeup mode remains mutually exclusive with prior capture modes and requires destination (59.476834ms)\n\u2714 physical candidate uses spectator wheel, enforces held camera and preserves history/calm checks (0.168042ms)\n\u2714 retained three-site physical GPU closeups hash-match 12 PNGs, advance in motion and freeze on pause (6.030208ms)\n\u2714 exact source-only Southern Wetlands site names and coordinates are preserved (0.616958ms)\n\u2714 three separately keyed moving/paused real-frame sequences validate without borrowing a site (0.563875ms)\n\u2714 fail closed on missing frames, swapped site, absent GPU dimensions or paused pixel drift (1.251208ms)\n\u2714 GPU capture option refuses an existing Wetlands directory, malformed and mixed modes before Chrome (117.747042ms)\n\u2139 tests 17\n\u2139 suites 0\n\u2139 pass 17\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 200.274\n",
+  "runs": [
+    {
+      "mode": "wetlands",
+      "verifiedPngs": 12,
+      "persistedPngs": 12,
+      "clockUtc": "2026-12-01T12:25:21.897Z",
+      "liveClockRestored": true,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "pausedPairsIdentical": 3
+    },
+    {
+      "mode": "temple",
+      "verifiedPngs": 4,
+      "persistedPngs": 0,
+      "clockUtc": "2026-12-01T12:27:02.744Z",
+      "liveClockRestored": true,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "pausedPairsIdentical": 1
+    },
+    {
+      "mode": "closeup",
+      "verifiedPngs": 12,
+      "persistedPngs": 0,
+      "clockUtc": "2026-12-01T12:27:15.512Z",
+      "liveClockRestored": true,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "pausedPairsIdentical": 3
+    }
+  ],
+  "limitations": "Clock isolation only removes one demonstrated confounder; prior failure not reproduced or attributed. Whole-scene comparison is not isolated water-pixel proof. Only the 12 wide Wetlands PNGs are retained; Temple-only and closeup manifests/smoke receipts record 16 additional locally verified captures. No Founder art acceptance, deployment, merge, publication or canon writes."
+}

@@ -1,0 +1,66 @@
+{
+  "status": "CANDIDATE_NOT_APPROVED",
+  "publicationAuthorized": false,
+  "evidenceType": "PHYSICAL_GPU_MOVING_AND_PAUSED_SCENE_FRAMES_NOT_ISOLATED_WATER_PIXEL_PROOF",
+  "evidenceClock": {
+    "mode": "FIXED_BROWSER_UTC_FOR_TEMPORAL_COMPARISON",
+    "utc": "2026-12-01T13:16:13.293Z",
+    "liveClockRestored": true
+  },
+  "syntheticScenario": "verified El Nino loss to GLOBAL_CALM",
+  "weatherStatus": "GLOBAL_CALM",
+  "renderer": "three-webgl2",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+  "sourceRevision": "4aeaae3e9af41842fbb63983e4b7fc580abef719",
+  "placeId": "LOC-TDS-WATERFALL-TEMPLE",
+  "cameraViewHeld": true,
+  "ordinaryWaterAdvanced": true,
+  "pausedSceneHashesEqual": true,
+  "sourceUnchanged": true,
+  "captures": [
+    {
+      "file": "01-temple-global-calm.png",
+      "waterTime": 6.0934000002861195,
+      "motionState": "MOVING",
+      "frames": 368,
+      "bytes": 705844,
+      "width": 1440,
+      "height": 813,
+      "clockUtc": "2026-12-01T13:16:13.293Z",
+      "sha256": "4f508d6c361b656259cedc264eebd2ebdfe22164dc8af86b6c6c557c593f4038"
+    },
+    {
+      "file": "02-temple-global-calm.png",
+      "waterTime": 7.326600000286136,
+      "motionState": "MOVING",
+      "frames": 442,
+      "bytes": 705928,
+      "width": 1440,
+      "height": 813,
+      "clockUtc": "2026-12-01T13:16:13.293Z",
+      "sha256": "7c2d887386b31fa4f3845f25f7eda544be082820570bbb6826e370bbeb1327cb"
+    },
+    {
+      "file": "03-temple-paused-a.png",
+      "waterTime": 7.510000000286137,
+      "motionState": "PAUSED",
+      "frames": 454,
+      "bytes": 706273,
+      "width": 1440,
+      "height": 813,
+      "clockUtc": "2026-12-01T13:16:13.293Z",
+      "sha256": "d7787ce18dcfd953ed14a2aa6f5bb1eae548bc31d9f7183a7259d038d41172d7"
+    },
+    {
+      "file": "04-temple-paused-b.png",
+      "waterTime": 7.510000000286137,
+      "motionState": "PAUSED",
+      "frames": 454,
+      "bytes": 706273,
+      "width": 1440,
+      "height": 813,
+      "clockUtc": "2026-12-01T13:16:13.293Z",
+      "sha256": "d7787ce18dcfd953ed14a2aa6f5bb1eae548bc31d9f7183a7259d038d41172d7"
+    }
+  ]
+}
