@@ -1,0 +1,73 @@
+{
+  "schema": "schemin.postseason.architecture_execution_receipt.v1",
+  "date": "2026-12-02",
+  "mission": "BULLPEN_PLAYOFF_ISLAND_CONTINUATION_MISSION_2026-12-02.md",
+  "tested_commit": "c6bfe8b5ff38ab91167a9c670870a3b37cf95ca9",
+  "status": "TWO_CANDIDATE_ARCHITECTURE_PACKETS_IMPLEMENTED_AND_LOCALLY_TESTED",
+  "assignments": {
+    "primary": "The Architect",
+    "creative": "The Beat Writer / Inklings advisory methods applied by orchestrator",
+    "independent_umpire": "NOT_EXECUTED"
+  },
+  "actual_local_bullpen_consult": {
+    "director": "the_architect",
+    "model": "qwen2.5-coder:7b",
+    "runtime": "ConsultEngine on connected Mac",
+    "exit_code": 0,
+    "events": 1,
+    "traces": 1,
+    "elapsed_seconds": 14.61,
+    "retained": [
+      "Separate physical admission and circulation, archived marker provenance, gate closure resilience"
+    ],
+    "corrected": [
+      "Do not interpret physical circulation as network authentication.",
+      "Gate isolation test establishes graph separation, not real engineering failover or evacuation capacity. Those remain approval holds."
+    ]
+  },
+  "outputs": [
+    {
+      "venue": "CAND-POST-IRON-QUARRY",
+      "packet": "architecture/IRON_QUARRY.architecture.proposal.json",
+      "diagram": "architecture/IRON_QUARRY_PLAN_SECTION.proposal.svg",
+      "features": 20,
+      "links": 17,
+      "trace_count": 9,
+      "camera_packets": 5,
+      "shortlist_count": 4,
+      "tests": 10
+    },
+    {
+      "venue": "CAND-POST-SALTWIND",
+      "packet": "architecture/SALTWIND_STEPS.architecture.proposal.json",
+      "diagram": "architecture/SALTWIND_STEPS_PLAN_SECTION.proposal.svg",
+      "features": 20,
+      "links": 17,
+      "trace_count": 9,
+      "camera_packets": 5,
+      "shortlist_count": 4,
+      "tests": 8
+    }
+  ],
+  "runtime": {
+    "shared_adapter": "world/location-control-plane/adapters/postseason_candidate_adapter.py",
+    "python_regression_tests": 15,
+    "architecture_checks": 18,
+    "total_passed": 33,
+    "failed": 0,
+    "process_exit": 0,
+    "method": "isolated git archive of committed files, Node and Python on connected Mac",
+    "ci_at_check": {
+      "bullpen_runtime": "success",
+      "championship_island": "in_progress"
+    }
+  },
+  "defects_and_holds": [
+    "OBST-03-08 Stair Sprint Trial source registry classifies risk as VEHICLE; preserved and flagged for review, no change to original source.",
+    "Geometric plan and section are conceptual, not surveyed or independently approved; diagrams are not approved environment reference assets.",
+    "No actual visual rendering or promotion; no independent Umpire or separately executed Inklings / production-specialist agents.",
+    "Source-era support-space construction dates and original relic disposition remain unresolved where not explicitly documented.",
+    "Remaining four arena architectural packages and precinct development not completed."
+  ],
+  "next_action": "Breakwater Grounds candidate architecture, then Crown Stair, Grove of Standards and Last Field; extend existing tested architecture contract without repeating completed work."
+}
