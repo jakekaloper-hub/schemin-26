@@ -1,0 +1,32 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import * as THREE from '../vendor/three.module.js';
+import {buildRegionalAssets} from '../regional-assets.mjs';
+const bindings=[{id:'LOC-TDS-WATERFALL-TEMPLE',anchor:[0,0,0],canonStatus:'PERMANENT_CANON'},{id:'LOC-MUD-DOGS-SWAMP',anchor:[40,0,0],canonStatus:'PERMANENT_CANON'}];
+const build=(flag,masonry=true)=>buildRegionalAssets(THREE,bindings,()=>2,{templeHero:true,templeChannel:true,templeMasonry:masonry,templeCascade:flag});
+test('cascade is gated and preserves inherited source anchor, crest, pool position and other site geometry',()=>{
+ const a=build(false),b=build(true),c=build(true,false);
+ const fall=x=>x.water.find(w=>w.kind==='waterfall'),pool=x=>x.water.find(w=>w.kind==='pool');
+ assert.equal(fall(c).mesh.name,fall(a).mesh.name);
+ assert.notEqual(fall(a).mesh.name,fall(b).mesh.name);
+ for(const select of [fall,pool])assert.deepEqual(select(a).mesh.position.toArray(),select(b).mesh.position.toArray());
+ assert.deepEqual(b.locations.map(x=>[x.id,x.group.position.toArray()]),a.locations.map(x=>[x.id,x.group.position.toArray()]));
+ assert.deepEqual(a.locations[1].group.children.map(o=>o.name),b.locations[1].group.children.map(o=>o.name));
+ const g=fall(b).mesh.geometry;
+ assert.ok(g.index.count>10000);for(const k of ['position','normal','uv'])assert.ok(g.attributes[k].array.every(Number.isFinite));
+ assert.ok(g.index.array.every(i=>i<g.attributes.position.count));g.computeBoundingBox();
+ assert.ok(g.boundingBox.max.z-g.boundingBox.min.z>.25);
+ assert.ok(Math.abs(g.boundingBox.max.y-3.45)<1e-5&&Math.abs(g.boundingBox.min.y+3.45)<1e-5);
+ assert.equal(fall(b).mesh.userData.visualAuthority,'CANDIDATE_NOT_APPROVED');
+ assert.ok(pool(b).mesh.geometry.attributes.position.count>pool(a).mesh.geometry.attributes.position.count*5);
+ assert.equal(b.water.filter(w=>w.kind==='landing-ripple').length,0);
+ assert.ok(a.water.some(w=>w.kind==='landing-ripple'));
+ assert.equal(b.worldMutationAllowed,false);a.dispose();b.dispose();c.dispose();
+});
+test('flow and plunge share ordinary clock and freeze only on explicit pause',()=>{
+ const b=build(true);const before=JSON.stringify(bindings);
+ b.tick(7,{globalCalm:true});assert.ok(b.water.every(w=>w.material.uniforms.uTime.value===7));
+ b.tick(13,{paused:true});assert.ok(b.water.every(w=>w.material.uniforms.uTime.value===7));
+ b.tick(15);assert.ok(b.water.every(w=>w.material.uniforms.uTime.value===15));
+ assert.equal(JSON.stringify(bindings),before);b.dispose();
+});

@@ -38,8 +38,9 @@ export function regionalSurfaceVariation(u,v){
   const fine=Math.sin(turn*(23*u+17*v)+.4)*Math.cos(turn*(19*u-21*v)+.2);
   return .60*broad+.25*mid+.15*fine;
 }
-export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,templeChannel=false,templeTerrain=false,templeMasonry=false,visualGround=height}={}) {
+export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,templeChannel=false,templeTerrain=false,templeMasonry=false,templeCascade=false,visualGround=height}={}) {
   templeMasonry=templeMasonry&&templeHero&&templeChannel;
+  templeCascade=templeCascade&&templeMasonry;
   const root=new THREE.Group(); root.name='Southern Wetlands · candidate environment';
   const locations=[],water=[],ambientMotion=[],materials=new Map(),geometries=new Set(),textures=new Set(); let disposed=false;
   // Shared illumination for the four unlit, animated Wetlands plant materials.
@@ -935,9 +936,32 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
     geometry.setIndex(indices);geometry.computeVertexNormals();geometry.computeBoundingSphere();
     return geometry;
   }
+  function templeCascadePoolDisk(name){
+    // Reversible candidate mesh: exact same unit-circle perimeter, denser interior.
+    // The edge is stationary under displacement so source-bound water footprints stay put.
+    const segments=100,rings=28,position=[0,0,0],uv=[.5,.5],indices=[];
+    for(let r=1;r<=rings;r++)for(let i=0;i<segments;i++){
+      const angle=i*2*Math.PI/segments,radius=r/rings;
+      const x=radius*Math.cos(angle),y=radius*Math.sin(angle);
+      position.push(x,y,0);uv.push(.5+.5*x,.5+.5*y);
+    }
+    for(let i=0;i<segments;i++)indices.push(0,1+i,1+(i+1)%segments);
+    for(let r=1;r<rings;r++)for(let i=0;i<segments;i++){
+      const next=(i+1)%segments;
+      const a=1+(r-1)*segments+i,b=1+(r-1)*segments+next;
+      const c=1+r*segments+i,d=1+r*segments+next;
+      indices.push(a,c,d,a,d,b);
+    }
+    const geometry=new THREE.BufferGeometry();
+    geometry.name=name;
+    geometry.setAttribute('position',new THREE.Float32BufferAttribute(position,3));
+    geometry.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
+    geometry.setIndex(indices);geometry.computeVertexNormals();geometry.computeBoundingSphere();
+    return geometry;
+  }
   function pool(g,kind,x,y,z,rx,rz,color='#387e75'){
-    const m=waterMaterial(kind,color);
-    const geometry=kind==='swamp'||kind==='channel'?wetlandWaterDisk():kind==='river'?wetlandWaterDisk('Candidate Temple upstream river surface'):kind==='pool'?wetlandWaterDisk('Candidate Temple plunge pool surface',40):kind==='pond'?wetlandWaterDisk('Candidate Country Club pond surface',40):new THREE.CircleGeometry(1,40);
+    const m=templeCascade&&kind==='pool'?templeCascadeMaterial('pool'):waterMaterial(kind,color);
+    const geometry=kind==='swamp'||kind==='channel'?wetlandWaterDisk():kind==='river'?wetlandWaterDisk('Candidate Temple upstream river surface'):kind==='pool'?(templeCascade?templeCascadePoolDisk('Candidate Temple plunge pool surface'):wetlandWaterDisk('Candidate Temple plunge pool surface',40)):kind==='pond'?wetlandWaterDisk('Candidate Country Club pond surface',40):new THREE.CircleGeometry(1,40);
     if(templeHero&&templeChannel&&kind==='pool'){
       // Preserve inherited impact UVs and deform the candidate basin to meet its banks.
       const p=geometry.attributes.position;
@@ -969,14 +993,126 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
     position.needsUpdate=true;geometry.computeVertexNormals();geometry.computeBoundingSphere();
     return geometry;
   }
+  // Opt-in local flow volume and receiving water, derived from the inherited
+  // crest and pool coordinates. No new hydrology, external texture or live feed.
+  // The sky/forest colors are analytic optical approximations, not scene reflections.
+  function templeCascadeMaterial(kind){
+    const fall=kind==='waterfall';
+    const m=new THREE.ShaderMaterial({fog:true,side:THREE.DoubleSide,depthWrite:true,
+      uniforms:{...THREE.UniformsUtils.clone(THREE.UniformsLib.fog),uTime:{value:0},uLightLevel:{value:1},uCascade:{value:fall?1:0}},
+      vertexShader:`uniform float uTime;uniform float uCascade;varying vec2 vUv;varying vec3 vWorld;
+        #include <fog_pars_vertex>
+        void main(){
+          vec3 p=position;vUv=uv;
+          if(uCascade>.5){
+            float hold=sin(3.14159265*uv.y);
+            p.z+=hold*(.035*sin(uv.y*45.-uTime*8.+uv.x*31.)+.018*sin(uv.y*83.-uTime*13.+uv.x*61.));
+            p.x+=hold*.016*sin(uv.y*37.-uTime*7.+uv.x*19.);
+          }else{
+            vec2 q=(uv-.5)*2.;float edge=1.-smoothstep(.68,.99,length(q));
+            vec2 impact=(uv-vec2(.5,.7142857))*vec2(2.7,2.);
+            float r=length(impact);
+            p.z+=edge*(.023*sin(r*43.-uTime*5.)*exp(-r*3.)+.012*sin(q.x*23.+q.y*17.-uTime*1.8)+.008*sin(q.x*9.-q.y*27.+uTime*2.4));
+          }
+          vWorld=(modelMatrix*vec4(p,1.)).xyz;vec4 mvPosition=modelViewMatrix*vec4(p,1.);
+          gl_Position=projectionMatrix*mvPosition;
+          #include <fog_vertex>
+        }`,
+      fragmentShader:`uniform float uTime;uniform float uLightLevel;uniform float uCascade;
+        varying vec2 vUv;varying vec3 vWorld;
+        #include <fog_pars_fragment>
+        float hash21(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+        float noise2(vec2 p){
+          vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+          return mix(mix(hash21(i),hash21(i+vec2(1,0)),f.x),mix(hash21(i+vec2(0,1)),hash21(i+vec2(1,1)),f.x),f.y);
+        }
+        float fbm(vec2 p){return .54*noise2(p)+.29*noise2(p*2.07+7.)+.17*noise2(p*4.13-11.);}
+        void main(){
+          vec3 n=cross(dFdx(vWorld),dFdy(vWorld));
+          n=length(n)>1e-9?normalize(n):vec3(0.,1.,0.);
+          vec3 eye=normalize(cameraPosition-vWorld);if(dot(n,eye)<0.)n=-n;
+          float light=clamp(uLightLevel,0.,1.);
+          vec3 key=normalize(vec3(-.36,.72,.59));vec3 h=normalize(key+eye);
+          float fresnel=.02+.98*pow(1.-clamp(dot(n,eye),0.,1.),5.);
+          vec3 col;
+          if(uCascade>.5){
+            // Advected, elongated aeration pockets; high-frequency detail
+            // loses contrast at distance rather than turning into a static grid.
+            vec2 q=vec2(vWorld.x*14.+vWorld.z*7.,vUv.y*14.-uTime*2.9);
+            float flow=fbm(q),filament=fbm(vec2(q.x*2.6,q.y*.48)+flow*2.);
+            float aeration=smoothstep(.30,.75,flow*.64+filament*.36+.10*vUv.y);
+            float aa=smoothstep(.30,1.5,max(length(dFdx(q)),length(dFdy(q))));
+            aeration=mix(aeration,.52,aa*.75);
+            vec3 body=mix(vec3(.055,.19,.17),vec3(.67,.78,.76),aeration);
+            float diffuse=.52+.48*max(dot(n,key),0.);
+            float sparkle=pow(max(dot(n,h),0.),38.)*.16;
+            col=body*diffuse+vec3(.40,.50,.54)*fresnel*.38+sparkle;
+          }else{
+            vec2 uv=vUv;vec2 q=(uv-.5)*2.;
+            vec2 d=(uv-vec2(.5,.7142857))*vec2(2.7,2.);
+            float r=length(d),rim=smoothstep(.70,1.,length(q));
+            float current=fbm(vec2(d.x*9.,d.y*9.-uTime*.46));
+            float wave=sin(r*39.-uTime*4.8+current*5.);
+            float field=exp(-r*4.1);
+            float breaking=smoothstep(.42,.77,current+wave*.17)*field;
+            float impact=(1.-smoothstep(.045,.24,r))*(.60+.40*current);
+            float foam=clamp(max(impact,breaking*.78)+rim*smoothstep(.53,.82,current)*.13,0.,1.);
+            // Dark deep water, sediment at the fixed bank, normal-dependent
+            // Fresnel sky/woodland approximation and broad micro-wave sheen.
+            vec3 refl=reflect(-eye,n);
+            float sky=smoothstep(.02,.72,refl.y);
+            vec3 reflection=mix(vec3(.055,.095,.060),vec3(.36,.49,.59),sky);
+            vec3 depth=mix(vec3(.019,.079,.067),vec3(.16,.19,.096),rim*.72);
+            col=mix(depth,reflection,fresnel*.82+.08);
+            col+=vec3(.34,.39,.36)*pow(max(dot(n,h),0.),52.)*.20;
+            col=mix(col,vec3(.68,.77,.72),foam);
+          }
+          gl_FragColor=vec4(col*(.22+.78*light),1.);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
+          #include <fog_fragment>
+        }`});
+    materials.set('temple-cascade-'+kind,m);return m;
+  }
+  function templeCascadeVolume(width,drop){
+    const p=[],uv=[],ix=[],sides=72,levels=72;
+    // A thick corrugated continuous body plus four narrow, curved surface
+    // streams. All start at the inherited crest and meet the original pool.
+    function flow(cx,rx,rz,phase,segments){
+      const base=p.length/3;
+      for(let j=0;j<=levels;j++){
+        const t=j/levels,hold=Math.sin(Math.PI*t),spread=1+.12*hold+.05*t;
+        for(let i=0;i<=segments;i++){
+          const a=i/segments*Math.PI*2,cs=Math.cos(a),sn=Math.sin(a);
+          const corr=1+hold*(.09*Math.sin(a*11+t*15+phase)+.04*Math.sin(a*23-t*26+phase));
+          const x=cx+rx*spread*cs*corr+hold*.055*Math.sin(t*16+phase);
+          const z=(.04+.17*t*t+.12*hold)+rz*sn*corr+hold*.027*Math.sin(a*7+t*22+phase);
+          p.push(x,drop*(.5-t),z);uv.push(i/segments,t);
+          if(j&&i){const k=base+j*(segments+1)+i;ix.push(k-segments-2,k-1,k,k-segments-2,k,k-segments-1);}
+        }
+      }
+      for(const end of [0,levels]){
+        const k=p.length/3,t=end/levels;p.push(cx,drop*(.5-t),.04+.17*t*t);uv.push(.5,t);
+        for(let i=0;i<segments;i++){const a=base+end*(segments+1)+i;ix.push(...(end?[k,a,a+1]:[k,a+1,a]));}
+      }
+    }
+    flow(0,width*.49,.125,0,sides);
+    for(let i=0;i<4;i++)flow(width*(-.36+i*.24),width*.048,.09,1.7+i*2.3,12);
+    const geo=new THREE.BufferGeometry();geo.name='Temple cascade closed flow volumes';
+    geo.setAttribute('position',new THREE.Float32BufferAttribute(p,3));
+    geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
+    geo.setIndex(ix);geo.computeVertexNormals();geo.computeBoundingSphere();return geo;
+  }
   function waterfall(g,x,y,z,width,drop){
-    const m=waterMaterial('waterfall','#67aaa0');
-    const o=mesh(g,templeFallingSheetGeometry(width,drop),m,x,y-drop/2,z);
-    o.name='Candidate Temple contoured animated waterfall sheet';
+    const m=templeCascade?templeCascadeMaterial('waterfall'):waterMaterial('waterfall','#67aaa0');
+    const o=mesh(g,templeCascade?templeCascadeVolume(width,drop):templeFallingSheetGeometry(width,drop),m,x,y-drop/2,z);
+    o.name=templeCascade?'Temple candidate continuous cascade volume':'Candidate Temple contoured animated waterfall sheet';
     o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:'waterfall',
-      originalDimensions:[width,drop],originalPerimeterPreserved:true,
+      originalDimensions:[width,drop],originalPerimeterPreserved:!templeCascade,
       navigable:false,routeIds:[],principalCharacters:[]};
     o.castShadow=false;o.renderOrder=2;water.push({kind:'waterfall',material:m,mesh:o});
+    // The candidate's impact is integrated in its receiving-water shader.
+    if(templeCascade)return;
     // Moving landing ripples, not frozen metallic-looking torus props.
     // Candidate local detail only: no claim about actual approved hydrology geometry.
     for(let i=0;i<4;i++){
