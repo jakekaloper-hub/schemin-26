@@ -117,3 +117,12 @@ node planning/postseason/site/build_site.mjs --check
 \`\`\`
 
 These scripts cannot promote the proposed island into \`world/data\`, resolve the previous Central Basin Last Field candidate, validate actual coastline or building loads, install unapproved broadcast tech, or publish the 2026 title result. Canon and independently authorized publication gates remain active.
+
+
+## December 2 — historical civilization and candidate-location runtime
+
+The [historical foundation](PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json) joins all 56 historical fixtures, candidate draws and traces; 67 qualifier-year records, 12 slot profiles, eleven chronological title inscriptions and 24 terrain-specific adaptations of existing challenge IDs. The [three-layer location packet](PLAYOFF_ISLAND_ATLAS_MEMO_LOCATION_DEPTH_2026-12-02.proposal.json) provides the prior location coverage. The [local Architect consultation receipt](PLAYOFF_ISLAND_FOUNDATION_REVIEW_RECEIPT_2026-12-02.json) documents advisory review.
+
+Explicit read-only consumer functions: `compile_memo_postseason_candidate` and `compile_novel_postseason_candidate` in the existing Location Control Plane adapters. The shared `compile_postseason_candidate_packet` also supports the ATLAS consumer. Use candidate or topology/feature handles only; the existing active LOC path is unchanged. Historic queries exclude subsequent years and require explicit completed historical round for same-season results. 2026 remains pre-lock planning; no unverified personal memories or active geography.
+
+Run: `python3 planning/postseason/test_postseason_location_context.py`. See the [executed runtime receipt](PLAYOFF_ISLAND_LOCATION_RUNTIME_RECEIPT_2026-12-02.json). This is tested preproduction, not a merged or canon-promoted system. Next gates: historical owner evidence, Atlas/technology promotion, approved visual references, independently reviewed production handoff, verified 2026 bracket source.
