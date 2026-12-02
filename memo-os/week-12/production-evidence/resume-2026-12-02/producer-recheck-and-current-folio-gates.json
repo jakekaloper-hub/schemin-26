@@ -1,0 +1,1102 @@
+{
+  "schema": "schemin.week12.producer_recheck.audit.v1",
+  "date": "2026-12-02",
+  "trace_id": "TRACE-S26-MEMO-20261202-1417621-W12",
+  "work_key": "league=1417621/season=2026/week=12/final-recheck=2026-12-02",
+  "scope": "Week 12 only; separate Thanksgiving special excluded",
+  "audited_head": "b8744afa6921c90dfde15f9ec961dc8e8f14a88c",
+  "request_compiler": {
+    "intent": "recheck existing W12 evidence, current 34 effective packets and P28",
+    "forbidden": [
+      "new geography",
+      "new assignment",
+      "unapproved rendering",
+      "Mercer",
+      "fabricated acceptance"
+    ]
+  },
+  "assignment_contract": {
+    "existing_assignment": "ECS-DATA-STEWARD-1417621-20261125",
+    "receiver": null,
+    "signature": null,
+    "ack_state": "ASSIGNED",
+    "host_producer_only": true,
+    "authenticated_dispatch_observed": false
+  },
+  "workflow_graph": [
+    {
+      "node": "GATEWAY_AND_FLAIM_READBACK",
+      "state": "PASSED"
+    },
+    {
+      "node": "PRODUCER_PARITY_AND_STAT_CORRECTION_RECHECK",
+      "depends_on": [
+        "GATEWAY_AND_FLAIM_READBACK"
+      ],
+      "state": "PASSED"
+    },
+    {
+      "node": "CANONICAL_SNAPSHOT_LOCK",
+      "state": "BLOCKED",
+      "depends_on": [
+        "INDEPENDENT_STEWARD_VALIDATED"
+      ]
+    },
+    {
+      "node": "FACT_LOCK",
+      "state": "BLOCKED",
+      "depends_on": [
+        "CANONICAL_SNAPSHOT_LOCK"
+      ]
+    },
+    {
+      "node": "CURRENT_PACKET_INVENTORY_READBACK",
+      "state": "PASSED"
+    },
+    {
+      "node": "NATIVE_RENDER",
+      "state": "BLOCKED",
+      "depends_on": [
+        "FACT_LOCK",
+        "PAGE_SPECIFIC_AUTHORITY",
+        "RENDERER_ATTACHMENT_RECEIPTS",
+        "SHELL_SELECTION"
+      ]
+    }
+  ],
+  "gateway": {
+    "source": "espn-lm-api-reads",
+    "fetched_at": "2026-12-02T11:08:48.824448+00:00",
+    "git_blob_sha": "a47813b832efae807c9bd763aa3c11c7464c43a8",
+    "retained_raw_in_this_run": false,
+    "raw_http_provenance": "Not directly recaptured; existing repository gateway replay only",
+    "freshness": "Recomputed at 14:04 UTC nominal run start: approximately 2h56m old; receiver must assess applicable decided-week SLO; stored stale=false is not consumption freshness."
+  },
+  "week12": {
+    "week": 12,
+    "direct": [
+      {
+        "id": 67,
+        "home_id": 5,
+        "away_id": 1,
+        "home_points": "117.04",
+        "away_points": "99.12",
+        "winner": "HOME"
+      },
+      {
+        "id": 68,
+        "home_id": 10,
+        "away_id": 6,
+        "home_points": "118.62",
+        "away_points": "168.75",
+        "winner": "AWAY"
+      },
+      {
+        "id": 69,
+        "home_id": 2,
+        "away_id": 12,
+        "home_points": "167.12",
+        "away_points": "208.44",
+        "winner": "AWAY"
+      },
+      {
+        "id": 70,
+        "home_id": 3,
+        "away_id": 7,
+        "home_points": "155.24",
+        "away_points": "131.07",
+        "winner": "HOME"
+      },
+      {
+        "id": 71,
+        "home_id": 4,
+        "away_id": 8,
+        "home_points": "135.14",
+        "away_points": "223.14",
+        "winner": "AWAY"
+      },
+      {
+        "id": 72,
+        "home_id": 9,
+        "away_id": 11,
+        "home_points": "130.54",
+        "away_points": "144.26",
+        "winner": "AWAY"
+      }
+    ],
+    "flaim": [
+      {
+        "home_id": 5,
+        "away_id": 1,
+        "home_points": "117.04",
+        "away_points": "99.12",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 10,
+        "away_id": 6,
+        "home_points": "118.62",
+        "away_points": "168.75",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 2,
+        "away_id": 12,
+        "home_points": "167.12",
+        "away_points": "208.44",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 3,
+        "away_id": 7,
+        "home_points": "155.24",
+        "away_points": "131.07",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 4,
+        "away_id": 8,
+        "home_points": "135.14",
+        "away_points": "223.14",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 9,
+        "away_id": 11,
+        "home_points": "130.54",
+        "away_points": "144.26",
+        "winner": "AWAY"
+      }
+    ],
+    "parity": true,
+    "decided": true,
+    "unique_teams": 12
+  },
+  "week11": {
+    "week": 11,
+    "direct": [
+      {
+        "id": 61,
+        "home_id": 3,
+        "away_id": 9,
+        "home_points": "138.86",
+        "away_points": "134.60",
+        "winner": "HOME"
+      },
+      {
+        "id": 62,
+        "home_id": 6,
+        "away_id": 2,
+        "home_points": "125.74",
+        "away_points": "94.80",
+        "winner": "HOME"
+      },
+      {
+        "id": 63,
+        "home_id": 10,
+        "away_id": 11,
+        "home_points": "151.26",
+        "away_points": "117.66",
+        "winner": "HOME"
+      },
+      {
+        "id": 64,
+        "home_id": 1,
+        "away_id": 7,
+        "home_points": "83.79",
+        "away_points": "133.52",
+        "winner": "AWAY"
+      },
+      {
+        "id": 65,
+        "home_id": 5,
+        "away_id": 8,
+        "home_points": "129.75",
+        "away_points": "168.20",
+        "winner": "AWAY"
+      },
+      {
+        "id": 66,
+        "home_id": 12,
+        "away_id": 4,
+        "home_points": "173.01",
+        "away_points": "127.60",
+        "winner": "HOME"
+      }
+    ],
+    "flaim": [
+      {
+        "home_id": 3,
+        "away_id": 9,
+        "home_points": "138.86",
+        "away_points": "134.60",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 6,
+        "away_id": 2,
+        "home_points": "125.74",
+        "away_points": "94.80",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 10,
+        "away_id": 11,
+        "home_points": "151.26",
+        "away_points": "117.66",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 1,
+        "away_id": 7,
+        "home_points": "83.79",
+        "away_points": "133.52",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 5,
+        "away_id": 8,
+        "home_points": "129.75",
+        "away_points": "168.20",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 12,
+        "away_id": 4,
+        "home_points": "173.01",
+        "away_points": "127.60",
+        "winner": "HOME"
+      }
+    ],
+    "parity": true,
+    "decided": true,
+    "unique_teams": 12
+  },
+  "week12_unchanged_from_prior_handoff": true,
+  "standings": [
+    {
+      "team_id": 1,
+      "wins": 4,
+      "losses": 8,
+      "seed": 11
+    },
+    {
+      "team_id": 2,
+      "wins": 5,
+      "losses": 7,
+      "seed": 9
+    },
+    {
+      "team_id": 3,
+      "wins": 8,
+      "losses": 4,
+      "seed": 2
+    },
+    {
+      "team_id": 4,
+      "wins": 4,
+      "losses": 8,
+      "seed": 10
+    },
+    {
+      "team_id": 5,
+      "wins": 7,
+      "losses": 5,
+      "seed": 3
+    },
+    {
+      "team_id": 6,
+      "wins": 6,
+      "losses": 6,
+      "seed": 6
+    },
+    {
+      "team_id": 7,
+      "wins": 6,
+      "losses": 6,
+      "seed": 7
+    },
+    {
+      "team_id": 8,
+      "wins": 8,
+      "losses": 4,
+      "seed": 1
+    },
+    {
+      "team_id": 9,
+      "wins": 6,
+      "losses": 6,
+      "seed": 8
+    },
+    {
+      "team_id": 10,
+      "wins": 3,
+      "losses": 9,
+      "seed": 12
+    },
+    {
+      "team_id": 11,
+      "wins": 7,
+      "losses": 5,
+      "seed": 5
+    },
+    {
+      "team_id": 12,
+      "wins": 8,
+      "losses": 4,
+      "seed": 4
+    }
+  ],
+  "branch_checks": {
+    "G02": {
+      "winner": "Three Dreaded Snake",
+      "mud_max_wins": 5,
+      "teams_above_max": 8,
+      "berths": 7,
+      "eliminated": true
+    },
+    "G03": {
+      "winner": "Dr. Duckhook",
+      "score": 208.44,
+      "threshold": 200,
+      "met": true
+    },
+    "G05": {
+      "winner": "His Majesty's Blood",
+      "private_terms": "P22 asks right to publicly expose fictional caption and authentic scorecard at chosen time; prospective Duckhook elimination contingent on meeting; envelope stays behind. P23 preserves separate later public reveal."
+    }
+  },
+  "p28": {
+    "source": "mTransactions2",
+    "total": 24,
+    "status_counts": {
+      "complete": 18,
+      "failed": 3,
+      "pending": 2,
+      "canceled": 1
+    },
+    "completed_types": {
+      "add": 13,
+      "drop": 2,
+      "waiver": 3
+    },
+    "truncated": false,
+    "limitations": {},
+    "disposition": "Fresh provider category totals agree with existing display; exact event-ID reconciliation not newly compared in this receipt."
+  },
+  "inventory": {
+    "effective_path": "memo-os/week-12/production-evidence/resume-2026-12-01/editorial-closure/effective-visual-render-inputs.json",
+    "effective_git_blob_sha": "8936b9683d587474d89adc369d147f07145a6c4a",
+    "prior_inventory_git_blob_sha": "4c9264a254bee5f0d8b8a9a421487322a6487a34",
+    "expected": 34,
+    "actual": 34,
+    "exact_order": true,
+    "unique_source_hashes": 34,
+    "recorded_hashes_not_independent_byte_rehash": true,
+    "authorized": 0,
+    "native_files_new": 0,
+    "native_qa_new": 0,
+    "pages": [
+      {
+        "page_id": "W12-P01",
+        "recorded_page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P01",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P02",
+        "recorded_page_source_sha256": "2f471ece9b308c17f9587034b943060c9227e4471b57c18b75affcc7c6dbff9f",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P02",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P03",
+        "recorded_page_source_sha256": "241e2ba64264588bb22e6c108922445a1241103d8c63ce449a64f34b67cac90a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P03",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "owner_hold": true
+      },
+      {
+        "page_id": "W12-P04",
+        "recorded_page_source_sha256": "5f000a8446ab51a00b8e2f289fc42e5158f3640feb75d685b11dcd4ab017b81c",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P04",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P05",
+        "recorded_page_source_sha256": "c12dcca2fb1400cae7238631c15af9bf2e179d32723808269667f8c263fd0d3a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P05",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P06",
+        "recorded_page_source_sha256": "b1d6e2ca23aa8ad4a5ddf0a7b6413e1e7a7b0f72f689eca8aaf7865014305300",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P06",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P07",
+        "recorded_page_source_sha256": "39c20e2c774276a03dbe5b083b2c3bbbf4b0ae08cb2b0cd775030519c260e54d",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P07",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P08",
+        "recorded_page_source_sha256": "3c9fda197b5843d4f0f88cf46f9d7641f35177e6f492e78ba669e95a705ab48a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P08",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P09",
+        "recorded_page_source_sha256": "6d00b3480de164c8eb9774be2e0443b1ad655e4a52e0f49b249788b7040237ee",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P09",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P10",
+        "recorded_page_source_sha256": "c0b3d08ec8610190ac6d8b1065335b870f2f4e9b9a9e8634ba76b8845d8e8c30",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P10",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P11",
+        "recorded_page_source_sha256": "ff351c07ed27ebab7276e09964ee2700183e9e15f6979d882b97836747cedf4d",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P11",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P12",
+        "recorded_page_source_sha256": "3fc121afe190c76faa0b16012eff3f5199792d30c1b03cddc0d49c2ab51f698a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P12",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P13",
+        "recorded_page_source_sha256": "8192fef96807c93977b04a09a470eb736b4be787ff816074808f7b5f99bb1ef1",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P13",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P14",
+        "recorded_page_source_sha256": "89b9c06f3f833347fe884b2ce908a3b5bd7739e44783c6b88ec278d409c5380c",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P14",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P15",
+        "recorded_page_source_sha256": "b94303d0b173f68e77ce06c94ead7471a25dfda5caab15a4c6aa5c79735a7493",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P15",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P16",
+        "recorded_page_source_sha256": "a03049b33aee29a34c38ff8fa9ab31a6a247a5c52201a38f6bd6f5641079629b",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P16",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P17",
+        "recorded_page_source_sha256": "6c4d86764fa335d2555f963a56ab1cbe740e410f87559f9d331abe7fe0116a43",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P17",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P18",
+        "recorded_page_source_sha256": "18c62654d8da6643832bfa1a4c4ba7a803e1e1163772bf3ed25460835f8edeb7",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P18",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P19",
+        "recorded_page_source_sha256": "83c3b44c63de82489a97b9db15139e995a483394f4cf62b0a3fd95c90517d5cd",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P19",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P20",
+        "recorded_page_source_sha256": "a20481050366a392aae6a69d78eb02b0dd91886cae69cb866c6a494f4fff173b",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P20",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P21",
+        "recorded_page_source_sha256": "90bfaa68c6dadf4a380a598ef478dd6dcb06db1d7708d1b2473ee6f9b8b4a483",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P21",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P22",
+        "recorded_page_source_sha256": "89fae291b52915ef3f8294cdb730f08dd708f8448cc3f9a08a476aa8872deaa8",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P22",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P23",
+        "recorded_page_source_sha256": "9f0cfde754a25f99dcd0778c2777587b82ad450b65ff387f2d056c53aebca0dc",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P23",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P24",
+        "recorded_page_source_sha256": "34f50dcb94a5a6bf5080bcf41adfc445fdb47895ef758104cfd88b572336dce3",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P24",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P25",
+        "recorded_page_source_sha256": "c9a3c7931d31b3d7fcf4b01be42eb13e6099446afc7391b4bc5fd3dcf3736b50",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P25",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P26",
+        "recorded_page_source_sha256": "0d07cb2980a8650e2d2e269ac1b276c49d78be1759a697cad4a071a89a1e5879",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P26",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P27",
+        "recorded_page_source_sha256": "ef6e5a72d8e1d29c72fbe152a684138874d2dec792b0ee6cf5297323b2610b9f",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P27",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P28",
+        "recorded_page_source_sha256": "9b37c9d90e01728db7a47ce9d493750bba673bf332316ffd483febd5ee2a5a46",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P28",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P29",
+        "recorded_page_source_sha256": "109250f5851ea403abd4c1a8d02b754221e41ac6a884fe884c854cdd9f76d6bd",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P29",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P30",
+        "recorded_page_source_sha256": "61dedc5c937f3c6d20b8f7dd4b6a994d7c5dd793da352a0414c17cf8d6d6c4a6",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P30",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P31",
+        "recorded_page_source_sha256": "6f2d220ac97d86e437a431865c52b9998be95c33da45fcbbe78fa37884202c93",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P31",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P32",
+        "recorded_page_source_sha256": "f89adad91bcc91874dea509af06e9ea77cfbe6a5dd5359369621a0b152078a39",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P32",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false
+      },
+      {
+        "page_id": "W12-P33",
+        "recorded_page_source_sha256": "7edb5503a7be69f5e3fbe9f1398bf1f14de464b61807b24dc7d0e09c51c6bb71",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P33",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "DENSE_TABLE_PHONE_COPYFIT",
+          "THREE_DREADED_SNAKE_REFERENCE_MOUNT",
+          "ART_HERO_AND_LEDGER_COPYFIT"
+        ],
+        "owner_hold": true
+      },
+      {
+        "page_id": "W12-P34",
+        "recorded_page_source_sha256": "991eed2237d82eb8bc1a4f64f9d3061b6982bb5a524858dabf74d825e4d8ae51",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P34",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false
+      }
+    ]
+  },
+  "engineering": {
+    "audited_head_runtime_ci": "success",
+    "run_id": 46769658542,
+    "full_collab_regression": "not verified",
+    "pr313_mergeable": false,
+    "pr344_draft": true,
+    "netlify_failed_checks": 3
+  },
+  "blockers": [
+    "AUTHENTICATED_STEWARD_RECEIVER_SIGNATURE_MISSING",
+    "DIRECT_RAW_HTTP_RECHECK_NOT_COMPLETED",
+    "P01_P23_SHARED_SITE_ACCEPTANCE",
+    "G06_CORRIDOR_ACCEPTANCE",
+    "DK_PRIMARY_AUTHORITY",
+    "ACTUAL_PROVIDER_REFERENCE_ATTACHMENTS",
+    "OWNER_HOLDS_P03_P33",
+    "INDEPENDENT_COPY_AND_SHELL_QA"
+  ],
+  "release": "HOLD",
+  "metrics": {
+    "communication_kpis": null,
+    "jake_intervention_rate": null,
+    "reason": "No authenticated SCK event ledger verified"
+  },
+  "mercer_used": false,
+  "permanent_v52": false
+}
