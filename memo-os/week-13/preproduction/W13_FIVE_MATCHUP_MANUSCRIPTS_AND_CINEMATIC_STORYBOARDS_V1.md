@@ -14,7 +14,7 @@ For a character whose season had risen and fallen like the sea, this was a small
 
 The knock came precisely when the celebration had found its rhythm.
 
-In the doorway stood a green-coated figure with long black hair and pale eyes. Beneath the ridiculous disguise, metal caught the light: runes, old armor, and the unmistakable belt. His Majesty's Blood stepped inside as if invitation were a courtesy invented for other people.
+In the doorway stood a green-coated figure beneath a shadowed hood, two red eyes glowing in the darkness. Beneath the ridiculous disguise, metal caught the light: runes, old armor, and the unmistakable belt. His Majesty's Blood stepped inside as if invitation were a courtesy invented for other people.
 
 “Season's greetings,” he said.
 
@@ -60,7 +60,7 @@ He had won the first meeting and the second. The road ahead was still uncertain;
 
 ### Cinematic storyboard
 - A-01 | Arrival atmosphere, 35mm equivalent / interior-wide at human eye level, warm tree and hearth, cool windows; safe family silhouettes. Establish the room axis and the safe adjoining doorway. Reader function: ordinary life before competitive interruption.
-- A-02 | Doorway reveal, 50mm / threshold low-mid height, coat and pale eyes backlit by cool rain; belt glimpse as visual payoff. No extra person. Reader function: reversal of celebration.
+- A-02 | Doorway reveal, 50mm / threshold low-mid height, green costume overlay and concealed hood with glowing red eyes backlit by cool rain; belt glimpse as visual payoff. No extra person. Reader function: reversal of celebration.
 - A-03 | Two-character standoff, 40mm / same axis, elemental blue-white light and red coat against armor under Grinch costume; family now entirely out of conflict area. Focus on protectiveness versus theatrical intrusion. Reader function: rivalry becomes competitive.
 - A-04 | Brief non-graphic action tableau, 35mm / room remains identifiable, toppled wrapping paper and displaced ribbons; no child in action. Could be merged with A-03 if reader can follow.
 - A-05H | HMB alternate ending, 35mm doorway-to-porch reverse, sack and crooked tree as visual payoff. No belt transfer. 
@@ -170,7 +170,7 @@ Slob had won four in succession. Duckhook had just recorded his highest score of
 
 The host stepped away from the chair. Duckhook adjusted his bucket hat. The old familiarity remained, but the afternoon was no longer a courtesy visit.
 
-The yard opened around them. On one side stood the timber shelter; on the other, the rough training ground. Behind it the foothills lifted toward the winter sky. Slob's great horned silhouette belonged to the place as naturally as the weathered posts. Duckhook, bright white against the darker earth, looked absurdly out of place and perfectly at ease.
+The yard opened around them. On one side stood the timber shelter; on the other, the rough training ground. Behind it the foothills lifted toward the winter sky. Slob's great heavyset silhouette belonged to the place as naturally as the weathered posts. Duckhook, bright white against the darker earth, looked absurdly out of place and perfectly at ease.
 
 The first exchange rattled the gear rack. Slob glanced at the chair as though the seating arrangement still mattered. The next exchange sent it skidding into the yard. Slob laughed, and Duckhook answered with the expression of a golfer who had just been shown a bad lie.
 
@@ -208,7 +208,7 @@ He had answered the first score, not rewritten it.
 
 ### Cinematic storyboard
 - D-01 | 28mm open yard/foothill reveal, visitor arriving, chair as unique motif, left-to-right entrance, camp geography established. Overcast daylight, muted earth and armor.
-- D-02 | 50mm eye-level dialogue two-shot, horned shaggy host against white duck visitor. Chair between them. No unnecessary weapon detail or real action instruction.
+- D-02 | 50mm eye-level dialogue two-shot, heavyset human host in overalls/backward cap against white duck visitor. Chair between them. No unnecessary weapon detail or real action instruction.
 - D-03 | 35mm broad action tableau, rack/empty chair displaced but safe companions absent; maintain same background axis, distinct silhouettes.
 - D-04 | 70mm reaction/brief visual reversal, expressions more important than spectacle, Slob confidence versus Duckhook measured concentration.
 - D-05S / D-05D | 40mm chair callback, winning character in position of authority, both intact, friendly competitive aftermath. Select only result-bound version.
