@@ -83,7 +83,7 @@ The Jedi pulled his hood into place over the wetsuit. His seven-week slide had n
 
 The boat moved out of the mist. Its wake opened a silver seam in the glass, and ObiWan followed on skis, throwing a crescent of water across the reflected sunrise. Somewhere among the lilies a bird rose from the reeds.
 
-They made another pass before returning to shore.
+They made another pass before returning to shore. Mud Dogs watched the wake flatten into the reflected trees.
 
 There would be time enough to settle the score, and time enough for the long road to the beach. For one morning, the Commonwealth could wait.
 
@@ -143,7 +143,7 @@ The season had not ended. But the two records now met on level ground.
 
 ### Cinematic storyboard
 - C-01 | 24mm equivalent exterior establishing, elevated side view of terrace/waterfall/access, moon cool key and amber gas lanterns. New geography introduced once; no impossible cliff-side camera.
-- C-02 | 50mm paired arrivals with Centaur approaching from established route; full hybrid body in profile, four legs unobscured. TDS held opposite, one torso/three heads. 
+- C-02 | 50mm paired arrivals with Centaur approaching from established route; full hybrid body in profile, four legs unobscured. TDS held opposite, one torso/three heads; stagger silhouettes laterally to keep all heads, Centaur's anatomy and the waterfall/terrace depth readable. 
 - C-03 | 35mm full-body two-character action tableau with silhouette separation. Keep screen direction, waterfall position, perimeter lights fixed. Character animation reads weight and scale; non-graphic impact.
 - C-04 | 70–85mm reaction / two matched portraits, TDS synchronized three-head expression and DK armored face. Establish moment of reversal without fabricated scoring sequence.
 - C-05 | 35mm wider court with both resetting in lantern light and loose terrain stone visible as a motif. No weapon-use how-to; dramatic spatial continuity.
@@ -172,7 +172,7 @@ The host stepped away from the chair. Duckhook adjusted his bucket hat. The old 
 
 The yard opened around them. On one side stood the timber shelter; on the other, the rough training ground. Behind it the foothills lifted toward the winter sky. Slob's great horned silhouette belonged to the place as naturally as the weathered posts. Duckhook, bright white against the darker earth, looked absurdly out of place and perfectly at ease.
 
-The first exchange rattled the gear rack. The second sent an empty chair skidding into the yard. Slob laughed, and Duckhook answered with the expression of a golfer who had just been shown a bad lie.
+The first exchange rattled the gear rack. Slob glanced at the chair as though the seating arrangement still mattered. The next exchange sent it skidding into the yard. Slob laughed, and Duckhook answered with the expression of a golfer who had just been shown a bad lie.
 
 The contest found its rhythm between the shelter and the open ground. There was force, and there was precision; neither seemed sufficient on its own. The watching camp fell quiet.
 
