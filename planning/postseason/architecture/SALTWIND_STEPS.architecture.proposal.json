@@ -1,0 +1,1145 @@
+{
+  "schema": "schemin.postseason.arena_architecture.proposal.v1",
+  "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+  "date": "2026-12-02",
+  "venue_id": "CAND-POST-SALTWIND",
+  "node_id": "SALTWIND_STEPS",
+  "round": "QUARTERFINAL_ONLY",
+  "first_proposed_appearance": 2017,
+  "active_location_id": null,
+  "source_references": [
+    "PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json",
+    "ISLAND_SPATIAL_STAGE_ENGINE_V1.proposal.json",
+    "ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+    "arena_physical_affordances.mjs",
+    "OBSTACLE_LEXICON_120_V1.json"
+  ],
+  "identity": {
+    "architecture": "A long windward escarpment of coastal limestone steps, sheltered arcade and exposed terraces; the sea horizon and vertical ascent are permanent visual signatures, not an interchangeable bowl.",
+    "environment": "Inner Sea Littoral maritime air with Eastern Storm Coast spillover; salt, wet stone and crosswind govern closure. No exact cliff height or wind threshold asserted.",
+    "contrast": "Unlike Iron Quarry, the architecture works laterally along coast and elevation, with a protected inland court and long sea-facing horizon."
+  },
+  "geometry": {
+    "units": "NONMETRIC_CANDIDATE_STAGE_COORDINATES",
+    "axis": {
+      "longitudinal": "south_to_north_schematic",
+      "opposing_gates": [
+        "west_side",
+        "east_side"
+      ]
+    },
+    "stage_footprint": {
+      "x": [
+        -1,
+        1
+      ],
+      "y": [
+        -1,
+        1
+      ]
+    },
+    "stage_positions": [
+      {
+        "name": "opening",
+        "A": [
+          -0.68,
+          -0.52
+        ],
+        "B": [
+          0.68,
+          -0.52
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "counterpressure",
+        "A": [
+          -0.43,
+          0.06
+        ],
+        "B": [
+          0.43,
+          0.06
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "decisive",
+        "A": [
+          -0.13,
+          0.59
+        ],
+        "B": [
+          0.13,
+          0.59
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      }
+    ],
+    "section_levels": [
+      {
+        "level": 0,
+        "description": "lower gates, windscreen foundations and service access"
+      },
+      {
+        "level": 1,
+        "description": "paired stair lanes and lee court"
+      },
+      {
+        "level": 2,
+        "description": "windward terrace, upper turnout and protected finish"
+      },
+      {
+        "level": 3,
+        "description": "sheltered public and media galleries"
+      }
+    ],
+    "floor_outline": [
+      [
+        -0.64,
+        -0.72
+      ],
+      [
+        0.64,
+        -0.72
+      ],
+      [
+        0.72,
+        -0.25
+      ],
+      [
+        0.57,
+        0.84
+      ],
+      [
+        -0.56,
+        0.84
+      ],
+      [
+        -0.78,
+        0.15
+      ]
+    ],
+    "section_rule": "Illustrative levels only, not real elevations. Keep coastal boundary inaccessible; actual orientation awaits Atlas review.",
+    "perimeter_rule": "Maintain stable east-facing coastal silhouette and paired gate axis; no new route over cliff."
+  },
+  "features": [
+    {
+      "handle": "CAND-POST-SALTWIND::WINDWARD_TERRACE",
+      "key": "WINDWARD_TERRACE",
+      "name": "Windward terrace",
+      "access": "CONTESTANT",
+      "position": [
+        0.57,
+        0.11,
+        2
+      ],
+      "physical": "East-facing sheltered-by-barrier limestone terrace; open exposure to sea spray and crosswinds.",
+      "civilization": "Visible neutral trial on inspected surface; sea is scenery, not an accessible edge.",
+      "memory": "Existing foundation feature; geometry proposed.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::LEE_COURT",
+      "key": "LEE_COURT",
+      "name": "Lee court",
+      "access": "CONTESTANT",
+      "position": [
+        -0.45,
+        0.3,
+        1
+      ],
+      "physical": "Recessed inland court backed by stone, protected from prevailing exposure.",
+      "civilization": "Same-venue weather-compatible option only after draw eligibility and controls; no automatic relocation.",
+      "memory": "Existing feature; date unresolved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::WIND_MARKERS",
+      "key": "WIND_MARKERS",
+      "name": "Wind markers",
+      "access": "OFFICIAL",
+      "position": [
+        0.35,
+        -0.32,
+        2
+      ],
+      "physical": "Neutral exposed indicator station with simple fabric flags and approved measurement where permitted.",
+      "civilization": "Officials communicate weather state equally to both contenders.",
+      "memory": "Existing feature; era-specific technology remains held.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::STAIR_LANES",
+      "key": "STAIR_LANES",
+      "name": "Paired stair lanes",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.05,
+        1
+      ],
+      "physical": "Two equivalent protected ascent routes along long terraces with intermediate level landings.",
+      "civilization": "Independent ascent and counterplay; no confrontation at exposed cliff edge.",
+      "memory": "Existing feature; historic stairs maintained.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::WEST_GATE",
+      "key": "WEST_GATE",
+      "name": "Western gate",
+      "access": "CONTESTANT",
+      "position": [
+        -0.92,
+        -0.52,
+        0
+      ],
+      "physical": "Limestone portal on inland approach, opens toward lower protected lane.",
+      "civilization": "Separate contestant entry, equal access.",
+      "memory": "Proposed detail preserves source gate axis.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::EAST_GATE",
+      "key": "EAST_GATE",
+      "name": "Eastern gate",
+      "access": "CONTESTANT",
+      "position": [
+        0.92,
+        -0.52,
+        0
+      ],
+      "physical": "Equivalent portal within inland-facing protected circulation, not an exposed sea edge.",
+      "civilization": "Separate contestant entry, equal access.",
+      "memory": "Proposed detail preserves source gate axis.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::WEST_READY_ROOM",
+      "key": "WEST_READY_ROOM",
+      "name": "Western ready room",
+      "access": "CONTESTANT",
+      "position": [
+        -1.16,
+        -0.52,
+        0
+      ],
+      "physical": "Wind-protected chamber with quiet bench and equipment inspection threshold.",
+      "civilization": "Fictional preparation; no private press access.",
+      "memory": "2026 proposed child feature.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::EAST_READY_ROOM",
+      "key": "EAST_READY_ROOM",
+      "name": "Eastern ready room",
+      "access": "CONTESTANT",
+      "position": [
+        1.16,
+        -0.52,
+        0
+      ],
+      "physical": "Equivalent protected chamber outside stage footprint.",
+      "civilization": "Fictional preparation with same privileges.",
+      "memory": "2026 proposed child feature.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::UPPER_COURSE_TURNOUT",
+      "key": "UPPER_COURSE_TURNOUT",
+      "name": "Upper course turnout",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.42,
+        2
+      ],
+      "physical": "Broad neutral turning landing separated from outer sea-facing barrier.",
+      "civilization": "Both personally reach intermediate checkpoint; 2017 trace record references this anchor.",
+      "memory": "Trace anchor from source; original board archived in museum.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+      "key": "SOUTHERN_WINDSCREEN_FOUNDATIONS",
+      "name": "Southern windscreen foundations",
+      "access": "SERVICE",
+      "position": [
+        0,
+        -0.82,
+        0
+      ],
+      "physical": "Protected foundation line for replaceable windscreen and trial inserts; no accessible unstable face.",
+      "civilization": "Inspection and controlled setup; no contestant access during maintenance.",
+      "memory": "Source anchors 2018, 2023 and 2025; exact preservation form unresolved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+      "key": "PROTECTED_FINISH_TERRACE",
+      "name": "Protected finish terrace",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.59,
+        2
+      ],
+      "physical": "Level convergence court behind maintained barrier, independent of cliff-edge conditions.",
+      "civilization": "Decisive personal contest, neutral certification after official result.",
+      "memory": "Four source trace anchors 2019–2022.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::WINDWARD_PARAPET",
+      "key": "WINDWARD_PARAPET",
+      "name": "Windward parapet",
+      "access": "RESTRICTED",
+      "position": [
+        0.91,
+        0.61,
+        2
+      ],
+      "physical": "Outer retained barrier at scenic sea-facing boundary; no active rig loads assumed.",
+      "civilization": "Inspection only; spectator and contender stay behind approved separation.",
+      "memory": "2024 expendable rig trace reference, not actual permanent parapet damage.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::PUBLIC_CONCOURSE",
+      "key": "PUBLIC_CONCOURSE",
+      "name": "Inland spectator arcade",
+      "access": "PUBLIC",
+      "position": [
+        -1.14,
+        0.05,
+        2
+      ],
+      "physical": "Covered inland spine with dry stone floor and protected public stairs.",
+      "civilization": "Spectator admission, vendors and weather announcements.",
+      "memory": "2026 proposal; no unsupported construction date.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND",
+      "key": "SHELTERED_GRANDSTAND",
+      "name": "Sheltered grandstand",
+      "access": "PUBLIC",
+      "position": [
+        -0.85,
+        0.68,
+        3
+      ],
+      "physical": "Leeward seating alcoves and open viewing windows, independent from stage access.",
+      "civilization": "Public views of vertical course and surf horizon.",
+      "memory": "2026 proposed layout; older seating form unverified.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::RESULT_LOGGIA",
+      "key": "RESULT_LOGGIA",
+      "name": "Result loggia",
+      "access": "PUBLIC",
+      "position": [
+        -1.13,
+        0.91,
+        2
+      ],
+      "physical": "Covered public result court with neutral sightline toward finish terrace.",
+      "civilization": "Certified results, historical panels and onward public routes.",
+      "memory": "2026 proposed; no future winner displayed.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::NEUTRAL_VIEWING_LODGE",
+      "key": "NEUTRAL_VIEWING_LODGE",
+      "name": "Neutral viewing lodge",
+      "access": "HOSPITALITY",
+      "position": [
+        -1.1,
+        0.58,
+        3
+      ],
+      "physical": "Small protected guest rooms behind public access control, panoramic sea view.",
+      "civilization": "Hospitality, not special competitive access.",
+      "memory": "2026 proposal only.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::MEDIA_GALLERY",
+      "key": "MEDIA_GALLERY",
+      "name": "Media gallery",
+      "access": "MEDIA",
+      "position": [
+        0.91,
+        0.84,
+        3
+      ],
+      "physical": "Sheltered media perch overlooking paired lanes and finish court.",
+      "civilization": "Era-appropriate herald position; electronic cameras held until ratification.",
+      "memory": "2026 proposal.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::SERVICE_YARD",
+      "key": "SERVICE_YARD",
+      "name": "Service yard",
+      "access": "SERVICE",
+      "position": [
+        1.19,
+        -0.88,
+        0
+      ],
+      "physical": "Inland-side screened equipment store and weather inspection base; exact coastal siting awaits approval.",
+      "civilization": "Neutral crews maintain screens and replaceable fixtures.",
+      "memory": "2026 proposal.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::RECOVERY_BAY",
+      "key": "RECOVERY_BAY",
+      "name": "Recovery bay",
+      "access": "SERVICE",
+      "position": [
+        1.19,
+        0,
+        0
+      ],
+      "physical": "Quiet protected recovery room accessible only by supervised service circulation.",
+      "civilization": "Recovery and nonfatal fictional consequences, no real injuries claimed.",
+      "memory": "2026 proposal.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-SALTWIND::SEA_FACE",
+      "key": "SEA_FACE",
+      "name": "Marine cliff face",
+      "access": "RESTRICTED",
+      "position": [
+        1,
+        0.25,
+        0
+      ],
+      "physical": "Visible natural erosion and salt staining below protected perimeter; never accessible trial ground.",
+      "civilization": "Scenic identity, inspection observation from safe position.",
+      "memory": "Candidate environmental landmark, no surveyed height.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    }
+  ],
+  "internal_links": [
+    {
+      "from": "PUBLIC_CONCOURSE",
+      "to": "SHELTERED_GRANDSTAND",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_CONCOURSE",
+      "to": "RESULT_LOGGIA",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_CONCOURSE",
+      "to": "NEUTRAL_VIEWING_LODGE",
+      "mode": "HOSPITALITY",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_READY_ROOM",
+      "to": "WEST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_READY_ROOM",
+      "to": "EAST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_GATE",
+      "to": "STAIR_LANES",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_GATE",
+      "to": "STAIR_LANES",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "STAIR_LANES",
+      "to": "UPPER_COURSE_TURNOUT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "UPPER_COURSE_TURNOUT",
+      "to": "PROTECTED_FINISH_TERRACE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "UPPER_COURSE_TURNOUT",
+      "to": "WINDWARD_TERRACE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "STAIR_LANES",
+      "to": "LEE_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "LEE_COURT",
+      "to": "PROTECTED_FINISH_TERRACE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "SOUTHERN_WINDSCREEN_FOUNDATIONS",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "RECOVERY_BAY",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "WIND_MARKERS",
+      "mode": "OFFICIAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "WEST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "EAST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    }
+  ],
+  "external_interfaces": [
+    {
+      "edge_id": "CAND-ISL-EDGE-010",
+      "entry": "PUBLIC_CONCOURSE",
+      "mode": "PUBLIC",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-021",
+      "entry": "WEST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-021",
+      "entry": "EAST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-030",
+      "entry": "SERVICE_YARD",
+      "mode": "SERVICE",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-040",
+      "entry": "MEDIA_GALLERY",
+      "mode": "MEDIA",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    }
+  ],
+  "environmental_states": [
+    {
+      "condition": "DRY_MODERATE_WIND",
+      "observable": "Flags, sea mist and bright salt crust; sheltered arcade remains calm",
+      "action": "Candidate trial only after fit, inspection and approved weather."
+    },
+    {
+      "condition": "RECENT_RAIN",
+      "observable": "Dark wet limestone, slick surface risk, damp clothing and sea spray",
+      "action": "Hold until surface, rig and barriers are inspected; use only approved same-venue options."
+    },
+    {
+      "condition": "STORM_OR_SEVERE_WIND",
+      "observable": "Closed exposed terrace, empty lanes, audible surf and guarded doors",
+      "action": "HOLD exposed trials; do not arbitrarily replace ceremonial draw or venue."
+    }
+  ],
+  "seasonal_operations": {
+    "offseason": "Closed public access; custodians inspect salt erosion, stone, drainage and replaceable screens.",
+    "opening": "Verify weather and equal lane conditions, separate routes, check approved rig.",
+    "live": "Neutral wind observations and stage clearance; spectator safety independent of narrative stakes.",
+    "post_match": "Certified result, recovery and authorized shoreward transition; inspect exposed surfaces and preserve approved trace."
+  },
+  "material_palette": {
+    "permanent": [
+      "salt-whitened coastal limestone",
+      "dark rain-stained joints",
+      "windward barrier and sheltered arcade"
+    ],
+    "replaceable": [
+      "wind screens and course markers",
+      "approved challenge inserts"
+    ],
+    "conditional": [
+      "modern broadcast equipment after World/Tech ratification"
+    ],
+    "forbidden": [
+      "unprotected cliff combat",
+      "real structural or weather threshold claims",
+      "invented historical modern equipment"
+    ]
+  },
+  "era_states": [
+    {
+      "years": [
+        2015,
+        2016
+      ],
+      "state": "NOT_YET_PLAYOFF_VENUE"
+    },
+    {
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "state": "DEDICATED_QF_VENUE_PROPOSED",
+      "note": "Retain source fixtures and proposed traces; support construction dates unresolved."
+    },
+    {
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "state": "CONTINUED_QF_USE_PROPOSED",
+      "note": "Only prior approved memory visible; conditional modernization."
+    },
+    {
+      "years": [
+        2026
+      ],
+      "state": "CANDIDATE_MATURE_LAYOUT",
+      "note": "20 proposed features, no current entrants."
+    }
+  ],
+  "historical_traces": [
+    {
+      "fixture_id": "HIST-POST-2017-QF-2",
+      "year": 2017,
+      "verified_result": {
+        "winner": {
+          "team_slot": 9,
+          "name": "All ACL Squad",
+          "points": 136.84
+        },
+        "loser": {
+          "team_slot": 2,
+          "name": "Hook, Line, and Zeeker",
+          "points": 127.64
+        }
+      },
+      "draw": {
+        "id": "OBST-05-06",
+        "name": "Signal Tower Contest",
+        "ticket": "5baf2c4fd930d71b298b88794d66907e7946e33657b21847dde221a0c105b51c"
+      },
+      "trace_id": "TRACE-HIST-POST-2017-QF-2",
+      "source_anchor": "upper course turnout",
+      "feature_handle": "CAND-POST-SALTWIND::UPPER_COURSE_TURNOUT",
+      "kind": "painted impact board retained in museum",
+      "disposition": "ARCHIVED_BOARD_PER_TRACE_KIND; NO ORIGINAL ON SITE WITHOUT TRANSFER",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2018-QF-2",
+      "year": 2018,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "Christopher Columbus",
+          "points": 177.8
+        },
+        "loser": {
+          "team_slot": 10,
+          "name": "Highland Park Rushees",
+          "points": 147.38
+        }
+      },
+      "draw": {
+        "id": "OBST-03-08",
+        "name": "Stair Sprint Trial",
+        "ticket": "59cf6eccc7db38d9922190451f17d876b3ef6ff3b7fec15d7cb58f6603e16090"
+      },
+      "trace_id": "TRACE-HIST-POST-2018-QF-2",
+      "source_anchor": "southern windscreen foundations",
+      "feature_handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+      "kind": "historic skid-stripe in retained turn pavement",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2019-QF-2",
+      "year": 2019,
+      "verified_result": {
+        "winner": {
+          "team_slot": 3,
+          "name": "Please, Please, Please, please",
+          "points": 128.54
+        },
+        "loser": {
+          "team_slot": 12,
+          "name": "Convicts and Company",
+          "points": 124.54
+        }
+      },
+      "draw": {
+        "id": "OBST-11-09",
+        "name": "Memory Wall",
+        "ticket": "afff0ba52602f38986f47de4ca5231f1bf747806bf03eca5bfd76e166df83771"
+      },
+      "trace_id": "TRACE-HIST-POST-2019-QF-2",
+      "source_anchor": "protected finish terrace",
+      "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+      "kind": "scored mechanical puzzle slot",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2020-QF-2",
+      "year": 2020,
+      "verified_result": {
+        "winner": {
+          "team_slot": 10,
+          "name": "Where Mahomies at?",
+          "points": 130.22
+        },
+        "loser": {
+          "team_slot": 12,
+          "name": "Guild of Dunces",
+          "points": 94.24
+        }
+      },
+      "draw": {
+        "id": "OBST-09-08",
+        "name": "Tidal Marker Recovery",
+        "ticket": "6517ed7c3308210d94d6a76efa21f0373047a90c77c06ee7c3ac204a32ee847a"
+      },
+      "trace_id": "TRACE-HIST-POST-2020-QF-2",
+      "source_anchor": "protected finish terrace",
+      "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+      "kind": "sealed watercourse erosion groove",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2021-QF-2",
+      "year": 2021,
+      "verified_result": {
+        "winner": {
+          "team_slot": 4,
+          "name": "B.A.B.B. LLC",
+          "points": 90.64
+        },
+        "loser": {
+          "team_slot": 1,
+          "name": "Obi-Wan Jacoby",
+          "points": 82.2
+        }
+      },
+      "draw": {
+        "id": "OBST-11-06",
+        "name": "Mechanical Riddle",
+        "ticket": "5cb7d1527e51366de385397a2b780adb915620364e5f07194ce96df04598ffd1"
+      },
+      "trace_id": "TRACE-HIST-POST-2021-QF-2",
+      "source_anchor": "protected finish terrace",
+      "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+      "kind": "keyplate chisel mark",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2022-QF-2",
+      "year": 2022,
+      "verified_result": {
+        "winner": {
+          "team_slot": 3,
+          "name": "Small Dak Energy",
+          "points": 150.74
+        },
+        "loser": {
+          "team_slot": 1,
+          "name": "Obi-Wan Jacoby",
+          "points": 135.14
+        }
+      },
+      "draw": {
+        "id": "OBST-04-09",
+        "name": "Croquet Siege",
+        "ticket": "af6dedff824e7710f125721b266d37690248613e0afb22c0f63872ffc5417885"
+      },
+      "trace_id": "TRACE-HIST-POST-2022-QF-2",
+      "source_anchor": "protected finish terrace",
+      "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+      "kind": "replaced goal anchoring",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2023-QF-2",
+      "year": 2023,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "Eggs Benedict",
+          "points": 160.12
+        },
+        "loser": {
+          "team_slot": 10,
+          "name": "Mixon it up for a week",
+          "points": 114.86
+        }
+      },
+      "draw": {
+        "id": "OBST-01-09",
+        "name": "Shield Gate Capture",
+        "ticket": "329cb1a00aff7653e480f9e37458ea89c6e67645df9581e69b899ffc23385b56"
+      },
+      "trace_id": "TRACE-HIST-POST-2023-QF-2",
+      "source_anchor": "southern windscreen foundations",
+      "feature_handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+      "kind": "recessed impact abrasion",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2024-QF-2",
+      "year": 2024,
+      "verified_result": {
+        "winner": {
+          "team_slot": 1,
+          "name": "ObiWan Jacoby",
+          "points": 235.16
+        },
+        "loser": {
+          "team_slot": 12,
+          "name": "Dr. Duckhook",
+          "points": 227.24
+        }
+      },
+      "draw": {
+        "id": "OBST-07-03",
+        "name": "Tower of Counterweights",
+        "ticket": "dd5df5bfabc586e635dc3aa95e7bc9f3533a575863a38f7d6480feac918c9008"
+      },
+      "trace_id": "TRACE-HIST-POST-2024-QF-2",
+      "source_anchor": "windward parapet",
+      "feature_handle": "CAND-POST-SALTWIND::WINDWARD_PARAPET",
+      "kind": "documented crack in expendable test rig",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2025-QF-2",
+      "year": 2025,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "The Immortal",
+          "points": 185.6
+        },
+        "loser": {
+          "team_slot": 7,
+          "name": "The Chili Cheesers",
+          "points": 147.34
+        }
+      },
+      "draw": {
+        "id": "OBST-12-02",
+        "name": "Chess and Capture",
+        "ticket": "dff4138513e7789e21b1176629256ff602a48091018278fa396c62b7fd9e636f"
+      },
+      "trace_id": "TRACE-HIST-POST-2025-QF-2",
+      "source_anchor": "southern windscreen foundations",
+      "feature_handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+      "kind": "replaced multi-sport marker",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    }
+  ],
+  "challenge_shortlist": [
+    {
+      "obstacle_id": "OBST-02-06",
+      "name": "Stormwind Marksmen",
+      "existing_capabilities": [
+        "target_range",
+        "wind_lane"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "PROJECTILE",
+      "terrain_adaptation": "Wind indicators and equivalent protected lanes make coastal exposure legible; enclosed range during adverse weather.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "WIND_MARKERS",
+        "WINDWARD_TERRACE",
+        "PROTECTED_FINISH_TERRACE"
+      ],
+      "stages": [
+        "Both inspect neutral wind indication and equivalent protected range conditions.",
+        "Both adapt personally to approved crosswind effects within range; no moving through firing area.",
+        "Both contest the designated protected conclusion after clearance; result not predetermined."
+      ],
+      "interlocks": [
+        "Close exposed stage in storm or severe wind; no firing into public areas."
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-08-02",
+      "name": "Cliff Ladder Traverse",
+      "existing_capabilities": [
+        "obstacle_rig",
+        "vertical_climb"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "FALL",
+      "terrain_adaptation": "Matched rated climbing structures on interior terrace; decisive convergence away from cliff.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "STAIR_LANES",
+        "UPPER_COURSE_TURNOUT",
+        "PROTECTED_FINISH_TERRACE"
+      ],
+      "stages": [
+        "Both enter equal protected climbing apparatus on interior terrace.",
+        "Both personally navigate approved level changes and respond to opponent pace.",
+        "Both converge on protected level court; no cliff-edge combat."
+      ],
+      "interlocks": [
+        "Inspected rig and fall protection; actual cliff is never used."
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-03-08",
+      "name": "Stair Sprint Trial",
+      "existing_capabilities": [
+        "marked_course",
+        "stair_lanes"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "VEHICLE",
+      "terrain_adaptation": "Long stair lanes with wind-facing and sheltered sections, equal conditions; final level court confrontation.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "STAIR_LANES",
+        "UPPER_COURSE_TURNOUT",
+        "PROTECTED_FINISH_TERRACE"
+      ],
+      "stages": [
+        "Both begin on equivalent protected marked stair courses.",
+        "Both react to changes in grade, wind and opponent progression under approved conditions.",
+        "Both personally complete the neutral finish; official result supplies final narrative."
+      ],
+      "interlocks": [
+        "Existing registry classifies as VEHICLE despite sprint name; retain rule and escalate inconsistency for review before use."
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-01-04",
+      "name": "Twin Staff Balance",
+      "existing_capabilities": [
+        "melee_ring"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "CONTACT",
+      "terrain_adaptation": "Controlled balance contest on protected level terrace; staff exchange only within certified bounded rig.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "LEE_COURT",
+        "WINDWARD_TERRACE",
+        "PROTECTED_FINISH_TERRACE"
+      ],
+      "stages": [
+        "Both personally inspect equal approved equipment and protected level surface.",
+        "Both respond to the other's movement within bounded ring; wind cannot create an unfair setup.",
+        "Both engage in rule-bound protected confrontation; no invented winner."
+      ],
+      "interlocks": [
+        "No elevated-edge combat; contact controls and neutral officiating."
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    }
+  ],
+  "camera_packets": [
+    {
+      "key": "SS-ESTABLISH-01",
+      "position": [
+        -1.1,
+        0.05,
+        3
+      ],
+      "target": [
+        0.6,
+        0.15,
+        2
+      ],
+      "purpose": "Long coastal terrace panorama, sea horizon and sheltered public arcade, empty arena.",
+      "fixed": [
+        "WINDWARD_TERRACE",
+        "SEA_FACE",
+        "SHELTERED_GRANDSTAND"
+      ]
+    },
+    {
+      "key": "SS-INTERIOR-02",
+      "position": [
+        -1.16,
+        -0.52,
+        0
+      ],
+      "target": [
+        -0.92,
+        -0.52,
+        0
+      ],
+      "purpose": "Leeward private chamber and entry gate; mirror opposite side without visual privilege.",
+      "fixed": [
+        "WEST_READY_ROOM",
+        "WEST_GATE"
+      ]
+    },
+    {
+      "key": "SS-HISTORY-03",
+      "position": [
+        -1.14,
+        0.7,
+        2
+      ],
+      "target": [
+        -1.13,
+        0.91,
+        2
+      ],
+      "purpose": "Public loggia historical labels; no archive artifact shown without provenance.",
+      "fixed": [
+        "RESULT_LOGGIA"
+      ]
+    },
+    {
+      "key": "SS-TRIAL-04",
+      "position": [
+        -0.85,
+        0.68,
+        3
+      ],
+      "target": [
+        0,
+        0.05,
+        1
+      ],
+      "purpose": "Profile of paired ascent lanes and upper turnout; keep barrier and both actors visible after eligibility.",
+      "fixed": [
+        "STAIR_LANES",
+        "UPPER_COURSE_TURNOUT"
+      ]
+    },
+    {
+      "key": "SS-FINISH-05",
+      "position": [
+        0.91,
+        0.84,
+        3
+      ],
+      "target": [
+        0,
+        0.59,
+        2
+      ],
+      "purpose": "Protected finish court with consistent coastal horizon; no outcome pre-lock.",
+      "fixed": [
+        "PROTECTED_FINISH_TERRACE",
+        "WINDWARD_PARAPET"
+      ]
+    }
+  ],
+  "memo_novel_binding": {
+    "candidate_handle": "CAND-POST-SALTWIND",
+    "feature_keys": [
+      "CAND-POST-SALTWIND::WINDWARD_TERRACE",
+      "CAND-POST-SALTWIND::LEE_COURT",
+      "CAND-POST-SALTWIND::WIND_MARKERS",
+      "CAND-POST-SALTWIND::STAIR_LANES",
+      "CAND-POST-SALTWIND::WEST_GATE",
+      "CAND-POST-SALTWIND::EAST_GATE",
+      "CAND-POST-SALTWIND::WEST_READY_ROOM",
+      "CAND-POST-SALTWIND::EAST_READY_ROOM",
+      "CAND-POST-SALTWIND::UPPER_COURSE_TURNOUT",
+      "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+      "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+      "CAND-POST-SALTWIND::WINDWARD_PARAPET",
+      "CAND-POST-SALTWIND::PUBLIC_CONCOURSE",
+      "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND",
+      "CAND-POST-SALTWIND::RESULT_LOGGIA",
+      "CAND-POST-SALTWIND::NEUTRAL_VIEWING_LODGE",
+      "CAND-POST-SALTWIND::MEDIA_GALLERY",
+      "CAND-POST-SALTWIND::SERVICE_YARD",
+      "CAND-POST-SALTWIND::RECOVERY_BAY",
+      "CAND-POST-SALTWIND::SEA_FACE"
+    ],
+    "history_policy": "Only prior year or certified completed historical round; public record not personal memory.",
+    "memo": "Neutral coastal establishing plate, preparation, wind-state insert, ascent and finish coda.",
+    "novel": "Canonical character POV and sensory conditions only; no unsupported personal memory.",
+    "render_eligible": false,
+    "publication_eligible": false
+  },
+  "authority": {
+    "primary": "The Architect",
+    "creative": "The Beat Writer / Inklings",
+    "advisory": "Orchestrator-applied project-local lenses, no independent adviser signoff",
+    "qa": "PENDING_INDEPENDENT_UMPIRE"
+  },
+  "holds": [
+    "Atlas geography and actual terrain orientation, weather and rig review, World/Tech, visual approval, independent QA and Week 14 source lock.",
+    "OBST-03-08 registry risk classification mismatch must be reviewed; no unilateral rewrite."
+  ]
+}
