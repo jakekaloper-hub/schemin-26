@@ -4,12 +4,14 @@ on:
   pull_request:
     paths:
       - 'planning/postseason/**'
+      - 'world/location-control-plane/adapters/**'
       - '.github/workflows/postseason-island-validation.yml'
   push:
     branches:
       - 'feat/postseason-island-historical-foundation-20261118'
     paths:
       - 'planning/postseason/**'
+      - 'world/location-control-plane/adapters/**'
       - '.github/workflows/postseason-island-validation.yml'
   workflow_dispatch:
 
@@ -93,3 +95,9 @@ jobs:
         run: node planning/postseason/build_neutral_causeway_siting.mjs --check
       - name: Reject owner-controlled causeway or active world mutation
         run: node planning/postseason/test_neutral_causeway_siting.mjs
+      - name: Set up Python for shared location candidate context
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate postseason location queries, historic cutoffs, and candidate firewall
+        run: python planning/postseason/test_postseason_location_context.py
