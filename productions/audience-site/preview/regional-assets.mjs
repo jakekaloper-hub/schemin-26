@@ -38,7 +38,8 @@ export function regionalSurfaceVariation(u,v){
   const fine=Math.sin(turn*(23*u+17*v)+.4)*Math.cos(turn*(19*u-21*v)+.2);
   return .60*broad+.25*mid+.15*fine;
 }
-export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,templeChannel=false,templeTerrain=false,visualGround=height}={}) {
+export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,templeChannel=false,templeTerrain=false,templeMasonry=false,visualGround=height}={}) {
+  templeMasonry=templeMasonry&&templeHero&&templeChannel;
   const root=new THREE.Group(); root.name='Southern Wetlands · candidate environment';
   const locations=[],water=[],ambientMotion=[],materials=new Map(),geometries=new Set(),textures=new Set(); let disposed=false;
   // Shared illumination for the four unlit, animated Wetlands plant materials.
@@ -1478,7 +1479,7 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
     o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:'waterfall',heroStructuralCandidate:true,navigable:false,routeIds:[],principalCharacters:[]};
   }
   function templeHeroLandforms(g){
-    const material=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.94});
+    const material=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.94,...(templeMasonry?{bumpMap:templeMineralTexture(),bumpScale:.14}:{} )});
     const plantMaterial=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.83,side:THREE.DoubleSide});
     materials.set('temple-hero-landform',material);
     materials.set('temple-hero-foliage',plantMaterial);
@@ -1499,20 +1500,21 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
     // A continuous irregular escarpment, rather than three isolated ellipsoids.
     // The upper shelf sits beneath the inherited river (7.2), the front face
     // behind the inherited falling sheet (z=1.8). Closed, stepped ring mesh.
-    const rp=[],rc=[],ru=[],ri=[],sides=48,levels=18;
+    const rp=[],rc=[],ru=[],ri=[],sides=templeMasonry?112:48,levels=templeMasonry?48:18;
     for(let j=0;j<=levels;j++){
       const t=j/levels,y=.12+7.02*t;
       const shelf=1-.16*t+.024*Math.cos(t*9*Math.PI)+.023*Math.sin(t*27);
       for(let i=0;i<=sides;i++){
         const a=i/sides*Math.PI*2,cs=Math.cos(a),sn=Math.sin(a);
         const fracture=.105*Math.sin(a*7+t*1.6)+.062*Math.sin(a*13-t*3.2)+.018*Math.sin(a*23+j*.9);
-        const edge=shelf+fracture;
+        const bedding=templeMasonry?(.042*Math.tanh(3*Math.sin(t*19*Math.PI+.32*Math.sin(a*4)))+.024*Math.sin(a*31+t*16)+.021*Math.sin(a*11-t*45)):0;
+        const edge=shelf+fracture+bedding;
         const x=-6.35+4.45*cs*edge+.16*Math.sin(t*9);
         let z=-2.8+3.45*sn*edge+.13*Math.cos(t*12+a*5)+Math.pow(Math.max(0,sn),6)*(1.02+.35*t);
         // Clearance for the inherited falling sheet including its moving crest.
         if(x>-7.15&&x<-4.45)z=Math.min(z,1.61);
         const yy=y+(j===0||j===levels?0:.12*Math.sin(a*5+j*.6));
-        rp.push(x,yy,z);ru.push(i/sides,j/levels);
+        rp.push(x,yy,z);ru.push(templeMasonry?i/sides*7:i/sides,templeMasonry?j/levels*2:j/levels);
         const seam=Math.pow(.5+.5*Math.cos(t*13*Math.PI),5);
         const col=palette[1].clone().lerp(palette[0],.62*seam)
           .lerp(palette[3],.44*Math.max(0,Math.sin(a*4+t*8)))
@@ -1530,7 +1532,7 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
     make('Temple hero connected escarpment','waterfall',rp,rc,ru,ri,material);
     // Raised, scalloped sediment/stone shelves around the original pool;
     // open at the falls and the approach to the existing temple steps.
-    const bp=[],bc=[],bu=[],bi=[],segments=72,rings=5;
+    const bp=[],bc=[],bu=[],bi=[],segments=templeMasonry?144:72,rings=templeMasonry?13:5;
     const soil=new THREE.Color('#6a6248'),wet=new THREE.Color('#454d3f');
     for(let i=0;i<=segments;i++){
       const a=.12+i/segments*(Math.PI*1.83),ca=Math.cos(a),sa=Math.sin(a);
@@ -1538,7 +1540,7 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
         const t=j/(rings-1),r=templeChannel?templeBasinEdge(a)-.009+t*.48+.045*Math.sin(a*7)*t:1.015+t*.26+.035*Math.sin(a*7)*t;
         const x=-5.8+3.8*r*ca,z=3+2.8*r*sa;
         const y=templeChannel?.275+.43*Math.sin(Math.PI*t)+.085*Math.sin(a*9+j)*Math.sin(Math.PI*t)-.30*Math.pow(t,3):.22+.38*Math.sin(Math.PI*t)+.045*Math.sin(a*9+j)*Math.sin(Math.PI*t);
-        bp.push(x,y,z);bu.push(i/segments,t);
+        bp.push(x,y+(templeMasonry?.13*Math.sin(Math.PI*t)*Math.sin(a*29+t*7):0),z);bu.push(templeMasonry?x*.45:i/segments,templeMasonry?z*.45:t);
         const col=wet.clone().lerp(soil,t).lerp(palette[3],.32*noise(ca,sa,j));
         bc.push(col.r,col.g,col.b);
         if(i<segments&&j<rings-1){const k=i*rings+j;bi.push(k,k+rings,k+1,k+1,k+rings,k+rings+1);}
@@ -1668,6 +1670,103 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
     const o=mesh(g,geo,material,0,0,0);o.name=geo.name='Temple terrain-grounded layered understory';
     o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:'dense vegetation',navigable:false,routeIds:[],principalCharacters:[]};
   }
+  // Deterministic periodic mineral relief; source-authored, no external maps.
+  let templeMinerals;
+  function templeMineralTexture(){
+    if(templeMinerals)return templeMinerals;
+    const n=128,bytes=new Uint8Array(n*n*4),tau=2*Math.PI;
+    for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+      const u=(x+.5)/n,v=(y+.5)/n;
+      const grain=.45*Math.sin(tau*(7*u+3*v))+.22*Math.sin(tau*(19*u-13*v))+.18*Math.cos(tau*(29*u+23*v))+.15*Math.cos(tau*(3*u-2*v));
+      const k=4*(y*n+x),value=Math.round(165+64*grain);
+      bytes.set([value,value,value,255],k);
+    }
+    const t=new THREE.DataTexture(bytes,n,n);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearMipmapLinearFilter;t.generateMipmaps=true;t.needsUpdate=true;textures.add(t);return templeMinerals=t;
+  }
+  // Reusable beveled stone units physically resolve the inherited hall and
+  // foundation into individual load-bearing-looking courses. No extra room,
+  // entrance, route, inscription, or historic architecture is asserted.
+  function templeMasonryAndBasin(g){
+    const mineral=templeMineralTexture(),palette=['#8c8777','#77796a','#aaa18a','#6b6b5c','#99917c'].map(c=>new THREE.Color(c));
+    const material=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.93,bumpMap:mineral,bumpScale:.075});
+    materials.set('temple-masonry-candidate',material);
+    const p=[],n=[],uv=[],colors=[],index=[];
+    let seed=306314;const rnd=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
+    function append(geo,x,y,z,rotation,tone){
+      geo.rotateY(rotation);geo.translate(x,y,z);geo.computeVertexNormals();
+      const base=p.length/3,a=geo.attributes;
+      for(let i=0;i<a.position.count;i++){
+        p.push(a.position.getX(i),a.position.getY(i),a.position.getZ(i));
+        n.push(a.normal.getX(i),a.normal.getY(i),a.normal.getZ(i));
+        uv.push(a.uv.getX(i),a.uv.getY(i));colors.push(tone.r,tone.g,tone.b);
+      }
+      for(const i of geo.index.array)index.push(base+i);
+      geo.dispose();
+    }
+    function block(x,y,z,w,h,d,rotation){
+      const geo=new THREE.BoxGeometry(w,h,d,4,3,2),a=geo.attributes.position;
+      const bevel=Math.min(.036,w*.12,h*.18,d*.22);
+      const c=new THREE.Vector3(),v=new THREE.Vector3();
+      for(let i=0;i<a.count;i++){
+        v.fromBufferAttribute(a,i);
+        c.set(THREE.MathUtils.clamp(v.x,-w/2+bevel,w/2-bevel),THREE.MathUtils.clamp(v.y,-h/2+bevel,h/2-bevel),THREE.MathUtils.clamp(v.z,-d/2+bevel,d/2-bevel));
+        v.sub(c).normalize().multiplyScalar(bevel).add(c);
+        a.setXYZ(i,v.x,v.y,v.z);
+      }
+      append(geo,x,y,z,rotation,palette[Math.floor(rnd()*palette.length)].clone().multiplyScalar(.88+.18*rnd()));
+    }
+    function course(cx,cy,cz,width,height,depth,rot,row,skipDoor=false){
+      // Stagger adjacent courses, including bounded half-blocks at corners.
+      const nominal=.64,shift=row%2?nominal*.5:0;
+      for(let left=-width/2-shift;left<width/2;left+=nominal){
+        const lo=Math.max(-width/2,left),hi=Math.min(width/2,left+nominal);
+        if(hi-lo<.1)continue;
+        if(skipDoor&&lo<.66&&hi>-.66&&cy<4.62)continue;
+        const mid=(lo+hi)/2;
+        block(cx+Math.cos(rot)*mid,cy,cz-Math.sin(rot)*mid,hi-lo-.027,height-.026,depth,rot);
+      }
+    }
+    for(let row=0;row<8;row++){
+      const y=2.3+(row+.5)*.35;
+      course(1,y,.86,5.2,.35,.18,0,row,true);
+      course(1,y,-2.86,5.2,.35,.18,Math.PI,row);
+      course(-1.66,y,-1,3.6,.35,.18,-Math.PI/2,row);
+      course(3.66,y,-1,3.6,.35,.18,Math.PI/2,row);
+    }
+    for(let tier=0;tier<4;tier++){
+      const w=9-tier*1.1,d=7-tier*.75;
+      for(let row=0;row<2;row++){
+        const y=tier*.58+(row+.5)*.29;
+        course(1,y,-.8+d/2+.035,w,.29,.13,0,row);
+        course(1,y,-.8-d/2-.035,w,.29,.13,Math.PI,row);
+        course(1-w/2-.035,y,-.8,d,.29,.13,-Math.PI/2,row);
+        course(1+w/2+.035,y,-.8,d,.29,.13,Math.PI/2,row);
+      }
+    }
+    function finish(name,landmark){
+      const geo=new THREE.BufferGeometry();
+      geo.setAttribute('position',new THREE.Float32BufferAttribute(p,3));geo.setAttribute('normal',new THREE.Float32BufferAttribute(n,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));geo.setIndex(index);geo.computeBoundingSphere();
+      const o=mesh(g,geo,material,0,0,0);o.name=geo.name=name;
+      o.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLandmark:landmark,navigable:false,routeIds:[],principalCharacters:[]};
+      p.length=n.length=uv.length=colors.length=index.length=0;
+    }
+    finish('Temple candidate structural masonry courses','temple stone');
+    // Angular jointed talus follows the existing receiving-water perimeter.
+    // Keep the falling sheet and temple approach open; partly bury each rock.
+    for(let i=0;i<56;i++){
+      const a=.18+i/56*5.55;
+      const r=templeBasinEdge(a)+.12+.17*rnd(),x=-5.8+3.8*r*Math.cos(a),z=3+2.8*r*Math.sin(a);
+      if(x>-2.4||z<1.9&&x>-7.2&&x<-4.4)continue;
+      const geo=new THREE.BoxGeometry(.48+.88*rnd(),.35+.52*rnd(),.42+.65*rnd(),3,3,3),pos=geo.attributes.position;
+      for(let k=0;k<pos.count;k++){
+        const x=pos.getX(k),y=pos.getY(k),z=pos.getZ(k);
+        const f=.81+.14*Math.sin(x*8+z*9+i)+.07*Math.cos(y*12-x*11);
+        pos.setXYZ(k,x*f,y*f,z*f);
+      }
+      append(geo,x,.27+.08*rnd(),z,a+.24*(rnd()-.5),palette[1].clone().lerp(palette[3],rnd()));
+    }
+    finish('Temple candidate grounded plunge-bank talus','waterfall');
+  }
   function temple(g){
     // Source-supported raised stone temple, vegetation and falling water; exact forms are candidates.
     if(templeHero)templeHeroLandforms(g);
@@ -1682,6 +1781,7 @@ export function buildRegionalAssets(THREE, bindings, height, {templeHero=false,t
     for(let i=0;i<12;i++){const a=i*2.399;rock(g,Math.cos(a)*(5+i%3),.3,Math.sin(a)*(4+i%2),.7,.45,.6,i%3?stone:moss);}
     if(templeHero&&templeChannel)templeHeroChannel(g);else pool(g,'river',-5.8,7.2,-1.5,2.2,templeHero?3.35:2.6,'#458c7d');waterfall(g,-5.8,7.2,1.8,2.15,6.9);pool(g,'pool',-5.8,.30,3,3.8,2.8,'#3b8c7e');waterfallMist(g,-5.8,7.2,1.8,6.9);
     const stands=[[-10,-1,1.5],[-9,5,1.25],[-2,-6,1.4],[6,-4,1.5],[7,1,1.3],[6,6,1.1],[-2,7,.9]];
+    if(templeHero&&templeChannel&&templeMasonry)templeMasonryAndBasin(g);
     if(templeHero)templeHeroCanopies(g,stands);
     else for(const [x,z,s]of stands)canopy(g,x,0,z,s);
     box(g,2.7,2.31,1.9,.8,.05,.6,moss);box(g,-1.8,1.16,2.2,1.1,.04,.8,moss);
