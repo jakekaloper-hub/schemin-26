@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Regression tests for the read-only postseason location consumer contract."""
+import sys
+from pathlib import Path
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "world" / "location-control-plane" / "adapters"))
+from postseason_candidate_adapter import compile_postseason_candidate_packet as query, _read
+
+class IslandCandidateTest(unittest.TestCase):
+    def q(self, handle, year=2026, **kwargs):
+        return query(handle, year, consumer="MEMO", **kwargs)
+
+    def test_eleven_champions(self):
+        x = self.q("CHAMPIONS_WALK::SUCCESSION_CORRIDOR")
+        self.assertEqual(len(x["champion_inscriptions"]), 11)
+        self.assertEqual(x["champion_inscriptions"][-1]["team_name"], "The Immortal")
+
+    def test_temporal_champion_cutoff(self):
+        self.assertEqual(len(self.q("CHAMPIONS_WALK", 2025)["champion_inscriptions"]), 10)
+        self.assertEqual(len(self.q("CHAMPIONS_WALK", 2025, after_round="SF")["champion_inscriptions"]), 10)
+        self.assertEqual(len(self.q("CHAMPIONS_WALK", 2025, after_round="FINAL")["champion_inscriptions"]), 11)
+        self.assertEqual(self.q("CHAMPIONS_WALK", 2015)["champion_inscriptions"], [])
+
+    def test_all_fixtures_and_traces(self):
+        x = self.q("MUSEUM_TROPHY_HALL::MATERIAL_ARCHIVE")
+        self.assertEqual(len(x["historical_fixture_context"]), 56)
+        self.assertEqual(len({f["proposed_trace"]["id"] for f in x["historical_fixture_context"]}), 56)
+
+    def test_arena_history(self):
+        counts = {"IRON_QUARRY": 9, "SALTWIND_STEPS": 9, "BREAKWATER_GROUNDS": 5,
+                  "CROWN_STAIR": 11, "GROVE_STANDARDS": 11, "LAST_FIELD": 11}
+        for handle, count in counts.items():
+            self.assertEqual(len(self.q(handle)["historical_fixture_context"]), count)
+
+    def test_slot_familiarity_and_no_personal_inference(self):
+        x = self.q("CONTENDER_FORTRESS::QUALIFIER_CORRIDOR", team_slot=12)["familiarity"]
+        self.assertEqual(x["qualification_count"], 10)
+        self.assertFalse(x["personal_memory_eligible"])
+        self.assertFalse(x["actual_beach_attendance_verified"])
+        y = self.q("BEACH_PAVILIONS::COMMON_TAVERN", team_slot=6)["familiarity"]
+        self.assertEqual(y["initial_beach_eligibility_count"], 9)
+        self.assertEqual(y["conditional_beach_eligibility_seasons"], 11)
+
+    def test_early_year_no_future_familiarity(self):
+        x = self.q("CHAMPIONS_WALK", 2015, team_slot=12)["familiarity"]
+        self.assertEqual(x["qualification_count"], 0)
+        self.assertEqual(x["qualifications"], [])
+
+    def test_unbuilt_venue_and_old_tech(self):
+        x = self.q("BREAKWATER_GROUNDS", 2018)["location"]
+        self.assertEqual(x["era_availability"], "NOT_YET_BUILT")
+        self.assertIsNone(x["physical_terrain"])
+        x = self.q("CAND-POST-GROVE", 2018)["location"]
+        self.assertNotIn("challenge_shortlist", x)
+        self.assertNotIn("feature_handles", x)
+
+    def test_candidate_firewall(self):
+        for handle in ["LOC-LEAGUE-ARCHIVE", "CAND-CHAMP-LAST-FIELD", "FAKE"]:
+            with self.assertRaises(ValueError):
+                self.q(handle)
+        for invalid in [0, 13, True]:
+            with self.assertRaises(ValueError):
+                self.q("LOSERS_BEACH", team_slot=invalid)
+
+    def test_no_live_2026_or_nonexistent_round(self):
+        with self.assertRaises(ValueError):
+            self.q("LAST_FIELD", 2026, after_round="FINAL")
+        with self.assertRaises(ValueError):
+            self.q("CROWN_STAIR", 2015, after_round="QF")
+
+    def test_all_nodes_and_heritage(self):
+        doc = _read("PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json")
+        for loc in doc["location_deepening"]:
+            x = self.q(loc["node_id"])
+            self.assertIsNone(x["location"]["active_location_id"])
+            self.assertFalse(x["render_eligible"])
+        for heritage in doc["heritage_sites"]:
+            x = self.q(heritage["heritage_id"])
+            self.assertFalse(x["location"]["bracket_eligible"])
+        for child in doc["new_candidate_children"]:
+            self.assertEqual(self.q(child["candidate_id"])["location"]["node_id"], child["parent_node"])
+
+    def test_feature_and_alias(self):
+        x = self.q("CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF")
+        self.assertEqual(x["location"]["node_id"], "IRON_QUARRY")
+        self.assertEqual(x["location"]["feature"]["status"], "PROPOSED_CHILD_FEATURE_NOT_LOC")
+        self.assertEqual(self.q("CAND-POST-MONUMENTAL-CAUSEWAY")["location"]["node_id"], "CAUSEWAY_RIDGE")
+
+    def test_restrictions_and_round(self):
+        self.assertEqual(self.q("LAST_FIELD")["location"]["access_status"], "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS")
+        self.assertEqual(self.q("FARRELL_SANCTUARY")["location"]["access_status"], "HOLD_RESTRICTED_ACCESS")
+        x = self.q("CROWN_STAIR", 2025, after_round="SF")
+        self.assertEqual(len(x["historical_fixture_context"]), 11)
+        self.assertFalse(x["publication_eligible"])
+
+    def test_consumers_same_context(self):
+        a = query("CHAMPIONS_WALK", 2026, consumer="MEMO", team_slot=1)
+        b = query("CHAMPIONS_WALK", 2026, consumer="NOVEL", team_slot=1)
+        self.assertEqual({k:v for k,v in a.items() if k != "consumer"}, {k:v for k,v in b.items() if k != "consumer"})
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
