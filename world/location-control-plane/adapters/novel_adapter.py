@@ -78,3 +78,12 @@ def compile_novel_location_packet(location_id, character_ids=None, event_class="
             # Preserve LCP's original location-specific relationships and
             # require that approved character's registered home ID is sound.
     return packet
+
+
+def compile_novel_postseason_candidate(location_handle, story_year, *, after_round=None, team_slot=None):
+    """Explicit candidate-only preview. Does not alter the active LOC resolver."""
+    adapters = Path(__file__).resolve().parent
+    if str(adapters) not in sys.path:
+        sys.path.insert(0, str(adapters))
+    from postseason_candidate_adapter import compile_postseason_candidate_packet
+    return compile_postseason_candidate_packet(location_handle, story_year, consumer="NOVEL", after_round=after_round, team_slot=team_slot)
