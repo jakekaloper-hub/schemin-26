@@ -349,7 +349,50 @@ export function templeImmersionGround(x,z,coreHeight){
  const outer=.15+rear*(8+2*Math.sin(x*.18))+sides*(4+1.8*Math.cos(z*.17))+undulation;
  return coreHeight*(1-blend)+outer*blend;
 }
-export function buildTempleImmersion(THREE,site,visualHeight,texture,normalTexture){
+// Reusable source-bound candidate woodland assets; no canonical trees or routes inferred.
+export function buildTempleWoodlandTemplates(THREE,seed=306){
+ let state=seed>>>0;const rnd=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296;};
+ const wood=[],leaf=[],rock=[];
+ const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+ const segment=(a,b,r0,r1)=>{
+  const d=b.clone().sub(a),g=new THREE.CylinderGeometry(r1,r0,d.length(),7,1,false);
+  const q=new THREE.Quaternion().setFromUnitVectors(V(0,1,0),d.clone().normalize());
+  g.applyQuaternion(q);g.translate(...a.clone().add(b).multiplyScalar(.5).toArray());
+  const n=g.toNonIndexed();wood.push(...n.attributes.position.array);n.dispose();g.dispose();
+ };
+ const blade=(center,size,angle,tilt)=>{
+  const u=V(Math.cos(angle),tilt,Math.sin(angle)).normalize().multiplyScalar(size);
+  const v=V(-Math.sin(angle),.13,Math.cos(angle)).normalize().multiplyScalar(size*.37);
+  const base=center.clone().sub(u),tip=center.clone().add(u),left=center.clone().add(v),right=center.clone().sub(v),ridge=center.clone().add(V(0,size*.16,0));
+  for(const tri of [[base,left,ridge],[left,tip,ridge],[tip,right,ridge],[right,base,ridge]])for(const point of tri)leaf.push(...point.toArray());
+ };
+ // Tree height normalized to one. Branch tips and leaf groups are deterministic.
+ const trunk=[V(0,0,0),V(.012,.3,-.012),V(-.026,.60,.018),V(.016,.84,.005),V(.008,1,0)];
+ for(let i=0;i<trunk.length-1;i++)segment(trunk[i],trunk[i+1],.028*(1-i*.22),.028*(1-(i+1)*.22));
+ for(let i=0;i<10;i++){
+  const angle=i*2.399+rnd()*.5,y=.38+i*.052,reach=(.30-i*.017)*(.84+rnd()*.3);
+  const a=V(0,y,0),b=V(Math.cos(angle)*reach*.52,y+.10,Math.sin(angle)*reach*.52),c=V(Math.cos(angle)*reach,y+.16,Math.sin(angle)*reach);
+  segment(a,b,.013-i*.00065,.007);segment(b,c,.007,.0028);
+  for(let k=0;k<3;k++){
+   const turn=angle+(k-1)*.8,tip=c.clone().add(V(Math.cos(turn)*.09,.035+rnd()*.06,Math.sin(turn)*.09));
+   segment(b.clone().lerp(c,.45+k*.15),tip,.0035,.0015);
+   for(let j=0;j<20;j++){
+    const phi=rnd()*Math.PI*2,r=Math.sqrt(rnd())*.115;
+    const center=tip.clone().add(V(Math.cos(phi)*r,(rnd()-.5)*.12,Math.sin(phi)*r));
+    blade(center,.014+rnd()*.015,rnd()*Math.PI*2,(rnd()-.5)*.85);
+   }
+  }
+ }
+ const make=(positions)=>{const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));g.computeVertexNormals();g.computeBoundingSphere();return g;};
+ const rockGeometry=new THREE.IcosahedronGeometry(1,2),rp=rockGeometry.attributes.position;
+ for(let i=0;i<rp.count;i++){
+  const x=rp.getX(i),y=rp.getY(i),z=rp.getZ(i),f=1+.17*Math.sin(x*9+z*7)+.09*Math.cos(y*13-x*6);
+  rp.setXYZ(i,x*f,Math.max(-.56,y*f),z*f);
+ }
+ rockGeometry.computeVertexNormals();rockGeometry.computeBoundingSphere();
+ return {wood:make(wood),leaf:make(leaf),rock:rockGeometry};
+}
+export function buildTempleImmersion(THREE,site,visualHeight,texture,normalTexture,forest=false){
  const root=new THREE.Group();root.name='Temple location-scale visual context';
  root.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLocationId:site.name,routeIds:[],principalCharacters:[]};
  const anchor=site.position.clone(),ground=(x,z)=>templeImmersionGround(x,z,Math.hypot(x,z)<16?visualHeight(anchor.x+x,anchor.z+z)-anchor.y:0);
@@ -375,20 +418,45 @@ export function buildTempleImmersion(THREE,site,visualHeight,texture,normalTextu
  const stands=[];
  for(let i=0;i<430;i++){const x=(rand()-.5)*100,z=(rand()-.5)*100,r=Math.hypot(x,z);if(r<13||r>52||(z>8&&z<30&&Math.abs(x)<9))continue;
   const h=4.5+rand()*6.5;stands.push({x,z,y:ground(x,z),h,rot:rand()*Math.PI*2,tone:rand()});}
- const trunks=new THREE.InstancedMesh(stemGeo,stemMat,stands.length),crowns=new THREE.InstancedMesh(crownGeo,leafMat,stands.length*4);
+ const far=forest?stands.filter(v=>Math.hypot(v.x,v.z)>33):stands;
+ const near=forest?stands.filter(v=>Math.hypot(v.x,v.z)<=33):[];
+ const trunks=new THREE.InstancedMesh(stemGeo,stemMat,far.length),crowns=new THREE.InstancedMesh(crownGeo,leafMat,far.length*4);
  const dummy=new THREE.Object3D(),leafA=new THREE.Color('#233d29'),leafB=new THREE.Color('#54704a');
- stands.forEach((v,i)=>{
+ far.forEach((v,i)=>{
   dummy.position.set(v.x,v.y+v.h*.44,v.z);dummy.rotation.set(0,v.rot,0);dummy.scale.set(v.h*.25,v.h*.88,v.h*.25);dummy.updateMatrix();trunks.setMatrixAt(i,dummy.matrix);
   for(let j=0;j<4;j++){const a=v.rot+j*2.4,r=j===0?0:v.h*.11;
    dummy.position.set(v.x+Math.cos(a)*r,v.y+v.h*(.65+j*.10),v.z+Math.sin(a)*r);dummy.rotation.set(.12*Math.sin(a),a,.12*Math.cos(a));dummy.scale.set(v.h*(.24-j*.025),v.h*(.30-j*.03),v.h*(.23-j*.02));dummy.updateMatrix();crowns.setMatrixAt(i*4+j,dummy.matrix);
    c.copy(leafA).lerp(leafB,Math.min(1,v.tone*.85+j*.05));crowns.setColorAt(i*4+j,c);}
  });
  trunks.castShadow=true;crowns.castShadow=true;trunks.receiveShadow=true;crowns.receiveShadow=true;local.add(trunks,crowns);
+ const ownedGeometries=[],ownedMaterials=[],ownedInstances=[];
+ if(forest){
+  const templates=buildTempleWoodlandTemplates(THREE);
+  const bark=new THREE.MeshStandardMaterial({color:'#ffffff',roughness:.96});
+  const leaves=new THREE.MeshStandardMaterial({color:'#ffffff',roughness:.86,side:THREE.DoubleSide});
+  const rocks=new THREE.MeshStandardMaterial({color:'#ffffff',roughness:.93,normalMap:normalTexture,normalScale:new THREE.Vector2(.55,.55)});
+  const branches=new THREE.InstancedMesh(templates.wood,bark,near.length),foliage=new THREE.InstancedMesh(templates.leaf,leaves,near.length);
+  branches.name='Candidate woodland articulated trunks and branches';foliage.name='Candidate woodland folded leaf canopy';
+  const barkA=new THREE.Color('#42382a'),barkB=new THREE.Color('#756451');
+  near.forEach((v,i)=>{
+   dummy.position.set(v.x,v.y-.025,v.z);dummy.rotation.set(0,v.rot,0);dummy.scale.set(v.h*(.85+v.tone*.3),v.h,v.h*(1.15-v.tone*.3));dummy.updateMatrix();
+   branches.setMatrixAt(i,dummy.matrix);foliage.setMatrixAt(i,dummy.matrix);
+   branches.setColorAt(i,c.copy(barkA).lerp(barkB,v.tone));foliage.setColorAt(i,c.copy(leafA).lerp(leafB,v.tone));
+  });
+  // Surface-grounded rock clusters in the illustrative outer context only.
+  const rockSites=[];
+  for(let j=0;j<68;j++){const a=rand()*Math.PI*2,r=14+rand()*17,x=Math.cos(a)*r,z=Math.sin(a)*r;if(z>8&&z<30&&Math.abs(x)<9)continue;rockSites.push({x,z,size:.35+rand()*1.4,rot:rand()*Math.PI*2,tone:rand()});}
+  const rockMesh=new THREE.InstancedMesh(templates.rock,rocks,rockSites.length);rockMesh.name='Candidate woodland exposed rock clusters';
+  const rockA=new THREE.Color('#494a40'),rockB=new THREE.Color('#8a8975');
+  rockSites.forEach((v,i)=>{dummy.position.set(v.x,ground(v.x,v.z)+v.size*.14,v.z);dummy.rotation.set(0,v.rot,0);dummy.scale.set(v.size,v.size*.65,v.size*.78);dummy.updateMatrix();rockMesh.setMatrixAt(i,dummy.matrix);rockMesh.setColorAt(i,c.copy(rockA).lerp(rockB,v.tone));});
+  for(const o of [branches,foliage,rockMesh]){o.castShadow=true;o.receiveShadow=true;local.add(o);ownedInstances.push(o);}
+  ownedGeometries.push(...Object.values(templates));ownedMaterials.push(bark,leaves,rocks);
+ }
  // Clone already-batched source objects; water uniforms and asset ownership shared.
  root.add(site.clone(true));root.visible=false;
- return {root,anchor:anchor.toArray(),ground,treeCount:stands.length,dispose(){for(const g of [geometry,stemGeo,crownGeo])g.dispose();for(const m of [groundMat,stemMat,leafMat])m.dispose();trunks.dispose();crowns.dispose();root.clear();}};
+ return {root,anchor:anchor.toArray(),ground,treeCount:stands.length,dispose(){for(const g of [geometry,stemGeo,crownGeo,...ownedGeometries])g.dispose();for(const m of [groundMat,stemMat,leafMat,...ownedMaterials])m.dispose();trunks.dispose();crowns.dispose();for(const o of ownedInstances)o.dispose();root.clear();}};
 }
-export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeometry,buildRegionalAssets,buildAtlasSiteAssets=null,atlasSiteIds=[],templeTerrain=false,templeImmersion=false,onContextLost=()=>{}}={}){
+export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeometry,buildRegionalAssets,buildAtlasSiteAssets=null,atlasSiteIds=[],templeTerrain=false,templeImmersion=false,templeForest=false,onContextLost=()=>{}}={}){
  if(!THREE||typeof buildWorldGeometry!=='function'||typeof buildRegionalAssets!=='function')throw Error('RENDERER_DEPENDENCY_REQUIRED');
  const context=canvas.getContext('webgl2',{alpha:false,antialias:true,powerPreference:'low-power'});
  if(!context)throw Error('WEBGL2_UNAVAILABLE');
@@ -433,7 +501,7 @@ export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeomet
  const swampHaze=swampSite?createWetlandWaterHaze(THREE):null;
  if(swampHaze)swampSite.group.add(swampHaze);
  const templeSite=regional.locations.find(l=>l.id==='LOC-TDS-WATERFALL-TEMPLE');
- const immersion=templeImmersion&&templeSite?buildTempleImmersion(THREE,templeSite.group,visualTerrainHeight,terrainTexture,terrainNormalTexture):null;
+ const immersion=templeImmersion&&templeSite?buildTempleImmersion(THREE,templeSite.group,visualTerrainHeight,terrainTexture,terrainNormalTexture,templeForest):null;
  if(immersion){scene.add(immersion.root);const frame=framesBySite[templeSite.id];frame.target=[immersion.anchor[0]-2.7,immersion.anchor[1]+3.0,immersion.anchor[2]+1];frame.distance=25;frame.pitch=.20;frame.yaw=.24;}
  const shorelineTexture=createWaterShorelineTexture(THREE,height);
  const oceanMaterial=createBaseWaterMaterial(THREE,shorelineTexture);

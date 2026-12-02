@@ -25,3 +25,24 @@ test('context has finite grounded assets, exact source anchor and shared animate
  const terrain=a.root.children[0].children[0];assert.ok(terrain.geometry.attributes.position.array.every(Number.isFinite));
  assert.equal(a.ground(0,0),-.25);a.dispose();assert.equal(site.children.length,1);geo.dispose();water.dispose();
 });
+
+test('woodland candidate replaces near primitive crowns with reusable leaf and branch meshes',()=>{
+ const site=new THREE.Group();site.name=id;site.position.set(...anchor);
+ const baseline=buildTempleImmersion(THREE,site,()=>3.75,null,null);
+ const candidate=buildTempleImmersion(THREE,site,()=>3.75,null,null,true);
+ const branch=candidate.root.getObjectByName('Candidate woodland articulated trunks and branches');
+ const leaf=candidate.root.getObjectByName('Candidate woodland folded leaf canopy');
+ const rock=candidate.root.getObjectByName('Candidate woodland exposed rock clusters');
+ assert.equal(baseline.treeCount,candidate.treeCount);
+ assert.equal(baseline.root.getObjectByName(branch.name),undefined);
+ assert.ok(branch.count>30&&branch.count<baseline.treeCount);
+ assert.equal(branch.count,leaf.count);assert.ok(rock.count>30);
+ assert.ok(leaf.geometry.attributes.position.count>5000);
+ for(const mesh of [branch,leaf,rock]){
+  assert.ok(mesh.geometry.attributes.position.array.every(Number.isFinite));
+  assert.ok(mesh.instanceMatrix.array.every(Number.isFinite));
+  assert.ok(mesh.castShadow&&mesh.receiveShadow);
+ }
+ assert.deepEqual(candidate.anchor,baseline.anchor);
+ baseline.dispose();candidate.dispose();assert.equal(site.parent,null);
+});

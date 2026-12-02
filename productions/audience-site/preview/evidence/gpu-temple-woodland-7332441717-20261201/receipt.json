@@ -1,0 +1,32 @@
+{
+  "parent": "cc06f998c2929966f46a4457ed7e2e875fd7ab78",
+  "reservation": 7332441717,
+  "candidateSwitch": "?templeHero=1&templeImmersion=1&templeForest=1",
+  "baselineSwitch": "?templeHero=1&templeImmersion=1",
+  "sourceFileSHA256": {
+    "app.mjs": "6d68c3f13aa3d87eb62a78dbc55fd017fcbecb3db84c099d8ab5967bd6969653",
+    "three-world.mjs": "e3805e205b851d28786008b3721a6799906b790e921c8e51b75e6935c264a951",
+    "tests/temple-location-immersion.test.mjs": "8b4e0cc13b7739d4d1bfad8d142e70fa7c060a6f520af35952ec674d84161b24",
+    "tools/temple-hero-comparison.mjs": "db80c5aab750d265a2c56b5d43b831c42acbeaf04e0fc3c6a70d19d9cb53ab3a",
+    "tools/webgl2-journey-smoke.mjs": "7677dca3c1ccc7e6637888a6a41cf1d400a0bf7234d96e91ea431a12fb2981ea"
+  },
+  "sourceDiffSHA256": "5e54b2c8279f3f1444c256967f82b58414aaf7acb3a725ea306b4491d2f49348",
+  "comparisonManifestSHA256": "129284ae807bca618058061c48f368f3f057a67eede7a68408ddbcc82db53d50",
+  "verification": {
+    "rendererTests": "900/900",
+    "audienceTests": "76/76",
+    "pythonTests": "17/17",
+    "desktopGPUFrames": 325,
+    "mobileEmulatedGPUFrames": 367,
+    "gpu": "Apple M3 Pro",
+    "places": 23,
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "externalRequests": 0,
+    "browserErrors": 0
+  },
+  "visualAssessment": "Both matched views inspected using resized copies of actual GPU captures. Near large faceted crowns replaced with branch and folded-leaf silhouettes and surface-grounded rocks, providing improved forest depth but overly sparse canopy and unchanged primitive temple/cliff/water composition. Not cinematic or independently accepted. Triangle count 440876 to 793388, draw calls 22 to 25 at both poses; no warmed frame-time measurement, physical-phone evidence, or final art approval. Prior candidate remains reversible.",
+  "sourceBoundary": "Manifest sourceRevision is the parent catalog revision; candidate source bytes are pinned in this receipt. Historical source only, no new canon or live claims.",
+  "next": "Prioritize integrated architecture, waterfall/cliff/water basin geometry and terrain/material realism; densify canopy with measured distance-appropriate geometry only as part of coherent scene work. Do not scale this candidate to other locations yet."
+}
