@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-02",
+  "scope": "Standalone Week 13 Pittsy’s Book lines-release PNG production; not whole Week 13 memo.",
+  "status": "CREATIVE_DELIVERY_COMPLETE__GITHUB_BINARY_ARCHIVE_PENDING__OWNER_SELECTION_PENDING",
+  "commissioner_confirmation": "All four candidates received by Three Dreaded Snake; Commissioner liked all four; Three Dreaded Snake will choose.",
+  "source": "PITTSYS_BOOK_WEEK_13_SOURCE_2026-12-02.json",
+  "brief": "PITTSYS_BOOK_WEEK_13_FOLIO_BRIEF_2026-12-02.md",
+  "reference_recovery": "PITTSYS_BOOK_WEEK_13_REFERENCE_RECOVERY_2026-12-02.json",
+  "pr": 352,
+  "assets": [
+    {
+      "id": "A",
+      "title": "The Snake Charmer",
+      "filename": "W13-PITTYS-BOOK-A-THE-SNAKE-CHARMER.png",
+      "sha256": "9d570b5d0c8f2a5971362d4ba1ae21908f7e124ffbceafb85e56946ff8196a5e",
+      "bytes": 3913027,
+      "file_id": "file_00000000875881f5846cd76c2577802a",
+      "width": 1024,
+      "height": 1536,
+      "github_binary_status": "PENDING_UPLOAD"
+    },
+    {
+      "id": "B",
+      "title": "Waterfall Festival",
+      "filename": "W13-PITTYS-BOOK-B-WATERFALL-FESTIVAL.png",
+      "sha256": "c63a8c937a521373371a8652d88d624d1ef47a5325e338c0ac40339cb58a347e",
+      "bytes": 4241680,
+      "file_id": "file_00000000c6d081f5af3b8a4e6c78442e",
+      "width": 1024,
+      "height": 1536,
+      "github_binary_status": "PENDING_UPLOAD"
+    },
+    {
+      "id": "C",
+      "title": "Imperial Broadsheet",
+      "filename": "W13-PITTYS-BOOK-C-IMPERIAL-BROADSHEET.png",
+      "sha256": "8a2a886435f326d0e14e41aa3cc9946059aa75c1761f61ad1ef6adae28ca5445",
+      "bytes": 4281696,
+      "file_id": "file_000000007fb481f58db7287303b76891",
+      "width": 1024,
+      "height": 1536,
+      "github_binary_status": "PENDING_UPLOAD"
+    },
+    {
+      "id": "D",
+      "title": "Editorial Edition",
+      "filename": "W13-PITTYS-BOOK-D-EDITORIAL-EDITION.png",
+      "sha256": "0594c511bd78c0c23a3d92f0591dcfa28aa85286f320321c9fe35b77736da907",
+      "bytes": 3836645,
+      "file_id": "file_00000000a76481f5a4c5dc0c642eaee5",
+      "width": 1024,
+      "height": 1536,
+      "github_binary_status": "PENDING_UPLOAD"
+    }
+  ],
+  "archive": {
+    "filename": "Schemin-26-Week-13-Pittsys-Book-Four-Candidates.zip",
+    "file_id": "file_00000000bc8081f5a48db64537aaf080",
+    "bytes": 16275419,
+    "integrity": "ZIP tested; each PNG SHA-256 readback matched; archive available in conversation runtime, NOT GitHub"
+  },
+  "bullpen": {
+    "runtime": "local Ollama qwen2.5-coder:7b, read-only consultation; no archive written to Mac during closeout",
+    "librarian": "Creative work complete, GitHub binary archiving and owner selection pending.",
+    "closer": "Four original candidates verified and delivered; output truncated before full disposition. No final approval inferred."
+  },
+  "qa_notes": [
+    "Four-candidate creative batch accepted for owner consideration, not final publication approval.",
+    "Candidate B omits the accepted-wagers-locked caveat on its visible footer. Candidate A contains awkward wording in the caveat. Recheck chosen raster against exact source before formal memo insertion.",
+    "No new artwork or OS engineering. Earlier intermediate generations excluded from the four owner-delivered selection candidates.",
+    "Original Week 4 source attachment remains inaccessible, exact renderer binding was not verified."
+  ],
+  "blocker": "GitHub connector accepts inline text or base64 for Git blobs but no file reference or sandbox path. Available conversation file reader returns opaque image pointers, not transferable original bytes. Binary upload not completed; do not claim repository contains PNGs.",
+  "next": "Three Dreaded Snake selects preferred candidate; preserve all four binary originals in GitHub when supported transfer is available; verify hashes and selected raster copy before formal publication."
+}
