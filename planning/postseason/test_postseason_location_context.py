@@ -108,6 +108,16 @@ class IslandCandidateTest(unittest.TestCase):
         self.assertNotIn("architecture", historical["location"])
         self.assertEqual(len(historical["historical_fixture_context"]), 1)
 
+    def test_saltwind_architecture_feature_binding(self):
+        x = self.q("CAND-POST-SALTWIND::WINDWARD_PARAPET")
+        self.assertEqual(x["location"]["feature"]["access"], "RESTRICTED")
+        self.assertEqual(x["location"]["access_status"], "HOLD_RESTRICTED_FEATURE_ACCESS")
+        self.assertEqual(len(x["location"]["architecture"]["features"]), 20)
+        self.assertEqual(len(x["location"]["architecture"]["historical_traces"]), 9)
+        self.assertFalse(x["render_eligible"])
+        with self.assertRaises(ValueError):
+            self.q("CAND-POST-SALTWIND::WINDWARD_PARAPET", 2018)
+
     def test_consumers_same_context(self):
         a = query("CHAMPIONS_WALK", 2026, consumer="MEMO", team_slot=1)
         b = query("CHAMPIONS_WALK", 2026, consumer="NOVEL", team_slot=1)
