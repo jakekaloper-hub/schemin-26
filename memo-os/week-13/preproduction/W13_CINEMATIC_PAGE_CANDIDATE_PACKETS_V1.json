@@ -5,7 +5,8 @@
     "W13_EVENT_SPINE_AND_SCENARIO_ENVELOPE_V1.json": "6c6e056e5dd8e8384853979291735961a22dc40e",
     "W13_PLAYER_LEVEL_FOOTBALL_INTELLIGENCE_V1.json": "85a6f443be69cfc7b4d05e85c1a5440402c2bea2",
     "W13_FIVE_MATCHUP_MANUSCRIPTS_AND_CINEMATIC_STORYBOARDS_V1.md": "777a6d0ff8fab9053c43601c51179069986ffcec",
-    "W13_GOTW_THE_LAST_SEAT_IN_THE_WEST_V1.md": "58b86da83a11f75b7325f5030d1d4607bffb502c"
+    "W13_GOTW_THE_LAST_SEAT_IN_THE_WEST_V1.md": "58b86da83a11f75b7325f5030d1d4607bffb502c",
+    "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722"
   },
   "authority": "Existing PAGE_PRODUCTION_CONTRACT_V1 and PAGE_DESIGN_PACKET_TEMPLATE_V2; no new OS or page numbering.",
   "rules": [
@@ -40,6 +41,14 @@
     },
     {
       "name": "both mandatory Western final candidates",
+      "pass": true
+    },
+    {
+      "name": "40 candidate composition landmark bindings resolve to exact environment packet",
+      "pass": true
+    },
+    {
+      "name": "environment authority remains candidate only",
       "pass": true
     }
   ],
@@ -113,7 +122,38 @@
           "service counter"
         ],
         "provisional_location": true,
-        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed."
+        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+          "staging_landmark_ids": [
+            "entry",
+            "tree_window",
+            "hearth",
+            "family_room"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "wet coastal stone",
+          "dark timber",
+          "brass",
+          "warm textile",
+          "clear rain-streaked glass"
+        ],
+        "palette": [
+          "warm amber hearth",
+          "evergreen decoration",
+          "cold blue-gray exterior",
+          "crimson Santa fabric"
+        ],
+        "weather": "Ordinary coastal rain outside; no uncontrolled supernatural storm propagation. Warm practical interior exposure stays stable; visible red eyes under HMB's hood, not pale face.",
+        "environment_reject": "No alpine snow default, invented private family details, face substitution, child harm, fuel procedure, building burning or permanent injury.",
+        "entering_state": "Tree upright; gifts wrapped; chair empty; safe adjoining room available.",
+        "branch_out": "No outcome or permanent damage before finality."
       },
       "continuity_in": "Enter from established parent; new scene details proposed",
       "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
@@ -234,7 +274,37 @@
           "service counter"
         ],
         "provisional_location": true,
-        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed."
+        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+          "staging_landmark_ids": [
+            "porch",
+            "entry",
+            "tree_window"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "wet coastal stone",
+          "dark timber",
+          "brass",
+          "warm textile",
+          "clear rain-streaked glass"
+        ],
+        "palette": [
+          "warm amber hearth",
+          "evergreen decoration",
+          "cold blue-gray exterior",
+          "crimson Santa fabric"
+        ],
+        "weather": "Ordinary coastal rain outside; no uncontrolled supernatural storm propagation. Warm practical interior exposure stays stable; visible red eyes under HMB's hood, not pale face.",
+        "environment_reject": "No alpine snow default, invented private family details, face substitution, child harm, fuel procedure, building burning or permanent injury.",
+        "entering_state": "Tree upright; gifts wrapped; chair empty; safe adjoining room available.",
+        "branch_out": "No outcome or permanent damage before finality."
       },
       "continuity_in": "Prior selected beat in A; no alternative branch bleed",
       "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
@@ -368,7 +438,38 @@
           "service counter"
         ],
         "provisional_location": true,
-        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed."
+        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+          "staging_landmark_ids": [
+            "entry",
+            "tree_window",
+            "hearth",
+            "family_room"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "wet coastal stone",
+          "dark timber",
+          "brass",
+          "warm textile",
+          "clear rain-streaked glass"
+        ],
+        "palette": [
+          "warm amber hearth",
+          "evergreen decoration",
+          "cold blue-gray exterior",
+          "crimson Santa fabric"
+        ],
+        "weather": "Ordinary coastal rain outside; no uncontrolled supernatural storm propagation. Warm practical interior exposure stays stable; visible red eyes under HMB's hood, not pale face.",
+        "environment_reject": "No alpine snow default, invented private family details, face substitution, child harm, fuel procedure, building burning or permanent injury.",
+        "entering_state": "Tree upright; gifts wrapped; chair empty; safe adjoining room available.",
+        "branch_out": "No outcome or permanent damage before finality."
       },
       "continuity_in": "Prior selected beat in A; no alternative branch bleed",
       "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
@@ -502,7 +603,38 @@
           "service counter"
         ],
         "provisional_location": true,
-        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed."
+        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+          "staging_landmark_ids": [
+            "tree_window",
+            "hearth",
+            "family_room",
+            "chair"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "wet coastal stone",
+          "dark timber",
+          "brass",
+          "warm textile",
+          "clear rain-streaked glass"
+        ],
+        "palette": [
+          "warm amber hearth",
+          "evergreen decoration",
+          "cold blue-gray exterior",
+          "crimson Santa fabric"
+        ],
+        "weather": "Ordinary coastal rain outside; no uncontrolled supernatural storm propagation. Warm practical interior exposure stays stable; visible red eyes under HMB's hood, not pale face.",
+        "environment_reject": "No alpine snow default, invented private family details, face substitution, child harm, fuel procedure, building burning or permanent injury.",
+        "entering_state": "Tree upright; gifts wrapped; chair empty; safe adjoining room available.",
+        "branch_out": "No outcome or permanent damage before finality."
       },
       "continuity_in": "Prior selected beat in A; no alternative branch bleed",
       "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
@@ -643,7 +775,38 @@
           "service counter"
         ],
         "provisional_location": true,
-        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed."
+        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+          "staging_landmark_ids": [
+            "porch",
+            "entry",
+            "chair",
+            "tree_window"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "wet coastal stone",
+          "dark timber",
+          "brass",
+          "warm textile",
+          "clear rain-streaked glass"
+        ],
+        "palette": [
+          "warm amber hearth",
+          "evergreen decoration",
+          "cold blue-gray exterior",
+          "crimson Santa fabric"
+        ],
+        "weather": "Ordinary coastal rain outside; no uncontrolled supernatural storm propagation. Warm practical interior exposure stays stable; visible red eyes under HMB's hood, not pale face.",
+        "environment_reject": "No alpine snow default, invented private family details, face substitution, child harm, fuel procedure, building burning or permanent injury.",
+        "entering_state": "Tree upright; gifts wrapped; chair empty; safe adjoining room available.",
+        "branch_out": "Comic scattered ribbon, crooked illuminated tree, bow on chair, HMB intact departing; family safe."
       },
       "continuity_in": "Prior selected beat in A; no alternative branch bleed",
       "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
@@ -784,7 +947,37 @@
           "service counter"
         ],
         "provisional_location": true,
-        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed."
+        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+          "staging_landmark_ids": [
+            "hearth",
+            "entry",
+            "porch"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "wet coastal stone",
+          "dark timber",
+          "brass",
+          "warm textile",
+          "clear rain-streaked glass"
+        ],
+        "palette": [
+          "warm amber hearth",
+          "evergreen decoration",
+          "cold blue-gray exterior",
+          "crimson Santa fabric"
+        ],
+        "weather": "Ordinary coastal rain outside; no uncontrolled supernatural storm propagation. Warm practical interior exposure stays stable; visible red eyes under HMB's hood, not pale face.",
+        "environment_reject": "No alpine snow default, invented private family details, face substitution, child harm, fuel procedure, building burning or permanent injury.",
+        "entering_state": "Tree upright; gifts wrapped; chair empty; safe adjoining room available.",
+        "branch_out": "Oversized gift parcel and theatrical hearth effect; intact HMB outside; family safe, gathering resumes."
       },
       "continuity_in": "Prior selected beat in A; no alternative branch bleed",
       "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
@@ -903,7 +1096,37 @@
           "service counter"
         ],
         "provisional_location": true,
-        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed."
+        "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+          "staging_landmark_ids": [
+            "tree_window",
+            "family_room",
+            "sideboard"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "wet coastal stone",
+          "dark timber",
+          "brass",
+          "warm textile",
+          "clear rain-streaked glass"
+        ],
+        "palette": [
+          "warm amber hearth",
+          "evergreen decoration",
+          "cold blue-gray exterior",
+          "crimson Santa fabric"
+        ],
+        "weather": "Ordinary coastal rain outside; no uncontrolled supernatural storm propagation. Warm practical interior exposure stays stable; visible red eyes under HMB's hood, not pale face.",
+        "environment_reject": "No alpine snow default, invented private family details, face substitution, child harm, fuel procedure, building burning or permanent injury.",
+        "entering_state": "Tree upright; gifts wrapped; chair empty; safe adjoining room available.",
+        "branch_out": "No outcome or permanent damage before finality."
       },
       "continuity_in": "Prior selected beat in A; no alternative branch bleed",
       "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
@@ -1033,7 +1256,37 @@
           "raised ground"
         ],
         "provisional_location": false,
-        "scene_layout": "Existing swamp; visual micro-site only. Raised launch bank, quiet broad water channel, cypress fringe, lily margins, boat path in open water; no metric distance or real navigational instruction."
+        "scene_layout": "Existing swamp; visual micro-site only. Raised launch bank, quiet broad water channel, cypress fringe, lily margins, boat path in open water; no metric distance or real navigational instruction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "LOC-MUD-DOGS-SWAMP",
+          "staging_landmark_ids": [
+            "launch",
+            "tree_line",
+            "open_reach",
+            "sun_gap"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "mud bank",
+          "moss-covered bark",
+          "varnished wood",
+          "water reflection"
+        ],
+        "palette": [
+          "low golden dawn",
+          "blue-gray mist",
+          "peat brown",
+          "olive"
+        ],
+        "weather": "Nearly still water at sunrise, no storm or snowy environment. Light comes from one side of the reach; wake is the only meaningful motion progression.",
+        "environment_reject": "No third spectacle, open ocean, snow, humanized Mud, championship belt on Jedi, visible sword in ski pose, new permanent geography.",
+        "entering_state": "Glassy water and thin mist.",
+        "branch_out": "Untouched water to wake to settling reflection."
       },
       "continuity_in": "Enter from established parent; new scene details proposed",
       "continuity_out": "Untouched reflection → wake → still water; friendship persists whichever wins; no physical scars.",
@@ -1170,7 +1423,37 @@
           "raised ground"
         ],
         "provisional_location": false,
-        "scene_layout": "Existing swamp; visual micro-site only. Raised launch bank, quiet broad water channel, cypress fringe, lily margins, boat path in open water; no metric distance or real navigational instruction."
+        "scene_layout": "Existing swamp; visual micro-site only. Raised launch bank, quiet broad water channel, cypress fringe, lily margins, boat path in open water; no metric distance or real navigational instruction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "LOC-MUD-DOGS-SWAMP",
+          "staging_landmark_ids": [
+            "open_reach",
+            "tree_line",
+            "sun_gap",
+            "lily_fringe"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "mud bank",
+          "moss-covered bark",
+          "varnished wood",
+          "water reflection"
+        ],
+        "palette": [
+          "low golden dawn",
+          "blue-gray mist",
+          "peat brown",
+          "olive"
+        ],
+        "weather": "Nearly still water at sunrise, no storm or snowy environment. Light comes from one side of the reach; wake is the only meaningful motion progression.",
+        "environment_reject": "No third spectacle, open ocean, snow, humanized Mud, championship belt on Jedi, visible sword in ski pose, new permanent geography.",
+        "entering_state": "Glassy water and thin mist.",
+        "branch_out": "Untouched water to wake to settling reflection."
       },
       "continuity_in": "Prior selected beat in B; no alternative branch bleed",
       "continuity_out": "Untouched reflection → wake → still water; friendship persists whichever wins; no physical scars.",
@@ -1275,7 +1558,38 @@
           "dense vegetation"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body."
+        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "staging_landmark_ids": [
+            "approach",
+            "temple_wall",
+            "waterfall",
+            "court"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "water-stained stone",
+          "dark mortar",
+          "weathered bronze lantern",
+          "moss",
+          "wet leaf"
+        ],
+        "palette": [
+          "cool moonlight",
+          "warm amber lanterns",
+          "deep green",
+          "slate stone"
+        ],
+        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
+        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
+        "entering_state": "Court intact, fixed lights, water and mist.",
+        "branch_out": "No approved new physical damage."
       },
       "continuity_in": "Enter from established parent; new scene details proposed",
       "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
@@ -1411,7 +1725,38 @@
           "dense vegetation"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body."
+        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "staging_landmark_ids": [
+            "court",
+            "waterfall",
+            "lantern_left",
+            "lantern_right"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "water-stained stone",
+          "dark mortar",
+          "weathered bronze lantern",
+          "moss",
+          "wet leaf"
+        ],
+        "palette": [
+          "cool moonlight",
+          "warm amber lanterns",
+          "deep green",
+          "slate stone"
+        ],
+        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
+        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
+        "entering_state": "Court intact, fixed lights, water and mist.",
+        "branch_out": "No approved new physical damage."
       },
       "continuity_in": "Prior selected beat in C; no alternative branch bleed",
       "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
@@ -1547,7 +1892,38 @@
           "dense vegetation"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body."
+        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "staging_landmark_ids": [
+            "court",
+            "lantern_left",
+            "lantern_right",
+            "waterfall"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "water-stained stone",
+          "dark mortar",
+          "weathered bronze lantern",
+          "moss",
+          "wet leaf"
+        ],
+        "palette": [
+          "cool moonlight",
+          "warm amber lanterns",
+          "deep green",
+          "slate stone"
+        ],
+        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
+        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
+        "entering_state": "Court intact, fixed lights, water and mist.",
+        "branch_out": "No approved new physical damage."
       },
       "continuity_in": "Prior selected beat in C; no alternative branch bleed",
       "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
@@ -1683,7 +2059,37 @@
           "dense vegetation"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body."
+        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "staging_landmark_ids": [
+            "court",
+            "waterfall",
+            "lantern_right"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "water-stained stone",
+          "dark mortar",
+          "weathered bronze lantern",
+          "moss",
+          "wet leaf"
+        ],
+        "palette": [
+          "cool moonlight",
+          "warm amber lanterns",
+          "deep green",
+          "slate stone"
+        ],
+        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
+        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
+        "entering_state": "Court intact, fixed lights, water and mist.",
+        "branch_out": "No approved new physical damage."
       },
       "continuity_in": "Prior selected beat in C; no alternative branch bleed",
       "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
@@ -1819,7 +2225,37 @@
           "dense vegetation"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body."
+        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "staging_landmark_ids": [
+            "court",
+            "terrain_stone",
+            "drainage"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "water-stained stone",
+          "dark mortar",
+          "weathered bronze lantern",
+          "moss",
+          "wet leaf"
+        ],
+        "palette": [
+          "cool moonlight",
+          "warm amber lanterns",
+          "deep green",
+          "slate stone"
+        ],
+        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
+        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
+        "entering_state": "Court intact, fixed lights, water and mist.",
+        "branch_out": "No approved new physical damage."
       },
       "continuity_in": "Prior selected beat in C; no alternative branch bleed",
       "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
@@ -1962,7 +2398,38 @@
           "dense vegetation"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body."
+        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "staging_landmark_ids": [
+            "court",
+            "waterfall",
+            "lantern_left",
+            "lantern_right"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "water-stained stone",
+          "dark mortar",
+          "weathered bronze lantern",
+          "moss",
+          "wet leaf"
+        ],
+        "palette": [
+          "cool moonlight",
+          "warm amber lanterns",
+          "deep green",
+          "slate stone"
+        ],
+        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
+        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
+        "entering_state": "Court intact, fixed lights, water and mist.",
+        "branch_out": "Centaur upright, TDS intact; court unchanged beyond temporary disturbed water/dust."
       },
       "continuity_in": "Prior selected beat in C; no alternative branch bleed",
       "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
@@ -2105,7 +2572,38 @@
           "dense vegetation"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body."
+        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "staging_landmark_ids": [
+            "court",
+            "waterfall",
+            "lantern_left",
+            "lantern_right"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "water-stained stone",
+          "dark mortar",
+          "weathered bronze lantern",
+          "moss",
+          "wet leaf"
+        ],
+        "palette": [
+          "cool moonlight",
+          "warm amber lanterns",
+          "deep green",
+          "slate stone"
+        ],
+        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
+        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
+        "entering_state": "Court intact, fixed lights, water and mist.",
+        "branch_out": "TDS upright, Centaur intact; temple stays in TDS domain."
       },
       "continuity_in": "Prior selected beat in C; no alternative branch bleed",
       "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
@@ -2241,7 +2739,37 @@
           "dense vegetation"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body."
+        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "staging_landmark_ids": [
+            "approach",
+            "temple_wall",
+            "lantern_left"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "water-stained stone",
+          "dark mortar",
+          "weathered bronze lantern",
+          "moss",
+          "wet leaf"
+        ],
+        "palette": [
+          "cool moonlight",
+          "warm amber lanterns",
+          "deep green",
+          "slate stone"
+        ],
+        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
+        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
+        "entering_state": "Court intact, fixed lights, water and mist.",
+        "branch_out": "No approved new physical damage."
       },
       "continuity_in": "Prior selected beat in C; no alternative branch bleed",
       "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
@@ -2371,7 +2899,38 @@
           "rough training ground"
         ],
         "provisional_location": true,
-        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates."
+        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+          "staging_landmark_ids": [
+            "entrance",
+            "shelter",
+            "chair_home",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn timber",
+          "packed earth",
+          "steel rack",
+          "denim/cloth",
+          "dull metal keg"
+        ],
+        "palette": [
+          "cool gray sky",
+          "brown earth",
+          "deep green",
+          "muted denim"
+        ],
+        "weather": "Cool overcast temperate daylight; no sudden time-of-day reversal. Slob human presentation and Duckhook white duck contrast against yard.",
+        "environment_reject": "No horns or generic beast Slob, no Country Club setting substitution, fake real grudges or permanent trophy transfer.",
+        "entering_state": "Chair upright and rack orderly.",
+        "branch_out": "Chair displaced during fictional contest, not permanently destroyed."
       },
       "continuity_in": "Enter from established parent; new scene details proposed",
       "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
@@ -2501,7 +3060,37 @@
           "rough training ground"
         ],
         "provisional_location": true,
-        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates."
+        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+          "staging_landmark_ids": [
+            "chair_home",
+            "shelter",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn timber",
+          "packed earth",
+          "steel rack",
+          "denim/cloth",
+          "dull metal keg"
+        ],
+        "palette": [
+          "cool gray sky",
+          "brown earth",
+          "deep green",
+          "muted denim"
+        ],
+        "weather": "Cool overcast temperate daylight; no sudden time-of-day reversal. Slob human presentation and Duckhook white duck contrast against yard.",
+        "environment_reject": "No horns or generic beast Slob, no Country Club setting substitution, fake real grudges or permanent trophy transfer.",
+        "entering_state": "Chair upright and rack orderly.",
+        "branch_out": "Chair displaced during fictional contest, not permanently destroyed."
       },
       "continuity_in": "Prior selected beat in D; no alternative branch bleed",
       "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
@@ -2631,7 +3220,38 @@
           "rough training ground"
         ],
         "provisional_location": true,
-        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates."
+        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+          "staging_landmark_ids": [
+            "open_yard",
+            "chair_home",
+            "rack",
+            "shelter"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn timber",
+          "packed earth",
+          "steel rack",
+          "denim/cloth",
+          "dull metal keg"
+        ],
+        "palette": [
+          "cool gray sky",
+          "brown earth",
+          "deep green",
+          "muted denim"
+        ],
+        "weather": "Cool overcast temperate daylight; no sudden time-of-day reversal. Slob human presentation and Duckhook white duck contrast against yard.",
+        "environment_reject": "No horns or generic beast Slob, no Country Club setting substitution, fake real grudges or permanent trophy transfer.",
+        "entering_state": "Chair upright and rack orderly.",
+        "branch_out": "Chair displaced during fictional contest, not permanently destroyed."
       },
       "continuity_in": "Prior selected beat in D; no alternative branch bleed",
       "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
@@ -2761,7 +3381,36 @@
           "rough training ground"
         ],
         "provisional_location": true,
-        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates."
+        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+          "staging_landmark_ids": [
+            "open_yard",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn timber",
+          "packed earth",
+          "steel rack",
+          "denim/cloth",
+          "dull metal keg"
+        ],
+        "palette": [
+          "cool gray sky",
+          "brown earth",
+          "deep green",
+          "muted denim"
+        ],
+        "weather": "Cool overcast temperate daylight; no sudden time-of-day reversal. Slob human presentation and Duckhook white duck contrast against yard.",
+        "environment_reject": "No horns or generic beast Slob, no Country Club setting substitution, fake real grudges or permanent trophy transfer.",
+        "entering_state": "Chair upright and rack orderly.",
+        "branch_out": "Chair displaced during fictional contest, not permanently destroyed."
       },
       "continuity_in": "Prior selected beat in D; no alternative branch bleed",
       "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
@@ -2898,7 +3547,37 @@
           "rough training ground"
         ],
         "provisional_location": true,
-        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates."
+        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+          "staging_landmark_ids": [
+            "chair_home",
+            "shelter",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn timber",
+          "packed earth",
+          "steel rack",
+          "denim/cloth",
+          "dull metal keg"
+        ],
+        "palette": [
+          "cool gray sky",
+          "brown earth",
+          "deep green",
+          "muted denim"
+        ],
+        "weather": "Cool overcast temperate daylight; no sudden time-of-day reversal. Slob human presentation and Duckhook white duck contrast against yard.",
+        "environment_reject": "No horns or generic beast Slob, no Country Club setting substitution, fake real grudges or permanent trophy transfer.",
+        "entering_state": "Chair upright and rack orderly.",
+        "branch_out": "Slob wins and offers chair; Duckhook intact; chair upright."
       },
       "continuity_in": "Prior selected beat in D; no alternative branch bleed",
       "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
@@ -3035,7 +3714,37 @@
           "rough training ground"
         ],
         "provisional_location": true,
-        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates."
+        "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+          "staging_landmark_ids": [
+            "chair_home",
+            "shelter",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn timber",
+          "packed earth",
+          "steel rack",
+          "denim/cloth",
+          "dull metal keg"
+        ],
+        "palette": [
+          "cool gray sky",
+          "brown earth",
+          "deep green",
+          "muted denim"
+        ],
+        "weather": "Cool overcast temperate daylight; no sudden time-of-day reversal. Slob human presentation and Duckhook white duck contrast against yard.",
+        "environment_reject": "No horns or generic beast Slob, no Country Club setting substitution, fake real grudges or permanent trophy transfer.",
+        "entering_state": "Chair upright and rack orderly.",
+        "branch_out": "Duckhook wins chair callback; Slob intact; chair upright."
       },
       "continuity_in": "Prior selected beat in D; no alternative branch bleed",
       "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
@@ -3167,7 +3876,38 @@
           "caravan court"
         ],
         "provisional_location": true,
-        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter."
+        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+          "staging_landmark_ids": [
+            "service_entry",
+            "terrace",
+            "ledge",
+            "container"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn concrete-like masonry",
+          "weathered metal",
+          "timber shelter",
+          "dry earth",
+          "sorted scrap"
+        ],
+        "palette": [
+          "muted steel",
+          "earth tan",
+          "gray daylight",
+          "red cap accent"
+        ],
+        "weather": "Subdued basin winter day with consistent diffuse light, dry work terrace; no invented flooding event. Non-graphic comic payoff with intact characters.",
+        "environment_reject": "No real harmful disposal or fall mechanics, no actual legal allegations, no armor on Whipple, no permanent new technology.",
+        "entering_state": "Yard functional, workers outside encounter, container below terrace.",
+        "branch_out": "Dust/debris only; no permanent damage or operational change."
       },
       "continuity_in": "Enter from established parent; new scene details proposed",
       "continuity_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
@@ -3299,7 +4039,37 @@
           "caravan court"
         ],
         "provisional_location": true,
-        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter."
+        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+          "staging_landmark_ids": [
+            "sorting_shelter",
+            "terrace",
+            "scrap"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn concrete-like masonry",
+          "weathered metal",
+          "timber shelter",
+          "dry earth",
+          "sorted scrap"
+        ],
+        "palette": [
+          "muted steel",
+          "earth tan",
+          "gray daylight",
+          "red cap accent"
+        ],
+        "weather": "Subdued basin winter day with consistent diffuse light, dry work terrace; no invented flooding event. Non-graphic comic payoff with intact characters.",
+        "environment_reject": "No real harmful disposal or fall mechanics, no actual legal allegations, no armor on Whipple, no permanent new technology.",
+        "entering_state": "Yard functional, workers outside encounter, container below terrace.",
+        "branch_out": "Dust/debris only; no permanent damage or operational change."
       },
       "continuity_in": "Prior selected beat in E; no alternative branch bleed",
       "continuity_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
@@ -3431,7 +4201,37 @@
           "caravan court"
         ],
         "provisional_location": true,
-        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter."
+        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+          "staging_landmark_ids": [
+            "terrace",
+            "ledge",
+            "container"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn concrete-like masonry",
+          "weathered metal",
+          "timber shelter",
+          "dry earth",
+          "sorted scrap"
+        ],
+        "palette": [
+          "muted steel",
+          "earth tan",
+          "gray daylight",
+          "red cap accent"
+        ],
+        "weather": "Subdued basin winter day with consistent diffuse light, dry work terrace; no invented flooding event. Non-graphic comic payoff with intact characters.",
+        "environment_reject": "No real harmful disposal or fall mechanics, no actual legal allegations, no armor on Whipple, no permanent new technology.",
+        "entering_state": "Yard functional, workers outside encounter, container below terrace.",
+        "branch_out": "Dust/debris only; no permanent damage or operational change."
       },
       "continuity_in": "Prior selected beat in E; no alternative branch bleed",
       "continuity_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
@@ -3570,7 +4370,37 @@
           "caravan court"
         ],
         "provisional_location": true,
-        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter."
+        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+          "staging_landmark_ids": [
+            "terrace",
+            "ledge",
+            "container"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn concrete-like masonry",
+          "weathered metal",
+          "timber shelter",
+          "dry earth",
+          "sorted scrap"
+        ],
+        "palette": [
+          "muted steel",
+          "earth tan",
+          "gray daylight",
+          "red cap accent"
+        ],
+        "weather": "Subdued basin winter day with consistent diffuse light, dry work terrace; no invented flooding event. Non-graphic comic payoff with intact characters.",
+        "environment_reject": "No real harmful disposal or fall mechanics, no actual legal allegations, no armor on Whipple, no permanent new technology.",
+        "entering_state": "Yard functional, workers outside encounter, container below terrace.",
+        "branch_out": "Whipple upright; Babb intact among refuse; cleanup conditional."
       },
       "continuity_in": "Prior selected beat in E; no alternative branch bleed",
       "continuity_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
@@ -3709,7 +4539,37 @@
           "caravan court"
         ],
         "provisional_location": true,
-        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter."
+        "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+          "staging_landmark_ids": [
+            "terrace",
+            "ledge",
+            "container"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "worn concrete-like masonry",
+          "weathered metal",
+          "timber shelter",
+          "dry earth",
+          "sorted scrap"
+        ],
+        "palette": [
+          "muted steel",
+          "earth tan",
+          "gray daylight",
+          "red cap accent"
+        ],
+        "weather": "Subdued basin winter day with consistent diffuse light, dry work terrace; no invented flooding event. Non-graphic comic payoff with intact characters.",
+        "environment_reject": "No real harmful disposal or fall mechanics, no actual legal allegations, no armor on Whipple, no permanent new technology.",
+        "entering_state": "Yard functional, workers outside encounter, container below terrace.",
+        "branch_out": "Babb upright; Whipple visible intact among refuse; cleanup conditional."
       },
       "continuity_in": "Prior selected beat in E; no alternative branch bleed",
       "continuity_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
@@ -3830,7 +4690,41 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "range_entry",
+            "counter",
+            "sign",
+            "stable",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Ordinary activity → withdrawal → temporary dust and displaced empty crockery; branch-specific consequences only after result."
       },
       "continuity_in": "Enter from established parent; new scene details proposed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -3951,7 +4845,40 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "counter",
+            "sign",
+            "awning",
+            "stable"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Ordinary activity → withdrawal → temporary dust and displaced empty crockery; branch-specific consequences only after result."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -4072,7 +4999,39 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "range_entry",
+            "street",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Ordinary activity → withdrawal → temporary dust and displaced empty crockery; branch-specific consequences only after result."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -4206,7 +5165,40 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "street",
+            "counter",
+            "trough",
+            "stable"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Ordinary activity → withdrawal → temporary dust and displaced empty crockery; branch-specific consequences only after result."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -4340,7 +5332,39 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "counter",
+            "sign",
+            "awning"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Ordinary activity → withdrawal → temporary dust and displaced empty crockery; branch-specific consequences only after result."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -4474,7 +5498,40 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "street",
+            "counter",
+            "sign",
+            "trough"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Ordinary activity → withdrawal → temporary dust and displaced empty crockery; branch-specific consequences only after result."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -4608,7 +5665,40 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "counter",
+            "sign",
+            "street",
+            "awning"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Ordinary activity → withdrawal → temporary dust and displaced empty crockery; branch-specific consequences only after result."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -4742,7 +5832,39 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "street",
+            "range_entry",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Ordinary activity → withdrawal → temporary dust and displaced empty crockery; branch-specific consequences only after result."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -4870,7 +5992,39 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "street",
+            "counter",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Red stands in low defeated-POV climax; Chili intact; sign recovered; Red departs, no ownership transfer."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -4998,7 +6152,39 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "street",
+            "counter",
+            "ridge"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Chili stands in matching climax; Red intact and retrieves hat; sign restored, Dark Horse safe."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -5139,7 +6325,40 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "counter",
+            "sign",
+            "stable",
+            "range_entry"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Red stands in low defeated-POV climax; Chili intact; sign recovered; Red departs, no ownership transfer."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
@@ -5280,7 +6499,40 @@
           "Dark Horse enclosure"
         ],
         "provisional_location": true,
-        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction."
+        "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+        "environment_packet_ref": {
+          "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
+          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+          "staging_landmark_ids": [
+            "counter",
+            "sign",
+            "stable",
+            "range_entry"
+          ],
+          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+          "render_authority": "CANDIDATE_ONLY"
+        },
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "environment_reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover.",
+        "entering_state": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "branch_out": "Chili stands in matching climax; Red intact and retrieves hat; sign restored, Dark Horse safe."
       },
       "continuity_in": "Prior selected beat in G; no alternative branch bleed",
       "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
