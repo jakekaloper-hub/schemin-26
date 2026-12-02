@@ -57,7 +57,7 @@ The first storefront came into view. Red saw the food counter, the stable entran
 
 He could still remember what it felt like to walk away from the first meeting with nothing left to prove. That was not the same as having nothing left to lose.
 
-The dust settled around his boots.
+The dust settled around his boots. He looked at the Outlaw rather than the crowd. The last three defeats had taught him the difference between arriving with a reputation and leaving with a result.
 
 ### III. The invitation refused
 The Outlaw lifted the brim of his hat.
@@ -184,10 +184,10 @@ All lenses are proposed full-frame-equivalent creative planning, not fixed hardw
 | G-07 | Emotional reversal, cost of showmanship | 50mm Chili beside damaged counter / 85mm Red response portrait or asymmetric diptych; same eyelines | Chili stops smiling; Red recognizes a different opponent. No invented score progression |
 | G-08 | Silence before final result | 35mm long-axis street view, negative space between silhouettes, scrap of paper motif; soft sunset rim | “The first meeting was not going to decide this one.” |
 | G-09R | Mandatory final, Red wins | 24–28mm equivalent low ground POV, loser-eye viewpoint looking upward at Red, smoking long gun silhouette, dust jacket and Stetson, amber eyes | Red upright; Chili not visible as separate standing figure; no gore. Resolve exact prop continuity |
-| G-09C | Mandatory final, Chili wins | same ground viewpoint and street background; Chili hat/duster/sunglasses, smoke from rifle, late rim light | Chili upright; Red POV. Outcome variant only |
+| G-09C | Mandatory final, Chili wins | same ground viewpoint and street background; keep eye line anchored to Red's ground-level POV, Chili hat/duster/sunglasses, smoke from rifle, late rim light | Chili upright; Red POV. Outcome variant only |
 | G-10R | Red-specific aftermath | 40–50mm counter-side, Chili retrieves sign, Red departing at distance; maintained stable/counter geometry | Red wins but no ownership takeover, W14 stakes |
 | G-10C | Chili-specific aftermath | 40–50mm counter-side, Red retrieves hat and leaves, Chili straightens sign; warm remaining light | Community restored, Week 14 pressure remains |
-**Editing decisions:** G-01/G-02 may merge if portrait composition supports geography and intimacy. G-03 should remain a distinct Red POV, not reduced to silhouette in Chili's page. G-05 is an optional transition insert, not automatically a separate folio. G-06/G-07 must differ in emotional purpose; if both merely repeat action, consolidate. G-09 is the Commissioner-required payoff. G-10 earns space only if it provides meaning beyond result, otherwise end with text on G-09. No arbitrary allocation. 
+**Editing decisions:** G-01/G-02 may merge if portrait composition supports geography and intimacy. G-03 should remain a distinct Red POV, not reduced to silhouette in Chili's page. G-05 is an optional transition insert, not automatically a separate folio. G-06/G-07 default to an editorially tested paired action/reaction composition if both merely repeat action; retain two distinct folios only when the emotional change cannot be read within one mobile-safe composition. G-09 is the Commissioner-required payoff. G-10 earns space only if it provides meaning beyond result, otherwise end with text on G-09. No arbitrary allocation. 
 **Continuity checklist:** identity anatomy / exact owner refs / costume only not redesign / dark horse safe / prop state by beat / consistent street axis and landmarks / fixed weather/light progression / no fabricated Week 2 location / no projected outcome / selected final winner only / full exact score typography after Fact Lock / W14 qualifier not declared / no irreversible injury. Specialist method sources, Atlas promotion and reference byte binding remain pending. 
 
 ## Supporting-page ownership and Week 14 consequences
