@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "scope": "Standalone Week 13 Pittsy’s Book lines-release PNG production; not whole Week 13 memo.",
-  "status": "CREATIVE_DELIVERY_COMPLETE__GITHUB_BINARY_ARCHIVE_PENDING__OWNER_SELECTION_PENDING",
+  "status": "CREATIVE_DELIVERY_COMPLETE__GITHUB_BINARY_ARCHIVE_VERIFIED__OWNER_SELECTION_PENDING",
   "commissioner_confirmation": "All four candidates received by Three Dreaded Snake; Commissioner liked all four; Three Dreaded Snake will choose.",
   "source": "PITTSYS_BOOK_WEEK_13_SOURCE_2026-12-02.json",
   "brief": "PITTSYS_BOOK_WEEK_13_FOLIO_BRIEF_2026-12-02.md",
@@ -9,55 +9,64 @@
   "pr": 352,
   "assets": [
     {
-      "id": "A",
-      "title": "The Snake Charmer",
-      "filename": "W13-PITTYS-BOOK-A-THE-SNAKE-CHARMER.png",
-      "sha256": "9d570b5d0c8f2a5971362d4ba1ae21908f7e124ffbceafb85e56946ff8196a5e",
-      "bytes": 3913027,
-      "file_id": "file_00000000875881f5846cd76c2577802a",
-      "width": 1024,
-      "height": 1536,
-      "github_binary_status": "PENDING_UPLOAD"
+      "path": "memo-os/week-13/png-production/pittsys-book/candidates/W13-PITTYS-BOOK-A-THE-SNAKE-CHARMER.png",
+      "original_mac_filename": "Pittsy’s Book_ The Snake Charmer.png",
+      "sha256": "8883ec4d0b28ef5a245d512efe594e90aaac6d6b40595cfee1d056aa6a1e32ac",
+      "bytes": 3564565,
+      "git_blob": "d673c5ab35fc3ca04eac2b0a1df7dfbe79e7ba40",
+      "chat_upload_sha256": "9d570b5d0c8f2a5971362d4ba1ae21908f7e124ffbceafb85e56946ff8196a5e",
+      "relationship": "pixel-identical to uploaded rendition",
+      "github_binary_status": "ARCHIVED_VERIFIED"
     },
     {
-      "id": "B",
-      "title": "Waterfall Festival",
-      "filename": "W13-PITTYS-BOOK-B-WATERFALL-FESTIVAL.png",
+      "path": "memo-os/week-13/png-production/pittsys-book/candidates/W13-PITTYS-BOOK-B-WATERFALL-FESTIVAL.png",
+      "original_mac_filename": "ChatGPT Image Dec 2, 2026 at 11_57_45 AM-1.png",
       "sha256": "c63a8c937a521373371a8652d88d624d1ef47a5325e338c0ac40339cb58a347e",
       "bytes": 4241680,
-      "file_id": "file_00000000c6d081f5af3b8a4e6c78442e",
-      "width": 1024,
-      "height": 1536,
-      "github_binary_status": "PENDING_UPLOAD"
+      "git_blob": "cb48844a4d978f0e76db64871246f03c6aa6a165",
+      "chat_upload_sha256": "5ff513e2c843c994b9f7706f729452e990d5269b94fdc32275dda47e8d761af0",
+      "relationship": "pixel-identical to uploaded rendition",
+      "github_binary_status": "ARCHIVED_VERIFIED"
     },
     {
-      "id": "C",
-      "title": "Imperial Broadsheet",
-      "filename": "W13-PITTYS-BOOK-C-IMPERIAL-BROADSHEET.png",
+      "path": "memo-os/week-13/png-production/pittsys-book/candidates/W13-PITTYS-BOOK-C-IMPERIAL-BROADSHEET.png",
+      "original_mac_filename": "ChatGPT Image Dec 2, 2026 at 11_57_46 AM-2.png",
       "sha256": "8a2a886435f326d0e14e41aa3cc9946059aa75c1761f61ad1ef6adae28ca5445",
       "bytes": 4281696,
-      "file_id": "file_000000007fb481f58db7287303b76891",
-      "width": 1024,
-      "height": 1536,
-      "github_binary_status": "PENDING_UPLOAD"
+      "git_blob": "f96ce7cfa568e43379b20bcc202c0d849766ec81",
+      "chat_upload_sha256": "659727c3cc28eea322c861395a98c7db1caaeeda5bdc484c0329829ce544a7ee",
+      "relationship": "pixel-identical to uploaded rendition",
+      "github_binary_status": "ARCHIVED_VERIFIED"
     },
     {
-      "id": "D",
-      "title": "Editorial Edition",
-      "filename": "W13-PITTYS-BOOK-D-EDITORIAL-EDITION.png",
+      "path": "memo-os/week-13/png-production/pittsys-book/candidates/W13-PITTYS-BOOK-D-EDITORIAL-EDITION.png",
+      "original_mac_filename": "ChatGPT Image Dec 2, 2026 at 11_57_47 AM-3.png",
       "sha256": "0594c511bd78c0c23a3d92f0591dcfa28aa85286f320321c9fe35b77736da907",
       "bytes": 3836645,
-      "file_id": "file_00000000a76481f5a4c5dc0c642eaee5",
-      "width": 1024,
-      "height": 1536,
-      "github_binary_status": "PENDING_UPLOAD"
+      "git_blob": "e456806bc2e8cf5bc4b01e62bf9414c0262564d5",
+      "chat_upload_sha256": "ed9f6661a4c2216f5a82cd2a64826e1c2a96a403e9ea011e44538ade8338edcd",
+      "relationship": "pixel-identical to uploaded rendition",
+      "github_binary_status": "ARCHIVED_VERIFIED"
+    },
+    {
+      "path": "memo-os/week-13/png-production/pittsys-book/candidates/W13-PITTYS-BOOK-E-ORIGINAL-BETTING-BOARD.png",
+      "original_mac_filename": "The Snake Charmer’s Week 13 Betting Board.png",
+      "sha256": "0afa2831ec38f1f185953f3e6ec55f7a1308fbd5c53b104cd9f2d7a50e1cd170",
+      "bytes": 3127192,
+      "git_blob": "b62eb0d1cfe6dff95d81a52688a47763397e1979",
+      "chat_upload_sha256": "617ea99c5bb578eeef4c874889cc54011c8911b6dd594a73f9e297e75d31c028",
+      "relationship": "pixel-identical to uploaded rendition",
+      "github_binary_status": "ARCHIVED_VERIFIED"
     }
   ],
   "archive": {
     "filename": "Schemin-26-Week-13-Pittsys-Book-Four-Candidates.zip",
     "file_id": "file_00000000bc8081f5a48db64537aaf080",
     "bytes": 16275419,
-    "integrity": "ZIP tested; each PNG SHA-256 readback matched; archive available in conversation runtime, NOT GitHub"
+    "integrity": "ZIP tested; each PNG SHA-256 readback matched; archive available in conversation runtime, NOT GitHub",
+    "github_status": "Original Mac PNGs archived in GitHub; previous ZIP remains separate",
+    "github_manifest": "memo-os/week-13/png-production/pittsys-book/candidates/ARCHIVE_MANIFEST_2026-12-02.json",
+    "github_commit": "454d8adff81df5146b628b1ad86f6d25f4c85d9e"
   },
   "bullpen": {
     "runtime": "local Ollama qwen2.5-coder:7b, read-only consultation; no archive written to Mac during closeout",
@@ -70,6 +79,6 @@
     "No new artwork or OS engineering. Earlier intermediate generations excluded from the four owner-delivered selection candidates.",
     "Original Week 4 source attachment remains inaccessible, exact renderer binding was not verified."
   ],
-  "blocker": "GitHub connector accepts inline text or base64 for Git blobs but no file reference or sandbox path. Available conversation file reader returns opaque image pointers, not transferable original bytes. Binary upload not completed; do not claim repository contains PNGs.",
-  "next": "Three Dreaded Snake selects preferred candidate; preserve all four binary originals in GitHub when supported transfer is available; verify hashes and selected raster copy before formal publication."
+  "blocker": "No binary archive blocker remains. Owner selection and final chosen-raster QA pending.",
+  "next": "Three Dreaded Snake selects preferred candidate; verify selected raster copy before formal publication."
 }
