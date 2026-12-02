@@ -1,0 +1,966 @@
+{
+  "status": "REFERENCE_AND_PARENT_ROUTE_PREFLIGHT_ONLY_NOT_GENERATION_ELIGIBLE",
+  "source_commit": "62037c0d00f19478a51ecd2db0e480333b97638d",
+  "source_paths": [
+    "canon/characters/APPROVED_LINEUP_2026_10_18.json",
+    "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+    "canon/characters/CHAR-BRANDON-PRYOR/COMMISSIONER_APPEARANCE_LOCK_2026_10_22.json",
+    "living-novel/os/geography/world_travel_graph_v1.json",
+    "world/data/locations.json"
+  ],
+  "receipt": "Mac PID 4897 verified exact SHA-256 on 12 crop byte streams and parent lineup; source origin/main 62037c0d00f19478a51ecd2db0e480333b97638d. Historical primary references not freshly mounted; crop integrity does not grant supersession. No W12 temporal raster certification.",
+  "parent_lineup": {
+    "path": "canon/characters/assets/lineups/SCHEMIN_26_COMMISSIONER_APPROVED_LINEUP_2026_10_18.png",
+    "expected_sha256": "24cd6adf9654e598c97a6588afc07603d5adcc40c276eba07e7c86c0d438e7b2",
+    "observed_sha256": "24cd6adf9654e598c97a6588afc07603d5adcc40c276eba07e7c86c0d438e7b2",
+    "verified": true
+  },
+  "characters": [
+    {
+      "character_id": "CHAR-JAKE-KALOPER",
+      "team_id": 1,
+      "owner": "Jake Kaloper",
+      "display_title": "ObiWan Jacoby",
+      "home_location_id": "LOC-TRADE-JEDI-MOUNTAIN-BASE",
+      "reference_manifest": "canon/characters/CHAR-JAKE-KALOPER/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+        "expected_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+        "observed_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+        "bytes": 320465,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-JAKE-KALOPER.json",
+        "visual_assertions": {
+          "subject_morphology": "Youthful blond human field strategist, earth-toned layered robe and jacket",
+          "head_face": "Light hair, human face, serious gaze",
+          "silhouette": "Upright human with cloak, luminous green sword and adjacent golden retriever",
+          "palette": [
+            "olive",
+            "brown",
+            "green blade glow",
+            "golden fur"
+          ],
+          "recognizable_props": [
+            "green energy sword",
+            "golden retriever companion"
+          ],
+          "negative_rules": [
+            "championship belt",
+            "changing golden retriever into mount",
+            "changing blade away from green"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+        "expected_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+        "renderer_reference_id": "file_000000001f6881f59e412a2b70adf3ca",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-WILSON-LOOK",
+      "team_id": 5,
+      "owner": "Wilson Look",
+      "display_title": "D0nkey K0ng",
+      "home_location_id": "LOC-DK-HIGHLAND-STRONGHOLD",
+      "reference_manifest": "canon/characters/CHAR-WILSON-LOOK/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+        "expected_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+        "observed_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+        "bytes": 336378,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-WILSON-LOOK.json",
+        "visual_assertions": {
+          "subject_morphology": "ONE integrated Arsenal gorilla-centaur, gorilla head and upper torso fused to equine four-legged lower body",
+          "head_face": "Black-furred roaring gorilla",
+          "silhouette": "Broad ape shoulders over horse-bodied centaur; giant axe; red-and-gold Arsenal-inspired war cloth",
+          "palette": [
+            "black fur",
+            "red armor cloth",
+            "antique gold",
+            "dark equine coat"
+          ],
+          "recognizable_props": [
+            "large war axe",
+            "red-and-gold cannon heraldry"
+          ],
+          "negative_rules": [
+            "bipedal-only gorilla",
+            "gorilla rider on separate horse",
+            "human torso",
+            "missing lower pair of legs"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "IMG_7866(1).jpeg",
+        "expected_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+        "renderer_reference_id": "file_00000000df4081f5803f8ba6dfb68b42",
+        "binding_state": "VISUAL_CANON_CONFLICT_HOLD",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "BLOCKED_OLD_PRIMARY_MORPHOLOGY_CONFLICT",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "team_id": 6,
+      "owner": "Phillip Pitts",
+      "display_title": "Three Dreaded Snake",
+      "home_location_id": "LOC-TDS-WATERFALL-TEMPLE",
+      "reference_manifest": "canon/characters/CHAR-PHILLIP-PITTS/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+        "expected_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+        "observed_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+        "bytes": 331140,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-PHILLIP-PITTS.json",
+        "visual_assertions": {
+          "subject_morphology": "Reptilian humanoid with THREE live serpent head-and-neck projections",
+          "head_face": "Exactly three snake heads, mouths and tongues independently visible",
+          "silhouette": "Three serpent necks over an armored humanoid torso; weapons carried below",
+          "palette": [
+            "bronze scales",
+            "moss green",
+            "dark leather"
+          ],
+          "recognizable_props": [
+            "blade weapons",
+            "layered leather/metal armor"
+          ],
+          "negative_rules": [
+            "single-headed snake",
+            "three separate creatures",
+            "restoring long pre-haircut dreads"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "IMG_2178.jpeg",
+        "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "renderer_reference_id": "file_000000008124820db5a01e1ad4977d9e",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "team_id": 8,
+      "owner": "Austin Byars",
+      "display_title": "His Majesty's Blood",
+      "home_location_id": "LOC-BELT-KEEPER-KEEP",
+      "reference_manifest": "canon/characters/CHAR-AUSTIN-BYARS/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+        "expected_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+        "observed_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+        "bytes": 328843,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-AUSTIN-BYARS.json",
+        "visual_assertions": {
+          "subject_morphology": "Towering concealed dark armored champion; hooded head in shadow, glowing red eyes",
+          "head_face": "Fully shadowed hooded face with two glowing red eyes; NOT an exposed generic human face",
+          "silhouette": "Black segmented armor, sweeping ragged crimson-black cloak, gold circular chest ornament, sword pointed downward",
+          "palette": [
+            "black iron",
+            "crimson",
+            "deep burgundy",
+            "antique gold",
+            "red eye glow"
+          ],
+          "recognizable_props": [
+            "downward-held ornate sword",
+            "large circular gold chest ornament",
+            "tattered crimson-black cloak"
+          ],
+          "negative_rules": [
+            "unhooded bearded king",
+            "vampire mascot",
+            "crown as head replacement",
+            "removing red eyes",
+            "assigning championship belt to ObiWan"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "IMG_2179.jpeg",
+        "expected_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+        "renderer_reference_id": "file_00000000bae081f9a48f850b293aaa78",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": {
+        "path": "canon/characters/assets/CHAR-AUSTIN-BYARS/supplementary/COMMISSIONER_HMB_CORRECTION_2026_10_18.png",
+        "expected_sha256": "ed65db3f1271e19db54be94d7a09b7910b333cde79dcaa107020cc54015d5ade",
+        "latest_appearance": "hooded fully concealed face, glowing red eyes, dark armor, crimson cloak; belt keeper identity retained",
+        "binary_mount": "NOT_VERIFIED"
+      },
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "team_id": 7,
+      "owner": "Brandon Pryor",
+      "display_title": "Chili Cheesers",
+      "home_location_id": "LOC-CHILI-STABLE",
+      "reference_manifest": "canon/characters/CHAR-BRANDON-PRYOR/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+        "expected_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+        "observed_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+        "bytes": 230390,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-BRANDON-PRYOR.json",
+        "visual_assertions": {
+          "subject_morphology": "Cowboy outlaw human with western hat, red-orange shawl and dark horse beside him",
+          "head_face": "Weathered male outlaw face beneath brown cowboy hat",
+          "silhouette": "Long poncho or cape, pistol hand, separate dark equine companion",
+          "palette": [
+            "rust red",
+            "brown leather",
+            "warm orange",
+            "black horse coat"
+          ],
+          "recognizable_props": [
+            "western revolver",
+            "The Dark Horse",
+            "flame-like shawl"
+          ],
+          "negative_rules": [
+            "horse fused to human",
+            "generic town sheriff supersession",
+            "loss of The Dark Horse"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+        "expected_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+        "renderer_reference_id": "file_00000000204c81f58b663f2d1378a260",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": {
+        "path": "canon/characters/CHAR-BRANDON-PRYOR/COMMISSIONER_APPEARANCE_LOCK_2026_10_22.json",
+        "source_record": {
+          "schema_version": "1.0",
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "owner": "Brandon Pryor",
+          "team": "Chili Cheesers",
+          "identity": "The Chili Outlaw",
+          "approval_date": "2026-10-22",
+          "approval_source": "Explicit Commissioner correction in Schemin '26 conversation",
+          "status": "COMMISSIONER_APPROVED_APPEARANCE__REFERENCE_BINARY_INGESTION_PENDING",
+          "current_preferred_presentation": true,
+          "primary_september_source_supersession": false,
+          "image_reference": {
+            "filename": "chili_cheesers_the_chili_outlaw.png",
+            "sha256": "5812d9b62844368fdd1e23bb11657bbe47af101f7c026413eea6ce2bb8a3793f",
+            "canonical_target_path": "canon/characters/assets/CHAR-BRANDON-PRYOR/supplementary/COMMISSIONER_CHILI_OUTLAW_2026_10_22.png",
+            "binary_ingested_to_repository": false,
+            "git_blob_sha": null,
+            "renderer_mount_verified": false
+          },
+          "original_reference_image": {
+            "filename": "Screenshot 2026-10-22 at 13.24.14.png",
+            "sha256": "dd961918a7707e276dcd9e9fe515fef9ae64e2ff0223f1c75a18da70d3b70e10",
+            "role": "COMMISSIONER_SUPPLIED_ORIGINAL_VISUAL_CORRECTION"
+          },
+          "visual_lock": {
+            "anatomy": "Adult rugged human cowboy outlaw, not anthropomorphic; The Dark Horse is a distinct four-legged black horse companion",
+            "face": "Dark beard and moustache, medium-length dark windswept hair, black sunglasses, weathered features",
+            "hat": "Weathered black-brown Western cowboy hat with red chili pepper and brass-metal ornamentation",
+            "outfit": "Long deep crimson and rust red leather outlaw coat or cape, red neckerchief, black tactical-western shirt, red cartridges across chest, leather gloves, dark scarred trousers and rugged black boots",
+            "equipment": "Western revolver, black-leather holster, prominent CHILI OUTLAW belt buckle",
+            "color_palette": [
+              "deep crimson",
+              "burnt orange",
+              "weathered black leather",
+              "brass",
+              "warm gunmetal"
+            ],
+            "companion": "The Dark Horse: separate black horse, optionally beside or behind Brandon in group scenes",
+            "cinematography": "Low-angle heroic western framing with warm sunset backlight, dramatic smoke and dust; camera/framing may vary by scene",
+            "forbidden": [
+              "generic sheriff substitution",
+              "clean-shaven cowboy",
+              "human-horse fusion or centaur",
+              "changing the Dark Horse to another animal",
+              "swapping Brandon's face or costume with another principal character",
+              "treating the poster lettering or exact pose as mandatory in every scene"
+            ]
+          },
+          "authority": {
+            "legacy_primary_path": "canon/characters/assets/CHAR-BRANDON-PRYOR/primary/76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+            "legacy_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+            "approval_scope": "Appearance and visual continuity for future Chili Cheesers productions",
+            "generation_eligible": false,
+            "next_gate": "Ingest the exact approved PNG bytes, verify SHA-256 and Git blob, reconcile resolver precedence, prove renderer reference attachment and independent visual QA"
+          }
+        },
+        "latest_appearance": "bearded sunglasses outlaw, chili hat, crimson coat, separate Dark Horse",
+        "binary_mount": "NOT_VERIFIED"
+      },
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "team_id": 3,
+      "owner": "Jordan Hollingshead",
+      "display_title": "Slob on my Dobb",
+      "home_location_id": "LOC-SLOB-FOOTHILL-CAMP",
+      "reference_manifest": "canon/characters/CHAR-JORDAN-HOLLINGSHEAD/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+        "expected_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+        "observed_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+        "bytes": 237136,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-JORDAN-HOLLINGSHEAD.json",
+        "visual_assertions": {
+          "subject_morphology": "Massive heavyset, bare-shouldered human berserker in work overalls and backward cap",
+          "head_face": "Unkempt dark hair and beard with loud, open-mouthed expression",
+          "silhouette": "Wide hulking torso, overalls, oversized metal keg",
+          "palette": [
+            "mud brown",
+            "denim blue",
+            "pale skin",
+            "steel"
+          ],
+          "recognizable_props": [
+            "oversized SLOB keg",
+            "backward baseball cap",
+            "grimy overalls"
+          ],
+          "negative_rules": [
+            "duck head",
+            "executive suit identity",
+            "slender body substitute"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+        "expected_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+        "renderer_reference_id": "file_0000000032d4820cb641b185754bdbe4",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-ZACH-WILSON",
+      "team_id": 12,
+      "owner": "Zach Wilson",
+      "display_title": "Dr. Duckhook",
+      "home_location_id": "LOC-COUNTRY-CLUB-JACKSON",
+      "reference_manifest": "canon/characters/CHAR-ZACH-WILSON/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+        "expected_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+        "observed_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+        "bytes": 225523,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-ZACH-WILSON.json",
+        "visual_assertions": {
+          "subject_morphology": "White-feathered duck head on upright anthropomorphic golfer torso",
+          "head_face": "Orange broad bill; white feathers; green golf cap",
+          "silhouette": "Green country-club sweater vest, golfer stance, club resting on shoulder",
+          "palette": [
+            "white feathers",
+            "green vest",
+            "orange bill",
+            "ivory shirt"
+          ],
+          "recognizable_props": [
+            "golf driver",
+            "golf bag and clubs",
+            "country-club attire"
+          ],
+          "negative_rules": [
+            "full ordinary human head",
+            "missing duck bill",
+            "golf-club identity omitted"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+        "expected_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+        "renderer_reference_id": "file_00000000684c81f88ac9e7373dbf8479",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "team_id": 2,
+      "owner": "Kevin Zeek",
+      "display_title": "Red Leopards",
+      "home_location_id": "LOC-RED-RUINS",
+      "reference_manifest": "canon/characters/CHAR-KEVIN-ZEEK/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+        "expected_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+        "observed_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+        "bytes": 245679,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-KEVIN-ZEEK.json",
+        "visual_assertions": {
+          "subject_morphology": "Red spotted anthropomorphic predatory leopard-warrior",
+          "head_face": "Leopard muzzle, bright red coat with dark spots and open snarling mouth",
+          "silhouette": "Crouched powerful feline humanoid with spotted limbs, leather/metal armor and spear",
+          "palette": [
+            "red fur",
+            "black spots",
+            "dark armor"
+          ],
+          "recognizable_props": [
+            "spear or lance",
+            "leather shoulder armor"
+          ],
+          "negative_rules": [
+            "human-faced warrior",
+            "plain golden cat without red spots",
+            "canine head"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "4369C44E-C5C8-46E9-B99F-04A97CEBEC13.jpeg",
+        "expected_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+        "renderer_reference_id": "file_0000000029fc820d8dd998b4b0d7d3d2",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "team_id": 10,
+      "owner": "Bobby Mitchell",
+      "display_title": "Mud Dogs",
+      "home_location_id": "LOC-MUD-DOGS-SWAMP",
+      "reference_manifest": "canon/characters/CHAR-BOBBY-MITCHELL/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+        "expected_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+        "observed_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+        "bytes": 324719,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-BOBBY-MITCHELL.json",
+        "visual_assertions": {
+          "subject_morphology": "Large mud- and moss-caked feral four-legged swamp hound",
+          "head_face": "Wide canine jaws with snarling fangs; wet matted fur",
+          "silhouette": "Low-running quadruped, hanging swamp moss and thick neck",
+          "palette": [
+            "peat brown",
+            "olive mud",
+            "moss green",
+            "bone white fangs"
+          ],
+          "recognizable_props": [
+            "mud",
+            "swamp-moss fur",
+            "metal chain/collar"
+          ],
+          "negative_rules": [
+            "humanoid brawler replacing swamp dog",
+            "clean show-dog appearance",
+            "leopard spots"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+        "expected_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+        "renderer_reference_id": "file_00000000b0f081f585aae4372c880d72",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-BEN-WHIPPLE",
+      "team_id": 11,
+      "owner": "Ben Whipple",
+      "display_title": "Seven Deadly Chins",
+      "home_location_id": "LOC-CHINS-ROAD-COMMONS",
+      "reference_manifest": "canon/characters/CHAR-BEN-WHIPPLE/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+        "expected_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+        "observed_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+        "bytes": 313601,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-BEN-WHIPPLE.json",
+        "visual_assertions": {
+          "subject_morphology": "Very heavyset trucker / blue-collar human brawler with folded neck and overalls",
+          "head_face": "Human face with prominent multiple chin folds, dark glasses and red trucker cap",
+          "silhouette": "Broad heavy torso in dirty tank/overalls, large blunt tool, big-rig backdrop",
+          "palette": [
+            "off-white tank",
+            "denim blue",
+            "truck red",
+            "steel"
+          ],
+          "recognizable_props": [
+            "trucker cap",
+            "metal striking tool",
+            "big-rig association"
+          ],
+          "negative_rules": [
+            "slim athletic substitute",
+            "animal-headed characterization",
+            "executive suit"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "88B8E56B-8320-4524-8425-134FFAE8FBF5.jpeg",
+        "expected_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+        "renderer_reference_id": "file_00000000d60081f5925da6c608733499",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-DAVID-BABB",
+      "team_id": 4,
+      "owner": "David Babb",
+      "display_title": "The LLC",
+      "home_location_id": "LOC-LLC-BOARDROOM",
+      "reference_manifest": "canon/characters/CHAR-DAVID-BABB/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+        "expected_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+        "observed_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+        "bytes": 280004,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-DAVID-BABB.json",
+        "visual_assertions": {
+          "subject_morphology": "Well-groomed seated human corporate executive in dark tailored suit",
+          "head_face": "Human head with short dark hair and dark sunglasses",
+          "silhouette": "Dark tailored suit, bright red tie, seated leather chair, cigar",
+          "palette": [
+            "black suit",
+            "white shirt",
+            "red tie",
+            "gold accessories"
+          ],
+          "recognizable_props": [
+            "cigar",
+            "executive leather chair",
+            "briefcase",
+            "wealth/financial desk accents"
+          ],
+          "negative_rules": [
+            "gorilla centaur",
+            "monster body",
+            "leopard head"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "A6F3AA99-CDB1-4265-AB08-3728117089A3.jpeg",
+        "expected_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+        "renderer_reference_id": "file_000000002c60820c913d24e69b64cd51",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    },
+    {
+      "character_id": "CHAR-MANNING-WELTY",
+      "team_id": 9,
+      "owner": "Manning Welty",
+      "display_title": "El Niño",
+      "home_location_id": "LOC-STORM-BOWL",
+      "reference_manifest": "canon/characters/CHAR-MANNING-WELTY/REFERENCE_MANIFEST.yaml",
+      "approved_presentation": {
+        "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+        "expected_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+        "observed_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+        "bytes": 322217,
+        "byte_verification": "MAC_GIT_SHOW_ORIGIN_MAIN_SHA256_MATCH",
+        "appearance_delta": "canon/characters/lineup_2026_10_18/CHAR-MANNING-WELTY.json",
+        "visual_assertions": {
+          "subject_morphology": "Long-haired muscular human storm / ocean elemental",
+          "head_face": "Long windblown dark hair and beard; intense expression",
+          "silhouette": "Bare upper torso, swirling electric blue water at one flank and orange fiery light at the other",
+          "palette": [
+            "electric blue",
+            "orange fire",
+            "deep storm gray",
+            "dark hair"
+          ],
+          "recognizable_props": [
+            "blue water/sea effects",
+            "lightning",
+            "orange heat light",
+            "glowing chest emblem"
+          ],
+          "negative_rules": [
+            "literal storm cloud replacing humanoid body",
+            "additional magical limbs",
+            "assuming numerical physics from graphic"
+          ]
+        },
+        "primary_supersession": false
+      },
+      "registered_historical_primary": {
+        "filename": "2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+        "expected_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+        "renderer_reference_id": "file_00000000cf4081f59d2209cfeb77d8f5",
+        "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+        "live_binding_verified_now": false
+      },
+      "specific_override": null,
+      "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+      "temporal_week12_raster_receipt": null
+    }
+  ],
+  "venues": [
+    {
+      "feature": "A",
+      "away_team_id": 8,
+      "home_team_id": 9,
+      "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+      "name": "Holiday Lodge",
+      "development_weight": 80,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": "LOC-STORM-BOWL",
+      "parent_status": "PROVISIONAL_CANON",
+      "region_id": "REG-EASTERN-STORM-COAST",
+      "division_id": "DIV-PIZZA",
+      "persistent_landmarks": [
+        "weather-exposed venue",
+        "service counter"
+      ],
+      "source_world_state": [
+        "Week 2 event memory",
+        "El Niño may manifest as embodied Weather System or explicitly resolved atmospheric disaster"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-BELT-KEEPER-KEEP",
+          "LOC-TRADE-JEDI-MOUNTAIN-BASE",
+          "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-LLC-STORM-CITY",
+          "LOC-STORM-BOWL"
+        ],
+        "route_ids": [
+          "ROUTE-BLACK-CLIFF",
+          "ROUTE-EASTERN-ASCENT",
+          "ROUTE-UPPER-BASIN-CONNECTOR",
+          "ROUTE-PORT-BASIN-CONNECTOR",
+          "ROUTE-STORM-COAST"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
+      "physical_and_civic_proposal": "Rain shutters, coastal light, hearth, red-green decorations; civilian home use and seasonal provisioning proposed.",
+      "historical_source_and_limits": "Week 2 El Niño victory; Storm Bowl parent event memory only; no invented old lodge history.",
+      "visual_continuity": "Amber practical hearth/tree vs cool blue rain; HMB hood and red eyes retained under green festive layers; El Niño muscular humanoid elemental Santa; family exits before confrontation.",
+      "conditional_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion"
+    },
+    {
+      "feature": "B",
+      "away_team_id": 1,
+      "home_team_id": 10,
+      "location_id": "LOC-MUD-DOGS-SWAMP",
+      "name": "Glasswater Reach",
+      "development_weight": 20,
+      "location_state": "EXISTING_PARENT_MICROSITE_PROPOSED",
+      "parent_location_id": "LOC-MUD-DOGS-SWAMP",
+      "parent_status": "PERMANENT_CANON",
+      "region_id": "REG-SOUTHERN-WETLANDS",
+      "division_id": "DIV-BURGERS",
+      "persistent_landmarks": [
+        "mud channels",
+        "raised ground"
+      ],
+      "source_world_state": [
+        "Week 2 and Week 3 history remembered"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-TRADE-JEDI-MOUNTAIN-BASE",
+          "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-DK-MUD-HILL",
+          "LOC-MUD-DOGS-SWAMP"
+        ],
+        "route_ids": [
+          "ROUTE-EASTERN-ASCENT",
+          "ROUTE-UPPER-BASIN-CONNECTOR",
+          "ROUTE-BASIN-MARKET",
+          "ROUTE-DELTA-CAUSEWAY"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Existing swamp; visual micro-site only. Raised launch bank, quiet broad water channel, cypress fringe, lily margins, boat path in open water; no metric distance or real navigational instruction.",
+      "physical_and_civic_proposal": "Winter dawn, wetlands, wildlife and existing local water use; Chris-Craft temporary scene request, not permanent motorboat tech law.",
+      "historical_source_and_limits": "Week 2 Mud won; both Week 12 defeats; swamp parent known mud channels and raised ground.",
+      "visual_continuity": "Gold sunrise over cool mist; quadruped Mud at helm without human anatomy; Jedi hooded wetsuit/robe no belt, no visible blade while skiing.",
+      "conditional_out": "Untouched reflection → wake → still water; friendship persists whichever wins; no physical scars.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion"
+    },
+    {
+      "feature": "C",
+      "away_team_id": 5,
+      "home_team_id": 6,
+      "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+      "name": "Waterfall Temple Outer Arena",
+      "development_weight": 90,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": "LOC-TDS-WATERFALL-TEMPLE",
+      "parent_status": "PERMANENT_CANON",
+      "region_id": "REG-SOUTHERN-WETLANDS",
+      "division_id": "DIV-BURGERS",
+      "persistent_landmarks": [
+        "waterfall",
+        "temple stone",
+        "dense vegetation"
+      ],
+      "source_world_state": [
+        "current owner anatomy = one body, three serpent heads",
+        "cross-divisional coexistence with Chili is canon"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-DK-HIGHLAND-STRONGHOLD",
+          "LOC-ARSENAL-BARBERSHOP",
+          "LOC-SLOB-FOOTHILL-CAMP",
+          "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-DK-MUD-HILL",
+          "LOC-MUD-DOGS-SWAMP",
+          "LOC-TDS-WATERFALL-TEMPLE"
+        ],
+        "route_ids": [
+          "ROUTE-DK-HIGHLAND-LINK",
+          "ROUTE-HEARTHROAD",
+          "ROUTE-HEARTHROAD",
+          "ROUTE-UPPER-BASIN-CONNECTOR",
+          "ROUTE-BASIN-MARKET",
+          "ROUTE-DELTA-CAUSEWAY",
+          "ROUTE-FALLS-PATH"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+      "physical_and_civic_proposal": "Wet stone, dense vegetation, spray; proposed training/ceremonial court with local maintenance, not approved ritual history.",
+      "historical_source_and_limits": "Week 2 DK won by 69.91; temple known waterfall and dense vegetation; earlier damage unverified.",
+      "visual_continuity": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
+      "conditional_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion"
+    },
+    {
+      "feature": "D",
+      "away_team_id": 12,
+      "home_team_id": 3,
+      "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+      "name": "Foothill Challenge Yard",
+      "development_weight": 75,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": "LOC-SLOB-FOOTHILL-CAMP",
+      "parent_status": "PROVISIONAL_CANON",
+      "region_id": "REG-UPPER-VALLEYS",
+      "division_id": "DIV-WINGS",
+      "persistent_landmarks": [
+        "tailgate yard",
+        "rough training ground"
+      ],
+      "source_world_state": [
+        "operational"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-COUNTRY-CLUB-JACKSON",
+          "LOC-DK-MUD-HILL",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "LOC-SLOB-FOOTHILL-CAMP"
+        ],
+        "route_ids": [
+          "ROUTE-DELTA-CAUSEWAY",
+          "ROUTE-BASIN-MARKET",
+          "ROUTE-UPPER-BASIN-CONNECTOR",
+          "ROUTE-HEARTHROAD"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
+      "physical_and_civic_proposal": "Cool winter daylight, timber and worn earth; equipment maintenance and tailgate hospitality.",
+      "historical_source_and_limits": "Week 2 Slob won by 71.95; documented club association, exact prior venue unresolved.",
+      "visual_continuity": "Muted earth/overcast light; approved heavyset human Slob, overalls/cap and keg identity, not invented horns; Duckhook white-feathered golfer, driver-arm visual concept subject to current reference.",
+      "conditional_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion"
+    },
+    {
+      "feature": "E",
+      "away_team_id": 4,
+      "home_team_id": 11,
+      "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+      "name": "Basin Refuse Yard",
+      "development_weight": 55,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": "LOC-CHINS-ROAD-COMMONS",
+      "parent_status": "PROVISIONAL_CANON",
+      "region_id": "REG-CENTRAL-BASIN",
+      "division_id": "DIV-PIZZA",
+      "persistent_landmarks": [
+        "roadside hall",
+        "BBQ yard",
+        "caravan court"
+      ],
+      "source_world_state": [
+        "operational"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-LLC-BOARDROOM",
+          "LOC-LLC-STORM-CITY",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-DK-MUD-HILL",
+          "LOC-COUNTRY-CLUB-JACKSON",
+          "LOC-CHINS-ROAD-COMMONS"
+        ],
+        "route_ids": [
+          "ROUTE-INNER-SEA-QUAY",
+          "ROUTE-PORT-BASIN-CONNECTOR",
+          "ROUTE-BASIN-MARKET",
+          "ROUTE-DELTA-CAUSEWAY",
+          "ROUTE-JACKSON-LEVEE"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
+      "physical_and_civic_proposal": "Central Basin industrial service and salvage; proposed refuse economy, no permanent chainsaw technology promotion.",
+      "historical_source_and_limits": "Week 2 Chins won by 9.50; Week 12 both contrasting results; prior LLC narrative closure unresolved.",
+      "visual_continuity": "Industrial earth and steel, subdued winter light; Babb suit/glasses under temporary armor, Whipple heavyset cap/tank, chainsaw event prop.",
+      "conditional_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion"
+    },
+    {
+      "feature": "G",
+      "away_team_id": 2,
+      "home_team_id": 7,
+      "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+      "name": "Western Village",
+      "development_weight": 100,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": "LOC-CHILI-STABLE",
+      "parent_status": "PERMANENT_CANON",
+      "region_id": "REG-WESTERN-TABLELANDS",
+      "division_id": "DIV-WINGS",
+      "persistent_landmarks": [
+        "stable",
+        "pit smoke",
+        "Dark Horse enclosure"
+      ],
+      "source_world_state": [
+        "operational",
+        "cross-divisional coexistence with TDS is canon"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-RED-RUINS",
+          "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-DK-MUD-HILL",
+          "LOC-COUNTRY-CLUB-JACKSON",
+          "LOC-CHINS-ROAD-COMMONS",
+          "LOC-CHILI-STABLE"
+        ],
+        "route_ids": [
+          "ROUTE-RAIN-ESCARPMENT",
+          "ROUTE-UPPER-BASIN-CONNECTOR",
+          "ROUTE-BASIN-MARKET",
+          "ROUTE-DELTA-CAUSEWAY",
+          "ROUTE-JACKSON-LEVEE",
+          "ROUTE-WESTERN-RANGE"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+      "physical_and_civic_proposal": "Western Tablelands trade stop, dry winter air, food and repair services, local chili/Sonic-style food callback; proposed village not permanent brand canon.",
+      "historical_source_and_limits": "Week 2 Red 91-point win; Chili hosts explicitly as Commissioner GOTW exception; earlier village history unknown.",
+      "visual_continuity": "Warm tan dust and low sun cooling shadows; current Chili crimson coat sunglasses/chili hat, separate horse; Red spotted feline Stetson/duster; long-gun silhouette non-graphic cinematic framing.",
+      "conditional_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion"
+    }
+  ],
+  "overrides": [
+    "HMB: latest October 18 hood/red eyes overrides earlier pale face prose; green Grinch outfit layers only.",
+    "Slob: October 18 approved presentation depicts massive human in overalls/backward cap with keg, not horned beast; source divergence blocks incompatible visuals until reconciled; use current presentation for previs.",
+    "Chili: October 22 appearance lock outranks older October 18 crop styling; verify supplementary asset separately.",
+    "TDS: one body, three heads, post-haircut; no long dreads.",
+    "DK: older registered primary is blocked despite verified approved comparative crop."
+  ],
+  "checks": [
+    {
+      "name": "12 unique character mappings",
+      "pass": true
+    },
+    {
+      "name": "Six connected parent paths",
+      "pass": true
+    },
+    {
+      "name": "Six venue regions from active parent registry",
+      "pass": true
+    },
+    {
+      "name": "DK stale primary gate retained",
+      "pass": true
+    }
+  ]
+}
