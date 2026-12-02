@@ -1,0 +1,24 @@
+# Week 13 — individual workshop reconciliation and reader-value gate
+Date: 2026-12-02. State: second-round draft review, no independent Umpire approval or story lock.
+## Actual advisory execution
+First round: 6 pair-level model calls completed but truncated at token cap, rejected as reliable submissions (one confused TDS/DK). Retried 12 separate character-specific structured Gemma3:4b calls on authorized Mac; 12/12 completed valid JSON, 24.99s, recorded/dispositioned in W13_TWELVE_CHARACTER_JOURNEYS_INKLINGS_V1.md.
+Second round: 10 separate draft-summary-based local calls, Gemma3:4b, temperature .2, 115 max generated tokens, structured response schema, two concurrent. 16.91s. 9 valid JSON stop responses, 1 malformed/truncated Christmas response; all reviewed, not all accepted. No named real author or cinematographer participated. These are bounded AI methodology-style lenses rather than source-verified published-method claims, and the formal Inklings reconciler and independent Umpire still need qualifying receipts. Input summaries were derived from read-back drafts, not model access to complete repository.
+## Decision register
+| Assignment | Actual finding/revision excerpt | Disposition and concrete effect |
+|---|---|---|
+| Christmas | "Current narrative lacks explicit emphasis on the family's escape and its impact." | HOLD malformed/truncated response; existing explicit family removal before action retained, no false approval. |
+| Swamp | "The final shot feels abrupt; lacking a subtle, lingering detail." | ADAPT: add the wake flattening in Mud's POV; no third scene. |
+| Temple | "Shift heads slightly to reveal the terrace; reposition centaur to enhance spatial balance." | ADAPT: stagger full silhouettes laterally; maintain three heads on one body, four equine legs. No anatomical modification. |
+| Foothills | "Extend the chair's visual presence subtly, hinting at its symbolic weight before the final reveal." | ACCEPT: chair noticed in mid-scene before it skids; final chair callback now has three beats. |
+| Landfill | "Ben's beard obscures the temporary armor's lower half during the terrace scene." | REJECT: wrong wearer; armor belongs to Babb, not Whipple. No change to identities. |
+| Western dual POV | "Red's initial aggression feels reactive, lacking a core strategic drive." | ADAPT: give Red a deliberate arrival and earned-result motivation. Reject unsupported tactical interpretation. |
+| Western pacing | "Combine G06 & G07 into a single, impactful shot emphasizing the chaotic aftermath's emotional core." | ADAPT: default test paired action/reaction, split only if reader-value test proves needed. Keep G09 mandatory. |
+| Western cinematography | "Stabilize Chili's head position; maintain consistent eye line for smoother camera flow." | ADAPT: fixed ground-level loser eye line, no motion artifact claim (no raster exists). |
+| Western world memory | "The village's abandonment signals escalating threat, impacting subsequent W2 investigation timeline." | REJECT: fabricated future investigation and permanent abandonment. Existing bent sign/repair proposal and safe temporary withdrawal retained. |
+| Western postseason bridge | "The narrative leans heavily on immediate results, obscuring the strategic importance of Week 14." | ADAPT as editorial check: endings already distinguish Slob/Duckhook next fixtures; no invented score or qualifier. |
+## Editorial intensity (not fixed folios)
+GOTW 100; TDS–DK 90; HMB–El Niño 80; Duckhook–Slob 75; LLC–Chins 55; ObiWan–Mud 20. Commissioner requested doubled upstream development, not doubled public issue length. Relative weights are editorial judgment, not mathematically calibrated. Prior issue workload benchmark unavailable, so no exact 2× claim.
+## QA readback
+72 finals / 12 scheduled fixtures / 12 season profiles; five event-spine structural checks pass. Twelve numbered POV profiles. Four non-swamp non-GOTW features have 8 mutually exclusive endings, swamp 2 overlays, GOTW 2 endings; all six result branches unresolved. GOTW 10 conceptual beats including two alternative final and two alternative aftermath rows; no fixed page count. No published images, no render QA or official source lock. 
+## Open constraints and next gate
+Fresh FFHub live result inaccessible; source-derived scenario envelope is not an odds estimate or exact ESPN tiebreak replay. All 12 remaining games modeled as binary outcomes; actual tied games and exact tiebreak ordering are not yet modeled. Full Week 11/12 issued raster retrieval and temporal review pending. No exact character packet lock; known outdated DK reference conflict must be resolved. Current Atlas candidates, route feasibility, technology exceptions, deterministic page typography, roster/football player turning points, independent Umpire and publication gate remain open. 
