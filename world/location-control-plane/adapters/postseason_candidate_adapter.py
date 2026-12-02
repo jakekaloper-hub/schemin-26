@@ -60,10 +60,12 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
     children = _index(doc["new_candidate_children"], "candidate_id")
     # Explicitly load only registered candidate architecture packets.
     architecture = {}
-    iron = _read("architecture/IRON_QUARRY.architecture.proposal.json")
-    _require(iron["status"] == "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE"
-             and iron["active_location_id"] is None, "Invalid architecture authority")
-    architecture[iron["node_id"]] = iron
+    for filename in ("IRON_QUARRY", "SALTWIND_STEPS"):
+        packet = _read("architecture/" + filename + ".architecture.proposal.json")
+        _require(packet["status"] == "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE"
+                 and packet["active_location_id"] is None
+                 and packet["node_id"] not in architecture, "Invalid architecture authority")
+        architecture[packet["node_id"]] = packet
     architectural_features = {f["handle"]: (p["node_id"], f)
                               for p in architecture.values() for f in p["features"]}
     fixtures = doc["fixture_draw_trace_index"]
