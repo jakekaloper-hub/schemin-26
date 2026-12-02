@@ -58,6 +58,14 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
     arena_by_node = _index(doc["arenas"], "node_id")
     heritage = _index(doc["heritage_sites"], "heritage_id")
     children = _index(doc["new_candidate_children"], "candidate_id")
+    # Explicitly load only registered candidate architecture packets.
+    architecture = {}
+    iron = _read("architecture/IRON_QUARRY.architecture.proposal.json")
+    _require(iron["status"] == "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE"
+             and iron["active_location_id"] is None, "Invalid architecture authority")
+    architecture[iron["node_id"]] = iron
+    architectural_features = {f["handle"]: (p["node_id"], f)
+                              for p in architecture.values() for f in p["features"]}
     fixtures = doc["fixture_draw_trace_index"]
     census = doc["annual_census"]
     if after_round is not None:
@@ -88,6 +96,9 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
             child = children[handle]
             node_id = child["parent_node"]
             feature = {"handle": handle, "purpose": child["purpose"], "status": "NEW_CANDIDATE_ONLY"}
+        elif handle in architectural_features and story_year == 2026:
+            node_id, feature = architectural_features[handle]
+            feature = {**feature, "purpose": feature["civilization"]}
         elif handle in EXTRA_FEATURES:
             node_id, purpose = EXTRA_FEATURES[handle]
             feature = {"handle": handle, "purpose": purpose, "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"}
@@ -127,6 +138,21 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
                 record["feature_handles"] = arena["feature_handles"]
                 record["challenge_shortlist"] = arena["existing_challenge_adaptations"]
                 record["challenge_status"] = "ADVISORY_ONLY_REQUIRES_PHYSICAL_FIT_TECH_AND_CERTIFIED_DRAW"
+                if node_id in architecture:
+                    arch = architecture[node_id]
+                    record["architecture"] = {
+                        "identity": arch["identity"], "geometry": arch["geometry"],
+                        "features": arch["features"], "internal_links": arch["internal_links"],
+                        "external_interfaces": arch["external_interfaces"],
+                        "environmental_states": arch["environmental_states"],
+                        "camera_packets": arch["camera_packets"],
+                        "challenge_shortlist": arch["challenge_shortlist"],
+                        "historical_traces": [t for t in arch["historical_traces"] if t["fixture_id"] in visible_ids],
+                        "status": arch["status"],
+                    }
+                    record["feature_handles"] = [
+                        {**f, "purpose": f["civilization"]} for f in arch["features"]
+                    ]
         else:
             record["physical_terrain"] = None
             record["immutable_axis"] = None
@@ -141,6 +167,8 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
         record["access_status"] = "HOLD_RESTRICTED_ACCESS"
     if arena and arena["candidate_venue_id"] == "CAND-POST-LAST-FIELD":
         record["access_status"] = "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS"
+    if story_year == 2026 and feature and feature.get("access") not in {None, "PUBLIC"}:
+        record["access_status"] = "HOLD_RESTRICTED_FEATURE_ACCESS"
     if heritage_record:
         record["access_status"] = "HOLD_HERITAGE_RESTRICTIONS"
     history = [f for f in past if arena and f["venue_id"] == arena["candidate_venue_id"]]
