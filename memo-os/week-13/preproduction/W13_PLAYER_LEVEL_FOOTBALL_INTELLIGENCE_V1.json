@@ -1,7 +1,7 @@
 {
   "status": "PROVISIONAL_AUTHENTICATED_FLAIM_NORMALIZED_PLAYER_DETAIL_NOT_FACT_LOCK",
   "source": "Flaim ESPN league 1417621 season 2026; December 2, 2026; exact retrieval clock not exposed in detail response",
-  "caveat": "W12 starter actuals are final provider values; W13 current lineup projections, not guaranteed starters, injury status, probabilities or forecasts. Historical projections not original pregame snapshots. Zero projection is not verified injury/bye. Bench list uses provider BE slot; no claim of optimal lineup. No W13 result until provider winner final.",
+  "caveat": "W12 starter actuals are final provider values; W13 current lineup projections, not guaranteed starters, injury status, probabilities or forecasts. Historical projections not original pregame snapshots. Zero projection is not verified injury/bye. Bench list uses provider Bench slot; no claim of optimal lineup. No W13 result until provider winner final. A prior normalization erroneously filtered BE rather than Bench; corrected against retained player rows. No missing-slot cause inferred. Provider-rounded individual projections can differ from aggregate by hundredths; aggregate remains authoritative.",
   "requests_completed": 12,
   "errors": [],
   "checks": [
@@ -220,6 +220,11 @@
       "starter_count": 10,
       "missing_actual": 0,
       "missing_projection": 0
+    },
+    {
+      "check": "bench normalization",
+      "pass": true,
+      "note": "All 24 team-weeks have at least one Bench row"
     }
   ],
   "summary": [
@@ -246,8 +251,32 @@
           16.9
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Malachi Fields",
+          "Bench",
+          25
+        ],
+        [
+          "Kyle Monangai",
+          "Bench",
+          16.7
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "WR/TE",
+        "WR",
+        "D/ST",
+        "WR",
+        "QB",
+        "RB",
+        "TE",
+        "K",
+        "FLEX"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -272,8 +301,32 @@
           18.7
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Chiefs D/ST",
+          "Bench",
+          16
+        ],
+        [
+          "Travis Hunter",
+          "Bench",
+          5.9
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "FLEX",
+        "RB",
+        "QB",
+        "WR",
+        "K",
+        "TE",
+        "D/ST",
+        "WR/TE",
+        "WR"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -298,8 +351,32 @@
           21.8
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Makai Lemon",
+          "Bench",
+          16.1
+        ],
+        [
+          "Tyler Shough",
+          "Bench",
+          15.62
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "QB",
+        "TE",
+        "WR",
+        "D/ST",
+        "WR/TE",
+        "WR",
+        "K",
+        "RB",
+        "FLEX"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -324,8 +401,32 @@
           15.3
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Browns D/ST",
+          "Bench",
+          14.8
+        ],
+        [
+          "Woody Marks",
+          "Bench",
+          9.5
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "RB",
+        "TE",
+        "WR/TE",
+        "WR",
+        "QB",
+        "FLEX",
+        "WR",
+        "K",
+        "D/ST"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -350,8 +451,32 @@
           30.04
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Deshaun Watson",
+          "Bench",
+          19.8
+        ],
+        [
+          "Corey Kiner",
+          "Bench",
+          6.15
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "FLEX",
+        "WR",
+        "WR",
+        "RB",
+        "WR/TE",
+        "D/ST",
+        "K",
+        "QB",
+        "TE"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -376,8 +501,32 @@
           17.7
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Jalen Coker",
+          "Bench",
+          29.2
+        ],
+        [
+          "Devaughn Vele",
+          "Bench",
+          11.7
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "WR/TE",
+        "WR",
+        "WR",
+        "RB",
+        "TE",
+        "FLEX",
+        "RB",
+        "K",
+        "QB",
+        "D/ST"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -402,8 +551,32 @@
           17.72
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Steelers D/ST",
+          "Bench",
+          32.9
+        ],
+        [
+          "Chris Godwin Jr.",
+          "Bench",
+          8.9
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "WR",
+        "WR",
+        "RB",
+        "RB",
+        "FLEX",
+        "TE",
+        "D/ST",
+        "K",
+        "WR/TE",
+        "QB"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -428,8 +601,32 @@
           20.4
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Rome Odunze",
+          "Bench",
+          28.7
+        ],
+        [
+          "Adonai Mitchell",
+          "Bench",
+          17.5
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "WR",
+        "QB",
+        "WR",
+        "TE",
+        "D/ST",
+        "RB",
+        "K",
+        "WR/TE",
+        "FLEX"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -454,8 +651,32 @@
           23.1
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Justice Hill",
+          "Bench",
+          15.3
+        ],
+        [
+          "Aaron Jones Sr.",
+          "Bench",
+          14.9
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "WR/TE",
+        "WR",
+        "FLEX",
+        "WR",
+        "RB",
+        "TE",
+        "D/ST",
+        "RB",
+        "K",
+        "QB"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -480,8 +701,32 @@
           21.94
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Travis Etienne Jr.",
+          "Bench",
+          13.4
+        ],
+        [
+          "Jordan Love",
+          "Bench",
+          10.72
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "FLEX",
+        "WR",
+        "WR/TE",
+        "QB",
+        "TE",
+        "WR",
+        "D/ST",
+        "RB",
+        "K"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -506,8 +751,32 @@
           20.4
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Fernando Mendoza",
+          "Bench",
+          14.76
+        ],
+        [
+          "Tyler Warren",
+          "Bench",
+          12.3
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "WR",
+        "RB",
+        "RB",
+        "WR/TE",
+        "QB",
+        "FLEX",
+        "D/ST",
+        "WR",
+        "TE",
+        "K"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 12,
@@ -532,8 +801,32 @@
           18
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Tre' Harris",
+          "Bench",
+          11.7
+        ],
+        [
+          "Mike Evans",
+          "Bench",
+          5.9
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "RB",
+        "WR",
+        "WR",
+        "WR/TE",
+        "K",
+        "FLEX",
+        "QB",
+        "D/ST",
+        "TE"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -558,8 +851,32 @@
           21.63
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Aaron Jones Sr.",
+          "Bench",
+          12.05
+        ],
+        [
+          "Konata Mumpfield",
+          "Bench",
+          8.39
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "WR/TE",
+        "WR",
+        "FLEX",
+        "WR",
+        "RB",
+        "TE",
+        "D/ST",
+        "RB",
+        "K",
+        "QB"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -584,8 +901,32 @@
           15.06
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Mike Evans",
+          "Bench",
+          14.82
+        ],
+        [
+          "Tee Higgins",
+          "Bench",
+          14.06
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "RB",
+        "WR",
+        "WR",
+        "WR/TE",
+        "K",
+        "FLEX",
+        "QB",
+        "D/ST",
+        "TE"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -610,10 +951,34 @@
           14.09
         ]
       ],
-      "bench_top": [],
+      "bench_top": [
+        [
+          "Matthew Stafford",
+          "Bench",
+          15.1
+        ],
+        [
+          "Josh Cameron",
+          "Bench",
+          10.84
+        ]
+      ],
       "zero_starter_projections": [
         "Jack Bech"
-      ]
+      ],
+      "starter_slots": [
+        "WR/TE",
+        "RB",
+        "WR",
+        "D/ST",
+        "WR",
+        "QB",
+        "RB",
+        "TE",
+        "K",
+        "FLEX"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -638,12 +1003,36 @@
           13.89
         ]
       ],
-      "bench_top": [],
+      "bench_top": [
+        [
+          "Jayden Daniels",
+          "Bench",
+          28.2
+        ],
+        [
+          "Kenny Gainwell",
+          "Bench",
+          9.66
+        ]
+      ],
       "zero_starter_projections": [
         "Ashton Jeanty",
         "Matt Gay",
         "Jets D/ST"
-      ]
+      ],
+      "starter_slots": [
+        "RB",
+        "RB",
+        "TE",
+        "WR/TE",
+        "WR",
+        "QB",
+        "FLEX",
+        "WR",
+        "K",
+        "D/ST"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -668,8 +1057,32 @@
           15.21
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Chiefs D/ST",
+          "Bench",
+          8.74
+        ],
+        [
+          "Xavier Hutchinson",
+          "Bench",
+          6.56
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "TE",
+        "QB",
+        "FLEX",
+        "K",
+        "D/ST",
+        "RB",
+        "WR",
+        "WR/TE",
+        "WR"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -694,8 +1107,32 @@
           14.93
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Shedeur Sanders",
+          "Bench",
+          15.67
+        ],
+        [
+          "Austin Ekeler",
+          "Bench",
+          11.27
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "FLEX",
+        "RB",
+        "QB",
+        "TE",
+        "WR",
+        "D/ST",
+        "WR/TE",
+        "WR",
+        "K",
+        "RB"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -720,8 +1157,32 @@
           17.1
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Baker Mayfield",
+          "Bench",
+          20.82
+        ],
+        [
+          "Jadarian Price",
+          "Bench",
+          12.95
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "FLEX",
+        "WR",
+        "WR",
+        "RB",
+        "WR/TE",
+        "K",
+        "QB",
+        "D/ST",
+        "TE"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -746,8 +1207,33 @@
           20.96
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Joe Milton III",
+          "Bench",
+          19.36
+        ],
+        [
+          "Jordan Mason",
+          "Bench",
+          12.41
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "RB",
+        "WR/TE",
+        "QB",
+        "WR",
+        "TE",
+        "FLEX",
+        "D/ST",
+        "RB",
+        "WR"
+      ],
+      "absent_expected_slots": [
+        "K"
+      ]
     },
     {
       "week": 13,
@@ -772,11 +1258,35 @@
           14.69
         ]
       ],
-      "bench_top": [],
+      "bench_top": [
+        [
+          "Jordan Love",
+          "Bench",
+          20.8
+        ],
+        [
+          "DeMario Douglas",
+          "Bench",
+          7.81
+        ]
+      ],
       "zero_starter_projections": [
         "Parker Washington",
         "Jason Sanders"
-      ]
+      ],
+      "starter_slots": [
+        "FLEX",
+        "RB",
+        "WR",
+        "WR/TE",
+        "QB",
+        "TE",
+        "WR",
+        "D/ST",
+        "RB",
+        "K"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -801,8 +1311,32 @@
           17.21
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Brian Thomas Jr.",
+          "Bench",
+          7.85
+        ],
+        [
+          "Tank Dell",
+          "Bench",
+          7.58
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "WR",
+        "RB",
+        "FLEX",
+        "WR",
+        "QB",
+        "RB",
+        "D/ST",
+        "WR/TE",
+        "TE",
+        "K"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -827,10 +1361,34 @@
           18.92
         ]
       ],
-      "bench_top": [],
+      "bench_top": [
+        [
+          "Bo Nix",
+          "Bench",
+          18.59
+        ],
+        [
+          "Rico Dowdle",
+          "Bench",
+          8.78
+        ]
+      ],
       "zero_starter_projections": [
         "Spencer Shrader"
-      ]
+      ],
+      "starter_slots": [
+        "WR",
+        "WR",
+        "RB",
+        "TE",
+        "FLEX",
+        "RB",
+        "K",
+        "WR/TE",
+        "QB",
+        "D/ST"
+      ],
+      "absent_expected_slots": []
     },
     {
       "week": 13,
@@ -855,8 +1413,32 @@
           16.4
         ]
       ],
-      "bench_top": [],
-      "zero_starter_projections": []
+      "bench_top": [
+        [
+          "Dylan Sampson",
+          "Bench",
+          9.85
+        ],
+        [
+          "Jaylen Wright",
+          "Bench",
+          8.52
+        ]
+      ],
+      "zero_starter_projections": [],
+      "starter_slots": [
+        "WR",
+        "WR",
+        "RB",
+        "RB",
+        "FLEX",
+        "D/ST",
+        "TE",
+        "K",
+        "WR/TE",
+        "QB"
+      ],
+      "absent_expected_slots": []
     }
   ],
   "matchups": [
