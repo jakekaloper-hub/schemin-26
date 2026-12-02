@@ -1,0 +1,122 @@
+{
+  "parent": "2fd5a16b46bca98312a38c2b9f22c00f072b8d63",
+  "reservation": 7335687260,
+  "status": "CANDIDATE_NOT_APPROVED",
+  "option": "templeHero=1&templeImmersion=1&templeForest=1&templeMasonry=1&templeCascade=1&templeLandscape=1",
+  "sourceHashes": {
+    "three-world.mjs": "76281340f921d85b6137d535a801aef63a15e0286dcc35fb31aa68d6a0fed619",
+    "app.mjs": "a6bc13e1d277eed2a20a7a06b8e991b6f364ae944dbe47fd2320cded050db00f",
+    "tests/temple-location-immersion.test.mjs": "efc84d4acf456fd41dc48d09417af7d24ee61178952ccf40fd0cce8a11f56b52",
+    "tools/temple-hero-comparison.mjs": "801d845e1f43b31dd234f5f3a3b1c98a7ca6093a644dbc52a15610beb12123ed",
+    "tools/webgl2-journey-smoke.mjs": "9d135f1b6ed940aacbea29afbd99b41fa656a52e998792e911fbebc9de6d7e96"
+  },
+  "manifestSha256": "ee1e4f6e69dd2fcf0b80708e8b096fe320c881192405cee2481e96adba7e18ec",
+  "observerSha256": "fefdac444bb375adc73a8c542911056f5841ea757d6e3f0943c51c50d6563a08",
+  "observerBytes": 3301545,
+  "originalJPEGs": 0,
+  "tests": {
+    "renderer": 905,
+    "audience": 76,
+    "python": 17,
+    "targetedImmersion": 5
+  },
+  "desktop": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "templeImmersion": true,
+    "templeHero": true,
+    "sourceRevision": "2fd5a16b46bca98312a38c2b9f22c00f072b8d63",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 336,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": null,
+    "displayDensityObservations": [],
+    "candidateCaptures": [],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "mobileEmulation": {
+    "result": "WEBGL2_JOURNEY_SMOKE_PASS",
+    "templeImmersion": true,
+    "templeHero": true,
+    "sourceRevision": "2fd5a16b46bca98312a38c2b9f22c00f072b8d63",
+    "renderer": "three-webgl2",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "frames": 367,
+    "places": 23,
+    "jacksonHistory": 1,
+    "weather": "GLOBAL_CALM",
+    "ordinaryWaterAdvanced": true,
+    "historicalPause": true,
+    "explicitPause": true,
+    "sourceUnchanged": true,
+    "historyReaderOwnership": {
+      "syntheticFallbackDenied": true,
+      "activeReaderReentryDenied": true,
+      "triggerFocusRestored": true,
+      "privateEditionExercised": false
+    },
+    "browserExceptions": 0,
+    "consoleErrors": 0,
+    "externalRequests": 0,
+    "mobileTouchEmulation": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "touchPoints": 2,
+        "coarse": true
+      },
+      "tappedControls": [
+        "#motionToggle",
+        "#placesToggle",
+        "[data-place=\"LOC-COUNTRY-CLUB-JACKSON\"]",
+        "#openHistory",
+        "#historyBack",
+        "#inspectorWorld",
+        "#placesToggle",
+        "[data-place=\"LOC-TDS-WATERFALL-TEMPLE\"]",
+        "#inspectorWorld",
+        "#infoToggle",
+        "#demoLoss",
+        "#infoClose",
+        "#motionToggle"
+      ],
+      "physicalPhoneTest": false
+    },
+    "displayDensityObservations": [],
+    "candidateCaptures": [],
+    "temporalCaptures": [],
+    "wetlandsTemporalCaptures": [],
+    "wetlandsCloseupCaptures": [],
+    "atlasViewCaptures": []
+  },
+  "visualInspection": {
+    "method": "inspected four actual GPU PNGs at 850px resized copies, paired same pose and time",
+    "assessment": "Wooded shoulders and floor vegetation improve enclosure and reduce empty foreground; no meaningful whole-scene realism milestone. Core architecture still looks like toy blocks, cliff is visibly an isolated stacked rock prop, channel terminates abruptly, large roof plane and sparse forest remain. Need a different source-bound architectural and escarpment mesh production method, not more incremental foliage or shader work.",
+    "independentAcceptance": false,
+    "publicationAuthorized": false,
+    "rolloutAuthorized": false,
+    "physicalPhoneTest": false,
+    "frameTimeMeasured": false
+  },
+  "sourceAuthority": "CARD.json and structural plate, no approved exact architectural geometry; new candidate terrain outside core only",
+  "assetProvenance": "authored procedural instanced geometry, pinned Three.js; no imported assets, no Blender executable found",
+  "bullpen": "inline contracts, no independent execution or review claimed"
+}

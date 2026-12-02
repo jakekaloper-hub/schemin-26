@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as THREE from '../vendor/three.module.js';
-import {templeImmersionActive,templeImmersionGround,buildTempleImmersion} from '../three-world.mjs';
+import {templeImmersionActive,templeImmersionGround,templeLandscapeGround,buildTempleImmersion} from '../three-world.mjs';
 const id='LOC-TDS-WATERFALL-TEMPLE',anchor=[-36,4,42],cam={target:[-36,7,42],distance:25};
 test('opt-in, selected source place and close camera alone enable the separate context',()=>{
  assert.equal(templeImmersionActive(true,id,cam,anchor),true);
@@ -45,4 +45,20 @@ test('woodland candidate replaces near primitive crowns with reusable leaf and b
  }
  assert.deepEqual(candidate.anchor,baseline.anchor);
  baseline.dispose();candidate.dispose();assert.equal(site.parent,null);
+});
+
+test('landscape option keeps core, adds continuous shoulders and grounded instanced understory without mutating shared source',()=>{
+ const site=new THREE.Group();site.name=id;site.position.set(...anchor);
+ for(let x=-6;x<=6;x++)for(let z=-6;z<=6;z++)assert.equal(templeLandscapeGround(x,z,-.25),templeImmersionGround(x,z,-.25));
+ assert.ok(templeLandscapeGround(-13,-9,0)>templeImmersionGround(-13,-9,0)+3);
+ const a=buildTempleImmersion(THREE,site,()=>3.75,null,null,true);
+ const b=buildTempleImmersion(THREE,site,()=>3.75,null,null,true,true);
+ const name='Candidate clustered three-dimensional woodland understory',m=b.root.getObjectByName(name);
+ assert.equal(a.root.getObjectByName(name),undefined);
+ assert.ok(m.count>200&&m.count<550);assert.deepEqual(b.anchor,a.anchor);
+ const matrix=new THREE.Matrix4(),v=new THREE.Vector3();
+ for(let i=0;i<m.count;i++){m.getMatrixAt(i,matrix);v.setFromMatrixPosition(matrix);assert.ok(Math.abs(v.y-b.ground(v.x,v.z)+.035)<.0001);assert.ok(Math.hypot(v.x,v.z)>=9.199);}
+ assert.ok(m.geometry.attributes.position.array.every(Number.isFinite));
+ assert.equal(site.parent,null);assert.deepEqual(b.root.userData.routeIds,[]);
+ a.dispose();b.dispose();
 });

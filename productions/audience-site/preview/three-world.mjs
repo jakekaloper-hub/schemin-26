@@ -350,7 +350,7 @@ export function templeImmersionGround(x,z,coreHeight){
  return coreHeight*(1-blend)+outer*blend;
 }
 // Reusable source-bound candidate woodland assets; no canonical trees or routes inferred.
-export function buildTempleWoodlandTemplates(THREE,seed=306){
+export function buildTempleWoodlandTemplates(THREE,seed=306,landscape=false){
  let state=seed>>>0;const rnd=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296;};
  const wood=[],leaf=[],rock=[];
  const V=(x,y,z)=>new THREE.Vector3(x,y,z);
@@ -379,7 +379,7 @@ export function buildTempleWoodlandTemplates(THREE,seed=306){
    for(let j=0;j<20;j++){
     const phi=rnd()*Math.PI*2,r=Math.sqrt(rnd())*.115;
     const center=tip.clone().add(V(Math.cos(phi)*r,(rnd()-.5)*.12,Math.sin(phi)*r));
-    blade(center,.014+rnd()*.015,rnd()*Math.PI*2,(rnd()-.5)*.85);
+    blade(center,(landscape?.032:.014)+rnd()*(landscape?.022:.015),rnd()*Math.PI*2,(rnd()-.5)*.85);
    }
   }
  }
@@ -392,10 +392,40 @@ export function buildTempleWoodlandTemplates(THREE,seed=306){
  rockGeometry.computeVertexNormals();rockGeometry.computeBoundingSphere();
  return {wood:make(wood),leaf:make(leaf),rock:rockGeometry};
 }
-export function buildTempleImmersion(THREE,site,visualHeight,texture,normalTexture,forest=false){
+// Location-scale relief, not a new canonical terrain surface. Preserve the
+// original core and grade the outer context into continuous wooded shoulders.
+export function templeLandscapeGround(x,z,coreHeight){
+ const original=templeImmersionGround(x,z,coreHeight);
+ const r=Math.hypot(x,z),t=Math.max(0,Math.min(1,(r-9)/6)),w=t*t*(3-2*t);
+ const gaussian=(a,b,sx,sz)=>Math.exp(-(((x-a)/sx)**2+((z-b)/sz)**2));
+ const ridges=5.4*gaussian(-13,-9,10,11)+4.7*gaussian(13,-9,11,14)+3.2*gaussian(-20,4,10,12);
+ const folds=.65*Math.sin(x*.46+z*.23)+.35*Math.sin(x*.83-z*.36);
+ const approach=1.1*gaussian(0,18,7,12);
+ return original+w*(ridges+folds-approach);
+}
+// A reusable three-dimensional frond mesh; leaflets span alternating sides
+// of curved stems. Instance transforms supply size and varied orientation.
+export function buildTempleUnderstory(THREE){
+ const p=[],col=[],a=new THREE.Color('#38502a'),b=new THREE.Color('#70834b');
+ const tri=(v0,v1,v2,t)=>{for(const v of [v0,v1,v2]){p.push(...v);const c=a.clone().lerp(b,t);col.push(c.r,c.g,c.b);}};
+ for(let j=0;j<8;j++){
+  const angle=j*2.399,dx=Math.cos(angle),dz=Math.sin(angle),sx=-dz,sz=dx;
+  const point=t=>[dx*t*.83,Math.sin(t*2.23)*.64+t*.12,dz*t*.83];
+  for(let i=1;i<12;i++){
+   const t=i/12,base=point(t),next=point(t+.075),width=.24*Math.sin(t*Math.PI)*(.9+.1*Math.sin(j));
+   for(const side of [-1,1]){
+    const tip=[base[0]+sx*width*side+dx*.1,base[1]+.025,base[2]+sz*width*side+dz*.1];
+    const mid=[(base[0]+tip[0])*.5,base[1]+.055,(base[2]+tip[2])*.5];
+    tri(base,tip,mid,t*.7);tri(mid,tip,next,t);
+   }
+  }
+ }
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('color',new THREE.Float32BufferAttribute(col,3));g.computeVertexNormals();g.computeBoundingSphere();return g;
+}
+export function buildTempleImmersion(THREE,site,visualHeight,texture,normalTexture,forest=false,landscape=false){
  const root=new THREE.Group();root.name='Temple location-scale visual context';
  root.userData={visualAuthority:'CANDIDATE_NOT_APPROVED',sourceLocationId:site.name,routeIds:[],principalCharacters:[]};
- const anchor=site.position.clone(),ground=(x,z)=>templeImmersionGround(x,z,Math.hypot(x,z)<16?visualHeight(anchor.x+x,anchor.z+z)-anchor.y:0);
+ const anchor=site.position.clone(),ground=(x,z)=>(landscape?templeLandscapeGround:templeImmersionGround)(x,z,Math.hypot(x,z)<16?visualHeight(anchor.x+x,anchor.z+z)-anchor.y:0);
  const local=new THREE.Group();local.position.copy(anchor);root.add(local);
  const geometry=new THREE.PlaneGeometry(112,112,224,224);geometry.rotateX(-Math.PI/2);
  const pos=geometry.attributes.position,colors=new Float32Array(pos.count*3);
@@ -431,7 +461,7 @@ export function buildTempleImmersion(THREE,site,visualHeight,texture,normalTextu
  trunks.castShadow=true;crowns.castShadow=true;trunks.receiveShadow=true;crowns.receiveShadow=true;local.add(trunks,crowns);
  const ownedGeometries=[],ownedMaterials=[],ownedInstances=[];
  if(forest){
-  const templates=buildTempleWoodlandTemplates(THREE);
+  const templates=buildTempleWoodlandTemplates(THREE,306,landscape);
   const bark=new THREE.MeshStandardMaterial({color:'#ffffff',roughness:.96});
   const leaves=new THREE.MeshStandardMaterial({color:'#ffffff',roughness:.86,side:THREE.DoubleSide});
   const rocks=new THREE.MeshStandardMaterial({color:'#ffffff',roughness:.93,normalMap:normalTexture,normalScale:new THREE.Vector2(.55,.55)});
@@ -443,6 +473,26 @@ export function buildTempleImmersion(THREE,site,visualHeight,texture,normalTextu
    branches.setMatrixAt(i,dummy.matrix);foliage.setMatrixAt(i,dummy.matrix);
    branches.setColorAt(i,c.copy(barkA).lerp(barkB,v.tone));foliage.setColorAt(i,c.copy(leafA).lerp(leafB,v.tone));
   });
+  if(landscape){
+   const frond=buildTempleUnderstory(THREE),mat=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.91,side:THREE.DoubleSide});
+   const placements=[];
+   // Clumped floor vegetation at the base of woods and along the approach.
+   // Keep core source objects and the central arrival corridor unobstructed.
+   for(let j=0;j<110;j++){
+    const angle=rand()*Math.PI*2,r=9.7+rand()*22,x=Math.cos(angle)*r,z=Math.sin(angle)*r;
+    if(z>5&&Math.abs(x-1)<3.1+z*.07)continue;
+    for(let k=0;k<5;k++){const a=rand()*Math.PI*2,d=rand()*2.0,px=x+Math.cos(a)*d,pz=z+Math.sin(a)*d;
+     if(Math.hypot(px,pz)<9.2||(pz>5&&Math.abs(px-1)<3.1+pz*.07))continue;
+     placements.push({x:px,z:pz,size:.45+rand()*.85,rot:rand()*Math.PI*2,tone:rand()});
+    }
+   }
+   const understory=new THREE.InstancedMesh(frond,mat,placements.length);
+   understory.name='Candidate clustered three-dimensional woodland understory';
+   placements.forEach((v,i)=>{
+    dummy.position.set(v.x,ground(v.x,v.z)-.035,v.z);dummy.rotation.set(0,v.rot,0);dummy.scale.set(v.size,v.size*(.72+v.tone*.5),v.size);dummy.updateMatrix();understory.setMatrixAt(i,dummy.matrix);
+   });
+   understory.receiveShadow=true;local.add(understory);ownedInstances.push(understory);ownedGeometries.push(frond);ownedMaterials.push(mat);
+  }
   // Surface-grounded rock clusters in the illustrative outer context only.
   const rockSites=[];
   for(let j=0;j<68;j++){const a=rand()*Math.PI*2,r=14+rand()*17,x=Math.cos(a)*r,z=Math.sin(a)*r;if(z>8&&z<30&&Math.abs(x)<9)continue;rockSites.push({x,z,size:.35+rand()*1.4,rot:rand()*Math.PI*2,tone:rand()});}
@@ -456,7 +506,7 @@ export function buildTempleImmersion(THREE,site,visualHeight,texture,normalTextu
  root.add(site.clone(true));root.visible=false;
  return {root,anchor:anchor.toArray(),ground,treeCount:stands.length,dispose(){for(const g of [geometry,stemGeo,crownGeo,...ownedGeometries])g.dispose();for(const m of [groundMat,stemMat,leafMat,...ownedMaterials])m.dispose();trunks.dispose();crowns.dispose();for(const o of ownedInstances)o.dispose();root.clear();}};
 }
-export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeometry,buildRegionalAssets,buildAtlasSiteAssets=null,atlasSiteIds=[],templeTerrain=false,templeImmersion=false,templeForest=false,onContextLost=()=>{}}={}){
+export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeometry,buildRegionalAssets,buildAtlasSiteAssets=null,atlasSiteIds=[],templeTerrain=false,templeImmersion=false,templeForest=false,templeLandscape=false,onContextLost=()=>{}}={}){
  if(!THREE||typeof buildWorldGeometry!=='function'||typeof buildRegionalAssets!=='function')throw Error('RENDERER_DEPENDENCY_REQUIRED');
  const context=canvas.getContext('webgl2',{alpha:false,antialias:true,powerPreference:'low-power'});
  if(!context)throw Error('WEBGL2_UNAVAILABLE');
@@ -501,8 +551,8 @@ export function createThreeWorldRenderer(THREE,canvas,bindings,{buildWorldGeomet
  const swampHaze=swampSite?createWetlandWaterHaze(THREE):null;
  if(swampHaze)swampSite.group.add(swampHaze);
  const templeSite=regional.locations.find(l=>l.id==='LOC-TDS-WATERFALL-TEMPLE');
- const immersion=templeImmersion&&templeSite?buildTempleImmersion(THREE,templeSite.group,visualTerrainHeight,terrainTexture,terrainNormalTexture,templeForest):null;
- if(immersion){scene.add(immersion.root);const frame=framesBySite[templeSite.id];frame.target=[immersion.anchor[0]-2.7,immersion.anchor[1]+3.0,immersion.anchor[2]+1];frame.distance=25;frame.pitch=.20;frame.yaw=.24;}
+ const immersion=templeImmersion&&templeSite?buildTempleImmersion(THREE,templeSite.group,visualTerrainHeight,terrainTexture,terrainNormalTexture,templeForest,templeLandscape):null;
+ if(immersion){scene.add(immersion.root);const frame=framesBySite[templeSite.id];frame.target=[immersion.anchor[0]-2.7,immersion.anchor[1]+3.0,immersion.anchor[2]+1];frame.distance=templeLandscape?22:25;frame.pitch=templeLandscape?.12:.20;frame.yaw=templeLandscape?.12:.24;}
  const shorelineTexture=createWaterShorelineTexture(THREE,height);
  const oceanMaterial=createBaseWaterMaterial(THREE,shorelineTexture);
  const oceanGeo=new THREE.PlaneGeometry(800,800,70,70),ocean=new THREE.Mesh(oceanGeo,oceanMaterial);ocean.rotation.x=-Math.PI/2;ocean.position.y=-.4;ocean.name='Moving base water';scene.add(ocean);

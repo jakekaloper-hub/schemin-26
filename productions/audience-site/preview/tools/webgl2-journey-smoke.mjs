@@ -169,6 +169,7 @@ async function main(){
  if(process.env.CW_TEMPLE_FOREST==='1')observerUrl.searchParams.set('templeForest','1');
  if(process.env.CW_TEMPLE_MASONRY==='1')observerUrl.searchParams.set('templeMasonry','1');
  if(process.env.CW_TEMPLE_CASCADE==='1')observerUrl.searchParams.set('templeCascade','1');
+ if(process.env.CW_TEMPLE_LANDSCAPE==='1')observerUrl.searchParams.set('templeLandscape','1');
  const navigation=await cdp('Page.navigate',{url:observerUrl.href});
  if(navigation.errorText)throw Error('BROWSER_NAVIGATION_FAILED: '+navigation.errorText);
  const first=await until(async()=>{try{const s=await snapshot();return(s?.stats?.frames>0||s?.fallback)?s:null;}catch{return null;}},'WebGL2 first frame');
