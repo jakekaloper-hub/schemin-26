@@ -95,6 +95,19 @@ class IslandCandidateTest(unittest.TestCase):
         self.assertEqual(len(x["historical_fixture_context"]), 11)
         self.assertFalse(x["publication_eligible"])
 
+    def test_iron_quarry_architecture_feature_binding(self):
+        x = self.q("CAND-POST-IRON-QUARRY::WEST_READY_ROOM")
+        self.assertEqual(x["location"]["feature"]["access"], "CONTESTANT")
+        self.assertEqual(x["location"]["access_status"], "HOLD_RESTRICTED_FEATURE_ACCESS")
+        self.assertEqual(len(x["location"]["architecture"]["features"]), 20)
+        self.assertEqual(len(x["location"]["architecture"]["historical_traces"]), 9)
+        self.assertFalse(x["render_eligible"])
+        with self.assertRaises(ValueError):
+            self.q("CAND-POST-IRON-QUARRY::WEST_READY_ROOM", 2018)
+        historical = self.q("IRON_QUARRY", 2018)
+        self.assertNotIn("architecture", historical["location"])
+        self.assertEqual(len(historical["historical_fixture_context"]), 1)
+
     def test_consumers_same_context(self):
         a = query("CHAMPIONS_WALK", 2026, consumer="MEMO", team_slot=1)
         b = query("CHAMPIONS_WALK", 2026, consumer="NOVEL", team_slot=1)
