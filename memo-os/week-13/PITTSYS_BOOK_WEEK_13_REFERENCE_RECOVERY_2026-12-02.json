@@ -1,0 +1,49 @@
+{
+  "status": "HISTORICAL_VISUAL_REFERENCES_RECOVERED__ORIGINAL_WEEK4_ATTACHMENT_NOT_RECOVERED",
+  "date": "2026-12-02",
+  "scope": "Week 13 production reference recovery only",
+  "local_directory": "/Users/jakekaloper/Developer/ai/schemin-week13-pittsy-references-20261202",
+  "assets": [
+    {
+      "file": "W07_BOOK_EXTERIOR.png",
+      "sha256": "3f0975b173811ce205883db75e9e0e39b7f03e8c7d532618d448ba504006a326",
+      "role": "supplementary exterior close view; local historical folio visually inspected"
+    },
+    {
+      "file": "W09_BOOK_EXTERIOR.png",
+      "sha256": "e0d4aae9395550ee404870c6904b5bffe4dd30a5adeed6b635017a2aefecfa4d",
+      "role": "recommended exterior staging reference; broad view of facade, staircase, bridge, waterfalls, greenery; local historical folio visually inspected"
+    },
+    {
+      "file": "W04_LOCKED_BOOK.png",
+      "sha256": "9a19aaa4705a7a4ca282417aab85b190aa7fcdc917fbb94125611304652c75fa",
+      "role": "locked Week 4 P25 publication raster from FINAL_LOCKED_ASSETS.zip, hash matches embedded publication manifest; institutional design reference"
+    },
+    {
+      "file": "W12_BOOK_FOLIO.png",
+      "sha256": "ada2beae2345e6255c4ba0c27db89bb5b09a48148c33f2466b685c3e798dbfe8",
+      "role": "local historical Week 12 layout and balance continuity; not independent ledger validation"
+    },
+    {
+      "file": "CHAR-PHILLIP-PITTS.png",
+      "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+      "role": "approved current character crop, matches canonical registry"
+    },
+    {
+      "file": "CHAR-ZACH-WILSON.png",
+      "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+      "role": "approved current character crop, matches canonical registry"
+    }
+  ],
+  "missing_original": {
+    "file": "2F86B4D2-3A55-4B85-AB4D-BD05BE208BD7(1).PNG",
+    "sha256": "273932d9b9e3c0eab56e517f663cffce443155cd5eee9c75c2b707bdac0be82b",
+    "status": "No size/hash match in searched source folders/archives; attachment materialization unauthorized."
+  },
+  "constraints": [
+    "Historical CLOSED signage, prices, balances and copy are not current Week 13 data.",
+    "Do not claim exact original Week 4 attachment recovered.",
+    "Do not claim renderer reference binding, independent Umpire approval or permanent Atlas reconciliation.",
+    "Use Week 9 as proposed exterior staging reference with Week 7 and locked Week 4 as corroboration; final reference authority acceptance remains pending."
+  ]
+}
