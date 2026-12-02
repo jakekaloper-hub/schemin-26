@@ -67,6 +67,56 @@ consumption, Fact Lock or final artwork. Existing native proof and production
 acceptance remain under Memo authority.
 
 
+## Final assembly — deterministic PNG-to-PDF (Week 12 recovery)
+
+On macOS, use the existing approved folio inventory as the export input. The
+inventory is an asset handoff, **not a second release registry**. It contains
+`week`, `selected` in numeric folio order, `missing`, and each selected
+entry's `folio`, `filename`, `sha256`, `dimensions`, `bytes`, and
+`status`. Only mark a folio `approved` after actual existing Page Lock and
+independent page-review evidence. Each forward entry must also reference a
+`page_lock_receipt` object with `path` and `sha256`, relative to the approved
+PNG root. The referenced JSON must contain `week`, `folio`, `page_state: LOCKED`,
+`page_sha256`, and exactly two `review_receipts` (visual and mobile); each
+review must bind `decision: PASS`, `page_sha256`, reviewer ID, review time,
+evidence path and evidence SHA-256. This is pre-assembly artifact binding,
+not authentication of reviewers and not the existing final-PDF review.
+Never manufacture these receipts; missing evidence blocks forward assembly.
+The expected week and page count must come from the locked flatplan.
+
+```bash
+python3 memo-os/compile_memo_pdf.py --root /path/to/approved-pngs \
+  --manifest /path/to/asset-inventory.json --week 13 \
+  --expected-pages <locked-count> --output /path/to/new-candidate.pdf
+```
+
+Requires macOS `sips`, `swiftc`, and Python 3.10+. No model, network service
+or third-party dependency is needed. The output and adjacent receipt are
+exclusive new files; the receipt is linked first, so a process interruption
+may leave a receipt without a PDF, never a PDF without a receipt from this
+compiler. Treat an orphan receipt as HOLD and retry with a fresh output name; approved masters are never modified. The compiler
+verifies all selected bytes, exact forward-native geometry, coverage/order,
+draft exclusion, delivery size, exact DCT JPEG identity through actual PDF page resource references,
+uniform blank-source rejection, and rendered source fidelity at full and
+390px widths. It uses the recovered Week 12 compression settings (97, 94,
+90, 85; strict 95,000,000-byte cap). The receipt is technical evidence only,
+not a semantic or visual readability sign-off.
+
+For historical testing ONLY, `--historical-replay` permits recorded selected
+candidates and near-9:16 historical dimensions (0.3% relative tolerance,
+contain-fit without cropping or stretching). The receipt remains HOLD and
+must never replace or promote a publication. See the Week 12 incident
+receipt under `memo-os/incidents/`.
+
+Attach the candidate PDF and receipt to the **existing** release candidate,
+then run the existing independent artifact and editorial release gates
+below. A successful compile cannot change publication status, bypass
+Umpire, or substitute a replay for the actual published bytes.
+
+Run `python3 -m unittest discover -s memo-os/tests -p test_compile_memo_pdf.py -v`.
+The existing Ubuntu guardrail job runs structural regressions; the actual
+native export and rendered-swap/blank tests also have a dedicated macOS CI job.
+
 ## Release-candidate artifact gate (Week 5 learning patch)
 
 **Historical Week 5:** User-confirmed distributed 19-page issue is archived as shipped; do not rewrite or backfill with invented pages. Its visible numbering and provenance issues become future-production regression fixtures.
