@@ -101,3 +101,5 @@ jobs:
           python-version: '3.12'
       - name: Validate postseason location queries, historic cutoffs, and candidate firewall
         run: python planning/postseason/test_postseason_location_context.py
+      - name: Verify Iron Quarry architecture and historical trace binding
+        run: node planning/postseason/test_iron_quarry_architecture.mjs
