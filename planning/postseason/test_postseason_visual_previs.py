@@ -96,5 +96,35 @@ class VisualPrevisTests(unittest.TestCase):
         for i in self.m["issues"]:
             p=i["pages"][0]
             self.assertEqual(compile_memo_postseason_folio(p["folio_id"]),self.hydrate(p["folio_id"]))
+
+    def test_empty_concept_generation_is_not_page_release(self):
+        from compile_postseason_visual_previs import compile_empty_environment_batch, compile_empty_environment_candidate
+        batch = compile_empty_environment_batch()
+        self.assertEqual(len(batch), 35)
+        self.assertEqual(len({x["reference_id"] for x in batch}), 35)
+        for p in batch:
+            self.assertTrue(p["candidate_generation_permitted"])
+            self.assertFalse(p["render_eligible"])
+            self.assertFalse(p["publication_eligible"])
+            self.assertFalse(p["world_writeback"])
+            self.assertTrue(p["private_internal_review_only"])
+            self.assertEqual(p["participants"], [])
+            self.assertIsNone(p["winner"])
+            self.assertIsNone(p["actual_asset"])
+        quarry = compile_empty_environment_candidate("POST-ENV-IQ")
+        self.assertEqual(quarry["shot_id"], "IQ-ESTABLISH-01")
+        self.assertIn("limestone", quarry["prompt"].lower())
+        self.assertIn("No participants", quarry["prompt"])
+        final = compile_empty_environment_candidate("POST-ENV-LF")
+        self.assertTrue(final["private_internal_review_only"])
+        self.assertFalse(final["publication_eligible"])
+
+    def test_empty_concept_unknown_reference_rejected(self):
+        from compile_postseason_visual_previs import compile_empty_environment_candidate
+        with self.assertRaises(ValueError):
+            compile_empty_environment_candidate("UNREGISTERED")
+        with self.assertRaises(ValueError):
+            compile_empty_environment_candidate("POST-ENV-IQ", shot_id="FAKE")
+
 if __name__=="__main__":
     unittest.main(verbosity=2)

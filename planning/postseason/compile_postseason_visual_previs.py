@@ -90,7 +90,60 @@ def compile_folio(folio_id, *, manifest=None, references=None):
             "environment_board": board, "character_reference_authority": "UNBOUND_PENDING_OFFICIAL_PAIRING_AND_APPROVED_SOURCE_BYTES",
             "render_eligible": False, "publication_eligible": False, "world_writeback": False}
 
+
+def compile_empty_environment_candidate(reference_id, *, shot_id=None):
+    """F10 reversible, character-free concept generation. NOT a page render permit."""
+    manifest, refs = load_previs()
+    boards = [b for group in ("arena_boards", "support_boards", "subordinate_boards", "heritage_boards")
+              for b in refs[group] if b["reference_id"] == reference_id]
+    require(len(boards) == 1, "Unknown or duplicate environment candidate")
+    b = boards[0]
+    require(not b["render_eligible"] and not b["publication_eligible"], "Unexpected production authority")
+    if "camera_boards" in b:
+        shots = [s for s in b["camera_boards"] if s["shot_id"] == shot_id] if shot_id else b["camera_boards"][:1]
+        require(len(shots) == 1, "Unknown or ambiguous shot")
+        s = shots[0]
+        require(s["reference_bytes"] is None and not s["render_eligible"], "Unexpected reference approval")
+        prompt = s["empty_reference_prompt"]
+        handle = b["venue_id"]
+        fixed = s["fixed_handles"]
+        shot_id = s["shot_id"]
+    else:
+        require(shot_id is None, "Support board has no camera-shot selector")
+        require(b["reference_bytes"] is None, "Unexpected reference approval")
+        prompt = b["reference_prompt"]
+        handle = b.get("feature_handle") or b.get("location_handle")
+        fixed = [handle]
+    loc = compile_postseason_candidate_packet(handle, 2026, consumer="MEMO")
+    require(not loc["render_eligible"] and not loc["publication_eligible"], "Unexpected location release")
+    require(loc["status"] == "DRAFT_CONTEXT_ONLY", "Location authority changed")
+    return {
+        "schema": "schemin.postseason.empty_environment_concept.v1",
+        "reference_id": reference_id, "shot_id": shot_id, "location_handle": handle,
+        "status": "CANDIDATE_CINEMATIC_REFERENCE_REQUEST",
+        "candidate_generation_permitted": True, "render_eligible": False,
+        "publication_eligible": False, "world_writeback": False,
+        "private_internal_review_only": True,
+        "participants": [], "scores": None, "winner": None, "selected_challenge": None,
+        "source_revision": manifest["source_revision"],
+        "source_pins": manifest["source_pins"], "fixed_feature_handles": fixed,
+        "prompt": prompt + " Hyperrealistic cinematic architectural photography, natural materials and convincing weathered construction; empty environment only. No graphic overlays or legible text. This is a reversible concept, not approved canon.",
+        "actual_asset": None, "approved_reference": False,
+        "required_after_generation": ["ARCHIVE_EXACT_BYTES_AND_SOURCE", "INSPECT_ACTUAL_PIXELS", "ATLAS_AND_VISUAL_APPROVAL_BEFORE_REUSE"],
+        "note": "No official ESPN pairing, production trust enrollment or character mount required for an empty concept. Existing production and championship reveal holds are unchanged."
+    }
+
+def compile_empty_environment_batch():
+    _, refs = load_previs()
+    # Final-field and suite concepts remain internal; no publication or reveal permitted.
+    return [compile_empty_environment_candidate(b["reference_id"])
+            for group in ("arena_boards", "support_boards", "subordinate_boards", "heritage_boards")
+            for b in refs[group]]
+
 if __name__ == "__main__":
+    if "--empty-concepts" in sys.argv:
+        print(json.dumps(compile_empty_environment_batch(), indent=2))
+        raise SystemExit(0)
     m, r = load_previs()
     for i in m["issues"]:
         for p in i["pages"]:
