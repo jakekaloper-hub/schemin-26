@@ -1,0 +1,90 @@
+{
+  "schema": "schemin.postseason.espn_owner_lineage.execution_receipt.v1",
+  "date": "2026-12-03",
+  "tested_commit": "e10092d663601e5fb5d4cf8d14ea081737c486e3",
+  "status": "SOURCE_RECONCILIATION_IMPLEMENTED_LOCAL_TESTS_PASS_REMOTE_CI_PARTIALLY_VERIFIED",
+  "artifact": "planning/postseason/ESPN_OWNER_LINEAGE_2015_2026.proposal.json",
+  "evidence": {
+    "direct_espn": {
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "team_seasons": 72,
+      "completed_historical_current_account_matches": 53,
+      "different_primary_account_rows": 7,
+      "join": "primaryOwner joined to members.id and team.owners; compared exact identifiers in memory; no identifiers stored"
+    },
+    "legacy": {
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "team_seasons": 72,
+      "exact_canonical_full_name_corroborated": 49,
+      "limits": "Flaim owner display-name fields only; direct ESPN raw member endpoints unavailable (401/404); names are not stable account IDs."
+    },
+    "qualification_attribution": {
+      "total": 67,
+      "current_exact_account": 32,
+      "current_legacy_name_corroboration": 21,
+      "legacy_name_variant_unresolved": 3,
+      "legacy_different_reported_owner": 8,
+      "different_direct_account": 3
+    },
+    "championship_records": 11,
+    "current_character_profiles": 12
+  },
+  "validation": {
+    "architecture_checks": 38,
+    "python_tests": 23,
+    "actual_memo_novel_wrapper_parity": 12,
+    "total_executed_checks": 73,
+    "failed": 0,
+    "exit_code": 0,
+    "scope": "Structural checks, source-attribution and historical cutoffs; no independent adjudication of human identity or in-world personal memories."
+  },
+  "remote_ci": [
+    {
+      "name": "Bullpen Runtime CI",
+      "id": 47193836853,
+      "conclusion": "success"
+    },
+    {
+      "name": "Schemin World Engine CI",
+      "id": 47193836889,
+      "conclusion": "success"
+    },
+    {
+      "name": "Championship Island preproduction validation",
+      "id": 47193837102,
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "bullpen": {
+    "director": "The Scout",
+    "actual_consult": "ConsultEngine on connected Mac, local model qwen2.5-coder:7b",
+    "events": 1,
+    "traces": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 17.92,
+    "adjudication": "Retain source consistency, title attribution and temporal validation. Generic response truncated; do not accept suggestion to match every historical owner to a current name or claim raw IDs for legacy years. No separately executed Librarian or independent Umpire review claimed."
+  },
+  "privacy": "Public repository stores derived character IDs, evidence classes and opaque historical group labels only; no raw ESPN member identifiers, login handles, newly disclosed historical owner names, credentials or private payloads.",
+  "holds": [
+    "2015–2020 exact account-ID continuity unavailable; earlier name corroboration is a distinct evidence tier.",
+    "2016–2018 slot 12 historical name spelling variant unconfirmed; three playoff entries including 2017 title withheld from current-character credit.",
+    "Other historical accounts/reported names are not inherited by current characters; different account alone does not prove different human.",
+    "Actual island attendance, room tenure and personal in-world memories remain unapproved; no new principal POVs."
+  ],
+  "next_action": "Reconcile Atlas geography, neutral causeway role transfers, Fortress service access, heritage location siting and Last Field candidate supersession; preserve candidate and technology gates."
+}
