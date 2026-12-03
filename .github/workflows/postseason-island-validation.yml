@@ -115,3 +115,4 @@ jobs:
         run: |
           python planning/postseason/test_capture_postseason_source.py
           node planning/postseason/test_postseason_trusted_evidence.mjs
+          node planning/postseason/test_postseason_gateway_evidence_candidates.mjs

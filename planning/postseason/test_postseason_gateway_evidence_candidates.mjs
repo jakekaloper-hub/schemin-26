@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {prepareEvidenceCandidates} from './postseason_gateway_evidence_candidates.mjs';
+const make=()=>({schema:'schemin.postseason.gateway_observation.v1',source:'DIRECT_ESPN_VIA_EXISTING_DATA_GATEWAY',captured_at:'2026-12-15T12:00:00.000Z',raw_payload_sha256:'a'.repeat(64),signed_evidence:false,release:false,observation:{league_id:'1417621',season:2026,regular_weeks:14,playoff_count:7,reseed:false,team_count:12,current_matchup_period:15,latest_scoring_period:15,qualification:{season:2026,league_id:'1417621',qualification_locked:true,reseed:false,entrants:Array.from({length:7},(_,i)=>({team_id:String(i+1),seed:i+1}))},rounds:[{round:'QF',week:15,pairings:[{fixture_id:'86',home_id:'2',away_id:'7'},{fixture_id:'87',home_id:'3',away_id:'6'},{fixture_id:'88',home_id:'4',away_id:'5'}],result_candidates:[]}],holds:[]}});
+const c=make(),q=prepareEvidenceCandidates(c).qualification,choices={QF:{86:'CAND-POST-IRON-QUARRY',87:'CAND-POST-SALTWIND',88:'CAND-POST-BREAKWATER'}};
+assert.equal(prepareEvidenceCandidates(c).pairings.length,0);
+assert.equal(prepareEvidenceCandidates(c,{qualification_lock:q}).pairings.length,0);
+const p=prepareEvidenceCandidates(c,{qualification_lock:q,venue_assignments:choices});assert.equal(p.pairings.length,1);assert.equal(p.status,'UNSIGNED_CANDIDATES_REQUIRE_CUSTODIAN_ATTESTATION');assert.equal(p.publication_eligible,false);
+const d=make();d.observation.qualification=null;d.observation.rounds=[];d.observation.holds=['WEEK_14_NOT_COMPLETE'];assert.equal(prepareEvidenceCandidates(d).qualification,null);
+assert.throws(()=>prepareEvidenceCandidates(c,{qualification_lock:q,venue_assignments:{QF:{86:'CAND-POST-IRON-QUARRY',87:'CAND-POST-IRON-QUARRY',88:'CAND-POST-BREAKWATER'}}}));
+const f=make();f.observation.current_matchup_period=16;f.observation.latest_scoring_period=16;f.captured_at='2026-12-22T12:00:00.000Z';f.observation.rounds[0].result_candidates=[{fixture_id:'86',home_id:'2',away_id:'7',home_points:120,away_points:90,winner_id:'2',certified_candidate:true,tie_break_evidence:null}];
+assert.equal(prepareEvidenceCandidates(f,{qualification_lock:q,venue_assignments:choices}).results.length,0);
+assert.equal(prepareEvidenceCandidates(f,{qualification_lock:q,pairing_locks:p.pairings}).results.length,1);
+const changed=structuredClone(f);changed.observation.rounds[0].pairings[0].away_id='6';assert.throws(()=>prepareEvidenceCandidates(changed,{qualification_lock:q,pairing_locks:p.pairings}));
+console.log(JSON.stringify({status:'PASS',checks:8,scope:'synthetic gateway-to-unsigned-evidence tests; no actual signed records'}));
