@@ -1,0 +1,3121 @@
+{
+  "schema": "schemin.postseason.memo_complete_issue_previs.v1",
+  "status": "MATCHUP_NEUTRAL_PREPRODUCTION_ONLY",
+  "date": "2026-12-03",
+  "source_revision": "4a845820937e317411d233e26de01caf24ec90e4",
+  "source_pins": [
+    {
+      "path": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+      "git_blob_sha": "1e0aa416e6b880717e73a398a3813a6beb18a34f"
+    },
+    {
+      "path": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+      "git_blob_sha": "726844df0b25f995f24c8955b919e6fe9bcf2c60"
+    },
+    {
+      "path": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+      "git_blob_sha": "394f1d7411d4512d68619adb4e776f87d6ba8dd2"
+    },
+    {
+      "path": "planning/postseason/architecture/CROWN_STAIR.architecture.proposal.json",
+      "git_blob_sha": "904a652bd33c176c7db985e8819119fca16991f1"
+    },
+    {
+      "path": "planning/postseason/architecture/GROVE_STANDARDS.architecture.proposal.json",
+      "git_blob_sha": "4e473a5a26c78dd39afe5b03531e5433198f24c3"
+    },
+    {
+      "path": "planning/postseason/architecture/LAST_FIELD.architecture.proposal.json",
+      "git_blob_sha": "cda3164b370da1a60d049db6ed2d1a3cbebad8bb"
+    },
+    {
+      "path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "git_blob_sha": "097b203e31ac7563a75cfe0c481fb35a04d880ed"
+    },
+    {
+      "path": "planning/postseason/ATLAS_GEOGRAPHY_RECONCILIATION_V2.proposal.json",
+      "git_blob_sha": "489380844dca4412def1e3130cf505887d5762fc"
+    },
+    {
+      "path": "planning/postseason/POSTSEASON_2026_ISLAND_EVENT_CONTRACT.proposal.json",
+      "git_blob_sha": "9913eca9a5f6bd219d3d4261288b1b21a2a419fa"
+    },
+    {
+      "path": "memo-os/cinematography/PRODUCTION_SPECIALIST_REFERENCE_BENCH_V1.json",
+      "git_blob_sha": "10bcad1d357a34ae5c721b8a9262752288b34b52"
+    },
+    {
+      "path": "living-novel/consultants/author-council/_INDEX.md",
+      "git_blob_sha": "eb2b90d1baad62a9275b76d007b96d0fb899f479"
+    }
+  ],
+  "memo_authority": "memo-os/SCHEMIN_26_WEEKLY_MEMO_OS_V5_5_INTEGRATED_PREPRODUCTION_PATCH.md",
+  "reference_registry": "planning/postseason/visual/POSTSEASON_ENVIRONMENT_PREVIS.proposal.json",
+  "issues": [
+    {
+      "week": 15,
+      "round": "QF",
+      "theme": "The crossing and the narrowing field",
+      "issue_status": "MATCHUP_NEUTRAL_CANDIDATE_PREVIS",
+      "cover_lock": null,
+      "official_entrants": null,
+      "official_results": null,
+      "round_fixture_slots": [
+        {
+          "venue_id": "CAND-POST-IRON-QUARRY",
+          "fixture_id": null,
+          "participants": null,
+          "selected_obstacle_id": null,
+          "winner": null
+        },
+        {
+          "venue_id": "CAND-POST-SALTWIND",
+          "fixture_id": null,
+          "participants": null,
+          "selected_obstacle_id": null,
+          "winner": null
+        },
+        {
+          "venue_id": "CAND-POST-BREAKWATER",
+          "fixture_id": null,
+          "participants": null,
+          "selected_obstacle_id": null,
+          "winner": null
+        }
+      ],
+      "pages": [
+        {
+          "role": "COVER",
+          "location_handle": "CAUSEWAY_RIDGE::PUBLIC_PROCESSION",
+          "environment_reference_id": "POST-ENV-CAUSEWAY_RIDGE",
+          "narrative_job": "The crossing and the narrowing field; cover thesis held until editorial lock.",
+          "chapter_beat": "COVER",
+          "fact_dependency": "ISSUE_COVER_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "wide silhouette",
+          "composition": {
+            "foreground": "bridge rail",
+            "midground": "procession route",
+            "background": "nonfinal island skyline"
+          },
+          "art_text_ratio": {
+            "art": 85,
+            "text": 15
+          },
+          "copy_budget_words": 25,
+          "image_tells": "Scale of arrival",
+          "prose_tells": "Opening bracket stakes",
+          "deterministic_data_layer": {
+            "source": "ISSUE_COVER_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W15-P01",
+          "previous": null,
+          "next": "W15-P02"
+        },
+        {
+          "role": "ARRIVAL",
+          "location_handle": "ISLAND_ENTRY_CHECK::ARRIVAL_HALL",
+          "environment_reference_id": "POST-ENV-ISLAND_ENTRY_CHECK",
+          "narrative_job": "Eligibility changes which corridor is accessible; never infer actual travel from seed.",
+          "chapter_beat": "ARRIVAL",
+          "fact_dependency": "QUALIFICATION_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "wide threshold",
+          "composition": {
+            "foreground": "covered approach",
+            "midground": "branching hall",
+            "background": "neutral desks"
+          },
+          "art_text_ratio": {
+            "art": 75,
+            "text": 25
+          },
+          "copy_budget_words": 65,
+          "image_tells": "Distinct admission paths",
+          "prose_tells": "Official eligibility",
+          "deterministic_data_layer": {
+            "source": "QUALIFICATION_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W15-P02",
+          "previous": "W15-P01",
+          "next": "W15-P03"
+        },
+        {
+          "role": "BRACKET",
+          "location_handle": "CAND-POST-BRACKET-COURT::CERTIFIED_DISPLAY",
+          "environment_reference_id": "POST-ENV-CAND-POST-BRACKET-COURT",
+          "narrative_job": "Seven qualifiers, three quarterfinals and one bye after official lock.",
+          "chapter_beat": "BRACKET",
+          "fact_dependency": "QUALIFICATION_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "frontal structured data",
+          "composition": {
+            "foreground": "empty board",
+            "midground": "registrar",
+            "background": "audience recess"
+          },
+          "art_text_ratio": {
+            "art": 40,
+            "text": 60
+          },
+          "copy_budget_words": 45,
+          "image_tells": "Certification ceremony",
+          "prose_tells": "Exact seeded bracket",
+          "deterministic_data_layer": {
+            "source": "QUALIFICATION_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "DATA_DENSITY_PHONE_SCALE_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W15-P03",
+          "previous": "W15-P02",
+          "next": "W15-P04"
+        },
+        {
+          "role": "BYE",
+          "location_handle": "BYE_HOUSE::OBSERVATION_ROOM",
+          "environment_reference_id": "POST-ENV-BYE_HOUSE",
+          "narrative_job": "Actual first seed waits; no fictional first-round win.",
+          "chapter_beat": "BYE",
+          "fact_dependency": "VERIFIED_BYE",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "quiet interior",
+          "composition": {
+            "foreground": "neutral seating",
+            "midground": "physical board",
+            "background": "controlled doorway"
+          },
+          "art_text_ratio": {
+            "art": 70,
+            "text": 30
+          },
+          "copy_budget_words": 75,
+          "image_tells": "Isolation",
+          "prose_tells": "Earned bye and waiting pressure",
+          "deterministic_data_layer": {
+            "source": "VERIFIED_BYE",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W15-P04",
+          "previous": "W15-P03",
+          "next": "W15-P05"
+        },
+        {
+          "role": "OPENING",
+          "location_handle": "CAND-POST-IRON-QUARRY",
+          "environment_reference_id": "POST-ENV-IQ",
+          "narrative_job": "Both principals independently perform the first actual approved drawn phase.",
+          "chapter_beat": "opening",
+          "fact_dependency": "QF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Low threshold opens into cut bowl; western and eastern gates remain opposed.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 80,
+          "image_tells": "Distinct opening motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "QF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "opening",
+          "round": "QF",
+          "arena_node": "IRON_QUARRY",
+          "camera_id": "IQ-ESTABLISH-01",
+          "fixed_feature_handles": [
+            "CAND-POST-IRON-QUARRY::FOUNDING_CUT_FACE",
+            "CAND-POST-IRON-QUARRY::WEST_GATE",
+            "CAND-POST-IRON-QUARRY::EAST_GATE",
+            "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF"
+          ],
+          "stage_position_template": {
+            "name": "opening",
+            "A": [
+              -0.68,
+              -0.52
+            ],
+            "B": [
+              0.68,
+              -0.52
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W15-P05",
+          "previous": "W15-P04",
+          "next": "W15-P06"
+        },
+        {
+          "role": "COUNTERPRESSURE",
+          "location_handle": "CAND-POST-IRON-QUARRY",
+          "environment_reference_id": "POST-ENV-IQ",
+          "narrative_job": "Both personally adapt to opponent and terrain; carry approved consequences forward.",
+          "chapter_beat": "counterpressure",
+          "fact_dependency": "QF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Lateral counterplay on lower shelf, with both equivalent ramp approaches visible.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 90,
+          "image_tells": "Distinct counterpressure motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "QF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "counterpressure",
+          "round": "QF",
+          "arena_node": "IRON_QUARRY",
+          "camera_id": "IQ-TRIAL-04",
+          "fixed_feature_handles": [
+            "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+            "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+            "CAND-POST-IRON-QUARRY::EASTERN_QUARRY_RAMP"
+          ],
+          "stage_position_template": {
+            "name": "counterpressure",
+            "A": [
+              -0.43,
+              0.06
+            ],
+            "B": [
+              0.43,
+              0.06
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W15-P06",
+          "previous": "W15-P05",
+          "next": "W15-P07"
+        },
+        {
+          "role": "DECISIVE",
+          "location_handle": "CAND-POST-IRON-QUARRY",
+          "environment_reference_id": "POST-ENV-IQ",
+          "narrative_job": "Both personally resolve the third drawn phase; official ESPN alone determines outcome.",
+          "chapter_beat": "decisive",
+          "fact_dependency": "QF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Protected floor reverse preserves cut face and gate axis; consequences limited to approved removable apparatus.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 95,
+          "image_tells": "Distinct decisive motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "QF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "decisive",
+          "round": "QF",
+          "arena_node": "IRON_QUARRY",
+          "camera_id": "IQ-FINISH-05",
+          "fixed_feature_handles": [
+            "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+            "CAND-POST-IRON-QUARRY::FOUNDING_CUT_FACE"
+          ],
+          "stage_position_template": {
+            "name": "decisive",
+            "A": [
+              -0.13,
+              0.59
+            ],
+            "B": [
+              0.13,
+              0.59
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "CERTIFIED_ESPN_ONLY",
+          "folio_id": "W15-P07",
+          "previous": "W15-P06",
+          "next": "W15-P08"
+        },
+        {
+          "role": "OPENING",
+          "location_handle": "CAND-POST-SALTWIND",
+          "environment_reference_id": "POST-ENV-SS",
+          "narrative_job": "Both principals independently perform the first actual approved drawn phase.",
+          "chapter_beat": "opening",
+          "fact_dependency": "QF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Inland arcade to elongated sea-facing terrace and paired stairs.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 80,
+          "image_tells": "Distinct opening motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "QF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "opening",
+          "round": "QF",
+          "arena_node": "SALTWIND_STEPS",
+          "camera_id": "SS-ESTABLISH-01",
+          "fixed_feature_handles": [
+            "CAND-POST-SALTWIND::WINDWARD_TERRACE",
+            "CAND-POST-SALTWIND::SEA_FACE",
+            "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND"
+          ],
+          "stage_position_template": {
+            "name": "opening",
+            "A": [
+              -0.68,
+              -0.52
+            ],
+            "B": [
+              0.68,
+              -0.52
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W15-P08",
+          "previous": "W15-P07",
+          "next": "W15-P09"
+        },
+        {
+          "role": "COUNTERPRESSURE",
+          "location_handle": "CAND-POST-SALTWIND",
+          "environment_reference_id": "POST-ENV-SS",
+          "narrative_job": "Both personally adapt to opponent and terrain; carry approved consequences forward.",
+          "chapter_beat": "counterpressure",
+          "fact_dependency": "QF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Side-on protected ascent with equal footing; approved cloth movement shows wind.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 90,
+          "image_tells": "Distinct counterpressure motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "QF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "counterpressure",
+          "round": "QF",
+          "arena_node": "SALTWIND_STEPS",
+          "camera_id": "SS-TRIAL-04",
+          "fixed_feature_handles": [
+            "CAND-POST-SALTWIND::STAIR_LANES",
+            "CAND-POST-SALTWIND::UPPER_COURSE_TURNOUT"
+          ],
+          "stage_position_template": {
+            "name": "counterpressure",
+            "A": [
+              -0.43,
+              0.06
+            ],
+            "B": [
+              0.43,
+              0.06
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W15-P09",
+          "previous": "W15-P08",
+          "next": "W15-P10"
+        },
+        {
+          "role": "DECISIVE",
+          "location_handle": "CAND-POST-SALTWIND",
+          "environment_reference_id": "POST-ENV-SS",
+          "narrative_job": "Both personally resolve the third drawn phase; official ESPN alone determines outcome.",
+          "chapter_beat": "decisive",
+          "fact_dependency": "QF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Level finish terrace, intact parapet and unchanged sea horizon.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 95,
+          "image_tells": "Distinct decisive motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "QF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "decisive",
+          "round": "QF",
+          "arena_node": "SALTWIND_STEPS",
+          "camera_id": "SS-FINISH-05",
+          "fixed_feature_handles": [
+            "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+            "CAND-POST-SALTWIND::WINDWARD_PARAPET"
+          ],
+          "stage_position_template": {
+            "name": "decisive",
+            "A": [
+              -0.13,
+              0.59
+            ],
+            "B": [
+              0.13,
+              0.59
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "CERTIFIED_ESPN_ONLY",
+          "folio_id": "W15-P10",
+          "previous": "W15-P09",
+          "next": "W15-P11"
+        },
+        {
+          "role": "OPENING",
+          "location_handle": "CAND-POST-BREAKWATER",
+          "environment_reference_id": "POST-ENV-BW",
+          "narrative_job": "Both principals independently perform the first actual approved drawn phase.",
+          "chapter_beat": "opening",
+          "fact_dependency": "QF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Raised promenade shows contained basin, paired quays and inland dry court.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 80,
+          "image_tells": "Distinct opening motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "QF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "opening",
+          "round": "QF",
+          "arena_node": "BREAKWATER_GROUNDS",
+          "camera_id": "BW-ESTABLISH-01",
+          "fixed_feature_handles": [
+            "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+            "CAND-POST-BREAKWATER::RAISED_QUAY",
+            "CAND-POST-BREAKWATER::DRY_COURT"
+          ],
+          "stage_position_template": {
+            "name": "opening",
+            "A": [
+              -0.68,
+              -0.52
+            ],
+            "B": [
+              0.68,
+              -0.52
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W15-P11",
+          "previous": "W15-P10",
+          "next": "W15-P12"
+        },
+        {
+          "role": "COUNTERPRESSURE",
+          "location_handle": "CAND-POST-BREAKWATER",
+          "environment_reference_id": "POST-ENV-BW",
+          "narrative_job": "Both personally adapt to opponent and terrain; carry approved consequences forward.",
+          "chapter_beat": "counterpressure",
+          "fact_dependency": "QF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Matched water-to-dry transitions only if actual approved draw requires water; otherwise approved dry configuration.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 90,
+          "image_tells": "Distinct counterpressure motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "QF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "counterpressure",
+          "round": "QF",
+          "arena_node": "BREAKWATER_GROUNDS",
+          "camera_id": "BW-TRIAL-04",
+          "fixed_feature_handles": [
+            "CAND-POST-BREAKWATER::RAISED_QUAY",
+            "CAND-POST-BREAKWATER::TIDE_GATED_BASIN"
+          ],
+          "stage_position_template": {
+            "name": "counterpressure",
+            "A": [
+              -0.43,
+              0.06
+            ],
+            "B": [
+              0.43,
+              0.06
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W15-P12",
+          "previous": "W15-P11",
+          "next": "W15-P13"
+        },
+        {
+          "role": "DECISIVE",
+          "location_handle": "CAND-POST-BREAKWATER",
+          "environment_reference_id": "POST-ENV-BW",
+          "narrative_job": "Both personally resolve the third drawn phase; official ESPN alone determines outcome.",
+          "chapter_beat": "decisive",
+          "fact_dependency": "QF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Dry convergence court and north harbor steps; rescue route remains isolated.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 95,
+          "image_tells": "Distinct decisive motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "QF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "decisive",
+          "round": "QF",
+          "arena_node": "BREAKWATER_GROUNDS",
+          "camera_id": "BW-FINISH-05",
+          "fixed_feature_handles": [
+            "CAND-POST-BREAKWATER::DRY_COURT",
+            "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS"
+          ],
+          "stage_position_template": {
+            "name": "decisive",
+            "A": [
+              -0.13,
+              0.59
+            ],
+            "B": [
+              0.13,
+              0.59
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "CERTIFIED_ESPN_ONLY",
+          "folio_id": "W15-P13",
+          "previous": "W15-P12",
+          "next": "W15-P14"
+        },
+        {
+          "role": "BEACH",
+          "location_handle": "LOSERS_BEACH::SHOREWARD_RECEPTION",
+          "environment_reference_id": "POST-ENV-LOSERS_BEACH",
+          "narrative_job": "Initial nonqualifiers and newly eliminated contenders distinguished; no attendance claim.",
+          "chapter_beat": "BEACH",
+          "fact_dependency": "QF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "shore-level wide",
+          "composition": {
+            "foreground": "promenade",
+            "midground": "reception",
+            "background": "dune backdrop"
+          },
+          "art_text_ratio": {
+            "art": 75,
+            "text": 25
+          },
+          "copy_budget_words": 90,
+          "image_tells": "Arena-to-shore contrast",
+          "prose_tells": "Certified eligibility change",
+          "deterministic_data_layer": {
+            "source": "QF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W15-P14",
+          "previous": "W15-P13",
+          "next": "W15-P15"
+        },
+        {
+          "role": "RECOVERY",
+          "location_handle": "CAND-POST-RECOVERY-HALL::RECEPTION",
+          "environment_reference_id": "POST-ENV-CAND-POST-RECOVERY-HALL",
+          "narrative_job": "Approved fictional aftermath with privacy and continuity.",
+          "chapter_beat": "RECOVERY",
+          "fact_dependency": "QF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "quiet detail",
+          "composition": {
+            "foreground": "neutral threshold",
+            "midground": "waiting passage",
+            "background": "no patient imagery"
+          },
+          "art_text_ratio": {
+            "art": 75,
+            "text": 25
+          },
+          "copy_budget_words": 70,
+          "image_tells": "Stillness after conflict",
+          "prose_tells": "Certified progression and approved consequences",
+          "deterministic_data_layer": {
+            "source": "QF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W15-P15",
+          "previous": "W15-P14",
+          "next": "W15-P16"
+        },
+        {
+          "role": "HISTORY",
+          "location_handle": "MUSEUM_TROPHY_HALL::MATERIAL_ARCHIVE",
+          "environment_reference_id": "POST-ENV-MUSEUM_TROPHY_HALL",
+          "narrative_job": "Historical QF material memory; originals require verified disposition.",
+          "chapter_beat": "HISTORY",
+          "fact_dependency": "HISTORICAL_RECORD",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "gallery wide",
+          "composition": {
+            "foreground": "blank labels",
+            "midground": "archive reference",
+            "background": "worn stone"
+          },
+          "art_text_ratio": {
+            "art": 65,
+            "text": 35
+          },
+          "copy_budget_words": 95,
+          "image_tells": "Material distinctions",
+          "prose_tells": "Documented historic fixtures",
+          "deterministic_data_layer": {
+            "source": "HISTORICAL_RECORD",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W15-P16",
+          "previous": "W15-P15",
+          "next": "W15-P17"
+        },
+        {
+          "role": "SPORTS_DESK",
+          "location_handle": "BROADCAST_HQ::SCORE_REGISTRY",
+          "environment_reference_id": "POST-ENV-BROADCAST_HQ",
+          "narrative_job": "Exact scores and next bracket state from certified data.",
+          "chapter_beat": "SPORTS_DESK",
+          "fact_dependency": "QF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "data-oriented desk",
+          "composition": {
+            "foreground": "neutral registry",
+            "midground": "reserved text",
+            "background": "blank boards"
+          },
+          "art_text_ratio": {
+            "art": 40,
+            "text": 60
+          },
+          "copy_budget_words": 85,
+          "image_tells": "Registrar environment",
+          "prose_tells": "Scores and advancement",
+          "deterministic_data_layer": {
+            "source": "QF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "DATA_DENSITY_PHONE_SCALE_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W15-P17",
+          "previous": "W15-P16",
+          "next": "W15-P18"
+        },
+        {
+          "role": "CLOSING",
+          "location_handle": "TAILGATE_COMMONS::BRACKET_APPROACH",
+          "environment_reference_id": "POST-ENV-TAILGATE_COMMONS",
+          "narrative_job": "Four remaining contenders only after certified quarterfinal outcomes.",
+          "chapter_beat": "CLOSING",
+          "fact_dependency": "QF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "quiet wide court",
+          "composition": {
+            "foreground": "cleared stalls",
+            "midground": "bracket approach",
+            "background": "receding paths"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 45,
+          "image_tells": "Emptying of space",
+          "prose_tells": "Verified next round",
+          "deterministic_data_layer": {
+            "source": "QF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W15-P18",
+          "previous": "W15-P17",
+          "next": null
+        }
+      ],
+      "production_release": "HOLD_SOURCE_CHARACTER_ENVIRONMENT_ATLAS_TECH_AND_INDEPENDENT_QA"
+    },
+    {
+      "week": 16,
+      "round": "SF",
+      "theme": "The ascent and the clearing",
+      "issue_status": "MATCHUP_NEUTRAL_CANDIDATE_PREVIS",
+      "cover_lock": null,
+      "official_entrants": null,
+      "official_results": null,
+      "round_fixture_slots": [
+        {
+          "venue_id": "CAND-POST-CROWN-STAIR",
+          "fixture_id": null,
+          "participants": null,
+          "selected_obstacle_id": null,
+          "winner": null
+        },
+        {
+          "venue_id": "CAND-POST-GROVE",
+          "fixture_id": null,
+          "participants": null,
+          "selected_obstacle_id": null,
+          "winner": null
+        }
+      ],
+      "pages": [
+        {
+          "role": "COVER",
+          "location_handle": "TAILGATE_COMMONS::STADIUM_WAYFINDING",
+          "environment_reference_id": "POST-ENV-TAILGATE_COMMONS",
+          "narrative_job": "The ascent and clearing contrast; hold final stadium reveal.",
+          "chapter_beat": "COVER",
+          "fact_dependency": "ISSUE_COVER_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "wide divided route",
+          "composition": {
+            "foreground": "blank wayfinding",
+            "midground": "diverging routes",
+            "background": "nonfinal landmarks"
+          },
+          "art_text_ratio": {
+            "art": 85,
+            "text": 15
+          },
+          "copy_budget_words": 25,
+          "image_tells": "Two paths",
+          "prose_tells": "Semifinal stakes",
+          "deterministic_data_layer": {
+            "source": "ISSUE_COVER_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W16-P01",
+          "previous": null,
+          "next": "W16-P02"
+        },
+        {
+          "role": "BRACKET",
+          "location_handle": "CAND-POST-BRACKET-COURT::CERTIFIED_DISPLAY",
+          "environment_reference_id": "POST-ENV-CAND-POST-BRACKET-COURT",
+          "narrative_job": "Four official semifinal contenders and previous certified results.",
+          "chapter_beat": "BRACKET",
+          "fact_dependency": "SF_PAIRING_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "frontal structured data",
+          "composition": {
+            "foreground": "blank panel",
+            "midground": "registrar",
+            "background": "audience recess"
+          },
+          "art_text_ratio": {
+            "art": 40,
+            "text": 60
+          },
+          "copy_budget_words": 45,
+          "image_tells": "Neutral ceremony",
+          "prose_tells": "Official pairing and seeds",
+          "deterministic_data_layer": {
+            "source": "SF_PAIRING_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "DATA_DENSITY_PHONE_SCALE_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W16-P02",
+          "previous": "W16-P01",
+          "next": "W16-P03"
+        },
+        {
+          "role": "RETURN",
+          "location_handle": "CONTENDER_FORTRESS::DEPARTURE_HALL",
+          "environment_reference_id": "POST-ENV-CONTENDER_FORTRESS",
+          "narrative_job": "Actual bye recipient and QF survivors enter semifinal preparation.",
+          "chapter_beat": "RETURN",
+          "fact_dependency": "SF_PAIRING_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "controlled corridor",
+          "composition": {
+            "foreground": "equal thresholds",
+            "midground": "departure path",
+            "background": "private rooms excluded"
+          },
+          "art_text_ratio": {
+            "art": 75,
+            "text": 25
+          },
+          "copy_budget_words": 75,
+          "image_tells": "Preparation space",
+          "prose_tells": "Verified advancement",
+          "deterministic_data_layer": {
+            "source": "SF_PAIRING_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W16-P03",
+          "previous": "W16-P02",
+          "next": "W16-P04"
+        },
+        {
+          "role": "OPENING",
+          "location_handle": "CAND-POST-CROWN-STAIR",
+          "environment_reference_id": "POST-ENV-CS",
+          "narrative_job": "Both principals independently perform the first actual approved drawn phase.",
+          "chapter_beat": "opening",
+          "fact_dependency": "SF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Lower processional court toward crest; retain gates and flanking galleries.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 80,
+          "image_tells": "Distinct opening motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "SF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "opening",
+          "round": "SF",
+          "arena_node": "CROWN_STAIR",
+          "camera_id": "CS-ESTABLISH-01",
+          "fixed_feature_handles": [
+            "CAND-POST-CROWN-STAIR::LOWER_PROCESSIONAL_COURT",
+            "CAND-POST-CROWN-STAIR::CROWN_GATE",
+            "CAND-POST-CROWN-STAIR::CREST_COURT"
+          ],
+          "stage_position_template": {
+            "name": "opening",
+            "A": [
+              -0.68,
+              -0.52
+            ],
+            "B": [
+              0.68,
+              -0.52
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W16-P04",
+          "previous": "W16-P03",
+          "next": "W16-P05"
+        },
+        {
+          "role": "COUNTERPRESSURE",
+          "location_handle": "CAND-POST-CROWN-STAIR",
+          "environment_reference_id": "POST-ENV-CS",
+          "narrative_job": "Both personally adapt to opponent and terrain; carry approved consequences forward.",
+          "chapter_beat": "counterpressure",
+          "fact_dependency": "SF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Side-on paired ascent; contact only on protected level stations.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 90,
+          "image_tells": "Distinct counterpressure motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "SF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "counterpressure",
+          "round": "SF",
+          "arena_node": "CROWN_STAIR",
+          "camera_id": "CS-TRIAL-04",
+          "fixed_feature_handles": [
+            "CAND-POST-CROWN-STAIR::PARALLEL_STAIR_LANES",
+            "CAND-POST-CROWN-STAIR::MID_LEVEL_COURT"
+          ],
+          "stage_position_template": {
+            "name": "counterpressure",
+            "A": [
+              -0.43,
+              0.06
+            ],
+            "B": [
+              0.43,
+              0.06
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W16-P05",
+          "previous": "W16-P04",
+          "next": "W16-P06"
+        },
+        {
+          "role": "DECISIVE",
+          "location_handle": "CAND-POST-CROWN-STAIR",
+          "environment_reference_id": "POST-ENV-CS",
+          "narrative_job": "Both personally resolve the third drawn phase; official ESPN alone determines outcome.",
+          "chapter_beat": "decisive",
+          "fact_dependency": "SF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "High protected crest court beyond neutral gate; original masonry intact.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 95,
+          "image_tells": "Distinct decisive motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "SF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "decisive",
+          "round": "SF",
+          "arena_node": "CROWN_STAIR",
+          "camera_id": "CS-FINISH-05",
+          "fixed_feature_handles": [
+            "CAND-POST-CROWN-STAIR::CROWN_GATE",
+            "CAND-POST-CROWN-STAIR::CREST_COURT"
+          ],
+          "stage_position_template": {
+            "name": "decisive",
+            "A": [
+              -0.13,
+              0.59
+            ],
+            "B": [
+              0.13,
+              0.59
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "CERTIFIED_ESPN_ONLY",
+          "folio_id": "W16-P06",
+          "previous": "W16-P05",
+          "next": "W16-P07"
+        },
+        {
+          "role": "OPENING",
+          "location_handle": "CAND-POST-GROVE",
+          "environment_reference_id": "POST-ENV-GS",
+          "narrative_job": "Both principals independently perform the first actual approved drawn phase.",
+          "chapter_beat": "opening",
+          "fact_dependency": "SF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Canopy-framed clearing and low stone paths; paired entrances.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 80,
+          "image_tells": "Distinct opening motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "SF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "opening",
+          "round": "SF",
+          "arena_node": "GROVE_STANDARDS",
+          "camera_id": "GS-ESTABLISH-01",
+          "fixed_feature_handles": [
+            "CAND-POST-GROVE::CANOPY_RING",
+            "CAND-POST-GROVE::STANDARD_CLEARING",
+            "CAND-POST-GROVE::ROOT_EXCLUSION_EDGE"
+          ],
+          "stage_position_template": {
+            "name": "opening",
+            "A": [
+              -0.68,
+              -0.52
+            ],
+            "B": [
+              0.68,
+              -0.52
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W16-P07",
+          "previous": "W16-P06",
+          "next": "W16-P08"
+        },
+        {
+          "role": "COUNTERPRESSURE",
+          "location_handle": "CAND-POST-GROVE",
+          "environment_reference_id": "POST-ENV-GS",
+          "narrative_job": "Both personally adapt to opponent and terrain; carry approved consequences forward.",
+          "chapter_beat": "counterpressure",
+          "fact_dependency": "SF_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Eye-level matched sightlines through removable partitions; protected roots unchanged.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 90,
+          "image_tells": "Distinct counterpressure motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "SF_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "counterpressure",
+          "round": "SF",
+          "arena_node": "GROVE_STANDARDS",
+          "camera_id": "GS-TRIAL-04",
+          "fixed_feature_handles": [
+            "CAND-POST-GROVE::OUTER_FOREST_LANES",
+            "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE"
+          ],
+          "stage_position_template": {
+            "name": "counterpressure",
+            "A": [
+              -0.43,
+              0.06
+            ],
+            "B": [
+              0.43,
+              0.06
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W16-P08",
+          "previous": "W16-P07",
+          "next": "W16-P09"
+        },
+        {
+          "role": "DECISIVE",
+          "location_handle": "CAND-POST-GROVE",
+          "environment_reference_id": "POST-ENV-GS",
+          "narrative_job": "Both personally resolve the third drawn phase; official ESPN alone determines outcome.",
+          "chapter_beat": "decisive",
+          "fact_dependency": "SF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Open standards clearing, both protagonists acting personally.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 95,
+          "image_tells": "Distinct decisive motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "SF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "decisive",
+          "round": "SF",
+          "arena_node": "GROVE_STANDARDS",
+          "camera_id": "GS-FINISH-05",
+          "fixed_feature_handles": [
+            "CAND-POST-GROVE::STANDARD_CLEARING",
+            "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY"
+          ],
+          "stage_position_template": {
+            "name": "decisive",
+            "A": [
+              -0.13,
+              0.59
+            ],
+            "B": [
+              0.13,
+              0.59
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "CERTIFIED_ESPN_ONLY",
+          "folio_id": "W16-P09",
+          "previous": "W16-P08",
+          "next": "W16-P10"
+        },
+        {
+          "role": "BEACH",
+          "location_handle": "BEACH_PAVILIONS::COMMON_TAVERN",
+          "environment_reference_id": "POST-ENV-BEACH_PAVILIONS",
+          "narrative_job": "Shoreward ensemble after semifinals; never infer hotel bookings.",
+          "chapter_beat": "BEACH",
+          "fact_dependency": "SF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "quiet communal wide",
+          "composition": {
+            "foreground": "shared tables",
+            "midground": "doorway",
+            "background": "modest shore"
+          },
+          "art_text_ratio": {
+            "art": 75,
+            "text": 25
+          },
+          "copy_budget_words": 90,
+          "image_tells": "Community contrast",
+          "prose_tells": "Certified elimination",
+          "deterministic_data_layer": {
+            "source": "SF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W16-P10",
+          "previous": "W16-P09",
+          "next": "W16-P11"
+        },
+        {
+          "role": "HISTORY",
+          "location_handle": "CHAMPIONS_WALK::SUCCESSION_CORRIDOR",
+          "environment_reference_id": "POST-ENV-CHAMPIONS_WALK",
+          "narrative_job": "Eleven past titles only; no recognizable Last Field art before reveal.",
+          "chapter_beat": "HISTORY",
+          "fact_dependency": "HISTORICAL_RECORD",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "long processional corridor",
+          "composition": {
+            "foreground": "blank plaque mounts",
+            "midground": "stone bays",
+            "background": "museum approach"
+          },
+          "art_text_ratio": {
+            "art": 70,
+            "text": 30
+          },
+          "copy_budget_words": 100,
+          "image_tells": "Accumulated heritage",
+          "prose_tells": "Historical title records",
+          "deterministic_data_layer": {
+            "source": "HISTORICAL_RECORD",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W16-P11",
+          "previous": "W16-P10",
+          "next": "W16-P12"
+        },
+        {
+          "role": "RECOVERY",
+          "location_handle": "CAND-POST-RECOVERY-HALL::RECEPTION",
+          "environment_reference_id": "POST-ENV-CAND-POST-RECOVERY-HALL",
+          "narrative_job": "Supervised fictional consequences, no real injuries or private camera.",
+          "chapter_beat": "RECOVERY",
+          "fact_dependency": "SF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "controlled detail",
+          "composition": {
+            "foreground": "neutral entrance",
+            "midground": "waiting recess",
+            "background": "restrained light"
+          },
+          "art_text_ratio": {
+            "art": 75,
+            "text": 25
+          },
+          "copy_budget_words": 65,
+          "image_tells": "Aftermath through space",
+          "prose_tells": "Certified survivor status",
+          "deterministic_data_layer": {
+            "source": "SF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W16-P12",
+          "previous": "W16-P11",
+          "next": "W16-P13"
+        },
+        {
+          "role": "SPORTS_DESK",
+          "location_handle": "BROADCAST_HQ::SCORE_REGISTRY",
+          "environment_reference_id": "POST-ENV-BROADCAST_HQ",
+          "narrative_job": "Exact semifinal results and official final pairing.",
+          "chapter_beat": "SPORTS_DESK",
+          "fact_dependency": "SF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "data-oriented desk",
+          "composition": {
+            "foreground": "registry",
+            "midground": "reserved text area",
+            "background": "blank board"
+          },
+          "art_text_ratio": {
+            "art": 40,
+            "text": 60
+          },
+          "copy_budget_words": 80,
+          "image_tells": "Neutral records",
+          "prose_tells": "Certified finalist identities",
+          "deterministic_data_layer": {
+            "source": "SF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "DATA_DENSITY_PHONE_SCALE_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W16-P13",
+          "previous": "W16-P12",
+          "next": "W16-P14"
+        },
+        {
+          "role": "CLOSING",
+          "location_handle": "CHAMPIONS_WALK::MUSEUM_THRESHOLD",
+          "environment_reference_id": "POST-ENV-CHAMPIONS_WALK",
+          "narrative_job": "Anticipate the final without prematurely displaying its venue or winner.",
+          "chapter_beat": "CLOSING",
+          "fact_dependency": "SF_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "restrained threshold",
+          "composition": {
+            "foreground": "museum doorway",
+            "midground": "corridor",
+            "background": "no final gate"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 45,
+          "image_tells": "Anticipation",
+          "prose_tells": "Finalists only",
+          "deterministic_data_layer": {
+            "source": "SF_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W16-P14",
+          "previous": "W16-P13",
+          "next": null
+        }
+      ],
+      "production_release": "HOLD_SOURCE_CHARACTER_ENVIRONMENT_ATLAS_TECH_AND_INDEPENDENT_QA"
+    },
+    {
+      "week": 17,
+      "round": "FINAL",
+      "theme": "The Last Field and the enduring record",
+      "issue_status": "MATCHUP_NEUTRAL_CANDIDATE_PREVIS",
+      "cover_lock": null,
+      "official_entrants": null,
+      "official_results": null,
+      "round_fixture_slots": [
+        {
+          "venue_id": "CAND-POST-LAST-FIELD",
+          "fixture_id": null,
+          "participants": null,
+          "selected_obstacle_id": null,
+          "winner": null
+        }
+      ],
+      "pages": [
+        {
+          "role": "COVER",
+          "location_handle": "CAND-POST-LAST-FIELD",
+          "environment_reference_id": "POST-ENV-LF",
+          "narrative_job": "Championship cover only after finalists, reveal and editorial lock; winner not assumed.",
+          "chapter_beat": "COVER",
+          "fact_dependency": "FINAL_PAIRING_AND_REVEAL_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "monumental wide oval",
+          "composition": {
+            "foreground": "founding gates",
+            "midground": "protected field",
+            "background": "neutral crest"
+          },
+          "art_text_ratio": {
+            "art": 85,
+            "text": 15
+          },
+          "copy_budget_words": 25,
+          "image_tells": "Singular permanent architecture",
+          "prose_tells": "Evidence-supported cover thesis",
+          "deterministic_data_layer": {
+            "source": "FINAL_PAIRING_AND_REVEAL_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W17-P01",
+          "previous": null,
+          "next": "W17-P02"
+        },
+        {
+          "role": "PROCESSION",
+          "location_handle": "CHAMPIONS_WALK::FINAL_APPROACH",
+          "environment_reference_id": "POST-ENV-CHAMPIONS_WALK",
+          "narrative_job": "Authorized finalist procession into championship precinct.",
+          "chapter_beat": "PROCESSION",
+          "fact_dependency": "FINAL_PAIRING_AND_REVEAL_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "long-axis wide",
+          "composition": {
+            "foreground": "historic corridor",
+            "midground": "controlled threshold",
+            "background": "approved view"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 65,
+          "image_tells": "Heritage continuity",
+          "prose_tells": "Verified finalists",
+          "deterministic_data_layer": {
+            "source": "FINAL_PAIRING_AND_REVEAL_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W17-P02",
+          "previous": "W17-P01",
+          "next": "W17-P03"
+        },
+        {
+          "role": "HERITAGE",
+          "location_handle": "MUSEUM_TROPHY_HALL::TITLE_GALLERY",
+          "environment_reference_id": "POST-ENV-MUSEUM_TROPHY_HALL",
+          "narrative_job": "Eleven past championships, including retired owners; no 2026 title until certification.",
+          "chapter_beat": "HERITAGE",
+          "fact_dependency": "HISTORICAL_RECORD",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "gallery medium-wide",
+          "composition": {
+            "foreground": "blank label mounts",
+            "midground": "record wall",
+            "background": "archive threshold"
+          },
+          "art_text_ratio": {
+            "art": 60,
+            "text": 40
+          },
+          "copy_budget_words": 105,
+          "image_tells": "Physical history",
+          "prose_tells": "Accurate titles and owner evidence tiers",
+          "deterministic_data_layer": {
+            "source": "HISTORICAL_RECORD",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W17-P03",
+          "previous": "W17-P02",
+          "next": "W17-P04"
+        },
+        {
+          "role": "PREPARATION",
+          "location_handle": "CAND-POST-LAST-FIELD::WEST_READY_ROOM",
+          "environment_reference_id": "POST-ENV-LF",
+          "narrative_job": "Matched private preparation with actual references and authorization.",
+          "chapter_beat": "PREPARATION",
+          "fact_dependency": "FINAL_PAIRING_AND_REVEAL_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "interior medium-wide",
+          "composition": {
+            "foreground": "private threshold",
+            "midground": "equal chamber",
+            "background": "original gate direction"
+          },
+          "art_text_ratio": {
+            "art": 75,
+            "text": 25
+          },
+          "copy_budget_words": 75,
+          "image_tells": "Neutral preparation",
+          "prose_tells": "Actual matchup context",
+          "deterministic_data_layer": {
+            "source": "FINAL_PAIRING_AND_REVEAL_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W17-P04",
+          "previous": "W17-P03",
+          "next": "W17-P05"
+        },
+        {
+          "role": "OPENING",
+          "location_handle": "CAND-POST-LAST-FIELD",
+          "environment_reference_id": "POST-ENV-LF",
+          "narrative_job": "Both principals independently perform the first actual approved drawn phase.",
+          "chapter_beat": "opening",
+          "fact_dependency": "FINAL_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Internal-only symmetrical oval and founding twin gates.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 80,
+          "image_tells": "Distinct opening motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "FINAL_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "opening",
+          "round": "FINAL",
+          "arena_node": "LAST_FIELD",
+          "camera_id": "LF-ESTABLISH-01",
+          "fixed_feature_handles": [
+            "CAND-POST-LAST-FIELD::WEST_FINALIST_GATE",
+            "CAND-POST-LAST-FIELD::EAST_FINALIST_GATE",
+            "CAND-POST-LAST-FIELD::FOUNDING_TERRACES"
+          ],
+          "stage_position_template": {
+            "name": "opening",
+            "A": [
+              -0.68,
+              -0.52
+            ],
+            "B": [
+              0.68,
+              -0.52
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W17-P05",
+          "previous": "W17-P04",
+          "next": "W17-P06"
+        },
+        {
+          "role": "COUNTERPRESSURE",
+          "location_handle": "CAND-POST-LAST-FIELD",
+          "environment_reference_id": "POST-ENV-LF",
+          "narrative_job": "Both personally adapt to opponent and terrain; carry approved consequences forward.",
+          "chapter_beat": "counterpressure",
+          "fact_dependency": "FINAL_PAIRING_AND_DRAW_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Both principal action positions on replaceable infill; permanent foundation untouched.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 90,
+          "image_tells": "Distinct counterpressure motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "FINAL_PAIRING_AND_DRAW_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "counterpressure",
+          "round": "FINAL",
+          "arena_node": "LAST_FIELD",
+          "camera_id": "LF-TRIAL-04",
+          "fixed_feature_handles": [
+            "CAND-POST-LAST-FIELD::SACRIFICIAL_STAGE_INFILL",
+            "CAND-POST-LAST-FIELD::OVAL_OUTER_RING"
+          ],
+          "stage_position_template": {
+            "name": "counterpressure",
+            "A": [
+              -0.43,
+              0.06
+            ],
+            "B": [
+              0.43,
+              0.06
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "NONE",
+          "folio_id": "W17-P06",
+          "previous": "W17-P05",
+          "next": "W17-P07"
+        },
+        {
+          "role": "DECISIVE",
+          "location_handle": "CAND-POST-LAST-FIELD",
+          "environment_reference_id": "POST-ENV-LF",
+          "narrative_job": "Both personally resolve the third drawn phase; official ESPN alone determines outcome.",
+          "chapter_beat": "decisive",
+          "fact_dependency": "FINAL_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "Protected decisive court and certification dais, winner held until source result.",
+          "composition": {
+            "foreground": "approved fixed foreground landmark",
+            "midground": "both principals after source binding",
+            "background": "unchanged venue skyline"
+          },
+          "art_text_ratio": {
+            "art": 78,
+            "text": 22
+          },
+          "copy_budget_words": 95,
+          "image_tells": "Distinct decisive motion and fixed landmarks",
+          "prose_tells": "Approved drawn phase and source-backed narrative causality",
+          "deterministic_data_layer": {
+            "source": "FINAL_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "phase": "decisive",
+          "round": "FINAL",
+          "arena_node": "LAST_FIELD",
+          "camera_id": "LF-FINISH-05",
+          "fixed_feature_handles": [
+            "CAND-POST-LAST-FIELD::DECISIVE_COURT",
+            "CAND-POST-LAST-FIELD::CERTIFICATION_DAIS"
+          ],
+          "stage_position_template": {
+            "name": "decisive",
+            "A": [
+              -0.13,
+              0.59
+            ],
+            "B": [
+              0.13,
+              0.59
+            ],
+            "barrier_radius": 0.08,
+            "contest_ring": 0.87
+          },
+          "principal_action_slots": [
+            {
+              "role": "A",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            },
+            {
+              "role": "B",
+              "character_id": null,
+              "action": null,
+              "personally_performs_required": true
+            }
+          ],
+          "challenge_source": "EXISTING_CEREMONIAL_DRAW_AFTER_VERIFIED_PAIRING",
+          "result_reveal": "CERTIFIED_ESPN_ONLY",
+          "folio_id": "W17-P07",
+          "previous": "W17-P06",
+          "next": "W17-P08"
+        },
+        {
+          "role": "CERTIFICATION",
+          "location_handle": "CAND-POST-LAST-FIELD::CERTIFICATION_DAIS",
+          "environment_reference_id": "POST-ENV-LF",
+          "narrative_job": "Current champion's Belt distinct from Michael Farrell Trophy; result only after certification.",
+          "chapter_beat": "CERTIFICATION",
+          "fact_dependency": "FINAL_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "ceremonial wide",
+          "composition": {
+            "foreground": "protected dais",
+            "midground": "founding oval",
+            "background": "approved award mounts"
+          },
+          "art_text_ratio": {
+            "art": 75,
+            "text": 25
+          },
+          "copy_budget_words": 80,
+          "image_tells": "Ceremony setting",
+          "prose_tells": "Verified score and winner",
+          "deterministic_data_layer": {
+            "source": "FINAL_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W17-P08",
+          "previous": "W17-P07",
+          "next": "W17-P09"
+        },
+        {
+          "role": "MEMORIAL",
+          "location_handle": "FARRELL_SANCTUARY::QUIET_APPROACH",
+          "environment_reference_id": "POST-ENV-FARRELL_SANCTUARY",
+          "narrative_job": "Protected remembrance; no triumphalism, commerce, invented quote or founding date.",
+          "chapter_beat": "MEMORIAL",
+          "fact_dependency": "MEMORIAL_ACCESS_AND_EDITORIAL_APPROVAL",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "quiet contemplative wide",
+          "composition": {
+            "foreground": "simple threshold",
+            "midground": "protected court",
+            "background": "subdued light"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 50,
+          "image_tells": "Dignity and silence",
+          "prose_tells": "Verified memorial doctrine",
+          "deterministic_data_layer": {
+            "source": "MEMORIAL_ACCESS_AND_EDITORIAL_APPROVAL",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W17-P09",
+          "previous": "W17-P08",
+          "next": "W17-P10"
+        },
+        {
+          "role": "BEACH",
+          "location_handle": "LOSERS_BEACH::DUNE_VIEW",
+          "environment_reference_id": "POST-ENV-LOSERS_BEACH",
+          "narrative_job": "Season-end nonchampion status does not prove physical beach arrival.",
+          "chapter_beat": "BEACH",
+          "fact_dependency": "FINAL_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "distant shoreline wide",
+          "composition": {
+            "foreground": "dunes",
+            "midground": "modest resort",
+            "background": "horizon"
+          },
+          "art_text_ratio": {
+            "art": 80,
+            "text": 20
+          },
+          "copy_budget_words": 80,
+          "image_tells": "Distance from contest",
+          "prose_tells": "Certified nonchampion status",
+          "deterministic_data_layer": {
+            "source": "FINAL_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W17-P10",
+          "previous": "W17-P09",
+          "next": "W17-P11"
+        },
+        {
+          "role": "SEASON_RECORD",
+          "location_handle": "CHAMPIONS_WALK::SUCCESSION_CORRIDOR",
+          "environment_reference_id": "POST-ENV-CHAMPIONS_WALK",
+          "narrative_job": "Append actual 2026 result only as editorial record; no physical plaque by render.",
+          "chapter_beat": "SEASON_RECORD",
+          "fact_dependency": "FINAL_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "structured historic gallery",
+          "composition": {
+            "foreground": "blank mounts",
+            "midground": "chronology",
+            "background": "reserved text"
+          },
+          "art_text_ratio": {
+            "art": 45,
+            "text": 55
+          },
+          "copy_budget_words": 100,
+          "image_tells": "Historical accumulation",
+          "prose_tells": "Certified succession",
+          "deterministic_data_layer": {
+            "source": "FINAL_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "DATA_DENSITY_PHONE_SCALE_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W17-P11",
+          "previous": "W17-P10",
+          "next": "W17-P12"
+        },
+        {
+          "role": "FINAL_WORD",
+          "location_handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "environment_reference_id": "POST-ENV-TAILGATE_COMMONS",
+          "narrative_job": "Close with verified season consequences, not invented next-season events.",
+          "chapter_beat": "FINAL_WORD",
+          "fact_dependency": "FINAL_RESULT_LOCK",
+          "character_reference_ids": [],
+          "temporal_canon_receipt": null,
+          "participants": null,
+          "fixture_id": null,
+          "draw_id": null,
+          "official_result": null,
+          "continuity_in": "HOLD_EVENT_SPECIFIC_SOURCE_AND_WORLD_STATE",
+          "continuity_out": "HOLD_APPROVED_SCENE_CONSEQUENCE",
+          "dominant_camera": "quiet closing wide",
+          "composition": {
+            "foreground": "seasonal stalls removed",
+            "midground": "paths",
+            "background": "receding light"
+          },
+          "art_text_ratio": {
+            "art": 85,
+            "text": 15
+          },
+          "copy_budget_words": 55,
+          "image_tells": "Closure",
+          "prose_tells": "Official record and editorial reflection",
+          "deterministic_data_layer": {
+            "source": "FINAL_RESULT_LOCK",
+            "value": null,
+            "generated_text_allowed": false
+          },
+          "mobile_risk": "THUMBNAIL_AND_COPY_QA",
+          "required_qa": [
+            "FACT_QA",
+            "TEMPORAL_CANON",
+            "CHARACTER_REFERENCE_AND_RASTER_IF_APPLICABLE",
+            "WORLD_GEOGRAPHY",
+            "CONTINUITY",
+            "MOBILE",
+            "ORIGINALITY",
+            "ISSUE_RHYTHM"
+          ],
+          "render_eligible": false,
+          "publication_eligible": false,
+          "folio_id": "W17-P12",
+          "previous": "W17-P11",
+          "next": null
+        }
+      ],
+      "production_release": "HOLD_SOURCE_CHARACTER_ENVIRONMENT_ATLAS_TECH_AND_INDEPENDENT_QA"
+    }
+  ],
+  "counts": {
+    "issues": 3,
+    "folios": 44,
+    "matchup_folios": 18,
+    "arena_reference_boards": 6,
+    "arena_camera_boards": 30,
+    "support_reference_boards": 17,
+    "subordinate_reference_boards": 3,
+    "heritage_exterior_references": 9
+  },
+  "advisory_lenses": {
+    "production": [
+      {
+        "domain": "production_design",
+        "applied_project_check": "Fixed silhouette and protected terrain.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "environment_design",
+        "applied_project_check": "Terrain-specific materials, horizons and weather.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "character_vfx",
+        "applied_project_check": "Actual character reference bytes before actor insertion.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "costume",
+        "applied_project_check": "Temporal canon and costume continuity.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "performance",
+        "applied_project_check": "Two personal actions each phase.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "stunt_blocking",
+        "applied_project_check": "Existing physical interlocks and access.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "pose_silhouette",
+        "applied_project_check": "Distinct legible silhouettes; raster thumbnail QA.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "unit_stills",
+        "applied_project_check": "Empty reference shots separate from actor art.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "vfx_pipeline",
+        "applied_project_check": "Source pins, reference gates and deterministic overlays.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "color_finishing",
+        "applied_project_check": "Venue-specific grade consistent across phase continuity.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "editing",
+        "applied_project_check": "Issue rhythm and adjacent page functions.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      },
+      {
+        "domain": "sound_motion",
+        "applied_project_check": "Ambient cues tied to approved weather.",
+        "independent_participation": false,
+        "method_specific_verification": "PENDING_METHOD-SPECIFIC_CITATION"
+      }
+    ],
+    "inklings": [
+      "Historical texture and materials",
+      "Dignity and ethical consequence",
+      "Twelve principal POV ensemble",
+      "Setup/payoff without spoilers",
+      "Distinct phase propulsion",
+      "No unsupported private recollection",
+      "Legible rule and source constraints",
+      "Personal opposed actions and consequences"
+    ],
+    "authority": "PROJECT_LOCAL_ADVISORY_CHECKS_NOT_HUMAN_OR_INDEPENDENT_SPECIALIST_PARTICIPATION"
+  },
+  "global_gates": {
+    "qualification_locked": false,
+    "draws_selected": 0,
+    "official_fixtures": 0,
+    "certified_results": 0,
+    "actual_art_renders": 0,
+    "approved_reference_assets": 0,
+    "world_writeback": false,
+    "publication": false
+  }
+}
