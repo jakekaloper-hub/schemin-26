@@ -212,6 +212,52 @@ class IslandCandidateTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.q("BEACH_PAVILIONS::CABANA_ROW", 2018)
 
+    def test_espn_owner_lineage_coverage(self):
+        p = _read("ESPN_OWNER_LINEAGE_2015_2026.proposal.json")
+        rows = {(r["year"], r["historical_team_slot"]): r for r in p["team_season_evidence"]}
+        self.assertEqual(len(rows), 144)
+        self.assertEqual(sum(r["stable_member_id_join"] for r in rows.values()), 72)
+        self.assertEqual(len(p["qualification_attribution"]), 67)
+        self.assertEqual(len(p["championship_attribution"]), 11)
+        self.assertEqual(len(p["character_profiles"]), 12)
+        self.assertEqual(rows[(2015,10)]["character_id"], "CHAR-JORDAN-HOLLINGSHEAD")
+        self.assertEqual(rows[(2016,10)]["character_id"], "CHAR-JORDAN-HOLLINGSHEAD")
+        self.assertEqual(rows[(2019,3)]["evidence"], "LEGACY_DIFFERENT_REPORTED_OWNER")
+        self.assertIsNone(rows[(2019,3)]["character_id"])
+        self.assertEqual(rows[(2021,5)]["evidence"], "ESPN_DIFFERENT_PRIMARY_ACCOUNT")
+        self.assertIsNone(rows[(2021,5)]["character_id"])
+        self.assertEqual(rows[(2024,11)]["evidence"], "ESPN_DIFFERENT_PRIMARY_ACCOUNT")
+        self.assertEqual(rows[(2025,11)]["character_id"], "CHAR-BEN-WHIPPLE")
+
+    def test_personal_titles_not_inherited_from_slot(self):
+        duck = self.q("CHAMPIONS_WALK", team_slot=12)
+        self.assertEqual(duck["familiarity"]["qualification_count"], 10)
+        c = duck["character_familiarity"]
+        self.assertEqual(c["account_verified_title_years"], [2023])
+        self.assertEqual(c["possible_title_years"], [2017])
+        self.assertFalse(c["personal_memory_eligible"])
+        for year in (2015, 2019, 2021):
+            r = next(x for x in duck["title_owner_context"] if x["year"] == year)
+            self.assertIsNone(r["owner"]["character_id"])
+        dk = self.q("CONTENDER_FORTRESS", team_slot=5)["character_familiarity"]
+        self.assertEqual(dk["account_verified_title_years"], [])
+        self.assertEqual(dk["legacy_name_corroborated_title_years"], [])
+        self.assertEqual(dk["documented_qualifications"], 1)
+        ben = self.q("LOSERS_BEACH", team_slot=11)["character_familiarity"]
+        self.assertEqual(ben["documented_qualifications"], 1)
+        self.assertFalse(ben["actual_beach_attendance_verified"])
+
+    def test_owner_context_temporal_cutoff(self):
+        a = self.q("CHAMPIONS_WALK", 2025, team_slot=8)
+        self.assertEqual(len(a["title_owner_context"]), 10)
+        self.assertNotIn(2025, a["character_familiarity"]["account_verified_title_years"])
+        b = self.q("MUSEUM_TROPHY_HALL", 2015, team_slot=8)
+        self.assertEqual(b["fixture_owner_context"], [])
+        self.assertEqual(b["character_familiarity"]["documented_qualifications"], 0)
+        c = self.q("MUSEUM_TROPHY_HALL")
+        self.assertEqual(len(c["fixture_owner_context"]), 56)
+        self.assertFalse(c["personal_memory_eligible"])
+
     def test_consumers_same_context(self):
         a = query("CHAMPIONS_WALK", 2026, consumer="MEMO", team_slot=1)
         b = query("CHAMPIONS_WALK", 2026, consumer="NOVEL", team_slot=1)

@@ -1,0 +1,4814 @@
+{
+  "schema": "schemin.postseason.espn_owner_lineage.proposal.v1",
+  "date": "2026-12-03",
+  "status": "SOURCE_EVIDENCE_RECONCILED_CANDIDATE_NOT_PERSONAL_WORLD_CANON",
+  "league_id": "1417621",
+  "source_provenance": {
+    "direct": {
+      "endpoint_template": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{year}/segments/0/leagues/1417621?view=mTeam",
+      "retrieved_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "join": "teams.primaryOwner = members.id and primaryOwner is in team.owners; compare exact primaryOwner with 2026 member map in memory; 12 unique team records and member matches per season.",
+      "legacy_failure": "2018–2020 direct 401; 2015–2017 direct season endpoint 404; 2015 legacy history endpoint 404. No authenticated direct raw-member response available for those seasons."
+    },
+    "legacy": {
+      "provider": "Authenticated Flaim Fantasy get_league_info, ESPN league 1417621",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "fields": "teamId, ownerName, owners",
+      "rule": "Returned owners are display-name strings, not persistent ESPN member IDs. A unique exact normalized full-name match to existing canonical owner name is documentary corroboration only; spelling variant, conflicting identity and co-owner rows remain unresolved or non-attributed."
+    },
+    "privacy": "Public repository: no raw member IDs, ESPN handles, newly disclosed historical personal names, account credentials or private source payloads. Former owner groups are opaque evidence-local labels, not human identities or playable characters."
+  },
+  "evidence_classes": {
+    "ESPN_PRIMARY_MEMBER_ID_MATCH": "Exact direct provider primary member ID continuity to 2026 account, linked through current canonical roster.",
+    "ESPN_DIFFERENT_PRIMARY_ACCOUNT": "Direct account differs from all current primary IDs; no current-character attribution, not proof of a different human.",
+    "LEGACY_OWNER_NAME_CORROBORATED": "Unique historical reported full name equals existing current canon owner name; lower evidence tier, no raw ID verification.",
+    "LEGACY_NAME_VARIANT_UNRESOLVED": "Possible name alias; no attribution without evidence.",
+    "LEGACY_DIFFERENT_REPORTED_OWNER": "Different reported full name, not inherited by current slot owner; no new personal identity publicly published.",
+    "LEGACY_REPORTED_MULTI_OWNER_UNRESOLVED": "Multiple historical owner labels; individual credit not inferred.",
+    "LEGACY_UNRESOLVED": "Insufficient evidence."
+  },
+  "current_roster": [
+    {
+      "current_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "current_team_name": "ObiWan Jacoby"
+    },
+    {
+      "current_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "current_team_name": "Red Leopards"
+    },
+    {
+      "current_slot": 3,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "current_team_name": "Slob on my Dobb"
+    },
+    {
+      "current_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "current_team_name": "The LLC"
+    },
+    {
+      "current_slot": 5,
+      "character_id": "CHAR-WILSON-LOOK",
+      "current_team_name": "D0nkey K0ng"
+    },
+    {
+      "current_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "current_team_name": "Three Dreaded Snake"
+    },
+    {
+      "current_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "current_team_name": "The Chili Cheesers"
+    },
+    {
+      "current_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "current_team_name": "His Majesty's Blood"
+    },
+    {
+      "current_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "current_team_name": "El Niño"
+    },
+    {
+      "current_slot": 10,
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "current_team_name": "Mud Dogs"
+    },
+    {
+      "current_slot": 11,
+      "character_id": "CHAR-BEN-WHIPPLE",
+      "current_team_name": "Seven Deadly Chins"
+    },
+    {
+      "current_slot": 12,
+      "character_id": "CHAR-ZACH-WILSON",
+      "current_team_name": "Dr. Duckhook"
+    }
+  ],
+  "team_season_evidence": [
+    {
+      "year": 2015,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 3,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-3",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 5,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-5",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-11",
+      "owner_count": 2,
+      "evidence": "LEGACY_REPORTED_MULTI_OWNER_UNRESOLVED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2015,
+      "historical_team_slot": 12,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-12",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 3,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-3",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 5,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-5",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-11",
+      "owner_count": 2,
+      "evidence": "LEGACY_REPORTED_MULTI_OWNER_UNRESOLVED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2016,
+      "historical_team_slot": 12,
+      "character_id": null,
+      "possible_character_id": "CHAR-ZACH-WILSON",
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_NAME_VARIANT_UNRESOLVED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": "Historical spelling differs from current canon; alias not independently corroborated."
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 3,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-3",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 5,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-5",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 10,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-10",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-11",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2017,
+      "historical_team_slot": 12,
+      "character_id": null,
+      "possible_character_id": "CHAR-ZACH-WILSON",
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_NAME_VARIANT_UNRESOLVED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": "Historical spelling differs from current canon; alias not independently corroborated."
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 3,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-3",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 5,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-5",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 10,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-10",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-11",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2018,
+      "historical_team_slot": 12,
+      "character_id": null,
+      "possible_character_id": "CHAR-ZACH-WILSON",
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_NAME_VARIANT_UNRESOLVED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": "Historical spelling differs from current canon; alias not independently corroborated."
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 3,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-3",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 5,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-5",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-11",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2019,
+      "historical_team_slot": 12,
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 3,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 5,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-5",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-11",
+      "owner_count": 1,
+      "evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2020,
+      "historical_team_slot": 12,
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
+      "stable_member_id_join": false,
+      "owner_name_corroboration": true,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 3,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 5,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5",
+      "owner_count": 1,
+      "evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-11",
+      "owner_count": 1,
+      "evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2021,
+      "historical_team_slot": 12,
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 3,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 5,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5",
+      "owner_count": 1,
+      "evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-11",
+      "owner_count": 1,
+      "evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2022,
+      "historical_team_slot": 12,
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 3,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 5,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5",
+      "owner_count": 1,
+      "evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2023-SLOT-11",
+      "owner_count": 1,
+      "evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2023,
+      "historical_team_slot": 12,
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 3,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 5,
+      "character_id": "CHAR-WILSON-LOOK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 11,
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2023-SLOT-11",
+      "owner_count": 1,
+      "evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2024,
+      "historical_team_slot": 12,
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 3,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 5,
+      "character_id": "CHAR-WILSON-LOOK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 11,
+      "character_id": "CHAR-BEN-WHIPPLE",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2025,
+      "historical_team_slot": 12,
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 1,
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 2,
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 3,
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 4,
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 5,
+      "character_id": "CHAR-WILSON-LOOK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 6,
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 7,
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 8,
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 9,
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 10,
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 11,
+      "character_id": "CHAR-BEN-WHIPPLE",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    },
+    {
+      "year": 2026,
+      "historical_team_slot": 12,
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null,
+      "owner_count": 1,
+      "evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
+      "stable_member_id_join": true,
+      "owner_name_corroboration": false,
+      "note": null
+    }
+  ],
+  "qualification_attribution": [
+    {
+      "year": 2015,
+      "slot": 2,
+      "season_team_name": "Hook, Line, and Zeeker",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2015-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-GROVE"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2015,
+      "slot": 5,
+      "season_team_name": "Here, Ok I took L's",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2015-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-5"
+    },
+    {
+      "year": 2015,
+      "slot": 8,
+      "season_team_name": "Austin's Hyena's",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2015-SF-2",
+        "HIST-POST-2015-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2015,
+      "slot": 12,
+      "season_team_name": "Discount Belichick",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2015-SF-1",
+        "HIST-POST-2015-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-12"
+    },
+    {
+      "year": 2016,
+      "slot": 1,
+      "season_team_name": "Scruffy Looking Nerf Herders",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2016-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-GROVE"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2016,
+      "slot": 7,
+      "season_team_name": "The Gunslingers",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2016-SF-2",
+        "HIST-POST-2016-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2016,
+      "slot": 8,
+      "season_team_name": "Austin's Hyena's",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2016-SF-1",
+        "HIST-POST-2016-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2016,
+      "slot": 12,
+      "season_team_name": "The Real Austin's Hyenas",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2016-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_NAME_VARIANT_UNRESOLVED",
+      "character_id": null,
+      "possible_character_id": "CHAR-ZACH-WILSON",
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2017,
+      "slot": 2,
+      "season_team_name": "Hook, Line, and Zeeker",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2017-QF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2017,
+      "slot": 6,
+      "season_team_name": "Scrub Nation",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2017-QF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2017,
+      "slot": 7,
+      "season_team_name": "The Gunslingers",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2017-QF-1",
+        "HIST-POST-2017-SF-1",
+        "HIST-POST-2017-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY",
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2017,
+      "slot": 9,
+      "season_team_name": "All ACL Squad",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2017-QF-2",
+        "HIST-POST-2017-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND",
+        "CAND-POST-GROVE"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2017,
+      "slot": 11,
+      "season_team_name": "I'M HERE SO I WON'T GET FINED",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2017-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": true,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-11"
+    },
+    {
+      "year": 2017,
+      "slot": 12,
+      "season_team_name": "The Fournecators",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2017-SF-2",
+        "HIST-POST-2017-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": true,
+      "owner_evidence": "LEGACY_NAME_VARIANT_UNRESOLVED",
+      "character_id": null,
+      "possible_character_id": "CHAR-ZACH-WILSON",
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2018,
+      "slot": 4,
+      "season_team_name": "$20 Grahams",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2018-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-GROVE"
+      ],
+      "bye": true,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2018,
+      "slot": 8,
+      "season_team_name": "Kardiac Kids",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2018-QF-1",
+        "HIST-POST-2018-SF-1",
+        "HIST-POST-2018-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY",
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2018,
+      "slot": 9,
+      "season_team_name": "It Ertz When I Pee",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2018-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": true,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2018,
+      "slot": 10,
+      "season_team_name": "Highland Park Rushees",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2018-QF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-10"
+    },
+    {
+      "year": 2018,
+      "slot": 11,
+      "season_team_name": "Schreck Chappell",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2018-QF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-11"
+    },
+    {
+      "year": 2018,
+      "slot": 12,
+      "season_team_name": "Christopher Columbus",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2018-QF-2",
+        "HIST-POST-2018-SF-2",
+        "HIST-POST-2018-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND",
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_NAME_VARIANT_UNRESOLVED",
+      "character_id": null,
+      "possible_character_id": "CHAR-ZACH-WILSON",
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2019,
+      "slot": 3,
+      "season_team_name": "Please, Please, Please, please",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2019-QF-2",
+        "HIST-POST-2019-SF-2",
+        "HIST-POST-2019-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND",
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-3"
+    },
+    {
+      "year": 2019,
+      "slot": 4,
+      "season_team_name": "Mr. Kenyan Drake Killed Me",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2019-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-GROVE"
+      ],
+      "bye": true,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2019,
+      "slot": 5,
+      "season_team_name": "Make Amarica Great Again",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2019-SF-1",
+        "HIST-POST-2019-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": true,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-5"
+    },
+    {
+      "year": 2019,
+      "slot": 7,
+      "season_team_name": "Gunslinger Nation",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2019-QF-1",
+        "HIST-POST-2019-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY",
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2019,
+      "slot": 11,
+      "season_team_name": "Kevin's Mom's House",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2019-QF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-11"
+    },
+    {
+      "year": 2019,
+      "slot": 12,
+      "season_team_name": "Convicts and Company",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2019-QF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2020,
+      "slot": 1,
+      "season_team_name": "Obi-Wan Jacoby",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2020-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-GROVE"
+      ],
+      "bye": true,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2020,
+      "slot": 2,
+      "season_team_name": "Red Leopards",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2020-QF-1",
+        "HIST-POST-2020-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY",
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2020,
+      "slot": 8,
+      "season_team_name": "The Grinch",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2020-SF-1",
+        "HIST-POST-2020-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": true,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2020,
+      "slot": 9,
+      "season_team_name": "Dos Gatos",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2020-QF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2020,
+      "slot": 10,
+      "season_team_name": "Where Mahomies at?",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2020-QF-2",
+        "HIST-POST-2020-SF-2",
+        "HIST-POST-2020-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND",
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2020,
+      "slot": 12,
+      "season_team_name": "Guild of Dunces",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2020-QF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND"
+      ],
+      "bye": false,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2021,
+      "slot": 1,
+      "season_team_name": "Obi-Wan Jacoby",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2021-QF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2021,
+      "slot": 2,
+      "season_team_name": "Red Leopards",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2021-QF-1",
+        "HIST-POST-2021-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY",
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2021,
+      "slot": 4,
+      "season_team_name": "B.A.B.B. LLC",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2021-QF-2",
+        "HIST-POST-2021-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND",
+        "CAND-POST-GROVE"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2021,
+      "slot": 5,
+      "season_team_name": "Dewars White Label",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2021-SF-1",
+        "HIST-POST-2021-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": true,
+      "owner_evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5"
+    },
+    {
+      "year": 2021,
+      "slot": 8,
+      "season_team_name": "The Third Coming",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2021-QF-3",
+        "HIST-POST-2021-SF-2",
+        "HIST-POST-2021-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER",
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2021,
+      "slot": 9,
+      "season_team_name": "Dos Gatos",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2021-QF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2021,
+      "slot": 10,
+      "season_team_name": "Where Mahomies at?",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2021-QF-3"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2022,
+      "slot": 1,
+      "season_team_name": "Obi-Wan Jacoby",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2022-QF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2022,
+      "slot": 2,
+      "season_team_name": "Red Leopards",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2022-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": true,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2022,
+      "slot": 3,
+      "season_team_name": "Small Dak Energy",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2022-QF-2",
+        "HIST-POST-2022-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND",
+        "CAND-POST-GROVE"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2022,
+      "slot": 8,
+      "season_team_name": "The Second Coming",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2022-QF-3"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2022,
+      "slot": 9,
+      "season_team_name": "El Niño",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2022-QF-1",
+        "HIST-POST-2022-SF-1",
+        "HIST-POST-2022-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY",
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2022,
+      "slot": 10,
+      "season_team_name": "Where Mahomies at?",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2022-QF-3",
+        "HIST-POST-2022-SF-2",
+        "HIST-POST-2022-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER",
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2022,
+      "slot": 12,
+      "season_team_name": "Javonte's InferNO Knee",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2022-QF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2023,
+      "slot": 2,
+      "season_team_name": "Red Leopards",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2023-QF-3",
+        "HIST-POST-2023-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER",
+        "CAND-POST-GROVE"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2023,
+      "slot": 4,
+      "season_team_name": "The LLC",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2023-QF-3"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2023,
+      "slot": 5,
+      "season_team_name": "Benedict Coomhersnatch",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2023-QF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5"
+    },
+    {
+      "year": 2023,
+      "slot": 9,
+      "season_team_name": "El Niño",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2023-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": true,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2023,
+      "slot": 10,
+      "season_team_name": "Mixon it up for a week",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2023-QF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2023,
+      "slot": 11,
+      "season_team_name": "Arm Chair GM",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2023-QF-1",
+        "HIST-POST-2023-SF-1",
+        "HIST-POST-2023-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY",
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2023-SLOT-11"
+    },
+    {
+      "year": 2023,
+      "slot": 12,
+      "season_team_name": "Eggs Benedict",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2023-QF-2",
+        "HIST-POST-2023-SF-2",
+        "HIST-POST-2023-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND",
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2024,
+      "slot": 1,
+      "season_team_name": "ObiWan Jacoby",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2024-QF-2",
+        "HIST-POST-2024-SF-2",
+        "HIST-POST-2024-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND",
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2024,
+      "slot": 2,
+      "season_team_name": "Red Leopards",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2024-QF-3",
+        "HIST-POST-2024-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER",
+        "CAND-POST-GROVE"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2024,
+      "slot": 3,
+      "season_team_name": "Slob on my Dobb",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2024-QF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2024,
+      "slot": 4,
+      "season_team_name": "The LLC",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2024-QF-3"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-DAVID-BABB",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2024,
+      "slot": 8,
+      "season_team_name": "The King",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2024-SF-1",
+        "HIST-POST-2024-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": true,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2024,
+      "slot": 9,
+      "season_team_name": "El Niño",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2024-QF-1",
+        "HIST-POST-2024-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY",
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2024,
+      "slot": 12,
+      "season_team_name": "Dr. Duckhook",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2024-QF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2025,
+      "slot": 1,
+      "season_team_name": "ObiWan Jacoby",
+      "finish": "RUNNER_UP",
+      "fixture_ids": [
+        "HIST-POST-2025-SF-1",
+        "HIST-POST-2025-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-CROWN-STAIR",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": true,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2025,
+      "slot": 5,
+      "season_team_name": "Baker Moore Purdy",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2025-QF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-WILSON-LOOK",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2025,
+      "slot": 6,
+      "season_team_name": "Three Dreaded Snake",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2025-QF-1",
+        "HIST-POST-2025-SF-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-IRON-QUARRY",
+        "CAND-POST-CROWN-STAIR"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2025,
+      "slot": 7,
+      "season_team_name": "The Chili Cheesers",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2025-QF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2025,
+      "slot": 8,
+      "season_team_name": "The Immortal",
+      "finish": "CHAMPION",
+      "fixture_ids": [
+        "HIST-POST-2025-QF-2",
+        "HIST-POST-2025-SF-2",
+        "HIST-POST-2025-FINAL-1"
+      ],
+      "venue_ids": [
+        "CAND-POST-SALTWIND",
+        "CAND-POST-GROVE",
+        "CAND-POST-LAST-FIELD"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2025,
+      "slot": 11,
+      "season_team_name": "Seven Deadly Chins",
+      "finish": "QUARTERFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2025-QF-3"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-BEN-WHIPPLE",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2025,
+      "slot": 12,
+      "season_team_name": "Dr. Duckhook",
+      "finish": "SEMIFINAL_EXIT",
+      "fixture_ids": [
+        "HIST-POST-2025-QF-3",
+        "HIST-POST-2025-SF-2"
+      ],
+      "venue_ids": [
+        "CAND-POST-BREAKWATER",
+        "CAND-POST-GROVE"
+      ],
+      "bye": false,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    }
+  ],
+  "championship_attribution": [
+    {
+      "year": 2015,
+      "slot": 12,
+      "season_team_name": "Discount Belichick",
+      "fixture_id": "HIST-POST-2015-FINAL-1",
+      "score": 211.5,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-12"
+    },
+    {
+      "year": 2016,
+      "slot": 8,
+      "season_team_name": "Austin's Hyena's",
+      "fixture_id": "HIST-POST-2016-FINAL-1",
+      "score": 217.7,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2017,
+      "slot": 12,
+      "season_team_name": "The Fournecators",
+      "fixture_id": "HIST-POST-2017-FINAL-1",
+      "score": 144.2,
+      "owner_evidence": "LEGACY_NAME_VARIANT_UNRESOLVED",
+      "character_id": null,
+      "possible_character_id": "CHAR-ZACH-WILSON",
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2018,
+      "slot": 8,
+      "season_team_name": "Kardiac Kids",
+      "fixture_id": "HIST-POST-2018-FINAL-1",
+      "score": 160.69,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2019,
+      "slot": 3,
+      "season_team_name": "Please, Please, Please, please",
+      "fixture_id": "HIST-POST-2019-FINAL-1",
+      "score": 158.3,
+      "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "LEGACY-REPORTED-2017-SLOT-3"
+    },
+    {
+      "year": 2020,
+      "slot": 10,
+      "season_team_name": "Where Mahomies at?",
+      "fixture_id": "HIST-POST-2020-FINAL-1",
+      "score": 189.19,
+      "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2021,
+      "slot": 5,
+      "season_team_name": "Dewars White Label",
+      "fixture_id": "HIST-POST-2021-FINAL-1",
+      "score": 178.06,
+      "owner_evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
+      "character_id": null,
+      "possible_character_id": null,
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5"
+    },
+    {
+      "year": 2022,
+      "slot": 9,
+      "season_team_name": "El Niño",
+      "fixture_id": "HIST-POST-2022-FINAL-1",
+      "score": 111.56,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-MANNING-WELTY",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2023,
+      "slot": 12,
+      "season_team_name": "Eggs Benedict",
+      "fixture_id": "HIST-POST-2023-FINAL-1",
+      "score": 192.88,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-ZACH-WILSON",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2024,
+      "slot": 1,
+      "season_team_name": "ObiWan Jacoby",
+      "fixture_id": "HIST-POST-2024-FINAL-1",
+      "score": 187.52,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-JAKE-KALOPER",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    },
+    {
+      "year": 2025,
+      "slot": 8,
+      "season_team_name": "The Immortal",
+      "fixture_id": "HIST-POST-2025-FINAL-1",
+      "score": 161.07,
+      "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "possible_character_id": null,
+      "prior_reported_owner_group": null
+    }
+  ],
+  "character_profiles": [
+    {
+      "character_id": "CHAR-JAKE-KALOPER",
+      "current_slot": 1,
+      "current_team_name": "ObiWan Jacoby",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "account_verified_qualifications": 4,
+      "legacy_name_corroborated_qualifications": 2,
+      "documented_qualifications": 6,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [
+        2024
+      ],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [],
+      "runner_up_years": [
+        2025
+      ],
+      "documented_initial_beach_eligibility": 5,
+      "conditional_beach_eligibility_seasons": 10,
+      "proposed_venue_history_counts": {
+        "CAND-POST-GROVE": 3,
+        "CAND-POST-SALTWIND": 3,
+        "CAND-POST-LAST-FIELD": 2,
+        "CAND-POST-CROWN-STAIR": 1
+      },
+      "qualifications": [
+        {
+          "year": 2016,
+          "slot": 1,
+          "season_team_name": "Scruffy Looking Nerf Herders",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2016-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-GROVE"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-JAKE-KALOPER",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2020,
+          "slot": 1,
+          "season_team_name": "Obi-Wan Jacoby",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2020-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-GROVE"
+          ],
+          "bye": true,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-JAKE-KALOPER",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2021,
+          "slot": 1,
+          "season_team_name": "Obi-Wan Jacoby",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2021-QF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-JAKE-KALOPER",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2022,
+          "slot": 1,
+          "season_team_name": "Obi-Wan Jacoby",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2022-QF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-JAKE-KALOPER",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2024,
+          "slot": 1,
+          "season_team_name": "ObiWan Jacoby",
+          "finish": "CHAMPION",
+          "fixture_ids": [
+            "HIST-POST-2024-QF-2",
+            "HIST-POST-2024-SF-2",
+            "HIST-POST-2024-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND",
+            "CAND-POST-GROVE",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-JAKE-KALOPER",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2025,
+          "slot": 1,
+          "season_team_name": "ObiWan Jacoby",
+          "finish": "RUNNER_UP",
+          "fixture_ids": [
+            "HIST-POST-2025-SF-1",
+            "HIST-POST-2025-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-CROWN-STAIR",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": true,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-JAKE-KALOPER",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "current_slot": 2,
+      "current_team_name": "Red Leopards",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "account_verified_qualifications": 4,
+      "legacy_name_corroborated_qualifications": 3,
+      "documented_qualifications": 7,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [],
+      "runner_up_years": [],
+      "documented_initial_beach_eligibility": 4,
+      "conditional_beach_eligibility_seasons": 11,
+      "proposed_venue_history_counts": {
+        "CAND-POST-GROVE": 3,
+        "CAND-POST-SALTWIND": 1,
+        "CAND-POST-IRON-QUARRY": 2,
+        "CAND-POST-CROWN-STAIR": 3,
+        "CAND-POST-BREAKWATER": 2
+      },
+      "qualifications": [
+        {
+          "year": 2015,
+          "slot": 2,
+          "season_team_name": "Hook, Line, and Zeeker",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2015-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-GROVE"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2017,
+          "slot": 2,
+          "season_team_name": "Hook, Line, and Zeeker",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2017-QF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2020,
+          "slot": 2,
+          "season_team_name": "Red Leopards",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2020-QF-1",
+            "HIST-POST-2020-SF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY",
+            "CAND-POST-CROWN-STAIR"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2021,
+          "slot": 2,
+          "season_team_name": "Red Leopards",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2021-QF-1",
+            "HIST-POST-2021-SF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY",
+            "CAND-POST-CROWN-STAIR"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2022,
+          "slot": 2,
+          "season_team_name": "Red Leopards",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2022-SF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-CROWN-STAIR"
+          ],
+          "bye": true,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2023,
+          "slot": 2,
+          "season_team_name": "Red Leopards",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2023-QF-3",
+            "HIST-POST-2023-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER",
+            "CAND-POST-GROVE"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2024,
+          "slot": 2,
+          "season_team_name": "Red Leopards",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2024-QF-3",
+            "HIST-POST-2024-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER",
+            "CAND-POST-GROVE"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "current_slot": 3,
+      "current_team_name": "Slob on my Dobb",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2015,
+        2016,
+        2020
+      ],
+      "account_verified_qualifications": 2,
+      "legacy_name_corroborated_qualifications": 0,
+      "documented_qualifications": 2,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [],
+      "runner_up_years": [],
+      "documented_initial_beach_eligibility": 6,
+      "conditional_beach_eligibility_seasons": 8,
+      "proposed_venue_history_counts": {
+        "CAND-POST-SALTWIND": 1,
+        "CAND-POST-GROVE": 1,
+        "CAND-POST-IRON-QUARRY": 1
+      },
+      "qualifications": [
+        {
+          "year": 2022,
+          "slot": 3,
+          "season_team_name": "Small Dak Energy",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2022-QF-2",
+            "HIST-POST-2022-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND",
+            "CAND-POST-GROVE"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2024,
+          "slot": 3,
+          "season_team_name": "Slob on my Dobb",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2024-QF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-DAVID-BABB",
+      "current_slot": 4,
+      "current_team_name": "The LLC",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "account_verified_qualifications": 3,
+      "legacy_name_corroborated_qualifications": 2,
+      "documented_qualifications": 5,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [],
+      "runner_up_years": [],
+      "documented_initial_beach_eligibility": 6,
+      "conditional_beach_eligibility_seasons": 11,
+      "proposed_venue_history_counts": {
+        "CAND-POST-GROVE": 3,
+        "CAND-POST-SALTWIND": 1,
+        "CAND-POST-BREAKWATER": 2
+      },
+      "qualifications": [
+        {
+          "year": 2018,
+          "slot": 4,
+          "season_team_name": "$20 Grahams",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2018-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-GROVE"
+          ],
+          "bye": true,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-DAVID-BABB",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2019,
+          "slot": 4,
+          "season_team_name": "Mr. Kenyan Drake Killed Me",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2019-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-GROVE"
+          ],
+          "bye": true,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-DAVID-BABB",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2021,
+          "slot": 4,
+          "season_team_name": "B.A.B.B. LLC",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2021-QF-2",
+            "HIST-POST-2021-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND",
+            "CAND-POST-GROVE"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-DAVID-BABB",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2023,
+          "slot": 4,
+          "season_team_name": "The LLC",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2023-QF-3"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-DAVID-BABB",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2024,
+          "slot": 4,
+          "season_team_name": "The LLC",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2024-QF-3"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-DAVID-BABB",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-WILSON-LOOK",
+      "current_slot": 5,
+      "current_team_name": "D0nkey K0ng",
+      "account_matched_seasons": [
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [],
+      "account_verified_qualifications": 1,
+      "legacy_name_corroborated_qualifications": 0,
+      "documented_qualifications": 1,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [],
+      "runner_up_years": [],
+      "documented_initial_beach_eligibility": 1,
+      "conditional_beach_eligibility_seasons": 2,
+      "proposed_venue_history_counts": {
+        "CAND-POST-IRON-QUARRY": 1
+      },
+      "qualifications": [
+        {
+          "year": 2025,
+          "slot": 5,
+          "season_team_name": "Baker Moore Purdy",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2025-QF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-WILSON-LOOK",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "current_slot": 6,
+      "current_team_name": "Three Dreaded Snake",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "account_verified_qualifications": 1,
+      "legacy_name_corroborated_qualifications": 1,
+      "documented_qualifications": 2,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [],
+      "runner_up_years": [],
+      "documented_initial_beach_eligibility": 9,
+      "conditional_beach_eligibility_seasons": 11,
+      "proposed_venue_history_counts": {
+        "CAND-POST-IRON-QUARRY": 2,
+        "CAND-POST-CROWN-STAIR": 1
+      },
+      "qualifications": [
+        {
+          "year": 2017,
+          "slot": 6,
+          "season_team_name": "Scrub Nation",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2017-QF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2025,
+          "slot": 6,
+          "season_team_name": "Three Dreaded Snake",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2025-QF-1",
+            "HIST-POST-2025-SF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY",
+            "CAND-POST-CROWN-STAIR"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "current_slot": 7,
+      "current_team_name": "The Chili Cheesers",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "account_verified_qualifications": 1,
+      "legacy_name_corroborated_qualifications": 3,
+      "documented_qualifications": 4,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [],
+      "runner_up_years": [
+        2016,
+        2017
+      ],
+      "documented_initial_beach_eligibility": 7,
+      "conditional_beach_eligibility_seasons": 11,
+      "proposed_venue_history_counts": {
+        "CAND-POST-GROVE": 1,
+        "CAND-POST-LAST-FIELD": 2,
+        "CAND-POST-IRON-QUARRY": 2,
+        "CAND-POST-CROWN-STAIR": 2,
+        "CAND-POST-SALTWIND": 1
+      },
+      "qualifications": [
+        {
+          "year": 2016,
+          "slot": 7,
+          "season_team_name": "The Gunslingers",
+          "finish": "RUNNER_UP",
+          "fixture_ids": [
+            "HIST-POST-2016-SF-2",
+            "HIST-POST-2016-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-GROVE",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2017,
+          "slot": 7,
+          "season_team_name": "The Gunslingers",
+          "finish": "RUNNER_UP",
+          "fixture_ids": [
+            "HIST-POST-2017-QF-1",
+            "HIST-POST-2017-SF-1",
+            "HIST-POST-2017-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY",
+            "CAND-POST-CROWN-STAIR",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2019,
+          "slot": 7,
+          "season_team_name": "Gunslinger Nation",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2019-QF-1",
+            "HIST-POST-2019-SF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY",
+            "CAND-POST-CROWN-STAIR"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2025,
+          "slot": 7,
+          "season_team_name": "The Chili Cheesers",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2025-QF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "current_slot": 8,
+      "current_team_name": "His Majesty's Blood",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "account_verified_qualifications": 4,
+      "legacy_name_corroborated_qualifications": 4,
+      "documented_qualifications": 8,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [
+        2025
+      ],
+      "legacy_name_corroborated_titles": [
+        2016,
+        2018
+      ],
+      "possible_title_years": [],
+      "runner_up_years": [
+        2015,
+        2020,
+        2021,
+        2024
+      ],
+      "documented_initial_beach_eligibility": 3,
+      "conditional_beach_eligibility_seasons": 8,
+      "proposed_venue_history_counts": {
+        "CAND-POST-GROVE": 3,
+        "CAND-POST-LAST-FIELD": 7,
+        "CAND-POST-CROWN-STAIR": 4,
+        "CAND-POST-IRON-QUARRY": 1,
+        "CAND-POST-BREAKWATER": 2,
+        "CAND-POST-SALTWIND": 1
+      },
+      "qualifications": [
+        {
+          "year": 2015,
+          "slot": 8,
+          "season_team_name": "Austin's Hyena's",
+          "finish": "RUNNER_UP",
+          "fixture_ids": [
+            "HIST-POST-2015-SF-2",
+            "HIST-POST-2015-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-GROVE",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2016,
+          "slot": 8,
+          "season_team_name": "Austin's Hyena's",
+          "finish": "CHAMPION",
+          "fixture_ids": [
+            "HIST-POST-2016-SF-1",
+            "HIST-POST-2016-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-CROWN-STAIR",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2018,
+          "slot": 8,
+          "season_team_name": "Kardiac Kids",
+          "finish": "CHAMPION",
+          "fixture_ids": [
+            "HIST-POST-2018-QF-1",
+            "HIST-POST-2018-SF-1",
+            "HIST-POST-2018-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY",
+            "CAND-POST-CROWN-STAIR",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2020,
+          "slot": 8,
+          "season_team_name": "The Grinch",
+          "finish": "RUNNER_UP",
+          "fixture_ids": [
+            "HIST-POST-2020-SF-1",
+            "HIST-POST-2020-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-CROWN-STAIR",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": true,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2021,
+          "slot": 8,
+          "season_team_name": "The Third Coming",
+          "finish": "RUNNER_UP",
+          "fixture_ids": [
+            "HIST-POST-2021-QF-3",
+            "HIST-POST-2021-SF-2",
+            "HIST-POST-2021-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER",
+            "CAND-POST-GROVE",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2022,
+          "slot": 8,
+          "season_team_name": "The Second Coming",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2022-QF-3"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2024,
+          "slot": 8,
+          "season_team_name": "The King",
+          "finish": "RUNNER_UP",
+          "fixture_ids": [
+            "HIST-POST-2024-SF-1",
+            "HIST-POST-2024-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-CROWN-STAIR",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": true,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2025,
+          "slot": 8,
+          "season_team_name": "The Immortal",
+          "finish": "CHAMPION",
+          "fixture_ids": [
+            "HIST-POST-2025-QF-2",
+            "HIST-POST-2025-SF-2",
+            "HIST-POST-2025-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND",
+            "CAND-POST-GROVE",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-MANNING-WELTY",
+      "current_slot": 9,
+      "current_team_name": "El Niño",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "account_verified_qualifications": 4,
+      "legacy_name_corroborated_qualifications": 3,
+      "documented_qualifications": 7,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [
+        2022
+      ],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [],
+      "runner_up_years": [],
+      "documented_initial_beach_eligibility": 4,
+      "conditional_beach_eligibility_seasons": 10,
+      "proposed_venue_history_counts": {
+        "CAND-POST-SALTWIND": 1,
+        "CAND-POST-GROVE": 1,
+        "CAND-POST-CROWN-STAIR": 4,
+        "CAND-POST-IRON-QUARRY": 4,
+        "CAND-POST-LAST-FIELD": 1
+      },
+      "qualifications": [
+        {
+          "year": 2017,
+          "slot": 9,
+          "season_team_name": "All ACL Squad",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2017-QF-2",
+            "HIST-POST-2017-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND",
+            "CAND-POST-GROVE"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-MANNING-WELTY",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2018,
+          "slot": 9,
+          "season_team_name": "It Ertz When I Pee",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2018-SF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-CROWN-STAIR"
+          ],
+          "bye": true,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-MANNING-WELTY",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2020,
+          "slot": 9,
+          "season_team_name": "Dos Gatos",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2020-QF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-MANNING-WELTY",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2021,
+          "slot": 9,
+          "season_team_name": "Dos Gatos",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2021-QF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-MANNING-WELTY",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2022,
+          "slot": 9,
+          "season_team_name": "El Niño",
+          "finish": "CHAMPION",
+          "fixture_ids": [
+            "HIST-POST-2022-QF-1",
+            "HIST-POST-2022-SF-1",
+            "HIST-POST-2022-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY",
+            "CAND-POST-CROWN-STAIR",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-MANNING-WELTY",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2023,
+          "slot": 9,
+          "season_team_name": "El Niño",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2023-SF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-CROWN-STAIR"
+          ],
+          "bye": true,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-MANNING-WELTY",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2024,
+          "slot": 9,
+          "season_team_name": "El Niño",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2024-QF-1",
+            "HIST-POST-2024-SF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY",
+            "CAND-POST-CROWN-STAIR"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-MANNING-WELTY",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "current_slot": 10,
+      "current_team_name": "Mud Dogs",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2019,
+        2020
+      ],
+      "account_verified_qualifications": 3,
+      "legacy_name_corroborated_qualifications": 1,
+      "documented_qualifications": 4,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [],
+      "legacy_name_corroborated_titles": [
+        2020
+      ],
+      "possible_title_years": [],
+      "runner_up_years": [
+        2022
+      ],
+      "documented_initial_beach_eligibility": 3,
+      "conditional_beach_eligibility_seasons": 6,
+      "proposed_venue_history_counts": {
+        "CAND-POST-SALTWIND": 2,
+        "CAND-POST-GROVE": 2,
+        "CAND-POST-LAST-FIELD": 2,
+        "CAND-POST-BREAKWATER": 2
+      },
+      "qualifications": [
+        {
+          "year": 2020,
+          "slot": 10,
+          "season_team_name": "Where Mahomies at?",
+          "finish": "CHAMPION",
+          "fixture_ids": [
+            "HIST-POST-2020-QF-2",
+            "HIST-POST-2020-SF-2",
+            "HIST-POST-2020-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND",
+            "CAND-POST-GROVE",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2021,
+          "slot": 10,
+          "season_team_name": "Where Mahomies at?",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2021-QF-3"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2022,
+          "slot": 10,
+          "season_team_name": "Where Mahomies at?",
+          "finish": "RUNNER_UP",
+          "fixture_ids": [
+            "HIST-POST-2022-QF-3",
+            "HIST-POST-2022-SF-2",
+            "HIST-POST-2022-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER",
+            "CAND-POST-GROVE",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2023,
+          "slot": 10,
+          "season_team_name": "Mixon it up for a week",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2023-QF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-BEN-WHIPPLE",
+      "current_slot": 11,
+      "current_team_name": "Seven Deadly Chins",
+      "account_matched_seasons": [
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [],
+      "account_verified_qualifications": 1,
+      "legacy_name_corroborated_qualifications": 0,
+      "documented_qualifications": 1,
+      "possible_additional_qualifications": 0,
+      "account_verified_titles": [],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [],
+      "runner_up_years": [],
+      "documented_initial_beach_eligibility": 0,
+      "conditional_beach_eligibility_seasons": 1,
+      "proposed_venue_history_counts": {
+        "CAND-POST-BREAKWATER": 1
+      },
+      "qualifications": [
+        {
+          "year": 2025,
+          "slot": 11,
+          "season_team_name": "Seven Deadly Chins",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2025-QF-3"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    },
+    {
+      "character_id": "CHAR-ZACH-WILSON",
+      "current_slot": 12,
+      "current_team_name": "Dr. Duckhook",
+      "account_matched_seasons": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "legacy_name_corroborated_seasons": [
+        2019,
+        2020
+      ],
+      "account_verified_qualifications": 4,
+      "legacy_name_corroborated_qualifications": 2,
+      "documented_qualifications": 6,
+      "possible_additional_qualifications": 3,
+      "account_verified_titles": [
+        2023
+      ],
+      "legacy_name_corroborated_titles": [],
+      "possible_title_years": [
+        2017
+      ],
+      "runner_up_years": [],
+      "documented_initial_beach_eligibility": 1,
+      "conditional_beach_eligibility_seasons": 6,
+      "proposed_venue_history_counts": {
+        "CAND-POST-SALTWIND": 4,
+        "CAND-POST-IRON-QUARRY": 1,
+        "CAND-POST-GROVE": 2,
+        "CAND-POST-LAST-FIELD": 1,
+        "CAND-POST-BREAKWATER": 1
+      },
+      "qualifications": [
+        {
+          "year": 2019,
+          "slot": 12,
+          "season_team_name": "Convicts and Company",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2019-QF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-ZACH-WILSON",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2020,
+          "slot": 12,
+          "season_team_name": "Guild of Dunces",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2020-QF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND"
+          ],
+          "bye": false,
+          "owner_evidence": "LEGACY_OWNER_NAME_CORROBORATED",
+          "character_id": "CHAR-ZACH-WILSON",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2022,
+          "slot": 12,
+          "season_team_name": "Javonte's InferNO Knee",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2022-QF-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-IRON-QUARRY"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-ZACH-WILSON",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2023,
+          "slot": 12,
+          "season_team_name": "Eggs Benedict",
+          "finish": "CHAMPION",
+          "fixture_ids": [
+            "HIST-POST-2023-QF-2",
+            "HIST-POST-2023-SF-2",
+            "HIST-POST-2023-FINAL-1"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND",
+            "CAND-POST-GROVE",
+            "CAND-POST-LAST-FIELD"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-ZACH-WILSON",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2024,
+          "slot": 12,
+          "season_team_name": "Dr. Duckhook",
+          "finish": "QUARTERFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2024-QF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-SALTWIND"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-ZACH-WILSON",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        },
+        {
+          "year": 2025,
+          "slot": 12,
+          "season_team_name": "Dr. Duckhook",
+          "finish": "SEMIFINAL_EXIT",
+          "fixture_ids": [
+            "HIST-POST-2025-QF-3",
+            "HIST-POST-2025-SF-2"
+          ],
+          "venue_ids": [
+            "CAND-POST-BREAKWATER",
+            "CAND-POST-GROVE"
+          ],
+          "bye": false,
+          "owner_evidence": "ESPN_PRIMARY_MEMBER_ID_MATCH",
+          "character_id": "CHAR-ZACH-WILSON",
+          "possible_character_id": null,
+          "prior_reported_owner_group": null
+        }
+      ],
+      "personal_memory_eligible": false,
+      "actual_beach_attendance_verified": false,
+      "fiction_gate": "Sports account/name evidence supports editorial character history; physical island attendance, injuries, personal recollection and specific rooms remain unapproved."
+    }
+  ],
+  "counts": {
+    "team_seasons": 144,
+    "completed_team_seasons": 132,
+    "direct_team_seasons": 72,
+    "legacy_team_seasons": 72,
+    "account_matched_historical": 53,
+    "legacy_name_corroborated": 49,
+    "different_direct_accounts": 7,
+    "qualifications": 67,
+    "qualification_evidence_counts": {
+      "LEGACY_OWNER_NAME_CORROBORATED": 21,
+      "LEGACY_DIFFERENT_REPORTED_OWNER": 8,
+      "LEGACY_NAME_VARIANT_UNRESOLVED": 3,
+      "ESPN_PRIMARY_MEMBER_ID_MATCH": 32,
+      "ESPN_DIFFERENT_PRIMARY_ACCOUNT": 3
+    },
+    "championships": 11
+  },
+  "holds": [
+    "No raw member-ID join for 2015–2020; historical display-name corroboration does not upgrade to stable account continuity.",
+    "Historical spelling variant unresolved; no title credited on that basis.",
+    "All 56 fictional stadium encounters and material traces remain unpromoted; actual travel, beach occupancy, hotel bookings and personal recollections not established.",
+    "Former accounts do not become additional principal POV characters."
+  ]
+}

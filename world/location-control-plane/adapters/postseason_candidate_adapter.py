@@ -226,6 +226,26 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
         display = inscriptions
     else:
         display = []
+    lineage = _read("ESPN_OWNER_LINEAGE_2015_2026.proposal.json")
+    _require(lineage["status"] == "SOURCE_EVIDENCE_RECONCILED_CANDIDATE_NOT_PERSONAL_WORLD_CANON",
+             "Unexpected owner-lineage authority")
+    owner_rows = {(r["year"], r["historical_team_slot"]): r for r in lineage["team_season_evidence"]}
+    _require(len(owner_rows) == 144, "Incomplete or duplicate owner evidence")
+    current_by_slot = _index(lineage["current_roster"], "current_slot")
+    def owner_evidence(year, slot):
+        r = owner_rows[(year, slot)]
+        return {"evidence": r["evidence"], "character_id": r["character_id"],
+                "possible_character_id": r["possible_character_id"],
+                "prior_reported_owner_group": r["prior_reported_owner_group"],
+                "stable_member_id_join": r["stable_member_id_join"]}
+    # These are editorial attribution fields, not in-world plaque wording or personal recollection.
+    fixture_owner_context = [{"fixture_id": f["fixture_id"], "year": f["year"],
+                              "winner": owner_evidence(f["year"], f["winner"]["team_slot"]),
+                              "loser": owner_evidence(f["year"], f["loser"]["team_slot"])}
+                             for f in history]
+    title_owner_context = [{"year": c["year"], "fixture_id": c["fixture_id"],
+                            "owner": owner_evidence(c["year"], c["slot"])} for c in display]
+    character_familiarity = None
     familiarity = None
     if team_slot is not None:
         prior = [a for a in census if a["year"] < story_year]
@@ -244,10 +264,44 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
                        "current_year_admission": "UNKNOWN_2026_SOURCE_LOCK" if story_year == 2026 else "NOT_INFERRED_FROM_FAMILIARITY",
                        "personal_memory_eligible": False, "actual_beach_attendance_verified": False,
                        "owner_identity_status": "UNVERIFIED_HISTORICAL_SLOT"}
+    if team_slot is not None:
+        current_character = current_by_slot[team_slot]["character_id"]
+        owned = [r for r in owner_rows.values()
+                 if r["year"] < story_year and r["character_id"] == current_character]
+        qualifications = [q for q in lineage["qualification_attribution"]
+                          if q["year"] < story_year and q["character_id"] == current_character]
+        possible = [q for q in lineage["qualification_attribution"]
+                    if q["year"] < story_year and q["possible_character_id"] == current_character]
+        account = [q for q in qualifications if q["owner_evidence"] == "ESPN_PRIMARY_MEMBER_ID_MATCH"]
+        named = [q for q in qualifications if q["owner_evidence"] == "LEGACY_OWNER_NAME_CORROBORATED"]
+        initial = [r["year"] for r in owned if r["historical_team_slot"] in
+                   next(s["initial_beach_slots"] for s in census if s["year"] == r["year"])]
+        venue_counts = {}
+        for q in qualifications:
+            for v in q["venue_ids"]:
+                venue_counts[v] = venue_counts.get(v, 0) + 1
+        character_familiarity = {
+            "character_id": current_character, "current_slot_selector": team_slot,
+            "prior_completed_seasons_only": True,
+            "account_verified_qualifications": len(account),
+            "legacy_name_corroborated_qualifications": len(named),
+            "documented_qualifications": len(qualifications),
+            "possible_additional_qualifications": len(possible),
+            "account_verified_title_years": [q["year"] for q in account if q["finish"] == "CHAMPION"],
+            "legacy_name_corroborated_title_years": [q["year"] for q in named if q["finish"] == "CHAMPION"],
+            "possible_title_years": [q["year"] for q in possible if q["finish"] == "CHAMPION"],
+            "qualifications": qualifications, "proposed_venue_history_counts": venue_counts,
+            "documented_initial_beach_eligibility_years": initial,
+            "conditional_beach_eligibility_seasons": len(initial) + sum(q["finish"] != "CHAMPION" for q in qualifications),
+            "actual_beach_attendance_verified": False, "personal_memory_eligible": False,
+            "current_year_admission": "NOT_INFERRED_FROM_HISTORICAL_OWNERSHIP"}
+        familiarity["classification"] = "HISTORICAL_TEAM_SLOT_ONLY_NOT_PERSONAL_OWNER_HISTORY"
     return {"schema": "schemin.postseason.candidate_location_context.v1", "consumer": consumer,
             "status": "DRAFT_CONTEXT_ONLY", "story_year": story_year, "after_round": after_round,
             "location": record, "historical_fixture_context": history, "champion_inscriptions": display,
-            "familiarity": familiarity, "provenance": {"foundation": FOUNDATION,
+            "familiarity": familiarity, "character_familiarity": character_familiarity,
+            "fixture_owner_context": fixture_owner_context, "title_owner_context": title_owner_context,
+            "provenance": {"foundation": FOUNDATION,
                 "sports": "ESPN_FLAIM_HISTORICAL_RECORD", "physical_history": "FICTIONAL_CANDIDATE_UNPROMOTED"},
             "memorial_rule": "Protected remembrance; no unsupported biography or trophy naming date",
             "technology_status": "HOLD_WORLD_TECH_RATIFICATION",
