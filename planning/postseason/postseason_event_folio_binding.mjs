@@ -188,7 +188,7 @@ export function bindPostseasonIssue(bundle,{week,testMode=false,verifyEvidence,v
     status='CANDIDATE_EVENT_FACTS_BOUND';
    }
   }else if(p.fact_dependency==='QUALIFICATION_LOCK'&&q){binding=q;status='CANDIDATE_EVENT_FACTS_BOUND';}
-  else if(p.fact_dependency==='VERIFIED_BYE'&&q){binding={bye_team_id:q.bye_team_id,qualification_snapshot_id:q.snapshot_id,unplayed_match:false};status='CANDIDATE_EVENT_FACTS_BOUND';}
+  else if(p.fact_dependency==='VERIFIED_BYE'&&q){binding={bye_team_id:q.bye_team_id,qualification_snapshot_id:q.snapshot_id,match_played:false,fixture_id:null,win_awarded:false};status='CANDIDATE_EVENT_FACTS_BOUND';}
   else if(p.fact_dependency==='SF_PAIRING_LOCK'&&currentFacts){binding={pairings:currentFacts,pairing_snapshot_id:summary.pairing_snapshot_id};status='CANDIDATE_EVENT_FACTS_BOUND';}
   else if(p.fact_dependency==='FINAL_PAIRING_AND_REVEAL_LOCK'&&currentFacts){binding={pairings:currentFacts,pairing_snapshot_id:summary.pairing_snapshot_id,reveal_authorized:false};status='HOLD_CHAMPIONSHIP_REVEAL';}
   else if(p.fact_dependency===issue.round+'_RESULT_LOCK'&&closedFacts){binding=closedFacts;status='CANDIDATE_EVENT_FACTS_BOUND';}
