@@ -1,0 +1,1206 @@
+{
+  "schema": "schemin26.week12.producer_recheck.v1",
+  "date": "2026-12-03",
+  "controlling_build": "V5.2-RC",
+  "trace_id": "TRACE-S26-MEMO-W12-20261203-1417621",
+  "work_key": "league=1417621/season=2026/week=12/recheck=2026-12-03",
+  "audited_head": "667b8a27a0a7de41408c826377f8c81f0efb10dc",
+  "scope": "Week 12 only; separate Thanksgiving special excluded; no Mercer source",
+  "request_compiler": {
+    "intent": "resume existing open issue, recheck finals, recover exact reference custody, verify source inventory and record blockers",
+    "host_compiled": true,
+    "authenticated_ecs_dispatch": false
+  },
+  "assignment_contract": {
+    "existing_assignment": "ECS-DATA-STEWARD-1417621-20261125",
+    "ack_state": "ASSIGNED",
+    "receiver_identity": null,
+    "receiver_signature": null,
+    "authority": "producer observation only"
+  },
+  "workflow_graph": [
+    {
+      "id": "direct_capture",
+      "state": "PASSED",
+      "depends_on": []
+    },
+    {
+      "id": "corroboration",
+      "state": "PASSED",
+      "depends_on": [
+        "direct_capture"
+      ]
+    },
+    {
+      "id": "sentinel_custody",
+      "state": "PASSED",
+      "depends_on": []
+    },
+    {
+      "id": "source_hash_recheck",
+      "state": "PASSED",
+      "depends_on": []
+    },
+    {
+      "id": "steward_acceptance",
+      "state": "BLOCKED",
+      "depends_on": [
+        "corroboration"
+      ],
+      "reason": "AUTHENTICATED_STEWARD_RECEIVER_SIGNATURE_MISSING"
+    },
+    {
+      "id": "native_render",
+      "state": "WAITING",
+      "depends_on": [
+        "steward_acceptance",
+        "site_approval",
+        "actual_provider_attachment",
+        "page_specific_gates"
+      ]
+    }
+  ],
+  "direct_capture": [
+    {
+      "week": 11,
+      "at": "2026-12-03T14:00:01.881994+00:00",
+      "http": 200,
+      "sha256": "fdb0c3d08cbaea2c365b99c668ef261c4c742c658525a5e96924a100997675e0",
+      "bytes": 9267771,
+      "private_vault_readback": true
+    },
+    {
+      "week": 12,
+      "at": "2026-12-03T14:00:02.458146+00:00",
+      "http": 200,
+      "sha256": "fd4c663c8f5792a14062d201a6064d3a40d7ebdc81e5815ad60fa5c932853196",
+      "bytes": 9325436,
+      "private_vault_readback": true
+    }
+  ],
+  "normalization": "Exact numeric scores and provider winner flags compared by home/away team IDs; no changes from Dec 2; gateway and direct acquisition distinct. Raw HTTP responses remain in private vault; no raw owner metadata committed. Response bodies larger than prior narrow captures.",
+  "gateway_manifest": {
+    "fetched_at": "2026-12-03T13:43:00.746025+00:00",
+    "reported_stale": false,
+    "age_at_direct_check_seconds": 1022,
+    "content_parity_not_rechecked_this_run": true
+  },
+  "week12": {
+    "week": 12,
+    "direct": [
+      {
+        "id": 67,
+        "home_id": 5,
+        "away_id": 1,
+        "home_points": "117.04",
+        "away_points": "99.12",
+        "winner": "HOME"
+      },
+      {
+        "id": 68,
+        "home_id": 10,
+        "away_id": 6,
+        "home_points": "118.62",
+        "away_points": "168.75",
+        "winner": "AWAY"
+      },
+      {
+        "id": 69,
+        "home_id": 2,
+        "away_id": 12,
+        "home_points": "167.12",
+        "away_points": "208.44",
+        "winner": "AWAY"
+      },
+      {
+        "id": 70,
+        "home_id": 3,
+        "away_id": 7,
+        "home_points": "155.24",
+        "away_points": "131.07",
+        "winner": "HOME"
+      },
+      {
+        "id": 71,
+        "home_id": 4,
+        "away_id": 8,
+        "home_points": "135.14",
+        "away_points": "223.14",
+        "winner": "AWAY"
+      },
+      {
+        "id": 72,
+        "home_id": 9,
+        "away_id": 11,
+        "home_points": "130.54",
+        "away_points": "144.26",
+        "winner": "AWAY"
+      }
+    ],
+    "flaim": [
+      {
+        "home_id": 5,
+        "away_id": 1,
+        "home_points": "117.04",
+        "away_points": "99.12",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 10,
+        "away_id": 6,
+        "home_points": "118.62",
+        "away_points": "168.75",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 2,
+        "away_id": 12,
+        "home_points": "167.12",
+        "away_points": "208.44",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 3,
+        "away_id": 7,
+        "home_points": "155.24",
+        "away_points": "131.07",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 4,
+        "away_id": 8,
+        "home_points": "135.14",
+        "away_points": "223.14",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 9,
+        "away_id": 11,
+        "home_points": "130.54",
+        "away_points": "144.26",
+        "winner": "AWAY"
+      }
+    ],
+    "parity": true,
+    "decided": true,
+    "unique_teams": 12
+  },
+  "week11": {
+    "week": 11,
+    "direct": [
+      {
+        "id": 61,
+        "home_id": 3,
+        "away_id": 9,
+        "home_points": "138.86",
+        "away_points": "134.60",
+        "winner": "HOME"
+      },
+      {
+        "id": 62,
+        "home_id": 6,
+        "away_id": 2,
+        "home_points": "125.74",
+        "away_points": "94.80",
+        "winner": "HOME"
+      },
+      {
+        "id": 63,
+        "home_id": 10,
+        "away_id": 11,
+        "home_points": "151.26",
+        "away_points": "117.66",
+        "winner": "HOME"
+      },
+      {
+        "id": 64,
+        "home_id": 1,
+        "away_id": 7,
+        "home_points": "83.79",
+        "away_points": "133.52",
+        "winner": "AWAY"
+      },
+      {
+        "id": 65,
+        "home_id": 5,
+        "away_id": 8,
+        "home_points": "129.75",
+        "away_points": "168.20",
+        "winner": "AWAY"
+      },
+      {
+        "id": 66,
+        "home_id": 12,
+        "away_id": 4,
+        "home_points": "173.01",
+        "away_points": "127.60",
+        "winner": "HOME"
+      }
+    ],
+    "flaim": [
+      {
+        "home_id": 3,
+        "away_id": 9,
+        "home_points": "138.86",
+        "away_points": "134.60",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 6,
+        "away_id": 2,
+        "home_points": "125.74",
+        "away_points": "94.80",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 10,
+        "away_id": 11,
+        "home_points": "151.26",
+        "away_points": "117.66",
+        "winner": "HOME"
+      },
+      {
+        "home_id": 1,
+        "away_id": 7,
+        "home_points": "83.79",
+        "away_points": "133.52",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 5,
+        "away_id": 8,
+        "home_points": "129.75",
+        "away_points": "168.20",
+        "winner": "AWAY"
+      },
+      {
+        "home_id": 12,
+        "away_id": 4,
+        "home_points": "173.01",
+        "away_points": "127.60",
+        "winner": "HOME"
+      }
+    ],
+    "parity": true,
+    "decided": true,
+    "unique_teams": 12
+  },
+  "standings": [
+    {
+      "team_id": 1,
+      "wins": 4,
+      "losses": 8,
+      "seed": 11
+    },
+    {
+      "team_id": 2,
+      "wins": 5,
+      "losses": 7,
+      "seed": 9
+    },
+    {
+      "team_id": 3,
+      "wins": 8,
+      "losses": 4,
+      "seed": 2
+    },
+    {
+      "team_id": 4,
+      "wins": 4,
+      "losses": 8,
+      "seed": 10
+    },
+    {
+      "team_id": 5,
+      "wins": 7,
+      "losses": 5,
+      "seed": 3
+    },
+    {
+      "team_id": 6,
+      "wins": 6,
+      "losses": 6,
+      "seed": 6
+    },
+    {
+      "team_id": 7,
+      "wins": 6,
+      "losses": 6,
+      "seed": 7
+    },
+    {
+      "team_id": 8,
+      "wins": 8,
+      "losses": 4,
+      "seed": 1
+    },
+    {
+      "team_id": 9,
+      "wins": 6,
+      "losses": 6,
+      "seed": 8
+    },
+    {
+      "team_id": 10,
+      "wins": 3,
+      "losses": 9,
+      "seed": 12
+    },
+    {
+      "team_id": 11,
+      "wins": 7,
+      "losses": 5,
+      "seed": 5
+    },
+    {
+      "team_id": 12,
+      "wins": 8,
+      "losses": 4,
+      "seed": 4
+    }
+  ],
+  "branch_checks": {
+    "G02": {
+      "winner": "Three Dreaded Snake",
+      "mud_max_wins": 5,
+      "teams_above_max": 8,
+      "berths": 7,
+      "eliminated": true
+    },
+    "G03": {
+      "winner": "Dr. Duckhook",
+      "score": 208.44,
+      "threshold": 200,
+      "met": true
+    },
+    "G05": {
+      "winner": "His Majesty's Blood",
+      "private_terms": "P22 asks right to publicly expose fictional caption and authentic scorecard at chosen time; prospective Duckhook elimination contingent on meeting; envelope stays behind. P23 preserves separate later public reveal."
+    }
+  },
+  "p28": {
+    "source": "mTransactions2",
+    "total": 24,
+    "status_counts": {
+      "complete": 18,
+      "failed": 3,
+      "pending": 2,
+      "canceled": 1
+    },
+    "completed_types": {
+      "add": 13,
+      "drop": 2,
+      "waiver": 3
+    },
+    "truncated": false,
+    "limitations": {},
+    "disposition": "No changes in event-ID set or completed display rows; no P28 reopen indicated.",
+    "typed_event_id_baseline": "memo-os/week-12/W12_MONDAY_TRUTH_PLANE_OBSERVATION_2026-11-30.json#evidence.tx12.data.transactions",
+    "typed_unique_ids": 24,
+    "added": 0,
+    "removed": 0,
+    "display_row_multiset_match": 18,
+    "full_metadata_diff_not_claimed": true
+  },
+  "sentinel": {
+    "status": "LOCAL_CUSTODY_RECOVERED_PROVIDER_SUBMISSION_HELD",
+    "old_prompt_sha256": "cedca99f571edf01070b0b811188f769c94ddca3cc66e7506746b0550272a9cf",
+    "expected_prompt_sha256": "e080c65b4c09f6507f9478e19cc940cc01beb4ab130c239f82f044322fbd37a3",
+    "old_cache_preserved": true,
+    "verified_items": 9,
+    "bytes": 2092977,
+    "private_cache_name": "P01-sentinel-inputs-20261203-667b8a27",
+    "custody_receipt_sha256": "855b035be24126495cf4a7ecf427d61f93970f091adc96eb07855fccf8b6f7fc",
+    "shared_p01_p23_source_contract_match": true,
+    "site_approval": false,
+    "provider_reference_attachment_verified": false
+  },
+  "inventory": {
+    "expected": 34,
+    "source_hash_recomputed": 34,
+    "effective_packet_hash_recomputed": 34,
+    "authorized": 0,
+    "native_inspections": 0,
+    "phone_native_inspections": 0,
+    "pages": [
+      {
+        "page_id": "W12-P01",
+        "recorded_page_source_sha256": "fcc3f88f159542a9ee1c7d0627915e8af13301c6af1681afa8f5f85a58649f9a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P01",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "9bf228291a150b6fef4f2cc639b076e107ed89475ea81f2dbd6bb275755af618"
+      },
+      {
+        "page_id": "W12-P02",
+        "recorded_page_source_sha256": "2f471ece9b308c17f9587034b943060c9227e4471b57c18b75affcc7c6dbff9f",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P02",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "59dabb6f5aef4d11b8fda5d7a3e54f7363edc74b342879906d158f2cef7952fe"
+      },
+      {
+        "page_id": "W12-P03",
+        "recorded_page_source_sha256": "241e2ba64264588bb22e6c108922445a1241103d8c63ce449a64f34b67cac90a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P03",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "owner_hold": true,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "328a0508b26cf4ab114f13321e56691355ff6053a15329d624ba8d877ab7c79d"
+      },
+      {
+        "page_id": "W12-P04",
+        "recorded_page_source_sha256": "5f000a8446ab51a00b8e2f289fc42e5158f3640feb75d685b11dcd4ab017b81c",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P04",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "0501f119cc2b89358d879e3cd31647fe6536523c9cbedac821f45c892a5a3432"
+      },
+      {
+        "page_id": "W12-P05",
+        "recorded_page_source_sha256": "c12dcca2fb1400cae7238631c15af9bf2e179d32723808269667f8c263fd0d3a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P05",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "e09a2b4b4de49cc0506d8643380e967eb19ec050fc63402be3f2a3392cf4d5e0"
+      },
+      {
+        "page_id": "W12-P06",
+        "recorded_page_source_sha256": "b1d6e2ca23aa8ad4a5ddf0a7b6413e1e7a7b0f72f689eca8aaf7865014305300",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P06",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "3cf83a039d6029f926c23d292c92b89611791ce6689b11e48f660a5ae815f819"
+      },
+      {
+        "page_id": "W12-P07",
+        "recorded_page_source_sha256": "39c20e2c774276a03dbe5b083b2c3bbbf4b0ae08cb2b0cd775030519c260e54d",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P07",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "72c0db50d56def1be9b34d81102fabc3a6f9fe0cfbbadb254432dbe6a587e79c"
+      },
+      {
+        "page_id": "W12-P08",
+        "recorded_page_source_sha256": "3c9fda197b5843d4f0f88cf46f9d7641f35177e6f492e78ba669e95a705ab48a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P08",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "7fa8db2f347c90cdebff39d0afe72d94b058702c317f3c6c15a560e45a581762"
+      },
+      {
+        "page_id": "W12-P09",
+        "recorded_page_source_sha256": "6d00b3480de164c8eb9774be2e0443b1ad655e4a52e0f49b249788b7040237ee",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P09",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "b313791b3d3aef7b42b1f50bc237ec8575bf642cec838afa796965cec8f1ea90"
+      },
+      {
+        "page_id": "W12-P10",
+        "recorded_page_source_sha256": "c0b3d08ec8610190ac6d8b1065335b870f2f4e9b9a9e8634ba76b8845d8e8c30",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P10",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "0e69c0fc5d35d633bfc6eb00b5bd17f8a6bd0636737389c02fe6d3a4f8d86759"
+      },
+      {
+        "page_id": "W12-P11",
+        "recorded_page_source_sha256": "ff351c07ed27ebab7276e09964ee2700183e9e15f6979d882b97836747cedf4d",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P11",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "b881b2e2785ca8e17b7ab0e3fbe306eb93b63528c8924f10e024b030a1c446bb"
+      },
+      {
+        "page_id": "W12-P12",
+        "recorded_page_source_sha256": "3fc121afe190c76faa0b16012eff3f5199792d30c1b03cddc0d49c2ab51f698a",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P12",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "6e85f0d3c9242cfcddfcbec57296cfbea679b2d087b6e359f46f44be6a6f2cea"
+      },
+      {
+        "page_id": "W12-P13",
+        "recorded_page_source_sha256": "8192fef96807c93977b04a09a470eb736b4be787ff816074808f7b5f99bb1ef1",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P13",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "90fa1729b628cf32db8c853e32c4ba28cc920302c0cc99acfc99ff138d905949"
+      },
+      {
+        "page_id": "W12-P14",
+        "recorded_page_source_sha256": "89b9c06f3f833347fe884b2ce908a3b5bd7739e44783c6b88ec278d409c5380c",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P14",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "6d23731f72a14d2776fb6cbb1c525c963ee6b72624acd7cfcd2ddc237064f28b"
+      },
+      {
+        "page_id": "W12-P15",
+        "recorded_page_source_sha256": "b94303d0b173f68e77ce06c94ead7471a25dfda5caab15a4c6aa5c79735a7493",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P15",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "1d16748862aff9db90775a746585f508d13dea8d941eb7e3c4d35fa60a12b6ba"
+      },
+      {
+        "page_id": "W12-P16",
+        "recorded_page_source_sha256": "a03049b33aee29a34c38ff8fa9ab31a6a247a5c52201a38f6bd6f5641079629b",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P16",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "187e2a2160ce6ead64fbe627402ac34d4beb091d6ffcb698fc0b0d91ae02e21b"
+      },
+      {
+        "page_id": "W12-P17",
+        "recorded_page_source_sha256": "6c4d86764fa335d2555f963a56ab1cbe740e410f87559f9d331abe7fe0116a43",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P17",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "a5efe0e2f51a4d89dc4f93ec39008880a8f81d9dd9a8e0e95f7713a274a7aa70"
+      },
+      {
+        "page_id": "W12-P18",
+        "recorded_page_source_sha256": "18c62654d8da6643832bfa1a4c4ba7a803e1e1163772bf3ed25460835f8edeb7",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P18",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "58cd5cc0fefede6286045ed73f59d01994c1b9482d7c22e89d6bb8d71aea40b3"
+      },
+      {
+        "page_id": "W12-P19",
+        "recorded_page_source_sha256": "83c3b44c63de82489a97b9db15139e995a483394f4cf62b0a3fd95c90517d5cd",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P19",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "13f434e7e59f062c68eae4f8f442984dcb9027b24a0867c8179adcd265d6b4f7"
+      },
+      {
+        "page_id": "W12-P20",
+        "recorded_page_source_sha256": "a20481050366a392aae6a69d78eb02b0dd91886cae69cb866c6a494f4fff173b",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P20",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "953facf75ca798376335cfdad48a8fdf957a7dcc9ff00df1aefd985ecdea09d5"
+      },
+      {
+        "page_id": "W12-P21",
+        "recorded_page_source_sha256": "90bfaa68c6dadf4a380a598ef478dd6dcb06db1d7708d1b2473ee6f9b8b4a483",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P21",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "176c99768aa8c49a2097d65d151f9de29a50d0193cd93fab958db34f33dbce85"
+      },
+      {
+        "page_id": "W12-P22",
+        "recorded_page_source_sha256": "89fae291b52915ef3f8294cdb730f08dd708f8448cc3f9a08a476aa8872deaa8",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P22",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "74826fbfa4729a026c1ebbf23ce438390989093015ba236a50e4ae2173ba40bd"
+      },
+      {
+        "page_id": "W12-P23",
+        "recorded_page_source_sha256": "9f0cfde754a25f99dcd0778c2777587b82ad450b65ff387f2d056c53aebca0dc",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P23",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "dc4589044b65b5fa9622d6d8525e6352d71f7e9612ded945efda870dbb2dba5c"
+      },
+      {
+        "page_id": "W12-P24",
+        "recorded_page_source_sha256": "34f50dcb94a5a6bf5080bcf41adfc445fdb47895ef758104cfd88b572336dce3",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P24",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "9dcf9299e9c12d0d5e3de08da3faa4d9ff9c2ba1ad17151cef291a2f4146fb6e"
+      },
+      {
+        "page_id": "W12-P25",
+        "recorded_page_source_sha256": "c9a3c7931d31b3d7fcf4b01be42eb13e6099446afc7391b4bc5fd3dcf3736b50",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P25",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "368e0bd21f138dc02649c30309cbd9c162be3ba1f67d7f329b979479a1b63c00"
+      },
+      {
+        "page_id": "W12-P26",
+        "recorded_page_source_sha256": "0d07cb2980a8650e2d2e269ac1b276c49d78be1759a697cad4a071a89a1e5879",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_MOBILE_STORYBOARD_2026-11-30.html#W12-P26",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "835c178dd4cca2873cec7fb61f628418d1819a6cacf6ff365e544971d2190b5e"
+      },
+      {
+        "page_id": "W12-P27",
+        "recorded_page_source_sha256": "ef6e5a72d8e1d29c72fbe152a684138874d2dec792b0ee6cf5297323b2610b9f",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P27",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "a6b2cac745ef9cbe1829db9957f0d95b6cc6e1d8227552440361d03da2f16ac7"
+      },
+      {
+        "page_id": "W12-P28",
+        "recorded_page_source_sha256": "9b37c9d90e01728db7a47ce9d493750bba673bf332316ffd483febd5ee2a5a46",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P28",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "cf6ac182ef2a278c280ab2168aac705e30020324090d07a5b2d5e432540573e7"
+      },
+      {
+        "page_id": "W12-P29",
+        "recorded_page_source_sha256": "109250f5851ea403abd4c1a8d02b754221e41ac6a884fe884c854cdd9f76d6bd",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P29",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "7e122a33090c6bf46893ab0e68ee3473dd7df464de8893ac97b2e2402e61afd6"
+      },
+      {
+        "page_id": "W12-P30",
+        "recorded_page_source_sha256": "61dedc5c937f3c6d20b8f7dd4b6a994d7c5dd793da352a0414c17cf8d6d6c4a6",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P30",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "EDITORIAL_APPROVAL"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "358dff038fcc5267c448c035ea62841bdbd8dd73738a2d0c919d12be0ad9a765"
+      },
+      {
+        "page_id": "W12-P31",
+        "recorded_page_source_sha256": "6f2d220ac97d86e437a431865c52b9998be95c33da45fcbbe78fa37884202c93",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P31",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "63e179b602359499b4f1018b38db99b1124be70832557572d2a16e6ba36be4f1"
+      },
+      {
+        "page_id": "W12-P32",
+        "recorded_page_source_sha256": "f89adad91bcc91874dea509af06e9ea77cfbe6a5dd5359369621a0b152078a39",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P32",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "ATLAS_CHARACTER_REFERENCE_WHERE_APPLICABLE"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "2d04560308b75de93dde8bfd80c29bf9cf94f5ecf43198216220b42a640a2673"
+      },
+      {
+        "page_id": "W12-P33",
+        "recorded_page_source_sha256": "7edb5503a7be69f5e3fbe9f1398bf1f14de464b61807b24dc7d0e09c51c6bb71",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P33",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA",
+          "DENSE_TABLE_PHONE_COPYFIT",
+          "THREE_DREADED_SNAKE_REFERENCE_MOUNT",
+          "ART_HERO_AND_LEDGER_COPYFIT"
+        ],
+        "owner_hold": true,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "8219d43522e4139cb6f0db7ae67ccd34be50965f79585cb1f7db4535005e7a19"
+      },
+      {
+        "page_id": "W12-P34",
+        "recorded_page_source_sha256": "991eed2237d82eb8bc1a4f64f9d3061b6982bb5a524858dabf74d825e4d8ae51",
+        "recorded_copy_source_sha256": "cb7718a176449be2e721cfb9151a7efb958cc6d42da780613e7e9e7223e72813",
+        "source_stage": "VISUAL_COMMISSION_BOUND__NOT_AUTHORIZED",
+        "prior_composition_proof": "W12_SUPPORT_MOBILE_STORYBOARD_2026-11-30.html#W12-P34",
+        "proof_disposition": "HISTORICAL_COMPOSITION_PROOF_ONLY_NOT_REINSPECTED_NATIVE",
+        "native_sha256": null,
+        "native_inspection": "NOT_PERFORMED",
+        "phone_native_inspection": "NOT_PERFORMED",
+        "render_authorized": false,
+        "provider_submission_allowed": false,
+        "remaining_gates": [
+          "AUTHENTICATED_FACT_LOCK",
+          "INDEPENDENT_COPY_REVIEW",
+          "SHELL_SELECTION_AND_NATIVE_QA"
+        ],
+        "owner_hold": false,
+        "source_rehash_match": true,
+        "effective_packet_sha256": "ee51035e8235f0ee89bf02345d751bf30e51eaf877ee355fec2e2b21b324891b"
+      }
+    ]
+  },
+  "engineering": {
+    "pr313_mergeable": false,
+    "exact_base": "a24656366b73d1ef8ec98cf405d2337194bd2b97",
+    "git_base_is_ancestor": true,
+    "behind": 0,
+    "ahead": 432,
+    "conclusion": "No divergent commit ancestry on inspected base/head; GitHub mergeability discrepancy unresolved. No merge attempted.",
+    "runtime_ci": "success",
+    "run_id": 46899166416,
+    "netlify_failed_checks": 3,
+    "pr344": "open draft verifier only; not deployed receiver",
+    "full_collab_current_head": "unverified"
+  },
+  "blockers": [
+    "AUTHENTICATED_STEWARD_RECEIVER_SIGNATURE_MISSING",
+    "P01_P23_SHARED_SITE_ACCEPTANCE",
+    "G06_CORRIDOR_ACCEPTANCE",
+    "DK_PRIMARY_AUTHORITY",
+    "ACTUAL_PROVIDER_REFERENCE_ATTACHMENTS",
+    "OWNER_HOLDS_P03_P33",
+    "INDEPENDENT_COPY_AND_SHELL_QA"
+  ],
+  "release": {
+    "CANONICAL_SNAPSHOT_LOCK": "BLOCKED",
+    "FACT_LOCK": "BLOCKED",
+    "STORY_LOCK": "WAITING",
+    "CHARACTER_PACKET_LOCK": "WAITING",
+    "ART_LOCK": "WAITING",
+    "COPY_LOCK": "WAITING",
+    "PAGE_LOCK": "WAITING",
+    "RELEASE_DATA_FREEZE": "WAITING",
+    "publication": "HOLD"
+  },
+  "metrics": "Authenticated events unavailable; no KPI or intervention rate certified",
+  "mercer_used": false,
+  "permanent_v52": false
+}
