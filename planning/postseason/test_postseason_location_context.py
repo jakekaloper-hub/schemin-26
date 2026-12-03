@@ -157,6 +157,61 @@ class IslandCandidateTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.q("CAND-POST-LAST-FIELD::WEST_READY_ROOM", 2018)
 
+    def test_inhabited_precinct_coverage_and_interfaces(self):
+        p = _read("architecture/INHABITED_PRECINCT.proposal.json")
+        edges = _read("ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json")["edges"]
+        seen = set()
+        self.assertEqual(len(p["support_nodes"]), 17)
+        for n in p["support_nodes"]:
+            self.assertEqual(self.q(n["node_id"])["location"]["precinct"], n)
+            fs = {f["handle"]: f for f in n["features"]}
+            for f in n["features"]:
+                self.assertTrue(f["physical"] and f["civilization"] and f["memory"])
+                self.assertNotIn(f["handle"], seen)
+                seen.add(f["handle"])
+                m = self.q(f["handle"])
+                self.assertEqual(m["location"], query(f["handle"], 2026, consumer="ATLAS")["location"])
+                self.assertEqual(m["location"], query(f["handle"], 2026, consumer="NOVEL")["location"])
+                self.assertFalse(m["publication_eligible"])
+            expected = {(e["id"], mode) for e in edges if n["node_id"] in (e["from"], e["to"]) for mode in e["modes"]}
+            self.assertEqual(expected, {(e["edge_id"], e["mode"]) for e in n["external_interfaces"]})
+            for e in n["external_interfaces"]:
+                self.assertEqual(fs[e["feature_handle"]]["access"], e["mode"])
+            self.assertNotIn("precinct", self.q(n["node_id"], 2025)["location"])
+        self.assertEqual(len(seen), p["counts"]["support_features"])
+
+    def test_subordinates_and_heritage_no_new_routes(self):
+        p = _read("architecture/INHABITED_PRECINCT.proposal.json")
+        for c in p["children"]:
+            self.assertEqual(self.q(c["candidate_id"])["location"]["subordinate"], c)
+            self.assertEqual(c["route_ids"], [])
+            for f in c["features"]:
+                z = self.q(f["handle"])
+                self.assertEqual(z["location"]["node_id"], c["parent_node"])
+                self.assertEqual(z["location"]["feature"]["handle"], f["handle"])
+                self.assertFalse(z["render_eligible"])
+        for h in p["heritage"]:
+            z = self.q(h["feature"]["handle"])
+            self.assertEqual(z["location"]["access_status"], "HOLD_HERITAGE_RESTRICTIONS")
+            self.assertFalse(z["location"]["bracket_eligible"])
+            self.assertEqual(z["location"]["route_candidates"], [])
+            self.assertEqual(h["route_ids"], [])
+
+    def test_hospitality_and_championship_reveal(self):
+        self.assertEqual(self.q("LAST_FIELD_SUITES::PRESS_BALCONY")["location"]["access_status"],
+                         "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS")
+        self.assertEqual(self.q("CHAMPIONS_WALK::FINAL_APPROACH")["location"]["access_status"],
+                         "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS")
+        self.assertEqual(len(self.q("CHAMPIONS_WALK::SUCCESSION_CORRIDOR")["champion_inscriptions"]), 11)
+        self.assertEqual(len(self.q("CHAMPIONS_WALK::SUCCESSION_CORRIDOR", 2025)["champion_inscriptions"]), 10)
+        p = _read("architecture/INHABITED_PRECINCT.proposal.json")
+        self.assertEqual([x["count"] for x in p["occupancy"]["conditional_noncontenders"]], [5,8,10,11])
+        self.assertIsNone(p["occupancy"]["actual_attendance"])
+        self.assertIsNone(p["occupancy"]["room_assignments_2026"])
+        self.assertFalse(self.q("BEACH_PAVILIONS::COMMON_TAVERN", team_slot=6)["personal_memory_eligible"])
+        with self.assertRaises(ValueError):
+            self.q("BEACH_PAVILIONS::CABANA_ROW", 2018)
+
     def test_consumers_same_context(self):
         a = query("CHAMPIONS_WALK", 2026, consumer="MEMO", team_slot=1)
         b = query("CHAMPIONS_WALK", 2026, consumer="NOVEL", team_slot=1)

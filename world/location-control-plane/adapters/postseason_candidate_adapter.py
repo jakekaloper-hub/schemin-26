@@ -74,6 +74,19 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
     for node, packet in architecture.items():
         _require(packet["venue_id"] == arena_by_node[node]["candidate_venue_id"]
                  and packet["round"] == arena_by_node[node]["round"], "Architecture source round mismatch")
+    precinct = _read("architecture/INHABITED_PRECINCT.proposal.json")
+    _require(precinct["status"] == "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE", "Invalid precinct authority")
+    support = _index(precinct["support_nodes"], "node_id")
+    _require(set(support) == set(sites) - set(arena_by_node), "Incomplete support precinct")
+    precinct_children = _index(precinct["children"], "candidate_id")
+    precinct_heritage = _index(precinct["heritage"], "heritage_id")
+    _require(set(precinct_children) == set(children) and set(precinct_heritage) == set(heritage),
+             "Precinct source identity mismatch")
+    support_features = {f["handle"]: (p["node_id"], f) for p in support.values() for f in p["features"]}
+    child_features = {f["handle"]: (p["candidate_id"], f) for p in precinct_children.values() for f in p["features"]}
+    heritage_features = {p["feature"]["handle"]: p["heritage_id"] for p in precinct_heritage.values()}
+    all_feature_keys = list(architectural_features) + list(support_features) + list(child_features) + list(heritage_features)
+    _require(len(set(all_feature_keys)) == len(all_feature_keys), "Duplicate precinct feature handle")
     fixtures = doc["fixture_draw_trace_index"]
     census = doc["annual_census"]
     if after_round is not None:
@@ -91,6 +104,7 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
     heritage_record = None
     node_id = None
     parent = None
+    child_packet = None
     if handle == "CAND-POST-CHAMPIONSHIP-ISLAND":
         record = {"name": "Championship Island", "candidate_id": handle, "kind": "PRECINCT"}
     else:
@@ -104,6 +118,18 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
             child = children[handle]
             node_id = child["parent_node"]
             feature = {"handle": handle, "purpose": child["purpose"], "status": "NEW_CANDIDATE_ONLY"}
+            child_packet = precinct_children[handle]
+        elif handle in support_features and story_year == 2026:
+            node_id, feature = support_features[handle]
+            feature = {**feature, "purpose": feature["civilization"], "access": feature["access"].upper()}
+        elif handle in child_features and story_year == 2026:
+            child_id, feature = child_features[handle]
+            child_packet = precinct_children[child_id]
+            node_id = child_packet["parent_node"]
+            feature = {**feature, "purpose": feature["civilization"], "access": feature["access"].upper()}
+        elif handle in heritage_features and story_year == 2026:
+            heritage_record = heritage[heritage_features[handle]]
+            feature = precinct_heritage[heritage_record["heritage_id"]]["feature"]
         elif handle in architectural_features and story_year == 2026:
             node_id, feature = architectural_features[handle]
             feature = {**feature, "purpose": feature["civilization"]}
@@ -127,6 +153,7 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
                       "status": heritage_record["status"], "bracket_eligible": False}
             if story_year == 2026:
                 record["layers"] = heritage_record["layers"]
+                record["heritage_depth"] = precinct_heritage[heritage_record["heritage_id"]]
         else:
             _require(node_id in sites, "Unknown or ambiguous candidate handle")
             parent = sites[node_id]
@@ -134,6 +161,10 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
             if story_year == 2026:
                 record.update({"layers": parent["existing_three_layers"],
                                "civilization": parent["deepening"], "memo_scene_use": parent["memo_scene_use"]})
+    if story_year == 2026 and node_id in support:
+        record["precinct"] = support[node_id]
+        if child_packet:
+            record["subordinate"] = child_packet
     arena = arena_by_node.get(node_id)
     if arena:
         built = story_year >= arena["first_proposed_appearance"]
@@ -180,8 +211,12 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
         # Championship reveal dominates every child-feature restriction.
         if not (arena and arena["candidate_venue_id"] == "CAND-POST-LAST-FIELD"):
             record["access_status"] = "HOLD_RESTRICTED_FEATURE_ACCESS"
+    if node_id == "LAST_FIELD_SUITES" or (node_id == "CHAMPIONS_WALK" and handle.endswith("::FINAL_APPROACH")):
+        record["access_status"] = "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS"
     if heritage_record:
         record["access_status"] = "HOLD_HERITAGE_RESTRICTIONS"
+    if child_packet:
+        record["subordinate_access_status"] = "HOLD_PARENT_AND_EVENT_AUTHORIZATION"
     history = [f for f in past if arena and f["venue_id"] == arena["candidate_venue_id"]]
     if node_id == "MUSEUM_TROPHY_HALL":
         history = past
