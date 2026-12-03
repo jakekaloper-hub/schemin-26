@@ -111,3 +111,7 @@ jobs:
         run: python planning/postseason/test_postseason_visual_previs.py
       - name: Validate postseason evidence chain and round-scoped folio binding
         run: node planning/postseason/test_postseason_event_folio_binding.mjs
+      - name: Verify existing ESPN gateway postseason projection and fail-closed trust
+        run: |
+          python planning/postseason/test_capture_postseason_source.py
+          node planning/postseason/test_postseason_trusted_evidence.mjs
