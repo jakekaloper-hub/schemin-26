@@ -118,6 +118,45 @@ class IslandCandidateTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.q("CAND-POST-SALTWIND::WINDWARD_PARAPET", 2018)
 
+    def test_all_six_architecture_bindings(self):
+        counts = {"IRON_QUARRY": 9, "SALTWIND_STEPS": 9, "BREAKWATER_GROUNDS": 5,
+                  "CROWN_STAIR": 11, "GROVE_STANDARDS": 11, "LAST_FIELD": 11}
+        trace_ids = set()
+        for node, count in counts.items():
+            a = self.q(node)
+            arch = a["location"]["architecture"]
+            self.assertGreaterEqual(len(arch["features"]), 20)
+            self.assertEqual(len(arch["historical_traces"]), count)
+            trace_ids.update(x["trace_id"] for x in arch["historical_traces"])
+            self.assertFalse(a["render_eligible"])
+            self.assertFalse(a["publication_eligible"])
+            self.assertIsNone(a["location"]["active_location_id"])
+            for f in arch["features"]:
+                m = self.q(f["handle"])
+                n = query(f["handle"], 2026, consumer="NOVEL")
+                z = query(f["handle"], 2026, consumer="ATLAS")
+                self.assertEqual(m["location"]["node_id"], node)
+                self.assertEqual(m["location"]["feature"]["handle"], f["handle"])
+                self.assertEqual(m["location"], n["location"])
+                self.assertEqual(m["location"], z["location"])
+                if node == "LAST_FIELD":
+                    self.assertEqual(m["location"]["access_status"], "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS")
+                if f["access"] != "PUBLIC":
+                    self.assertEqual(m["location"]["feature_access_status"], "HOLD_RESTRICTED_FEATURE_ACCESS")
+            older = self.q(node, 2025)
+            self.assertNotIn("architecture", older["location"])
+        self.assertEqual(len(trace_ids), 56)
+
+    def test_championship_arcade_and_no_feature_reveal_bypass(self):
+        a = self.q("CAND-POST-LAST-FIELD::CHAMPIONSHIP_ARCADE")
+        self.assertEqual(len(a["champion_inscriptions"]), 11)
+        self.assertEqual(a["location"]["access_status"], "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS")
+        self.assertEqual(self.q("CAND-POST-LAST-FIELD::WEST_READY_ROOM")["location"]["access_status"],
+                         "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS")
+        self.assertFalse(a["publication_eligible"])
+        with self.assertRaises(ValueError):
+            self.q("CAND-POST-LAST-FIELD::WEST_READY_ROOM", 2018)
+
     def test_consumers_same_context(self):
         a = query("CHAMPIONS_WALK", 2026, consumer="MEMO", team_slot=1)
         b = query("CHAMPIONS_WALK", 2026, consumer="NOVEL", team_slot=1)

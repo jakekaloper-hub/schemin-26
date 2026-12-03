@@ -60,7 +60,7 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
     children = _index(doc["new_candidate_children"], "candidate_id")
     # Explicitly load only registered candidate architecture packets.
     architecture = {}
-    for filename in ("IRON_QUARRY", "SALTWIND_STEPS"):
+    for filename in ("IRON_QUARRY", "SALTWIND_STEPS", "BREAKWATER_GROUNDS", "CROWN_STAIR", "GROVE_STANDARDS", "LAST_FIELD"):
         packet = _read("architecture/" + filename + ".architecture.proposal.json")
         _require(packet["status"] == "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE"
                  and packet["active_location_id"] is None
@@ -68,6 +68,12 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
         architecture[packet["node_id"]] = packet
     architectural_features = {f["handle"]: (p["node_id"], f)
                               for p in architecture.values() for f in p["features"]}
+    _require(len(architectural_features) == sum(len(p["features"]) for p in architecture.values()),
+             "Duplicate architectural feature handle")
+    _require(set(architecture) == set(arena_by_node), "Incomplete six-arena architecture registry")
+    for node, packet in architecture.items():
+        _require(packet["venue_id"] == arena_by_node[node]["candidate_venue_id"]
+                 and packet["round"] == arena_by_node[node]["round"], "Architecture source round mismatch")
     fixtures = doc["fixture_draw_trace_index"]
     census = doc["annual_census"]
     if after_round is not None:
@@ -170,7 +176,10 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
     if arena and arena["candidate_venue_id"] == "CAND-POST-LAST-FIELD":
         record["access_status"] = "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS"
     if story_year == 2026 and feature and feature.get("access") not in {None, "PUBLIC"}:
-        record["access_status"] = "HOLD_RESTRICTED_FEATURE_ACCESS"
+        record["feature_access_status"] = "HOLD_RESTRICTED_FEATURE_ACCESS"
+        # Championship reveal dominates every child-feature restriction.
+        if not (arena and arena["candidate_venue_id"] == "CAND-POST-LAST-FIELD"):
+            record["access_status"] = "HOLD_RESTRICTED_FEATURE_ACCESS"
     if heritage_record:
         record["access_status"] = "HOLD_HERITAGE_RESTRICTIONS"
     history = [f for f in past if arena and f["venue_id"] == arena["candidate_venue_id"]]
