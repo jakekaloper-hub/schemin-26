@@ -87,3 +87,12 @@ def compile_memo_postseason_candidate(location_handle, story_year, *, after_roun
         sys.path.insert(0, str(adapters))
     from postseason_candidate_adapter import compile_postseason_candidate_packet
     return compile_postseason_candidate_packet(location_handle, story_year, consumer="MEMO", after_round=after_round, team_slot=team_slot)
+
+
+def compile_memo_postseason_folio(folio_id):
+    """Hydrate existing V5.5 candidate page packet; never authorizes rendering."""
+    producer = Path(__file__).resolve().parents[3] / "planning" / "postseason"
+    if str(producer) not in sys.path:
+        sys.path.insert(0, str(producer))
+    from compile_postseason_visual_previs import compile_folio
+    return compile_folio(folio_id)

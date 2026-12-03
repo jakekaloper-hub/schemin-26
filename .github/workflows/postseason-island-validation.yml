@@ -107,3 +107,5 @@ jobs:
         run: node planning/postseason/test_saltwind_architecture.mjs
       - name: Verify complete six-arena architecture, historical anchors and access graph
         run: node planning/postseason/test_all_arena_architecture.mjs
+      - name: Validate complete postseason issue previs and source-bound reference packages
+        run: python planning/postseason/test_postseason_visual_previs.py
