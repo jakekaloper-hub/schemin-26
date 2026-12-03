@@ -30,7 +30,12 @@
       "fields": "teamId, ownerName, owners",
       "rule": "Returned owners are display-name strings, not persistent ESPN member IDs. A unique exact normalized full-name match to existing canonical owner name is documentary corroboration only; spelling variant, conflicting identity and co-owner rows remain unresolved or non-attributed."
     },
-    "privacy": "Public repository: no raw member IDs, ESPN handles, newly disclosed historical personal names, account credentials or private source payloads. Former owner groups are opaque evidence-local labels, not human identities or playable characters."
+    "privacy": "Public repository: no raw member IDs, ESPN login handles, private source payloads or newly disclosed historical names except these two explicitly founder-supplied historical corrections. Former groups are evidence-local labels.",
+    "founder_correction": {
+      "date": "2026-12-03",
+      "scope": "User directly identifies 2021 Dewars White Label as Johnny Dewar and 2015 Discount Belichick as Robert Gordon, both retired. Names explicitly supplied for historical project. No raw IDs, handles or additional private names.",
+      "boundary": "2017–2020 slot 5 name evidence may be consistent with Johnny Dewar; no stable account join or explicit season-by-season founder confirmation, so retain distinct legacy group."
+    }
   },
   "evidence_classes": {
     "ESPN_PRIMARY_MEMBER_ID_MATCH": "Exact direct provider primary member ID continuity to 2026 account, linked through current canonical roster.",
@@ -258,7 +263,9 @@
       "source": "AUTHENTICATED_FLAIM_ESPN_LEAGUE_INFO_OWNER_DISPLAY_NAME",
       "stable_member_id_join": false,
       "owner_name_corroboration": false,
-      "note": null
+      "note": null,
+      "retired_owner_id": "RETIRED-ROBERT-GORDON",
+      "retired_owner_attribution_source": "FOUNDER_DIRECT_CONFIRMATION"
     },
     {
       "year": 2016,
@@ -1103,7 +1110,9 @@
       "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
       "stable_member_id_join": true,
       "owner_name_corroboration": false,
-      "note": null
+      "note": null,
+      "retired_owner_id": "RETIRED-JOHNNY-DEWAR",
+      "retired_owner_attribution_source": "FOUNDER_DIRECT_CONFIRMATION"
     },
     {
       "year": 2021,
@@ -1259,7 +1268,9 @@
       "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
       "stable_member_id_join": true,
       "owner_name_corroboration": false,
-      "note": null
+      "note": null,
+      "retired_owner_id": "RETIRED-JOHNNY-DEWAR",
+      "retired_owner_attribution_source": "SAME_VERIFIED_HISTORICAL_ACCOUNT_GROUP"
     },
     {
       "year": 2022,
@@ -1415,7 +1426,9 @@
       "source": "DIRECT_ESPN_MTEAM_PRIMARYOWNER_MEMBERS_ID_JOIN",
       "stable_member_id_join": true,
       "owner_name_corroboration": false,
-      "note": null
+      "note": null,
+      "retired_owner_id": "RETIRED-JOHNNY-DEWAR",
+      "retired_owner_attribution_source": "SAME_VERIFIED_HISTORICAL_ACCOUNT_GROUP"
     },
     {
       "year": 2023,
@@ -2048,7 +2061,9 @@
       "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
       "character_id": null,
       "possible_character_id": null,
-      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-12"
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-12",
+      "retired_owner_id": "RETIRED-ROBERT-GORDON",
+      "retired_owner_attribution_source": "FOUNDER_DIRECT_CONFIRMATION"
     },
     {
       "year": 2016,
@@ -2634,7 +2649,9 @@
       "owner_evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
       "character_id": null,
       "possible_character_id": null,
-      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5"
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5",
+      "retired_owner_id": "RETIRED-JOHNNY-DEWAR",
+      "retired_owner_attribution_source": "FOUNDER_DIRECT_CONFIRMATION"
     },
     {
       "year": 2021,
@@ -2871,7 +2888,9 @@
       "owner_evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
       "character_id": null,
       "possible_character_id": null,
-      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5"
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5",
+      "retired_owner_id": "RETIRED-JOHNNY-DEWAR",
+      "retired_owner_attribution_source": "SAME_VERIFIED_HISTORICAL_ACCOUNT_GROUP"
     },
     {
       "year": 2023,
@@ -3218,7 +3237,9 @@
       "owner_evidence": "LEGACY_DIFFERENT_REPORTED_OWNER",
       "character_id": null,
       "possible_character_id": null,
-      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-12"
+      "prior_reported_owner_group": "LEGACY-REPORTED-2015-SLOT-12",
+      "retired_owner_id": "RETIRED-ROBERT-GORDON",
+      "retired_owner_attribution_source": "FOUNDER_DIRECT_CONFIRMATION"
     },
     {
       "year": 2016,
@@ -3284,7 +3305,9 @@
       "owner_evidence": "ESPN_DIFFERENT_PRIMARY_ACCOUNT",
       "character_id": null,
       "possible_character_id": null,
-      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5"
+      "prior_reported_owner_group": "FORMER-ACCOUNT-2021-SLOT-5",
+      "retired_owner_id": "RETIRED-JOHNNY-DEWAR",
+      "retired_owner_attribution_source": "FOUNDER_DIRECT_CONFIRMATION"
     },
     {
       "year": 2022,
@@ -4810,5 +4833,29 @@
     "Historical spelling variant unresolved; no title credited on that basis.",
     "All 56 fictional stadium encounters and material traces remain unpromoted; actual travel, beach occupancy, hotel bookings and personal recollections not established.",
     "Former accounts do not become additional principal POV characters."
+  ],
+  "retired_owner_registry": [
+    {
+      "retired_owner_id": "RETIRED-ROBERT-GORDON",
+      "display_name": "Robert Gordon",
+      "status": "RETIRED_OWNER_FOUNDER_CONFIRMED",
+      "confirmed_title_year": 2015,
+      "confirmed_team_name": "Discount Belichick",
+      "historical_group": "LEGACY-REPORTED-2015-SLOT-12",
+      "evidence": "FOUNDER_DIRECT_CORRECTION_2026-12-03_PLUS_LEGACY_REPORTED_OWNER",
+      "principal_pov_eligible": false
+    },
+    {
+      "retired_owner_id": "RETIRED-JOHNNY-DEWAR",
+      "display_name": "Johnny Dewar",
+      "status": "RETIRED_OWNER_FOUNDER_CONFIRMED",
+      "confirmed_title_year": 2021,
+      "confirmed_team_name": "Dewars White Label",
+      "historical_group": "FORMER-ACCOUNT-2021-SLOT-5",
+      "evidence": "FOUNDER_DIRECT_CORRECTION_2026-12-03_PLUS_DIRECT_ESPN_ACCOUNT_GROUP",
+      "principal_pov_eligible": false,
+      "legacy_group_candidate": "LEGACY-REPORTED-2017-SLOT-5",
+      "legacy_group_status": "UNRESOLVED_CROSS_ERA_MEMBER_ID_LINK"
+    }
   ]
 }

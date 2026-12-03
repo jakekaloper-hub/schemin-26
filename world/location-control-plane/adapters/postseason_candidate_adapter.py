@@ -237,7 +237,13 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
         return {"evidence": r["evidence"], "character_id": r["character_id"],
                 "possible_character_id": r["possible_character_id"],
                 "prior_reported_owner_group": r["prior_reported_owner_group"],
-                "stable_member_id_join": r["stable_member_id_join"]}
+                "stable_member_id_join": r["stable_member_id_join"],
+                "retired_owner": next(({"retired_owner_id": x["retired_owner_id"], "display_name": x["display_name"],
+                                         "status": x["status"], "principal_pov_eligible": False,
+                                         "attribution_source": r.get("retired_owner_attribution_source")}
+                                        for x in lineage.get("retired_owner_registry", [])
+                                        if x["retired_owner_id"] == r.get("retired_owner_id")), None)}
+    retired_by_id = _index(lineage.get("retired_owner_registry", []), "retired_owner_id")
     # These are editorial attribution fields, not in-world plaque wording or personal recollection.
     fixture_owner_context = [{"fixture_id": f["fixture_id"], "year": f["year"],
                               "winner": owner_evidence(f["year"], f["winner"]["team_slot"]),
@@ -296,6 +302,27 @@ def compile_postseason_candidate_packet(location_handle, story_year, *, consumer
             "actual_beach_attendance_verified": False, "personal_memory_eligible": False,
             "current_year_admission": "NOT_INFERRED_FROM_HISTORICAL_OWNERSHIP"}
         familiarity["classification"] = "HISTORICAL_TEAM_SLOT_ONLY_NOT_PERSONAL_OWNER_HISTORY"
+    reconciliation = _read("ATLAS_GEOGRAPHY_RECONCILIATION_V2.proposal.json")
+    _require(reconciliation["status"] == "CANDIDATE_RECONCILIATION_NOT_PROMOTED"
+             and reconciliation["canon_promotion"] is False and not reconciliation["world_writes"],
+             "Unexpected geography reconciliation authority")
+    if story_year == 2026:
+        if node_id:
+            geo = next((x for x in reconciliation["nodes"] if x["node_id"] == node_id), None)
+            _require(geo is not None and geo["active_location_id"] is None, "Missing candidate geography")
+            record["atlas_reconciliation"] = {
+                "candidate_position": geo["abstract_position"], "position_source": geo["position_source"],
+                "coordinate_warning": geo["coordinate_warning"], "status": geo["status"],
+                "proposed_location_id": geo["proposed_location_id"], "travel_authorized": False}
+            if node_id in {"ISLAND_ENTRY_CHECK", "CAUSEWAY_RIDGE", "CAUSEWAY_OUTER_GATE", "MAINLAND_PUBLIC_LITTORAL"}:
+                record["atlas_reconciliation"]["credential_policy"] = reconciliation["credential_policy"]
+            if node_id == "CONTENDER_FORTRESS":
+                record["atlas_reconciliation"]["service_resolution"] = reconciliation["fortress_service_resolution"]
+            if node_id == "LAST_FIELD":
+                record["atlas_reconciliation"]["supersession"] = reconciliation["last_field_supersession"]
+        elif heritage_record:
+            record["atlas_reconciliation"] = next(x for x in reconciliation["heritage_contexts"]
+                                                   if x["heritage_id"] == heritage_record["heritage_id"])
     return {"schema": "schemin.postseason.candidate_location_context.v1", "consumer": consumer,
             "status": "DRAFT_CONTEXT_ONLY", "story_year": story_year, "after_round": after_round,
             "location": record, "historical_fixture_context": history, "champion_inscriptions": display,

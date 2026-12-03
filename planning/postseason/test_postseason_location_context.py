@@ -258,6 +258,74 @@ class IslandCandidateTest(unittest.TestCase):
         self.assertEqual(len(c["fixture_owner_context"]), 56)
         self.assertFalse(c["personal_memory_eligible"])
 
+    def test_retired_champions_preserved(self):
+        a = self.q("CHAMPIONS_WALK", 2026, team_slot=5)
+        titles = {x["year"]: x["owner"] for x in a["title_owner_context"]}
+        self.assertEqual(titles[2015]["retired_owner"]["display_name"], "Robert Gordon")
+        self.assertEqual(titles[2021]["retired_owner"]["display_name"], "Johnny Dewar")
+        for year in (2015, 2021):
+            self.assertIsNone(titles[year]["character_id"])
+            self.assertFalse(titles[year]["retired_owner"]["principal_pov_eligible"])
+        self.assertEqual(a["character_familiarity"]["account_verified_title_years"], [])
+        self.assertEqual(a["character_familiarity"]["legacy_name_corroborated_title_years"], [])
+        b = self.q("CHAMPIONS_WALK", 2021)
+        self.assertFalse(any(x["year"] == 2021 for x in b["title_owner_context"]))
+
+    def test_geography_reconciliation_candidate_only(self):
+        p = _read("ATLAS_GEOGRAPHY_RECONCILIATION_V2.proposal.json")
+        t = _read("ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json")
+        self.assertEqual({n["node_id"] for n in p["nodes"]}, {n["id"] for n in t["nodes"]})
+        self.assertEqual(len(p["nodes"]), 23)
+        self.assertEqual(len(p["existing_edges"]), 45)
+        self.assertEqual(len(p["heritage_contexts"]), 9)
+        self.assertEqual(p["world_writes"], [])
+        self.assertFalse(p["canon_promotion"])
+        for node in p["nodes"]:
+            a = self.q(node["node_id"])
+            self.assertIsNone(a["location"]["active_location_id"])
+            self.assertIsNone(a["location"]["coordinates"])
+            self.assertEqual(a["location"]["atlas_reconciliation"]["candidate_position"], node["abstract_position"])
+            self.assertFalse(a["location"]["atlas_reconciliation"]["travel_authorized"])
+            self.assertFalse(a["publication_eligible"])
+            self.assertNotIn("atlas_reconciliation", self.q(node["node_id"], 2025)["location"])
+        for h in p["heritage_contexts"]:
+            self.assertIsNone(h["parent_location_id"])
+            self.assertEqual(h["route_ids"], [])
+            self.assertFalse(self.q(h["heritage_id"])["location"]["bracket_eligible"])
+
+    def test_role_transfers_and_fortress_service_hold(self):
+        p = _read("ATLAS_GEOGRAPHY_RECONCILIATION_V2.proposal.json")
+        t = _read("ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json")
+        es = {x["id"]: x for x in t["edges"]}
+        for it in p["credential_policy"]["itineraries"]:
+            self.assertFalse(it["travel_authorized"])
+            for i, s in enumerate(it["steps"]):
+                e = es[s["edge_id"]]
+                self.assertIn(s["mode"], e["modes"])
+                self.assertEqual({s["from"], s["to"]}, {e["from"], e["to"]})
+                if i:
+                    prev = it["steps"][i-1]
+                    self.assertEqual(prev["to"], s["from"])
+                    if prev["mode"] != s["mode"]:
+                        self.assertTrue(any(q["node"] == s["from"] and q["from_mode"] == prev["mode"] and q["to_mode"] == s["mode"] for q in it["credential_transfers"]))
+        s = p["fortress_service_resolution"]
+        self.assertNotIn(s["id"], es)
+        self.assertIsNone(s["live_route_id"])
+        self.assertEqual(s["status"], "PROPOSED_NEW_LINK_NOT_IN_EXISTING_GRAPH")
+        self.assertEqual(self.q("CONTENDER_FORTRESS")["location"]["atlas_reconciliation"]["service_resolution"], s)
+        self.assertFalse(p["technology_policy"]["modern_diegetic_allowed"])
+        self.assertFalse(p["technology_policy"]["mainland_export_allowed"])
+
+    def test_last_field_supersession_preserves_source(self):
+        p = _read("ATLAS_GEOGRAPHY_RECONCILIATION_V2.proposal.json")
+        q = p["last_field_supersession"]
+        self.assertEqual(q["old_candidate_snapshot"]["likely_physical_zone_ids"], ["REG-CENTRAL-BASIN"])
+        self.assertEqual(q["proposed_candidate_revision"]["physical_zone_id"], "REG-INNER-SEA-LITTORAL")
+        self.assertTrue(q["old_source_retained"])
+        self.assertIsNone(q["proposed_candidate_revision"]["active_location_id"])
+        self.assertEqual(self.q("LAST_FIELD")["location"]["access_status"], "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS")
+        self.assertEqual(self.q("LAST_FIELD_SUITES::PRESS_BALCONY")["location"]["access_status"], "HOLD_CHAMPIONSHIP_REVEAL_AND_ATLAS")
+
     def test_consumers_same_context(self):
         a = query("CHAMPIONS_WALK", 2026, consumer="MEMO", team_slot=1)
         b = query("CHAMPIONS_WALK", 2026, consumer="NOVEL", team_slot=1)
