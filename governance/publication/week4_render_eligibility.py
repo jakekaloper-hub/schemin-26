@@ -37,7 +37,7 @@ def dk_authority_valid():
     text = (str(row.get("canonical_architecture", "")) + "\n" + SPEC.read_text()).upper()
     return all(x in text for x in ["ONE BODY", "GORILLA", "FOUR-LEGGED", "ARSENAL"])
 
-def render_eligibility(packet: dict) -> dict:
+def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
     # New production candidates cannot bypass creative review by omitting
     # scene_direction or publication_candidate metadata. Historical Week 4
     # packets remain on their established, separately controlled route.
@@ -57,6 +57,12 @@ def render_eligibility(packet: dict) -> dict:
         if review["status"] != "PREVIS_READY":
             return {"state": "PAGE_RENDER_BLOCKED",
                     "reason": "SCENE_DIRECTION_NOT_READY", "review": review}
+    # W13+ requires reviewed reader copy before rendering and selected raster proof after it.
+    sys.path.insert(0, str(ROOT / "memo-os"))
+    from memo_os_story_gate import validate_editorial_stage
+    editorial_errors = validate_editorial_stage(packet, selected_png)
+    if editorial_errors:
+        return {"state":"PAGE_RENDER_BLOCKED","reason":"EDITORIAL_INTENT_NOT_READY","errors":editorial_errors}
     required = [
       "page_id","page_number","page_function","narrative_purpose","story_beat",
       "fact_dependencies","character_ids","character_authority_refs","exact_reference_assets",
@@ -154,7 +160,8 @@ if __name__ == "__main__":
     import argparse
     p = argparse.ArgumentParser()
     p.add_argument("packet")
+    p.add_argument("--selected-png", type=Path, help="Actual selected PNG for post-render review")
     args = p.parse_args()
-    result = render_eligibility(load(Path(args.packet)))
+    result = render_eligibility(load(Path(args.packet)), args.selected_png.read_bytes() if args.selected_png else None)
     print(json.dumps(result, indent=2))
     raise SystemExit(0 if result["state"] == "PAGE_RENDER_ELIGIBLE" else 2)
