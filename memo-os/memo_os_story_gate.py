@@ -120,3 +120,46 @@ def validate_literary_intent_receipt(
         ):
             errors.append("missing adaptation decision: " + key)
     return errors
+
+
+def validate_editorial_stage(packet: dict, selected_png: bytes | None = None) -> list[str]:
+    """Apply pre-render review and post-render intent proof for new W13+ packets.
+
+    This is an additive structural gate. It never authenticates review claims,
+    chooses a literary winner, or authorizes rendering by itself. No paths from
+    untrusted packet data are opened; caller supplies actual selected PNG bytes.
+    """
+    week = packet.get("production_week")
+    required = (type(week) is int and week >= 13) or packet.get("editorial_intent_required") is True
+    if not required:
+        return []
+    editorial = packet.get("editorial_intent")
+    if not isinstance(editorial, dict):
+        return ["missing editorial_intent evidence"]
+    manuscript = editorial.get("manuscript")
+    copy = editorial.get("commissioned_copy")
+    if not isinstance(manuscript, str) or not manuscript.strip():
+        return ["missing manuscript text"]
+    if not isinstance(copy, str) or not copy.strip():
+        return ["missing commissioned reader copy"]
+    producer = editorial.get("producer")
+    expected = editorial.get("expected_beats")
+    if not isinstance(expected, dict) or not expected or any(
+        not isinstance(k, str) or not k.strip() or not isinstance(v, str) or not v.strip()
+        for k, v in expected.items()
+    ):
+        return ["missing separately reviewed narrative beats"]
+    intent = json.dumps(expected, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    receipt = editorial.get("manuscript_review")
+    errors = reader_copy_flags(copy) + validate_manuscript_receipt(
+        receipt, manuscript.encode("utf-8"), copy.encode("utf-8"), producer
+    )
+    if not isinstance(receipt, dict) or receipt.get("intent_sha256") != hashlib.sha256(intent).hexdigest():
+        errors.append("pre-render narrative intent hash mismatch")
+    # Detect stage spoofing via either established status or supplied PNG bytes.
+    post_render = packet.get("status") in ("RENDERED", "PAGE_LOCKED") or selected_png is not None
+    if post_render:
+        errors.extend(validate_literary_intent_receipt(
+            editorial.get("raster_review"), expected, copy.encode("utf-8"), selected_png, producer
+        ))
+    return errors
