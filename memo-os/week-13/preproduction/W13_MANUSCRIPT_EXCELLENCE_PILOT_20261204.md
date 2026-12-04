@@ -219,8 +219,8 @@ B-02 retains the existing two mutually exclusive captions verbatim from source: 
 The Last Seat in the West
 *Production note, not printed:* Commissioner title/cover decision; current character source bindings; Western environment packet; distinct from G-09.
 
-#### SUP-OPENING — Opening Drive (81/90 words)
-When Week Thirteen began, three clubs had eight wins. Three more had six. The strange part was how little that told us about the Sunday ahead. Red Leopards had outscored seventh-place Chili. The LLC had more points than some teams inside the field. Mud Dogs could no longer reach seven places, yet still had two games to play. A championship race does not make every other game an exhibition. The mainland had twelve teams, and every one still had an opponent.
+#### SUP-OPENING — Opening Drive (82/90 words)
+When Week Thirteen began, three clubs had eight wins. Three more had six. The strange part was how little that told us about the Sunday ahead. Red Leopards had outscored seventh-place Chili. The LLC had more points than some teams inside the field. Mud Dogs was already outside the seven-team playoff field, yet still had two games to play. A championship race does not make every other game an exhibition. The mainland had twelve teams, and every one still had an opponent.
 
 *Production note, not printed:* Creative DNA opening_drive packet; world-state continuity; Fact Lock; Atlas approval.
 
@@ -229,7 +229,7 @@ No narrative body; use only the actual verified six-result matrix and existing h
 *Production note, not printed:* all six provider final winner states; Fact Lock; deterministic score typography.
 
 #### SUP-SPORTS — Sports Desk (51/90 words)
-Entering Week Thirteen, the league's leading scorer was Slob on my Dobb, with 1,894.09 points. His Majesty's Blood and Dr. Duckhook had both just scored above two hundred. The LLC had accumulated 1,711.99 points and only four wins. This week's player-level report must explain what changed, not merely repeat those totals.
+Entering Week Thirteen, the league's leading scorer was Slob on my Dobb, with 1,894.09 points. His Majesty's Blood and Dr. Duckhook had both just scored above two hundred. The LLC had accumulated 1,711.99 points and only four wins. For those three clubs, the same scoring column told three very different stories.
 
 *Production note, not printed:* fresh final player detail; arithmetic reconciliation; no reuse of GOTW historical bench example unless omitted there.
 
@@ -241,8 +241,8 @@ These are editorial power rankings, not playoff seeds. A team can produce an exc
 The posted Week 13 lines are the contract. The final scores decide the settlement. Any accepted line change belongs with the original wager record, not in a rewritten history of the week.
 *Production note, not printed:* owner selection; actual selected-raster QA; complete line evidence; Fact Lock.
 
-#### SUP-STATE — State of Play (42/90 words)
-Entering Week Thirteen, Three Dreaded Snake, The Chili Cheesers and El Niño were all 6–6. Only the first two occupied playoff positions. Red Leopards trailed by one win. The final standings below must distinguish the seven actual seeds from any still-possible paths.
+#### SUP-STATE — State of Play (45/90 words)
+Entering Week Thirteen, Three Dreaded Snake, The Chili Cheesers and El Niño were all 6–6. Only the first two occupied playoff positions. Red Leopards trailed by one win. Six wins bought two of them a place in the field and left the third outside it.
 
 *Production note, not printed:* post-W13 standings; exact tie-rule reconciliation; FFHub if available, otherwise do not claim odds.
 
@@ -303,7 +303,7 @@ Actual canonical local Bullpen lifecycle compiled resume/research/consult/challe
 - Move Slob's four-win streak and Duckhook's W12 season-high into mandatory D-02; D-04 now performs an actual chair callback. The optional page can disappear without erasing the competitive argument.
 - Swamp closing retains its small personal contrast (Jedi seven straight losses) and remains two beats. G-09C now points toward the fallen sign even if aftercare is omitted; G-08 no longer repeats the generic score aphorism.
 - Opening Drive establishes an issue-wide thesis from the dated pre-W13 standings rather than listing five locations and overlooking E. Three clubs with eight wins and three with six are confirmed in the source spine; Mud Dogs cannot reach seven playoff places, not seven wins as a qualification rule.
-- Sports Desk/State/Week 14 framing now draws on actual W12/pre-W13 scores, standings and W14 fixtures rather than generic advice. SPORTS remains a developmental scaffold; its last sentence is an editorial instruction and MUST NOT be printed (remove on final reader-copy commission). State's final standings and all W13 match-specific reporting remain pending. Week 14 host/away pairs cross-checked with the dated event spine. No fresh live data or final result inferred.
+- Sports Desk/State/Week 14 framing now draws on actual W12/pre-W13 scores, standings and W14 fixtures rather than generic advice. SPORTS remains a developmental scaffold; the reader-facing paragraph contains no production instruction. State's final standings and all W13 match-specific reporting remain pending. Week 14 host/away pairs cross-checked with the dated event spine. No fresh live data or final result inferred.
 - Original six long manuscripts, alternate outcomes, art direction, Atlas and result gates unchanged. All revised prose above is candidate only; earlier text remains in prior Git blob c55b8f090087cbab1f84a5198b398ee8996409eb.
 ### Deterministic whole-issue check
 - all revisions applied: PASS
