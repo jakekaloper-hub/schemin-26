@@ -122,6 +122,20 @@ def validate_literary_intent_receipt(
     return errors
 
 
+def requires_editorial_intent(packet: dict) -> bool:
+    week = packet.get("production_week")
+    if (type(week) is int and week >= 13) or packet.get("editorial_intent_required") is True:
+        return True
+    # Native Week 13 previsualization packets use candidate_id, not production_week.
+    for key in ("candidate_id", "page_id"):
+        value = packet.get(key)
+        if isinstance(value, str):
+            match = re.match(r"^W([0-9]+)-", value)
+            if match and int(match.group(1)) >= 13:
+                return True
+    return False
+
+
 def validate_editorial_stage(packet: dict, selected_png: bytes | None = None) -> list[str]:
     """Apply pre-render review and post-render intent proof for new W13+ packets.
 
@@ -129,9 +143,7 @@ def validate_editorial_stage(packet: dict, selected_png: bytes | None = None) ->
     chooses a literary winner, or authorizes rendering by itself. No paths from
     untrusted packet data are opened; caller supplies actual selected PNG bytes.
     """
-    week = packet.get("production_week")
-    required = (type(week) is int and week >= 13) or packet.get("editorial_intent_required") is True
-    if not required:
+    if not requires_editorial_intent(packet):
         return []
     editorial = packet.get("editorial_intent")
     if not isinstance(editorial, dict):
