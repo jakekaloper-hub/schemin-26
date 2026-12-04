@@ -63,3 +63,24 @@ The Outlaw left his lunch untouched. “No credit.”
 - Fictional menu board/blank price, dialogue and food counter are proposed story details, not real quotes. Reconcile against original art/Atlas before lock.
 - Keep all numeric receipts and full official team names in the factual sidecar. Review alternate vs original blind, with one same-role and one cross-role reader. Compare specificity, subtext, pacing and sporting insight; no automatic high score, no word-count target.
 - Do not select a winner, invent a clinch, remove historical facts, create art, or treat this document as final folio copy. Existing Week 13 handoff remains authoritative until reviewed integration.
+
+## Historical benchmark challenge — second controlled folio-copy option (Dec 4)
+Status: unnumbered review candidate; not a replacement of the original alternate manuscript or authorization to render. Derived from native W3 P3–P5, W4 High Ground, W6 Theatre of Ruins F04–F06, W7 Miracle Putt, and W12 payoff cases in the forensic report. W6 F05 demonstrates an actual reader-facing production-directive leak, so separate artist guidance from the following copy. W3 escalation repetition and W6 duplicate score strips motivate removing unnecessary repetition; W4 proves a short beat can be sufficient. Preserve full sports evidence in its panel.
+
+### Setup — No Credit (option B)
+**Headline:** NO CREDIT  
+**Deck:** A ninety-one-point grudge. One win between them.  
+**Body:** Chili left the price blank on today's special. Red had beaten him by ninety-one in Week 2. Twelve games later, the Leopard had scored more points for the season and was still the one trying to catch him.  
+“Same order as September?” Chili asked.  
+“Same opponent.”  
+**Sports receipt:** Week 2: Red Leopards 191.90 — The Chili Cheesers 100.90. Entering Week 13: Red Leopards 5–7, seed 9; The Chili Cheesers 6–6, seed 7. Season points difference: Red +17.05. No projected outcome.
+### Reversal — The Board Turns (option B)
+**Headline:** THE BOARD TURNS  
+**Body:** “You've got one more win than I do.”  
+“That's right. Funny how they count those.”  
+Chili checked the stable, waited for the attendant to leave and turned the menu board away. Red stepped forward.  
+“Put it on my tab.”  
+“No credit.”
+
+**Separate artist brief, never printed:** establish the menu board and safely sheltered horse on setup; the turning board on reversal is a change of intent, not just another portrait. No permanent Atlas promotion. The retained common-spine confrontation and both mutually exclusive endings remain pending.
+**Review challenge:** Check that both pages have separate reader jobs, the exchange is distinctive, the ninety-one-point callback and cutline contradiction survive either as words or clearly legible evidence, no artist instructions leak, and the final selection is tied to the reviewed manuscript revision. No verdict until an independent comparison. Art-led alternatives can be stronger than this wording if the actual choice and narrative payoff are preserved. Do not promote a new benchmark based on this sample alone.
