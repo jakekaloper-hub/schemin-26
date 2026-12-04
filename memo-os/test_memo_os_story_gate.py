@@ -1,5 +1,5 @@
 import unittest
-from memo_os_story_gate import validate_story_gate, validate_manuscript_receipt, validate_literary_intent_receipt, reader_copy_flags, validate_editorial_stage
+from memo_os_story_gate import validate_story_gate, validate_manuscript_receipt, validate_literary_intent_receipt, reader_copy_flags, validate_editorial_stage, requires_editorial_intent
 import hashlib
 import json
 import copy
@@ -124,7 +124,17 @@ class EditorialStageTests(unittest.TestCase):
   self.assertEqual(self.check(self.png),[])
   self.assertIn("missing selected_png bytes",self.check())
 
+class NativeCandidateDetectionTests(unittest.TestCase):
+ def test_candidate_id_without_week(self):
+  self.assertTrue(requires_editorial_intent({"candidate_id":"W13-G-01","editorial_intent_required":False}))
+  self.assertIn("missing editorial_intent evidence",validate_editorial_stage({"candidate_id":"W13-G-01"}))
+ def test_final_folio_id_without_week(self):
+  self.assertTrue(requires_editorial_intent({"page_id":"W14-P01"}))
+ def test_legacy_identifiers(self):
+  self.assertFalse(requires_editorial_intent({"candidate_id":"W12-G-01","page_id":"W12-P01"}))
+
 if __name__=="__main__":unittest.main()
+
 
 
 
