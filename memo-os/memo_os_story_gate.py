@@ -6,6 +6,8 @@ Existing historical/legacy packets are unchanged unless publication_candidate=Tr
 from __future__ import annotations
 
 import hashlib
+import json
+import re
 
 REQUIRED = (
     "verified_week_event", "source_receipt", "causal_action", "visible_consequence",
@@ -56,4 +58,65 @@ def validate_manuscript_receipt(receipt: dict, manuscript: bytes, copy: bytes, p
     for key in ("specificity", "voice", "pacing", "fact_preservation"):
         if not isinstance(receipt.get(key), str) or not receipt[key].strip():
             errors.append("missing editorial rationale: " + key)
+    return errors
+
+# Deliberately narrow regression for a documented W6 reader-copy defect.
+# A match is a line-edit flag, not an assessment of general literary quality.
+def reader_copy_flags(copy: str) -> list[str]:
+    if not isinstance(copy, str) or not copy.strip():
+        return ["missing reader copy"]
+    if re.search(r"\bno\s+mistaken\s+(?:two[- ]legged\s+)?mascot\s+pose\b", copy, re.I):
+        return ["reader copy contains W6 artist-direction leakage"]
+    return []
+
+
+def validate_literary_intent_receipt(
+    receipt: dict, expected_beats: dict, commissioned_copy: bytes,
+    selected_png: bytes, producer: str,
+) -> list[str]:
+    """Candidate-stage structural evidence guard; not visual QA or authenticated approval.
+
+    expected_beats is the separately reviewed sequence contract, not self-selected
+    from the raster. A visual equivalent is valid; an altered narrative beat
+    needs a traceable decision. Never require verbatim prose on every folio.
+    """
+    if not isinstance(receipt, dict):
+        return ["missing literary intent receipt"]
+    errors = []
+    if not isinstance(expected_beats, dict) or not expected_beats or any(
+        not isinstance(k, str) or not k.strip() or not isinstance(v, str) or not v.strip()
+        for k, v in expected_beats.items()
+    ):
+        return ["missing separately reviewed narrative beats"]
+    intent_bytes = json.dumps(expected_beats, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    for name, payload in (("intent", intent_bytes), ("commissioned_copy", commissioned_copy), ("selected_png", selected_png)):
+        if not isinstance(payload, bytes) or not payload.strip():
+            errors.append("missing " + name + " bytes")
+        elif receipt.get(name + "_sha256") != hashlib.sha256(payload).hexdigest():
+            errors.append(name + " hash mismatch")
+    if isinstance(selected_png, bytes) and not selected_png.startswith(b"\x89PNG\r\n\x1a\n"):
+        errors.append("selected artifact lacks PNG signature")
+    reviewer = receipt.get("reviewer")
+    if not isinstance(producer, str) or not producer.strip() or not isinstance(reviewer, str) or not reviewer.strip() or reviewer.strip().casefold() == producer.strip().casefold():
+        errors.append("distinct reviewer identity required")
+    if receipt.get("verdict") != "PASS":
+        errors.append("literary intent acceptance missing")
+    rows = receipt.get("beats")
+    if not isinstance(rows, dict) or set(rows) != set(expected_beats):
+        errors.append("literary beat coverage mismatch")
+        return errors
+    for key, row in rows.items():
+        if not isinstance(row, dict):
+            errors.append("invalid beat review: " + key)
+            continue
+        state = row.get("disposition")
+        if state not in ("PRESERVED", "VISUAL_EQUIVALENT", "AUTHORIZED_ADAPTATION"):
+            errors.append("unresolved narrative beat: " + key)
+        for field in ("source_evidence", "raster_evidence"):
+            if not isinstance(row.get(field), str) or not row[field].strip():
+                errors.append("missing " + field + ": " + key)
+        if state == "AUTHORIZED_ADAPTATION" and (
+            not isinstance(row.get("decision_ref"), str) or not row["decision_ref"].strip()
+        ):
+            errors.append("missing adaptation decision: " + key)
     return errors
