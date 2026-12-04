@@ -1,5 +1,5 @@
 import unittest
-from memo_os_story_gate import validate_story_gate, validate_manuscript_receipt, validate_literary_intent_receipt, reader_copy_flags
+from memo_os_story_gate import validate_story_gate, validate_manuscript_receipt, validate_literary_intent_receipt, reader_copy_flags, validate_editorial_stage
 import hashlib
 import json
 import copy
@@ -94,6 +94,37 @@ class LiteraryIntentTests(unittest.TestCase):
  def test_w4_short_literary_copy(self):
   self.assertEqual(reader_copy_flags("DK still had the size. ObiWan had the position. That was enough."),[])
 
+
+class EditorialStageTests(unittest.TestCase):
+ def setUp(self):
+  self.beats={"choice":"Winner checks rival is alive","payoff":"Jester cap"}
+  self.manuscript="Long reviewed scene"; self.copy="Approved reader wording"
+  h=lambda b:hashlib.sha256(b).hexdigest()
+  self.intent=h(json.dumps(self.beats,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode())
+  self.png=b"\x89PNG\r\n\x1a\nfixture"
+  self.packet={"production_week":13,"status":"PAGE_RENDER_ELIGIBLE","editorial_intent":{
+   "manuscript":self.manuscript,"commissioned_copy":self.copy,"producer":"writer","expected_beats":self.beats,
+   "manuscript_review":{"manuscript_sha256":h(self.manuscript.encode()),"folio_copy_sha256":h(self.copy.encode()),"intent_sha256":self.intent,"reviewer":"editor","verdict":"PASS","specificity":"source-specific","voice":"distinct","pacing":"earned","fact_preservation":"retained"}}}
+ def check(self,png=None):return validate_editorial_stage(self.packet,png)
+ def test_w13_missing_editorial_blocks(self):
+  self.assertIn("missing editorial_intent evidence",validate_editorial_stage({"production_week":13,"editorial_intent_required":False}))
+ def test_legacy_unchanged(self):self.assertEqual(validate_editorial_stage({"production_week":12}),[])
+ def test_pre_render_no_png_needed(self):self.assertEqual(self.check(),[])
+ def test_pre_render_mutated_beats(self):
+  self.beats["choice"]="winner humiliates rival";self.assertIn("pre-render narrative intent hash mismatch",self.check())
+ def test_pre_render_bad_copy(self):
+  self.packet["editorial_intent"]["commissioned_copy"]="no mistaken mascot pose";self.assertIn("reader copy contains W6 artist-direction leakage",self.check())
+ def test_post_render_missing_receipt(self):
+  self.packet["status"]="RENDERED";self.assertIn("missing literary intent receipt",self.check())
+ def test_png_argument_cannot_skip_post_review(self):
+  self.assertIn("missing literary intent receipt",self.check(self.png))
+ def test_post_render_complete(self):
+  self.packet["status"]="PAGE_LOCKED"; h=lambda b:hashlib.sha256(b).hexdigest()
+  self.packet["editorial_intent"]["raster_review"]={"intent_sha256":self.intent,"commissioned_copy_sha256":h(self.copy.encode()),"selected_png_sha256":h(self.png),"reviewer":"editor","verdict":"PASS","beats":{k:{"disposition":"VISUAL_EQUIVALENT","source_evidence":"source","raster_evidence":"panel"} for k in self.beats}}
+  self.assertEqual(self.check(self.png),[])
+  self.assertIn("missing selected_png bytes",self.check())
+
 if __name__=="__main__":unittest.main()
+
 
 
