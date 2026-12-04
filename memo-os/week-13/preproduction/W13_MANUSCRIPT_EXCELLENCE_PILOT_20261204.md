@@ -275,8 +275,8 @@ The untouched hot dog sat beside the pot. The last door closed. The village was 
 #### W13-G-06 — A street that belongs to someone (COMMON; 24/35 words)
 Crockery broke, the sign came down, and the untouched lunch slipped from its wrapper. For the first time that morning, the Outlaw stopped smiling.
 
-#### W13-G-07 — The performance can wait (COMMON; 31/52 words)
-People were waiting for the street to become theirs again. Chili looked toward the stable. The performance could wait. Red had expected a showman; he was facing somebody defending his home.
+#### W13-G-07 — The performance can wait (COMMON; 44/52 words)
+At the Highland ring, Chili had learned what happened when the crowd laughed at somebody else's expense and then turned on him. Here, the people were waiting for their street back. He looked toward the stable. The performance could wait. Red saw the change.
 
 #### W13-G-08 — The last argument (OPTIONAL; 19/25 words)
 The old score was no help to either of them. A scrap of wrapping paper crossed the empty street.
@@ -329,3 +329,6 @@ The revised SUP-SPORTS paragraph uses the W12 defense-slot counterfactual as a c
 | E — LLC / Chins | LLC 135.14, Jonathan Taylor + Omarion Hampton 59.10; Chins 144.26, Blake Corum + D'Andre Swift 62.80. | Investigate actual lineup breadth/weaknesses before claiming why one wins; no invented wrongdoing or repeated W12 accusations. |
 | G — Red / Chili | Red 167.12 with DeVonta Smith 49.00; Chili 131.07 despite Steelers D/ST bench 32.90. | Use only one distinct, verified W13 turning point in the feature; preserve the 91-point W2 memory, separate both W13 outcome branches. |
 These are upstream evidence cues, not six additional printed tables. No W13 score or winner selected. NFL injury/workload/chronology causal claims remain pending verified relevant context. 
+
+## Week 10 native-folio comparison applied to G-07
+The local Week 10 P05–P07 native images, read against the pinned finalization request candidates at 14b1ad0c56752c7f0ee965843963b0e0de03184f, confirm the earlier public-performance motif: Chili mocks the Centaur for the gallery; the same spectators subsequently laugh at Chili. The W13 common-spine reversal now refers to that established prior fictional episode and contrasts a crowd with a community waiting for its street back. It does not invent a new encounter, historical owner quote, or W13 outcome. Proposed narrative choice remains Chili prioritizing home over performance, with Red recognizing it. Final source/Fact Lock, exact generation commission and independent review remain open. Week 10 P18 performance desk and P19 printed availability report demonstrate distinct reporting functions; the latter is internal source P34, not source P19. Do not apply dated November 17 availability claims as current Week 13 status. No page-count change.
