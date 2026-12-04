@@ -38,5 +38,13 @@ class MemoProductionStoryGateTests(unittest.TestCase):
         out = render_eligibility({"candidate_id":"W13-G-01","render_eligible":False})
         self.assertEqual(out["reason"],"STORY_FIRST_SCENE_MISSING")
 
+    def test_w13_cannot_fall_through_to_week4_authority(self):
+        import week4_render_eligibility as entry
+        keys = ["page_id","page_number","page_function","narrative_purpose","story_beat","fact_dependencies","character_ids","character_authority_refs","exact_reference_assets","world_state_ref","venue_ref","geography_ref","composition","foreground","midground","background","text_hierarchy","headline","copy_fields","deterministic_data_fields","visual_objects","negative_constraints","drift_risks","rejection_conditions","mobile_readability_requirements","previous_page","next_page","status","story_authority_id","story_authority_hash","story_authority_receipt","story_authority_state","story_page_role","visual_job","prose_job","data_job","transition_job"]
+        p={k:None for k in keys}
+        p.update({"production_week":13,"scene_direction":{},"page_id":"W13-P01","status":"PAGE_RENDER_ELIGIBLE"})
+        with patch.object(scene_direction,"preflight",return_value={"status":"PREVIS_READY"}), patch("memo_os_story_gate.validate_editorial_stage",return_value=[]), patch.object(entry,"story_authority_matrix",side_effect=AssertionError("legacy authority must not be used")):
+            self.assertEqual(entry.render_eligibility(p)["reason"],"CURRENT_ISSUE_AUTHORITY_UNRESOLVED")
+
 if __name__ == "__main__":
     unittest.main()
