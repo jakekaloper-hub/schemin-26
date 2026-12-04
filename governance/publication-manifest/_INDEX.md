@@ -51,3 +51,7 @@ Chapter III was added only after independent Novel authority produced `living-no
 
 - `PUBLICATION_MANIFEST_V1_ACCEPTANCE.md` — mission acceptance, audit, learning and rollback receipt.
 \n## Weekly Memo benchmark semantics\n\n`CANONICAL_FOR_WEEK` and `CURRENT_BENCHMARK` are distinct. A released Memo remains canonical for its own week indefinitely unless explicitly superseded. Only one released Weekly Memo may carry `metadata.benchmark_status = CURRENT_BENCHMARK`, and it must be the highest released week. Week 2 is historical gold-standard evidence; Week 3 is the current benchmark until a later Memo completes its owning release transaction.\n
+## December 4 historical recovery evidence (candidate, not release authority)
+
+- [Weeks 1–12 archive recovery intake](WEEKS_01_12_ARCHIVE_RECOVERY_INTAKE_2026_12_04.json) — exact locally observed filenames, archive-relative locators, SHA-256, byte lengths, PDF page counts and text-layer availability for all twelve weeks. Use for retrieval/reconciliation; never select an unverified released variant or promote a benchmark from this intake.
+- [First-pass manuscript forensics](../../memo-os/week-13/preproduction/W01_W12_HISTORICAL_MANUSCRIPT_FORENSICS_20261204.md) — source-to-publication findings and remaining gaps. The controlling manifest and resolver are unchanged.
