@@ -260,3 +260,33 @@ Support copy is provisional framing only; Sports Desk, rankings, Book, State and
 - scoreboard zero body: PASS
 - both alternative endings: PASS
 First check flagged A-02 at 36 words against a 35-word budget; shortened and retested. This is a copy/ID/budget comparison against retrieved actual packet rows; no art, manuscript approval, result selection, mobile test or production promotion.
+
+## GOTW continuation — eight existing candidate folios
+Completes the hybrid candidate map for W13-G-01 through G-10 variants (the four earlier entries remain the proposed lead). Based on original common-spine IV–V and mutually exclusive VI-A/VI-B. Do not promote as final manuscript or select either branch. Optional inserts can be absorbed where the actual composition proves the reader function survives. G-09 is the required defeated-character ground viewpoint; G-10 is optional. Keep final scores and player-specific turning points separate pending actual results.
+
+#### W13-G-05 — Before the silence (OPTIONAL; 19/24 words)
+The untouched hot dog sat beside the pot. The last door closed. The village was no longer an audience.
+
+#### W13-G-06 — A street that belongs to someone (COMMON; 24/35 words)
+Crockery broke, the sign came down, and the untouched lunch slipped from its wrapper. For the first time that morning, the Outlaw stopped smiling.
+
+#### W13-G-07 — The performance can wait (COMMON; 31/52 words)
+People were waiting for the street to become theirs again. Chili looked toward the stable. The performance could wait. Red had expected a showman; he was facing somebody defending his home.
+
+#### W13-G-08 — The last argument (OPTIONAL; 20/25 words)
+The first meeting was not going to decide this one. An old margin could not make the next score appear.
+
+#### W13-G-09R — The visitor stands (AWAY_WIN; 35/40 words)
+From the ground, the Outlaw saw Red above him. The visitor did not repeat September's number. Chili looked toward the counter. “You owe me a lunch.” Red lowered his rifle. “Put it on my tab.”
+
+#### W13-G-09C — The Outlaw answers (HOME_WIN; 26/40 words)
+From the ground, Red saw the Outlaw against the late sun. “Ninety-one,” Chili said. Then he shook his head. “Different week.” Red reached for his hat.
+
+#### W13-G-10R — The sign survives (AWAY_WIN_OPTIONAL; 38/50 words)
+Chili retrieved the bent sign. His six wins remained six; his home remained his. Red had another live week, with Slob still to come. Duckhook would be here next Sunday. Behind the counter, the pot was still warm.
+
+#### W13-G-10C — The West will have its supper (HOME_WIN_OPTIONAL; 38/50 words)
+Chili set the sign beside the pot. “Still got lunch?” The attendant examined the crooked menu. “Give me a minute.” Red departed with one Sunday remaining. Duckhook was next for the Outlaw. The West would have its supper.
+ 
+**Protected choices:** G-07 makes the Outlaw's change from showmanship to community responsibility explicit; G-09R preserves Red's restraint and the lunch/tab callback even if G-10R is omitted; G-09C preserves Chili's answer to the original 91-point loss without a clinch; both G-10 variants retain home ownership and leave Week 14 unresolved. W13-G-09 final viewpoint and prop continuity remain art-direction obligations, not reader copy. Exact final scores and verified player turning point are future insertions, not part of this provisional body copy.
+**Copy-fit check:** 8/8 remaining GOTW IDs matched, 8/8 within existing provisional body budgets. Combined with 28 A–E candidates and 4 previously mapped G entries, the candidate copy now covers all 40 feature IDs, with both conditional endings retained; nine support module framings are separately mapped. Not 40 required printed pages or completed render contracts.
