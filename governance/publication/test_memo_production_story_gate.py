@@ -34,5 +34,9 @@ class MemoProductionStoryGateTests(unittest.TestCase):
             out = render_eligibility({"production_week":12,"scene_direction":{}})
         self.assertEqual(out["reason"],"PAGE_PACKET_INVALID")
 
+    def test_native_w13_candidate_id_cannot_bypass_scene(self):
+        out = render_eligibility({"candidate_id":"W13-G-01","render_eligible":False})
+        self.assertEqual(out["reason"],"STORY_FIRST_SCENE_MISSING")
+
 if __name__ == "__main__":
     unittest.main()
