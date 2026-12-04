@@ -84,3 +84,30 @@ Chili checked the stable, waited for the attendant to leave and turned the menu 
 
 **Separate artist brief, never printed:** establish the menu board and safely sheltered horse on setup; the turning board on reversal is a change of intent, not just another portrait. No permanent Atlas promotion. The retained common-spine confrontation and both mutually exclusive endings remain pending.
 **Review challenge:** Check that both pages have separate reader jobs, the exchange is distinctive, the ninety-one-point callback and cutline contradiction survive either as words or clearly legible evidence, no artist instructions leak, and the final selection is tied to the reviewed manuscript revision. No verdict until an independent comparison. Art-led alternatives can be stronger than this wording if the actual choice and narrative payoff are preserved. Do not promote a new benchmark based on this sample alone.
+
+## Anonymized comparative review — December 4
+Actual local Bullpen ConsultEngine Gemma3:4b requests, two fresh calls with reversed A/B order. Both received exact common-spine sections I–III of original blob 58b86da83a11f75b7325f5030d1d4607bffb502c and alternate manuscript from this pilot's earlier copy, without titles/version labels (section headings removed). Beat Writer saw original A / alternate B; GM saw alternate A / original B. Both preferred the original in their prose; Beat Writer's “Stronger (Tie)” label is inconsistent, and both hit the 360-output-token limit. Do not score, count these as independent human votes, or select a winner automatically. Local receipt: schemin-editorial-audit-20261204/consult-w13-blind.json.
+- Beat Writer: praised “Save me one,” the old generosity/points taunt and “Figured you'd come back hungry”; flagged overwriting in the original and exposition/transactional dialogue in the alternate.
+- GM: favored original living-world texture, dual perspective and emotional motivation. The original's clothing description is nevertheless partly an artist-direction leak, so retain sensory/setting detail, not technical identity instructions.
+- Editorial disposition: retain original long-form opening as working lead; use alternate's sports contradiction selectively. Do not replace character/community motivation with a menu-board gimmick.
+
+### Hybrid folio-copy candidate — actual existing G-01 to G-04 IDs
+No new pages, geography, canon, or selected winner. Candidate excerpts only; separate art from copy and factual panels. Original common spine sections IV–V and both outcomes remain untouched.
+**W13-G-01 — The town before the duel (55-word provisional budget):**  
+The morning began with chili. In the Western Territories, that was no particular sign of trouble. The awnings were patched rather than matched. The village was built for people who needed to eat, repair their gear and draw water. At the stable, the Outlaw set a hot dog aside.
+**W13-G-02 — The Outlaw's perspective (65 words):**  
+Ninety-one points. In September, Red had walked away with the victory; Chili had been left with the receipt. Now twelve games had brought six wins and six losses, and the Outlaw was guarding the last qualifying place.  
+“Save me one.”  
+“Expecting company?”  
+“Not the sort that orders lunch.”
+**W13-G-03 — The visitor (52 words):**  
+Red had scored 167.12 last week and still lost. Across twelve games, he had outscored the Outlaw, yet stood two places below him. He remembered leaving their first meeting with nothing left to prove. That was not the same as having nothing left to lose.
+**W13-G-04 — The invitation refused (58 words):**  
+“Figured you'd come back hungry.”  
+“Not for lunch.”  
+“You were more generous with the points last time.”  
+“Ninety-one.”  
+“Yeah. I can count.”  
+Chili checked the stable. The Dark Horse was safely inside. The attendant gathered the plates and withdrew. The Outlaw left his lunch on the counter.
+**Deterministic facts (separate panel):** W2 Red Leopards 191.90–The Chili Cheesers 100.90; entering W13 Red 5–7 / seed 9 / 1666.43 PF; Chili 6–6 / seed 7 / 1649.38 PF; difference 17.05. W12 Red 167.12–Dr. Duckhook 208.44. No future result.
+**Proposed protected beats (require separate review, not pre-approved):** G-01 inhabited community; G-02 W2 memory and cutline stakes; G-03 Red's frustration and sporting contradiction; G-04 rivalry-specific banter and safe withdrawal; G-06/G-07 Chili stops performing and chooses his community, Red recognizes the change; G-09R or G-09C outcome-dependent payoff only after finality. Keep optional beats optional, permit visual equivalents, never imply a clinch or permanent banishment. Candidate manuscript review and selected-raster receipts are intentionally absent. No PAGE_LOCK.
