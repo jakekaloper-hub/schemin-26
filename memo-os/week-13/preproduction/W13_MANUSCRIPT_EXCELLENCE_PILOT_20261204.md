@@ -94,7 +94,8 @@ Actual local Bullpen ConsultEngine Gemma3:4b requests, two fresh calls with reve
 ### Hybrid folio-copy candidate — actual existing G-01 to G-04 IDs
 No new pages, geography, canon, or selected winner. Candidate excerpts only; separate art from copy and factual panels. Original common spine sections IV–V and both outcomes remain untouched.
 **W13-G-01 — The town before the duel (55-word provisional budget):**  
-The morning began with chili. In the Western Territories, that was no particular sign of trouble. The awnings were patched rather than matched. The village was built for people who needed to eat, repair their gear and draw water. At the stable, the Outlaw set a hot dog aside.
+The morning began with chili. In the Western Territories, that was no particular sign of trouble. The awnings were patched rather than matched. The village was built for people who needed to eat, repair their gear and draw water. At the counter, the Outlaw set a hot dog aside.
+
 **W13-G-02 — The Outlaw's perspective (65 words):**  
 Ninety-one points. In September, Red had walked away with the victory; Chili had been left with the receipt. Now twelve games had brought six wins and six losses, and the Outlaw was guarding the last qualifying place.  
 “Save me one.”  
@@ -139,19 +140,19 @@ El Niño sent his family into the adjoining room and shut the door. The Belt Kee
 The champion bowed. El Niño had heard more reassuring things from a weather forecast. The room was empty of everyone but the two contestants.
 
 #### W13-A-05H — The Grinch's exit (AWAY_WIN; 32/44 words)
-The Grinch left with a ribbon trailing from his sack. One enormous bow remained on the empty chair. El Niño straightened the tree and picked up a present. “We're having Christmas anyway.”
+The Grinch left with a ribbon trailing from his sack. El Niño straightened the tree and called his family back. One enormous bow remained on the empty chair. “We're having Christmas anyway.”
 
-#### W13-A-05E — Returned to sender (HOME_WIN; 32/44 words)
-The enormous parcel had not been intended for a present. The Belt Keeper reappeared outside, intact and indignant, his green cap askew. Santa replaced the last bow. “That one's returned to sender.”
+#### W13-A-05E — Returned to sender (HOME_WIN; 27/44 words)
+The Belt Keeper reappeared outside, intact and indignant, his green cap askew. Santa replaced the last bow and called his family back. “That one's returned to sender.”
 
-#### W13-A-06 — Christmas continues (OPTIONAL; 30/40 words)
-The tree was still lit. The family returned, and the league was left to settle its own accounts. There was no need to postpone Christmas until the standings came out.
+#### W13-A-06 — Christmas continues (OPTIONAL; 25/40 words)
+The crooked tree still held its lights. El Niño placed the last present beneath it. The celebration had survived something more inconvenient than the weather.
 
 #### W13-B-01 — Before the sun (COMMON; 28/35 words)
 The trees appeared to grow in both directions. Mud Dogs waited at the helm. “Ready?” The Jedi pulled his hood into place. “Better than I've looked on Sundays.”
 
-#### W13-B-02 — One last Slawski (COMMON_WITH_RESULT_OVERLAY; 28/34 words)
-The boat opened a silver seam in the glass. After another run, Mud Dogs watched the wake flatten. For one morning, neither had to look at the standings.
+#### W13-B-02 — One last Slawski (COMMON_WITH_RESULT_OVERLAY; 29/34 words)
+The boat opened a silver seam in the glass. After another run, Mud Dogs watched the wake flatten. Seven straight losses could wait until the boat was tied up.
 
 #### W13-C-01 — The outer court (COMMON; 35/42 words)
 At the Waterfall Temple, the night had two voices: the falls and the wind moving through the lanterns. The Podium Shadow waited on the outer court. Tonight the visitor would have to come to him.
@@ -160,16 +161,16 @@ At the Waterfall Temple, the night had two voices: the falls and the wind moving
 “You remember the first one?” the Centaur asked. Sixty-nine points and ninety-one hundredths was not a number the Snake needed help recalling. Two recent victories had brought him back into the race. “I remember it. I also remember what week this is.”
 
 #### W13-C-03 — The court answers (COMMON; 23/27 words)
-The tankard stood outside the court. The Centaur had brought his Week Two confidence; the Snake had no intention of returning the favor.
+The tankard stood outside the court. The Centaur had brought his Week Two confidence; the Snake intended to make him leave it there.
 
-#### W13-C-04 — A different question (COMMON; 30/44 words)
-When the figures separated, the Podium Shadow was still there. The Centaur had not come to defend a score from September. This was a different encounter with the same opponent.
+#### W13-C-04 — A different question (COMMON; 33/44 words)
+The Centaur had expected the weight of the first victory to carry him through the second. When the figures separated, the Podium Shadow was still there. September had become a very poor argument.
 
 #### W13-C-05 — The last exchange (OPTIONAL; 22/24 words)
 The falls kept running. Neither contestant looked toward the tankard or the lanterns. The next result belonged to neither of them yet.
 
-#### W13-C-06D — Different week (AWAY_WIN; 29/42 words)
-The Centaur collected his tankard. The serpent's three heads stirred together. “Different week,” he said. He had won both meetings, but this one had been earned at the temple.
+#### W13-C-06D — Different week (AWAY_WIN; 33/42 words)
+The Centaur retrieved his tankard. The serpent's three heads stirred together. “You made me work for that.” He had won both meetings; the second had taken more out of him than the first.
 
 #### W13-C-06T — One victory (HOME_WIN; 33/42 words)
 The Podium Shadow turned toward the temple as the Centaur began to rise. The first meeting was still in the record. So was this one. Seven wins apiece; neither had finished the argument.
@@ -180,14 +181,14 @@ The last regular-season Sunday would bring Mud Dogs to the Centaur's schedule an
 #### W13-D-01 — A chair for the visitor (COMMON; 27/40 words)
 The first thing Dr. Duckhook saw at the foothill camp was a chair set out for him. The second was Slob on my Dobb standing beside it.
 
-#### W13-D-02 — The clubhouse (COMMON; 34/55 words)
-“Thought you might want to sit down before this one.” Duckhook examined the chair. “I generally prefer the clubhouse.” Slob had won their first meeting by 71.95. Twelve games later, both had eight wins.
+#### W13-D-02 — The clubhouse (COMMON; 43/55 words)
+“Thought you might want to sit down before this one.” “I generally prefer the clubhouse.” Slob had won their first meeting by 71.95. Now both had eight wins: the host had won four straight, and the visitor had just posted his season high.
 
 #### W13-D-03 — The chair moves (COMMON; 23/24 words)
 The next exchange sent the chair skidding into the yard. Duckhook looked at it as a golfer might regard a particularly bad lie.
 
-#### W13-D-04 — The balance changes (OPTIONAL; 21/28 words)
-Slob had won four straight. Duckhook had just recorded his season high. Neither had come here to make the other comfortable.
+#### W13-D-04 — The balance changes (OPTIONAL; 23/28 words)
+The chair lay on its side. For all the trouble they had gone to, neither had managed to put the other in it.
 
 #### W13-D-05S — Now you can sit (HOME_WIN; 29/43 words)
 Slob set the chair upright. “Now you can sit.” Duckhook inspected it. “Terrible service.” He accepted a hand up. The host had won both meetings; the invitation still stood.
@@ -218,16 +219,18 @@ B-02 retains the existing two mutually exclusive captions verbatim from source: 
 The Last Seat in the West
 *Production note, not printed:* Commissioner title/cover decision; current character source bindings; Western environment packet; distinct from G-09.
 
-#### SUP-OPENING — Opening Drive (78/90 words)
-The last two Sundays on the mainland offer twelve different reasons to keep playing. At the coast, a champion remembers the house that beat him. At the temple, a September score has returned to the conversation. Two eight-win clubs meet at the foothill camp. In the west, Red Leopards has more season points than the owner of the seventh seed. And at the swamp, two old rivals are going skiing. Not every Sunday is about the same thing.
+#### SUP-OPENING — Opening Drive (81/90 words)
+When Week Thirteen began, three clubs had eight wins. Three more had six. The strange part was how little that told us about the Sunday ahead. Red Leopards had outscored seventh-place Chili. The LLC had more points than some teams inside the field. Mud Dogs could no longer reach seven places, yet still had two games to play. A championship race does not make every other game an exhibition. The mainland had twelve teams, and every one still had an opponent.
+
 *Production note, not printed:* Creative DNA opening_drive packet; world-state continuity; Fact Lock; Atlas approval.
 
 #### SUP-SCOREBOARD — Scoreboard (0/0 words)
 No narrative body; use only the actual verified six-result matrix and existing headline.
 *Production note, not printed:* all six provider final winner states; Fact Lock; deterministic score typography.
 
-#### SUP-SPORTS — Sports Desk (42/90 words)
-The result tells us who won. The lineup tells us how. Look for the starter who changed the contest, the opponent who kept it close and the bench decision that actually mattered. A large score in defeat is still a large score.
+#### SUP-SPORTS — Sports Desk (51/90 words)
+Entering Week Thirteen, the league's leading scorer was Slob on my Dobb, with 1,894.09 points. His Majesty's Blood and Dr. Duckhook had both just scored above two hundred. The LLC had accumulated 1,711.99 points and only four wins. This week's player-level report must explain what changed, not merely repeat those totals.
+
 *Production note, not printed:* fresh final player detail; arithmetic reconciliation; no reuse of GOTW historical bench example unless omitted there.
 
 #### SUP-RANK — Power Rankings (42/120 words)
@@ -238,12 +241,14 @@ These are editorial power rankings, not playoff seeds. A team can produce an exc
 The posted Week 13 lines are the contract. The final scores decide the settlement. Any accepted line change belongs with the original wager record, not in a rewritten history of the week.
 *Production note, not printed:* owner selection; actual selected-raster QA; complete line evidence; Fact Lock.
 
-#### SUP-STATE — State of Play (33/90 words)
-Seven places: three division winners and four remaining qualifiers. The numbers below belong to the official standings. A possible path is not a clinch; a tied record is not an automatic tiebreak victory.
+#### SUP-STATE — State of Play (42/90 words)
+Entering Week Thirteen, Three Dreaded Snake, The Chili Cheesers and El Niño were all 6–6. Only the first two occupied playoff positions. Red Leopards trailed by one win. The final standings below must distinguish the seven actual seeds from any still-possible paths.
+
 *Production note, not printed:* post-W13 standings; exact tie-rule reconciliation; FFHub if available, otherwise do not claim odds.
 
-#### SUP-NEXT — Week 14 Outlook (41/90 words)
-One regular-season Sunday remains after this issue. The final six fixtures are not six independent stories: a result in one division can change the stakes somewhere else. The next page of the league's history will be written by the actual results.
+#### SUP-NEXT — Week 14 Outlook (57/90 words)
+The remaining fixture list pairs every club with a divisional opponent. Three Dreaded Snake hosts ObiWan Jacoby, D0nkey K0ng visits Mud Dogs, and Red Leopards visits Slob on my Dobb. His Majesty's Blood visits Seven Deadly Chins, The LLC visits El Niño, and Dr. Duckhook visits The Chili Cheesers. Their implications depend on Week Thirteen's verified results.
+
 *Production note, not printed:* Fact Lock; current qualification context; nonduplication test.
 
 #### SUP-FINAL — The Final Word (51/90 words)
@@ -273,14 +278,14 @@ Crockery broke, the sign came down, and the untouched lunch slipped from its wra
 #### W13-G-07 — The performance can wait (COMMON; 31/52 words)
 People were waiting for the street to become theirs again. Chili looked toward the stable. The performance could wait. Red had expected a showman; he was facing somebody defending his home.
 
-#### W13-G-08 — The last argument (OPTIONAL; 20/25 words)
-The first meeting was not going to decide this one. An old margin could not make the next score appear.
+#### W13-G-08 — The last argument (OPTIONAL; 19/25 words)
+The old score was no help to either of them. A scrap of wrapping paper crossed the empty street.
 
 #### W13-G-09R — The visitor stands (AWAY_WIN; 35/40 words)
 From the ground, the Outlaw saw Red above him. The visitor did not repeat September's number. Chili looked toward the counter. “You owe me a lunch.” Red lowered his rifle. “Put it on my tab.”
 
-#### W13-G-09C — The Outlaw answers (HOME_WIN; 26/40 words)
-From the ground, Red saw the Outlaw against the late sun. “Ninety-one,” Chili said. Then he shook his head. “Different week.” Red reached for his hat.
+#### W13-G-09C — The Outlaw answers (HOME_WIN; 32/40 words)
+From the ground, Red saw the Outlaw against the late sun. “Ninety-one,” Chili said. Then he shook his head. “Different week.” Red reached for his hat. Chili turned toward the fallen sign.
 
 #### W13-G-10R — The sign survives (AWAY_WIN_OPTIONAL; 38/50 words)
 Chili retrieved the bent sign. His six wins remained six; his home remained his. Red had another live week, with Slob still to come. Duckhook would be here next Sunday. Behind the counter, the pot was still warm.
@@ -290,3 +295,22 @@ Chili set the sign beside the pot. “Still got lunch?” The attendant examined
  
 **Protected choices:** G-07 makes the Outlaw's change from showmanship to community responsibility explicit; G-09R preserves Red's restraint and the lunch/tab callback even if G-10R is omitted; G-09C preserves Chili's answer to the original 91-point loss without a clinch; both G-10 variants retain home ownership and leave Week 14 unresolved. W13-G-09 final viewpoint and prop continuity remain art-direction obligations, not reader copy. Exact final scores and verified player turning point are future insertions, not part of this provisional body copy.
 **Copy-fit check:** 8/8 remaining GOTW IDs matched, 8/8 within existing provisional body budgets. Combined with 28 A–E candidates and 4 previously mapped G entries, the candidate copy now covers all 40 feature IDs, with both conditional endings retained; nine support module framings are separately mapped. Not 40 required printed pages or completed render contracts.
+
+## Full-issue editorial challenge — December 4 continuation
+Actual canonical local Bullpen lifecycle compiled resume/research/consult/challenge/audit/execute/test/reconcile/next; Beat Writer primary, Scout/Librarian counterweights. Three ConsultEngine Gemma3:4b calls (Beat Writer, GM, Umpire) returned but all hit 360-token cap and mostly summarized structure rather than performing the requested critique; reject as insufficient. Receipt schemin-editorial-audit-20261204/consult-w13-whole.json. Direct full-issue editorial read and deterministic source comparisons therefore control this revision, not model consensus.
+- Keep the Christmas family return on either mandatory ending; optional A-06 adds a small aftermath rather than completing a missing beat. No child in the confrontation.
+- The temple and Western finales previously shared “Different week.” Retain it for Chili; DK now acknowledges the stronger rematch in his own voice. Preserve exact original branch meaning, not verbatim dialogue. New dialogue is fictional and proposed.
+- Move Slob's four-win streak and Duckhook's W12 season-high into mandatory D-02; D-04 now performs an actual chair callback. The optional page can disappear without erasing the competitive argument.
+- Swamp closing retains its small personal contrast (Jedi seven straight losses) and remains two beats. G-09C now points toward the fallen sign even if aftercare is omitted; G-08 no longer repeats the generic score aphorism.
+- Opening Drive establishes an issue-wide thesis from the dated pre-W13 standings rather than listing five locations and overlooking E. Three clubs with eight wins and three with six are confirmed in the source spine; Mud Dogs cannot reach seven playoff places, not seven wins as a qualification rule.
+- Sports Desk/State/Week 14 framing now draws on actual W12/pre-W13 scores, standings and W14 fixtures rather than generic advice. SPORTS remains a developmental scaffold; its last sentence is an editorial instruction and MUST NOT be printed (remove on final reader-copy commission). State's final standings and all W13 match-specific reporting remain pending. Week 14 host/away pairs cross-checked with the dated event spine. No fresh live data or final result inferred.
+- Original six long manuscripts, alternate outcomes, art direction, Atlas and result gates unchanged. All revised prose above is candidate only; earlier text remains in prior Git blob c55b8f090087cbab1f84a5198b398ee8996409eb.
+### Deterministic whole-issue check
+- all revisions applied: PASS
+- all 49 IDs: PASS
+- all bodies within provisional budgets: PASS
+- no repeated Different week final: PASS
+- Christmas restoration retained in both final branches: PASS
+- foothills form retained without optional D04: PASS
+- all 128 modeled reading sequences resolve: PASS
+128 hypothetical binary paths (64 outcome combinations × default/minimal or all optional inserts); 35–43 reader jobs including nine support modules, not fixed physical page count. Both alternative endings remain in corpus; exactly one selected per modeled decisive feature. Swamp always two beats. No live winner selected; ties/undecided remain HOLD. Actual mobile composition and semantic reviewer acceptance not tested.
