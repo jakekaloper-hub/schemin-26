@@ -41,8 +41,10 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
     # New production candidates cannot bypass creative review by omitting
     # scene_direction or publication_candidate metadata. Historical Week 4
     # packets remain on their established, separately controlled route.
+    sys.path.insert(0, str(ROOT / "memo-os"))
+    from memo_os_story_gate import requires_editorial_intent, validate_editorial_stage
     week = packet.get("production_week")
-    new_candidate = packet.get("publication_candidate") is True or (type(week) is int and week >= 5)
+    new_candidate = packet.get("publication_candidate") is True or (type(week) is int and week >= 5) or requires_editorial_intent(packet)
     if new_candidate and "scene_direction" not in packet:
         return {"state": "PAGE_RENDER_BLOCKED", "reason": "STORY_FIRST_SCENE_MISSING"}
     if "scene_direction" in packet:
@@ -58,8 +60,6 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
             return {"state": "PAGE_RENDER_BLOCKED",
                     "reason": "SCENE_DIRECTION_NOT_READY", "review": review}
     # W13+ requires reviewed reader copy before rendering and selected raster proof after it.
-    sys.path.insert(0, str(ROOT / "memo-os"))
-    from memo_os_story_gate import validate_editorial_stage
     editorial_errors = validate_editorial_stage(packet, selected_png)
     if editorial_errors:
         return {"state":"PAGE_RENDER_BLOCKED","reason":"EDITORIAL_INTENT_NOT_READY","errors":editorial_errors}
