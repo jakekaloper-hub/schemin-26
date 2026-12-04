@@ -228,8 +228,8 @@ When Week Thirteen began, three clubs had eight wins. Three more had six. The st
 No narrative body; use only the actual verified six-result matrix and existing headline.
 *Production note, not printed:* all six provider final winner states; Fact Lock; deterministic score typography.
 
-#### SUP-SPORTS — Sports Desk (44/90 words)
-Entering Week Thirteen, the league's leading scorer was Slob on my Dobb, with 1,894.09 points. His Majesty's Blood and Dr. Duckhook had both just scored above two hundred. The LLC had accumulated 1,711.99 points and only four wins. Those numbers told very different stories.
+#### SUP-SPORTS — Sports Desk (72/90 words)
+Last week, Chili lost to Slob by 24.17. The Steelers defense scored 32.90 on his bench; his starting Giants defense scored 7.40. The difference, 25.50, would have reversed the result in hindsight. Red Leopards got 49.00 from DeVonta Smith and still lost by 41.32. One roster had enough points in the wrong place; the other needed more points on the field. The two meet this week with the seventh seed in dispute.
 
 *Production note, not printed:* fresh final player detail; arithmetic reconciliation; no reuse of GOTW historical bench example unless omitted there.
 
@@ -314,3 +314,18 @@ Actual canonical local Bullpen lifecycle compiled resume/research/consult/challe
 - foothills form retained without optional D04: PASS
 - all 128 modeled reading sequences resolve: PASS
 128 hypothetical binary paths (64 outcome combinations × default/minimal or all optional inserts); 35–43 reader jobs including nine support modules, not fixed physical page count. Both alternative endings remain in corpus; exactly one selected per modeled decisive feature. Swamp always two beats. No live winner selected; ties/undecided remain HOLD. Actual mobile composition and semantic reviewer acceptance not tested.
+
+## Recovered original editorial standard — dated football evidence
+The September 21 Week 2 pre-final production board specified scene → tension → mechanism → turn → consequence, integrating fantasy result, NFL causality where verified, and league continuity. Week 1 editable release candidate shows a 26.54 QB starter/bench difference against a 1.50 loss. These are historical source documents, not the missing exact original Week 2 generation prompts or approval of a new benchmark. The current W13 pre-week player evidence is from W13_PLAYER_LEVEL_FOOTBALL_INTELLIGENCE_V1.json blob 85a6f443be69cfc7b4d05e85c1a5440402c2bea2; do not confuse prior-week starter actuals with W13 projections or final scores.
+### Sports Desk historical preview alternative (bound above; not final W13 result reporting)
+The revised SUP-SPORTS paragraph uses the W12 defense-slot counterfactual as a concrete mechanism. Arithmetic: 32.90 − 7.40 = 25.50; Slob's winning margin was 24.17, leaving a hypothetical 1.33 win for Chili with only this swap and all else held equal. This does not prove the decision was unreasonable before kickoff. Red's 49.00 starter output and 41.32 defeat are actual W12 figures. Rewrite after W13 finals; don't duplicate the panel in the GOTW.
+### Six feature evidence cues — dated pre-W13, not additional folios
+| Feature | Source-supported contrast from W12 | Reader job after W13 Fact Lock |
+|---|---|---|
+| A — HMB / El Niño | HMB 223.14, Chuba Hubbard 47.50 at FLEX; El Niño 130.54, James Cook III 23.70. | Explain the new competitive result using W13 starters; Christmas's emotional resolution remains separate. |
+| B — ObiWan / Mud | ObiWan 99.12; Jack Bech 1.30 FLEX and Malachi Fields 25.00 on bench. Mud 118.62; Saquon Barkley 1.20 RB. | Hindsight lineup context only; do not assume FLEX eligibility or blame a manager. One concise result caption preserves the peaceful scene. |
+| C — DK / TDS | DK 117.04, Bijan Robinson + Dak Prescott 59.74; TDS 168.75, Javonte Williams + Caleb Williams 69.80. | Distinguish changed roster production from the 69.91 W2 defeat. Explain actual W13 mechanism, not imaginary fight momentum. |
+| D — Duckhook / Slob | Duckhook 208.44, Jahmyr Gibbs + Rhamondre Stevenson 99.10; Slob 155.24, Bucky Irving 34.20. | Two eight-win teams, contrasting recent production; let the chair remain a comedic motif rather than a fake statistical cause. |
+| E — LLC / Chins | LLC 135.14, Jonathan Taylor + Omarion Hampton 59.10; Chins 144.26, Blake Corum + D'Andre Swift 62.80. | Investigate actual lineup breadth/weaknesses before claiming why one wins; no invented wrongdoing or repeated W12 accusations. |
+| G — Red / Chili | Red 167.12 with DeVonta Smith 49.00; Chili 131.07 despite Steelers D/ST bench 32.90. | Use only one distinct, verified W13 turning point in the feature; preserve the 91-point W2 memory, separate both W13 outcome branches. |
+These are upstream evidence cues, not six additional printed tables. No W13 score or winner selected. NFL injury/workload/chronology causal claims remain pending verified relevant context. 
