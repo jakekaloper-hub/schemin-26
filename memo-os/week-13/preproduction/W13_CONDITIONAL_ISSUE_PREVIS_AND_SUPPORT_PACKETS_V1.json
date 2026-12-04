@@ -1,10 +1,11 @@
 {
   "status": "ISSUE_PREVIS_CONDITIONAL_SLOT_CONTRACT_NOT_FINAL_FOLIO_ASSIGNMENT",
   "source_blobs": {
-    "memo-os/week-13/preproduction/W13_CINEMATIC_PAGE_CANDIDATE_PACKETS_V1.json": "63e743acb6e67906c53eef88e9c7896599546958",
+    "memo-os/week-13/preproduction/W13_CINEMATIC_PAGE_CANDIDATE_PACKETS_V1.json": "33987ba0b2ef3864c899e6acafc2d8096c6da7f9",
     "memo-os/week-13/preproduction/W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
     "memo-os/week-13/preproduction/W13_POSTSEASON_ISLAND_DISTRICT_AND_TRANSITION_PACKETS_V1.json": "4ebaa72ac5de1aac099f2174d681ffd516ca833f",
-    "memo-os/week-13/preproduction/W13_ISSUE_WIDE_EDITORIAL_PREVIS_V1.md": "15c14d49319efa0fa1afabfa19e3ac09b4a0786a"
+    "memo-os/week-13/preproduction/W13_ISSUE_WIDE_EDITORIAL_PREVIS_V1.md": "15c14d49319efa0fa1afabfa19e3ac09b4a0786a",
+    "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md": "42950327c350ab59ff26df548bc5ba61778637a4"
   },
   "selection_rule": "Select exactly one result branch per decisive feature only after final provider truth; common swamp visual with result overlay. Tie/undecided holds selection and requires a neutral revised outcome manuscript. Slots are conceptual reader jobs, not numbered folios; merge only after complete mobile proof. No arbitrary page count.",
   "opening_support": [
@@ -326,7 +327,20 @@
       "render_eligible": false,
       "status": "CANDIDATE_NOT_FINAL_FOLIO",
       "reference_gate": "CURRENT_OWNER_SPECIFIC_BINDING_REQUIRED",
-      "copy_budget": 12
+      "copy_budget": 12,
+      "reader_copy_candidate": {
+        "body": "The Last Seat in the West",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "42950327c350ab59ff26df548bc5ba61778637a4",
+        "source_section": "SUP-COVER",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 6,
+        "expected_beats": {
+          "reader_job": "One issue promise; Western rivalry before the postseason divide"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
     },
     {
       "id": "SUP-OPENING",
@@ -357,7 +371,20 @@
       "render_eligible": false,
       "status": "CANDIDATE_NOT_FINAL_FOLIO",
       "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
-      "copy_budget": 90
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "When Week Thirteen began, three clubs had eight wins. Three more had six. The strange part was how little that told us about the Sunday ahead. Red Leopards had outscored seventh-place Chili. The LLC had more points than some teams inside the field. Mud Dogs was already outside the seven-team playoff field, yet still had two games to play. A championship race does not make every other game an exhibition. The mainland had twelve teams, and every one still had an opponent.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "42950327c350ab59ff26df548bc5ba61778637a4",
+        "source_section": "SUP-OPENING",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 82,
+        "expected_beats": {
+          "reader_job": "Unify mainland's final two weeks and different competitive stakes"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
     },
     {
       "id": "SUP-SCOREBOARD",
@@ -387,7 +414,20 @@
       "render_eligible": false,
       "status": "CANDIDATE_NOT_FINAL_FOLIO",
       "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
-      "copy_budget": 0
+      "copy_budget": 0,
+      "reader_copy_candidate": {
+        "body": "",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "42950327c350ab59ff26df548bc5ba61778637a4",
+        "source_section": "SUP-SCOREBOARD",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 0,
+        "expected_beats": {
+          "reader_job": "Sole comprehensive six-result matrix"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
     },
     {
       "id": "SUP-SPORTS",
@@ -417,7 +457,20 @@
       "render_eligible": false,
       "status": "CANDIDATE_NOT_FINAL_FOLIO",
       "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
-      "copy_budget": 90
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "Entering Week Thirteen, the league's leading scorer was Slob on my Dobb, with 1,894.09 points. His Majesty's Blood and Dr. Duckhook had both just scored above two hundred. The LLC had accumulated 1,711.99 points and only four wins. Those numbers told very different stories.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "42950327c350ab59ff26df548bc5ba61778637a4",
+        "source_section": "SUP-SPORTS",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 44,
+        "expected_beats": {
+          "reader_job": "Distinct player-performance explanation"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
     },
     {
       "id": "SUP-RANK",
@@ -462,7 +515,20 @@
       "render_eligible": false,
       "status": "CANDIDATE_NOT_FINAL_FOLIO",
       "reference_gate": "CURRENT_OWNER_SPECIFIC_BINDING_REQUIRED",
-      "copy_budget": 120
+      "copy_budget": 120,
+      "reader_copy_candidate": {
+        "body": "These are editorial power rankings, not playoff seeds. A team can produce an excellent Sunday and lose; it can win without playing its best lineup. The movement below will reflect actual production and the verified prior ranking, not simply rearrange the standings.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "42950327c350ab59ff26df548bc5ba61778637a4",
+        "source_section": "SUP-RANK",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 42,
+        "expected_beats": {
+          "reader_job": "Editorial strength hierarchy, not official seed order"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
     },
     {
       "id": "SUP-BOOK",
@@ -493,7 +559,20 @@
       "render_eligible": false,
       "status": "CANDIDATE_NOT_FINAL_FOLIO",
       "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
-      "copy_budget": 90
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "The posted Week 13 lines are the contract. The final scores decide the settlement. Any accepted line change belongs with the original wager record, not in a rewritten history of the week.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "42950327c350ab59ff26df548bc5ba61778637a4",
+        "source_section": "SUP-BOOK",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 32,
+        "expected_beats": {
+          "reader_job": "Original betting lines and settlement"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
     },
     {
       "id": "SUP-STATE",
@@ -524,7 +603,20 @@
       "render_eligible": false,
       "status": "CANDIDATE_NOT_FINAL_FOLIO",
       "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
-      "copy_budget": 90
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "Entering Week Thirteen, Three Dreaded Snake, The Chili Cheesers and El Niño were all 6–6. Only the first two occupied playoff positions. Red Leopards trailed by one win. Six wins bought two of them a place in the field and left the third outside it.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "42950327c350ab59ff26df548bc5ba61778637a4",
+        "source_section": "SUP-STATE",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 45,
+        "expected_beats": {
+          "reader_job": "Official seed/division hierarchy and playoff dependencies"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
     },
     {
       "id": "SUP-NEXT",
@@ -554,7 +646,20 @@
       "render_eligible": false,
       "status": "CANDIDATE_NOT_FINAL_FOLIO",
       "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
-      "copy_budget": 90
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "The remaining fixture list pairs every club with a divisional opponent. Three Dreaded Snake hosts ObiWan Jacoby, D0nkey K0ng visits Mud Dogs, and Red Leopards visits Slob on my Dobb. His Majesty's Blood visits Seven Deadly Chins, The LLC visits El Niño, and Dr. Duckhook visits The Chili Cheesers. Their implications depend on Week Thirteen's verified results.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "42950327c350ab59ff26df548bc5ba61778637a4",
+        "source_section": "SUP-NEXT",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 57,
+        "expected_beats": {
+          "reader_job": "Identify decisive remaining fixture dependencies"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
     },
     {
       "id": "SUP-FINAL",
@@ -580,7 +685,20 @@
       "render_eligible": false,
       "status": "CANDIDATE_NOT_FINAL_FOLIO",
       "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
-      "copy_budget": 90
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "There will be time for the island, and for the beach. First there is one more Sunday on the mainland. The stable still has a door to close, the temple has lanterns to tend, and the swamp has room for another run. Nobody has to pack before the league has finished.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "42950327c350ab59ff26df548bc5ba61778637a4",
+        "source_section": "SUP-FINAL",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 51,
+        "expected_beats": {
+          "reader_job": "Literary closing movement toward island and beach"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
     }
   ],
   "checks": [
@@ -603,6 +721,10 @@
     },
     {
       "name": "all six environments referenced and postseason candidate remains not active",
+      "pass": true
+    },
+    {
+      "name": "nine support candidate bodies bound to exact manuscript pilot blob; final reporting remains pending",
       "pass": true
     }
   ],
