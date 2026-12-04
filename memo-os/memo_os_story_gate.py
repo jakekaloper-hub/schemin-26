@@ -5,6 +5,8 @@ Existing historical/legacy packets are unchanged unless publication_candidate=Tr
 """
 from __future__ import annotations
 
+import hashlib
+
 REQUIRED = (
     "verified_week_event", "source_receipt", "causal_action", "visible_consequence",
     "atlas_dependency", "character_relationship", "camera_decisive_instant",
@@ -34,4 +36,24 @@ def validate_story_gate(packet: dict) -> list[str]:
         errors.append("independent editorial acceptance missing")
     if story.get("source_fact_classification") not in {"VERIFIED_FACT", "COMMISSIONER_SUPPLIED_FACT"}:
         errors.append("no supported current-week fact anchor")
+    return errors
+
+def validate_manuscript_receipt(receipt: dict, manuscript: bytes, copy: bytes, producer: str) -> list[str]:
+    """Opt-in RC guard: exact bytes and structural review binding, not reviewer authentication."""
+    if not isinstance(receipt, dict):
+        return ["missing manuscript review receipt"]
+    errors = []
+    for name, payload in (("manuscript", manuscript), ("folio_copy", copy)):
+        if not isinstance(payload, bytes) or not payload.strip():
+            errors.append("missing " + name + " bytes")
+        elif receipt.get(name + "_sha256") != hashlib.sha256(payload).hexdigest():
+            errors.append(name + " hash mismatch")
+    reviewer = receipt.get("reviewer")
+    if not isinstance(producer, str) or not producer.strip() or not isinstance(reviewer, str) or not reviewer.strip() or reviewer.strip().casefold() == producer.strip().casefold():
+        errors.append("distinct reviewer identity required")
+    if receipt.get("verdict") != "PASS":
+        errors.append("manuscript editorial acceptance missing")
+    for key in ("specificity", "voice", "pacing", "fact_preservation"):
+        if not isinstance(receipt.get(key), str) or not receipt[key].strip():
+            errors.append("missing editorial rationale: " + key)
     return errors
