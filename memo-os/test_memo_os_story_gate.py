@@ -1,5 +1,5 @@
 import unittest
-from memo_os_story_gate import validate_story_gate, validate_manuscript_receipt, validate_literary_intent_receipt, reader_copy_flags, validate_editorial_stage, requires_editorial_intent
+from memo_os_story_gate import validate_story_gate, validate_manuscript_receipt, validate_literary_intent_receipt, reader_copy_flags, validate_editorial_stage, requires_editorial_intent, prepare_candidate_review
 import hashlib
 import json
 import copy
@@ -133,7 +133,32 @@ class NativeCandidateDetectionTests(unittest.TestCase):
  def test_legacy_identifiers(self):
   self.assertFalse(requires_editorial_intent({"candidate_id":"W12-G-01","page_id":"W12-P01"}))
 
+
+class CandidateReviewInputTests(unittest.TestCase):
+ def setUp(self):
+  self.body="A seventh defeat did not need an audience."
+  self.source=("#### W13-G-01 — Scene\n"+self.body+"\n\n## End\n").encode()
+  self.row={"candidate_id":"W13-G-01","copy_budget":{"max_words":20,"proposed_excerpt":self.body},"reader_copy_candidate":{"source_section":"W13-G-01","source_blob":hashlib.sha1(b"blob "+str(len(self.source)).encode()+b"\0"+self.source).hexdigest(),"word_count":len(self.body.split()),"expected_beats":{"choice":"restraint"},"manuscript_review":None,"raster_review":None}}
+ def check(self):return prepare_candidate_review(self.row,self.source)
+ def test_review_input_not_authorization(self):
+  x=self.check();self.assertEqual(x["state"],"READY_FOR_EDITORIAL_REVIEW");self.assertFalse(x["can_render"]);self.assertIsNone(x["manuscript_review"])
+ def test_mutated_source(self):
+  self.source+=b"changed";self.assertIn("candidate source blob mismatch",self.check()["errors"])
+ def test_mutated_body(self):
+  self.row["copy_budget"]["proposed_excerpt"]="Other wording";self.assertIn("candidate body differs from source section",self.check()["errors"])
+ def test_wrong_section(self):
+  self.row["reader_copy_candidate"]["source_section"]="W13-G-02";self.assertIn("candidate source section mismatch",self.check()["errors"])
+ def test_missing_beat(self):
+  self.row["reader_copy_candidate"]["expected_beats"]={};self.assertIn("missing proposed narrative beats",self.check()["errors"])
+ def test_fake_approval(self):
+  self.row["reader_copy_candidate"]["manuscript_review"]={"verdict":"PASS"};self.assertEqual(self.check()["state"],"HOLD")
+ def test_scoreboard_body_can_be_empty(self):
+  s="#### SUP-SCOREBOARD — Scoreboard\nNo narrative body; use only the actual verified six-result matrix and existing headline.\n".encode()
+  r={"id":"SUP-SCOREBOARD","copy_budget":0,"reader_copy_candidate":{"source_section":"SUP-SCOREBOARD","source_blob":hashlib.sha1(b"blob "+str(len(s)).encode()+b"\0"+s).hexdigest(),"word_count":0,"body":"","expected_beats":{"job":"verified rows"}}}
+  self.assertEqual(prepare_candidate_review(r,s)["state"],"READY_FOR_EDITORIAL_REVIEW")
+
 if __name__=="__main__":unittest.main()
+
 
 
 
