@@ -1,0 +1,54 @@
+#!/usr/bin/env node
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {sealEvidence,digest,prepareRoundDrawReceipts,bindPostseasonIssue} from './postseason_event_folio_binding.mjs';
+import {evaluatePhysicalFit} from './arena_physical_affordances.mjs';
+const lex=JSON.parse(fs.readFileSync(new URL('./OBSTACLE_LEXICON_120_V1.json',import.meta.url),'utf8')).obstacles;
+const o={testMode:true}, clone=structuredClone, cases=[];
+const t=(name,fn)=>{fn();cases.push(name);};
+const mk=(kind,id,captured_at,payload)=>sealEvidence({kind,source:'TEST',snapshot_id:id,captured_at,payload});
+const re=(r)=>{const {sha256,...b}=r;return {...b,sha256:digest(b)};};
+const q=mk('QUALIFICATION','TEST-QUAL','2026-12-15T12:00:00.000Z',{season:2026,league_id:'1417621',qualification_locked:true,reseed:false,entrants:Array.from({length:7},(_,i)=>({team_id:'T'+(i+1),seed:i+1}))});
+const pairing=(round,week,day,fixtures)=>mk('PAIRING','TEST-PAIR-'+round,'2026-12-'+day+'T12:00:00.000Z',{season:2026,league_id:'1417621',round,week,qualification_sha256:q.sha256,fixtures:fixtures.map(([fixture_id,venue_candidate_id,home_id,away_id])=>({fixture_id,venue_candidate_id,home_id,away_id}))});
+const Q=pairing('QF',15,'15',[['Q1','CAND-POST-IRON-QUARRY','T2','T7'],['Q2','CAND-POST-SALTWIND','T3','T6'],['Q3','CAND-POST-BREAKWATER','T4','T5']]);
+const S=pairing('SF',16,'22',[['S1','CAND-POST-CROWN-STAIR','T1','T4'],['S2','CAND-POST-GROVE','T2','T6']]);
+const F=pairing('FINAL',17,'29',[['F1','CAND-POST-LAST-FIELD','T1','T6']]);
+function entry(lock,prior=[],withResults=true){
+ const p=lock.payload,day=lock.captured_at.slice(8,10);
+ const pool=mk('POOL_POLICY','TEST-POOL-'+p.round,'2026-12-'+day+'T13:00:00.000Z',{season:2026,league_id:'1417621',round:p.round,pairing_sha256:lock.sha256,lexicon_sha256:digest(lex),venue_pools:Object.fromEntries(p.fixtures.map(f=>[f.venue_candidate_id,lex.filter(obstacle=>evaluatePhysicalFit({obstacle,venue_id:f.venue_candidate_id,round:p.round,year:2026}).eligible).slice(0,3).map(x=>x.id)]))});
+ const draws=prepareRoundDrawReceipts({qualification_lock:q,pairing_lock:lock,pool_policy:pool,prior_rounds:prior,committed_at:'2026-12-'+day+'T14:00:00.000Z'},o);
+ const winners={Q1:'T2',Q2:'T6',Q3:'T4',S1:'T1',S2:'T6',F1:'T6'};
+ const results=withResults?p.fixtures.map(f=>mk('RESULT','TEST-RESULT-'+f.fixture_id,'2026-12-'+day+'T20:00:00.000Z',{season:2026,league_id:'1417621',round:p.round,week:p.week,pairing_sha256:lock.sha256,fixture_id:f.fixture_id,home_id:f.home_id,away_id:f.away_id,home_points:winners[f.fixture_id]===f.home_id?120:95,away_points:winners[f.fixture_id]===f.away_id?120:95,winner_id:winners[f.fixture_id],certified:true,tie_break_evidence:null})):[];
+ return {pairing_lock:lock,pool_policy:pool,draw_receipts:draws,result_locks:results};
+}
+const eq=entry(Q),es=entry(S,[eq]),ef=entry(F,[eq,es]);
+const full={qualification_lock:q,rounds:[eq,es,ef]};
+const run=(b,w=15)=>bindPostseasonIssue(b,{...o,week:w});
+const page=(b,id)=>b.folios.find(p=>p.folio_id===id);
+function bad(name,mutate,w=15){t(name,()=>{const b=clone(full);mutate(b);assert.throws(()=>run(b,w));});}
+t('No qualification: 44 templates across 3 weeks carry no event facts or release',()=>{let n=0;for(const w of [15,16,17]){const x=run({qualification_lock:null,rounds:[]},w);n+=x.folios.length;assert.ok(x.folios.every(p=>p.binding===null&&!p.render_eligible&&!p.publication_eligible));}assert.equal(n,44)});
+t('Qualification enables bracket and actual bye only',()=>{const x=run({qualification_lock:q,rounds:[]});assert.equal(page(x,'W15-P04').binding.bye_team_id,'T1');assert.equal(page(x,'W15-P04').binding.match_played,false);assert.equal(page(x,'W15-P04').binding.fixture_id,null);assert.equal(page(x,'W15-P04').binding.win_awarded,false);assert.equal(page(x,'W15-P05').binding,null)});
+t('Pairing without pool/draw stays held',()=>{const x=run({qualification_lock:q,rounds:[{pairing_lock:Q,pool_policy:null,draw_receipts:[],result_locks:[]}]});assert.equal(page(x,'W15-P05').binding,null);assert.equal(page(x,'W15-P07').binding,null)});
+t('Pre-result draw binds opening and counterpressure, never decisive outcome',()=>{const x=run({qualification_lock:q,rounds:[entry(Q,[],false)]});assert.equal(page(x,'W15-P05').binding.fixture_id,'Q1');assert.equal(page(x,'W15-P06').binding.selected_obstacle_id,page(x,'W15-P05').binding.selected_obstacle_id);assert.equal(page(x,'W15-P07').binding,null);assert.ok(!('official_result' in page(x,'W15-P05').binding));});
+t('Partial round result only binds its decisive folio, not closed-round recap',()=>{const e=clone(eq);e.result_locks=e.result_locks.slice(0,1);const x=run({qualification_lock:q,rounds:[e]});assert.equal(page(x,'W15-P07').binding.official_result.winner_id,'T2');assert.equal(page(x,'W15-P17').binding,null);assert.equal(page(x,'W15-P10').binding,null)});
+t('Three rounds hydrate all 18 encounter folios, six distinct fixtures, no render or publication',()=>{const all=[15,16,17].flatMap(w=>run(full,w).folios);const match=all.filter(p=>p.binding?.phase);assert.equal(match.length,18);assert.equal(new Set(match.map(p=>p.binding.fixture_id)).size,6);assert.ok(all.every(p=>!p.render_eligible&&!p.publication_eligible));assert.ok(match.filter(x=>x.binding.phase!=='decisive').every(p=>!('official_result' in p.binding)));assert.equal(page(run(full,17),'W17-P08').binding.champion,'T6')});
+t('Later rounds cannot change earlier issue output',()=>{assert.deepEqual(run(full,15),run({qualification_lock:q,rounds:[eq]},15));assert.deepEqual(run(full,16),run({qualification_lock:q,rounds:[eq,es]},16));assert.equal(page(run(full,15),'W15-P14').binding.noncontender_eligibility_count,8);assert.equal(page(run(full,16),'W16-P10').binding.noncontender_eligibility_count,10);assert.equal(page(run(full,17),'W17-P10').binding.noncontender_eligibility_count,11)});
+t('Championship pairing remains under reveal hold; historical folios do not get 2026 outcome',()=>{const x=run(full,17);assert.equal(page(x,'W17-P01').status,'HOLD_CHAMPIONSHIP_REVEAL');assert.equal(page(x,'W17-P01').binding.reveal_authorized,false);assert.equal(page(x,'W17-P03').binding,null);assert.equal(page(x,'W17-P09').binding,null)});
+t('Draw receipts reproducible from original pairing and approved pool',()=>{assert.deepEqual(eq.draw_receipts,prepareRoundDrawReceipts({qualification_lock:q,pairing_lock:Q,pool_policy:eq.pool_policy,committed_at:eq.draw_receipts[0].committed_at},o))});
+t('TEST records rejected in live mode',()=>assert.throws(()=>bindPostseasonIssue(full,{week:15})));
+t('ESPN source label plus valid digest still requires trusted verifier',()=>{const x=clone(q);x.source='ESPN';const b=re(x);assert.throws(()=>bindPostseasonIssue({qualification_lock:b,rounds:[]},{week:15}),/Trusted evidence verifier required/)});
+bad('Qualification record tamper rejected',b=>b.qualification_lock.payload.entrants[0].seed=2);
+bad('Result smuggled into pairing rejected',b=>{const r=b.rounds[0].pairing_lock;r.payload.fixtures[0].winner_id='T2';b.rounds[0].pairing_lock=re(r)});
+bad('Round pairing without prior certified result rejected',b=>b.rounds[0].result_locks=[]);
+bad('Draw missing before result rejected',b=>b.rounds[0].draw_receipts=[]);
+bad('Forged draw selection even with recomputed digest rejected',b=>{const d=b.rounds[0].draw_receipts[0];d.ticket.selected_obstacle_id='FAKE';b.rounds[0].draw_receipts[0]=re(d)});
+bad('Result before draw precommit rejected',b=>{const r=b.rounds[0].result_locks[0];r.captured_at='2026-12-15T13:01:00.000Z';b.rounds[0].result_locks[0]=re(r)});
+bad('Winner inconsistent with source scores rejected',b=>{const r=b.rounds[0].result_locks[0];r.payload.winner_id='T7';b.rounds[0].result_locks[0]=re(r)});
+bad('Tied score without provider tie evidence rejected',b=>{const r=b.rounds[0].result_locks[0];r.payload.away_points=r.payload.home_points;b.rounds[0].result_locks[0]=re(r)});
+bad('Foreign fixture result rejected',b=>{const r=b.rounds[0].result_locks[0];r.payload.fixture_id='FOREIGN';b.rounds[0].result_locks[0]=re(r)});
+bad('Duplicate result rejected',b=>b.rounds[0].result_locks.push(b.rounds[0].result_locks[0]));
+bad('Mismatched result pairing digest rejected',b=>{const r=b.rounds[0].result_locks[0];r.payload.pairing_sha256='bad';b.rounds[0].result_locks[0]=re(r)});
+bad('Pool cannot contain nonexistent obstacle',b=>{const r=b.rounds[0].pool_policy;r.payload.venue_pools[Q.payload.fixtures[0].venue_candidate_id].push('FAKE');b.rounds[0].pool_policy=re(r)});
+bad('Pairing before qualification rejected',b=>{const r=b.rounds[0].pairing_lock;r.captured_at='2026-12-14T12:00:00.000Z';b.rounds[0].pairing_lock=re(r)});
+t('Future draw cannot be prepared without completed preceding round',()=>assert.throws(()=>prepareRoundDrawReceipts({qualification_lock:q,pairing_lock:S,pool_policy:es.pool_policy,prior_rounds:[],committed_at:es.draw_receipts[0].committed_at},o)));
+console.log(JSON.stringify({status:'PASS',cases:cases.length,source:'SYNTHETIC_TEST_ONLY',actual_2026_draws:0,actual_2026_fixtures:0,release:false,tests:cases},null,2));

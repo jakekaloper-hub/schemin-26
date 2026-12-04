@@ -1,0 +1,70 @@
+{
+  "schema": "schemin.postseason.inhabited_precinct.execution_receipt.v1",
+  "date": "2026-12-03",
+  "mission": "planning/postseason/BULLPEN_PLAYOFF_ISLAND_CONTINUATION_MISSION_2026-12-02.md",
+  "tested_commit": "b5ed95009fa2769abc3d3d747facb06440ba6ce5",
+  "status": "CANDIDATE_PRECINCT_IMPLEMENTED_LOCAL_AND_REMOTE_CI_PASS",
+  "artifact": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+  "counts": {
+    "existing_topology_nodes": 23,
+    "support_nodes": 17,
+    "arena_nodes_preserved": 6,
+    "heritage_sites": 9,
+    "subordinate_candidates": 3,
+    "support_features": 85,
+    "subordinate_features": 9,
+    "heritage_exterior_references": 9,
+    "total_addressable_features_including_126_arena_features": 229,
+    "precinct_internal_connections": 68,
+    "existing_edge_mode_interfaces": 91,
+    "existing_edges_covered": 45,
+    "new_active_locations": 0,
+    "new_active_routes": 0
+  },
+  "execution": {
+    "initial_script": "Syntax error before repository write; branch head verified unchanged; replaced with explicit registry generation.",
+    "local_validation": {
+      "six_arena_checks": 38,
+      "python_regression_tests": 20,
+      "actual_memo_novel_wrapper_parity_checks": 9,
+      "total_executed_checks": 67,
+      "failed": 0,
+      "exit_code": 0,
+      "method": "isolated git archive of committed files on connected Mac"
+    },
+    "remote_ci": [
+      {
+        "name": "Championship Island preproduction validation",
+        "id": 47192458267,
+        "conclusion": "success"
+      },
+      {
+        "name": "Schemin World Engine CI",
+        "id": 47192458307,
+        "conclusion": "success"
+      },
+      {
+        "name": "Bullpen Runtime CI",
+        "id": 47192458675,
+        "conclusion": "success"
+      }
+    ]
+  },
+  "bullpen": {
+    "director": "The Groundskeeper",
+    "actual_consult": "ConsultEngine on connected Mac, qwen2.5-coder:7b",
+    "events": 1,
+    "traces": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 22.19,
+    "adjudication": "Applied inspection, daily operations, neutral admission and recordkeeping recommendations to fictional precinct. Response was generic and truncated; specific place design and route binding authored by orchestrator. No independent review or separate Staff execution claimed."
+  },
+  "holds": [
+    "Causeway edges 001–003 do not explicitly designate contender/media mode; require approved credential transfer/access policy.",
+    "Fortress lacks explicit external service link; recovery/supply routing requires reconciliation.",
+    "Heritage locations have no approved parent geography or access routes.",
+    "Modern technology, geometry, active Atlas promotion, independent Umpire review and approved visual references remain pending.",
+    "Physical room capacities, construction dates, historical personal ownership/attendance and actual 2026 allocations are not asserted."
+  ],
+  "next_action": "Reconcile twelve current character historical identities and personal familiarity against documented owner-lineage evidence. Preserve slot-level context and explicit unknowns; do not infer memories or holdings."
+}

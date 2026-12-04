@@ -1,0 +1,34 @@
+{
+  "schema": "schemin.postseason.candidate_location_runtime_receipt.v1",
+  "date": "2026-12-02",
+  "tested_commit": "bedce7f5ebea422addc5c3589fef94376ec3faa0",
+  "method": "Read-only git fetch and isolated git archive on connected Mac; executed Python regression suite and actual Memo/Novel adapter imports",
+  "results": {
+    "regression_tests": 13,
+    "passed": 13,
+    "failed": 0,
+    "exit_code": 0,
+    "actual_memo_novel_wrapper_smoke": "PASS: both resolve 11 champion inscriptions, equal context excluding consumer label, no render or publication eligibility"
+  },
+  "scope": {
+    "historical_fixture_rows": 56,
+    "qualification_rows": 67,
+    "championship_records": 11,
+    "topology_nodes": 23,
+    "heritage_sites": 9,
+    "new_candidate_children": 3,
+    "active_location_mutation": false
+  },
+  "ci": {
+    "workflow": ".github/workflows/postseason-island-validation.yml",
+    "configured": true,
+    "remote_run_status": "NOT_CHECKED"
+  },
+  "authority": "DRAFT_PREPRODUCTION_ONLY_NOT_INDEPENDENT_UMPIRE",
+  "known_limits": [
+    "Historical owner identity and actual beach attendance remain unverified; personal memory blocked.",
+    "Current year outcomes and live admissions not accepted by this adapter; existing tournament engine remains authoritative after verified lock.",
+    "Historical support-location construction chronology incomplete; later-era features withheld.",
+    "Atlas promotion, site geometry, modern technology, visual reference binding and independent QA remain open."
+  ]
+}

@@ -1,0 +1,1167 @@
+{
+  "schema": "schemin.postseason.arena_architecture.proposal.v1",
+  "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+  "date": "2026-12-02",
+  "venue_id": "CAND-POST-IRON-QUARRY",
+  "node_id": "IRON_QUARRY",
+  "round": "QUARTERFINAL_ONLY",
+  "first_proposed_appearance": 2017,
+  "active_location_id": null,
+  "source_references": [
+    "BULLPEN_PLAYOFF_ISLAND_CONTINUATION_MISSION_2026-12-02.md",
+    "PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json",
+    "ISLAND_SPATIAL_STAGE_ENGINE_V1.proposal.json",
+    "ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+    "INKLINGS_2018_IRON_QUARRY_SCREENPLAY_PILOT_V2.md",
+    "arena_physical_affordances.mjs",
+    "OBSTACLE_LEXICON_120_V1.json"
+  ],
+  "identity": {
+    "architecture": "A stadium excavated rather than erected: exposed pale rock in descending benches, darker repaired masonry and removable competition equipment distinguish the ancient extraction landscape from nine postseason years.",
+    "environment": "Sheltered quarry bowl; maritime moisture, storm runoff and local rock geometry govern conditions. No surveyed rock composition or structural loads asserted.",
+    "contrast": "Not a cliff arena, maritime basin, monumental stair palace, forest grove or final oval."
+  },
+  "geometry": {
+    "units": "NONMETRIC_CANDIDATE_STAGE_COORDINATES",
+    "axis": {
+      "longitudinal": "south_to_north_schematic",
+      "opposing_gates": [
+        "west_side",
+        "east_side"
+      ]
+    },
+    "stage_footprint": {
+      "x": [
+        -1,
+        1
+      ],
+      "y": [
+        -1,
+        1
+      ]
+    },
+    "stage_positions": [
+      {
+        "name": "opening",
+        "A": [
+          -0.68,
+          -0.52
+        ],
+        "B": [
+          0.68,
+          -0.52
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "counterpressure",
+        "A": [
+          -0.43,
+          0.06
+        ],
+        "B": [
+          0.43,
+          0.06
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "decisive",
+        "A": [
+          -0.13,
+          0.59
+        ],
+        "B": [
+          0.13,
+          0.59
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      }
+    ],
+    "section_levels": [
+      {
+        "level": 0,
+        "description": "graded contest floor, protected drainage/service zone"
+      },
+      {
+        "level": 1,
+        "description": "lower extraction shelf, mirrored gates and ramps"
+      },
+      {
+        "level": 2,
+        "description": "public result court / intermediate bank"
+      },
+      {
+        "level": 3,
+        "description": "upper quarry spectator benches and detached viewing galleries"
+      }
+    ],
+    "section_rule": "Conceptual levels, not surveyed heights, bearings or structural approval. Off-stage negative/positive x beyond 1 are proposed adjacent support spaces.",
+    "floor_outline": [
+      [
+        -0.75,
+        -0.7
+      ],
+      [
+        0.75,
+        -0.7
+      ],
+      [
+        0.86,
+        0.35
+      ],
+      [
+        0.55,
+        0.84
+      ],
+      [
+        -0.55,
+        0.84
+      ],
+      [
+        -0.86,
+        0.35
+      ]
+    ],
+    "perimeter_rule": "Only temporary rigs may change; retain founding cut face, gate axis and terrace silhouette."
+  },
+  "features": [
+    {
+      "handle": "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+      "key": "WEST_UPPER_BENCH",
+      "name": "Western upper bench",
+      "access": "PUBLIC",
+      "position": [
+        -0.86,
+        0.35,
+        3
+      ],
+      "physical": "Stepped extraction face retained as spectator bank; tread geometry and accessible alternatives require review.",
+      "civilization": "Public history, overhead views of both gates, sheltered seating cutouts.",
+      "memory": "Existing feature; historic fabric proposed, no precise construction date.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+      "key": "LOWER_QUARRY_SHELF",
+      "name": "Lower quarry shelf",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.06,
+        1
+      ],
+      "physical": "Broad original extraction shelf, removable stage attachments above intact stone; inset marker mount.",
+      "civilization": "Counterplay and historical marker close-up; marshal controls access.",
+      "memory": "Existing feature; 2018 marker original held in archive per screenplay.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::DRAINAGE_CUT",
+      "key": "DRAINAGE_CUT",
+      "name": "Drainage cut",
+      "access": "SERVICE",
+      "position": [
+        0.83,
+        -0.76,
+        0
+      ],
+      "physical": "Covered gravity runoff path below the contest floor, separated from public and contestant paths.",
+      "civilization": "Custodians inspect after rain; never a combat shortcut.",
+      "memory": "Existing feature; precise drainage profile proposed.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+      "key": "STONE_FLOOR",
+      "name": "Stone floor",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.59,
+        0
+      ],
+      "physical": "Neutral, graded, replaceable impact surface with visible old cut-stone perimeter.",
+      "civilization": "Decisive confrontation, temporary stage insertion and removal.",
+      "memory": "Existing feature; not a new stadium.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::WEST_GATE",
+      "key": "WEST_GATE",
+      "name": "Western contender gate",
+      "access": "CONTESTANT",
+      "position": [
+        -0.92,
+        -0.52,
+        1
+      ],
+      "physical": "Stone portal opens into protected western approach; no passage into public gallery.",
+      "civilization": "Equal access, entry identity, independent preparation.",
+      "memory": "Proposal aligned to existing opposing gate axis.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::EAST_GATE",
+      "key": "EAST_GATE",
+      "name": "Eastern contender gate",
+      "access": "CONTESTANT",
+      "position": [
+        0.92,
+        -0.52,
+        1
+      ],
+      "physical": "Stone portal opens into equivalent protected eastern approach.",
+      "civilization": "Equal access and opposing reverse coverage.",
+      "memory": "Proposal aligned to existing opposing gate axis.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::WEST_READY_ROOM",
+      "key": "WEST_READY_ROOM",
+      "name": "Western ready room",
+      "access": "CONTESTANT",
+      "position": [
+        -1.18,
+        -0.52,
+        1
+      ],
+      "physical": "Enclosed staging chamber outside field envelope, equipment check and quiet bench.",
+      "civilization": "Private fictional POV, no public filming.",
+      "memory": "Proposed 2026 child feature; original date unknown.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::EAST_READY_ROOM",
+      "key": "EAST_READY_ROOM",
+      "name": "Eastern ready room",
+      "access": "CONTESTANT",
+      "position": [
+        1.18,
+        -0.52,
+        1
+      ],
+      "physical": "Equivalent chamber with same access rights; no team ownership.",
+      "civilization": "Private fictional POV and mirrored preparation.",
+      "memory": "Proposed 2026 child feature; original date unknown.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+      "key": "WESTERN_QUARRY_RAMP",
+      "name": "Western quarry ramp",
+      "access": "CONTESTANT",
+      "position": [
+        -0.43,
+        0.06,
+        1
+      ],
+      "physical": "Inherited graded quarry path separated from stone face by inspected boundary.",
+      "civilization": "Existing 2020 and 2022 trace anchors; physical history without unsafe defects.",
+      "memory": "Exact position proposed; historic anchor name source-linked.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::EASTERN_QUARRY_RAMP",
+      "key": "EASTERN_QUARRY_RAMP",
+      "name": "Eastern quarry ramp",
+      "access": "CONTESTANT",
+      "position": [
+        0.43,
+        0.06,
+        1
+      ],
+      "physical": "Equivalent prepared east lane rises to same receiving shelf.",
+      "civilization": "Counterpressure, equal opponent route.",
+      "memory": "Proposed matched feature; no historic trace inferred.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM",
+      "key": "STONE_MARSHAL_PLATFORM",
+      "name": "Stone marshal platform",
+      "access": "OFFICIAL",
+      "position": [
+        0,
+        -0.3,
+        1
+      ],
+      "physical": "Protected official overlook separated from movement lanes.",
+      "civilization": "2017 trace anchor, referee hand signals, shared neutral briefing.",
+      "memory": "Historic anchor named; geometry proposed.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::PROTECTED_IMPACT_WALL",
+      "key": "PROTECTED_IMPACT_WALL",
+      "name": "Protected impact wall",
+      "access": "SERVICE",
+      "position": [
+        0.63,
+        0.45,
+        1
+      ],
+      "physical": "Replaceable backing assembly detached from protected quarry face.",
+      "civilization": "2023 trace anchor; separate stage access during reset, no simultaneous public access.",
+      "memory": "Historic anchor named; geometry proposed.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::PUBLIC_CONCOURSE",
+      "key": "PUBLIC_CONCOURSE",
+      "name": "Upper concourse",
+      "access": "PUBLIC",
+      "position": [
+        -1.15,
+        0.35,
+        3
+      ],
+      "physical": "External pedestrian spine above seating, no access to active floor.",
+      "civilization": "Ticket check, food vendors and historical display recesses.",
+      "memory": "Proposed 2026 child feature.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+      "key": "PUBLIC_RESULT_COURT",
+      "name": "Public result court",
+      "access": "PUBLIC",
+      "position": [
+        -1.15,
+        0.88,
+        2
+      ],
+      "physical": "Open court outside arena with certified result board and view down towards quarry.",
+      "civilization": "Spectators assemble; eliminated contender transitions under authorized island route, no new beach shortcut.",
+      "memory": "Screenplay mentions court; geometry proposed.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::NEUTRAL_VIEWING_LODGE",
+      "key": "NEUTRAL_VIEWING_LODGE",
+      "name": "Neutral viewing lodge",
+      "access": "HOSPITALITY",
+      "position": [
+        -1.02,
+        0.68,
+        3
+      ],
+      "physical": "Small later-era enclosed viewing rooms above public bench; no private contender access.",
+      "civilization": "Hospitality and guest views without competitive privilege.",
+      "memory": "2026 proposal only; do not backdate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::MEDIA_GALLERY",
+      "key": "MEDIA_GALLERY",
+      "name": "Media gallery",
+      "access": "MEDIA",
+      "position": [
+        0.98,
+        0.78,
+        3
+      ],
+      "physical": "Separate viewing position behind boundary with long view across field.",
+      "civilization": "Commentary, replay and observational coverage; electronic equipment conditional.",
+      "memory": "2026 proposal only; premodern herald position fallback.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::SERVICE_YARD",
+      "key": "SERVICE_YARD",
+      "name": "Service yard",
+      "access": "SERVICE",
+      "position": [
+        1.2,
+        -0.82,
+        0
+      ],
+      "physical": "Separated external yard with material storage, inspection and removable rig staging.",
+      "civilization": "Repair workers, temporary equipment and protected delivery.",
+      "memory": "2026 proposal; no measured capacity.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::RECOVERY_BAY",
+      "key": "RECOVERY_BAY",
+      "name": "Recovery bay",
+      "access": "SERVICE",
+      "position": [
+        1.17,
+        0.05,
+        0
+      ],
+      "physical": "Quiet protected support room off service circulation; controlled access.",
+      "civilization": "Fictional recovery and neutral attendants; no real injuries asserted.",
+      "memory": "2026 proposal; distinct from proposed central Recovery Hall.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::FOUNDING_CUT_FACE",
+      "key": "FOUNDING_CUT_FACE",
+      "name": "Founding cut face",
+      "access": "RESTRICTED",
+      "position": [
+        0.05,
+        0.95,
+        3
+      ],
+      "physical": "Original exposed quarry geology above northern terminus; no access onto unstable face.",
+      "civilization": "Permanent visual silhouette, chisel marks and weather staining.",
+      "memory": "Candidate landmark; do not assert unrecorded excavation date.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-IRON-QUARRY::HISTORY_RECESS",
+      "key": "HISTORY_RECESS",
+      "name": "History recess",
+      "access": "PUBLIC",
+      "position": [
+        -1.05,
+        0.5,
+        3
+      ],
+      "physical": "Protected public alcove containing dated record labels, not original relics unless archive transfer verified.",
+      "civilization": "Read prior fixture records and trace labels; no personal ownership assertion.",
+      "memory": "2026 proposal; historical labels gated by cutoff.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    }
+  ],
+  "internal_links": [
+    {
+      "from": "PUBLIC_CONCOURSE",
+      "to": "WEST_UPPER_BENCH",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_CONCOURSE",
+      "to": "PUBLIC_RESULT_COURT",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_CONCOURSE",
+      "to": "HISTORY_RECESS",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_CONCOURSE",
+      "to": "NEUTRAL_VIEWING_LODGE",
+      "mode": "HOSPITALITY",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_READY_ROOM",
+      "to": "WEST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_READY_ROOM",
+      "to": "EAST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_GATE",
+      "to": "WESTERN_QUARRY_RAMP",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_GATE",
+      "to": "EASTERN_QUARRY_RAMP",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WESTERN_QUARRY_RAMP",
+      "to": "LOWER_QUARRY_SHELF",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EASTERN_QUARRY_RAMP",
+      "to": "LOWER_QUARRY_SHELF",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "LOWER_QUARRY_SHELF",
+      "to": "STONE_FLOOR",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "DRAINAGE_CUT",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "RECOVERY_BAY",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "PROTECTED_IMPACT_WALL",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "STONE_MARSHAL_PLATFORM",
+      "mode": "OFFICIAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "EAST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "WEST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    }
+  ],
+  "external_interfaces": [
+    {
+      "edge_id": "CAND-ISL-EDGE-009",
+      "entry": "PUBLIC_CONCOURSE",
+      "mode": "PUBLIC",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-020",
+      "entry": "WEST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-020",
+      "entry": "EAST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-029",
+      "entry": "SERVICE_YARD",
+      "mode": "SERVICE",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-039",
+      "entry": "MEDIA_GALLERY",
+      "mode": "MEDIA",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    }
+  ],
+  "environmental_states": [
+    {
+      "condition": "DRY_INSPECTED",
+      "observable": "Pale dust, dry stone, crisp acoustic reflections",
+      "action": "Candidate planning only until inspected and approved."
+    },
+    {
+      "condition": "RECENT_RAIN",
+      "observable": "Darkened stone, runoff audible under covered channel, damp ledges",
+      "action": "Check footing, drain function and protected slopes before any contest; no unsafe surface."
+    },
+    {
+      "condition": "ROCKFALL_OR_DRAINAGE_FAILURE",
+      "observable": "Closed gates, neutral crew inspection, empty course",
+      "action": "HOLD; never resolve failure as a combat device or move to different-round stadium."
+    }
+  ],
+  "seasonal_operations": {
+    "offseason": "Closed to public; neutral custodians inspect stone, drainage, inventory and archived repairs.",
+    "opening": "Inspect, separate circulation, install only drawn approved rig after bracket and physical fit gate.",
+    "live": "Neutral officiating; private rooms separate from spectator and media. Public result is not a scoreboard invented by stage.",
+    "post_match": "Certified result -> protected recovery/exit -> neutral result court record -> existing island occupancy and shoreward transition -> restoration record."
+  },
+  "material_palette": {
+    "permanent": [
+      "pale weathered cut limestone as proposed",
+      "darker repaired stone",
+      "worn quarry terraces"
+    ],
+    "replaceable": [
+      "neutral timber or approved metal stage panels",
+      "marked inserts",
+      "protected railings"
+    ],
+    "conditional": [
+      "electronic media equipment only after World/Tech ratification"
+    ],
+    "forbidden": [
+      "unapproved ancient collapse",
+      "invented real-world structural specifications",
+      "modern equipment in early scenes without era evidence"
+    ]
+  },
+  "era_states": [
+    {
+      "years": [
+        2015,
+        2016
+      ],
+      "state": "NOT_YET_PLAYOFF_VENUE",
+      "note": "Do not stage official encounters here."
+    },
+    {
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "state": "DEDICATED_QF_VENUE_PROPOSED",
+      "note": "Historical fixture and trace references only; preserve cut face and gates; exact support chronology unresolved."
+    },
+    {
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "state": "CONTINUED_QF_USE_PROPOSED",
+      "note": "Accumulate only prior approved traces; later modernization conditional, do not invent construction years."
+    },
+    {
+      "years": [
+        2026
+      ],
+      "state": "CANDIDATE_MATURE_LAYOUT",
+      "note": "20-feature proposed architecture; none promoted, no final participants."
+    }
+  ],
+  "historical_traces": [
+    {
+      "fixture_id": "HIST-POST-2017-QF-1",
+      "year": 2017,
+      "verified_result": {
+        "winner": {
+          "team_slot": 7,
+          "name": "The Gunslingers",
+          "points": 104.2
+        },
+        "loser": {
+          "team_slot": 6,
+          "name": "Scrub Nation",
+          "points": 103.94
+        }
+      },
+      "draw": {
+        "id": "OBST-08-07",
+        "name": "Cave Crawl Trial",
+        "ticket": "fc35a678afc62dceed1274e53fbfe3c5826fa2c8634165c2d48807aed6a5c109"
+      },
+      "trace_id": "TRACE-HIST-POST-2017-QF-1",
+      "source_anchor": "stone marshal platform",
+      "feature_handle": "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM",
+      "kind": "abrasion at protected ladder",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2018-QF-1",
+      "year": 2018,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "Kardiac Kids",
+          "points": 114.37
+        },
+        "loser": {
+          "team_slot": 11,
+          "name": "Schreck Chappell",
+          "points": 114.27
+        }
+      },
+      "draw": {
+        "id": "OBST-12-01",
+        "name": "Arrow and Sprint",
+        "ticket": "2a3f63ce1ca8696722d2076e971509190504bb7510bb9bcbcd6d3e231c0ecb11"
+      },
+      "trace_id": "TRACE-HIST-POST-2018-QF-1",
+      "source_anchor": "lower quarry shelf",
+      "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+      "kind": "replaced multi-sport marker",
+      "disposition": "ARCHIVED_ORIGINAL_PER_SCREENPLAY; IN_SITU_MARKER_MOUNT_PROPOSED",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2019-QF-1",
+      "year": 2019,
+      "verified_result": {
+        "winner": {
+          "team_slot": 7,
+          "name": "Gunslinger Nation",
+          "points": 131.1
+        },
+        "loser": {
+          "team_slot": 11,
+          "name": "Kevin's Mom's House",
+          "points": 111.9
+        }
+      },
+      "draw": {
+        "id": "OBST-04-02",
+        "name": "Floodline Soccer",
+        "ticket": "d4db50a4dcb532f36536a3f9048f9a3fffa66df75157cec84abe5992fb5f6bbb"
+      },
+      "trace_id": "TRACE-HIST-POST-2019-QF-1",
+      "source_anchor": "lower quarry shelf",
+      "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+      "kind": "cleared but preserved scuff in original competition surface",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2020-QF-1",
+      "year": 2020,
+      "verified_result": {
+        "winner": {
+          "team_slot": 2,
+          "name": "Red Leopards",
+          "points": 182.72
+        },
+        "loser": {
+          "team_slot": 9,
+          "name": "Dos Gatos",
+          "points": 136.48
+        }
+      },
+      "draw": {
+        "id": "OBST-08-01",
+        "name": "Rope Bridge Duel",
+        "ticket": "527bfa4936090b36eff211e0286ee012601f53513c00129db54b4c9cbfb9fbea"
+      },
+      "trace_id": "TRACE-HIST-POST-2020-QF-1",
+      "source_anchor": "western quarry ramp",
+      "feature_handle": "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+      "kind": "replacement rope anchor plate",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2021-QF-1",
+      "year": 2021,
+      "verified_result": {
+        "winner": {
+          "team_slot": 2,
+          "name": "Red Leopards",
+          "points": 109.24
+        },
+        "loser": {
+          "team_slot": 9,
+          "name": "Dos Gatos",
+          "points": 79.46
+        }
+      },
+      "draw": {
+        "id": "OBST-10-09",
+        "name": "Long Loop",
+        "ticket": "948c45d4cb0a2cd0617c6dde3f6eba9dec82b53f3e2589ecf301515d0bdc1af5"
+      },
+      "trace_id": "TRACE-HIST-POST-2021-QF-1",
+      "source_anchor": "lower quarry shelf",
+      "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+      "kind": "scuff from original burden-station foundation",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2022-QF-1",
+      "year": 2022,
+      "verified_result": {
+        "winner": {
+          "team_slot": 9,
+          "name": "El Niño",
+          "points": 132.7
+        },
+        "loser": {
+          "team_slot": 12,
+          "name": "Javonte's InferNO Knee",
+          "points": 119.48
+        }
+      },
+      "draw": {
+        "id": "OBST-01-07",
+        "name": "Hammerfall Grapple",
+        "ticket": "8ce45445f579c6df30089eddab4e49abab9545564b9ab68895011aa22a2e8d06"
+      },
+      "trace_id": "TRACE-HIST-POST-2022-QF-1",
+      "source_anchor": "western quarry ramp",
+      "feature_handle": "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+      "kind": "scored stone ring",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2023-QF-1",
+      "year": 2023,
+      "verified_result": {
+        "winner": {
+          "team_slot": 11,
+          "name": "Arm Chair GM",
+          "points": 148.32
+        },
+        "loser": {
+          "team_slot": 5,
+          "name": "Benedict Coomhersnatch",
+          "points": 92.4
+        }
+      },
+      "draw": {
+        "id": "OBST-02-05",
+        "name": "Archers Split",
+        "ticket": "ca387423d52521d38b01266a115bfce59369446c9230352994fcd71a779695c6"
+      },
+      "trace_id": "TRACE-HIST-POST-2023-QF-1",
+      "source_anchor": "protected impact wall",
+      "feature_handle": "CAND-POST-IRON-QUARRY::PROTECTED_IMPACT_WALL",
+      "kind": "backstop puncture sequence",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2024-QF-1",
+      "year": 2024,
+      "verified_result": {
+        "winner": {
+          "team_slot": 9,
+          "name": "El Niño",
+          "points": 175.6
+        },
+        "loser": {
+          "team_slot": 3,
+          "name": "Slob on my Dobb",
+          "points": 137.82
+        }
+      },
+      "draw": {
+        "id": "OBST-12-10",
+        "name": "Last Standard",
+        "ticket": "8fcf3826fdab5372383146cacebff0f1ad4d5b4a95d85e5f662fb4ab1c9ad9b0"
+      },
+      "trace_id": "TRACE-HIST-POST-2024-QF-1",
+      "source_anchor": "lower quarry shelf",
+      "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+      "kind": "mixed apparatus foundation line",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2025-QF-1",
+      "year": 2025,
+      "verified_result": {
+        "winner": {
+          "team_slot": 6,
+          "name": "Three Dreaded Snake",
+          "points": 127.98
+        },
+        "loser": {
+          "team_slot": 5,
+          "name": "Baker Moore Purdy",
+          "points": 116.68
+        }
+      },
+      "draw": {
+        "id": "OBST-01-02",
+        "name": "Shield and Blade",
+        "ticket": "7acb8866a98fe026c22fc47a54df9a8a86ff94cfdfc8729d3424b313f96e5d4b"
+      },
+      "trace_id": "TRACE-HIST-POST-2025-QF-1",
+      "source_anchor": "lower quarry shelf",
+      "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+      "kind": "recessed impact abrasion",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    }
+  ],
+  "challenge_shortlist": [
+    {
+      "obstacle_id": "OBST-12-01",
+      "name": "Arrow and Sprint",
+      "existing_capabilities": [
+        "arena_field"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "MIXED",
+      "terrain_adaptation": "Use protected range on lower shelf, then mirrored uphill lanes; archived 2018 marker gives historical resonance.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "PROTECTED_IMPACT_WALL",
+        "LOWER_QUARRY_SHELF",
+        "STONE_FLOOR"
+      ],
+      "stages": [
+        "Both separately enter equivalent approved target stations; clear range before any movement.",
+        "Both independently traverse matched quarry lanes; changing elevation and surface alter their choices.",
+        "Both personally contest final objective on protected surface; no result before source certification."
+      ],
+      "interlocks": [
+        "Existing range clearance and stage interlocks required; no concurrent firing and running."
+      ],
+      "source_capability_set": [
+        "arena_field"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-10-01",
+      "name": "Stone Carry Circuit",
+      "existing_capabilities": [
+        "marked_course"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "EXERTION",
+      "terrain_adaptation": "Equivalent stone-laden route around terraced levels; rivals contest position and stamina, converge in protected ring.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "WESTERN_QUARRY_RAMP",
+        "EASTERN_QUARRY_RAMP",
+        "LOWER_QUARRY_SHELF"
+      ],
+      "stages": [
+        "Both receive equal approved burdens and inspect matching paths.",
+        "Both personally choose pace across the same grade; fatigue changes counterplay.",
+        "Both complete the neutral marked objective; finish follows certified result."
+      ],
+      "interlocks": [
+        "Exertion and surface controls; no unverified equipment capacity."
+      ],
+      "source_capability_set": [
+        "marked_course"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-05-08",
+      "name": "Quarry Ambush",
+      "existing_capabilities": [
+        "arena_field"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "TACTICAL",
+      "terrain_adaptation": "Sightlines change between removable quarry partitions, not actual rockfalls; two personally active opponents.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "LOWER_QUARRY_SHELF",
+        "STONE_FLOOR",
+        "FOUNDING_CUT_FACE"
+      ],
+      "stages": [
+        "Both enter separated bounded routes among approved removable partitions.",
+        "Both personally respond to changing sightlines; historic cut face remains outside active area.",
+        "Both confront each other on protected neutral floor; no scripted winner."
+      ],
+      "interlocks": [
+        "Temporary partitions only; no real rockfall, unsafe debris or access to cut face."
+      ],
+      "source_capability_set": [
+        "arena_field"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-08-10",
+      "name": "Quarry Net",
+      "existing_capabilities": [
+        "obstacle_rig",
+        "rope_rig"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "FALL",
+      "terrain_adaptation": "Temporary net-supported climbing across stepped quarry geometry, culminating in protected head-to-head checkpoint.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "WESTERN_QUARRY_RAMP",
+        "EASTERN_QUARRY_RAMP",
+        "LOWER_QUARRY_SHELF"
+      ],
+      "stages": [
+        "Both inspect equivalent approved obstacle lanes.",
+        "Both personally navigate supported quarry-level transitions and react to opponent progress.",
+        "Both reach protected confrontation checkpoint; certified result determines narrative resolution."
+      ],
+      "interlocks": [
+        "Rated supports, fall protection and inspection required; no exposed cliff movement."
+      ],
+      "source_capability_set": [
+        "obstacle_rig",
+        "rope_rig"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    }
+  ],
+  "camera_packets": [
+    {
+      "key": "IQ-ESTABLISH-01",
+      "position": [
+        -1.08,
+        0.42,
+        3
+      ],
+      "target": [
+        0,
+        0.1,
+        1
+      ],
+      "purpose": "Empty venue wide from western upper bench; show terrace silhouette, both opposing gates and lower shelf. No teams or scores.",
+      "fixed": [
+        "FOUNDING_CUT_FACE",
+        "WEST_GATE",
+        "EAST_GATE",
+        "LOWER_QUARRY_SHELF"
+      ],
+      "grade": "natural limestone neutral warm daylight, maritime haze restrained"
+    },
+    {
+      "key": "IQ-INTERIOR-02",
+      "position": [
+        -1.15,
+        -0.52,
+        1
+      ],
+      "target": [
+        -0.92,
+        -0.52,
+        1
+      ],
+      "purpose": "Private west entry chamber looking toward gate; match east reverse with equal design; no unauthorized occupant.",
+      "fixed": [
+        "WEST_READY_ROOM",
+        "WEST_GATE"
+      ],
+      "grade": "soft reflected light on weathered stone"
+    },
+    {
+      "key": "IQ-HISTORY-03",
+      "position": [
+        -1.19,
+        0.5,
+        3
+      ],
+      "target": [
+        -1.05,
+        0.5,
+        3
+      ],
+      "purpose": "Public history recess with source-labelled 2018 record; never depict original marker here without archive transfer. No invented portraits.",
+      "fixed": [
+        "HISTORY_RECESS"
+      ],
+      "grade": "legible engraving and subdued reflected light"
+    },
+    {
+      "key": "IQ-TRIAL-04",
+      "position": [
+        -0.7,
+        0.05,
+        2
+      ],
+      "target": [
+        0,
+        0.06,
+        1
+      ],
+      "purpose": "Stage counterplay across lower shelf; both actors visible if matchup authorized; no draw or outcome before lock.",
+      "fixed": [
+        "LOWER_QUARRY_SHELF",
+        "WESTERN_QUARRY_RAMP",
+        "EASTERN_QUARRY_RAMP"
+      ],
+      "grade": "contrast between stone dust or rain-darkened stone per condition"
+    },
+    {
+      "key": "IQ-FINISH-05",
+      "position": [
+        0.7,
+        0.76,
+        2
+      ],
+      "target": [
+        0,
+        0.59,
+        0
+      ],
+      "purpose": "Decisive court reverse; preserve gate axis and cliff backdrop; winner withheld until source lock.",
+      "fixed": [
+        "STONE_FLOOR",
+        "FOUNDING_CUT_FACE"
+      ],
+      "grade": "same event light and condition as preceding shots"
+    }
+  ],
+  "memo_novel_binding": {
+    "candidate_handle": "CAND-POST-IRON-QUARRY",
+    "feature_keys": [
+      "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+      "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+      "CAND-POST-IRON-QUARRY::DRAINAGE_CUT",
+      "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+      "CAND-POST-IRON-QUARRY::WEST_GATE",
+      "CAND-POST-IRON-QUARRY::EAST_GATE",
+      "CAND-POST-IRON-QUARRY::WEST_READY_ROOM",
+      "CAND-POST-IRON-QUARRY::EAST_READY_ROOM",
+      "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+      "CAND-POST-IRON-QUARRY::EASTERN_QUARRY_RAMP",
+      "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM",
+      "CAND-POST-IRON-QUARRY::PROTECTED_IMPACT_WALL",
+      "CAND-POST-IRON-QUARRY::PUBLIC_CONCOURSE",
+      "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+      "CAND-POST-IRON-QUARRY::NEUTRAL_VIEWING_LODGE",
+      "CAND-POST-IRON-QUARRY::MEDIA_GALLERY",
+      "CAND-POST-IRON-QUARRY::SERVICE_YARD",
+      "CAND-POST-IRON-QUARRY::RECOVERY_BAY",
+      "CAND-POST-IRON-QUARRY::FOUNDING_CUT_FACE",
+      "CAND-POST-IRON-QUARRY::HISTORY_RECESS"
+    ],
+    "history_policy": "Query by story-year/round; no future traces or personal memory by slot alone.",
+    "memo": "Match-neutral establishing, preparation, three-stage confrontation, certified result and post-match coda. No release before required gates.",
+    "novel": "Only canonical owner-character POV after reference and knowledge gate; public history can be read without unsupported personal memory.",
+    "render_eligible": false,
+    "publication_eligible": false
+  },
+  "authority": {
+    "primary": "The Architect",
+    "creative": "The Beat Writer / Inklings",
+    "advisory": "Applied project-local design lenses; no independent adviser signoff",
+    "qa": "PENDING_INDEPENDENT_UMPIRE"
+  },
+  "holds": [
+    "Actual Atlas promotion, geometry approval, independent access/safety review, approved visual reference bytes, tech exception and Week 14 source lock.",
+    "No new active routes, locations, 2026 draws or results."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "schemin.postseason.event_folio_binding.execution_receipt.v1",
+  "date": "2026-12-03",
+  "tested_commit": "3fc7fe063efbd730a26811a3870f32adc52b82e7",
+  "scope": "CANDIDATE_ONLY_SYNTHETIC_VALIDATION",
+  "artifacts": [
+    "planning/postseason/postseason_event_folio_binding.mjs",
+    "planning/postseason/test_postseason_event_folio_binding.mjs",
+    "planning/postseason/visual/POSTSEASON_EVENT_BINDING_ACCEPTANCE_HANDOFF.md"
+  ],
+  "checks": {
+    "event_binding": 25,
+    "existing_tournament": 22,
+    "existing_draw_gates": 11,
+    "existing_folio_previs": 12,
+    "pipeline_check": 1,
+    "total": 71,
+    "failures": 0,
+    "exit_code": 0,
+    "method": "Isolated git archive of exact commit; executed Node suites, Python folio suite and original pipeline --check on connected Mac.",
+    "world_data_and_canon_diff": "EMPTY"
+  },
+  "consultations": {
+    "runtime": "Actual local Bullpen ConsultEngine qwen2.5-coder:7b",
+    "directors": [
+      "the_umpire",
+      "the_closer"
+    ],
+    "events": 2,
+    "traces": 2,
+    "exit_code": 0,
+    "elapsed_seconds": 32.72,
+    "adjudication": "Advisory review of described threat model; not independent artifact inspection or acceptance. Retained source authenticity, separate locks, temporal leakage, correction and integrity checks. ESPN-signed source receipt not known available; trusted upstream verification required, not fabricated."
+  },
+  "remote_ci": [
+    {
+      "name": "Bullpen Runtime CI",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 47198691038
+    },
+    {
+      "name": "Championship Island preproduction validation",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 47198690947
+    }
+  ],
+  "defects_corrected": [
+    "Separate pairing, draw and result evidence; require trusted verification for live input.",
+    "Reject score or winner in pairing payload and forged draw receipts.",
+    "Preserve previous-round certification and week-local output.",
+    "Explicit bye has match_played:false, fixture_id:null, win_awarded:false."
+  ],
+  "holds": [
+    "Actual ESPN qualification and pairing locks unavailable; no real fixture or draw created.",
+    "Trusted upstream provider verifier and immutable precommit verification must be connected to authenticated evidence, not just supplied booleans or self-hashes.",
+    "Actual non-reseed branch identities require official ESPN pairing verification; runtime checks survivor membership only.",
+    "World/Tech and Atlas approved challenge pools, reference asset mounting, independent acceptance and release remain pending."
+  ],
+  "next_action": "Build trusted evidence ingestion and verification integration; reconcile source and precommit authority, then separately review visual reference assets and Atlas/World/Tech promotion."
+}
