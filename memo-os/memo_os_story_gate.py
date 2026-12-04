@@ -175,3 +175,54 @@ def validate_editorial_stage(packet: dict, selected_png: bytes | None = None) ->
             editorial.get("raster_review"), expected, copy.encode("utf-8"), selected_png, producer
         ))
     return errors
+
+
+def prepare_candidate_review(row: dict, source_bytes: bytes) -> dict:
+    """Bind proposed copy to actual source bytes; never grant approval."""
+    meta = row.get("reader_copy_candidate")
+    identifier = row.get("candidate_id") or row.get("id")
+    if not isinstance(meta, dict) or not isinstance(identifier, str):
+        return {"state":"HOLD","errors":["missing candidate source binding"]}
+    errors = []
+    blob = hashlib.sha1(b"blob " + str(len(source_bytes)).encode() + b"\0" + source_bytes).hexdigest()
+    if meta.get("source_blob") != blob:
+        errors.append("candidate source blob mismatch")
+    if meta.get("source_section") != identifier:
+        errors.append("candidate source section mismatch")
+    lines = source_bytes.decode("utf-8").splitlines()
+    heading = re.compile(r"^(?:#### |\*\*)" + re.escape(identifier) + r" — ")
+    matches = [i for i,line in enumerate(lines) if heading.match(line)]
+    if len(matches) != 1:
+        return {"state":"HOLD","errors":errors+["candidate source heading missing or ambiguous"]}
+    selected = []
+    for line in lines[matches[0]+1:]:
+        if re.match(r"^(?:#|\*\*W13-|\*\*Deterministic facts|\*\*Protected choices|\*Production note)",line):
+            break
+        selected.append(line)
+    body = "\n".join(selected).strip()
+    if identifier == "SUP-SCOREBOARD" and body == "No narrative body; use only the actual verified six-result matrix and existing headline.":
+        body = ""
+    feature = isinstance(row.get("copy_budget"),dict)
+    budget = row["copy_budget"].get("max_words") if feature else row.get("copy_budget")
+    packet_body = row["copy_budget"].get("proposed_excerpt") if feature else meta.get("body")
+    if packet_body != body:
+        errors.append("candidate body differs from source section")
+    if meta.get("word_count") != len(body.split()) or type(budget) is not int or len(body.split()) > budget:
+        errors.append("candidate word count or budget mismatch")
+    if body:
+        errors.extend(reader_copy_flags(body))
+    elif identifier != "SUP-SCOREBOARD":
+        errors.append("missing candidate reader body")
+    beats = meta.get("expected_beats")
+    if not isinstance(beats,dict) or not beats or any(not isinstance(k,str) or not k.strip() or not isinstance(v,str) or not v.strip() for k,v in beats.items()):
+        errors.append("missing proposed narrative beats")
+    if meta.get("manuscript_review") is not None or meta.get("raster_review") is not None:
+        errors.append("candidate contains review claims; use approved receipt workflow")
+    if errors:
+        return {"state":"HOLD","errors":errors}
+    intent = json.dumps(beats,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()
+    return {"state":"READY_FOR_EDITORIAL_REVIEW","candidate_id":identifier,
+            "source_blob":blob,"source_sha256":hashlib.sha256(source_bytes).hexdigest(),
+            "body_sha256":hashlib.sha256(body.encode()).hexdigest(),
+            "intent_sha256":hashlib.sha256(intent).hexdigest(),"word_count":len(body.split()),
+            "manuscript_review":None,"raster_review":None,"can_render":False}
