@@ -1,6 +1,8 @@
 import unittest
-from memo_os_story_gate import validate_story_gate, validate_manuscript_receipt
+from memo_os_story_gate import validate_story_gate, validate_manuscript_receipt, validate_literary_intent_receipt, reader_copy_flags
 import hashlib
+import json
+import copy
 
 GOOD = {"publication_candidate": True, "story_first": {
 "verified_week_event":"Slob placed completed $71 $51 $31 bids in Week 7",
@@ -56,5 +58,42 @@ class ManuscriptReceiptTests(unittest.TestCase):
  def test_empty_rationale(self): self.assertIn("missing editorial rationale: voice",self.check({**self.receipt,"voice":" "}))
  def test_missing_receipt(self): self.assertEqual(self.check({}).count("manuscript editorial acceptance missing"),1)
 
+
+class LiteraryIntentTests(unittest.TestCase):
+ def setUp(self):
+  self.beats={"choice":"Winner spares defeated rival","payoff":"A seventh defeat did not need an audience"}
+  self.copy=b"Reviewed commission"; self.png=b"\x89PNG\r\n\x1a\nfixture"; self.producer="writer"
+  digest=lambda x:hashlib.sha256(x).hexdigest()
+  self.receipt={"intent_sha256":digest(json.dumps(self.beats,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()),"commissioned_copy_sha256":digest(self.copy),"selected_png_sha256":digest(self.png),"reviewer":"editor","verdict":"PASS","beats":{k:{"disposition":"PRESERVED","source_evidence":"commission paragraph","raster_evidence":"panel 2"} for k in self.beats}}
+ def check(self):return validate_literary_intent_receipt(self.receipt,self.beats,self.copy,self.png,self.producer)
+ def test_preserved(self):self.assertEqual(self.check(),[])
+ def test_visual_equivalent(self):
+  self.receipt["beats"]["payoff"]["disposition"]="VISUAL_EQUIVALENT";self.assertEqual(self.check(),[])
+ def test_w12_unresolved_character_change(self):
+  self.receipt["beats"]["choice"]["disposition"]="UNRESOLVED";self.assertIn("unresolved narrative beat: choice",self.check())
+ def test_authorized_adaptation(self):
+  row=self.receipt["beats"]["choice"];row["disposition"]="AUTHORIZED_ADAPTATION"
+  self.assertIn("missing adaptation decision: choice",self.check());row["decision_ref"]="reviewed owner revision receipt";self.assertEqual(self.check(),[])
+ def test_missing_beat(self):
+  del self.receipt["beats"]["payoff"];self.assertIn("literary beat coverage mismatch",self.check())
+ def test_stale_raster(self):
+  self.png+=b"new";self.assertIn("selected_png hash mismatch",self.check())
+ def test_stale_copy(self):
+  self.copy+=b"new";self.assertIn("commissioned_copy hash mismatch",self.check())
+ def test_changed_intent(self):
+  self.beats["choice"]="New choice";self.assertIn("intent hash mismatch",self.check())
+ def test_missing_raster_evidence(self):
+  self.receipt["beats"]["choice"]["raster_evidence"]="";self.assertIn("missing raster_evidence: choice",self.check())
+ def test_self_review(self):
+  self.receipt["reviewer"]="writer";self.assertIn("distinct reviewer identity required",self.check())
+ def test_hold(self):
+  self.receipt["verdict"]="HOLD";self.assertIn("literary intent acceptance missing",self.check())
+ def test_w6_meta_instruction(self):
+  self.assertTrue(reader_copy_flags("No mistaken two-legged mascot pose, just momentum."))
+  self.assertTrue(reader_copy_flags("no mistaken mascot pose"))
+ def test_w4_short_literary_copy(self):
+  self.assertEqual(reader_copy_flags("DK still had the size. ObiWan had the position. That was enough."),[])
+
 if __name__=="__main__":unittest.main()
+
 
