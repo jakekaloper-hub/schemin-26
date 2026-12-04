@@ -1,5 +1,5 @@
 # Weeks 1–12 historical manuscript forensics — first evidence pass
-Date 2026-12-04. Bullpen #182 / owning W13 draft PR #353. **Partial editorial audit, complete local PDF candidate inventory.** No publication, main merge, retrospective canon change, or benchmark promotion.
+Date 2026-12-04. Bullpen #182 / owning W13 draft PR #353. **Corrected below: PNG-first source audit; partial editorial coverage.** No publication, main merge, retrospective canon change, or benchmark promotion.
 
 ## Archive discrepancy
 The consolidated authorized Mac season archive contains Weeks 1–10 in its official folder and Weeks 11–12 in their respective production folders. Fresh SHA-256 and PDFKit verification cover 15 PDF files, 14 distinct binary hashes, all 12 weeks. 13/13 prior recorded hashes match; the fourth Week 11 filename is byte-identical to another candidate. Week 12 hash matches prior assembly Umpire receipt and exact-replay evidence. For one candidate per week there are 307 physical pages. The distribution artifact for Week 11 remains unresolved. Week 4–6 repository LFS intake previously proved original bytes, not release authority. Main publication manifest still stops at Week 4 (blocked), W2 historical, W3 current; do not conflate discovery with distribution.
@@ -24,9 +24,28 @@ Evidence types: PDF native text (W1), direct final-page visual samples (W2 P08, 
 
 ## Root causes
 1. Archive was discoverable on Mac but not resolved through central authority. Fix retrieval before assuming loss.
-2. W1 has native text on 14/14 pages (1,734 extracted words including labels); W2–12 have zero native searchable text pages. This makes historical text recovery and copy lineage weak without exact retained source, not proof writing disappeared.
+2. RETRACTED as a defect: Week 1 was PDF-authored; Week 2 onward were PNG-authored and PDF-assembled. Lack of PDF text is expected and is not a manuscript-quality or archive-completeness metric. Recover upstream manuscripts and native PNGs first.
 3. W10 actual opening differs from recovered copy; W11 title and page-count discrepancy prove revision/selection lineage needs recovery. W12 P02 positive fidelity control shows upstream writing can reach final raster unchanged in substance.
 4. Editorial voices converge on stock scoreboard/receipts/road/seat rhetoric. W1/2 sports-specific cause and consequence, W3 serial escalation, W4 divisional familiarity, W6 narrow-margin premise and W11 owner-specific register are different benchmark dimensions. No universal gold score yet.
 
 ## Next gate
 Recover authoritative exact Week 2–12 reading copy and PNG/PDF crosswalks from existing sources; reconcile Week 11 transmission variant and Week 4–12 release records. Build matched narrative/analysis/Opening Drive comparisons, preserve high-quality and weak examples, then blind evaluate. Keep W2 historical floor and W3 current registration pending authorized promotion. Add exact reader-copy archive with each issue and explicit approved revisions, no mandatory visible PDF redesign. Independently review actual raster, not just hashes/CI. This pass does not certify full historical forensic audit or revised OS.
+
+## Corrective pass — Commissioner clarified native PNG-first workflow
+Previous investigation mistakenly treated PDF text coverage as an archival deficiency and main as the complete production corpus. Both assumptions are withdrawn. Native source hierarchy: owner/league evidence → long manuscript → folio copy → generation packet → selected individual PNG → assembly order/PDF. Rejected PNG drafts and conditional endings are separate; page counts do not measure editorial quality.
+
+### Local source asset evidence
+Actual directory enumeration under the season's Weeks folder (case-insensitive PNG suffix), root / recursive: w3 21/21; Memo wk4 '26 32/32; w4 18/18 (mixed subjects; no week assignment inferred); wk 5 failures 5/5 (rejected); wk6 29/51; w7 31/34; wk8 21/21; wk9 34/34; Wk 10 35/35; wk11 29/30; wk12 34/38. Total 289 root / 319 recursive PNG files, not unique or selected-page totals. W1/2 individual masters not established in this directory. Do not promote by filename or count.
+W11_FOLIO_MANIFEST.json: 29/29 PNG hashes freshly verified. Explicitly consolidates P05–P06 and P25–P26; missing IDs P07, P27, P31, P32. Thus 35 planned - 2 consolidations - 4 missing = 29 PNGs, not six unexplained omissions. Determine whether the four absences were intentional editorial cuts.
+W12-Asset-Inventory.json: 34/34 selected PNG hashes freshly verified, no missing folios in inventory, four additional nested drafts. Asset identity only, not manuscript approval.
+
+### Recovered upstream sources beyond main
+- W7 ref audit/week7-source-acceptance-20261027: memo-os/week-7/WEEK_7_SIX_MATCHUP_THREE_PHASE_MANUSCRIPTS_REVIEW_2026_10_27.md; WEEK_7_28_FOLIO_SOURCE_COPY_SPLIT_AND_COPYFIT_TRIAGE_2026_10_27.md; WEEK_7_FIVE_MATCHUP_FIFTEEN_CINEMATIC_RENDER_INPUT_PACKETS_2026_10_27.md. Read six-matchup development draft and source-copy split. Existing triage target 100–190 words, 191–230 review, >230 high risk, not a quota.
+- W8 ref origin/week8-storyboard-dependency-gate-20261102: memo-os/week-8/WEEK_8_OPENING_AND_POV_FOLIO_PACKETS_2026-11-02.md and WEEK_8_EDITORIAL_SEQUENCE_REDESIGN_AND_WEEK7_BENCHMARK_2026-11-02.md; previs JSON identified. Read contracts; content obligations not yet exact approved copy. Locate final inputs.
+- W9 ref memo/week9-full-name-content-clearance-20261110: memo-os/week-9/WEEK_9_FINAL_APPROVAL_FOLIOS_2026-11-10.md and JSON; later memo/week9-png-thread-handoff-20261110 contains source-review and COPY/FOLIO JSON. Read 35-page final-results approval candidate, not just pre-MNF proof. Candidate not exact consumed copy proof.
+
+### Native PNG comparison — W7 A Friendly Round at Waterfall Temple.png
+Directly inspected original PNG. Developmental overture has an argument about a leaf, three heads disagreeing over rules and a strategic-ricochet joke. PNG prints a different introduction emphasizing scenery, courtesy and different dialogue. The anatomy-specific banter is not on this page. Candidate evidence of editorial adaptation or compression, NOT proof of render drift: identify actual generation packet and check if beats appear later. Distinguish upstream selection from renderer substitution.
+
+### Corrected acceptance
+Grade prose at manuscript and folio-copy stages using matched reader jobs; separately grade adaptation decisions and native raster fidelity. Final PDF for selection/order/transport only. No penalty for raster-only PDFs or intentional condensation. No literary score until comparable corpus and generation input are resolved. Earlier W7/W8/W9 recovery-gap claims superseded; exact consumed copy remains open. Reuse existing reader-copy, generation packets and asset manifests; repair demonstrated gaps, no parallel archive or OS.
