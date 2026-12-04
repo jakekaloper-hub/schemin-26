@@ -77,6 +77,11 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
     if missing:
         return {"state":"PAGE_RENDER_BLOCKED","reason":"PAGE_PACKET_INVALID","missing":missing}
 
+    # Never substitute the historical Week 4 authority for a new issue.
+    if requires_editorial_intent(packet):
+        return {"state":"PAGE_RENDER_BLOCKED","reason":"CURRENT_ISSUE_AUTHORITY_UNRESOLVED",
+                "detail":"W13+ requires owning issue story/character/Fact Lock authority; Week 4 fallback prohibited"}
+
     story_doc, stories = story_authority_matrix()
     sid = packet.get("story_authority_id")
     current = stories.get(sid)
