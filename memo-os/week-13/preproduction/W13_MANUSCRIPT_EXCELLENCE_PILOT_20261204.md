@@ -169,7 +169,7 @@ The Centaur had expected the weight of the first victory to carry him through th
 #### W13-C-05 — The last exchange (OPTIONAL; 22/24 words)
 The falls kept running. Neither contestant looked toward the tankard or the lanterns. The next result belonged to neither of them yet.
 
-#### W13-C-06D — Different week (AWAY_WIN; 33/42 words)
+#### W13-C-06D — You Made Me Work for That (AWAY_WIN; 33/42 words)
 The Centaur retrieved his tankard. The serpent's three heads stirred together. “You made me work for that.” He had won both meetings; the second had taken more out of him than the first.
 
 #### W13-C-06T — One victory (HOME_WIN; 33/42 words)
@@ -228,8 +228,8 @@ When Week Thirteen began, three clubs had eight wins. Three more had six. The st
 No narrative body; use only the actual verified six-result matrix and existing headline.
 *Production note, not printed:* all six provider final winner states; Fact Lock; deterministic score typography.
 
-#### SUP-SPORTS — Sports Desk (51/90 words)
-Entering Week Thirteen, the league's leading scorer was Slob on my Dobb, with 1,894.09 points. His Majesty's Blood and Dr. Duckhook had both just scored above two hundred. The LLC had accumulated 1,711.99 points and only four wins. For those three clubs, the same scoring column told three very different stories.
+#### SUP-SPORTS — Sports Desk (44/90 words)
+Entering Week Thirteen, the league's leading scorer was Slob on my Dobb, with 1,894.09 points. His Majesty's Blood and Dr. Duckhook had both just scored above two hundred. The LLC had accumulated 1,711.99 points and only four wins. Those numbers told very different stories.
 
 *Production note, not printed:* fresh final player detail; arithmetic reconciliation; no reuse of GOTW historical bench example unless omitted there.
 
