@@ -1,5 +1,6 @@
 import unittest
-from memo_os_story_gate import validate_story_gate
+from memo_os_story_gate import validate_story_gate, validate_manuscript_receipt
+import hashlib
 
 GOOD = {"publication_candidate": True, "story_first": {
 "verified_week_event":"Slob placed completed $71 $51 $31 bids in Week 7",
@@ -39,4 +40,21 @@ class StoryGateTests(unittest.TestCase):
  def test_legacy_unaffected(self):
   self.assertEqual(validate_story_gate({}), [])
 
+
+class ManuscriptReceiptTests(unittest.TestCase):
+ def setUp(self):
+  self.ms=b"Original scene"; self.copy=b"Approved folio copy"; self.producer="writer"
+  self.receipt={"manuscript_sha256":hashlib.sha256(self.ms).hexdigest(),"folio_copy_sha256":hashlib.sha256(self.copy).hexdigest(),"reviewer":"editor","verdict":"PASS","specificity":"League-specific event","voice":"Distinct character","pacing":"Earned turn","fact_preservation":"Score retained"}
+ def check(self, receipt=None, ms=None, copy=None):
+  return validate_manuscript_receipt(self.receipt if receipt is None else receipt,self.ms if ms is None else ms,self.copy if copy is None else copy,self.producer)
+ def test_exact_bytes(self): self.assertEqual(self.check(),[])
+ def test_stale_manuscript(self): self.assertIn("manuscript hash mismatch",self.check(ms=b"changed"))
+ def test_stale_folio_copy(self): self.assertIn("folio_copy hash mismatch",self.check(copy=b"changed"))
+ def test_empty_bytes(self): self.assertIn("missing folio_copy bytes",self.check(copy=b""))
+ def test_self_review(self): self.assertIn("distinct reviewer identity required",self.check({**self.receipt,"reviewer":" WRITER "}))
+ def test_hold(self): self.assertIn("manuscript editorial acceptance missing",self.check({**self.receipt,"verdict":"HOLD"}))
+ def test_empty_rationale(self): self.assertIn("missing editorial rationale: voice",self.check({**self.receipt,"voice":" "}))
+ def test_missing_receipt(self): self.assertEqual(self.check({}).count("manuscript editorial acceptance missing"),1)
+
 if __name__=="__main__":unittest.main()
+
