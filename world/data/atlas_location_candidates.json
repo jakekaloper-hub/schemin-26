@@ -1539,7 +1539,9 @@
         "NON_MATCHUP"
       ],
       "activation_trigger": "Only after explicit aerial-transport technology canon",
-      "story_functions": "future flight terminal",
+      "story_functions": [
+        "future flight terminal"
+      ],
       "technology_translation": "REQUIRES_TECH_UNLOCK",
       "championship_only": false,
       "rare_use": false,
