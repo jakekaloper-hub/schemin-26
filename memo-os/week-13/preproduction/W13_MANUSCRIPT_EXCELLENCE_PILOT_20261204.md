@@ -97,10 +97,11 @@ No new pages, geography, canon, or selected winner. Candidate excerpts only; sep
 The morning began with chili. In the Western Territories, that was no particular sign of trouble. The awnings were patched rather than matched. The village was built for people who needed to eat, repair their gear and draw water. At the counter, the Outlaw set a hot dog aside.
 
 **W13-G-02 — The Outlaw's perspective (65 words):**  
-Ninety-one points. In September, Red had walked away with the victory; Chili had been left with the receipt. Now twelve games had brought six wins and six losses, and the Outlaw was guarding the last qualifying place.  
-“Save me one.”  
-“Expecting company?”  
+In September, Chili had sent Red a chili dog. Red had sent back a ninety-one-point margin. Twelve games later, six wins and six losses had left the Outlaw guarding the last qualifying place.
+“Save me one.”
+“Expecting company?”
 “Not the sort that orders lunch.”
+
 **W13-G-03 — The visitor (52 words):**  
 Red had scored 167.12 last week and still lost. Across twelve games, he had outscored the Outlaw, yet stood two places below him. He remembered leaving their first meeting with nothing left to prove. That was not the same as having nothing left to lose.
 **W13-G-04 — The invitation refused (58 words):**  
@@ -133,8 +134,8 @@ The storm had been invited to dinner, and for once it behaved. Four wins had bro
 #### W13-A-02 — An unwelcome guest (COMMON; 35/35 words)
 A knock interrupted the celebration. A green coat, a crooked cap and two red eyes appeared at the door. Beneath the disguise was the Belt. “Season's greetings.” “You were not on the list.” “I noticed.”
 
-#### W13-A-03 — Not the presents (COMMON; 42/52 words)
-El Niño sent his family into the adjoining room and shut the door. The Belt Keeper had lost their first meeting; he had brought an empty sack to the second. Santa looked at the sack, then at his guest. “Not the presents.”
+#### W13-A-03 — Not the presents (COMMON; 44/52 words)
+El Niño sent his family into the adjoining room and shut the door. Last time, the Belt Keeper had been turned away at the Storm Bowl. This time he had brought an empty sack. Santa looked from it to the tree. “Not the presents.”
 
 #### W13-A-04 — The gathering interrupted (OPTIONAL; 24/25 words)
 The champion bowed. El Niño had heard more reassuring things from a weather forecast. The room was empty of everyone but the two contestants.
@@ -157,8 +158,8 @@ The boat opened a silver seam in the glass. After another run, Mud Dogs watched 
 #### W13-C-01 — The outer court (COMMON; 35/42 words)
 At the Waterfall Temple, the night had two voices: the falls and the wind moving through the lanterns. The Podium Shadow waited on the outer court. Tonight the visitor would have to come to him.
 
-#### W13-C-02 — The first meeting (COMMON; 42/54 words)
-“You remember the first one?” the Centaur asked. Sixty-nine points and ninety-one hundredths was not a number the Snake needed help recalling. Two recent victories had brought him back into the race. “I remember it. I also remember what week this is.”
+#### W13-C-02 — The first meeting (COMMON; 39/54 words)
+“You remember the first one?” the Centaur asked. The Snake did: a barber's chair and a 69.91-point defeat. Two straight wins had brought him back into the race. “I remember the chair. I won't be sitting in it tonight.”
 
 #### W13-C-03 — The court answers (COMMON; 23/27 words)
 The tankard stood outside the court. The Centaur had brought his Week Two confidence; the Snake intended to make him leave it there.
@@ -181,8 +182,8 @@ The last regular-season Sunday would bring Mud Dogs to the Centaur's schedule an
 #### W13-D-01 — A chair for the visitor (COMMON; 27/40 words)
 The first thing Dr. Duckhook saw at the foothill camp was a chair set out for him. The second was Slob on my Dobb standing beside it.
 
-#### W13-D-02 — The clubhouse (COMMON; 43/55 words)
-“Thought you might want to sit down before this one.” “I generally prefer the clubhouse.” Slob had won their first meeting by 71.95. Now both had eight wins: the host had won four straight, and the visitor had just posted his season high.
+#### W13-D-02 — The clubhouse (COMMON; 45/55 words)
+“Thought you might want to sit down before this one.” “I generally prefer the clubhouse.” Their September outing had made a mess of the green: Slob by 71.95. Both now had eight wins. Slob had won four straight; Duckhook had just posted his season high.
 
 #### W13-D-03 — The chair moves (COMMON; 23/24 words)
 The next exchange sent the chair skidding into the yard. Duckhook looked at it as a golfer might regard a particularly bad lie.
@@ -200,7 +201,7 @@ Duckhook straightened the chair and sat. “Still a terrible guest,” Slob said
 The LLC arrived at the refuse yard looking as though it had purchased the afternoon. Four wins, eight losses, and a two-hundred-point Sunday on its books. Presentation was one thing Babb could still control.
 
 #### W13-E-02 — This ain't a boardroom (COMMON; 35/43 words)
-Whipple studied the armor over the suit. “Nice armor. You taking it back with you?” Babb smiled and set his briefcase aside. The man who had beaten him in September was standing on home ground.
+Whipple studied the armor over the suit. “Nice armor. You taking it back with you?” Babb set his briefcase aside. In September, Chins had made a mess of his office. Today Babb was the visitor.
 
 #### W13-E-03 — The reckoning (COMMON; 25/25 words)
 “This ain't a boardroom.” The enormous container below the loading terrace was waiting for an answer. Babb had not written the terms of this one.
@@ -332,3 +333,7 @@ These are upstream evidence cues, not six additional printed tables. No W13 scor
 
 ## Week 10 native-folio comparison applied to G-07
 The local Week 10 P05–P07 native images, read against the pinned finalization request candidates at 14b1ad0c56752c7f0ee965843963b0e0de03184f, confirm the earlier public-performance motif: Chili mocks the Centaur for the gallery; the same spectators subsequently laugh at Chili. The W13 common-spine reversal now refers to that established prior fictional episode and contrasts a crowd with a community waiting for its street back. It does not invent a new encounter, historical owner quote, or W13 outcome. Proposed narrative choice remains Chili prioritizing home over performance, with Red recognizing it. Final source/Fact Lock, exact generation commission and independent review remain open. Week 10 P18 performance desk and P19 printed availability report demonstrate distinct reporting functions; the latter is internal source P34, not source P19. Do not apply dated November 17 availability claims as current Week 13 status. No page-count change.
+
+## December 5 — verified original Week 2 publication callbacks
+The original league-shared 14-page Week 2 memo.pdf, SHA-256 b03f9090a1d203789ab49e7fb8046ad6e721eec3a2adade66331796df30fb6c4, has now been visually inspected page by page. All six printed match scores agree with the existing normalized event spine (6c6e056e5dd8e8384853979291735961a22dc40e). Five common-spine W13 candidate bodies above now use distinct W2 published story motifs rather than relying only on numerical rematch references: G-02 Special Delivery; A-03 Storm Bowl refusal; C-02 barber's chair; D-02 country-club episode; E-02 corporate-office reversal. These refer to the prior illustrated fictional publication, not evidence of physical real-world acts, exact real quotes, or a present Atlas venue change. New dialogue remains fictional. B-01/02 intentionally remain quiet and restrained rather than reintroduce the Week 2 pursuit as action; the actual W2 7.93 result remains in the source sidecar. 
+All five revised bodies are within the existing provisional copy budgets, no new folios. The early edition's P06 wrongly lists Red and El Niño as undefeated and labels Red, Slob and El Niño 2–0 on its Week 3 board. P03/P04 and the dated event spine instead show only DK and Mud Dogs 2–0; Red, Slob and El Niño were 1–1. Do not inherit decorative board values into W13. P05 also contains a ticket graphic labeled loss against narrative saying the Collapse Parlay hit; exact original ticket/settlement evidence is required before treating that graphic as truth. Preserve the issue unchanged as historical evidence; no blanket benchmark promotion. See existing forensic report for all 14 page observations.
