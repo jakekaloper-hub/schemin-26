@@ -6,9 +6,11 @@
     "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
     "canon/characters/CHAR-BRANDON-PRYOR/COMMISSIONER_APPEARANCE_LOCK_2026_10_22.json",
     "living-novel/os/geography/world_travel_graph_v1.json",
-    "world/data/locations.json"
+    "world/data/locations.json",
+    "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
+    "world/data/atlas_location_candidates.json"
   ],
-  "receipt": "Mac PID 4897 verified exact SHA-256 on 12 crop byte streams and parent lineup; source origin/main 62037c0d00f19478a51ecd2db0e480333b97638d. Historical primary references not freshly mounted; crop integrity does not grant supersession. No W12 temporal raster certification.",
+  "receipt": "Mac PID 4897 verified exact SHA-256 on 12 crop byte streams and parent lineup; source origin/main 62037c0d00f19478a51ecd2db0e480333b97638d. Historical primary references not freshly mounted; crop integrity does not grant supersession. No W12 temporal raster certification. December 5: Feature C revised to candidate Rhino's Hold; no new reference mount or geography verification.",
   "parent_lineup": {
     "path": "canon/characters/assets/lineups/SCHEMIN_26_COMMISSIONER_APPROVED_LINEUP_2026_10_18.png",
     "expected_sha256": "24cd6adf9654e598c97a6588afc07603d5adcc40c276eba07e7c86c0d438e7b2",
@@ -752,52 +754,44 @@
       "feature": "C",
       "away_team_id": 5,
       "home_team_id": 6,
-      "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-      "name": "Waterfall Temple Outer Arena",
+      "location_id": "CAND-W13-TDS-RHINOS-HOLD",
+      "name": "Rhino's Hold",
       "development_weight": 90,
       "location_state": "CANDIDATE_NOT_PROMOTED",
-      "parent_location_id": "LOC-TDS-WATERFALL-TEMPLE",
-      "parent_status": "PERMANENT_CANON",
-      "region_id": "REG-SOUTHERN-WETLANDS",
+      "parent_location_id": null,
+      "parent_status": "NO_APPROVED_PARENT",
+      "region_id": "REG-CENTRAL-BASIN",
+      "region_state": "PROPOSED_UNVERIFIED",
       "division_id": "DIV-BURGERS",
+      "related_active_location_ids": [
+        "LOC-PITTSYS-BOOK"
+      ],
       "persistent_landmarks": [
-        "waterfall",
-        "temple stone",
-        "dense vegetation"
+        "archive hall",
+        "crest wall",
+        "ledger desk",
+        "estate courtyard",
+        "river-facing exterior"
       ],
       "source_world_state": [
-        "current owner anatomy = one body, three serpent heads",
-        "cross-divisional coexistence with Chili is canon"
+        "verified franchise lineage; proposed physical estate",
+        "private odds preparation distinct from public Pittsy's Book",
+        "one integrated four-legged centaur; one three-headed serpent humanoid"
       ],
       "mainland_path": {
-        "nodes": [
-          "LOC-DK-HIGHLAND-STRONGHOLD",
-          "LOC-ARSENAL-BARBERSHOP",
-          "LOC-SLOB-FOOTHILL-CAMP",
-          "LOC-BRIDGE-MOUNTAIN-LAKE",
-          "LOC-LEAGUE-CHAMBER",
-          "LOC-DK-MUD-HILL",
-          "LOC-MUD-DOGS-SWAMP",
-          "LOC-TDS-WATERFALL-TEMPLE"
-        ],
-        "route_ids": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
-        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "nodes": [],
+        "route_ids": [],
+        "state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "child_access": "PROPOSED_UNVALIDATED"
       },
-      "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
-      "physical_and_civic_proposal": "Wet stone, dense vegetation, spray; proposed training/ceremonial court with local maintenance, not approved ritual history.",
-      "historical_source_and_limits": "Week 2 DK won by 69.91; temple known waterfall and dense vegetation; earlier damage unverified.",
-      "visual_continuity": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "conditional_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion"
+      "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
+      "physical_and_civic_proposal": "Private historic estate/archive and odds preparation; no public settlement, standing military institution or persistent aviation infrastructure.",
+      "historical_source_and_limits": "Verified 2015–16 Pittsy's Rhino's identity, current 2026 team identity and W2 margin 69.91; estate, display artifacts and history are fictional proposals.",
+      "visual_continuity": "Dawn mist, muted green/gold stone estate, Arsenal-red recognizable triplane; both canonical anatomies preserved. Custom open pilot accommodation is a visual feasibility hold.",
+      "conditional_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "authority_gate": "ATLAS_ZONE_ROUTE_TECHNOLOGY_CHARACTER_MOUNT_REVIEW_PENDING",
+      "technology_translation": "REQUIRES_TECH_UNLOCK",
+      "scene_revision_source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620"
     },
     {
       "feature": "D",
@@ -951,12 +945,12 @@
       "pass": true
     },
     {
-      "name": "Six connected parent paths",
-      "pass": true
+      "name": "Five original parent path records retained; Rhino's Hold route unresolved",
+      "pass": false
     },
     {
-      "name": "Six venue regions from active parent registry",
-      "pass": true
+      "name": "Rhino's Hold region proposed, not approved",
+      "pass": false
     },
     {
       "name": "DK stale primary gate retained",
