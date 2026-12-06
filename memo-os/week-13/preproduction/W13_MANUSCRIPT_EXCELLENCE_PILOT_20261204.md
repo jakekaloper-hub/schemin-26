@@ -155,29 +155,29 @@ The trees appeared to grow in both directions. Mud Dogs waited at the helm. This
 #### W13-B-02 — One last Slawski (COMMON_WITH_RESULT_OVERLAY; 29/34 words)
 The boat opened a silver seam in the glass. After another run, Mud Dogs watched the wake flatten. Seven straight losses could wait until the boat was tied up.
 
-#### W13-C-01 — The names on the wall (COMMON; 33/42 words)
-At Rhino's Hold, the oldest crest belonged to Pittsy's Rhino's. The newest bore three heads. The names had changed; the man at the odds-writing desk was still trying to make the numbers behave.
+#### W13-C-01 — The names on the wall (COMMON; 31/42 words)
+The clerk had laid out the morning's packet for Pittsy's Book. Behind the desk, a rhino crest hung beside three golden heads. The names had changed; none had been crossed out.
 
-#### W13-C-02 — An unexpected visitor (COMMON; 38/54 words)
-Outside, an Arsenal-red triplane interrupted the morning. In September, D0nkey K0ng had beaten the Snake by 69.91. Two straight wins had brought the host back into contention. He had no intention of spending another Sunday explaining the first.
+#### W13-C-02 — An unexpected visitor (COMMON; 34/54 words)
+The clerk looked up. “Is that Arsenal red?” The Snake did not need to look twice. September had ended 165.78–95.87; two straight wins had brought him back into the race. The Centaur had returned.
 
-#### W13-C-03 — Keep the ledger (COMMON; 25/27 words)
-A sentry called from the courtyard. The Snake closed the ledger. There were old names on those walls, and he intended to leave them there.
+#### W13-C-03 — Leave them open (COMMON; 20/27 words)
+The clerk reached for the shutters. “Leave them open,” said the Snake. “The Book doesn't close because I have company.”
 
-#### W13-C-04 — The present argument (COMMON; 35/44 words)
-The Centaur had won the first meeting. At Rhino's Hold, September's score was not a deed to the property. Beneath the red silhouette, the Snake waited for an answer the old ledger could not supply.
+#### W13-C-04 — The present argument (COMMON; 33/44 words)
+From the red triplane, the Centaur could see the estate below. He had once made September a procession. The Snake still stood in the courtyard. The next entry in the ledger was blank.
 
-#### W13-C-05 — The unwritten line (OPTIONAL; 21/24 words)
-For once, the bookmaker had a line he could not write in advance. The result belonged to neither of them yet.
+#### W13-C-05 — The unwritten line (OPTIONAL; 19/24 words)
+The bookmaker could price the contest. He could not write the result. The clerk left the next line blank.
 
-#### W13-C-06D — Another receipt (AWAY_WIN; 36/42 words)
-The red triplane receded beyond the estate. Two meetings, two victories for the Centaur. The Snake opened the ledger again. Six wins remained six. The old crests were intact; the next Sunday had become more important.
+#### W13-C-06D — Write it (AWAY_WIN; 30/42 words)
+Arsenal red held the morning. Two meetings, two defeats. Back at the desk, the clerk hesitated. “Write it,” the Snake said. Six wins remained six. He left the shutters open.
 
-#### W13-C-06T — An entry of his own (HOME_WIN; 36/42 words)
-The red triplane receded. The Snake returned to the ledger and set the rematch beside September's defeat. Seven wins apiece. The oldest crest was still on the wall. This was a new entry, not the last.
+#### W13-C-06T — Put it beside it (HOME_WIN; 28/42 words)
+The clerk pointed to September's entry. “Shall I cross it out?” “No. Put this one beside it.” The Snake looked toward the departing red silhouette. Seven wins apiece.
 
-#### W13-C-07 — One more entry (OPTIONAL; 25/35 words)
-Mud Dogs awaited the Centaur next week; ObiWan Jacoby awaited the Snake. Whatever the ledger said tonight, there was still one regular-season Sunday to enter.
+#### W13-C-07 — One more entry (OPTIONAL; 26/35 words)
+The packet was sealed for Pittsy's Book. Mud Dogs awaited the Centaur; ObiWan Jacoby awaited the Snake. There was still a Sunday left to account for.
 
 #### W13-D-01 — A chair for the visitor (COMMON; 27/40 words)
 The first thing Dr. Duckhook saw at the foothill camp was a chair set out for him. The second was Slob on my Dobb standing beside it.
@@ -343,3 +343,6 @@ W11 native P19–P20 and the result-selected director script establish that Mud 
 
 ## December 5 — Commissioner-directed Feature C manuscript supersession
 The eight C bodies above now replace the temple-bound draft for editorial development only. Source: W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md blob 0a00d688e0b9f8e03410a9271ba7eb249a1d7620. Old temple prose remains in prior Git blob 387d55e3bea67d9fbc18b84206b84f32a4b27779. Preserve existing candidate IDs and conditional slots; no renumbering or outcome selection. The private archive and estate are proposed fiction, not recovered physical history. Team lineage and W2 margin derive from existing verified sources. Recognizable triplane and estate setting are Commissioner-directed concept; no operational choreography, injury, destruction or new active geography. Old C visual/environment/camera contracts are STALE and must not be used with new prose. Proposed replacement reader jobs require their own independent review, actual visual preflight and current-issue authority. Existing non-C reader bodies and support departments unchanged. This amendment does not grant a technology exception or render permission.
+
+## December 5 — production-specialist and Inklings creative synthesis
+Refines approved Rhino's Hold concept without changing its geography, matchup or eight existing conditional candidate IDs. Core image: red aircraft above a living green-and-gold river estate. Core literary motif: the ledger and open shutters. TDS's integrity is tested by the obligation to enter either result; DK's aerial spectacle recalls his earlier dominance. Ordinary unnamed clerk and fictional correspondence create a world beyond the rivals. In both outcomes, the archive survives. The loss branch centers on accountability; the win branch on refusing to erase history. Fictional dialogue, invented physical props, no claim actual correspondence or prior property history. Actual scores in C-02 are W2 only; W13 result remains pending. Both final branches must remain unselected. Prior approved concept source retained in Git blob d1e3a577557f76fd26033e7000b822058463858f; this is a proposed craft refinement, not final editorial acceptance.
