@@ -1,14 +1,15 @@
 {
   "status": "SHOT_CANDIDATE_PACKETS_NOT_FINAL_FOLIOS_NOT_GENERATION_ELIGIBLE",
   "source_blobs": {
-    "W13_REFERENCE_ATLAS_PREFLIGHT_V1.json": "e875864a0ce6733d88ed5936e4e36fe7b7e6b8c7",
+    "W13_REFERENCE_ATLAS_PREFLIGHT_V1.json": "71a3bb733ca939f438ce325c868a636d85aa7318",
     "W13_EVENT_SPINE_AND_SCENARIO_ENVELOPE_V1.json": "6c6e056e5dd8e8384853979291735961a22dc40e",
     "W13_PLAYER_LEVEL_FOOTBALL_INTELLIGENCE_V1.json": "85a6f443be69cfc7b4d05e85c1a5440402c2bea2",
-    "W13_FIVE_MATCHUP_MANUSCRIPTS_AND_CINEMATIC_STORYBOARDS_V1.md": "777a6d0ff8fab9053c43601c51179069986ffcec",
+    "W13_FIVE_MATCHUP_MANUSCRIPTS_AND_CINEMATIC_STORYBOARDS_V1.md": "87bbe3757157a541adf839290e63dd8b3df3f03c",
     "W13_GOTW_THE_LAST_SEAT_IN_THE_WEST_V1.md": "58b86da83a11f75b7325f5030d1d4607bffb502c",
-    "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+    "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
     "W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md": "d1e3a577557f76fd26033e7000b822058463858f",
-    "W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620"
+    "W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
+    "W13_TWELVE_CHARACTER_JOURNEYS_INKLINGS_V1.md": "d094e623969a9312549843c8902fb91da3dab7e1"
   },
   "authority": "Existing PAGE_PRODUCTION_CONTRACT_V1 and PAGE_DESIGN_PACKET_TEMPLATE_V2; no new OS or page numbering.",
   "rules": [
@@ -59,6 +60,10 @@
     },
     {
       "name": "Feature C replacement copy bound; eight historical temple visual contracts explicitly stale; no render eligibility",
+      "pass": true
+    },
+    {
+      "name": "Eight replacement C visual candidates bound to Rhino's Hold; no permission",
       "pass": true
     }
   ],
@@ -135,7 +140,7 @@
         "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
           "staging_landmark_ids": [
             "entry",
@@ -299,7 +304,7 @@
         "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
           "staging_landmark_ids": [
             "porch",
@@ -475,7 +480,7 @@
         "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
           "staging_landmark_ids": [
             "entry",
@@ -654,7 +659,7 @@
         "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
           "staging_landmark_ids": [
             "tree_window",
@@ -838,7 +843,7 @@
         "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
           "staging_landmark_ids": [
             "porch",
@@ -1023,7 +1028,7 @@
         "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
           "staging_landmark_ids": [
             "hearth",
@@ -1185,7 +1190,7 @@
         "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
           "staging_landmark_ids": [
             "tree_window",
@@ -1357,7 +1362,7 @@
         "scene_layout": "Existing swamp; visual micro-site only. Raised launch bank, quiet broad water channel, cypress fringe, lily margins, boat path in open water; no metric distance or real navigational instruction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "LOC-MUD-DOGS-SWAMP",
           "staging_landmark_ids": [
             "launch",
@@ -1537,7 +1542,7 @@
         "scene_layout": "Existing swamp; visual micro-site only. Raised launch bank, quiet broad water channel, cypress fringe, lily margins, boat path in open water; no metric distance or real navigational instruction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "LOC-MUD-DOGS-SWAMP",
           "staging_landmark_ids": [
             "open_reach",
@@ -1630,13 +1635,13 @@
     {
       "candidate_id": "W13-C-01",
       "page_id": null,
-      "page_state": "STALE_PREVIS_HOLD",
+      "page_state": "PLANNED_PREVIS_HOLD",
       "feature": "C",
       "condition": "COMMON",
-      "title": "The outer court",
-      "narrative_job": "new venue revealed once",
+      "title": "The names on the wall",
+      "narrative_job": "franchise lineage and private odds preparation; invented estate, verified team names",
       "chapter_beat": "C-01",
-      "reader_takeaway": "new venue revealed once",
+      "reader_takeaway": "franchise lineage and private odds preparation; invented estate, verified team names",
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -1653,90 +1658,105 @@
       },
       "fact_lock_receipts": [],
       "deterministic_data_fields": [],
-      "owners_present": [],
-      "characters_present": [],
-      "reference_assets": [],
-      "forbidden_mutations": [],
+      "owners_present": [
+        "Phillip Pitts"
+      ],
+      "characters_present": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "reference_assets": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "expected_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "registered_primary_id": "file_000000008124820db5a01e1ad4977d9e",
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING",
+          "override": null
+        }
+      ],
+      "forbidden_mutations": [
+        "single-headed snake",
+        "three separate creatures",
+        "restoring long pre-haircut dreads"
+      ],
       "temporal_canon_receipts": [],
       "encounter": {
-        "venue_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-        "parent": "LOC-TDS-WATERFALL-TEMPLE",
-        "region": "REG-SOUTHERN-WETLANDS",
+        "venue_id": "CAND-W13-TDS-RHINOS-HOLD",
+        "parent": null,
+        "region": "REG-CENTRAL-BASIN",
+        "region_state": "PROPOSED_UNVERIFIED",
         "division_context": "DIV-BURGERS",
-        "route_required": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
+        "route_required": [],
+        "route_state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "world_state_in": [
-          "current owner anatomy = one body, three serpent heads",
-          "cross-divisional coexistence with Chili is canon"
+          "verified franchise lineage; proposed physical estate",
+          "private odds preparation distinct from public Pittsy's Book",
+          "one integrated four-legged centaur; one three-headed serpent humanoid"
         ],
         "persistent_landmarks": [
-          "waterfall",
-          "temple stone",
-          "dense vegetation"
+          "archive hall",
+          "crest wall",
+          "ledger desk",
+          "estate courtyard",
+          "river-facing exterior"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
-          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+          "location_id": "CAND-W13-TDS-RHINOS-HOLD",
           "staging_landmark_ids": [
-            "approach",
-            "temple_wall",
-            "waterfall",
-            "court"
+            "archive",
+            "crest_wall",
+            "ledger_desk"
           ],
-          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "landmark_visibility": "illustrative anchors, not mandatory simultaneous visibility",
           "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
           "render_authority": "CANDIDATE_ONLY"
         },
         "materials": [
-          "water-stained stone",
-          "dark mortar",
-          "weathered bronze lantern",
-          "moss",
-          "wet leaf"
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
         ],
         "palette": [
-          "cool moonlight",
-          "warm amber lanterns",
-          "deep green",
-          "slate stone"
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
         ],
-        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
-        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
-        "entering_state": "Court intact, fixed lights, water and mist.",
-        "branch_out": "No approved new physical damage."
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
+        "environment_reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims.",
+        "entering_state": "Archive and estate intact; all physical details proposed.",
+        "branch_out": "Morning interrupted; no result or damage established.",
+        "technology_translation": "REQUIRES_TECH_UNLOCK"
       },
-      "continuity_in": "Enter from established parent; new scene details proposed",
-      "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "lighting": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "image_tells": "new venue revealed once",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "image_tells": "Wide interior composition; TDS at ledger, lineage display legible as proposed objects",
       "prose_tells": "Fictional motivation, dialogue and source-supported competitive consequence not visible in image",
       "art_text_ratio": "88:12",
-      "camera_and_composition": "24mm elevated exterior terrace, moon and lanterns",
-      "foreground": "wet steps and stone",
-      "midground": "empty court or distant silhouettes",
-      "background": "waterfall and temple approach",
-      "text_safe_region": "upper moonlit mist",
+      "camera_and_composition": "Wide interior composition; TDS at ledger, lineage display legible as proposed objects",
+      "foreground": "ledger and parchment",
+      "midground": "TDS at desk",
+      "background": "crest wall",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
       "copy_budget": {
         "max_words": 42,
         "proposed_excerpt": "At Rhino's Hold, the oldest crest belonged to Pittsy's Rhino's. The newest bore three heads. The names had changed; the man at the odds-writing desk was still trying to make the numbers behave.",
-        "final_copy_state": "STALE_VISUAL_CONTRACT_HOLD"
+        "final_copy_state": "EDITORIAL_AND_FACT_LOCK_PENDING"
       },
       "adjacent_pages": {
         "previous_candidate": null,
         "next_candidate": "C-02",
         "note": "conceptual sequence only; skip optional beats and select exactly one outcome branch; not folio numbering"
       },
-      "rhythm_function": "new venue revealed once",
+      "rhythm_function": "franchise lineage and private odds preparation; invented estate, verified team names",
       "mobile_risk": "review at 390px; preserve full silhouette; no generated exact numeric text; use deterministic overlay",
       "output_format": "PNG",
       "output_width_px": 1080,
@@ -1749,7 +1769,9 @@
         "missing actual reference mount or subject binding",
         "unresolved Atlas or costume continuity",
         "branch mismatch",
-        "unreadable mobile typography"
+        "unreadable mobile typography",
+        "unapproved Atlas zone/access or technology exception",
+        "unresolved pilot silhouette feasibility or historical artifact provenance"
       ],
       "required_qa": [
         "character",
@@ -1766,7 +1788,7 @@
         "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
         "source_blob": "d1e3a577557f76fd26033e7000b822058463858f",
         "source_section": "W13-C-01",
-        "status": "PROPOSED_REPLACEMENT_COPY_VISUAL_PACKET_STALE_HOLD",
+        "status": "PROPOSED_REPLACEMENT_COPY_REVIEW_PENDING",
         "word_count": 33,
         "expected_beats": {
           "reader_job": "franchise lineage and private odds preparation; invented estate, verified team names"
@@ -1776,23 +1798,32 @@
         "proposed_title": "The names on the wall"
       },
       "scene_revision": {
-        "state": "STALE_TEMPLE_VISUAL_CONTRACT_DO_NOT_RENDER",
+        "state": "REPLACEMENT_PREVIS_CANDIDATE_HOLD",
         "source_path": "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
         "source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
         "replacement_location_candidate": "CAND-W13-TDS-RHINOS-HOLD",
-        "proposed_reader_job": "franchise lineage and private odds preparation; invented estate, verified team names"
+        "proposed_reader_job": "franchise lineage and private odds preparation; invented estate, verified team names",
+        "environment_blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+        "reference_preflight_blob": "71a3bb733ca939f438ce325c868a636d85aa7318",
+        "hold_reasons": [
+          "Atlas placement/access",
+          "technology exception",
+          "DK primary conflict and actual reference mount",
+          "editorial and Fact Lock",
+          "actual visual QA"
+        ]
       }
     },
     {
       "candidate_id": "W13-C-02",
       "page_id": null,
-      "page_state": "STALE_PREVIS_HOLD",
+      "page_state": "PLANNED_PREVIS_HOLD",
       "feature": "C",
       "condition": "COMMON",
-      "title": "The first meeting",
-      "narrative_job": "separate recognizable silhouettes, rivalry memory",
+      "title": "An unexpected visitor",
+      "narrative_job": "aerial reveal and W2 margin against recent resurgence",
       "chapter_beat": "C-02",
-      "reader_takeaway": "separate recognizable silhouettes, rivalry memory",
+      "reader_takeaway": "aerial reveal and W2 margin against recent resurgence",
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -1846,84 +1877,82 @@
       ],
       "temporal_canon_receipts": [],
       "encounter": {
-        "venue_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-        "parent": "LOC-TDS-WATERFALL-TEMPLE",
-        "region": "REG-SOUTHERN-WETLANDS",
+        "venue_id": "CAND-W13-TDS-RHINOS-HOLD",
+        "parent": null,
+        "region": "REG-CENTRAL-BASIN",
+        "region_state": "PROPOSED_UNVERIFIED",
         "division_context": "DIV-BURGERS",
-        "route_required": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
+        "route_required": [],
+        "route_state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "world_state_in": [
-          "current owner anatomy = one body, three serpent heads",
-          "cross-divisional coexistence with Chili is canon"
+          "verified franchise lineage; proposed physical estate",
+          "private odds preparation distinct from public Pittsy's Book",
+          "one integrated four-legged centaur; one three-headed serpent humanoid"
         ],
         "persistent_landmarks": [
-          "waterfall",
-          "temple stone",
-          "dense vegetation"
+          "archive hall",
+          "crest wall",
+          "ledger desk",
+          "estate courtyard",
+          "river-facing exterior"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
-          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+          "location_id": "CAND-W13-TDS-RHINOS-HOLD",
           "staging_landmark_ids": [
-            "court",
-            "waterfall",
-            "lantern_left",
-            "lantern_right"
+            "facade",
+            "river",
+            "sky"
           ],
-          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "landmark_visibility": "illustrative anchors, not mandatory simultaneous visibility",
           "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
           "render_authority": "CANDIDATE_ONLY"
         },
         "materials": [
-          "water-stained stone",
-          "dark mortar",
-          "weathered bronze lantern",
-          "moss",
-          "wet leaf"
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
         ],
         "palette": [
-          "cool moonlight",
-          "warm amber lanterns",
-          "deep green",
-          "slate stone"
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
         ],
-        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
-        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
-        "entering_state": "Court intact, fixed lights, water and mist.",
-        "branch_out": "No approved new physical damage."
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
+        "environment_reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims.",
+        "entering_state": "Archive and estate intact; all physical details proposed.",
+        "branch_out": "Morning interrupted; no result or damage established.",
+        "technology_translation": "REQUIRES_TECH_UNLOCK"
       },
-      "continuity_in": "Prior selected beat in C; no alternative branch bleed",
-      "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "lighting": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "image_tells": "separate recognizable silhouettes, rivalry memory",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "image_tells": "Wide exterior, river mist and recognizable red triplane silhouette, non-operational spectacle",
       "prose_tells": "Fictional motivation, dialogue and source-supported competitive consequence not visible in image",
       "art_text_ratio": "78:22",
-      "camera_and_composition": "50mm paired arrival, lateral separation, four legs and three heads legible",
-      "foreground": "lantern edge",
-      "midground": "integrated Arsenal centaur and three-headed TDS",
-      "background": "waterfall/terrace",
-      "text_safe_region": "bottom copy",
+      "camera_and_composition": "Wide exterior, river mist and recognizable red triplane silhouette, non-operational spectacle",
+      "foreground": "estate stonework",
+      "midground": "estate facade",
+      "background": "sky and red triplane",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
       "copy_budget": {
         "max_words": 54,
         "proposed_excerpt": "Outside, an Arsenal-red triplane interrupted the morning. In September, D0nkey K0ng had beaten the Snake by 69.91. Two straight wins had brought the host back into contention. He had no intention of spending another Sunday explaining the first.",
-        "final_copy_state": "STALE_VISUAL_CONTRACT_HOLD"
+        "final_copy_state": "EDITORIAL_AND_FACT_LOCK_PENDING"
       },
       "adjacent_pages": {
         "previous_candidate": "C-01",
         "next_candidate": "C-03",
         "note": "conceptual sequence only; skip optional beats and select exactly one outcome branch; not folio numbering"
       },
-      "rhythm_function": "separate recognizable silhouettes, rivalry memory",
+      "rhythm_function": "aerial reveal and W2 margin against recent resurgence",
       "mobile_risk": "review at 390px; preserve full silhouette; no generated exact numeric text; use deterministic overlay",
       "output_format": "PNG",
       "output_width_px": 1080,
@@ -1936,7 +1965,9 @@
         "missing actual reference mount or subject binding",
         "unresolved Atlas or costume continuity",
         "branch mismatch",
-        "unreadable mobile typography"
+        "unreadable mobile typography",
+        "unapproved Atlas zone/access or technology exception",
+        "unresolved pilot silhouette feasibility or historical artifact provenance"
       ],
       "required_qa": [
         "character",
@@ -1953,7 +1984,7 @@
         "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
         "source_blob": "d1e3a577557f76fd26033e7000b822058463858f",
         "source_section": "W13-C-02",
-        "status": "PROPOSED_REPLACEMENT_COPY_VISUAL_PACKET_STALE_HOLD",
+        "status": "PROPOSED_REPLACEMENT_COPY_REVIEW_PENDING",
         "word_count": 38,
         "expected_beats": {
           "reader_job": "aerial reveal and W2 margin against recent resurgence"
@@ -1963,23 +1994,32 @@
         "proposed_title": "An unexpected visitor"
       },
       "scene_revision": {
-        "state": "STALE_TEMPLE_VISUAL_CONTRACT_DO_NOT_RENDER",
+        "state": "REPLACEMENT_PREVIS_CANDIDATE_HOLD",
         "source_path": "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
         "source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
         "replacement_location_candidate": "CAND-W13-TDS-RHINOS-HOLD",
-        "proposed_reader_job": "aerial reveal and W2 margin against recent resurgence"
+        "proposed_reader_job": "aerial reveal and W2 margin against recent resurgence",
+        "environment_blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+        "reference_preflight_blob": "71a3bb733ca939f438ce325c868a636d85aa7318",
+        "hold_reasons": [
+          "Atlas placement/access",
+          "technology exception",
+          "DK primary conflict and actual reference mount",
+          "editorial and Fact Lock",
+          "actual visual QA"
+        ]
       }
     },
     {
       "candidate_id": "W13-C-03",
       "page_id": null,
-      "page_state": "STALE_PREVIS_HOLD",
+      "page_state": "PLANNED_PREVIS_HOLD",
       "feature": "C",
       "condition": "COMMON",
-      "title": "The court answers",
-      "narrative_job": "non-graphic contest, physical presence",
+      "title": "Keep the ledger",
+      "narrative_job": "archive remains intact; TDS responds to alarm",
       "chapter_beat": "C-03",
-      "reader_takeaway": "non-graphic contest, physical presence",
+      "reader_takeaway": "archive remains intact; TDS responds to alarm",
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -1997,22 +2037,12 @@
       "fact_lock_receipts": [],
       "deterministic_data_fields": [],
       "owners_present": [
-        "Wilson Look",
         "Phillip Pitts"
       ],
       "characters_present": [
-        "CHAR-WILSON-LOOK",
         "CHAR-PHILLIP-PITTS"
       ],
       "reference_assets": [
-        {
-          "character_id": "CHAR-WILSON-LOOK",
-          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
-          "expected_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
-          "registered_primary_id": "file_00000000df4081f5803f8ba6dfb68b42",
-          "render_gate": "BLOCKED_OLD_PRIMARY_MORPHOLOGY_CONFLICT",
-          "override": null
-        },
         {
           "character_id": "CHAR-PHILLIP-PITTS",
           "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
@@ -2023,94 +2053,87 @@
         }
       ],
       "forbidden_mutations": [
-        "bipedal-only gorilla",
-        "gorilla rider on separate horse",
-        "human torso",
-        "missing lower pair of legs",
         "single-headed snake",
         "three separate creatures",
         "restoring long pre-haircut dreads"
       ],
       "temporal_canon_receipts": [],
       "encounter": {
-        "venue_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-        "parent": "LOC-TDS-WATERFALL-TEMPLE",
-        "region": "REG-SOUTHERN-WETLANDS",
+        "venue_id": "CAND-W13-TDS-RHINOS-HOLD",
+        "parent": null,
+        "region": "REG-CENTRAL-BASIN",
+        "region_state": "PROPOSED_UNVERIFIED",
         "division_context": "DIV-BURGERS",
-        "route_required": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
+        "route_required": [],
+        "route_state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "world_state_in": [
-          "current owner anatomy = one body, three serpent heads",
-          "cross-divisional coexistence with Chili is canon"
+          "verified franchise lineage; proposed physical estate",
+          "private odds preparation distinct from public Pittsy's Book",
+          "one integrated four-legged centaur; one three-headed serpent humanoid"
         ],
         "persistent_landmarks": [
-          "waterfall",
-          "temple stone",
-          "dense vegetation"
+          "archive hall",
+          "crest wall",
+          "ledger desk",
+          "estate courtyard",
+          "river-facing exterior"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
-          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+          "location_id": "CAND-W13-TDS-RHINOS-HOLD",
           "staging_landmark_ids": [
-            "court",
-            "lantern_left",
-            "lantern_right",
-            "waterfall"
+            "courtyard",
+            "archive"
           ],
-          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "landmark_visibility": "illustrative anchors, not mandatory simultaneous visibility",
           "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
           "render_authority": "CANDIDATE_ONLY"
         },
         "materials": [
-          "water-stained stone",
-          "dark mortar",
-          "weathered bronze lantern",
-          "moss",
-          "wet leaf"
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
         ],
         "palette": [
-          "cool moonlight",
-          "warm amber lanterns",
-          "deep green",
-          "slate stone"
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
         ],
-        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
-        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
-        "entering_state": "Court intact, fixed lights, water and mist.",
-        "branch_out": "No approved new physical damage."
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
+        "environment_reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims.",
+        "entering_state": "Archive and estate intact; all physical details proposed.",
+        "branch_out": "Morning interrupted; no result or damage established.",
+        "technology_translation": "REQUIRES_TECH_UNLOCK"
       },
-      "continuity_in": "Prior selected beat in C; no alternative branch bleed",
-      "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "lighting": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "image_tells": "non-graphic contest, physical presence",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "image_tells": "Ground-level wide reaction, TDS turns from archive toward courtyard",
       "prose_tells": "Fictional motivation, dialogue and source-supported competitive consequence not visible in image",
       "art_text_ratio": "88:12",
-      "camera_and_composition": "35mm full-body tableau, fixed architecture and stable axis",
-      "foreground": "wet stone reflections",
-      "midground": "both distinct full-body silhouettes",
-      "background": "lantern perimeter",
-      "text_safe_region": "upper mist",
+      "camera_and_composition": "Ground-level wide reaction, TDS turns from archive toward courtyard",
+      "foreground": "ledger edge",
+      "midground": "TDS and fictional sentries",
+      "background": "courtyard",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
       "copy_budget": {
         "max_words": 27,
         "proposed_excerpt": "A sentry called from the courtyard. The Snake closed the ledger. There were old names on those walls, and he intended to leave them there.",
-        "final_copy_state": "STALE_VISUAL_CONTRACT_HOLD"
+        "final_copy_state": "EDITORIAL_AND_FACT_LOCK_PENDING"
       },
       "adjacent_pages": {
         "previous_candidate": "C-02",
         "next_candidate": "C-04",
         "note": "conceptual sequence only; skip optional beats and select exactly one outcome branch; not folio numbering"
       },
-      "rhythm_function": "non-graphic contest, physical presence",
+      "rhythm_function": "archive remains intact; TDS responds to alarm",
       "mobile_risk": "review at 390px; preserve full silhouette; no generated exact numeric text; use deterministic overlay",
       "output_format": "PNG",
       "output_width_px": 1080,
@@ -2123,7 +2146,9 @@
         "missing actual reference mount or subject binding",
         "unresolved Atlas or costume continuity",
         "branch mismatch",
-        "unreadable mobile typography"
+        "unreadable mobile typography",
+        "unapproved Atlas zone/access or technology exception",
+        "unresolved pilot silhouette feasibility or historical artifact provenance"
       ],
       "required_qa": [
         "character",
@@ -2140,7 +2165,7 @@
         "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
         "source_blob": "d1e3a577557f76fd26033e7000b822058463858f",
         "source_section": "W13-C-03",
-        "status": "PROPOSED_REPLACEMENT_COPY_VISUAL_PACKET_STALE_HOLD",
+        "status": "PROPOSED_REPLACEMENT_COPY_REVIEW_PENDING",
         "word_count": 25,
         "expected_beats": {
           "reader_job": "archive remains intact; TDS responds to alarm"
@@ -2150,23 +2175,32 @@
         "proposed_title": "Keep the ledger"
       },
       "scene_revision": {
-        "state": "STALE_TEMPLE_VISUAL_CONTRACT_DO_NOT_RENDER",
+        "state": "REPLACEMENT_PREVIS_CANDIDATE_HOLD",
         "source_path": "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
         "source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
         "replacement_location_candidate": "CAND-W13-TDS-RHINOS-HOLD",
-        "proposed_reader_job": "archive remains intact; TDS responds to alarm"
+        "proposed_reader_job": "archive remains intact; TDS responds to alarm",
+        "environment_blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+        "reference_preflight_blob": "71a3bb733ca939f438ce325c868a636d85aa7318",
+        "hold_reasons": [
+          "Atlas placement/access",
+          "technology exception",
+          "DK primary conflict and actual reference mount",
+          "editorial and Fact Lock",
+          "actual visual QA"
+        ]
       }
     },
     {
       "candidate_id": "W13-C-04",
       "page_id": null,
-      "page_state": "STALE_PREVIS_HOLD",
+      "page_state": "PLANNED_PREVIS_HOLD",
       "feature": "C",
       "condition": "COMMON",
-      "title": "A different question",
-      "narrative_job": "reaction reversal and character performance",
+      "title": "The present argument",
+      "narrative_job": "unresolved standoff; no ownership transfer or invented scoring progression",
       "chapter_beat": "C-04",
-      "reader_takeaway": "reaction reversal and character performance",
+      "reader_takeaway": "unresolved standoff; no ownership transfer or invented scoring progression",
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -2220,83 +2254,82 @@
       ],
       "temporal_canon_receipts": [],
       "encounter": {
-        "venue_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-        "parent": "LOC-TDS-WATERFALL-TEMPLE",
-        "region": "REG-SOUTHERN-WETLANDS",
+        "venue_id": "CAND-W13-TDS-RHINOS-HOLD",
+        "parent": null,
+        "region": "REG-CENTRAL-BASIN",
+        "region_state": "PROPOSED_UNVERIFIED",
         "division_context": "DIV-BURGERS",
-        "route_required": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
+        "route_required": [],
+        "route_state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "world_state_in": [
-          "current owner anatomy = one body, three serpent heads",
-          "cross-divisional coexistence with Chili is canon"
+          "verified franchise lineage; proposed physical estate",
+          "private odds preparation distinct from public Pittsy's Book",
+          "one integrated four-legged centaur; one three-headed serpent humanoid"
         ],
         "persistent_landmarks": [
-          "waterfall",
-          "temple stone",
-          "dense vegetation"
+          "archive hall",
+          "crest wall",
+          "ledger desk",
+          "estate courtyard",
+          "river-facing exterior"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
-          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+          "location_id": "CAND-W13-TDS-RHINOS-HOLD",
           "staging_landmark_ids": [
-            "court",
-            "waterfall",
-            "lantern_right"
+            "courtyard",
+            "facade",
+            "sky"
           ],
-          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "landmark_visibility": "illustrative anchors, not mandatory simultaneous visibility",
           "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
           "render_authority": "CANDIDATE_ONLY"
         },
         "materials": [
-          "water-stained stone",
-          "dark mortar",
-          "weathered bronze lantern",
-          "moss",
-          "wet leaf"
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
         ],
         "palette": [
-          "cool moonlight",
-          "warm amber lanterns",
-          "deep green",
-          "slate stone"
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
         ],
-        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
-        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
-        "entering_state": "Court intact, fixed lights, water and mist.",
-        "branch_out": "No approved new physical damage."
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
+        "environment_reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims.",
+        "entering_state": "Archive and estate intact; all physical details proposed.",
+        "branch_out": "Morning interrupted; no result or damage established.",
+        "technology_translation": "REQUIRES_TECH_UNLOCK"
       },
-      "continuity_in": "Prior selected beat in C; no alternative branch bleed",
-      "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "lighting": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "image_tells": "reaction reversal and character performance",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "image_tells": "Wide opposing ground and aerial silhouettes, unresolved narrative tension",
       "prose_tells": "Fictional motivation, dialogue and source-supported competitive consequence not visible in image",
       "art_text_ratio": "77:23",
-      "camera_and_composition": "70–85mm paired portraits, no head/limb occlusion",
-      "foreground": "spray",
-      "midground": "three synchronized heads, Centaur's gorilla face",
-      "background": "lantern bokeh",
-      "text_safe_region": "neutral margin",
+      "camera_and_composition": "Wide opposing ground and aerial silhouettes, unresolved narrative tension",
+      "foreground": "courtyard",
+      "midground": "TDS and facade",
+      "background": "red aircraft silhouette",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
       "copy_budget": {
         "max_words": 44,
         "proposed_excerpt": "The Centaur had won the first meeting. At Rhino's Hold, September's score was not a deed to the property. Beneath the red silhouette, the Snake waited for an answer the old ledger could not supply.",
-        "final_copy_state": "STALE_VISUAL_CONTRACT_HOLD"
+        "final_copy_state": "EDITORIAL_AND_FACT_LOCK_PENDING"
       },
       "adjacent_pages": {
         "previous_candidate": "C-03",
         "next_candidate": "C-05",
         "note": "conceptual sequence only; skip optional beats and select exactly one outcome branch; not folio numbering"
       },
-      "rhythm_function": "reaction reversal and character performance",
+      "rhythm_function": "unresolved standoff; no ownership transfer or invented scoring progression",
       "mobile_risk": "review at 390px; preserve full silhouette; no generated exact numeric text; use deterministic overlay",
       "output_format": "PNG",
       "output_width_px": 1080,
@@ -2309,7 +2342,9 @@
         "missing actual reference mount or subject binding",
         "unresolved Atlas or costume continuity",
         "branch mismatch",
-        "unreadable mobile typography"
+        "unreadable mobile typography",
+        "unapproved Atlas zone/access or technology exception",
+        "unresolved pilot silhouette feasibility or historical artifact provenance"
       ],
       "required_qa": [
         "character",
@@ -2326,7 +2361,7 @@
         "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
         "source_blob": "d1e3a577557f76fd26033e7000b822058463858f",
         "source_section": "W13-C-04",
-        "status": "PROPOSED_REPLACEMENT_COPY_VISUAL_PACKET_STALE_HOLD",
+        "status": "PROPOSED_REPLACEMENT_COPY_REVIEW_PENDING",
         "word_count": 35,
         "expected_beats": {
           "reader_job": "unresolved standoff; no ownership transfer or invented scoring progression"
@@ -2336,23 +2371,32 @@
         "proposed_title": "The present argument"
       },
       "scene_revision": {
-        "state": "STALE_TEMPLE_VISUAL_CONTRACT_DO_NOT_RENDER",
+        "state": "REPLACEMENT_PREVIS_CANDIDATE_HOLD",
         "source_path": "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
         "source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
         "replacement_location_candidate": "CAND-W13-TDS-RHINOS-HOLD",
-        "proposed_reader_job": "unresolved standoff; no ownership transfer or invented scoring progression"
+        "proposed_reader_job": "unresolved standoff; no ownership transfer or invented scoring progression",
+        "environment_blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+        "reference_preflight_blob": "71a3bb733ca939f438ce325c868a636d85aa7318",
+        "hold_reasons": [
+          "Atlas placement/access",
+          "technology exception",
+          "DK primary conflict and actual reference mount",
+          "editorial and Fact Lock",
+          "actual visual QA"
+        ]
       }
     },
     {
       "candidate_id": "W13-C-05",
       "page_id": null,
-      "page_state": "STALE_PREVIS_HOLD",
+      "page_state": "PLANNED_PREVIS_HOLD",
       "feature": "C",
       "condition": "OPTIONAL",
-      "title": "The last exchange",
-      "narrative_job": "pause before decision, no fabricated score progression",
+      "title": "The unwritten line",
+      "narrative_job": "optional pause without declaring winner",
       "chapter_beat": "C-05",
-      "reader_takeaway": "pause before decision, no fabricated score progression",
+      "reader_takeaway": "optional pause without declaring winner",
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -2370,22 +2414,12 @@
       "fact_lock_receipts": [],
       "deterministic_data_fields": [],
       "owners_present": [
-        "Wilson Look",
         "Phillip Pitts"
       ],
       "characters_present": [
-        "CHAR-WILSON-LOOK",
         "CHAR-PHILLIP-PITTS"
       ],
       "reference_assets": [
-        {
-          "character_id": "CHAR-WILSON-LOOK",
-          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
-          "expected_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
-          "registered_primary_id": "file_00000000df4081f5803f8ba6dfb68b42",
-          "render_gate": "BLOCKED_OLD_PRIMARY_MORPHOLOGY_CONFLICT",
-          "override": null
-        },
         {
           "character_id": "CHAR-PHILLIP-PITTS",
           "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
@@ -2396,93 +2430,87 @@
         }
       ],
       "forbidden_mutations": [
-        "bipedal-only gorilla",
-        "gorilla rider on separate horse",
-        "human torso",
-        "missing lower pair of legs",
         "single-headed snake",
         "three separate creatures",
         "restoring long pre-haircut dreads"
       ],
       "temporal_canon_receipts": [],
       "encounter": {
-        "venue_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-        "parent": "LOC-TDS-WATERFALL-TEMPLE",
-        "region": "REG-SOUTHERN-WETLANDS",
+        "venue_id": "CAND-W13-TDS-RHINOS-HOLD",
+        "parent": null,
+        "region": "REG-CENTRAL-BASIN",
+        "region_state": "PROPOSED_UNVERIFIED",
         "division_context": "DIV-BURGERS",
-        "route_required": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
+        "route_required": [],
+        "route_state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "world_state_in": [
-          "current owner anatomy = one body, three serpent heads",
-          "cross-divisional coexistence with Chili is canon"
+          "verified franchise lineage; proposed physical estate",
+          "private odds preparation distinct from public Pittsy's Book",
+          "one integrated four-legged centaur; one three-headed serpent humanoid"
         ],
         "persistent_landmarks": [
-          "waterfall",
-          "temple stone",
-          "dense vegetation"
+          "archive hall",
+          "crest wall",
+          "ledger desk",
+          "estate courtyard",
+          "river-facing exterior"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
-          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+          "location_id": "CAND-W13-TDS-RHINOS-HOLD",
           "staging_landmark_ids": [
-            "court",
-            "terrain_stone",
-            "drainage"
+            "ledger_desk",
+            "crest_wall"
           ],
-          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "landmark_visibility": "illustrative anchors, not mandatory simultaneous visibility",
           "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
           "render_authority": "CANDIDATE_ONLY"
         },
         "materials": [
-          "water-stained stone",
-          "dark mortar",
-          "weathered bronze lantern",
-          "moss",
-          "wet leaf"
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
         ],
         "palette": [
-          "cool moonlight",
-          "warm amber lanterns",
-          "deep green",
-          "slate stone"
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
         ],
-        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
-        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
-        "entering_state": "Court intact, fixed lights, water and mist.",
-        "branch_out": "No approved new physical damage."
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
+        "environment_reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims.",
+        "entering_state": "Archive and estate intact; all physical details proposed.",
+        "branch_out": "Morning interrupted; no result or damage established.",
+        "technology_translation": "REQUIRES_TECH_UNLOCK"
       },
-      "continuity_in": "Prior selected beat in C; no alternative branch bleed",
-      "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "lighting": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "image_tells": "pause before decision, no fabricated score progression",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "image_tells": "Quiet optional detail, unresolved ledger entry; no result text",
       "prose_tells": "Fictional motivation, dialogue and source-supported competitive consequence not visible in image",
       "art_text_ratio": "88:12",
-      "camera_and_composition": "35mm wider court with both separated",
-      "foreground": "loose terrain stone",
-      "midground": "two resetting figures",
-      "background": "falls and lights",
-      "text_safe_region": "upper dark sky",
+      "camera_and_composition": "Quiet optional detail, unresolved ledger entry; no result text",
+      "foreground": "unwritten ledger",
+      "midground": "TDS at desk",
+      "background": "crest wall",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
       "copy_budget": {
         "max_words": 24,
         "proposed_excerpt": "For once, the bookmaker had a line he could not write in advance. The result belonged to neither of them yet.",
-        "final_copy_state": "STALE_VISUAL_CONTRACT_HOLD"
+        "final_copy_state": "EDITORIAL_AND_FACT_LOCK_PENDING"
       },
       "adjacent_pages": {
         "previous_candidate": "C-04",
         "next_candidate": "C-06D",
         "note": "conceptual sequence only; skip optional beats and select exactly one outcome branch; not folio numbering"
       },
-      "rhythm_function": "pause before decision, no fabricated score progression",
+      "rhythm_function": "optional pause without declaring winner",
       "mobile_risk": "review at 390px; preserve full silhouette; no generated exact numeric text; use deterministic overlay",
       "output_format": "PNG",
       "output_width_px": 1080,
@@ -2495,7 +2523,9 @@
         "missing actual reference mount or subject binding",
         "unresolved Atlas or costume continuity",
         "branch mismatch",
-        "unreadable mobile typography"
+        "unreadable mobile typography",
+        "unapproved Atlas zone/access or technology exception",
+        "unresolved pilot silhouette feasibility or historical artifact provenance"
       ],
       "required_qa": [
         "character",
@@ -2512,7 +2542,7 @@
         "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
         "source_blob": "d1e3a577557f76fd26033e7000b822058463858f",
         "source_section": "W13-C-05",
-        "status": "PROPOSED_REPLACEMENT_COPY_VISUAL_PACKET_STALE_HOLD",
+        "status": "PROPOSED_REPLACEMENT_COPY_REVIEW_PENDING",
         "word_count": 21,
         "expected_beats": {
           "reader_job": "optional pause without declaring winner"
@@ -2522,23 +2552,32 @@
         "proposed_title": "The unwritten line"
       },
       "scene_revision": {
-        "state": "STALE_TEMPLE_VISUAL_CONTRACT_DO_NOT_RENDER",
+        "state": "REPLACEMENT_PREVIS_CANDIDATE_HOLD",
         "source_path": "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
         "source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
         "replacement_location_candidate": "CAND-W13-TDS-RHINOS-HOLD",
-        "proposed_reader_job": "optional pause without declaring winner"
+        "proposed_reader_job": "optional pause without declaring winner",
+        "environment_blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+        "reference_preflight_blob": "71a3bb733ca939f438ce325c868a636d85aa7318",
+        "hold_reasons": [
+          "Atlas placement/access",
+          "technology exception",
+          "DK primary conflict and actual reference mount",
+          "editorial and Fact Lock",
+          "actual visual QA"
+        ]
       }
     },
     {
       "candidate_id": "W13-C-06D",
       "page_id": null,
-      "page_state": "STALE_PREVIS_HOLD",
+      "page_state": "PLANNED_PREVIS_HOLD",
       "feature": "C",
       "condition": "AWAY_WIN",
-      "title": "You Made Me Work for That",
-      "narrative_job": "DK upright, TDS defeated but intact",
+      "title": "Another receipt",
+      "narrative_job": "DK wins both meetings; TDS 6–7; estate remains intact",
       "chapter_beat": "C-06D",
-      "reader_takeaway": "DK upright, TDS defeated but intact",
+      "reader_takeaway": "DK wins both meetings; TDS 6–7; estate remains intact",
       "creative_dna_patterns": [
         "cinematic_sequence",
         "matchup_progression_receipt"
@@ -2599,84 +2638,82 @@
       ],
       "temporal_canon_receipts": [],
       "encounter": {
-        "venue_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-        "parent": "LOC-TDS-WATERFALL-TEMPLE",
-        "region": "REG-SOUTHERN-WETLANDS",
+        "venue_id": "CAND-W13-TDS-RHINOS-HOLD",
+        "parent": null,
+        "region": "REG-CENTRAL-BASIN",
+        "region_state": "PROPOSED_UNVERIFIED",
         "division_context": "DIV-BURGERS",
-        "route_required": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
+        "route_required": [],
+        "route_state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "world_state_in": [
-          "current owner anatomy = one body, three serpent heads",
-          "cross-divisional coexistence with Chili is canon"
+          "verified franchise lineage; proposed physical estate",
+          "private odds preparation distinct from public Pittsy's Book",
+          "one integrated four-legged centaur; one three-headed serpent humanoid"
         ],
         "persistent_landmarks": [
-          "waterfall",
-          "temple stone",
-          "dense vegetation"
+          "archive hall",
+          "crest wall",
+          "ledger desk",
+          "estate courtyard",
+          "river-facing exterior"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
-          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+          "location_id": "CAND-W13-TDS-RHINOS-HOLD",
           "staging_landmark_ids": [
-            "court",
-            "waterfall",
-            "lantern_left",
-            "lantern_right"
+            "facade",
+            "sky",
+            "archive"
           ],
-          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "landmark_visibility": "illustrative anchors, not mandatory simultaneous visibility",
           "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
           "render_authority": "CANDIDATE_ONLY"
         },
         "materials": [
-          "water-stained stone",
-          "dark mortar",
-          "weathered bronze lantern",
-          "moss",
-          "wet leaf"
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
         ],
         "palette": [
-          "cool moonlight",
-          "warm amber lanterns",
-          "deep green",
-          "slate stone"
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
         ],
-        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
-        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
-        "entering_state": "Court intact, fixed lights, water and mist.",
-        "branch_out": "Centaur upright, TDS intact; court unchanged beyond temporary disturbed water/dust."
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
+        "environment_reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims.",
+        "entering_state": "Archive and estate intact; all physical details proposed.",
+        "branch_out": "DK's aircraft departing; estate and TDS intact; sports result only after lock.",
+        "technology_translation": "REQUIRES_TECH_UNLOCK"
       },
-      "continuity_in": "Prior selected beat in C; no alternative branch bleed",
-      "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "lighting": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "image_tells": "DK upright, TDS defeated but intact",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "image_tells": "Conditional matched wide departure and archive inset; DK victorious only after finality",
       "prose_tells": "Fictional motivation, dialogue and source-supported competitive consequence not visible in image",
       "art_text_ratio": "82:18",
-      "camera_and_composition": "28–35mm low wide aftermath; no graphic impact",
-      "foreground": "wet stone",
-      "midground": "Centaur with all four legs, TDS intact",
-      "background": "same court",
-      "text_safe_region": "bottom result strip",
+      "camera_and_composition": "Conditional matched wide departure and archive inset; DK victorious only after finality",
+      "foreground": "estate facade",
+      "midground": "intact TDS and archive",
+      "background": "receding aircraft",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
       "copy_budget": {
         "max_words": 42,
         "proposed_excerpt": "The red triplane receded beyond the estate. Two meetings, two victories for the Centaur. The Snake opened the ledger again. Six wins remained six. The old crests were intact; the next Sunday had become more important.",
-        "final_copy_state": "STALE_VISUAL_CONTRACT_HOLD"
+        "final_copy_state": "EDITORIAL_AND_FACT_LOCK_PENDING"
       },
       "adjacent_pages": {
         "previous_candidate": "C-05",
         "next_candidate": "C-06T",
         "note": "conceptual sequence only; skip optional beats and select exactly one outcome branch; not folio numbering"
       },
-      "rhythm_function": "DK upright, TDS defeated but intact",
+      "rhythm_function": "DK wins both meetings; TDS 6–7; estate remains intact",
       "mobile_risk": "review at 390px; preserve full silhouette; no generated exact numeric text; use deterministic overlay",
       "output_format": "PNG",
       "output_width_px": 1080,
@@ -2689,7 +2726,9 @@
         "missing actual reference mount or subject binding",
         "unresolved Atlas or costume continuity",
         "branch mismatch",
-        "unreadable mobile typography"
+        "unreadable mobile typography",
+        "unapproved Atlas zone/access or technology exception",
+        "unresolved pilot silhouette feasibility or historical artifact provenance"
       ],
       "required_qa": [
         "character",
@@ -2706,7 +2745,7 @@
         "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
         "source_blob": "d1e3a577557f76fd26033e7000b822058463858f",
         "source_section": "W13-C-06D",
-        "status": "PROPOSED_REPLACEMENT_COPY_VISUAL_PACKET_STALE_HOLD",
+        "status": "PROPOSED_REPLACEMENT_COPY_REVIEW_PENDING",
         "word_count": 36,
         "expected_beats": {
           "reader_job": "DK wins both meetings; TDS 6–7; estate remains intact"
@@ -2716,23 +2755,32 @@
         "proposed_title": "Another receipt"
       },
       "scene_revision": {
-        "state": "STALE_TEMPLE_VISUAL_CONTRACT_DO_NOT_RENDER",
+        "state": "REPLACEMENT_PREVIS_CANDIDATE_HOLD",
         "source_path": "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
         "source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
         "replacement_location_candidate": "CAND-W13-TDS-RHINOS-HOLD",
-        "proposed_reader_job": "DK wins both meetings; TDS 6–7; estate remains intact"
+        "proposed_reader_job": "DK wins both meetings; TDS 6–7; estate remains intact",
+        "environment_blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+        "reference_preflight_blob": "71a3bb733ca939f438ce325c868a636d85aa7318",
+        "hold_reasons": [
+          "Atlas placement/access",
+          "technology exception",
+          "DK primary conflict and actual reference mount",
+          "editorial and Fact Lock",
+          "actual visual QA"
+        ]
       }
     },
     {
       "candidate_id": "W13-C-06T",
       "page_id": null,
-      "page_state": "STALE_PREVIS_HOLD",
+      "page_state": "PLANNED_PREVIS_HOLD",
       "feature": "C",
       "condition": "HOME_WIN",
-      "title": "One victory",
-      "narrative_job": "TDS upright, DK intact, answer to Week 2",
+      "title": "An entry of his own",
+      "narrative_job": "TDS wins; both 7–6; no clinch or permanent damage",
       "chapter_beat": "C-06T",
-      "reader_takeaway": "TDS upright, DK intact, answer to Week 2",
+      "reader_takeaway": "TDS wins; both 7–6; no clinch or permanent damage",
       "creative_dna_patterns": [
         "cinematic_sequence",
         "matchup_progression_receipt"
@@ -2793,84 +2841,82 @@
       ],
       "temporal_canon_receipts": [],
       "encounter": {
-        "venue_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-        "parent": "LOC-TDS-WATERFALL-TEMPLE",
-        "region": "REG-SOUTHERN-WETLANDS",
+        "venue_id": "CAND-W13-TDS-RHINOS-HOLD",
+        "parent": null,
+        "region": "REG-CENTRAL-BASIN",
+        "region_state": "PROPOSED_UNVERIFIED",
         "division_context": "DIV-BURGERS",
-        "route_required": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
+        "route_required": [],
+        "route_state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "world_state_in": [
-          "current owner anatomy = one body, three serpent heads",
-          "cross-divisional coexistence with Chili is canon"
+          "verified franchise lineage; proposed physical estate",
+          "private odds preparation distinct from public Pittsy's Book",
+          "one integrated four-legged centaur; one three-headed serpent humanoid"
         ],
         "persistent_landmarks": [
-          "waterfall",
-          "temple stone",
-          "dense vegetation"
+          "archive hall",
+          "crest wall",
+          "ledger desk",
+          "estate courtyard",
+          "river-facing exterior"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
-          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+          "location_id": "CAND-W13-TDS-RHINOS-HOLD",
           "staging_landmark_ids": [
-            "court",
-            "waterfall",
-            "lantern_left",
-            "lantern_right"
+            "facade",
+            "sky",
+            "archive"
           ],
-          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "landmark_visibility": "illustrative anchors, not mandatory simultaneous visibility",
           "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
           "render_authority": "CANDIDATE_ONLY"
         },
         "materials": [
-          "water-stained stone",
-          "dark mortar",
-          "weathered bronze lantern",
-          "moss",
-          "wet leaf"
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
         ],
         "palette": [
-          "cool moonlight",
-          "warm amber lanterns",
-          "deep green",
-          "slate stone"
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
         ],
-        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
-        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
-        "entering_state": "Court intact, fixed lights, water and mist.",
-        "branch_out": "TDS upright, Centaur intact; temple stays in TDS domain."
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
+        "environment_reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims.",
+        "entering_state": "Archive and estate intact; all physical details proposed.",
+        "branch_out": "Aircraft recedes; TDS retains estate and archive; sports result only after lock.",
+        "technology_translation": "REQUIRES_TECH_UNLOCK"
       },
-      "continuity_in": "Prior selected beat in C; no alternative branch bleed",
-      "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "lighting": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "image_tells": "TDS upright, DK intact, answer to Week 2",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "image_tells": "Conditional matched wide departure and archive inset; TDS victorious only after finality",
       "prose_tells": "Fictional motivation, dialogue and source-supported competitive consequence not visible in image",
       "art_text_ratio": "82:18",
-      "camera_and_composition": "28–35mm matched low wide aftermath",
-      "foreground": "wet stone",
-      "midground": "one TDS body/three heads, integrated Centaur intact",
-      "background": "same court",
-      "text_safe_region": "bottom result strip",
+      "camera_and_composition": "Conditional matched wide departure and archive inset; TDS victorious only after finality",
+      "foreground": "estate facade",
+      "midground": "intact TDS and archive",
+      "background": "receding aircraft",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
       "copy_budget": {
         "max_words": 42,
         "proposed_excerpt": "The red triplane receded. The Snake returned to the ledger and set the rematch beside September's defeat. Seven wins apiece. The oldest crest was still on the wall. This was a new entry, not the last.",
-        "final_copy_state": "STALE_VISUAL_CONTRACT_HOLD"
+        "final_copy_state": "EDITORIAL_AND_FACT_LOCK_PENDING"
       },
       "adjacent_pages": {
         "previous_candidate": "C-06D",
         "next_candidate": "C-07",
         "note": "conceptual sequence only; skip optional beats and select exactly one outcome branch; not folio numbering"
       },
-      "rhythm_function": "TDS upright, DK intact, answer to Week 2",
+      "rhythm_function": "TDS wins; both 7–6; no clinch or permanent damage",
       "mobile_risk": "review at 390px; preserve full silhouette; no generated exact numeric text; use deterministic overlay",
       "output_format": "PNG",
       "output_width_px": 1080,
@@ -2883,7 +2929,9 @@
         "missing actual reference mount or subject binding",
         "unresolved Atlas or costume continuity",
         "branch mismatch",
-        "unreadable mobile typography"
+        "unreadable mobile typography",
+        "unapproved Atlas zone/access or technology exception",
+        "unresolved pilot silhouette feasibility or historical artifact provenance"
       ],
       "required_qa": [
         "character",
@@ -2900,7 +2948,7 @@
         "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
         "source_blob": "d1e3a577557f76fd26033e7000b822058463858f",
         "source_section": "W13-C-06T",
-        "status": "PROPOSED_REPLACEMENT_COPY_VISUAL_PACKET_STALE_HOLD",
+        "status": "PROPOSED_REPLACEMENT_COPY_REVIEW_PENDING",
         "word_count": 36,
         "expected_beats": {
           "reader_job": "TDS wins; both 7–6; no clinch or permanent damage"
@@ -2910,23 +2958,32 @@
         "proposed_title": "An entry of his own"
       },
       "scene_revision": {
-        "state": "STALE_TEMPLE_VISUAL_CONTRACT_DO_NOT_RENDER",
+        "state": "REPLACEMENT_PREVIS_CANDIDATE_HOLD",
         "source_path": "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
         "source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
         "replacement_location_candidate": "CAND-W13-TDS-RHINOS-HOLD",
-        "proposed_reader_job": "TDS wins; both 7–6; no clinch or permanent damage"
+        "proposed_reader_job": "TDS wins; both 7–6; no clinch or permanent damage",
+        "environment_blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+        "reference_preflight_blob": "71a3bb733ca939f438ce325c868a636d85aa7318",
+        "hold_reasons": [
+          "Atlas placement/access",
+          "technology exception",
+          "DK primary conflict and actual reference mount",
+          "editorial and Fact Lock",
+          "actual visual QA"
+        ]
       }
     },
     {
       "candidate_id": "W13-C-07",
       "page_id": null,
-      "page_state": "STALE_PREVIS_HOLD",
+      "page_state": "PLANNED_PREVIS_HOLD",
       "feature": "C",
       "condition": "OPTIONAL",
-      "title": "The road remains",
-      "narrative_job": "departure only if earned by verified result context",
+      "title": "One more entry",
+      "narrative_job": "Week 14 fixtures and unresolved playoff fate",
       "chapter_beat": "C-07",
-      "reader_takeaway": "departure only if earned by verified result context",
+      "reader_takeaway": "Week 14 fixtures and unresolved playoff fate",
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -2944,22 +3001,12 @@
       "fact_lock_receipts": [],
       "deterministic_data_fields": [],
       "owners_present": [
-        "Wilson Look",
         "Phillip Pitts"
       ],
       "characters_present": [
-        "CHAR-WILSON-LOOK",
         "CHAR-PHILLIP-PITTS"
       ],
       "reference_assets": [
-        {
-          "character_id": "CHAR-WILSON-LOOK",
-          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
-          "expected_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
-          "registered_primary_id": "file_00000000df4081f5803f8ba6dfb68b42",
-          "render_gate": "BLOCKED_OLD_PRIMARY_MORPHOLOGY_CONFLICT",
-          "override": null
-        },
         {
           "character_id": "CHAR-PHILLIP-PITTS",
           "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
@@ -2970,93 +3017,87 @@
         }
       ],
       "forbidden_mutations": [
-        "bipedal-only gorilla",
-        "gorilla rider on separate horse",
-        "human torso",
-        "missing lower pair of legs",
         "single-headed snake",
         "three separate creatures",
         "restoring long pre-haircut dreads"
       ],
       "temporal_canon_receipts": [],
       "encounter": {
-        "venue_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-        "parent": "LOC-TDS-WATERFALL-TEMPLE",
-        "region": "REG-SOUTHERN-WETLANDS",
+        "venue_id": "CAND-W13-TDS-RHINOS-HOLD",
+        "parent": null,
+        "region": "REG-CENTRAL-BASIN",
+        "region_state": "PROPOSED_UNVERIFIED",
         "division_context": "DIV-BURGERS",
-        "route_required": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
+        "route_required": [],
+        "route_state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "world_state_in": [
-          "current owner anatomy = one body, three serpent heads",
-          "cross-divisional coexistence with Chili is canon"
+          "verified franchise lineage; proposed physical estate",
+          "private odds preparation distinct from public Pittsy's Book",
+          "one integrated four-legged centaur; one three-headed serpent humanoid"
         ],
         "persistent_landmarks": [
-          "waterfall",
-          "temple stone",
-          "dense vegetation"
+          "archive hall",
+          "crest wall",
+          "ledger desk",
+          "estate courtyard",
+          "river-facing exterior"
         ],
         "provisional_location": true,
-        "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
+        "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
-          "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+          "location_id": "CAND-W13-TDS-RHINOS-HOLD",
           "staging_landmark_ids": [
-            "approach",
-            "temple_wall",
-            "lantern_left"
+            "archive",
+            "ledger_desk"
           ],
-          "landmark_visibility": "composition anchors; not every landmark must appear in a tight crop; preserve relationships across shots",
+          "landmark_visibility": "illustrative anchors, not mandatory simultaneous visibility",
           "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
           "render_authority": "CANDIDATE_ONLY"
         },
         "materials": [
-          "water-stained stone",
-          "dark mortar",
-          "weathered bronze lantern",
-          "moss",
-          "wet leaf"
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
         ],
         "palette": [
-          "cool moonlight",
-          "warm amber lanterns",
-          "deep green",
-          "slate stone"
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
         ],
-        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
-        "environment_reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique.",
-        "entering_state": "Court intact, fixed lights, water and mist.",
-        "branch_out": "No approved new physical damage."
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
+        "environment_reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims.",
+        "entering_state": "Archive and estate intact; all physical details proposed.",
+        "branch_out": "Morning interrupted; no result or damage established.",
+        "technology_translation": "REQUIRES_TECH_UNLOCK"
       },
-      "continuity_in": "Prior selected beat in C; no alternative branch bleed",
-      "continuity_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "lighting": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "image_tells": "departure only if earned by verified result context",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "image_tells": "Optional quiet archive aftermath, no current-week winner or score beyond locked result",
       "prose_tells": "Fictional motivation, dialogue and source-supported competitive consequence not visible in image",
       "art_text_ratio": "80:20",
-      "camera_and_composition": "50mm court approach, mist",
-      "foreground": "tankard or lantern",
-      "midground": "departing winner, other character intact",
-      "background": "temple",
-      "text_safe_region": "bottom copy",
+      "camera_and_composition": "Optional quiet archive aftermath, no current-week winner or score beyond locked result",
+      "foreground": "ledger",
+      "midground": "TDS",
+      "background": "crest wall",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
       "copy_budget": {
         "max_words": 35,
         "proposed_excerpt": "Mud Dogs awaited the Centaur next week; ObiWan Jacoby awaited the Snake. Whatever the ledger said tonight, there was still one regular-season Sunday to enter.",
-        "final_copy_state": "STALE_VISUAL_CONTRACT_HOLD"
+        "final_copy_state": "EDITORIAL_AND_FACT_LOCK_PENDING"
       },
       "adjacent_pages": {
         "previous_candidate": "C-06T",
         "next_candidate": null,
         "note": "conceptual sequence only; skip optional beats and select exactly one outcome branch; not folio numbering"
       },
-      "rhythm_function": "departure only if earned by verified result context",
+      "rhythm_function": "Week 14 fixtures and unresolved playoff fate",
       "mobile_risk": "review at 390px; preserve full silhouette; no generated exact numeric text; use deterministic overlay",
       "output_format": "PNG",
       "output_width_px": 1080,
@@ -3069,7 +3110,9 @@
         "missing actual reference mount or subject binding",
         "unresolved Atlas or costume continuity",
         "branch mismatch",
-        "unreadable mobile typography"
+        "unreadable mobile typography",
+        "unapproved Atlas zone/access or technology exception",
+        "unresolved pilot silhouette feasibility or historical artifact provenance"
       ],
       "required_qa": [
         "character",
@@ -3086,7 +3129,7 @@
         "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
         "source_blob": "d1e3a577557f76fd26033e7000b822058463858f",
         "source_section": "W13-C-07",
-        "status": "PROPOSED_REPLACEMENT_COPY_VISUAL_PACKET_STALE_HOLD",
+        "status": "PROPOSED_REPLACEMENT_COPY_REVIEW_PENDING",
         "word_count": 25,
         "expected_beats": {
           "reader_job": "Week 14 fixtures and unresolved playoff fate"
@@ -3096,11 +3139,20 @@
         "proposed_title": "One more entry"
       },
       "scene_revision": {
-        "state": "STALE_TEMPLE_VISUAL_CONTRACT_DO_NOT_RENDER",
+        "state": "REPLACEMENT_PREVIS_CANDIDATE_HOLD",
         "source_path": "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
         "source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
         "replacement_location_candidate": "CAND-W13-TDS-RHINOS-HOLD",
-        "proposed_reader_job": "Week 14 fixtures and unresolved playoff fate"
+        "proposed_reader_job": "Week 14 fixtures and unresolved playoff fate",
+        "environment_blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
+        "reference_preflight_blob": "71a3bb733ca939f438ce325c868a636d85aa7318",
+        "hold_reasons": [
+          "Atlas placement/access",
+          "technology exception",
+          "DK primary conflict and actual reference mount",
+          "editorial and Fact Lock",
+          "actual visual QA"
+        ]
       }
     },
     {
@@ -3186,7 +3238,7 @@
         "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
           "staging_landmark_ids": [
             "entrance",
@@ -3359,7 +3411,7 @@
         "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
           "staging_landmark_ids": [
             "chair_home",
@@ -3533,7 +3585,7 @@
         "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
           "staging_landmark_ids": [
             "open_yard",
@@ -3706,7 +3758,7 @@
         "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
           "staging_landmark_ids": [
             "open_yard",
@@ -3884,7 +3936,7 @@
         "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
           "staging_landmark_ids": [
             "chair_home",
@@ -4064,7 +4116,7 @@
         "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
           "staging_landmark_ids": [
             "chair_home",
@@ -4239,7 +4291,7 @@
         "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
           "staging_landmark_ids": [
             "service_entry",
@@ -4414,7 +4466,7 @@
         "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
           "staging_landmark_ids": [
             "sorting_shelter",
@@ -4589,7 +4641,7 @@
         "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
           "staging_landmark_ids": [
             "terrace",
@@ -4770,7 +4822,7 @@
         "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
           "staging_landmark_ids": [
             "terrace",
@@ -4952,7 +5004,7 @@
         "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
           "staging_landmark_ids": [
             "terrace",
@@ -5116,7 +5168,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "range_entry",
@@ -5283,7 +5335,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "counter",
@@ -5450,7 +5502,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "range_entry",
@@ -5628,7 +5680,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "street",
@@ -5807,7 +5859,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "counter",
@@ -5985,7 +6037,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "street",
@@ -6164,7 +6216,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "counter",
@@ -6345,7 +6397,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "street",
@@ -6517,7 +6569,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "street",
@@ -6690,7 +6742,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "street",
@@ -6876,7 +6928,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "counter",
@@ -7063,7 +7115,7 @@
         "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
         "environment_packet_ref": {
           "file": "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json",
-          "blob": "2c64c0fd7ceba7ed04983b2ea50ced3aff099722",
+          "blob": "14d6646144c6b3f2d6c0ac8678a7fae3e221ab31",
           "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "staging_landmark_ids": [
             "counter",
