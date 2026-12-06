@@ -155,29 +155,29 @@ The trees appeared to grow in both directions. Mud Dogs waited at the helm. This
 #### W13-B-02 — One last Slawski (COMMON_WITH_RESULT_OVERLAY; 29/34 words)
 The boat opened a silver seam in the glass. After another run, Mud Dogs watched the wake flatten. Seven straight losses could wait until the boat was tied up.
 
-#### W13-C-01 — The outer court (COMMON; 35/42 words)
-At the Waterfall Temple, the night had two voices: the falls and the wind moving through the lanterns. The Podium Shadow waited on the outer court. Tonight the visitor would have to come to him.
+#### W13-C-01 — The names on the wall (COMMON; 33/42 words)
+At Rhino's Hold, the oldest crest belonged to Pittsy's Rhino's. The newest bore three heads. The names had changed; the man at the odds-writing desk was still trying to make the numbers behave.
 
-#### W13-C-02 — The first meeting (COMMON; 39/54 words)
-“You remember the first one?” the Centaur asked. The Snake did: a barber's chair and a 69.91-point defeat. Two straight wins had brought him back into the race. “I remember the chair. I won't be sitting in it tonight.”
+#### W13-C-02 — An unexpected visitor (COMMON; 38/54 words)
+Outside, an Arsenal-red triplane interrupted the morning. In September, D0nkey K0ng had beaten the Snake by 69.91. Two straight wins had brought the host back into contention. He had no intention of spending another Sunday explaining the first.
 
-#### W13-C-03 — The court answers (COMMON; 23/27 words)
-The tankard stood outside the court. The Centaur had brought his Week Two confidence; the Snake intended to make him leave it there.
+#### W13-C-03 — Keep the ledger (COMMON; 25/27 words)
+A sentry called from the courtyard. The Snake closed the ledger. There were old names on those walls, and he intended to leave them there.
 
-#### W13-C-04 — A different question (COMMON; 33/44 words)
-The Centaur had expected the weight of the first victory to carry him through the second. When the figures separated, the Podium Shadow was still there. September had become a very poor argument.
+#### W13-C-04 — The present argument (COMMON; 35/44 words)
+The Centaur had won the first meeting. At Rhino's Hold, September's score was not a deed to the property. Beneath the red silhouette, the Snake waited for an answer the old ledger could not supply.
 
-#### W13-C-05 — The last exchange (OPTIONAL; 22/24 words)
-The falls kept running. Neither contestant looked toward the tankard or the lanterns. The next result belonged to neither of them yet.
+#### W13-C-05 — The unwritten line (OPTIONAL; 21/24 words)
+For once, the bookmaker had a line he could not write in advance. The result belonged to neither of them yet.
 
-#### W13-C-06D — You Made Me Work for That (AWAY_WIN; 33/42 words)
-The Centaur retrieved his tankard. The serpent's three heads stirred together. “You made me work for that.” He had won both meetings; the second had taken more out of him than the first.
+#### W13-C-06D — Another receipt (AWAY_WIN; 36/42 words)
+The red triplane receded beyond the estate. Two meetings, two victories for the Centaur. The Snake opened the ledger again. Six wins remained six. The old crests were intact; the next Sunday had become more important.
 
-#### W13-C-06T — One victory (HOME_WIN; 33/42 words)
-The Podium Shadow turned toward the temple as the Centaur began to rise. The first meeting was still in the record. So was this one. Seven wins apiece; neither had finished the argument.
+#### W13-C-06T — An entry of his own (HOME_WIN; 36/42 words)
+The red triplane receded. The Snake returned to the ledger and set the rematch beside September's defeat. Seven wins apiece. The oldest crest was still on the wall. This was a new entry, not the last.
 
-#### W13-C-07 — The road remains (OPTIONAL; 24/35 words)
-The last regular-season Sunday would bring Mud Dogs to the Centaur's schedule and the Jedi to the Temple's. There was still work to do.
+#### W13-C-07 — One more entry (OPTIONAL; 25/35 words)
+Mud Dogs awaited the Centaur next week; ObiWan Jacoby awaited the Snake. Whatever the ledger said tonight, there was still one regular-season Sunday to enter.
 
 #### W13-D-01 — A chair for the visitor (COMMON; 27/40 words)
 The first thing Dr. Duckhook saw at the foothill camp was a chair set out for him. The second was Slob on my Dobb standing beside it.
@@ -340,3 +340,6 @@ All five revised bodies are within the existing provisional copy budgets, no new
 
 ## December 5 — quiet swamp continuity after complete Week 11 matchup review
 W11 native P19–P20 and the result-selected director script establish that Mud Dogs deliberately misdirected Chins and that his moment of victory came amid a fading season. W2 canonical P08 portrayed the earlier ObiWan defeat through a ride. W13-B-01 now contrasts those earlier fictional encounters with a freely offered ride: “This time, the ride was an invitation.” This is a new fictional connective line, not an attributed owner quote, extra subplot, or claim of an actual event. B-02 and both result captions remain unchanged; the feature stays two beats at most. No additional standings exposition, danger, spite or late-season farewell. The historical echo is intentionally subtle; retain the invitation even if conveyed by a visual equivalent after actual review.
+
+## December 5 — Commissioner-directed Feature C manuscript supersession
+The eight C bodies above now replace the temple-bound draft for editorial development only. Source: W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md blob 0a00d688e0b9f8e03410a9271ba7eb249a1d7620. Old temple prose remains in prior Git blob 387d55e3bea67d9fbc18b84206b84f32a4b27779. Preserve existing candidate IDs and conditional slots; no renumbering or outcome selection. The private archive and estate are proposed fiction, not recovered physical history. Team lineage and W2 margin derive from existing verified sources. Recognizable triplane and estate setting are Commissioner-directed concept; no operational choreography, injury, destruction or new active geography. Old C visual/environment/camera contracts are STALE and must not be used with new prose. Proposed replacement reader jobs require their own independent review, actual visual preflight and current-issue authority. Existing non-C reader bodies and support departments unchanged. This amendment does not grant a technology exception or render permission.
