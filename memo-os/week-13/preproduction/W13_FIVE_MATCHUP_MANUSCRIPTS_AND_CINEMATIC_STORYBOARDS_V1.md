@@ -92,64 +92,31 @@ There would be time enough to settle the score, and time enough for the long roa
 - Mud Dogs wins: “Mud Dogs took the rematch as well as the helm. The Jedi demanded another run.” Caption only: 4–9; Mud still outside qualification.
 **Storyboard:** B-01 24–28mm water-level establishing frame, boat at dawn, forest and reflected trees dominate. B-02 70mm boat-relative skiing portrait/wide, skier reads as beltless Jedi, wake arc and Mud beast helm readable in separate foreground/background; score/result overlay separately after fact lock. Two beats maximum for default sequence, combine in one page if editorial design works. No third “farewell” page repeating Losers Beach. Pilot anatomy must be achievable without humanizing Mud. Fictional safe water scene; no real stunt instruction.
 
-## C — The Moonlit Temple Duel | D0nkey K0ng at Three Dreaded Snake
-**Weight: 90/100.** W2 DK defeated TDS 165.78–95.87. DK 7–5 seed 3; TDS 6–6 seed 6. DK win safe in all binary modeled combinations, TDS win brings both to 7–6 and opens divisional lead contest; TDS loss leaves marked qualification risk. W12 DK beat ObiWan and TDS beat Mud; W14 DK at Mud, ObiWan at TDS. TDS's later-season rise is material. 
-**Atlas:** CAND-W13-TDS-TEMPLE-OUTER-ARENA under LOC-TDS-WATERFALL-TEMPLE. The arena is new proposed geography; no claim W2 happened in it. Waterfall behind the raised terrace, visible approach path from one side, lantern perimeter, drainage along stone edge; no unverified prior battle scar or ritual history. North-like orientation arbitrary in previs; avoid geographic bearings until Atlas approval. Canon: one integrated four-legged centaur, one three-headed serpent body. Axes remain fixed; no generic human fighting poses.
+## C — The Siege of Rhino's Hold | D0nkey K0ng at Three Dreaded Snake
+**Weight:** 90/100. **Status:** replacement manuscript candidate, not approved. W2 DK defeated TDS 165.78–95.87; entering W13 DK 7–5 seed 3, TDS 6–6 seed 6. Both won W12. Both endings remain conditional. Source: W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md (0a00d688e0b9f8e03410a9271ba7eb249a1d7620).
+**Atlas:** CAND-W13-TDS-RHINOS-HOLD; Central Basin proposed, no accepted route or technology exception. Private archive, not public Pittsy's Book.
 
-### Manuscript — common opening
-At the Waterfall Temple, the night had two voices: the falls and the wind moving through the lanterns.
+### Common manuscript
+The oldest name in the archive belonged to a rhinoceros. The newest had three heads.
 
-The outer court stood above the mist, its stone worn by water rather than by any legend the league had yet recorded. Three Dreaded Snake waited beneath the nearest lantern. Three heads turned toward the same sound. One body remained perfectly still.
+At the ledger desk, the bookmaker looked over another week's numbers. There were eleven years between the first name on the wall and the latest entries in the book. The plaques and crests were not trophies; they were names the franchise had carried. The morning was quiet enough to hear the river beyond the estate.
 
-The Centaur's arrival was difficult to mistake. Hooves rang against the approach, Arsenal red emerged between the trees, and the last of the moonlight caught the armor as he entered the court.
+Then Arsenal red appeared against the dawn. The familiar Centaur had chosen a rather unfamiliar entrance. A sentry called from the courtyard. The Snake set the pen down.
 
-“You remember the first one?” he asked.
+September had cost him 69.91 points. Two wins in succession had brought him back into the race. He had spent enough of the season explaining what had happened; he was not about to explain away what had yet to happen.
 
-The Podium Shadow did. Sixty-nine points and ninety-one hundredths could make a memory last a long time. That first meeting had belonged to the Centaur. The intervening weeks had belonged to a different story: narrow wins, narrower losses, a season that had refused to settle. Two recent victories had brought the serpent back to the edge of the field.
+He closed the ledger. The older names on the wall had survived changes in the standings, and he meant to keep them there.
 
-“I remember it,” he said. “I also remember what week this is.”
-
-The Centaur set his tankard beyond the court's boundary and looked around the open terrace. The falls made conversation unnecessary. He had started the season as though the roads ahead belonged to him; the journey since had not been that simple.
-
-The two entered the lantern light.
-
-At first it seemed that the weight of the Centaur would decide the encounter. Stone trembled beneath his movement, and the serpent's outline disappeared briefly in spray. Then the Podium Shadow returned to the light, a single silhouette with three watchful heads. The balance changed. The court no longer felt like a stage prepared for the stronger figure. It felt like a question neither had answered.
-
-Lantern light shook across the wet stone. The figures separated, returned, and separated again. Neither had come merely to reenact Week 2.
-
-At the edge of the court lay a loose piece of stone. In the final exchange the falls swallowed every sound except a single, decisive impact.
+Outside, the red triplane and the green-and-gold figure belonged to the same strange morning. The Centaur had won their first encounter; the result did not confer ownership of anything else. The bookmaker had written many lines that week. The one that mattered here remained unwritten.
 
 ### Ending C1 — DK victory only
-The serpent dropped from the lantern light and lay still long enough for the court to understand that the encounter was finished. The Centaur stood above the wet stone, chest rising, armor darkened by spray. The loose rock rested on the court, a silent witness to the last exchange. No injury is shown.
-
-He looked toward the temple. This was not the first victory he had taken from the Podium Shadow, but it had required considerably more than the first.
-
-“Different week,” he said.
-
-He collected the tankard, then left the terrace to the falls. Behind him, the three heads stirred together. The temple remained its owner's, and the last week remained to be fought.
-
-**Competitive close:** DK eight wins, binary-model qualification safe. TDS six wins, still possible but serious pressure; Week 14 against ObiWan.
+The red aircraft receded over the estate. The Centaur had earned both results, not a deed to the archive. The Snake returned to the ledger. Six wins remained six; the old crests had not moved. One Sunday remained to change the record. DK reaches 8–5; TDS 6–7. No automatic division award.
 
 ### Ending C2 — TDS victory only
-The Centaur's great silhouette settled against the stone, the last echo of the rock lost beneath the waterfall. The Podium Shadow straightened in the lantern light. One body. Three heads. One victory.
+When the red aircraft receded, the Snake returned to his desk. He placed the new result beside September's defeat. The two records were level at seven wins apiece. The oldest name still hung above him. He had added an entry, not written the end of the story. No automatic division award.
 
-He did not need a speech. The first meeting had been recorded in the Book; the second would be recorded beside it.
-
-He turned toward the temple and let the lanterns burn. Behind him the Centaur began to rise, battered in pride, not permanently injured.
-
-The season had not ended. But the two records now met on level ground.
-
-**Competitive close:** both seven wins. Division and qualification depend on W14 and actual tiebreaks. No automatic division crown, no change to geographical ownership.
-
-### Cinematic storyboard
-- C-01 | 24mm equivalent exterior establishing, elevated side view of terrace/waterfall/access, moon cool key and amber gas lanterns. New geography introduced once; no impossible cliff-side camera.
-- C-02 | 50mm paired arrivals with Centaur approaching from established route; full hybrid body in profile, four legs unobscured. TDS held opposite, one torso/three heads; stagger silhouettes laterally to keep all heads, Centaur's anatomy and the waterfall/terrace depth readable. 
-- C-03 | 35mm full-body two-character action tableau with silhouette separation. Keep screen direction, waterfall position, perimeter lights fixed. Character animation reads weight and scale; non-graphic impact.
-- C-04 | 70–85mm reaction / two matched portraits, TDS synchronized three-head expression and DK armored face. Establish moment of reversal without fabricated scoring sequence.
-- C-05 | 35mm wider court with both resetting in lantern light and loose terrain stone visible as a motif. No weapon-use how-to; dramatic spatial continuity.
-- C-06D / C-06T | 28–35mm final low-wide after the fictional decisive stone impact, selected winner upright and loser down but intact, stone visible on terrain. Same geography for both; no graphic injury.
-- C-07 | Optional departure only if competitive consequences cannot fit final folio. Otherwise absorb line into C-06.
-**Production gate:** current DK reference conflict must resolve via explicit approved source/handle; no bipedal DK. TDS three-head geometry and light cast consistency. Atlas location/route approval, native 9:16 staging, no text invented by image generator. 
+### Cinematic candidate storyboard
+C-01 archive and lineage; C-02 wide exterior aerial reveal; C-03 ground reaction and archive protection; C-04 wide contrasting silhouettes and unresolved tension; C-05 optional ledger pause; C-06D/C-06T matched intact-estate conditional aftermath; C-07 optional next-week bridge. Both competitors intact. Exact aircraft depiction, canonical hybrid silhouette, geography, technology and fact locks remain held. No real attack sequence or operational detail; no new page numbering.
 
 ## D — Collision of Contenders | Dr. Duckhook at Slob on My Dobb
 **Weight: 75/100.** Both 8–4. Slob seed 2 and league-leading PF; Duckhook seed 4 and season-best W12. W2 Slob won 194.92–122.97, 71.95 margin. Current projections differ by 0.56 unrounded; not predictions. A win puts either at nine and model-safe; rivalry primarily seeding, division and authority rather than last-chance survival. W14 Duckhook at Chili, Red at Slob. 
