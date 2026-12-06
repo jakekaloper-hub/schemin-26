@@ -1,10 +1,11 @@
 {
   "status": "ENVIRONMENT_PREVIS_CANDIDATES_NOT_ACTIVE_ATLAS",
   "source_refs": {
-    "reference_preflight_blob": "e875864a0ce6733d88ed5936e4e36fe7b7e6b8c7",
+    "reference_preflight_blob": "71a3bb733ca939f438ce325c868a636d85aa7318",
     "physical_zones": "world/data/physical_zones.json",
     "candidate_registry": "world/data/atlas_location_candidates.json",
-    "expansion": "PR #325 / ATLAS_EXPANSION_44_CANDIDATES_V1.json"
+    "expansion": "PR #325 / ATLAS_EXPANSION_44_CANDIDATES_V1.json",
+    "scene_revision_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620"
   },
   "design_rule": "No new Atlas geography promoted. Every proposed feature is anchored to an existing parent; exact access and orientation remain under Atlas review. Modern props are scene-specific Commissioner requests, not world technology amendments.",
   "checks": [
@@ -13,7 +14,7 @@
       "pass": true
     },
     {
-      "name": "five new proposed IDs plus one reused parent",
+      "name": "Five proposed scene IDs and one reused location; C replacement unpromoted",
       "pass": true
     },
     {
@@ -27,6 +28,10 @@
     {
       "name": "normalized staging only",
       "pass": true
+    },
+    {
+      "name": "Rhino's Hold route and technology approval",
+      "pass": false
     }
   ],
   "venues": [
@@ -320,169 +325,157 @@
       "feature": "C",
       "away_team_id": 5,
       "home_team_id": 6,
-      "location_id": "CAND-W13-TDS-TEMPLE-OUTER-ARENA",
-      "name": "Waterfall Temple Outer Arena",
+      "location_id": "CAND-W13-TDS-RHINOS-HOLD",
+      "name": "Rhino's Hold",
       "development_weight": 90,
       "location_state": "CANDIDATE_NOT_PROMOTED",
-      "parent_location_id": "LOC-TDS-WATERFALL-TEMPLE",
-      "parent_status": "PERMANENT_CANON",
-      "region_id": "REG-SOUTHERN-WETLANDS",
+      "parent_location_id": null,
+      "parent_status": "NO_APPROVED_PARENT",
+      "region_id": "REG-CENTRAL-BASIN",
+      "region_state": "PROPOSED_UNVERIFIED",
       "division_id": "DIV-BURGERS",
+      "related_active_location_ids": [
+        "LOC-PITTSYS-BOOK"
+      ],
       "persistent_landmarks": [
-        "waterfall",
-        "temple stone",
-        "dense vegetation"
+        "archive hall",
+        "crest wall",
+        "ledger desk",
+        "estate courtyard",
+        "river-facing exterior"
       ],
       "source_world_state": [
-        "current owner anatomy = one body, three serpent heads",
-        "cross-divisional coexistence with Chili is canon"
+        "verified franchise lineage; proposed physical estate",
+        "private odds preparation distinct from public Pittsy's Book",
+        "one integrated four-legged centaur; one three-headed serpent humanoid"
       ],
       "mainland_path": {
-        "nodes": [
-          "LOC-DK-HIGHLAND-STRONGHOLD",
-          "LOC-ARSENAL-BARBERSHOP",
-          "LOC-SLOB-FOOTHILL-CAMP",
-          "LOC-BRIDGE-MOUNTAIN-LAKE",
-          "LOC-LEAGUE-CHAMBER",
-          "LOC-DK-MUD-HILL",
-          "LOC-MUD-DOGS-SWAMP",
-          "LOC-TDS-WATERFALL-TEMPLE"
-        ],
-        "route_ids": [
-          "ROUTE-DK-HIGHLAND-LINK",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-HEARTHROAD",
-          "ROUTE-UPPER-BASIN-CONNECTOR",
-          "ROUTE-BASIN-MARKET",
-          "ROUTE-DELTA-CAUSEWAY",
-          "ROUTE-FALLS-PATH"
-        ],
-        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "nodes": [],
+        "route_ids": [],
+        "state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
         "child_access": "PROPOSED_UNVALIDATED"
       },
-      "scene_layout": "Raised exterior court below temple approach, waterfall behind, perimeter lanterns, open floor, stepped drainage. Maintain court axis; show distinct silhouettes and full quadruped body.",
-      "physical_and_civic_proposal": "Wet stone, dense vegetation, spray; proposed training/ceremonial court with local maintenance, not approved ritual history.",
-      "historical_source_and_limits": "Week 2 DK won by 69.91; temple known waterfall and dense vegetation; earlier damage unverified.",
-      "visual_continuity": "Moonlight cool key, amber gas lanterns, mist; three heads/one body vs one integrated four-legged centaur; hair remains post-haircut.",
-      "conditional_out": "Lanterns/terrain remain fixed; non-graphic contest ends with winner upright, defeated character intact; aftermath conditional.",
-      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion",
+      "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
+      "physical_and_civic_proposal": "Private historic estate/archive and odds preparation; no public settlement, standing military institution or persistent aviation infrastructure.",
+      "historical_source_and_limits": "Verified 2015–16 Pittsy's Rhino's identity, current 2026 team identity and W2 margin 69.91; estate, display artifacts and history are fictional proposals.",
+      "visual_continuity": "Dawn mist, muted green/gold stone estate, Arsenal-red recognizable triplane; both canonical anatomies preserved. Custom open pilot accommodation is a visual feasibility hold.",
+      "conditional_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "authority_gate": "ATLAS_ZONE_ROUTE_TECHNOLOGY_CHARACTER_MOUNT_REVIEW_PENDING",
+      "technology_translation": "REQUIRES_TECH_UNLOCK",
+      "scene_revision_source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
       "environment": {
-        "name": "Waterfall Temple Outer Arena",
-        "distinction": "Purpose-specific open contest court; not Cascade Ferry Landing, Irrigation Cut, or Shared March Mediation Yard. Blackwater Amphitheater is a separate neutral candidate; this is a home-domain temple extension.",
-        "physical": "Raised stone court beside a waterfall-fed escarpment, reached from the existing temple approach. A terrace wall visually separates spray from the open floor. Uneven water-stained flagstones, drainage seam and modest lantern plinths; dense vegetation frames but does not conceal the full bodies. No new cliff drop dimensions or ritual structures asserted. Court must read as stable and spacious enough for the integrated four-legged centaur, not a human-sized corridor.",
-        "civic": "Proposed multipurpose training and assembly court maintained by local workers; simple storage alcove and drainage service access imply upkeep. No invented serpent population hierarchy, religion or ceremonies. The arena is adjacent to existing temple life rather than displacing ferry/irrigation functions.",
-        "temporal": "W2 defeat of TDS by DK 95.87–165.78; W12 both won. Existing temple waterfall and vegetation are canonical; Week 10 jackhammer scene is provisional and no damage may be asserted here. New court creation date unknown; lanterns and stone remain in place across both endings.",
+        "name": "Rhino's Hold",
+        "distinction": "Private franchise archive and odds preparation, separate from LOC-PITTSYS-BOOK public institution and Waterfall Temple.",
+        "physical": "Proposed weathered stone river estate, archive room opening visually toward courtyard and river-facing exterior. No actual coordinates or construction measurements.",
+        "civic": "Private recordkeeping and ordinary estate care; fictional sentries react to the spectacle, no new institution or tactical plan.",
+        "temporal": "Pittsy's Rhino's 2015–16 and current Three Dreaded Snake are verified team identities; physical plaques/crests are invented display objects. W2 DK win 165.78–95.87. No invented wars, damage or prior estate events.",
         "materials": [
-          "water-stained stone",
-          "dark mortar",
-          "weathered bronze lantern",
-          "moss",
-          "wet leaf"
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
         ],
         "palette": [
-          "cool moonlight",
-          "warm amber lanterns",
-          "deep green",
-          "slate stone"
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
         ],
-        "weather": "Moonlit humid night with localized waterfall spray, stable ordinary wind; motivated moon rim and amber pools, not uniform fog. Maintain leg and head separation in all selected compositions.",
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
         "landmarks": [
           [
-            "approach",
-            0.5,
-            0.1,
-            "existing falls-path arrival visual"
+            "archive",
+            0.25,
+            0.3,
+            "private archive interior"
           ],
           [
-            "temple_wall",
+            "crest_wall",
+            0.12,
             0.18,
-            0.12,
-            "temple stone boundary"
+            "proposed name and crest display"
           ],
           [
-            "waterfall",
-            0.79,
-            0.12,
-            "fixed backdrop"
+            "ledger_desk",
+            0.3,
+            0.4,
+            "private odds-writing desk"
           ],
           [
-            "lantern_left",
-            0.2,
-            0.42,
-            "perimeter light"
-          ],
-          [
-            "lantern_right",
-            0.82,
-            0.44,
-            "perimeter light"
-          ],
-          [
-            "court",
-            0.5,
+            "courtyard",
             0.52,
-            "open terrace floor"
+            0.55,
+            "estate exterior gathering space"
           ],
           [
-            "drainage",
+            "facade",
+            0.5,
+            0.28,
+            "river-facing stone exterior"
+          ],
+          [
+            "river",
             0.85,
-            0.77,
-            "drainage seam"
+            0.65,
+            "distant scenic river context"
           ],
           [
-            "terrain_stone",
-            0.72,
-            0.78,
-            "loose stone visual motif"
+            "sky",
+            0.75,
+            0.08,
+            "wide aerial silhouette zone"
           ]
         ],
         "connections": [
           [
-            "approach",
-            "court"
+            "archive",
+            "crest_wall"
           ],
           [
-            "court",
-            "lantern_left"
+            "archive",
+            "ledger_desk"
           ],
           [
-            "court",
-            "lantern_right"
+            "archive",
+            "courtyard"
           ],
           [
-            "court",
-            "drainage"
+            "courtyard",
+            "facade"
           ],
           [
-            "court",
-            "terrain_stone"
+            "facade",
+            "river"
           ],
           [
-            "approach",
-            "temple_wall"
+            "facade",
+            "sky"
           ]
         ],
-        "state_in": "Court intact, fixed lights, water and mist.",
+        "state_in": "Archive and estate intact; all physical details proposed.",
         "states": {
-          "AWAY_WIN": "Centaur upright, TDS intact; court unchanged beyond temporary disturbed water/dust.",
-          "HOME_WIN": "TDS upright, Centaur intact; temple stays in TDS domain.",
-          "COMMON": "No approved new physical damage."
+          "COMMON": "Morning interrupted; no result or damage established.",
+          "AWAY_WIN": "DK's aircraft departing; estate and TDS intact; sports result only after lock.",
+          "HOME_WIN": "Aircraft recedes; TDS retains estate and archive; sports result only after lock."
         },
         "shot": [
-          "C-01: approach, temple_wall, waterfall, court",
-          "C-02: full silhouettes in court, waterfall behind, no occluded heads/legs",
-          "C-03/C-04: open terrace, stable lantern positions and eyelines",
-          "C-05: court and terrain_stone motif, no operational harm detail",
-          "C-06D/C-06T: matched final court view, winner upright and intact opponent",
-          "C-07: approach/lantern continuity if selected"
+          "C-01: archive/crest/ledger",
+          "C-02: facade/river/sky",
+          "C-03: courtyard/archive",
+          "C-04: courtyard/facade/sky",
+          "C-05: ledger/crest detail if earned",
+          "C-06D/C-06T: matched exterior and archive aftermath",
+          "C-07: archive aftermath only if earned"
         ],
-        "reject": "No bipedal DK, two separate gorilla/horse bodies, one-headed TDS, three bodies, invented historical duel in new court, gore, exact real injury technique."
+        "reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims."
       },
       "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
       "source_classification": {
-        "parent": "existing Atlas data",
-        "physical_civic_temporal": "new original scene proposal; no promotion",
-        "history": "verified sporting facts distinguished from invented physical history"
+        "parent": "unresolved; no approved parent",
+        "physical_civic_temporal": "original proposal",
+        "history": "verified league names and results only"
       },
       "location_review_status": "CANDIDATE_ENVIRONMENT_DESIGN_HOLD_ATLAS_ACCEPTANCE"
     },
