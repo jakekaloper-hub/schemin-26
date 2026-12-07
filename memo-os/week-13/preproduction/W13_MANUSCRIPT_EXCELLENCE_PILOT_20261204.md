@@ -239,7 +239,7 @@ These are editorial power rankings, not playoff seeds. A team can produce an exc
 *Production note, not printed:* previous actual published ranking baseline; Creative DNA power_rankings validator; Fact Lock; accepted portraits or verified references.
 
 #### SUP-BOOK — Pittsy's Book (32/90 words)
-The posted Week 13 lines are the contract. The final scores decide the settlement. Any accepted line change belongs with the original wager record, not in a rewritten history of the week.
+The posted lines govern the settlement. Before Monday night, Zach Charbonnet's performance could swing the Book's season balance by $260.26, assuming His Majesty's Blood and Seven Deadly Chins covered. The bookmaker's own contest was only one part of his Sunday reckoning.
 *Production note, not printed:* owner selection; actual selected-raster QA; complete line evidence; Fact Lock.
 
 #### SUP-STATE — State of Play (45/90 words)
@@ -253,7 +253,7 @@ The remaining fixture list pairs every club with a divisional opponent. Three Dr
 *Production note, not printed:* Fact Lock; current qualification context; nonduplication test.
 
 #### SUP-FINAL — The Final Word (51/90 words)
-There will be time for the island, and for the beach. First there is one more Sunday on the mainland. The stable still has a door to close, the temple has lanterns to tend, and the swamp has room for another run. Nobody has to pack before the league has finished.
+There will be time for the island, and for the beach. First there is one more Sunday on the mainland. The stable still has a door to close, the archive has a ledger to keep, and the swamp has room for another run. Nobody has to pack before the league has finished.
 *Production note, not printed:* final outcome context; approved world-state and geography; distinct from Opening Drive.
 Support copy is provisional framing only; Sports Desk, rankings, Book, State and Next must receive specific final evidence and editorial revision, not publish these placeholders as a completed department. Cover title is existing candidate. Opening and Final are different reader jobs; retain no destination declaration.
 
@@ -346,3 +346,7 @@ The eight C bodies above now replace the temple-bound draft for editorial develo
 
 ## December 5 — production-specialist and Inklings creative synthesis
 Refines approved Rhino's Hold concept without changing its geography, matchup or eight existing conditional candidate IDs. Core image: red aircraft above a living green-and-gold river estate. Core literary motif: the ledger and open shutters. TDS's integrity is tested by the obligation to enter either result; DK's aerial spectacle recalls his earlier dominance. Ordinary unnamed clerk and fictional correspondence create a world beyond the rivals. In both outcomes, the archive survives. The loss branch centers on accountability; the win branch on refusing to erase history. Fictional dialogue, invented physical props, no claim actual correspondence or prior property history. Actual scores in C-02 are W2 only; W13 result remains pending. Both final branches must remain unselected. Prior approved concept source retained in Git blob d1e3a577557f76fd26033e7000b822058463858f; this is a proposed craft refinement, not final editorial acceptance.
+
+
+## December 7 — pre-final support copy reconciliation
+Closing copy now references the archive rather than the superseded temple. Book copy uses the Commissioner-supplied conditional exposure report; no new wager or final settlement. Both remain editorial candidates.
