@@ -70,12 +70,12 @@ He had won the first meeting and the second. The road ahead was still uncertain;
 
 ## B — One Last Slawski | ObiWan Jacoby at Mud Dogs
 **Weight: 20/100.** W2 Mud 130.84–122.91. ObiWan 4–8 after seven losses, Mud 3–9 mathematically outside seven spots. ObiWan narrow tied-rank envelope only if wins, not a reason to create artificial combat. The mood does not change with the result.
-**Atlas:** LOC-MUD-DOGS-SWAMP, Southern Wetlands, optional CAND-W13-MUD-GLASSWATER-REACH feature pending. No unsupported snow, no open ocean, no permanent technology-law change. Winter dawn, cypress, thin mist, surface lilies along margins, birdlife, stillness. Chris-Craft specific model unconfirmed; elegant varnished wood ski boat visual reference proposal only.
+**Atlas:** LOC-MUD-DOGS-SWAMP, Southern Wetlands, optional CAND-W13-MUD-GLASSWATER-REACH feature pending. No unsupported snow, no open ocean, no permanent technology-law change. Winter dawn, cypress, thin mist, surface lilies along margins, birdlife, stillness. Commissioner specifies 1975 MasterCraft Stars and Stripes, personally driven by Mud Dogs; period reference and colorway pending.
 
 ### Manuscript — entire brief feature
 By the time the sun reached the cypress tops, Mud Dogs had found a stretch of water so still that the trees appeared to grow in both directions.
 
-The Jedi pulled his hood into place over the wetsuit. His seven-week slide had not made him any better at pretending to enjoy the cold. Mud Dogs waited at the helm of the Chris-Craft, chain catching the first light.
+The Jedi pulled his hood into place over the wetsuit. His seven-week slide had not made him any better at pretending to enjoy the cold. Mud Dogs waited at the helm of the 1975 MasterCraft Stars and Stripes, chain catching the first light.
 
 “Ready?”
 
