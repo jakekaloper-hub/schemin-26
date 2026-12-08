@@ -9,7 +9,7 @@ REGISTER=ROOT/"memo-os/week-4/publication-readiness/WEEK_04_STORY_AUTHORITY_REGI
 def load(path):
     return json.loads(Path(path).read_text())
 
-def validate_packet(packet:dict, register=None)->dict:
+def validate_packet(packet:dict, register=None, *, receipt_path="memo-os/week-4/publication-readiness/WEEK_04_STORY_AUTHORITY_REGISTER.json")->dict:
     reg=register or load(REGISTER)
     by_id={u["story_unit_id"]:u for u in reg.get("story_units",[])}
     sid=packet.get("story_authority_id")
@@ -22,7 +22,7 @@ def validate_packet(packet:dict, register=None)->dict:
         errors.append("STORY_AUTHORITY_STATE_NOT_CURRENT")
     if packet.get("story_authority_hash")!=current.get("story_authority_hash"):
         errors.append("STORY_AUTHORITY_HASH_MISMATCH")
-    if packet.get("story_authority_receipt")!="memo-os/week-4/publication-readiness/WEEK_04_STORY_AUTHORITY_REGISTER.json":
+    if packet.get("story_authority_receipt")!=receipt_path:
         errors.append("STORY_AUTHORITY_RECEIPT_INVALID")
 
     expected={

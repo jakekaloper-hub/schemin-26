@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from week4_page_fidelity import validate_packet as validate_story_fidelity
+from current_issue_authority import resolve_issue_authority
 
 ROOT = Path(__file__).resolve().parents[2]
 AUTH = ROOT / "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json"
@@ -77,12 +78,19 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
     if missing:
         return {"state":"PAGE_RENDER_BLOCKED","reason":"PAGE_PACKET_INVALID","missing":missing}
 
-    # Never substitute the historical Week 4 authority for a new issue.
-    if requires_editorial_intent(packet):
-        return {"state":"PAGE_RENDER_BLOCKED","reason":"CURRENT_ISSUE_AUTHORITY_UNRESOLVED",
-                "detail":"W13+ requires owning issue story/character/Fact Lock authority; Week 4 fallback prohibited"}
-
-    story_doc, stories = story_authority_matrix()
+    # Resolve the owning issue against the governed, exact-byte release evidence.
+    # A missing/unapproved register still fails closed; never use Week 4 as fallback.
+    current_issue = requires_editorial_intent(packet)
+    if current_issue:
+        issue = resolve_issue_authority(ROOT, packet)
+        if not issue["ready"]:
+            return {"state":"PAGE_RENDER_BLOCKED","reason":"CURRENT_ISSUE_AUTHORITY_UNRESOLVED","detail":issue["reason"]}
+        story_doc = issue["story"]
+        stories = {row["story_unit_id"]: row for row in story_doc["story_units"]}
+        expected_receipt = issue["story_path"]
+    else:
+        story_doc, stories = story_authority_matrix()
+        expected_receipt = "memo-os/week-4/publication-readiness/WEEK_04_STORY_AUTHORITY_REGISTER.json"
     sid = packet.get("story_authority_id")
     current = stories.get(sid)
     if not current:
@@ -96,13 +104,12 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
           "expected":current.get("story_authority_hash"),
           "supplied":packet.get("story_authority_hash")
         }
-    expected_receipt = "memo-os/week-4/publication-readiness/WEEK_04_STORY_AUTHORITY_REGISTER.json"
     if packet.get("story_authority_receipt") != expected_receipt:
         return {"state":"PAGE_RENDER_BLOCKED","reason":"PAGE_PACKET_STALE","detail":"STORY_AUTHORITY_RECEIPT_INVALID"}
     if current.get("status") != "CURRENT":
         return {"state":"PAGE_RENDER_BLOCKED","reason":"PAGE_PACKET_STALE","detail":"STORY_AUTHORITY_NOT_CURRENT"}
 
-    fidelity=validate_story_fidelity(packet)
+    fidelity=validate_story_fidelity(packet, story_doc, receipt_path=expected_receipt)
     if fidelity.get("state")!="PASS":
         return {
           "state":"PAGE_RENDER_BLOCKED",
@@ -111,12 +118,18 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
         }
 
     chars = packet.get("character_ids") or []
-    matrix = character_matrix()
+    matrix = issue["characters"] if current_issue else character_matrix()
     unregistered = [cid for cid in chars if cid not in matrix]
     if unregistered:
         return {"state":"PAGE_RENDER_BLOCKED","reason":"CHARACTER_AUTHORITY_UNREGISTERED","characters":unregistered}
 
-    if "CHAR-WILSON-LOOK" in chars and not dk_authority_valid():
+    if current_issue and chars:
+        visual_conflicts = load(AUTH).get("source_visual_conflicts", [])
+        active = [r.get("character_id") for r in visual_conflicts if r.get("state") == "ACTIVE_CANON_VISUAL_CONFLICT_HOLD" and r.get("character_id") in chars]
+        if active:
+            return {"state":"PAGE_RENDER_BLOCKED","reason":"CHARACTER_AUTHORITY_FAIL","characters":active}
+
+    if not current_issue and "CHAR-WILSON-LOOK" in chars and not dk_authority_valid():
         return {"state":"PAGE_RENDER_BLOCKED","reason":"CHARACTER_AUTHORITY_FAIL","character_id":"CHAR-WILSON-LOOK"}
 
     if chars:
