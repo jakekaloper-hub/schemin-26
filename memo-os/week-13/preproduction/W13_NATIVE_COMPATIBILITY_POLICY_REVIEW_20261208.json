@@ -1,0 +1,851 @@
+{
+  "status": "NATIVE_COMPATIBILITY_POLICY_REVIEW_CANDIDATE_NOT_ACTIVE",
+  "date": "2026-12-08",
+  "scope": "Existing Week 13 commission only; no new OS or render permission.",
+  "commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+  "source_blobs": {
+    "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json": "baa4a841f376f4c333731151f92d3d30e8b939c7",
+    "memo-os/week-13/preproduction/W13_REFERENCE_TRANSPORT_HANDOFF_20261208.json": "272eb60633b38231a01b458218fe2c76bbe7bec4",
+    "memo-os/week-13/preproduction/W13_RENDER_COMPATIBILITY_EXECUTION_20261208.json": "62f52d236fa575b6e25c44163d31e70b427efee7",
+    "canon/characters/renderer_capabilities_v1.json": "de3a5659ea02890057550ceb12a4f7df7fc8d03c",
+    "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json": "ec6fcdcd13d9a90d06f6adb04b80bc5e84633810",
+    "memo-os/week-13/preproduction/W01_W12_HISTORICAL_MANUSCRIPT_FORENSICS_20261204.md": "578b88227f6e7b5c24b07579a6dab297b92ea762"
+  },
+  "historical_precedent": {
+    "registered_native_bridge": "October 6 metadata-level exact registered handle bridge; explicitly did not prove fresh raw hash or downstream attachment. October 18 blocks stale DK source.",
+    "week11_render_input_commit": "04546b3b1c64806af9ef147309981fe3d96b7d5f",
+    "historical_limit": "Existing Week 11/12 prior artwork supports continuity, not fresh provider-observed mount proof. No retroactive certification."
+  },
+  "actual_findings": {
+    "registered_primary_hashes_unchanged": 12,
+    "changed_identity_detected_by_hash_comparison": 0,
+    "selected_single_character_provider_blocks": 34,
+    "selected_multicharacter_provider_blocks": 26,
+    "selected_DK_character_generation_slots": 5,
+    "all_provider_blocks": 74,
+    "originals_verified": 4,
+    "presentation_hashes_verified": 12,
+    "renderer_invocations": 0,
+    "character_visual_failures_from_this_execution": 0,
+    "character_review_not_replaced_by_hash_match": true
+  },
+  "characters": [
+    {
+      "character_id": "CHAR-JAKE-KALOPER",
+      "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+      "original_bytes_verified": false,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-WILSON-LOOK",
+      "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "VISUAL_CANON_CONFLICT_HOLD",
+      "current_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+      "original_bytes_verified": false,
+      "required_review": "Explicit Arsenal Centaur source selection and independent approval; old bipedal reference never eligible"
+    },
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+      "original_bytes_verified": true,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+      "original_bytes_verified": true,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+      "original_bytes_verified": true,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+      "original_bytes_verified": false,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-ZACH-WILSON",
+      "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+      "original_bytes_verified": false,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+      "original_bytes_verified": false,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+      "original_bytes_verified": false,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-BEN-WHIPPLE",
+      "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+      "original_bytes_verified": false,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-DAVID-BABB",
+      "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+      "original_bytes_verified": false,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    },
+    {
+      "character_id": "CHAR-MANNING-WELTY",
+      "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+      "registered_primary_unchanged": true,
+      "prior_handle_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "current_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+      "original_bytes_verified": true,
+      "required_review": "Carry forward existing semantic and presentation authority; if changing the registered primary, still require approved version selection. No fresh identity certification solely because week changed."
+    }
+  ],
+  "request_disposition": [
+    {
+      "asset_id": "W13-P01-ART",
+      "folio_id": "W13-P01",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-01",
+      "folio_id": "W13-P04",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-02",
+      "folio_id": "W13-P04",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-03",
+      "folio_id": "W13-P05",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-04",
+      "folio_id": "W13-P06",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-05",
+      "folio_id": "W13-P06",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-06",
+      "folio_id": "W13-P07",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-07",
+      "folio_id": "W13-P07",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-08",
+      "folio_id": "W13-P08",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-09",
+      "folio_id": "W13-P09",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-11",
+      "folio_id": "W13-P09",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-12",
+      "folio_id": "W13-P10",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-C-01",
+      "folio_id": "W13-P11",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-C-03",
+      "folio_id": "W13-P11",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-C-06",
+      "folio_id": "W13-P12",
+      "subjects": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-C-07",
+      "folio_id": "W13-P12",
+      "subjects": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-C-08",
+      "folio_id": "W13-P13",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-C-09",
+      "folio_id": "W13-P14",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS",
+        "CHAR-WILSON-LOOK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-C-11",
+      "folio_id": "W13-P15",
+      "subjects": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-C-12",
+      "folio_id": "W13-P15",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS",
+        "CHAR-WILSON-LOOK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-01",
+      "folio_id": "W13-P16",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-02",
+      "folio_id": "W13-P16",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-04",
+      "folio_id": "W13-P17",
+      "subjects": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-05",
+      "folio_id": "W13-P17",
+      "subjects": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-06",
+      "folio_id": "W13-P18",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-07",
+      "folio_id": "W13-P18",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-09",
+      "folio_id": "W13-P18",
+      "subjects": [
+        "CHAR-MANNING-WELTY",
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-11",
+      "folio_id": "W13-P19",
+      "subjects": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-12",
+      "folio_id": "W13-P19",
+      "subjects": [
+        "CHAR-MANNING-WELTY",
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-01",
+      "folio_id": "W13-P20",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-03",
+      "folio_id": "W13-P20",
+      "subjects": [
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-05",
+      "folio_id": "W13-P21",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-06",
+      "folio_id": "W13-P21",
+      "subjects": [
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-07",
+      "folio_id": "W13-P22",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-08",
+      "folio_id": "W13-P22",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-09",
+      "folio_id": "W13-P22",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-10",
+      "folio_id": "W13-P23",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-11",
+      "folio_id": "W13-P23",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-12",
+      "folio_id": "W13-P23",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-01",
+      "folio_id": "W13-P24",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-02",
+      "folio_id": "W13-P24",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-03",
+      "folio_id": "W13-P24",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-04",
+      "folio_id": "W13-P25",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-05",
+      "folio_id": "W13-P25",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-06",
+      "folio_id": "W13-P25",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-07",
+      "folio_id": "W13-P26",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-08",
+      "folio_id": "W13-P26",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-09",
+      "folio_id": "W13-P26",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-11",
+      "folio_id": "W13-P27",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-12",
+      "folio_id": "W13-P27",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-14",
+      "folio_id": "W13-P27",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-01",
+      "folio_id": "W13-P28",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-03",
+      "folio_id": "W13-P28",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-04",
+      "folio_id": "W13-P28",
+      "subjects": [
+        "CHAR-JAKE-KALOPER"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-05",
+      "folio_id": "W13-P28",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-06",
+      "folio_id": "W13-P29",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-10",
+      "folio_id": "W13-P29",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-12",
+      "folio_id": "W13-P29",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "W13-P34-BOOK-CLOSURE",
+      "folio_id": "W13-P34",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "W13-P36-PREVIEW",
+      "folio_id": "W13-P36",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-13",
+      "folio_id": "W13-P10",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-G-14",
+      "folio_id": "W13-P10",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-C-13",
+      "folio_id": "W13-P15",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-14",
+      "folio_id": "W13-P19",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-A-15",
+      "folio_id": "W13-P19",
+      "subjects": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-04",
+      "folio_id": "W13-P20",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-13",
+      "folio_id": "W13-P23",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-D-14",
+      "folio_id": "W13-P23",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-10",
+      "folio_id": "W13-P27",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-E-13",
+      "folio_id": "W13-P27",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-07",
+      "folio_id": "W13-P29",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-08",
+      "folio_id": "W13-P29",
+      "subjects": [
+        "CHAR-JAKE-KALOPER"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-09",
+      "folio_id": "W13-P29",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    },
+    {
+      "asset_id": "SHOT-W13-B-13",
+      "folio_id": "W13-P29",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "hold": "CAPABILITY_EVIDENCE_UNPROVEN",
+      "identity_failure_observed": false
+    }
+  ],
+  "proposed_compatibility_review": {
+    "decision": "Separate seasonal identity authority, actual native invocation evidence, and independent raster acceptance. Preserve active strict route until explicit governed policy decision.",
+    "season_identity": "Reuse approved immutable character IDs, appearance references, later canon corrections and negative rules. Reopen source review only for actual source changes, conflicts, missing required bytes or new reference role. DK's stale bipedal source stays excluded.",
+    "native_review_only": "Consider candidate-only native route with exact approved reference bytes when attachable, actual observed reference-context receipt and invocation ID if exposed, per-subject intended map, no prose-only substitutions, and explicit UNKNOWN for unavailable provider-side fields. If references cannot actually be attached/observed, hold. Never label an operator-side record a provider attestation.",
+    "final_QA": "Retain independent character and literary acceptance against actual selected asset bytes and exact folio commission, all hard morphology and costume locks, data checks, mobile QA, native dimensions, ordered component hashes and final Page Lock. Final publication and source promotion remain distinct.",
+    "decision_boundary": "The proposed evidence is weaker than provider-origin mount/subject proof and not automatically equivalent. A governed decision must expressly accept or reject a native compatibility profile before any change to the existing generation gate. Do not activate with this document.",
+    "no_new_pngs": true,
+    "no_spending": true,
+    "no_redesign": true,
+    "no_publication": true
+  }
+}
