@@ -20,7 +20,7 @@ FFHUB = PRE + "W13_FFHUB_CHROME_SCENARIO_CAPTURE_20261208.json"
 STORY = "memo-os/week-13/publication-readiness/WEEK_13_STORY_AUTHORITY_REGISTER.json"
 CANVAS = [1080,1920]
 SUPPORT = {
-  1: ("cover", "Full-width Western arrival panorama; not the P10 result pose", [36,200,1008,1450], None, [60,55,960,125]),
+  1: ("cover", "Post-result Western aftermath: victorious Red upright, defeated Chili recovering by his displaced sign and counter; distinct third-person view, not P10 ground POV", [36,212,1008,1120], [56,1348,968,402], None),
   2: ("opening", "Art-led mainland orientation; reuse verified scene motifs, no new geography", [36,200,1008,1000], None, [56,1220,968,530]),
   3: ("scoreboard", "Six exact final result rows; no narrative body or new illustration", None, [56,230,968,1510], None),
   30: ("sports", "Dominant player metric and distinct starter/bench/waiver context", None, [56,230,968,930], [56,1180,968,570]),
@@ -68,7 +68,11 @@ def support_layout(n, zones, p, data, preview, assemblies, book):
     def existing_panel(pid):
         _,f,shots,_,_=assemblies[pid]
         return {"folio_id":pid,"panel_ids":[x["panel_id"] for x in f["panels"]],"rule":"Use only accepted source panels; no automatic crop or identity substitution"}
-    if n==1:add_asset("ART",zones["art"],"Unique Western arrival panorama",[existing_panel("W13-P04"),existing_panel("W13-P06")],p["cast"],"NEW_COMMISSION_AFTER_AUTHORITY")
+    if n==1:
+        add_asset("ART",zones["art"],"Cinematic recap aftermath: Red stands in restrained victory and turns toward the road while Chili props himself up by the fallen sign and spilled lunch. Third-person low oblique street angle, strong late sun, dust and intact sheltered stable; no new encounter or conquest.",[existing_panel("W13-P08"),existing_panel("W13-P09"),existing_panel("W13-P10")],p["cast"],"NEW_COMMISSION_AFTER_AUTHORITY")
+        # Source panels describe composition/continuity, not a requirement to have finished PNGs.
+        assets[-1]["source_dependencies"]=[{**x,"rule":"Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."} for x in assets[-1]["source_dependencies"]]
+        cells.extend([{"rect":r,"fields":[k],"value":data["cover_text"][k]} for k,r in (("title",[56,1348,968,96]),("deck",[56,1450,968,48]),("final",[56,1504,968,70]),("turn",[56,1580,968,48]),("issue_hook_1",[56,1634,968,52]),("issue_hook_2",[56,1692,968,52]))])
     elif n==2:add_asset("MOTIFS",zones["art"],"Mainland narrative orientation from approved Western, archive, foothill and swamp visual motifs",[existing_panel(x) for x in ("W13-P04","W13-P11","W13-P23","W13-P28")],[],"ACCEPTED_PANEL_COMPOSITE_OR_APPROVED_ART")
     elif n==3:rows(data["module_data"],region,["winner","winning_score","opponent","opponent_score"])
     elif n==30:
@@ -156,12 +160,30 @@ def compile_issue(root):
             if n in (31,32):must(len(cast)==len(data["module_data"])==6,"ranking rows")
             zones={"canvas":CANVAS,"header":[36,40,1008,144],"art":art_rect,"data":data_rect,"copy":copy_rect,"footer":[36,1800,1008,84]}
             # Cover title is inside the header, not a separate overlapping body zone.
-            if n==1:zones["copy"]=None
+            if n==1:
+                zones["header"]=[36,40,1008,160]
+                zones["copy"]=None
+                results={x[0]:x for x in pages[2]["deterministic_data"]}
+                red=results["Red Leopards"]; slob=results["Slob on my Dobb"]; snake=results["Three Dreaded Snake"]
+                must(red==["Red Leopards",144.72,"The Chili Cheesers",125.70] and slob[1]==205.18 and snake[1]==149.21 and snake[3]==89.72,"cover result sources")
+                must(pages[8]["football_evidence_strip"]=="Monday: Red 114.92, Chili 125.70. Charbonnet +29.80; Red finishes 144.72.","cover Monday source")
+                must(sum(x["wins"]==6 and x["losses"]==7 for x in seeds["rows"])==3,"cover playoff stakes")
+                book=pages[32]["deterministic_data"];must(book["final_house_balance"]==-78.41,"cover Book source")
+                data["cover_text"]={"masthead":"SCHEMIN’ ’26","recap":"WEEK 13 RECAP","title":copy_text,"deck":"Three teams at 6–7. One Sunday left.","final":"RED LEOPARDS 144.72  |  CHILI CHEESERS 125.70","turn":"CHARBONNET 29.80 • RED TAKES SEVENTH","issue_hook_1":"SLOB 205.18 • FIFTH STRAIGHT WIN","issue_hook_2":"SNAKE WINS THE REMATCH • PITTSY’S BOOK CLOSED"}
             check_regions([v for k,v in zones.items() if k!="canvas" and v is not None])
             plan={"pattern":kind,"zones":zones,"exact_copy":copy_text,"copy_budget":p["copy_budget"],"type_target_px":{"body":36,"leading":44,"data":32},"source_rule":p.get("additional_instruction"),"rank_portrait_source":"Same-issue accepted portraits, no new identity source; approval pending" if n in (31,32) else None,"preview_source":preview if n==36 else None}
             plan["support_asset_and_data_slots"]=support_layout(n,zones,p,data,preview,assemblies,reg["book_source"])
             editorial={"manuscript":copy_text if copy_text else "Six final Week 13 results; deterministic scoreboard only.","commissioned_copy":copy_text,"producer":"Memo OS production assembly candidate","expected_beats":p["expected_beats"],"manuscript_review":None,"raster_review":None}
             shots_out=[];alternates_out=[];lens_tests=[];job=p.get("camera_and_composition") or visual;bindings=[rs,rf,se,ft,rt]+([pv] if n==36 else [])+([sd,ff] if n==35 else [])+([{"kind":"owner_submitted_book_settlement",**reg["book_source"]}] if n in (33,34) else [])
+        if n==1:
+            job="High-energy editorial recap: low third-person 35mm oblique from the street, both characters visible, fallen sign and spilled lunch in foreground, settling dust backlit by low sun, Red on foot upright and Chili recovering. Dark Horse remains separately sheltered; no generic pregame standoff. Large masthead, exact title and deterministic sports cover lines; no full standings table."
+            plan["source_rule"]="Aftermath only; distinct from mandatory P10 defeated-Chili POV. No mounted Red, no fresh duel, no cheering crowd, no extra canon."
+            plan["cover_masthead"]={"text":data["cover_text"]["masthead"],"recap":data["cover_text"]["recap"],"rect":zones["header"],"type_target_px":{"masthead":76,"recap":40}}
+            plan["cover_type_target_px"]={"title":65,"deck":38,"final":34,"turn":32,"hooks":30}
+            editorial["manuscript"]="Completed Week 13 recap: Red won after the Monday reversal; Chili retains his home; both remain 6–7. Slob wins a fifth straight, Snake wins rematch, Pittsy's Book closes permanently. One regular-season game remains."
+            editorial["expected_beats"]={"reader_job":"Completed issue promise; aftermath and verified result, not pregame confrontation","protected_choice":"Red upright, Chili recovering; sign/lunch aftermath; no conquest; independent recap camera distinct from P10","cover_text":data["cover_text"],"whole_issue_hook":"Final regular-season Sunday and three 6–7 teams; Slob and Snake wins, Book closure"}
+            bindings=bindings+[sd,{"kind":"owner_submitted_book_settlement",**reg["book_source"]},assemblies["W13-P10"][0]]
+            p={**p,"expected_beats":editorial["expected_beats"],"foreground":"Fallen sign, discarded lunch wrapper, Chili recovering and Red standing on foot","midground":"Counter and dust-filled Western street; no new violence","background":"Sheltered stable, existing ridge and low sun","lighting":"Backlit late sun, strong cinematic contrast and settling dust; same established Western geography"}
         # Final editorial correction pass; preserve the earlier source commission and explicitly bind adaptations.
         if n==5:
             old=copy_text; must("Twelve games later" in old,"P05 temporal source changed")

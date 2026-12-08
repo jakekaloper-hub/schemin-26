@@ -1,10 +1,10 @@
 {
   "status": "V2_DIRECT_FOLIO_DISPATCH_PREPARED_EXISTING_RENDER_AUTHORITY_HELD",
   "date": "2026-12-08",
-  "commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+  "commission_sha256": "786e7ffae7a9fa29268613ee2a30d6523580c45d3164b1c8538ecc081da97bcb",
   "source_blobs": {
-    "memo-os/week-13/preproduction/W13_FINAL_FOLIO_COMMISSION_INPUTS_20261208.json": "a7db8bcf8a5bd2d3b36202da5e97f20fc76eef20",
-    "memo-os/week-13/preproduction/W13_REFERENCE_TRANSPORT_HANDOFF_20261208.json": "272eb60633b38231a01b458218fe2c76bbe7bec4",
+    "memo-os/week-13/preproduction/W13_FINAL_FOLIO_COMMISSION_INPUTS_20261208.json": "346229dede5eca800c0159d05344f623cd6ca85c",
+    "memo-os/week-13/preproduction/W13_REFERENCE_TRANSPORT_HANDOFF_20261208.json": "6f8b6645c5a0e8cfd93d4a047566545cc624fe52",
     "memo-os/week-13/preproduction/W13_INDEPENDENT_EDITORIAL_AND_CHARACTER_REVIEW_20261208.json": "929729f27aed71fb43b18cc8e3fd31217b153f8b",
     "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json": "b20549b70fa767200af5b68cc172080ef2836f18",
     "memo-os/week-13/preproduction/shot-packets/W13_MULTI_SHOT_FOLIO_ASSEMBLY_INDEX_AND_AUDIT_20261208.json": "fe333ad7c3fed349e10a76db9c75e4145295ead0",
@@ -167,34 +167,44 @@
       "folio_id": "W13-P01",
       "title": "The Last Seat in the West",
       "packet_index": 0,
-      "commission_binding_sha256": "b2e7cca91f79e2a706583b51e79f23377547a372338adce4838e5deb4d021a89",
+      "commission_binding_sha256": "c129ce5806b7956924d34092747ada10753934c35186b650fa7485f9288aea07",
       "copy_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
-      "intent_sha256": "5fe050c0e3b36c337b4e3aec1f20c5aa9c2a6418020f92e3071628c180fdccdf",
-      "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20",
+      "intent_sha256": "a81edc6e2177ecd9a996e487e3dcacad899facefd709bf30ee3f7330702e38ae",
+      "data_sha256": "ced34df8848db001a2aa532547510fa2c29ee793ceb72b82d41b6b62a44a25a2",
       "exact_reader_copy": "The Last Seat in the West",
       "selected_assets": [
         {
           "asset_id": "W13-P01-ART",
           "rect": [
             36,
-            200,
+            212,
             1008,
-            1450
+            1120
           ],
           "cast": [
             "CHAR-KEVIN-ZEEK",
             "CHAR-BRANDON-PRYOR"
           ],
           "mode": "NEW_COMMISSION_AFTER_AUTHORITY",
-          "subject": "Unique Western arrival panorama"
+          "subject": "Cinematic recap aftermath: Red stands in restrained victory and turns toward the road while Chili props himself up by the fallen sign and spilled lunch. Third-person low oblique street angle, strong late sun, dust and intact sheltered stable; no new encounter or conquest."
         }
       ],
       "alternate_ids": [],
       "layout": "cover",
-      "folio_specific_execution": "Print the approved exact title The Last Seat in the West, not the internal role Cover. Unique Western arrival panorama; P04/P06 provide planned composition references, not already accepted PNGs or a compulsory forward dependency.",
+      "folio_specific_execution": "High-energy editorial recap: low third-person 35mm oblique from the street, both characters visible, fallen sign and spilled lunch in foreground, settling dust backlit by low sun, Red on foot upright and Chili recovering. Dark Horse remains separately sheltered; no generic pregame standoff. Large masthead, exact title and deterministic sports cover lines; no full standings table. Aftermath only; distinct from mandatory P10 defeated-Chili POV. No mounted Red, no fresh duel, no cheering crowd, no extra canon.",
       "footer": "ESPN / FLAIM",
       "suggested_filename": "W13-P01-The-Last-Seat-in-the-West.png",
-      "generation_eligible": false
+      "generation_eligible": false,
+      "cover_text": {
+        "masthead": "SCHEMIN’ ’26",
+        "recap": "WEEK 13 RECAP",
+        "title": "The Last Seat in the West",
+        "deck": "Three teams at 6–7. One Sunday left.",
+        "final": "RED LEOPARDS 144.72  |  CHILI CHEESERS 125.70",
+        "turn": "CHARBONNET 29.80 • RED TAKES SEVENTH",
+        "issue_hook_1": "SLOB 205.18 • FIFTH STRAIGHT WIN",
+        "issue_hook_2": "SNAKE WINS THE REMATCH • PITTSY’S BOOK CLOSED"
+      }
     },
     {
       "folio_id": "W13-P02",
@@ -2387,5 +2397,45 @@
       "suggested_filename": "W13-P37-The-Final-Word.png",
       "generation_eligible": false
     }
-  ]
+  ],
+  "cover_revision": {
+    "status": "P01_RECAP_REVISION_PREPARED_PENDING_EXACT_ACCEPTANCE",
+    "old_commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+    "new_commission_sha256": "786e7ffae7a9fa29268613ee2a30d6523580c45d3164b1c8538ecc081da97bcb",
+    "only_changed_folio": "W13-P01",
+    "reason": "Commissioner rejected pregame Western poster; cover must depict aftermath and carry completed-week editorial data.",
+    "prior_covers": [
+      {
+        "file": "W11_P01_Cover.png",
+        "sha256": "f49f941124c2780b0f06f81ecf9b1f7cc61c58080d41f4bd2582b9024228e405",
+        "finding": "Post-defeat character and cross-issue objects."
+      },
+      {
+        "file": "W12-P01-The-House-of-Lies.png",
+        "sha256": "0e68a236ed61d11005d2bcd709554ff8d91331d87559ea6d6a5ac2a0f5bdfec7",
+        "finding": "Winner/loser aftermath, actual score and editorial dossier."
+      }
+    ],
+    "director_consults": [
+      {
+        "slug": "the_beat_writer",
+        "response": "**The Last Seat in the West – WEEK 13 RECAP**\n\nRed secures victory (144.72–125.70) with Charbonnet’s decisive performance. Chili grounds POV reveals aftermath: post-defeat Jedi on carnival swing, victorious HMB confronting LLC. TDS and Pittsy Book eliminated; Slob 5th. One Sunday remains. Editorial recommendation: Concise recap highlighting key moments and visual distinction between fiction and football outcomes."
+      },
+      {
+        "slug": "the_architect",
+        "response": "Assessment: User-provided cover details necessitate a revised visual strategy. The current P01 poster is obsolete.\n\nRecommendation: Adopt the W13 cover: “The Last Seat in the West” – Red vs. Chili, post-battle recovery. Maintain consistent props, wardrobe, and camera style (lens type specified). Hierarchy must be readily legible. Focus on the decisive, third-person aftermath. 64 words."
+      },
+      {
+        "slug": "the_umpire",
+        "response": "Confirmation required: User's report of W11/W12/W13 cover reveals deviate from documented canon. Specifically, the reported imagery contradicts established narrative and numeric results.\n\n*   **W11:** Rejection of P01 arrival poster.\n*   **W12:** Confirmed: victorious HMB confronting LLC, score 144.72–125.70.\n*   **W13:** Confirmed: Red win, Charbonnet 29.80, Chili ground POV. \n\nBlock all alterations to existing cover assets. Document discrepancies. Adherence to established data is paramount."
+      },
+      {
+        "slug": "the_closer",
+        "response": "Revised Cover Direction: Execute W13 cover revision – “The Last Seat in the West” – reflecting final outcomes. Red (144.72) vs. TDS (149.21) victory; Chili (6-7) and Charbonnet (6-7) close, with Slob 205.18 and Pittsy Book’s closure (78.41). Ground POV unchanged. Focus: Post-conflict stillness and recovered assets. Freeze remaining folio iterations."
+      }
+    ],
+    "review_disposition": "Retain Architect recap composition and Closer P01-only scope. Reject inaccurate cross-week scenes and matchup claims from other model responses; verified scores govern.",
+    "tests": "18/18 targeted commission tests passed after extracting missing specialist registry to test checkout; six cover editorial lines fit at measured target type sizes. No raster produced.",
+    "prior_receipts": "All 36 other folio packets byte-equivalent as decoded objects; prior whole-issue hash-bound approvals remain historical, not a new global authorization. P01 review must bind to its revised inputs."
+  }
 }

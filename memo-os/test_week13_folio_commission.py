@@ -15,6 +15,17 @@ class Week13CommissionTests(unittest.TestCase):
     def setUpClass(cls):
         cls.doc=compile_issue(ROOT);cls.by={p["page_id"]:p for p in cls.doc["packets"]}
     def page(self,n):return copy.deepcopy(self.by[f"W13-P{n:02d}"])
+    def test_cover_recap_after_result(self):
+        p=self.page(1); text=p["deterministic_data_fields"]["cover_text"]
+        self.assertEqual(text["recap"],"WEEK 13 RECAP")
+        self.assertEqual(text["final"],"RED LEOPARDS 144.72  |  CHILI CHEESERS 125.70")
+        self.assertIn("CHARBONNET 29.80",text["turn"])
+        self.assertEqual(text["title"],p["copy_fields"]["body"])
+        self.assertIn("aftermath",p["visual_job"].lower())
+        a=p["folio_assembly"]["support_asset_and_data_slots"]["assets"][0]
+        self.assertEqual([x["folio_id"] for x in a["source_dependencies"]],["W13-P08","W13-P09","W13-P10"])
+        self.assertEqual(a["character_ids"],["CHAR-KEVIN-ZEEK","CHAR-BRANDON-PRYOR"])
+        self.assertFalse(p["render_eligible"])
     def test_exact_issue_counts(self):
         self.assertEqual(self.doc["totals"],{"folios":37,"matchup_folios":26,"support_folios":11,"selected_panels":68,"shot_assets":90,"render_authorized":0})
         self.assertEqual(list(self.by),[f"W13-P{i:02d}" for i in range(1,38)])

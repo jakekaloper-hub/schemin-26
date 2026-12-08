@@ -1,7 +1,7 @@
 {
   "status": "EXACT_REFERENCE_TRANSPORT_STAGED_NOT_PRIMARY_APPROVAL_OR_RENDER_PERMIT",
   "date": "2026-12-08",
-  "commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+  "commission_sha256": "786e7ffae7a9fa29268613ee2a30d6523580c45d3164b1c8538ecc081da97bcb",
   "appearance_resolver_state": "COMMISSIONER_APPROVED_VISUAL_PRESENTATION_EVIDENCE",
   "local_bundle_state": "LOCAL_SUPPLEMENTARY_REFERENCE_BUNDLE_VERIFIED",
   "source_transport": [
@@ -420,20 +420,27 @@
       ],
       "source_dependencies": [
         {
-          "folio_id": "W13-P04",
+          "folio_id": "W13-P08",
           "panel_ids": [
-            "W13-P04-V01",
-            "W13-P04-V02"
+            "W13-P08-V01"
           ],
-          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+          "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
         },
         {
-          "folio_id": "W13-P06",
+          "folio_id": "W13-P09",
           "panel_ids": [
-            "W13-P06-V01",
-            "W13-P06-V02"
+            "W13-P09-V01",
+            "W13-P09-V02",
+            "W13-P09-V03"
           ],
-          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+          "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
+        },
+        {
+          "folio_id": "W13-P10",
+          "panel_ids": [
+            "W13-P10-V01"
+          ],
+          "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
         }
       ],
       "render_eligible": false
@@ -2952,5 +2959,10 @@
     }
   },
   "review_limit": "Umpire advisory said negotiation untested; actual existing function executed and returned CAPABILITY_EVIDENCE_UNPROVEN. No independent primary approval granted. Asset slots are commissions, not generated images.",
-  "existing_PR_353_independent_reviews": 0
+  "existing_PR_353_independent_reviews": 0,
+  "cover_revision_binding": {
+    "prior_commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+    "new_commission_sha256": "786e7ffae7a9fa29268613ee2a30d6523580c45d3164b1c8538ecc081da97bcb",
+    "scope": "P01 planned source dependencies updated; same asset ID and exact subject mapping. Prior provider and integrity observations retained, not rerun or promoted."
+  }
 }

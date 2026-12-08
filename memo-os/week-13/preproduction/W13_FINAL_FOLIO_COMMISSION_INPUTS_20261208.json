@@ -54,9 +54,21 @@
       "candidate_id": "SUP-COVER",
       "page_content_mode": "EDITORIAL_COMPOSITION",
       "page_function": "SUP-COVER",
-      "narrative_purpose": "One issue promise; Western rivalry before the postseason divide",
+      "narrative_purpose": "Completed issue promise; aftermath and verified result, not pregame confrontation",
       "story_beat": {
-        "reader_job": "One issue promise; Western rivalry before the postseason divide"
+        "reader_job": "Completed issue promise; aftermath and verified result, not pregame confrontation",
+        "protected_choice": "Red upright, Chili recovering; sign/lunch aftermath; no conquest; independent recap camera distinct from P10",
+        "cover_text": {
+          "masthead": "SCHEMIN’ ’26",
+          "recap": "WEEK 13 RECAP",
+          "title": "The Last Seat in the West",
+          "deck": "Three teams at 6–7. One Sunday left.",
+          "final": "RED LEOPARDS 144.72  |  CHILI CHEESERS 125.70",
+          "turn": "CHARBONNET 29.80 • RED TAKES SEVENTH",
+          "issue_hook_1": "SLOB 205.18 • FIFTH STRAIGHT WIN",
+          "issue_hook_2": "SNAKE WINS THE REMATCH • PITTSY’S BOOK CLOSED"
+        },
+        "whole_issue_hook": "Final regular-season Sunday and three 6–7 teams; Slob and Snake wins, Book closure"
       },
       "fact_dependencies": [
         {
@@ -78,6 +90,19 @@
         {
           "path": "memo-os/week-13/preproduction/W13_CANONICAL_BULLPEN_ROUTE_20261208.json",
           "blob": "bf19465390da29193662e37576de11538e870119"
+        },
+        {
+          "path": "memo-os/week-13/preproduction/W13_ESPN_SEED_ROWS_FOR_FOLIO_20261208.json",
+          "blob": "a39b0f0192fc68c683f19bb8f9deb9a14e1cc6e1"
+        },
+        {
+          "kind": "owner_submitted_book_settlement",
+          "ref": "production/week-13-pittsys-book-20261202",
+          "blob": "2e2f0b52d7aba70c31227c36335546fe500be8c3"
+        },
+        {
+          "path": "memo-os/week-13/preproduction/shot-packets/W13_G_MULTI_SHOT_FOLIO_ASSEMBLY_20261208.json",
+          "blob": "20442bcaa31602e9ce838063c9707fa8cdbbf9c5"
         }
       ],
       "character_ids": [
@@ -165,10 +190,10 @@
       "world_state_ref": null,
       "venue_ref": "CAND-W13-CHILI-WESTERN-VILLAGE",
       "geography_ref": "CAND-W13-CHILI-WESTERN-VILLAGE",
-      "composition": "Dominant art, small masthead and title in a clear negative region; no standing table",
-      "foreground": "Full-width Western arrival panorama; not the P10 result pose",
-      "midground": "Source-bound panel or layout content",
-      "background": "Existing venue or neutral editorial matte",
+      "composition": "High-energy editorial recap: low third-person 35mm oblique from the street, both characters visible, fallen sign and spilled lunch in foreground, settling dust backlit by low sun, Red on foot upright and Chili recovering. Dark Horse remains separately sheltered; no generic pregame standoff. Large masthead, exact title and deterministic sports cover lines; no full standings table.",
+      "foreground": "Fallen sign, discarded lunch wrapper, Chili recovering and Red standing on foot",
+      "midground": "Counter and dust-filled Western street; no new violence",
+      "background": "Sheltered stable, existing ridge and low sun",
       "text_hierarchy": {
         "pattern": "cover",
         "zones": {
@@ -180,15 +205,20 @@
             36,
             40,
             1008,
-            144
+            160
           ],
           "art": [
             36,
-            200,
+            212,
             1008,
-            1450
+            1120
           ],
-          "data": null,
+          "data": [
+            56,
+            1348,
+            968,
+            402
+          ],
           "copy": null,
           "footer": [
             36,
@@ -204,7 +234,7 @@
           "leading": 44,
           "data": 32
         },
-        "source_rule": "Unique Western arrival panorama; no reuse of final defeated POV.",
+        "source_rule": "Aftermath only; distinct from mandatory P10 defeated-Chili POV. No mounted Red, no fresh duel, no cheering crowd, no extra canon.",
         "rank_portrait_source": null,
         "preview_source": null,
         "support_asset_and_data_slots": {
@@ -213,27 +243,34 @@
               "asset_id": "W13-P01-ART",
               "rect": [
                 36,
-                200,
+                212,
                 1008,
-                1450
+                1120
               ],
-              "subject": "Unique Western arrival panorama",
+              "subject": "Cinematic recap aftermath: Red stands in restrained victory and turns toward the road while Chili props himself up by the fallen sign and spilled lunch. Third-person low oblique street angle, strong late sun, dust and intact sheltered stable; no new encounter or conquest.",
               "source_dependencies": [
                 {
-                  "folio_id": "W13-P04",
+                  "folio_id": "W13-P08",
                   "panel_ids": [
-                    "W13-P04-V01",
-                    "W13-P04-V02"
+                    "W13-P08-V01"
                   ],
-                  "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+                  "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
                 },
                 {
-                  "folio_id": "W13-P06",
+                  "folio_id": "W13-P09",
                   "panel_ids": [
-                    "W13-P06-V01",
-                    "W13-P06-V02"
+                    "W13-P09-V01",
+                    "W13-P09-V02",
+                    "W13-P09-V03"
                   ],
-                  "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+                  "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
+                },
+                {
+                  "folio_id": "W13-P10",
+                  "panel_ids": [
+                    "W13-P10-V01"
+                  ],
+                  "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
                 }
               ],
               "character_ids": [
@@ -245,7 +282,101 @@
               "generator_text": "No generated lettering or factual data"
             }
           ],
-          "data_cells": []
+          "data_cells": [
+            {
+              "rect": [
+                56,
+                1348,
+                968,
+                96
+              ],
+              "fields": [
+                "title"
+              ],
+              "value": "The Last Seat in the West"
+            },
+            {
+              "rect": [
+                56,
+                1450,
+                968,
+                48
+              ],
+              "fields": [
+                "deck"
+              ],
+              "value": "Three teams at 6–7. One Sunday left."
+            },
+            {
+              "rect": [
+                56,
+                1504,
+                968,
+                70
+              ],
+              "fields": [
+                "final"
+              ],
+              "value": "RED LEOPARDS 144.72  |  CHILI CHEESERS 125.70"
+            },
+            {
+              "rect": [
+                56,
+                1580,
+                968,
+                48
+              ],
+              "fields": [
+                "turn"
+              ],
+              "value": "CHARBONNET 29.80 • RED TAKES SEVENTH"
+            },
+            {
+              "rect": [
+                56,
+                1634,
+                968,
+                52
+              ],
+              "fields": [
+                "issue_hook_1"
+              ],
+              "value": "SLOB 205.18 • FIFTH STRAIGHT WIN"
+            },
+            {
+              "rect": [
+                56,
+                1692,
+                968,
+                52
+              ],
+              "fields": [
+                "issue_hook_2"
+              ],
+              "value": "SNAKE WINS THE REMATCH • PITTSY’S BOOK CLOSED"
+            }
+          ]
+        },
+        "cover_masthead": {
+          "text": "SCHEMIN’ ’26",
+          "recap": "WEEK 13 RECAP",
+          "rect": [
+            36,
+            40,
+            1008,
+            160
+          ],
+          "type_target_px": {
+            "masthead": 76,
+            "recap": 40
+          }
+        },
+        "cover_type_target_px": {
+          "title": 65,
+          "deck": 38,
+          "final": 34,
+          "turn": 32,
+          "hooks": 30
         }
       },
       "headline": "Cover",
@@ -256,7 +387,17 @@
       "deterministic_data_fields": {
         "football_strip": null,
         "score_overlay": null,
-        "module_data": null
+        "module_data": null,
+        "cover_text": {
+          "masthead": "SCHEMIN’ ’26",
+          "recap": "WEEK 13 RECAP",
+          "title": "The Last Seat in the West",
+          "deck": "Three teams at 6–7. One Sunday left.",
+          "final": "RED LEOPARDS 144.72  |  CHILI CHEESERS 125.70",
+          "turn": "CHARBONNET 29.80 • RED TAKES SEVENTH",
+          "issue_hook_1": "SLOB 205.18 • FIFTH STRAIGHT WIN",
+          "issue_hook_2": "SNAKE WINS THE REMATCH • PITTSY’S BOOK CLOSED"
+        }
       },
       "visual_objects": [],
       "alternate_shot_assets": [],
@@ -288,12 +429,12 @@
       "previous_page": null,
       "next_page": "W13-P02",
       "story_authority_id": "W13-P01",
-      "story_authority_hash": "7ef7417d4baae2e0cfe39ea41c920bbd8af15999fdf8d01f83117c4431a44e22",
+      "story_authority_hash": "71d40dd41a4218bcf787709062438b6e7dc029cda613528dbdf7979293697dc6",
       "story_authority_receipt": "memo-os/week-13/publication-readiness/WEEK_13_STORY_AUTHORITY_REGISTER.json",
       "story_page_role": "SUP-COVER",
-      "visual_job": "Full-width Western arrival panorama; not the P10 result pose",
+      "visual_job": "Post-result Western aftermath: victorious Red upright, defeated Chili recovering by his displaced sign and counter; distinct third-person view, not P10 ground POV",
       "prose_job": "The Last Seat in the West",
-      "data_job": "No separate league data",
+      "data_job": "Exact source fields; no generated league text",
       "transition_job": "None → W13-P01 → W13-P02",
       "folio_assembly": {
         "pattern": "cover",
@@ -306,15 +447,20 @@
             36,
             40,
             1008,
-            144
+            160
           ],
           "art": [
             36,
-            200,
+            212,
             1008,
-            1450
+            1120
           ],
-          "data": null,
+          "data": [
+            56,
+            1348,
+            968,
+            402
+          ],
           "copy": null,
           "footer": [
             36,
@@ -330,7 +476,7 @@
           "leading": 44,
           "data": 32
         },
-        "source_rule": "Unique Western arrival panorama; no reuse of final defeated POV.",
+        "source_rule": "Aftermath only; distinct from mandatory P10 defeated-Chili POV. No mounted Red, no fresh duel, no cheering crowd, no extra canon.",
         "rank_portrait_source": null,
         "preview_source": null,
         "support_asset_and_data_slots": {
@@ -339,27 +485,34 @@
               "asset_id": "W13-P01-ART",
               "rect": [
                 36,
-                200,
+                212,
                 1008,
-                1450
+                1120
               ],
-              "subject": "Unique Western arrival panorama",
+              "subject": "Cinematic recap aftermath: Red stands in restrained victory and turns toward the road while Chili props himself up by the fallen sign and spilled lunch. Third-person low oblique street angle, strong late sun, dust and intact sheltered stable; no new encounter or conquest.",
               "source_dependencies": [
                 {
-                  "folio_id": "W13-P04",
+                  "folio_id": "W13-P08",
                   "panel_ids": [
-                    "W13-P04-V01",
-                    "W13-P04-V02"
+                    "W13-P08-V01"
                   ],
-                  "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+                  "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
                 },
                 {
-                  "folio_id": "W13-P06",
+                  "folio_id": "W13-P09",
                   "panel_ids": [
-                    "W13-P06-V01",
-                    "W13-P06-V02"
+                    "W13-P09-V01",
+                    "W13-P09-V02",
+                    "W13-P09-V03"
                   ],
-                  "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+                  "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
+                },
+                {
+                  "folio_id": "W13-P10",
+                  "panel_ids": [
+                    "W13-P10-V01"
+                  ],
+                  "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
                 }
               ],
               "character_ids": [
@@ -371,7 +524,101 @@
               "generator_text": "No generated lettering or factual data"
             }
           ],
-          "data_cells": []
+          "data_cells": [
+            {
+              "rect": [
+                56,
+                1348,
+                968,
+                96
+              ],
+              "fields": [
+                "title"
+              ],
+              "value": "The Last Seat in the West"
+            },
+            {
+              "rect": [
+                56,
+                1450,
+                968,
+                48
+              ],
+              "fields": [
+                "deck"
+              ],
+              "value": "Three teams at 6–7. One Sunday left."
+            },
+            {
+              "rect": [
+                56,
+                1504,
+                968,
+                70
+              ],
+              "fields": [
+                "final"
+              ],
+              "value": "RED LEOPARDS 144.72  |  CHILI CHEESERS 125.70"
+            },
+            {
+              "rect": [
+                56,
+                1580,
+                968,
+                48
+              ],
+              "fields": [
+                "turn"
+              ],
+              "value": "CHARBONNET 29.80 • RED TAKES SEVENTH"
+            },
+            {
+              "rect": [
+                56,
+                1634,
+                968,
+                52
+              ],
+              "fields": [
+                "issue_hook_1"
+              ],
+              "value": "SLOB 205.18 • FIFTH STRAIGHT WIN"
+            },
+            {
+              "rect": [
+                56,
+                1692,
+                968,
+                52
+              ],
+              "fields": [
+                "issue_hook_2"
+              ],
+              "value": "SNAKE WINS THE REMATCH • PITTSY’S BOOK CLOSED"
+            }
+          ]
+        },
+        "cover_masthead": {
+          "text": "SCHEMIN’ ’26",
+          "recap": "WEEK 13 RECAP",
+          "rect": [
+            36,
+            40,
+            1008,
+            160
+          ],
+          "type_target_px": {
+            "masthead": 76,
+            "recap": 40
+          }
+        },
+        "cover_type_target_px": {
+          "title": 65,
+          "deck": 38,
+          "final": 34,
+          "turn": 32,
+          "hooks": 30
         }
       },
       "output_format": "PNG",
@@ -379,18 +626,30 @@
       "output_height_px": 1920,
       "output_aspect_ratio": "9:16",
       "editorial_input": {
-        "manuscript_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
+        "manuscript_sha256": "50bc59a4e85fcee21bd86be05ef720e92cbf5b61a99bebe3ce583fae44e5a7be",
         "copy_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
-        "intent_sha256": "5fe050c0e3b36c337b4e3aec1f20c5aa9c2a6418020f92e3071628c180fdccdf",
-        "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+        "intent_sha256": "a81edc6e2177ecd9a996e487e3dcacad899facefd709bf30ee3f7330702e38ae",
+        "data_sha256": "ced34df8848db001a2aa532547510fa2c29ee793ceb72b82d41b6b62a44a25a2"
       },
-      "commission_binding_sha256": "b2e7cca91f79e2a706583b51e79f23377547a372338adce4838e5deb4d021a89",
+      "commission_binding_sha256": "c129ce5806b7956924d34092747ada10753934c35186b650fa7485f9288aea07",
       "editorial_intent": {
-        "manuscript": "The Last Seat in the West",
+        "manuscript": "Completed Week 13 recap: Red won after the Monday reversal; Chili retains his home; both remain 6–7. Slob wins a fifth straight, Snake wins rematch, Pittsy's Book closes permanently. One regular-season game remains.",
         "commissioned_copy": "The Last Seat in the West",
         "producer": "Memo OS production assembly candidate",
         "expected_beats": {
-          "reader_job": "One issue promise; Western rivalry before the postseason divide"
+          "reader_job": "Completed issue promise; aftermath and verified result, not pregame confrontation",
+          "protected_choice": "Red upright, Chili recovering; sign/lunch aftermath; no conquest; independent recap camera distinct from P10",
+          "cover_text": {
+            "masthead": "SCHEMIN’ ’26",
+            "recap": "WEEK 13 RECAP",
+            "title": "The Last Seat in the West",
+            "deck": "Three teams at 6–7. One Sunday left.",
+            "final": "RED LEOPARDS 144.72  |  CHILI CHEESERS 125.70",
+            "turn": "CHARBONNET 29.80 • RED TAKES SEVENTH",
+            "issue_hook_1": "SLOB 205.18 • FIFTH STRAIGHT WIN",
+            "issue_hook_2": "SNAKE WINS THE REMATCH • PITTSY’S BOOK CLOSED"
+          },
+          "whole_issue_hook": "Final regular-season Sunday and three 6–7 teams; Slob and Snake wins, Book closure"
         },
         "manuscript_review": null,
         "raster_review": null,
@@ -408,32 +667,32 @@
       "scene_direction": {
         "scene_id": "W13-P01",
         "beat_id": "SUP-COVER",
-        "narrative_objective": "One issue promise; Western rivalry before the postseason divide",
+        "narrative_objective": "Completed issue promise; aftermath and verified result, not pregame confrontation",
         "intensity": "grounded",
         "scene_type": "dialogue",
         "character_intentions": [
           {
             "character_id": "CHAR-KEVIN-ZEEK",
-            "source_role": "One issue promise; Western rivalry before the postseason divide"
+            "source_role": "Completed issue promise; aftermath and verified result, not pregame confrontation"
           },
           {
             "character_id": "CHAR-BRANDON-PRYOR",
-            "source_role": "One issue promise; Western rivalry before the postseason divide"
+            "source_role": "Completed issue promise; aftermath and verified result, not pregame confrontation"
           }
         ],
         "blocking": {
-          "positions": "Full-width Western arrival panorama; not the P10 result pose",
+          "positions": "Post-result Western aftermath: victorious Red upright, defeated Chili recovering by his displaced sign and counter; distinct third-person view, not P10 ground POV",
           "eyelines": "Use selected panel contracts; no invented cast",
-          "action_axis": "Dominant art, small masthead and title in a clear negative region; no standing table",
+          "action_axis": "High-energy editorial recap: low third-person 35mm oblique from the street, both characters visible, fallen sign and spilled lunch in foreground, settling dust backlit by low sun, Red on foot upright and Chili recovering. Dark Horse remains separately sheltered; no generic pregame standoff. Large masthead, exact title and deterministic sports cover lines; no full standings table.",
           "physical_contact": "Only source-selected non-graphic staging",
           "silhouette": "Source identity locks; actual raster review required"
         },
         "camera": {
-          "position": "Dominant art, small masthead and title in a clear negative region; no standing table",
+          "position": "High-energy editorial recap: low third-person 35mm oblique from the street, both characters visible, fallen sign and spilled lunch in foreground, settling dust backlit by low sun, Red on foot upright and Chili recovering. Dark Horse remains separately sheltered; no generic pregame standoff. Large masthead, exact title and deterministic sports cover lines; no full standings table.",
           "shot_scale": "Source-selected panel camera and composition",
-          "motivated_light": "Source-specific editorial treatment",
-          "decisive_instant": "Full-width Western arrival panorama; not the P10 result pose",
-          "focal_hierarchy": "One issue promise; Western rivalry before the postseason divide"
+          "motivated_light": "Backlit late sun, strong cinematic contrast and settling dust; same established Western geography",
+          "decisive_instant": "Post-result Western aftermath: victorious Red upright, defeated Chili recovering by his displaced sign and counter; distinct third-person view, not P10 ground POV",
+          "focal_hierarchy": "Completed issue promise; aftermath and verified result, not pregame confrontation"
         },
         "costume_state": {
           "CHAR-KEVIN-ZEEK": {
@@ -479,9 +738,9 @@
         },
         "environment": {
           "atlas_location": "CAND-W13-CHILI-WESTERN-VILLAGE",
-          "foreground": "Full-width Western arrival panorama; not the P10 result pose",
-          "midground": "Source-bound panel or layout content",
-          "background": "Existing venue or neutral editorial matte",
+          "foreground": "Fallen sign, discarded lunch wrapper, Chili recovering and Red standing on foot",
+          "midground": "Counter and dust-filled Western street; no new violence",
+          "background": "Sheltered stable, existing ridge and low sun",
           "visible_landmarks": "Source-bound scene or editorial layout"
         },
         "continuity": {
@@ -540,13 +799,13 @@
           "source": "Canonical runtime createExecutionPlan; route only, no approval"
         },
         "story_first": {
-          "verified_week_event": "One issue promise; Western rivalry before the postseason divide",
+          "verified_week_event": "Completed issue promise; aftermath and verified result, not pregame confrontation",
           "source_receipt": "memo-os/week-13/preproduction/W13_FINAL_DATA_RANKINGS_AND_PLAYOFF_EVIDENCE_20261208.json",
-          "causal_action": "Dominant art, small masthead and title in a clear negative region; no standing table",
-          "visible_consequence": "Full-width Western arrival panorama; not the P10 result pose",
+          "causal_action": "High-energy editorial recap: low third-person 35mm oblique from the street, both characters visible, fallen sign and spilled lunch in foreground, settling dust backlit by low sun, Red on foot upright and Chili recovering. Dark Horse remains separately sheltered; no generic pregame standoff. Large masthead, exact title and deterministic sports cover lines; no full standings table.",
+          "visible_consequence": "Post-result Western aftermath: victorious Red upright, defeated Chili recovering by his displaced sign and counter; distinct third-person view, not P10 ground POV",
           "atlas_dependency": "CAND-W13-CHILI-WESTERN-VILLAGE",
           "character_relationship": "CHAR-KEVIN-ZEEK, CHAR-BRANDON-PRYOR",
-          "camera_decisive_instant": "Full-width Western arrival panorama; not the P10 result pose",
+          "camera_decisive_instant": "Post-result Western aftermath: victorious Red upright, defeated Chili recovering by his displaced sign and counter; distinct third-person view, not P10 ground POV",
           "non_reusable_league_detail": "The Last Seat in the West",
           "independent_editorial_review": "PENDING; no approval claim",
           "visual_grammar": "editorial_composition",

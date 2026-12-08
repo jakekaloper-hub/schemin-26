@@ -1,8 +1,8 @@
 {
   "publication_id": "memo.2026.week-13",
-  "status": "OWNER_CREATIVE_DIRECTION_APPROVED_INDEPENDENT_AUTHORITY_HELD",
+  "status": "COVER_REVISION_PREPARED_EXISTING_AUTHORITY_HELD",
   "generation_state": "HOLD_PENDING_ACCEPTANCE",
-  "commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+  "commission_sha256": "786e7ffae7a9fa29268613ee2a30d6523580c45d3164b1c8538ecc081da97bcb",
   "authority_artifacts": {
     "memo-os/week-13/publication-readiness/WEEK_13_12_CHARACTER_AUTHORITY_MATRIX.json": "5185624f30f23927b611b4bf6cbf56cf4320f16a",
     "memo-os/week-13/publication-readiness/WEEK_13_FACT_LOCK.md": "bab8c41bd01f5c45860e25834f4f58da6787a250"
@@ -12,18 +12,18 @@
       "story_unit_id": "W13-P01",
       "page_id": "W13-P01",
       "status": "HOLD",
-      "story_authority_hash": "7ef7417d4baae2e0cfe39ea41c920bbd8af15999fdf8d01f83117c4431a44e22",
+      "story_authority_hash": "71d40dd41a4218bcf787709062438b6e7dc029cda613528dbdf7979293697dc6",
       "page_role": "SUP-COVER",
-      "visual_job": "Full-width Western arrival panorama; not the P10 result pose",
+      "visual_job": "Post-result Western aftermath: victorious Red upright, defeated Chili recovering by his displaced sign and counter; distinct third-person view, not P10 ground POV",
       "prose_job": "The Last Seat in the West",
-      "data_job": "No separate league data",
+      "data_job": "Exact source fields; no generated league text",
       "transition_job": "None → W13-P01 → W13-P02",
-      "commission_binding_sha256": "b2e7cca91f79e2a706583b51e79f23377547a372338adce4838e5deb4d021a89",
+      "commission_binding_sha256": "c129ce5806b7956924d34092747ada10753934c35186b650fa7485f9288aea07",
       "editorial_input": {
-        "manuscript_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
+        "manuscript_sha256": "50bc59a4e85fcee21bd86be05ef720e92cbf5b61a99bebe3ce583fae44e5a7be",
         "copy_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
-        "intent_sha256": "5fe050c0e3b36c337b4e3aec1f20c5aa9c2a6418020f92e3071628c180fdccdf",
-        "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+        "intent_sha256": "a81edc6e2177ecd9a996e487e3dcacad899facefd709bf30ee3f7330702e38ae",
+        "data_sha256": "ced34df8848db001a2aa532547510fa2c29ee793ceb72b82d41b6b62a44a25a2"
       },
       "independent_editorial_acceptance": null
     },
@@ -721,10 +721,16 @@
     "receipt_blob": "ec6fcdcd13d9a90d06f6adb04b80bc5e84633810"
   },
   "internal_editorial_review": {
-    "state": "PASS_INTERNAL_AI_REVIEW_ONLY",
-    "count": 37,
+    "state": "PRIOR_RECEIPTS_36_UNCHANGED_P01_REVISION_PENDING",
+    "count": 36,
     "receipt_path": "memo-os/week-13/preproduction/W13_INDEPENDENT_EDITORIAL_AND_CHARACTER_REVIEW_20261208.json",
     "receipt_blob": "929729f27aed71fb43b18cc8e3fd31217b153f8b",
     "commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63"
+  },
+  "cover_revision": {
+    "prior_commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+    "revision": "P01 only; remaining folio hashes unchanged",
+    "owner_direction": "User rejected arrival poster and directed completed-week aftermath recap",
+    "independent_P01_acceptance": "PENDING"
   }
 }
