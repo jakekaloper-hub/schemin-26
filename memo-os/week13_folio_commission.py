@@ -162,6 +162,31 @@ def compile_issue(root):
             plan["support_asset_and_data_slots"]=support_layout(n,zones,p,data,preview,assemblies,reg["book_source"])
             editorial={"manuscript":copy_text if copy_text else "Six final Week 13 results; deterministic scoreboard only.","commissioned_copy":copy_text,"producer":"Memo OS production assembly candidate","expected_beats":p["expected_beats"],"manuscript_review":None,"raster_review":None}
             shots_out=[];alternates_out=[];lens_tests=[];job=p.get("camera_and_composition") or visual;bindings=[rs,rf,se,ft,rt]+([pv] if n==36 else [])+([sd,ff] if n==35 else [])+([{"kind":"owner_submitted_book_settlement",**reg["book_source"]}] if n in (33,34) else [])
+        # Final editorial correction pass; preserve the earlier source commission and explicitly bind adaptations.
+        if n==5:
+            old=copy_text; must("Twelve games later" in old,"P05 temporal source changed")
+            copy_text=old.replace("Twelve games later", "After twelve games", 1); copy_hash=digest(copy_text.encode())
+            plan["copy"]={**plan["copy"],"text":copy_text,"sha256":copy_hash,"words":len(copy_text.split())}
+            editorial["commissioned_copy"]=copy_text
+            editorial["copy_adaptation"]={"prior_copy_sha256":digest(old.encode()),"reason":"Entering Week 13, twelve season games played, not twelve games since Week 2. Preserve dialogue and stakes.","status":"PROPOSED_REVIEW_REQUIRED"}
+            plan["panels"]=[{**x,"source_copy_anchor":copy_hash} for x in plan["panels"]]
+        if n in (11,15):
+            old_entry={"week":2,"winner":"D0nkey K0ng","winning_score":165.78,"opponent":"Three Dreaded Snake","opponent_score":95.87}
+            rows=[old_entry]
+            if n==15: rows.append({"week":13,"winner":"Three Dreaded Snake","winning_score":149.21,"opponent":"D0nkey K0ng","opponent_score":89.72})
+            slot=next(x for x in plan["panels"] if x["shot_id"]==("SHOT-W13-C-02" if n==11 else "SHOT-W13-C-14"))
+            x,y,w,h=slot["panel_rect_xywh"]
+            data["deterministic_panel_text"]={"panel_id":slot["panel_id"],"rect":[x+48,y+36,w-96,h-72],"rows":rows,"type_target_px":34,"rule":"Unlettered ledger art; typeset exact score entries separately; retain September entry; no new invented text."}
+            plan["deterministic_panel_text"]=data["deterministic_panel_text"]
+            editorial["expected_beats"]={**editorial["expected_beats"],"ledger_text":"Preserve verified September result"+(" beside confirmed Week 13 result" if n==15 else "")}
+        if n==29:
+            caption=p["result_conditioned_reader_job"].removeprefix("Separate original caption: ")
+            must(caption=="Mud Dogs took the rematch as well as the helm. The Jedi demanded another run.","P29 owner caption changed")
+            data["result_caption"]=caption
+            plan["copy"]={**plan["copy"],"rect":[56,1302,968,188]}
+            plan["data"]={**plan["data"],"rect":[56,1502,968,260],"result_caption":caption,"subregions":{"score":[56,1502,968,72],"football_strip":[56,1580,968,62],"result_caption":[56,1648,968,114]},"caption_type_px":36,"caption_leading_px":44}
+            check_regions([plan["header"]["rect"],*[x["panel_rect_xywh"] for x in plan["panels"]],plan["copy"]["rect"],plan["footer"]["rect"],*plan["data"]["subregions"].values()])
+            editorial["expected_beats"]={**editorial["expected_beats"],"exact_result_caption":caption}
         must(editorial["commissioned_copy"]==copy_text and editorial["manuscript_review"] is None and editorial["raster_review"] is None,"unexpected review claim "+pid)
         intent_hash=digest(editorial["expected_beats"]); editorial["content_mode"]=mode
         semantic={"page_role":p["job_id"],"visual_job":visual,"prose_job":copy_text or "No narrative copy; deterministic scoreboard","data_job":"Exact source fields; no generated league text" if any(v is not None for v in data.values()) else "No separate league data","transition_job":str(p["previous_folio"])+" → "+pid+" → "+str(p["next_folio"])}

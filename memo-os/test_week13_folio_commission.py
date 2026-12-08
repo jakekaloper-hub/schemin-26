@@ -50,6 +50,13 @@ class Week13CommissionTests(unittest.TestCase):
     def test_approval_fields_not_fabricated(self):
         for p in self.by.values():
             self.assertFalse(p["render_eligible"]);self.assertFalse(p["page_lock"]);self.assertIsNone(p["editorial_intent"]["manuscript_review"]);self.assertIsNone(p["editorial_intent"]["raster_review"]);self.assertEqual(p["scene_direction"]["reference_receipts"],[])
+    def test_editorial_corrections_bound(self):
+        p=self.page(5); self.assertIn("After twelve games",p["copy_fields"]["body"]);self.assertNotIn("Twelve games later",p["copy_fields"]["body"])
+        self.assertEqual(len(self.page(11)["deterministic_data_fields"]["deterministic_panel_text"]["rows"]),1)
+        self.assertEqual(len(self.page(15)["deterministic_data_fields"]["deterministic_panel_text"]["rows"]),2)
+        p=self.page(29);self.assertEqual(p["deterministic_data_fields"]["result_caption"],"Mud Dogs took the rematch as well as the helm. The Jedi demanded another run.")
+        self.assertIn("result_caption",p["folio_assembly"]["data"]["subregions"])
+        self.assertEqual(verify_binding(ROOT,p),[])
     def test_final_asset_wrong_size(self):
         self.assertTrue(any("DIMENSIONS" in e for e in verify_final_asset(self.page(4),png(640,960))))
     def test_final_asset_manifest_required(self):
