@@ -19,7 +19,8 @@
     "Provisional 37 folios from 35 reader jobs: split Power Rankings into 2 and Book settlement/farewell into 2; no extra matchup beats.",
     "Private owner statement stays outside public GitHub; exact quotation reserved for intended league edition after review.",
     "Use 19-run FFHub verified baseline, not earlier contaminated scenario pass.",
-    "No active canon, issue release or render authority granted."
+    "No active canon, issue release or render authority granted.",
+    "P36 dedicated W14 GOTW preview selected: Red Leopards at Slob on my Dobb. Supersedes generic fixture-only candidate; all six fixtures preserved. Character cast/reference and existing venue now explicit. Prior W12 P32 layout inspected."
   ],
   "checks": {
     "source_bindings": true,
@@ -40,7 +41,8 @@
     "selected_branch_agrees": true,
     "b_exact_two": true,
     "no_optional_c07": true,
-    "all_held": true
+    "all_held": true,
+    "p36_two_character_preview": true
   },
   "pages": [
     {
@@ -2795,17 +2797,18 @@
     {
       "folio_id": "W13-P36",
       "job_id": "SUP-NEXT",
-      "variant": "STANDARD",
-      "title": "Week 14 Outlook",
+      "variant": "WEEK14_GAME_OF_THE_WEEK_AND_FIXTURES",
+      "title": "The Last Road to the Island",
       "feature": null,
       "source_candidate_title": null,
-      "copy": "ObiWan Jacoby visits Three Dreaded Snake; D0nkey K0ng visits Mud Dogs; Dr. Duckhook visits The Chili Cheesers; Red Leopards visits Slob on my Dobb; His Majesty’s Blood visits Seven Deadly Chins; The LLC visits El Niño. The three division crowns and final three playoff places remain in contention.",
-      "copy_word_count": 48,
+      "copy": "Red won their Week 3 meeting 158.44–141.86. Now seventh-place Red visits Slob, the league's scoring leader on five straight wins. One is fighting for a place on Playoff Island; the other is fighting for the best seat.",
+      "copy_word_count": 37,
       "source_copy_sha256": "f808d38c4282f0b50b7c7113ab6f0e370d87981cd178a5c8d79302409fcfdaa1",
-      "copy_is_unmodified": true,
+      "copy_is_unmodified": false,
       "copy_budget": 90,
       "expected_beats": {
-        "reader_job": "Identify decisive remaining fixture dependencies"
+        "reader_job": "Identify decisive remaining fixtures",
+        "protected_choice": "Two-character preview of Red at Slob, no result selection, one highlighted fixture row"
       },
       "geometry": {
         "format": "PNG",
@@ -2813,17 +2816,33 @@
         "height": 1920,
         "aspect_ratio": "9:16"
       },
-      "camera_and_composition": "Six fixture lines only if each adds new information; merge into SUP-STATE otherwise",
-      "foreground": null,
-      "midground": null,
-      "background": null,
-      "lighting": null,
-      "text_safe_region": null,
-      "venue": null,
-      "continuity_in": null,
-      "continuity_out": null,
-      "cast": [],
-      "reference_recovery": [],
+      "camera_and_composition": "Wide medium two-shot, eye-level 35mm equivalent; visitor left, host right, both facing across a clear central lane. Equal visual weight; no victor pose. Use venue depth rather than tight face collage for final scene.",
+      "foreground": "Red Leopards and Slob on my Dobb, opposing but no completed confrontation",
+      "midground": "Tailgate yard and rough training ground",
+      "background": "Foothills and timber/canvas camp",
+      "lighting": "Low winter light and warm firelight",
+      "text_safe_region": "Dedicated title, parchment copy, fixture table, footer",
+      "venue": "LOC-SLOB-FOOTHILL-CAMP",
+      "continuity_in": "Week 13 Red rematch victory and Slob fifth consecutive victory",
+      "continuity_out": "Week 14 fixture unresolved",
+      "cast": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false,
+          "approved_presentation_verified": true
+        },
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false,
+          "approved_presentation_verified": true
+        }
+      ],
       "score_overlay": null,
       "deterministic_data": {
         "fixtures": [
@@ -3046,15 +3065,21 @@
           }
         ]
       },
-      "additional_instruction": "Do not overstuff: choose only the reader-relevant scenarios at mobile proof.",
+      "additional_instruction": "Follow actual W12 P32 precedent. See source-bound preview packet. No simulated result or final artifact authority.",
       "render_eligible": false,
       "page_lock": false,
       "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
       "blockers": [
-        "independent current-issue editorial acceptance",
-        "registered current-issue Fact Lock and render authority"
+        "Independent editorial acceptance",
+        "Registered current-issue Fact Lock",
+        "Primary source/subject binding for both characters",
+        "Slob older spec vs approved appearance reconciliation",
+        "Atlas current-issue acceptance",
+        "Provider mount and final image QA"
       ],
       "required_qa": [
+        "character",
+        "world",
         "factual",
         "composition",
         "copy",
@@ -3062,7 +3087,11 @@
         "independent Umpire"
       ],
       "previous_folio": "W13-P35",
-      "next_folio": "W13-P37"
+      "next_folio": "W13-P37",
+      "preview_packet": {
+        "path": "memo-os/week-13/preproduction/W13_P36_WEEK14_GOTW_PREVIEW_PACKET_20261208.json",
+        "blob": "379e55d60704ba46265a75df15acd1de3fe6856a"
+      }
     },
     {
       "folio_id": "W13-P37",
