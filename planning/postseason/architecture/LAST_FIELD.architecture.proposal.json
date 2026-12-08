@@ -1,0 +1,1239 @@
+{
+  "schema": "schemin.postseason.arena_architecture.proposal.v1",
+  "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+  "date": "2026-12-03",
+  "venue_id": "CAND-POST-LAST-FIELD",
+  "node_id": "LAST_FIELD",
+  "round": "FINAL_ONLY",
+  "first_proposed_appearance": 2015,
+  "active_location_id": null,
+  "source_references": [
+    "BULLPEN_PLAYOFF_ISLAND_CONTINUATION_MISSION_2026-12-02.md",
+    "PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json",
+    "ISLAND_SPATIAL_STAGE_ENGINE_V1.proposal.json",
+    "ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+    "ISLAND_PERMANENT_IMPACT_LEDGER_2015_2025.proposal.json",
+    "arena_physical_affordances.mjs",
+    "OBSTACLE_LEXICON_120_V1.json"
+  ],
+  "identity": {
+    "architecture": "The island's permanent championship oval, built around the same founding twin gates and field orientation reconstructed since 2015. Later stone galleries and proposed modern suites surround, never replace, the protected original oval.",
+    "environment": "Central rocky upland, maintained level turf and controlled drainage; open air with separate sheltered galleries. Stage infill can change but protected stone and orientation cannot.",
+    "contrast": "Symmetrical ceremonial oval with full-scale adaptable challenge floor, singular historical prestige and protected championship-only reveal."
+  },
+  "geometry": {
+    "units": "NONMETRIC_CANDIDATE_STAGE_COORDINATES",
+    "axis": {
+      "longitudinal": "south_to_north_schematic",
+      "opposing_gates": [
+        "west_side",
+        "east_side"
+      ]
+    },
+    "stage_footprint": {
+      "x": [
+        -1,
+        1
+      ],
+      "y": [
+        -1,
+        1
+      ]
+    },
+    "stage_positions": [
+      {
+        "name": "opening",
+        "A": [
+          -0.68,
+          -0.52
+        ],
+        "B": [
+          0.68,
+          -0.52
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "counterpressure",
+        "A": [
+          -0.43,
+          0.06
+        ],
+        "B": [
+          0.43,
+          0.06
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "decisive",
+        "A": [
+          -0.13,
+          0.59
+        ],
+        "B": [
+          0.13,
+          0.59
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      }
+    ],
+    "section_levels": [
+      {
+        "level": 0,
+        "description": "Protected founding stone and isolated service substrate"
+      },
+      {
+        "level": 1,
+        "description": "Level oval, original gates, replaceable infill"
+      },
+      {
+        "level": 2,
+        "description": "Historic arcade and ceremonial dais"
+      },
+      {
+        "level": 3,
+        "description": "Later hospitality and media viewing galleries"
+      }
+    ],
+    "section_rule": "Illustrative levels, not engineering data; off-stage support spaces may extend beyond stage coordinates.",
+    "floor_outline": [
+      [
+        -0.76,
+        -0.55
+      ],
+      [
+        -0.48,
+        -0.82
+      ],
+      [
+        0.48,
+        -0.82
+      ],
+      [
+        0.76,
+        -0.55
+      ],
+      [
+        0.76,
+        0.55
+      ],
+      [
+        0.48,
+        0.82
+      ],
+      [
+        -0.48,
+        0.82
+      ],
+      [
+        -0.76,
+        0.55
+      ]
+    ],
+    "perimeter_rule": "Retain permanent source geometry; no unapproved change to protected fabric or new live routes."
+  },
+  "features": [
+    {
+      "handle": "CAND-POST-LAST-FIELD::WEST_FINALIST_GATE",
+      "key": "WEST_FINALIST_GATE",
+      "name": "Original western finalist gate",
+      "access": "CONTESTANT",
+      "position": [
+        -0.92,
+        -0.52,
+        1
+      ],
+      "physical": "Immutable founding gate and orientation; no widening or replacement inferred.",
+      "civilization": "Equal finalist entrance, never routine QF/SF use.",
+      "memory": "2015 founding continuity; 2018/2021/2023 threshold traces nearby.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::EAST_FINALIST_GATE",
+      "key": "EAST_FINALIST_GATE",
+      "name": "Original eastern finalist gate",
+      "access": "CONTESTANT",
+      "position": [
+        0.92,
+        -0.52,
+        1
+      ],
+      "physical": "Immutable matching founding gate.",
+      "civilization": "Equal finalist entry.",
+      "memory": "2015 founding continuity.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::SACRIFICIAL_STAGE_INFILL",
+      "key": "SACRIFICIAL_STAGE_INFILL",
+      "name": "Replaceable stage infill",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.02,
+        1
+      ],
+      "physical": "Removable stage surface over protected original oval, isolated from foundations.",
+      "civilization": "Approved championship-scale configurations without permanent destruction.",
+      "memory": "Source feature; preserves founding stone.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::CERTIFICATION_DAIS",
+      "key": "CERTIFICATION_DAIS",
+      "name": "Certification dais",
+      "access": "OFFICIAL",
+      "position": [
+        0,
+        0.86,
+        2
+      ],
+      "physical": "Protected official presentation point beyond active field.",
+      "civilization": "Neutral award only after verified result; no fabricated trophy history.",
+      "memory": "Source feature; memorial protected.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::CHAMPIONSHIP_ARCADE",
+      "key": "CHAMPIONSHIP_ARCADE",
+      "name": "Championship arcade",
+      "access": "PUBLIC",
+      "position": [
+        -1.03,
+        0.32,
+        2
+      ],
+      "physical": "Credentialed public history corridor inside final complex, linked to external Champions' Walk without duplicate site.",
+      "civilization": "Read eleven past inscriptions only after appropriate story cutoff; reveal gate applies.",
+      "memory": "Source feature; 2026 candidate physical form, not approved display.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::OVAL_OUTER_RING",
+      "key": "OVAL_OUTER_RING",
+      "name": "Championship oval outer ring",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        -0.45,
+        1
+      ],
+      "physical": "Original oval perimeter protected with replaceable markings.",
+      "civilization": "Historic trial boundary and controlled entry to approved stage.",
+      "memory": "2015/2019 source trace anchor.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+      "key": "SEALED_STAGE_RIG_FOUNDATION",
+      "name": "Sealed stage-rig foundation",
+      "access": "RESTRICTED",
+      "position": [
+        0.28,
+        0.04,
+        0
+      ],
+      "physical": "Protected original substrate and sealed historical inlays, no stage loads asserted.",
+      "civilization": "Inspection and trace conservation only.",
+      "memory": "2016/2017/2020/2025 trace anchor; 2025 soot preserved as proposed in screenplay.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::WEST_GATE_THRESHOLD",
+      "key": "WEST_GATE_THRESHOLD",
+      "name": "Original western gate threshold",
+      "access": "CONTESTANT",
+      "position": [
+        -0.77,
+        -0.48,
+        1
+      ],
+      "physical": "Existing western gate threshold with historic stone protected under approved insert.",
+      "civilization": "Finalist entrance and dated repair memory.",
+      "memory": "2018/2021/2023 trace anchors; preservation disposition unresolved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::NORTHERN_PERIMETER_STONE",
+      "key": "NORTHERN_PERIMETER_STONE",
+      "name": "Historic northern perimeter stone",
+      "access": "RESTRICTED",
+      "position": [
+        0,
+        0.92,
+        0
+      ],
+      "physical": "Protected founding northern stone below ceremonial area.",
+      "civilization": "No combat, rig attachment or unauthorized access.",
+      "memory": "2022/2024 trace anchor; no claim of exposed damage.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::WEST_READY_ROOM",
+      "key": "WEST_READY_ROOM",
+      "name": "Western finalist chamber",
+      "access": "CONTESTANT",
+      "position": [
+        -1.19,
+        -0.52,
+        1
+      ],
+      "physical": "Private enclosed preparation outside original gate footprint.",
+      "civilization": "Finalist POV and equipment check; no guest or media access.",
+      "memory": "2026 candidate room layout.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::EAST_READY_ROOM",
+      "key": "EAST_READY_ROOM",
+      "name": "Eastern finalist chamber",
+      "access": "CONTESTANT",
+      "position": [
+        1.19,
+        -0.52,
+        1
+      ],
+      "physical": "Equivalent enclosed preparation chamber.",
+      "civilization": "Same rights and distance to gate.",
+      "memory": "2026 candidate room layout.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::DECISIVE_COURT",
+      "key": "DECISIVE_COURT",
+      "name": "Decisive protected court",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.59,
+        1
+      ],
+      "physical": "Level northern segment of removable championship stage.",
+      "civilization": "Both personally contest final phase; only provider-certified ending.",
+      "memory": "2026 candidate feature; founding surface stays intact.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::PUBLIC_CONCOURSE",
+      "key": "PUBLIC_CONCOURSE",
+      "name": "Championship public concourse",
+      "access": "PUBLIC",
+      "position": [
+        -1.16,
+        -0.03,
+        2
+      ],
+      "physical": "Separated outer pedestrian route from Champions' Walk.",
+      "civilization": "Credentialed public entrance only when reveal permitted.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::FOUNDING_TERRACES",
+      "key": "FOUNDING_TERRACES",
+      "name": "Founding spectator terraces",
+      "access": "PUBLIC",
+      "position": [
+        -0.91,
+        0.55,
+        2
+      ],
+      "physical": "Original low stone seating preserved beneath later galleries.",
+      "civilization": "Spectator view of both gates, no stage access.",
+      "memory": "2015 fabric concept; exact capacity unverified.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::RESULT_LOGGIA",
+      "key": "RESULT_LOGGIA",
+      "name": "Championship result loggia",
+      "access": "PUBLIC",
+      "position": [
+        -1.12,
+        0.88,
+        2
+      ],
+      "physical": "Public result court separate from protected dais and memorial approach.",
+      "civilization": "Certified result broadcast and release after title; no 2026 plaque before certification.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::VIEWING_ARCADE",
+      "key": "VIEWING_ARCADE",
+      "name": "Neutral viewing arcade",
+      "access": "HOSPITALITY",
+      "position": [
+        -1.15,
+        0.61,
+        3
+      ],
+      "physical": "Credentialed neutral viewing bays; existing LAST_FIELD_SUITES remains separate district.",
+      "civilization": "No private ownership or contestant preparation access.",
+      "memory": "2026 candidate later addition, date unverified.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::MEDIA_GALLERY",
+      "key": "MEDIA_GALLERY",
+      "name": "Championship press gallery",
+      "access": "MEDIA",
+      "position": [
+        0.98,
+        0.82,
+        3
+      ],
+      "physical": "Protected dual-gate view and field commentary position.",
+      "civilization": "Media coverage after release; modern tech held.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::SERVICE_YARD",
+      "key": "SERVICE_YARD",
+      "name": "External stage service yard",
+      "access": "SERVICE",
+      "position": [
+        1.2,
+        -0.86,
+        0
+      ],
+      "physical": "Outer rig assembly and inspection area separate from founding foundations.",
+      "civilization": "Neutral support; removable staging only.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::RECOVERY_BAY",
+      "key": "RECOVERY_BAY",
+      "name": "Finalist recovery chamber",
+      "access": "SERVICE",
+      "position": [
+        1.13,
+        0.04,
+        1
+      ],
+      "physical": "Quiet supervised care room outside public path.",
+      "civilization": "Nonfatal fictional recovery; no real medical claim.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::DRAINAGE_CUT",
+      "key": "DRAINAGE_CUT",
+      "name": "Protected oval drainage",
+      "access": "SERVICE",
+      "position": [
+        0.93,
+        -0.28,
+        0
+      ],
+      "physical": "Separated runoff maintenance corridor outside original stone.",
+      "civilization": "Inspect before event; no audience or contender entry.",
+      "memory": "2026 candidate; exact routing unverified.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::FOUNDING_OVAL",
+      "key": "FOUNDING_OVAL",
+      "name": "Founding oval fabric",
+      "access": "RESTRICTED",
+      "position": [
+        -0.56,
+        0.74,
+        0
+      ],
+      "physical": "Historic foundation fabric protected from sacrificial rig and public access.",
+      "civilization": "Inspection and conservation only.",
+      "memory": "2015–2025 immutable candidate geometry.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-LAST-FIELD::REMEMBRANCE_THRESHOLD",
+      "key": "REMEMBRANCE_THRESHOLD",
+      "name": "Remembrance threshold",
+      "access": "RESTRICTED",
+      "position": [
+        -1.16,
+        0.9,
+        2
+      ],
+      "physical": "Quiet controlled boundary toward independently protected Farrell Sanctuary; no new route asserted.",
+      "civilization": "Remembrance, no contest or commercial scene; separate authority.",
+      "memory": "2026 candidate feature; no invented memorial biography.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    }
+  ],
+  "internal_links": [
+    {
+      "from": "PUBLIC_CONCOURSE",
+      "to": "CHAMPIONSHIP_ARCADE",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_CONCOURSE",
+      "to": "FOUNDING_TERRACES",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "CHAMPIONSHIP_ARCADE",
+      "to": "RESULT_LOGGIA",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "FOUNDING_TERRACES",
+      "to": "VIEWING_ARCADE",
+      "mode": "HOSPITALITY",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_READY_ROOM",
+      "to": "WEST_FINALIST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_READY_ROOM",
+      "to": "EAST_FINALIST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_FINALIST_GATE",
+      "to": "WEST_GATE_THRESHOLD",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_GATE_THRESHOLD",
+      "to": "OVAL_OUTER_RING",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_FINALIST_GATE",
+      "to": "OVAL_OUTER_RING",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "OVAL_OUTER_RING",
+      "to": "SACRIFICIAL_STAGE_INFILL",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SACRIFICIAL_STAGE_INFILL",
+      "to": "DECISIVE_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "DRAINAGE_CUT",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "RECOVERY_BAY",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "CERTIFICATION_DAIS",
+      "mode": "OFFICIAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "WEST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "EAST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    }
+  ],
+  "external_interfaces": [
+    {
+      "edge_id": "CAND-ISL-EDGE-017",
+      "entry": "PUBLIC_CONCOURSE",
+      "mode": "PUBLIC",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-025",
+      "entry": "WEST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-025",
+      "entry": "EAST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-028",
+      "entry": "SERVICE_YARD",
+      "mode": "SERVICE",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-036",
+      "entry": "MEDIA_GALLERY",
+      "mode": "MEDIA",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    }
+  ],
+  "environmental_states": [
+    {
+      "condition": "DRY_INSPECTED",
+      "observable": "Even level surface, founding stone and later galleries visually distinct.",
+      "action": "Inspect replaceable stage and protected foundations; championship only."
+    },
+    {
+      "condition": "RECENT_RAIN",
+      "observable": "Dark stone joints, runoff audible, maintained surface damp.",
+      "action": "HOLD until drainage and temporary surface cleared."
+    },
+    {
+      "condition": "FOUNDATION_OR_RIG_FAILURE",
+      "observable": "Original gates closed, empty oval, separate crew inspection.",
+      "action": "HOLD event; no destruction, unauthorized alteration or venue substitution."
+    }
+  ],
+  "seasonal_operations": {
+    "offseason": "Public closed; neutral custodians inspect original weathered stone gates and oval, runoff, removable fixtures and recorded traces.",
+    "opening": "Verify equivalent admission and route conditions; inspect approved apparatus after actual bracket and draw lock.",
+    "live": "Separate public, contender, service and media roles; neutral officials certify only provider results.",
+    "post_match": "Certified result, supervised recovery, public record update and authorized onward island movement; preserve approved trace or archive it."
+  },
+  "material_palette": {
+    "permanent": [
+      "original weathered stone gates and oval",
+      "maintained turf and removable stage inserts",
+      "later neutral galleries"
+    ],
+    "replaceable": [
+      "subdued championship fabric"
+    ],
+    "conditional": [
+      "Modern broadcast and stage apparatus only under ratified World/Tech and era approval."
+    ],
+    "forbidden": [
+      "Unapproved destruction or geographic relocation",
+      "Real structural specifications or fabricated historical chronology",
+      "Unapproved tech or irreversible injury/death"
+    ]
+  },
+  "era_states": [
+    {
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "state": "HISTORICAL_ROUND_USE_PROPOSED",
+      "note": "Source historical fixture/trace chronology retained; room construction dates unknown and 2026 architectural layout not retrojected."
+    },
+    {
+      "years": [
+        2026
+      ],
+      "state": "CANDIDATE_MATURE_LAYOUT",
+      "note": "New features only proposed; no entrants or outcomes."
+    }
+  ],
+  "historical_traces": [
+    {
+      "fixture_id": "HIST-POST-2015-FINAL-1",
+      "year": 2015,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "Discount Belichick",
+          "points": 211.5
+        },
+        "loser": {
+          "team_slot": 8,
+          "name": "Austin's Hyena's",
+          "points": 187
+        }
+      },
+      "draw": {
+        "id": "OBST-07-02",
+        "name": "Bridge Over Void",
+        "ticket": "4926791a0eb9d4eb7fecc5265c3a2157fa7a4dd2b664c92bfafdd5909f8f3ec1"
+      },
+      "trace_id": "TRACE-HIST-POST-2015-FINAL-1",
+      "source_anchor": "championship oval outer ring",
+      "feature_handle": "CAND-POST-LAST-FIELD::OVAL_OUTER_RING",
+      "kind": "documented crack in expendable test rig",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2016-FINAL-1",
+      "year": 2016,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "Austin's Hyena's",
+          "points": 217.7
+        },
+        "loser": {
+          "team_slot": 7,
+          "name": "The Gunslingers",
+          "points": 206.88
+        }
+      },
+      "draw": {
+        "id": "OBST-01-04",
+        "name": "Twin Staff Balance",
+        "ticket": "0cc145710dee955258621c84dd5c9014733877955ca7dda678aa372bf5684250"
+      },
+      "trace_id": "TRACE-HIST-POST-2016-FINAL-1",
+      "source_anchor": "sealed stage-rig foundation",
+      "feature_handle": "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+      "kind": "recessed impact abrasion",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2017-FINAL-1",
+      "year": 2017,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "The Fournecators",
+          "points": 144.2
+        },
+        "loser": {
+          "team_slot": 7,
+          "name": "The Gunslingers",
+          "points": 80.42
+        }
+      },
+      "draw": {
+        "id": "OBST-02-04",
+        "name": "Slingstone Spiral",
+        "ticket": "431e933850e2fafdf7d3bbbf24bc5c9b23ab2af9a56dba5e1a17767d6766abe6"
+      },
+      "trace_id": "TRACE-HIST-POST-2017-FINAL-1",
+      "source_anchor": "sealed stage-rig foundation",
+      "feature_handle": "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+      "kind": "embedded arrow-score marks preserved in protected plate",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2018-FINAL-1",
+      "year": 2018,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "Kardiac Kids",
+          "points": 160.69
+        },
+        "loser": {
+          "team_slot": 12,
+          "name": "Christopher Columbus",
+          "points": 153.26
+        }
+      },
+      "draw": {
+        "id": "OBST-04-02",
+        "name": "Floodline Soccer",
+        "ticket": "f5f9c004028783ef8d3798579098ca95764b59bde8c3fa5ac538bd821d17a1ea"
+      },
+      "trace_id": "TRACE-HIST-POST-2018-FINAL-1",
+      "source_anchor": "original western gate threshold",
+      "feature_handle": "CAND-POST-LAST-FIELD::WEST_GATE_THRESHOLD",
+      "kind": "cleared but preserved scuff in original competition surface",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2019-FINAL-1",
+      "year": 2019,
+      "verified_result": {
+        "winner": {
+          "team_slot": 3,
+          "name": "Please, Please, Please, please",
+          "points": 158.3
+        },
+        "loser": {
+          "team_slot": 5,
+          "name": "Make Amarica Great Again",
+          "points": 113.46
+        }
+      },
+      "draw": {
+        "id": "OBST-05-03",
+        "name": "Three Bridges",
+        "ticket": "116459441929b9f1896f7410d7fe34c174703eecbee60e3c5dfd7dfb2c8aae25"
+      },
+      "trace_id": "TRACE-HIST-POST-2019-FINAL-1",
+      "source_anchor": "championship oval outer ring",
+      "feature_handle": "CAND-POST-LAST-FIELD::OVAL_OUTER_RING",
+      "kind": "controlled pyrotechnic soot",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2020-FINAL-1",
+      "year": 2020,
+      "verified_result": {
+        "winner": {
+          "team_slot": 10,
+          "name": "Where Mahomies at?",
+          "points": 189.19
+        },
+        "loser": {
+          "team_slot": 8,
+          "name": "The Grinch",
+          "points": 188.44
+        }
+      },
+      "draw": {
+        "id": "OBST-10-08",
+        "name": "Balance of Twelve",
+        "ticket": "2be1f3e710159e4a2422d4305389665371b298faad3baeb4352ab8d33d2d718c"
+      },
+      "trace_id": "TRACE-HIST-POST-2020-FINAL-1",
+      "source_anchor": "sealed stage-rig foundation",
+      "feature_handle": "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+      "kind": "repaired stone-lifting edge",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2021-FINAL-1",
+      "year": 2021,
+      "verified_result": {
+        "winner": {
+          "team_slot": 5,
+          "name": "Dewars White Label",
+          "points": 178.06
+        },
+        "loser": {
+          "team_slot": 8,
+          "name": "The Third Coming",
+          "points": 96.58
+        }
+      },
+      "draw": {
+        "id": "OBST-03-03",
+        "name": "Stone Kart Derby",
+        "ticket": "23fe482473b46a0c137bc047bed7e995aa9867f86c943238222770210ab608a5"
+      },
+      "trace_id": "TRACE-HIST-POST-2021-FINAL-1",
+      "source_anchor": "original western gate threshold",
+      "feature_handle": "CAND-POST-LAST-FIELD::WEST_GATE_THRESHOLD",
+      "kind": "historic skid-stripe in retained turn pavement",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2022-FINAL-1",
+      "year": 2022,
+      "verified_result": {
+        "winner": {
+          "team_slot": 9,
+          "name": "El Niño",
+          "points": 111.56
+        },
+        "loser": {
+          "team_slot": 10,
+          "name": "Where Mahomies at?",
+          "points": 78.3
+        }
+      },
+      "draw": {
+        "id": "OBST-02-10",
+        "name": "Moving Bullseye",
+        "ticket": "9192c688c0f05d3867f22555f6ab062cb0075a0fa2e1a1294585f75667ff5162"
+      },
+      "trace_id": "TRACE-HIST-POST-2022-FINAL-1",
+      "source_anchor": "historic northern perimeter stone",
+      "feature_handle": "CAND-POST-LAST-FIELD::NORTHERN_PERIMETER_STONE",
+      "kind": "backstop puncture sequence",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2023-FINAL-1",
+      "year": 2023,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "Eggs Benedict",
+          "points": 192.88
+        },
+        "loser": {
+          "team_slot": 11,
+          "name": "Arm Chair GM",
+          "points": 140.76
+        }
+      },
+      "draw": {
+        "id": "OBST-01-06",
+        "name": "Crown Wrestling Ladder",
+        "ticket": "f507fde108cbca66d4d39f23a049086a77ce4fcd3c508c04fd7d4ddae0d98d95"
+      },
+      "trace_id": "TRACE-HIST-POST-2023-FINAL-1",
+      "source_anchor": "original western gate threshold",
+      "feature_handle": "CAND-POST-LAST-FIELD::WEST_GATE_THRESHOLD",
+      "kind": "recessed impact abrasion",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2024-FINAL-1",
+      "year": 2024,
+      "verified_result": {
+        "winner": {
+          "team_slot": 1,
+          "name": "ObiWan Jacoby",
+          "points": 187.52
+        },
+        "loser": {
+          "team_slot": 8,
+          "name": "The King",
+          "points": 161.68
+        }
+      },
+      "draw": {
+        "id": "OBST-07-01",
+        "name": "Trebuchet Target",
+        "ticket": "a39c72b96f2b9c45dbf432e09bc5d589090218b63fd5294272520b2846dfd9ca"
+      },
+      "trace_id": "TRACE-HIST-POST-2024-FINAL-1",
+      "source_anchor": "historic northern perimeter stone",
+      "feature_handle": "CAND-POST-LAST-FIELD::NORTHERN_PERIMETER_STONE",
+      "kind": "documented crack in expendable test rig",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2025-FINAL-1",
+      "year": 2025,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "The Immortal",
+          "points": 161.07
+        },
+        "loser": {
+          "team_slot": 1,
+          "name": "ObiWan Jacoby",
+          "points": 109.56
+        }
+      },
+      "draw": {
+        "id": "OBST-05-08",
+        "name": "Quarry Ambush",
+        "ticket": "35de332f9f24685739e95925513a6eb21bbeb21bf9644c09a73a23d258458d3d"
+      },
+      "trace_id": "TRACE-HIST-POST-2025-FINAL-1",
+      "source_anchor": "sealed stage-rig foundation",
+      "feature_handle": "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+      "kind": "controlled pyrotechnic soot",
+      "disposition": "PROTECTED_INLAY_PER_SCREENPLAY_PROPOSAL; NOT PROMOTED",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    }
+  ],
+  "challenge_shortlist": [
+    {
+      "obstacle_id": "OBST-07-02",
+      "name": "Bridge Over Void",
+      "existing_capabilities": [
+        "engineering_grid"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "STRUCTURAL",
+      "terrain_adaptation": "2015 reconstructed draw; temporary neutral span over protected demonstration area, never the real causeway.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "OVAL_OUTER_RING",
+        "SACRIFICIAL_STAGE_INFILL",
+        "DECISIVE_COURT"
+      ],
+      "stages": [
+        "Both inspect matching temporary demonstration span components.",
+        "Both personally solve protected engineering challenge, not actual causeway crossing.",
+        "Both resolve final level objective after verified result."
+      ],
+      "interlocks": [
+        "Temporary supports isolated from original foundations; no real void exposure."
+      ],
+      "source_capability_set": [
+        "engineering_grid"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-12-06",
+      "name": "Three Trials of Crown",
+      "existing_capabilities": [
+        "arena_field"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "MIXED",
+      "terrain_adaptation": "Three physically distinct compatible rig stations integrated into level oval; no new rules or score authority.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "OVAL_OUTER_RING",
+        "SACRIFICIAL_STAGE_INFILL",
+        "DECISIVE_COURT"
+      ],
+      "stages": [
+        "Both personally enter the first approved station.",
+        "Both adapt through a second distinct approved rig station.",
+        "Both contest third protected phase; title only certified from provider."
+      ],
+      "interlocks": [
+        "Three stages, equal equipment and direct agency; no arbitrary stage scores."
+      ],
+      "source_capability_set": [
+        "arena_field"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-05-08",
+      "name": "Quarry Ambush",
+      "existing_capabilities": [
+        "arena_field"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "TACTICAL",
+      "terrain_adaptation": "2025 reconstructed draw; removable simulated quarry rig, separate from actual Iron Quarry stadium.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "SACRIFICIAL_STAGE_INFILL",
+        "OVAL_OUTER_RING",
+        "DECISIVE_COURT"
+      ],
+      "stages": [
+        "Both personally enter bounded temporary quarry-inspired scenery.",
+        "Both respond to removable partitions and changing sightlines.",
+        "Both confront each other on protected final surface; no simulated destruction of historic stadium."
+      ],
+      "interlocks": [
+        "2025 precedent remains proposed; never relocate to Iron Quarry or damage founding stone."
+      ],
+      "source_capability_set": [
+        "arena_field"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-12-10",
+      "name": "Last Standard",
+      "existing_capabilities": [
+        "arena_field"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "MIXED",
+      "terrain_adaptation": "Championship-scale challenge using approved temporary stations; culminating opposed contest, outcome certified externally.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "OVAL_OUTER_RING",
+        "SACRIFICIAL_STAGE_INFILL",
+        "DECISIVE_COURT"
+      ],
+      "stages": [
+        "Both inspect equal standards and approved stations.",
+        "Both personally contest progression across removable stage fixtures.",
+        "Both resolve protected final standard; provider result decides champion."
+      ],
+      "interlocks": [
+        "Preserve oval geometry, neutral controls, reveal gate."
+      ],
+      "source_capability_set": [
+        "arena_field"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    }
+  ],
+  "camera_packets": [
+    {
+      "key": "LF-ESTABLISH-01",
+      "position": [
+        -1.12,
+        -0.2,
+        3
+      ],
+      "target": [
+        0,
+        0.25,
+        1
+      ],
+      "purpose": "Internal only: symmetrical empty oval and original twin gates; no early public reveal.",
+      "fixed": [
+        "WEST_FINALIST_GATE",
+        "EAST_FINALIST_GATE",
+        "FOUNDING_TERRACES"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "LF-INTERIOR-02",
+      "position": [
+        -1.19,
+        -0.52,
+        1
+      ],
+      "target": [
+        -0.92,
+        -0.52,
+        1
+      ],
+      "purpose": "Private chamber looking toward original west gate; mirrored east.",
+      "fixed": [
+        "WEST_READY_ROOM",
+        "WEST_FINALIST_GATE"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "LF-HISTORY-03",
+      "position": [
+        -1.17,
+        0.32,
+        2
+      ],
+      "target": [
+        -1.03,
+        0.32,
+        2
+      ],
+      "purpose": "Protected arcade with time-cutoff champion record labels, only under reveal gate.",
+      "fixed": [
+        "CHAMPIONSHIP_ARCADE"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "LF-TRIAL-04",
+      "position": [
+        -0.91,
+        0.55,
+        2
+      ],
+      "target": [
+        0,
+        0.02,
+        1
+      ],
+      "purpose": "Wide level replaceable stage with both protagonists after eligibility.",
+      "fixed": [
+        "SACRIFICIAL_STAGE_INFILL",
+        "OVAL_OUTER_RING"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "LF-FINISH-05",
+      "position": [
+        0.98,
+        0.82,
+        3
+      ],
+      "target": [
+        0,
+        0.59,
+        1
+      ],
+      "purpose": "Final court and protected dais; winner and award only after certified result.",
+      "fixed": [
+        "DECISIVE_COURT",
+        "CERTIFICATION_DAIS"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    }
+  ],
+  "memo_novel_binding": {
+    "candidate_handle": "CAND-POST-LAST-FIELD",
+    "feature_keys": [
+      "CAND-POST-LAST-FIELD::WEST_FINALIST_GATE",
+      "CAND-POST-LAST-FIELD::EAST_FINALIST_GATE",
+      "CAND-POST-LAST-FIELD::SACRIFICIAL_STAGE_INFILL",
+      "CAND-POST-LAST-FIELD::CERTIFICATION_DAIS",
+      "CAND-POST-LAST-FIELD::CHAMPIONSHIP_ARCADE",
+      "CAND-POST-LAST-FIELD::OVAL_OUTER_RING",
+      "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+      "CAND-POST-LAST-FIELD::WEST_GATE_THRESHOLD",
+      "CAND-POST-LAST-FIELD::NORTHERN_PERIMETER_STONE",
+      "CAND-POST-LAST-FIELD::WEST_READY_ROOM",
+      "CAND-POST-LAST-FIELD::EAST_READY_ROOM",
+      "CAND-POST-LAST-FIELD::DECISIVE_COURT",
+      "CAND-POST-LAST-FIELD::PUBLIC_CONCOURSE",
+      "CAND-POST-LAST-FIELD::FOUNDING_TERRACES",
+      "CAND-POST-LAST-FIELD::RESULT_LOGGIA",
+      "CAND-POST-LAST-FIELD::VIEWING_ARCADE",
+      "CAND-POST-LAST-FIELD::MEDIA_GALLERY",
+      "CAND-POST-LAST-FIELD::SERVICE_YARD",
+      "CAND-POST-LAST-FIELD::RECOVERY_BAY",
+      "CAND-POST-LAST-FIELD::DRAINAGE_CUT",
+      "CAND-POST-LAST-FIELD::FOUNDING_OVAL",
+      "CAND-POST-LAST-FIELD::REMEMBRANCE_THRESHOLD"
+    ],
+    "history_policy": "Story-time cutoff; source facts distinct from fictional traces; no personal memory by slot.",
+    "memo": "Empty establishing, private preparation, approved stage, certified result and authorized aftermath. Final reveal held where applicable.",
+    "novel": "Canonical owner POV, causal movement, historical public records only where permitted.",
+    "render_eligible": false,
+    "publication_eligible": false
+  },
+  "authority": {
+    "primary": "The Architect",
+    "creative": "The Beat Writer / Inklings",
+    "advisory": "Orchestrator-applied design lenses; not independently executed specialist signoff",
+    "qa": "PENDING_INDEPENDENT_UMPIRE"
+  },
+  "holds": [
+    "Atlas siting/geometry, actual physical and access review, visual reference approval, World/Tech, independent QA and source locks.",
+    "Original Central Basin candidate supersession and championship-only reveal unresolved; no promotion."
+  ]
+}

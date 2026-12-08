@@ -1,0 +1,1075 @@
+{
+  "schema": "schemin.postseason.arena_architecture.proposal.v1",
+  "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+  "date": "2026-12-03",
+  "venue_id": "CAND-POST-BREAKWATER",
+  "node_id": "BREAKWATER_GROUNDS",
+  "round": "QUARTERFINAL_ONLY",
+  "first_proposed_appearance": 2021,
+  "active_location_id": null,
+  "source_references": [
+    "BULLPEN_PLAYOFF_ISLAND_CONTINUATION_MISSION_2026-12-02.md",
+    "PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json",
+    "ISLAND_SPATIAL_STAGE_ENGINE_V1.proposal.json",
+    "ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+    "ISLAND_PERMANENT_IMPACT_LEDGER_2015_2025.proposal.json",
+    "arena_physical_affordances.mjs",
+    "OBSTACLE_LEXICON_120_V1.json"
+  ],
+  "identity": {
+    "architecture": "A harbor carved into a fortified maritime arena: two raised stone quays enclose a controlled basin, with a dry convergence court at the inland end. The horizon is low and horizontal; water moves while the masonry remains fixed.",
+    "environment": "Southern Inner Sea Littoral, maritime wind and delta sediment. Sea level and surge determine whether the isolated competition basin is usable; it is never an open-sea fighting course.",
+    "contrast": "Waterline reflections, massive seawall and low broad silhouette, unlike the vertical quarry or cliff stairs."
+  },
+  "geometry": {
+    "units": "NONMETRIC_CANDIDATE_STAGE_COORDINATES",
+    "axis": {
+      "longitudinal": "south_to_north_schematic",
+      "opposing_gates": [
+        "west_side",
+        "east_side"
+      ]
+    },
+    "stage_footprint": {
+      "x": [
+        -1,
+        1
+      ],
+      "y": [
+        -1,
+        1
+      ]
+    },
+    "stage_positions": [
+      {
+        "name": "opening",
+        "A": [
+          -0.68,
+          -0.52
+        ],
+        "B": [
+          0.68,
+          -0.52
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "counterpressure",
+        "A": [
+          -0.43,
+          0.06
+        ],
+        "B": [
+          0.43,
+          0.06
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "decisive",
+        "A": [
+          -0.13,
+          0.59
+        ],
+        "B": [
+          0.13,
+          0.59
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      }
+    ],
+    "section_levels": [
+      {
+        "level": 0,
+        "description": "Service culvert and basin base (conceptual)"
+      },
+      {
+        "level": 1,
+        "description": "Protected basin, inner lanes and raised quays"
+      },
+      {
+        "level": 2,
+        "description": "Dry court and north harbor steps"
+      },
+      {
+        "level": 3,
+        "description": "Dry public promenade and viewing galleries"
+      }
+    ],
+    "section_rule": "Illustrative levels, not engineering data; off-stage support spaces may extend beyond stage coordinates.",
+    "floor_outline": [
+      [
+        -0.84,
+        -0.65
+      ],
+      [
+        0.84,
+        -0.65
+      ],
+      [
+        0.84,
+        0.45
+      ],
+      [
+        0.58,
+        0.85
+      ],
+      [
+        -0.58,
+        0.85
+      ],
+      [
+        -0.84,
+        0.45
+      ]
+    ],
+    "perimeter_rule": "Retain permanent source geometry; no unapproved change to protected fabric or new live routes."
+  },
+  "features": [
+    {
+      "handle": "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+      "key": "TIDE_GATED_BASIN",
+      "name": "Controlled basin",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        -0.34,
+        1
+      ],
+      "physical": "Isolated watercourse inside seawall; matched courses and approved controlled water.",
+      "civilization": "Direct water trials after water-rescue and tide approval; no access to actual harbor gates.",
+      "memory": "Source feature; water system dimensions unverified.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::RAISED_QUAY",
+      "key": "RAISED_QUAY",
+      "name": "Raised quays",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.06,
+        1
+      ],
+      "physical": "Paired dry walkways on either side of basin, with equivalent grade and footing.",
+      "civilization": "Both contestants transition under neutral marshal clearance.",
+      "memory": "Source feature; precise geometry proposed.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::BAFFLE_PLATFORM",
+      "key": "BAFFLE_PLATFORM",
+      "name": "Replaceable baffle platform",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.27,
+        1
+      ],
+      "physical": "Protected removable trial platform above controlled water; detached from seawall foundations.",
+      "civilization": "Neutral apparatus for transition or approved marker retrieval.",
+      "memory": "Source feature; replaceable components only.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+      "key": "DRY_COURT",
+      "name": "Dry court",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.62,
+        2
+      ],
+      "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+      "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+      "memory": "Source feature; no unsupported construction date.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::SEAWALL_INNER_LANE",
+      "key": "SEAWALL_INNER_LANE",
+      "name": "Seawall inner lane",
+      "access": "CONTESTANT",
+      "position": [
+        0.59,
+        0.03,
+        1
+      ],
+      "physical": "Protected lane inside seawall, screened from open water.",
+      "civilization": "Historical goal and board-trace location; contestant access only on authorized trial.",
+      "memory": "2021/2024 source anchor; exact retained elements unresolved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS",
+      "key": "NORTH_HARBOR_STEPS",
+      "name": "North harbor steps",
+      "access": "CONTESTANT",
+      "position": [
+        -0.43,
+        0.39,
+        2
+      ],
+      "physical": "Wide stone steps rising from basin to neutral dry level; equal approach routes.",
+      "civilization": "Historic passage and supervised access to court; no exposed water-edge duel.",
+      "memory": "2022/2025 source anchor.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::DRY_RESCUE_ACCESS",
+      "key": "DRY_RESCUE_ACCESS",
+      "name": "Dry rescue access",
+      "access": "SERVICE",
+      "position": [
+        0.82,
+        0.35,
+        2
+      ],
+      "physical": "Dedicated dry landing reachable from service side, isolated from public route.",
+      "civilization": "Neutral rescue and recovery access; no routine competition shortcut.",
+      "memory": "2023 source anchor, trace preservation unresolved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::WEST_GATE",
+      "key": "WEST_GATE",
+      "name": "West quay gate",
+      "access": "CONTESTANT",
+      "position": [
+        -0.92,
+        -0.52,
+        1
+      ],
+      "physical": "Protected inland quay entrance aligned to inherited opposing axis.",
+      "civilization": "Independent entrance from equal preparation chamber.",
+      "memory": "Source axis preserved; detailed threshold proposed.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::EAST_GATE",
+      "key": "EAST_GATE",
+      "name": "East quay gate",
+      "access": "CONTESTANT",
+      "position": [
+        0.92,
+        -0.52,
+        1
+      ],
+      "physical": "Equivalent quay entrance behind seawall, not an open-ocean entrance.",
+      "civilization": "Independent entrance and equivalent equipment checks.",
+      "memory": "Source axis preserved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::WEST_READY_ROOM",
+      "key": "WEST_READY_ROOM",
+      "name": "West changing chamber",
+      "access": "CONTESTANT",
+      "position": [
+        -1.18,
+        -0.52,
+        2
+      ],
+      "physical": "Dry sheltered equipment and preparation room.",
+      "civilization": "Private character scene, equal access.",
+      "memory": "2026 candidate; origin unknown.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::EAST_READY_ROOM",
+      "key": "EAST_READY_ROOM",
+      "name": "East changing chamber",
+      "access": "CONTESTANT",
+      "position": [
+        1.18,
+        -0.52,
+        2
+      ],
+      "physical": "Equivalent dry chamber outside stage footprint.",
+      "civilization": "Private preparation; no media access.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::PUBLIC_PROMENADE",
+      "key": "PUBLIC_PROMENADE",
+      "name": "Harbor promenade",
+      "access": "PUBLIC",
+      "position": [
+        -1.15,
+        0.08,
+        3
+      ],
+      "physical": "Raised dry public corridor with basin sightlines; outside controlled water area.",
+      "civilization": "Licensed spectators, food, maritime view and announcements.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::SPECTATOR_GALLERY",
+      "key": "SPECTATOR_GALLERY",
+      "name": "Seawall spectator gallery",
+      "access": "PUBLIC",
+      "position": [
+        -0.91,
+        0.62,
+        3
+      ],
+      "physical": "Elevated bench gallery above landward quay, behind barriers.",
+      "civilization": "Spectator and beach-resident viewing without water access.",
+      "memory": "2026 candidate; historic layout unknown.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::RESULT_LOGGIA",
+      "key": "RESULT_LOGGIA",
+      "name": "Harbor result loggia",
+      "access": "PUBLIC",
+      "position": [
+        -1.12,
+        0.9,
+        3
+      ],
+      "physical": "Public covered result court, view toward dry arena.",
+      "civilization": "Certified results and historical record labels.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::HOSPITALITY_LODGE",
+      "key": "HOSPITALITY_LODGE",
+      "name": "Harbor hospitality lodge",
+      "access": "HOSPITALITY",
+      "position": [
+        -1.2,
+        0.45,
+        3
+      ],
+      "physical": "Small dry guest viewing rooms on public side.",
+      "civilization": "Seasonal guests; no competition privileges.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::MEDIA_GALLERY",
+      "key": "MEDIA_GALLERY",
+      "name": "Harbor media gallery",
+      "access": "MEDIA",
+      "position": [
+        0.93,
+        0.85,
+        3
+      ],
+      "physical": "Protected view across both quays and dry court.",
+      "civilization": "Neutral reporting; electronic apparatus subject to World/Tech.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::SERVICE_YARD",
+      "key": "SERVICE_YARD",
+      "name": "Harbor service yard",
+      "access": "SERVICE",
+      "position": [
+        1.19,
+        -0.85,
+        2
+      ],
+      "physical": "Landward staging and inspection area, separated from vessel traffic.",
+      "civilization": "Neutral crews check apparatus and water conditions.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::RECOVERY_BAY",
+      "key": "RECOVERY_BAY",
+      "name": "Dry recovery bay",
+      "access": "SERVICE",
+      "position": [
+        1.12,
+        0.32,
+        2
+      ],
+      "physical": "Protected dry care chamber beyond rescue landing.",
+      "civilization": "Fictional recovery and supervised return; no real medical claims.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::TIDE_CONTROL_STATION",
+      "key": "TIDE_CONTROL_STATION",
+      "name": "Tide control station",
+      "access": "OFFICIAL",
+      "position": [
+        0.68,
+        -0.7,
+        2
+      ],
+      "physical": "Observation and approved demonstration controls separate from actual marine barrier.",
+      "civilization": "Neutral conditions briefing; no contestant operates harbor infrastructure.",
+      "memory": "2026 candidate; no measured hydrology.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::OUTER_SEAWALL",
+      "key": "OUTER_SEAWALL",
+      "name": "Outer seawall",
+      "access": "RESTRICTED",
+      "position": [
+        0.85,
+        -0.85,
+        1
+      ],
+      "physical": "Permanent maritime barrier and scenic outer face; no public access to sea side.",
+      "civilization": "Inspection-only; prohibits open-water movement or modification.",
+      "memory": "Founding candidate structure; dates unverified.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-BREAKWATER::HISTORY_RECESS",
+      "key": "HISTORY_RECESS",
+      "name": "Harbor history recess",
+      "access": "PUBLIC",
+      "position": [
+        -1.13,
+        0.27,
+        3
+      ],
+      "physical": "Dry record wall showing dated labels and documented archive references.",
+      "civilization": "Public history; no original object claimed without transfer.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    }
+  ],
+  "internal_links": [
+    {
+      "from": "PUBLIC_PROMENADE",
+      "to": "SPECTATOR_GALLERY",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_PROMENADE",
+      "to": "RESULT_LOGGIA",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_PROMENADE",
+      "to": "HISTORY_RECESS",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_PROMENADE",
+      "to": "HOSPITALITY_LODGE",
+      "mode": "HOSPITALITY",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_READY_ROOM",
+      "to": "WEST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_READY_ROOM",
+      "to": "EAST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_GATE",
+      "to": "RAISED_QUAY",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_GATE",
+      "to": "RAISED_QUAY",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RAISED_QUAY",
+      "to": "TIDE_GATED_BASIN",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RAISED_QUAY",
+      "to": "SEAWALL_INNER_LANE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "TIDE_GATED_BASIN",
+      "to": "BAFFLE_PLATFORM",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "BAFFLE_PLATFORM",
+      "to": "DRY_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RAISED_QUAY",
+      "to": "NORTH_HARBOR_STEPS",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "NORTH_HARBOR_STEPS",
+      "to": "DRY_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "DRY_RESCUE_ACCESS",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "DRY_RESCUE_ACCESS",
+      "to": "RECOVERY_BAY",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "TIDE_CONTROL_STATION",
+      "mode": "OFFICIAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "WEST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "EAST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    }
+  ],
+  "external_interfaces": [
+    {
+      "edge_id": "CAND-ISL-EDGE-011",
+      "entry": "PUBLIC_PROMENADE",
+      "mode": "PUBLIC",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-022",
+      "entry": "WEST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-022",
+      "entry": "EAST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-031",
+      "entry": "SERVICE_YARD",
+      "mode": "SERVICE",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-041",
+      "entry": "MEDIA_GALLERY",
+      "mode": "MEDIA",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    }
+  ],
+  "environmental_states": [
+    {
+      "condition": "CONTROLLED_TIDAL_WINDOW",
+      "observable": "Calm basin, reflected light, visible water level and dry quays.",
+      "action": "Inspect actual conditions and equal lanes before eligible use."
+    },
+    {
+      "condition": "RECENT_RAIN",
+      "observable": "Wet stone, drainage discharge and damp rig surfaces.",
+      "action": "HOLD until footing and water-rescue review; no automatic draw substitution."
+    },
+    {
+      "condition": "UNSAFE_TIDE_OR_SURGE",
+      "observable": "Closed basin, guards at gates, waves outside seawall.",
+      "action": "HOLD entire water challenge; no open-sea contest or unauthorized relocation."
+    }
+  ],
+  "seasonal_operations": {
+    "offseason": "Public closed; neutral custodians inspect salt-dark tideproof stone, runoff, removable fixtures and recorded traces.",
+    "opening": "Verify equivalent admission and route conditions; inspect approved apparatus after actual bracket and draw lock.",
+    "live": "Separate public, contender, service and media roles; neutral officials certify only provider results.",
+    "post_match": "Certified result, supervised recovery, public record update and authorized onward island movement; preserve approved trace or archive it."
+  },
+  "material_palette": {
+    "permanent": [
+      "salt-dark tideproof stone",
+      "weathered pale quay coping",
+      "water-reflected light"
+    ],
+    "replaceable": [
+      "repairable baffles and neutral markers"
+    ],
+    "conditional": [
+      "Modern broadcast and stage apparatus only under ratified World/Tech and era approval."
+    ],
+    "forbidden": [
+      "Unapproved destruction or geographic relocation",
+      "Real structural specifications or fabricated historical chronology",
+      "Unapproved tech or irreversible injury/death"
+    ]
+  },
+  "era_states": [
+    {
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "state": "NOT_YET_PLAYOFF_VENUE"
+    },
+    {
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "state": "HISTORICAL_ROUND_USE_PROPOSED",
+      "note": "Source historical fixture/trace chronology retained; room construction dates unknown and 2026 architectural layout not retrojected."
+    },
+    {
+      "years": [
+        2026
+      ],
+      "state": "CANDIDATE_MATURE_LAYOUT",
+      "note": "New features only proposed; no entrants or outcomes."
+    }
+  ],
+  "historical_traces": [
+    {
+      "fixture_id": "HIST-POST-2021-QF-3",
+      "year": 2021,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "The Third Coming",
+          "points": 125.06
+        },
+        "loser": {
+          "team_slot": 10,
+          "name": "Where Mahomies at?",
+          "points": 108.15
+        }
+      },
+      "draw": {
+        "id": "OBST-04-10",
+        "name": "Banner Rugby",
+        "ticket": "b69007fc9078d02c42223db431c2b20551abe53cffd2e7cfeb744d535c0961a5"
+      },
+      "trace_id": "TRACE-HIST-POST-2021-QF-3",
+      "source_anchor": "seawall inner lane",
+      "feature_handle": "CAND-POST-BREAKWATER::SEAWALL_INNER_LANE",
+      "kind": "replaced goal anchoring",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2022-QF-3",
+      "year": 2022,
+      "verified_result": {
+        "winner": {
+          "team_slot": 10,
+          "name": "Where Mahomies at?",
+          "points": 162.26
+        },
+        "loser": {
+          "team_slot": 8,
+          "name": "The Second Coming",
+          "points": 122.23
+        }
+      },
+      "draw": {
+        "id": "OBST-06-09",
+        "name": "Nine Kings Checkers",
+        "ticket": "bea20018b02c221e9c7c5cd5a1f0e69527c8d71e674aa9539795d2796ff86766"
+      },
+      "trace_id": "TRACE-HIST-POST-2022-QF-3",
+      "source_anchor": "north harbor steps",
+      "feature_handle": "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS",
+      "kind": "sealed strategic board move on underfloor archival panel",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2023-QF-3",
+      "year": 2023,
+      "verified_result": {
+        "winner": {
+          "team_slot": 2,
+          "name": "Red Leopards",
+          "points": 149.38
+        },
+        "loser": {
+          "team_slot": 4,
+          "name": "The LLC",
+          "points": 117.91
+        }
+      },
+      "draw": {
+        "id": "OBST-08-01",
+        "name": "Rope Bridge Duel",
+        "ticket": "98756a1b6aa34cdd78baf918e5455ee724712929f64f1046f774a3b8d9b2e032"
+      },
+      "trace_id": "TRACE-HIST-POST-2023-QF-3",
+      "source_anchor": "dry rescue access",
+      "feature_handle": "CAND-POST-BREAKWATER::DRY_RESCUE_ACCESS",
+      "kind": "replacement rope anchor plate",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2024-QF-3",
+      "year": 2024,
+      "verified_result": {
+        "winner": {
+          "team_slot": 2,
+          "name": "Red Leopards",
+          "points": 146.3
+        },
+        "loser": {
+          "team_slot": 4,
+          "name": "The LLC",
+          "points": 95.96
+        }
+      },
+      "draw": {
+        "id": "OBST-06-01",
+        "name": "Last Hand Poker",
+        "ticket": "528cd776b9601d08ddd0c7f6fb3dfb1798065c7b7b95984e4df9c677fdd9b820"
+      },
+      "trace_id": "TRACE-HIST-POST-2024-QF-3",
+      "source_anchor": "seawall inner lane",
+      "feature_handle": "CAND-POST-BREAKWATER::SEAWALL_INNER_LANE",
+      "kind": "sealed strategic board move on underfloor archival panel",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2025-QF-3",
+      "year": 2025,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "Dr. Duckhook",
+          "points": 171.8
+        },
+        "loser": {
+          "team_slot": 11,
+          "name": "Seven Deadly Chins",
+          "points": 112.9
+        }
+      },
+      "draw": {
+        "id": "OBST-08-05",
+        "name": "Stone Maze Ascent",
+        "ticket": "dd8c473bc8c9f1dea3d4b8f4925d519dd526c3c1aa51484f6374df5e82392d75"
+      },
+      "trace_id": "TRACE-HIST-POST-2025-QF-3",
+      "source_anchor": "north harbor steps",
+      "feature_handle": "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS",
+      "kind": "replacement rope anchor plate",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    }
+  ],
+  "challenge_shortlist": [
+    {
+      "obstacle_id": "OBST-09-08",
+      "name": "Tidal Marker Recovery",
+      "existing_capabilities": [
+        "water_basin"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "WATER",
+      "terrain_adaptation": "Retrieve matched markers from controlled basin; transition to equal raised platforms and final court.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "TIDE_GATED_BASIN",
+        "BAFFLE_PLATFORM",
+        "DRY_COURT"
+      ],
+      "stages": [
+        "Both independently inspect matched neutral marker courses.",
+        "Both personally retrieve markers in approved contained water and respond to opposing progress.",
+        "Both transition to protected court for certified result-dependent resolution."
+      ],
+      "interlocks": [
+        "Water rescue, approved depth and tidal window; never actual open water."
+      ],
+      "source_capability_set": [
+        "water_basin"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-09-01",
+      "name": "Harbor Rowing Sprint",
+      "existing_capabilities": [
+        "water_basin",
+        "water_course"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "WATER",
+      "terrain_adaptation": "Two controlled lanes in tidal-window basin, equivalent equipment and direct effort.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "TIDE_GATED_BASIN",
+        "RAISED_QUAY",
+        "DRY_COURT"
+      ],
+      "stages": [
+        "Both board equally configured approved rowing apparatus.",
+        "Both personally negotiate marked lanes in controlled water, adapting to their own progress.",
+        "Both complete the certified neutral objective and exit by dry route."
+      ],
+      "interlocks": [
+        "Qualified rescue and equal conditions; close during surge."
+      ],
+      "source_capability_set": [
+        "water_basin",
+        "water_course"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-07-04",
+      "name": "Floodgate Repair",
+      "existing_capabilities": [
+        "engineering_grid",
+        "water_basin"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "STRUCTURAL",
+      "terrain_adaptation": "Separate identical neutral mechanical demonstrators, then contest control of final marker; not real harbor gates.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "DRY_COURT",
+        "BAFFLE_PLATFORM",
+        "RAISED_QUAY"
+      ],
+      "stages": [
+        "Both inspect identical temporary floodgate demonstrators.",
+        "Both personally solve mechanical objectives on neutral rigs.",
+        "Both contest the final protected marker; outcome from source only."
+      ],
+      "interlocks": [
+        "No manipulation of permanent harbor gates; rig/load review required."
+      ],
+      "source_capability_set": [
+        "engineering_grid",
+        "water_basin"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-12-04",
+      "name": "Row and Riddle",
+      "existing_capabilities": [
+        "arena_field",
+        "water_basin"
+      ],
+      "earliest_year": 2021,
+      "risk_class": "MIXED",
+      "terrain_adaptation": "Water navigation changes available clues, followed by personal resolution on dry court.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "TIDE_GATED_BASIN",
+        "NORTH_HARBOR_STEPS",
+        "DRY_COURT"
+      ],
+      "stages": [
+        "Both navigate matched water lanes to collect equal clue sets.",
+        "Both personally interpret clues and use dry transition steps.",
+        "Both resolve the opposed riddle on the dry court; no prewritten victor."
+      ],
+      "interlocks": [
+        "Water and cognitive controls; same info and access; tech era gate."
+      ],
+      "source_capability_set": [
+        "arena_field",
+        "water_basin"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    }
+  ],
+  "camera_packets": [
+    {
+      "key": "BW-ESTABLISH-01",
+      "position": [
+        -1.11,
+        0.1,
+        3
+      ],
+      "target": [
+        0,
+        -0.25,
+        1
+      ],
+      "purpose": "Empty broad maritime basin and dry court from raised promenade.",
+      "fixed": [
+        "TIDE_GATED_BASIN",
+        "RAISED_QUAY",
+        "DRY_COURT"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "BW-INTERIOR-02",
+      "position": [
+        -1.18,
+        -0.52,
+        2
+      ],
+      "target": [
+        -0.92,
+        -0.52,
+        1
+      ],
+      "purpose": "Dry preparation chamber toward quay gate; equal reverse.",
+      "fixed": [
+        "WEST_READY_ROOM",
+        "WEST_GATE"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "BW-HISTORY-03",
+      "position": [
+        -1.25,
+        0.27,
+        3
+      ],
+      "target": [
+        -1.13,
+        0.27,
+        3
+      ],
+      "purpose": "Public label recess; no unauthorized artifact.",
+      "fixed": [
+        "HISTORY_RECESS"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "BW-TRIAL-04",
+      "position": [
+        -0.91,
+        0.62,
+        3
+      ],
+      "target": [
+        0,
+        0.06,
+        1
+      ],
+      "purpose": "Both lanes and water transition in wide frame.",
+      "fixed": [
+        "RAISED_QUAY",
+        "TIDE_GATED_BASIN"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "BW-FINISH-05",
+      "position": [
+        0.93,
+        0.85,
+        3
+      ],
+      "target": [
+        0,
+        0.62,
+        2
+      ],
+      "purpose": "Dry court and sea horizon; no winner prelock.",
+      "fixed": [
+        "DRY_COURT",
+        "NORTH_HARBOR_STEPS"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    }
+  ],
+  "memo_novel_binding": {
+    "candidate_handle": "CAND-POST-BREAKWATER",
+    "feature_keys": [
+      "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+      "CAND-POST-BREAKWATER::RAISED_QUAY",
+      "CAND-POST-BREAKWATER::BAFFLE_PLATFORM",
+      "CAND-POST-BREAKWATER::DRY_COURT",
+      "CAND-POST-BREAKWATER::SEAWALL_INNER_LANE",
+      "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS",
+      "CAND-POST-BREAKWATER::DRY_RESCUE_ACCESS",
+      "CAND-POST-BREAKWATER::WEST_GATE",
+      "CAND-POST-BREAKWATER::EAST_GATE",
+      "CAND-POST-BREAKWATER::WEST_READY_ROOM",
+      "CAND-POST-BREAKWATER::EAST_READY_ROOM",
+      "CAND-POST-BREAKWATER::PUBLIC_PROMENADE",
+      "CAND-POST-BREAKWATER::SPECTATOR_GALLERY",
+      "CAND-POST-BREAKWATER::RESULT_LOGGIA",
+      "CAND-POST-BREAKWATER::HOSPITALITY_LODGE",
+      "CAND-POST-BREAKWATER::MEDIA_GALLERY",
+      "CAND-POST-BREAKWATER::SERVICE_YARD",
+      "CAND-POST-BREAKWATER::RECOVERY_BAY",
+      "CAND-POST-BREAKWATER::TIDE_CONTROL_STATION",
+      "CAND-POST-BREAKWATER::OUTER_SEAWALL",
+      "CAND-POST-BREAKWATER::HISTORY_RECESS"
+    ],
+    "history_policy": "Story-time cutoff; source facts distinct from fictional traces; no personal memory by slot.",
+    "memo": "Empty establishing, private preparation, approved stage, certified result and authorized aftermath. Final reveal held where applicable.",
+    "novel": "Canonical owner POV, causal movement, historical public records only where permitted.",
+    "render_eligible": false,
+    "publication_eligible": false
+  },
+  "authority": {
+    "primary": "The Architect",
+    "creative": "The Beat Writer / Inklings",
+    "advisory": "Orchestrator-applied design lenses; not independently executed specialist signoff",
+    "qa": "PENDING_INDEPENDENT_UMPIRE"
+  },
+  "holds": [
+    "Atlas siting/geometry, actual physical and access review, visual reference approval, World/Tech, independent QA and source locks."
+  ]
+}

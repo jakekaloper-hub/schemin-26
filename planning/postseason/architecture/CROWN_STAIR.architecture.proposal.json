@@ -1,0 +1,1251 @@
+{
+  "schema": "schemin.postseason.arena_architecture.proposal.v1",
+  "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+  "date": "2026-12-03",
+  "venue_id": "CAND-POST-CROWN-STAIR",
+  "node_id": "CROWN_STAIR",
+  "round": "SEMIFINAL_ONLY",
+  "first_proposed_appearance": 2015,
+  "active_location_id": null,
+  "source_references": [
+    "BULLPEN_PLAYOFF_ISLAND_CONTINUATION_MISSION_2026-12-02.md",
+    "PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json",
+    "ISLAND_SPATIAL_STAGE_ENGINE_V1.proposal.json",
+    "ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+    "ISLAND_PERMANENT_IMPACT_LEDGER_2015_2025.proposal.json",
+    "arena_physical_affordances.mjs",
+    "OBSTACLE_LEXICON_120_V1.json"
+  ],
+  "identity": {
+    "architecture": "A ceremonial ascent built into the northern protected ridge: a monumental axis, repeated landings, flanking covered galleries and a high crown court. The ascent is public spectacle but actual contact belongs on level protected platforms.",
+    "environment": "Protected northern upland stone with managed drainage, grade, echoes and wind exposure increasing near crest; no surveyed elevation or stair capacity.",
+    "contrast": "Long ascending processional silhouette with ancient arch and upper gate, not quarry terraces or cliff coast."
+  },
+  "geometry": {
+    "units": "NONMETRIC_CANDIDATE_STAGE_COORDINATES",
+    "axis": {
+      "longitudinal": "south_to_north_schematic",
+      "opposing_gates": [
+        "west_side",
+        "east_side"
+      ]
+    },
+    "stage_footprint": {
+      "x": [
+        -1,
+        1
+      ],
+      "y": [
+        -1,
+        1
+      ]
+    },
+    "stage_positions": [
+      {
+        "name": "opening",
+        "A": [
+          -0.68,
+          -0.52
+        ],
+        "B": [
+          0.68,
+          -0.52
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "counterpressure",
+        "A": [
+          -0.43,
+          0.06
+        ],
+        "B": [
+          0.43,
+          0.06
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "decisive",
+        "A": [
+          -0.13,
+          0.59
+        ],
+        "B": [
+          0.13,
+          0.59
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      }
+    ],
+    "section_levels": [
+      {
+        "level": 0,
+        "description": "Lower processional court and independent entrances"
+      },
+      {
+        "level": 1,
+        "description": "Paired stair lanes and first protected landing"
+      },
+      {
+        "level": 2,
+        "description": "Upper scoring landing and neutral gate"
+      },
+      {
+        "level": 3,
+        "description": "Flanking galleries and crest court"
+      }
+    ],
+    "section_rule": "Illustrative levels, not engineering data; off-stage support spaces may extend beyond stage coordinates.",
+    "floor_outline": [
+      [
+        -0.63,
+        -0.78
+      ],
+      [
+        0.63,
+        -0.78
+      ],
+      [
+        0.72,
+        0.12
+      ],
+      [
+        0.52,
+        0.85
+      ],
+      [
+        -0.52,
+        0.85
+      ],
+      [
+        -0.72,
+        0.12
+      ]
+    ],
+    "perimeter_rule": "Retain permanent source geometry; no unapproved change to protected fabric or new live routes."
+  },
+  "features": [
+    {
+      "handle": "CAND-POST-CROWN-STAIR::LOWER_PROCESSIONAL_COURT",
+      "key": "LOWER_PROCESSIONAL_COURT",
+      "name": "Lower processional court",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        -0.62,
+        0
+      ],
+      "physical": "Wide stone assembly court with opposing entries and symmetrical access.",
+      "civilization": "Official rule briefing and personally performed opening phase.",
+      "memory": "Founding semifinal feature; no exact construction date.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+      "key": "UPPER_SCORING_LANDING",
+      "name": "Upper scoring landing",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.38,
+        2
+      ],
+      "physical": "Level upper landing, old stone retained under replaceable inserts.",
+      "civilization": "Trace-rich intermediate station; no combat on stair edge.",
+      "memory": "2015/2016/2022–2025 source anchor.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::PARALLEL_STAIR_LANES",
+      "key": "PARALLEL_STAIR_LANES",
+      "name": "Parallel stair lanes",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.03,
+        1
+      ],
+      "physical": "Equivalent protected ascending paths with separate rail boundaries.",
+      "civilization": "Both contestants ascend and adapt to opponent progress without route advantage.",
+      "memory": "Existing source feature.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::CROWN_GATE",
+      "key": "CROWN_GATE",
+      "name": "Crown gate",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.6,
+        3
+      ],
+      "physical": "Neutral temporary gate attachment zone before high court; original masonry carries no rig load.",
+      "civilization": "Controlled final approach after both personally complete stages.",
+      "memory": "Source feature; not an owner crown.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+      "key": "PROTECTED_JUDGE_PLATFORM",
+      "name": "Protected judge platform",
+      "access": "OFFICIAL",
+      "position": [
+        0.61,
+        0.34,
+        2
+      ],
+      "physical": "Separated level official overlook, out of contestant lane.",
+      "civilization": "Neutral adjudication and protected record of historical traces.",
+      "memory": "2017–2019/2021 source anchor; no original rig claims.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::CEREMONIAL_EASTERN_ARCH",
+      "key": "CEREMONIAL_EASTERN_ARCH",
+      "name": "Ceremonial eastern arch",
+      "access": "CONTESTANT",
+      "position": [
+        0.77,
+        -0.48,
+        0
+      ],
+      "physical": "Historic eastern arch behind protected approach; unchanged stone geometry.",
+      "civilization": "Opponent entrance; stage apparatus never loads historic arch.",
+      "memory": "2020 trace anchor.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::WEST_GATE",
+      "key": "WEST_GATE",
+      "name": "Western processional gate",
+      "access": "CONTESTANT",
+      "position": [
+        -0.92,
+        -0.52,
+        0
+      ],
+      "physical": "Matching western portal within permanent gate axis.",
+      "civilization": "Equal neutral entry.",
+      "memory": "Source axis preserved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::EAST_GATE",
+      "key": "EAST_GATE",
+      "name": "Eastern processional gate",
+      "access": "CONTESTANT",
+      "position": [
+        0.92,
+        -0.52,
+        0
+      ],
+      "physical": "Opposing portal linked to ceremonial eastern arch.",
+      "civilization": "Equal neutral entry.",
+      "memory": "Source axis preserved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::WEST_READY_ROOM",
+      "key": "WEST_READY_ROOM",
+      "name": "West robing chamber",
+      "access": "CONTESTANT",
+      "position": [
+        -1.18,
+        -0.52,
+        0
+      ],
+      "physical": "Stone chamber off lower approach, bench and inspection threshold.",
+      "civilization": "Private preparation; no automatic royal privilege.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::EAST_READY_ROOM",
+      "key": "EAST_READY_ROOM",
+      "name": "East robing chamber",
+      "access": "CONTESTANT",
+      "position": [
+        1.18,
+        -0.52,
+        0
+      ],
+      "physical": "Equivalent preparation chamber.",
+      "civilization": "Private scene and equal access.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::MID_LEVEL_COURT",
+      "key": "MID_LEVEL_COURT",
+      "name": "Middle level court",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.15,
+        1
+      ],
+      "physical": "Broad protected level platform between stair flights.",
+      "civilization": "Approved contained contact or mechanical trials only on level station.",
+      "memory": "2026 candidate; old fabric possible but unverified.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::CREST_COURT",
+      "key": "CREST_COURT",
+      "name": "Crest confrontation court",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.81,
+        3
+      ],
+      "physical": "Level protected final court beyond gate with barriers away from steps.",
+      "civilization": "Decisive stage; only certified semifinal winner advances.",
+      "memory": "2026 proposal aligned to source stage axis.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::PUBLIC_ARCADE",
+      "key": "PUBLIC_ARCADE",
+      "name": "Processional public arcade",
+      "access": "PUBLIC",
+      "position": [
+        -1.12,
+        -0.1,
+        2
+      ],
+      "physical": "Independent flanking spectator circulation, rest recesses and protected ramps.",
+      "civilization": "Public viewing of ascent; no access to active lanes.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::FLANK_GALLERY",
+      "key": "FLANK_GALLERY",
+      "name": "Flanking spectator gallery",
+      "access": "PUBLIC",
+      "position": [
+        -0.9,
+        0.42,
+        3
+      ],
+      "physical": "Covered elevated seating with view of both ascent lanes.",
+      "civilization": "Spectators see progression without entering course.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::RESULT_COURT",
+      "key": "RESULT_COURT",
+      "name": "Semifinal result court",
+      "access": "PUBLIC",
+      "position": [
+        -1.1,
+        0.82,
+        3
+      ],
+      "physical": "Public announcement court adjacent to crest gallery, not contest surface.",
+      "civilization": "Neutral bracket transition and shoreward story handoff.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::VIEWING_LODGE",
+      "key": "VIEWING_LODGE",
+      "name": "Crest viewing lodge",
+      "access": "HOSPITALITY",
+      "position": [
+        -1.13,
+        0.52,
+        3
+      ],
+      "physical": "Credentialed neutral hospitality beside spectator gallery.",
+      "civilization": "No private access to preparation or stage.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::MEDIA_GALLERY",
+      "key": "MEDIA_GALLERY",
+      "name": "Crest media gallery",
+      "access": "MEDIA",
+      "position": [
+        0.98,
+        0.78,
+        3
+      ],
+      "physical": "Protected vantage of processional axis and final court.",
+      "civilization": "Reporting and camera coverage only after applicable authority.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::SERVICE_YARD",
+      "key": "SERVICE_YARD",
+      "name": "Lower service yard",
+      "access": "SERVICE",
+      "position": [
+        1.2,
+        -0.84,
+        0
+      ],
+      "physical": "Separate crew staging at foot of ceremonial stair.",
+      "civilization": "Neutral rig checks; no loads on historic arch.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::RECOVERY_BAY",
+      "key": "RECOVERY_BAY",
+      "name": "Protected recovery bay",
+      "access": "SERVICE",
+      "position": [
+        1.13,
+        0.13,
+        1
+      ],
+      "physical": "Sheltered level medical support chamber off service route.",
+      "civilization": "Supervised fictional recovery, no real injury assertions.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::DRAINAGE_CHANNEL",
+      "key": "DRAINAGE_CHANNEL",
+      "name": "Stair drainage channel",
+      "access": "SERVICE",
+      "position": [
+        0.88,
+        0.02,
+        0
+      ],
+      "physical": "Protected runoff path beside masonry, closed to competitors.",
+      "civilization": "Maintenance and inspection after rain.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::HISTORY_RECESS",
+      "key": "HISTORY_RECESS",
+      "name": "Ascent history recess",
+      "access": "PUBLIC",
+      "position": [
+        -1.1,
+        0.17,
+        2
+      ],
+      "physical": "Chronological record alcove along public ascent, no unsupported portraits.",
+      "civilization": "Read prior semifinal results and source-labelled trace references.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-CROWN-STAIR::FOUNDING_MASONRY",
+      "key": "FOUNDING_MASONRY",
+      "name": "Founding ridge masonry",
+      "access": "RESTRICTED",
+      "position": [
+        0.74,
+        0.87,
+        3
+      ],
+      "physical": "Protected old stone backdrop, no stage loading or spectator shortcuts.",
+      "civilization": "Visual signature and preservation inspection.",
+      "memory": "Candidate permanent landmark.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    }
+  ],
+  "internal_links": [
+    {
+      "from": "PUBLIC_ARCADE",
+      "to": "FLANK_GALLERY",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_ARCADE",
+      "to": "RESULT_COURT",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_ARCADE",
+      "to": "HISTORY_RECESS",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_ARCADE",
+      "to": "VIEWING_LODGE",
+      "mode": "HOSPITALITY",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_READY_ROOM",
+      "to": "WEST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_READY_ROOM",
+      "to": "EAST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_GATE",
+      "to": "CEREMONIAL_EASTERN_ARCH",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "CEREMONIAL_EASTERN_ARCH",
+      "to": "LOWER_PROCESSIONAL_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_GATE",
+      "to": "LOWER_PROCESSIONAL_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "LOWER_PROCESSIONAL_COURT",
+      "to": "PARALLEL_STAIR_LANES",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PARALLEL_STAIR_LANES",
+      "to": "MID_LEVEL_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "MID_LEVEL_COURT",
+      "to": "UPPER_SCORING_LANDING",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "UPPER_SCORING_LANDING",
+      "to": "CROWN_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "CROWN_GATE",
+      "to": "CREST_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "DRAINAGE_CHANNEL",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "RECOVERY_BAY",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "PROTECTED_JUDGE_PLATFORM",
+      "mode": "OFFICIAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "WEST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "EAST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    }
+  ],
+  "external_interfaces": [
+    {
+      "edge_id": "CAND-ISL-EDGE-012",
+      "entry": "PUBLIC_ARCADE",
+      "mode": "PUBLIC",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-023",
+      "entry": "WEST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-023",
+      "entry": "EAST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-032",
+      "entry": "SERVICE_YARD",
+      "mode": "SERVICE",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-037",
+      "entry": "MEDIA_GALLERY",
+      "mode": "MEDIA",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    }
+  ],
+  "environmental_states": [
+    {
+      "condition": "DRY_INSPECTED",
+      "observable": "Light catches stair risers, flags rise above crest, stone echoes.",
+      "action": "Inspect levels and both routes before use."
+    },
+    {
+      "condition": "RECENT_RAIN",
+      "observable": "Wet risers, runoff at protected channel, darker arch stone.",
+      "action": "HOLD until footing and drainage approved; no contact on slopes."
+    },
+    {
+      "condition": "STAIR_OR_RIG_FAILURE",
+      "observable": "Closed ascent and empty upper court.",
+      "action": "HOLD; level fallback only after approval under same fixed venue/draw rules."
+    }
+  ],
+  "seasonal_operations": {
+    "offseason": "Public closed; neutral custodians inspect historic warm stone and worn stair nosings, runoff, removable fixtures and recorded traces.",
+    "opening": "Verify equivalent admission and route conditions; inspect approved apparatus after actual bracket and draw lock.",
+    "live": "Separate public, contender, service and media roles; neutral officials certify only provider results.",
+    "post_match": "Certified result, supervised recovery, public record update and authorized onward island movement; preserve approved trace or archive it."
+  },
+  "material_palette": {
+    "permanent": [
+      "historic warm stone and worn stair nosings",
+      "dark replacement joints",
+      "ceremonial fabric"
+    ],
+    "replaceable": [
+      "removable neutral gate rig"
+    ],
+    "conditional": [
+      "Modern broadcast and stage apparatus only under ratified World/Tech and era approval."
+    ],
+    "forbidden": [
+      "Unapproved destruction or geographic relocation",
+      "Real structural specifications or fabricated historical chronology",
+      "Unapproved tech or irreversible injury/death"
+    ]
+  },
+  "era_states": [
+    {
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "state": "HISTORICAL_ROUND_USE_PROPOSED",
+      "note": "Source historical fixture/trace chronology retained; room construction dates unknown and 2026 architectural layout not retrojected."
+    },
+    {
+      "years": [
+        2026
+      ],
+      "state": "CANDIDATE_MATURE_LAYOUT",
+      "note": "New features only proposed; no entrants or outcomes."
+    }
+  ],
+  "historical_traces": [
+    {
+      "fixture_id": "HIST-POST-2015-SF-1",
+      "year": 2015,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "Discount Belichick",
+          "points": 268.5
+        },
+        "loser": {
+          "team_slot": 5,
+          "name": "Here, Ok I took L's",
+          "points": 199.5
+        }
+      },
+      "draw": {
+        "id": "OBST-03-06",
+        "name": "Sled Drag Dash",
+        "ticket": "24d45439c3eb07d5e3878d4b70450fd7454bec897b7c5bde9108c4318b49994e"
+      },
+      "trace_id": "TRACE-HIST-POST-2015-SF-1",
+      "source_anchor": "upper scoring landing",
+      "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+      "kind": "sealed track groove",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2016-SF-1",
+      "year": 2016,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "Austin's Hyena's",
+          "points": 220.06
+        },
+        "loser": {
+          "team_slot": 12,
+          "name": "The Real Austin's Hyenas",
+          "points": 195.22
+        }
+      },
+      "draw": {
+        "id": "OBST-06-02",
+        "name": "Giant Chess Conquest",
+        "ticket": "cd78b5322a9b437c3fb08a9dab94418c6604d3a04d2a81182301ed2aa3b3d0ad"
+      },
+      "trace_id": "TRACE-HIST-POST-2016-SF-1",
+      "source_anchor": "upper scoring landing",
+      "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+      "kind": "etched ceremony table surface",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2017-SF-1",
+      "year": 2017,
+      "verified_result": {
+        "winner": {
+          "team_slot": 7,
+          "name": "The Gunslingers",
+          "points": 124.08
+        },
+        "loser": {
+          "team_slot": 11,
+          "name": "I'M HERE SO I WON'T GET FINED",
+          "points": 100.04
+        }
+      },
+      "draw": {
+        "id": "OBST-05-02",
+        "name": "Banner Fort Siege",
+        "ticket": "e80e41eeb14211413538f210ef51697b989797d9b4519247fd598d362597a693"
+      },
+      "trace_id": "TRACE-HIST-POST-2017-SF-1",
+      "source_anchor": "protected judge platform",
+      "feature_handle": "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+      "kind": "controlled pyrotechnic soot",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2018-SF-1",
+      "year": 2018,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "Kardiac Kids",
+          "points": 157.9
+        },
+        "loser": {
+          "team_slot": 9,
+          "name": "It Ertz When I Pee",
+          "points": 117.73
+        }
+      },
+      "draw": {
+        "id": "OBST-07-05",
+        "name": "Pulley Labyrinth",
+        "ticket": "56341c3d801b769b4ced7cf02ada130db53a480d19697da4fe52207c3141f99e"
+      },
+      "trace_id": "TRACE-HIST-POST-2018-SF-1",
+      "source_anchor": "protected judge platform",
+      "feature_handle": "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+      "kind": "documented crack in expendable test rig",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2019-SF-1",
+      "year": 2019,
+      "verified_result": {
+        "winner": {
+          "team_slot": 5,
+          "name": "Make Amarica Great Again",
+          "points": 176.22
+        },
+        "loser": {
+          "team_slot": 7,
+          "name": "Gunslinger Nation",
+          "points": 139.19
+        }
+      },
+      "draw": {
+        "id": "OBST-07-10",
+        "name": "Catapult Repair",
+        "ticket": "ed4b659f19d06e26785e4d14d191435884270ced25e8b500c51581f2ecad7a55"
+      },
+      "trace_id": "TRACE-HIST-POST-2019-SF-1",
+      "source_anchor": "protected judge platform",
+      "feature_handle": "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+      "kind": "restored load-test slot",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2020-SF-1",
+      "year": 2020,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "The Grinch",
+          "points": 166.32
+        },
+        "loser": {
+          "team_slot": 2,
+          "name": "Red Leopards",
+          "points": 143.72
+        }
+      },
+      "draw": {
+        "id": "OBST-06-01",
+        "name": "Last Hand Poker",
+        "ticket": "57c3fae933d6e3b03550530d01c465ec90e8f0c4b154270c3f100741e6448ec0"
+      },
+      "trace_id": "TRACE-HIST-POST-2020-SF-1",
+      "source_anchor": "ceremonial eastern arch",
+      "feature_handle": "CAND-POST-CROWN-STAIR::CEREMONIAL_EASTERN_ARCH",
+      "kind": "sealed strategic board move on underfloor archival panel",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2021-SF-1",
+      "year": 2021,
+      "verified_result": {
+        "winner": {
+          "team_slot": 5,
+          "name": "Dewars White Label",
+          "points": 151.98
+        },
+        "loser": {
+          "team_slot": 2,
+          "name": "Red Leopards",
+          "points": 103.12
+        }
+      },
+      "draw": {
+        "id": "OBST-04-09",
+        "name": "Croquet Siege",
+        "ticket": "08fe46365f150d83864c0105f0167c4b5e476daa7545478bb0032bd0be134ae3"
+      },
+      "trace_id": "TRACE-HIST-POST-2021-SF-1",
+      "source_anchor": "protected judge platform",
+      "feature_handle": "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+      "kind": "cleared but preserved scuff in original competition surface",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2022-SF-1",
+      "year": 2022,
+      "verified_result": {
+        "winner": {
+          "team_slot": 9,
+          "name": "El Niño",
+          "points": 116.32
+        },
+        "loser": {
+          "team_slot": 2,
+          "name": "Red Leopards",
+          "points": 97.96
+        }
+      },
+      "draw": {
+        "id": "OBST-07-09",
+        "name": "Clockwork Siege",
+        "ticket": "49967b0116d2a0871d527c3634ed526edbe02343503622377aa67261715cc8f1"
+      },
+      "trace_id": "TRACE-HIST-POST-2022-SF-1",
+      "source_anchor": "upper scoring landing",
+      "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+      "kind": "engineered support repair line",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2023-SF-1",
+      "year": 2023,
+      "verified_result": {
+        "winner": {
+          "team_slot": 11,
+          "name": "Arm Chair GM",
+          "points": 159.52
+        },
+        "loser": {
+          "team_slot": 9,
+          "name": "El Niño",
+          "points": 148.24
+        }
+      },
+      "draw": {
+        "id": "OBST-10-09",
+        "name": "Long Loop",
+        "ticket": "093ec639591b1016d60f8c537cfc60531db02d6fcbd62cb6cb9df031902d5ba9"
+      },
+      "trace_id": "TRACE-HIST-POST-2023-SF-1",
+      "source_anchor": "upper scoring landing",
+      "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+      "kind": "repaired stone-lifting edge",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2024-SF-1",
+      "year": 2024,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "The King",
+          "points": 226.28
+        },
+        "loser": {
+          "team_slot": 9,
+          "name": "El Niño",
+          "points": 166.04
+        }
+      },
+      "draw": {
+        "id": "OBST-05-10",
+        "name": "Ruined Bastion",
+        "ticket": "2316bedbd37080154d54c5a7994e5aed31b0448030a0b7b0141bdf4ebd767a4b"
+      },
+      "trace_id": "TRACE-HIST-POST-2024-SF-1",
+      "source_anchor": "upper scoring landing",
+      "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+      "kind": "dismantled stage-breach segment",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2025-SF-1",
+      "year": 2025,
+      "verified_result": {
+        "winner": {
+          "team_slot": 1,
+          "name": "ObiWan Jacoby",
+          "points": 174.38
+        },
+        "loser": {
+          "team_slot": 6,
+          "name": "Three Dreaded Snake",
+          "points": 153.2
+        }
+      },
+      "draw": {
+        "id": "OBST-05-02",
+        "name": "Banner Fort Siege",
+        "ticket": "58597a0a09f1318582a61af339bfe8df6c173df4ecd189023f423972245fc852"
+      },
+      "trace_id": "TRACE-HIST-POST-2025-SF-1",
+      "source_anchor": "upper scoring landing",
+      "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+      "kind": "painted impact board retained in museum",
+      "disposition": "ARCHIVED_PER_TRACE_KIND; DO NOT DEPICT ORIGINAL ONSITE",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    }
+  ],
+  "challenge_shortlist": [
+    {
+      "obstacle_id": "OBST-08-09",
+      "name": "Crown Stair Gauntlet",
+      "existing_capabilities": [
+        "obstacle_rig",
+        "stair_lanes"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "FALL",
+      "terrain_adaptation": "Both climb equally configured stair paths, counter at protected intermediate gates, meet at upper court.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "PARALLEL_STAIR_LANES",
+        "UPPER_SCORING_LANDING",
+        "CREST_COURT"
+      ],
+      "stages": [
+        "Both personally begin equivalent protected ascents.",
+        "Both navigate intermediate obstacles and respond to the other at level stations.",
+        "Both reach protected crest court for opposed certified resolution."
+      ],
+      "interlocks": [
+        "Fall protection and clear rescue access; no exposed edge."
+      ],
+      "source_capability_set": [
+        "obstacle_rig",
+        "stair_lanes"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-01-06",
+      "name": "Crown Wrestling Ladder",
+      "existing_capabilities": [
+        "melee_ring"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "CONTACT",
+      "terrain_adaptation": "A succession of controlled level contests separated by ascent; decisive upper ring without stair-edge falls.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "MID_LEVEL_COURT",
+        "UPPER_SCORING_LANDING",
+        "CREST_COURT"
+      ],
+      "stages": [
+        "Both personally enter first approved level ring.",
+        "Both ascend separately between bounded contact stages.",
+        "Both contest final protected level ring; certified result controls finish."
+      ],
+      "interlocks": [
+        "No wrestling on stairs; neutral contact controls."
+      ],
+      "source_capability_set": [
+        "melee_ring"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-07-03",
+      "name": "Tower of Counterweights",
+      "existing_capabilities": [
+        "engineering_grid"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "STRUCTURAL",
+      "terrain_adaptation": "Equivalent mechanical apparatus makes elevation and balance relevant; no load on historic gate.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "LOWER_PROCESSIONAL_COURT",
+        "UPPER_SCORING_LANDING",
+        "CROWN_GATE"
+      ],
+      "stages": [
+        "Both inspect matched mechanical demonstrators.",
+        "Both personally work through identical approved elevation-related tasks.",
+        "Both resolve the neutral upper objective; no invented outcome."
+      ],
+      "interlocks": [
+        "Separate rig loads from founding stone; inspect stage."
+      ],
+      "source_capability_set": [
+        "engineering_grid"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-03-06",
+      "name": "Sled Drag Dash",
+      "existing_capabilities": [
+        "marked_course"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "VEHICLE",
+      "terrain_adaptation": "Existing 2015 proposed draw informs a controlled uphill track; preserve sealed upper landing groove.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "PARALLEL_STAIR_LANES",
+        "UPPER_SCORING_LANDING",
+        "CREST_COURT"
+      ],
+      "stages": [
+        "Both personally inspect equal marked course and approved burden apparatus.",
+        "Both traverse equivalent grade under neutral conditions.",
+        "Both complete the protected finish; historical groove may be referenced only when visible."
+      ],
+      "interlocks": [
+        "Retain source VEHICLE classification and flag for review; no invented motorized rig."
+      ],
+      "source_capability_set": [
+        "marked_course"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    }
+  ],
+  "camera_packets": [
+    {
+      "key": "CS-ESTABLISH-01",
+      "position": [
+        -1.1,
+        -0.6,
+        3
+      ],
+      "target": [
+        0,
+        0.62,
+        3
+      ],
+      "purpose": "Wide ascending axis with both gates and crest; no entrants.",
+      "fixed": [
+        "LOWER_PROCESSIONAL_COURT",
+        "CROWN_GATE",
+        "CREST_COURT"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "CS-INTERIOR-02",
+      "position": [
+        -1.18,
+        -0.52,
+        0
+      ],
+      "target": [
+        -0.92,
+        -0.52,
+        0
+      ],
+      "purpose": "West robing chamber and threshold, equal east reverse.",
+      "fixed": [
+        "WEST_READY_ROOM",
+        "WEST_GATE"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "CS-HISTORY-03",
+      "position": [
+        -1.22,
+        0.17,
+        2
+      ],
+      "target": [
+        -1.1,
+        0.17,
+        2
+      ],
+      "purpose": "Public chronological semifinal record recess.",
+      "fixed": [
+        "HISTORY_RECESS"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "CS-TRIAL-04",
+      "position": [
+        -0.9,
+        0.42,
+        3
+      ],
+      "target": [
+        0,
+        0.15,
+        1
+      ],
+      "purpose": "Lateral vertical progress and level counterplay, no staircase combat.",
+      "fixed": [
+        "PARALLEL_STAIR_LANES",
+        "MID_LEVEL_COURT"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "CS-FINISH-05",
+      "position": [
+        0.98,
+        0.78,
+        3
+      ],
+      "target": [
+        0,
+        0.81,
+        3
+      ],
+      "purpose": "High protected court looking across neutral gate; result withheld.",
+      "fixed": [
+        "CROWN_GATE",
+        "CREST_COURT"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    }
+  ],
+  "memo_novel_binding": {
+    "candidate_handle": "CAND-POST-CROWN-STAIR",
+    "feature_keys": [
+      "CAND-POST-CROWN-STAIR::LOWER_PROCESSIONAL_COURT",
+      "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+      "CAND-POST-CROWN-STAIR::PARALLEL_STAIR_LANES",
+      "CAND-POST-CROWN-STAIR::CROWN_GATE",
+      "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+      "CAND-POST-CROWN-STAIR::CEREMONIAL_EASTERN_ARCH",
+      "CAND-POST-CROWN-STAIR::WEST_GATE",
+      "CAND-POST-CROWN-STAIR::EAST_GATE",
+      "CAND-POST-CROWN-STAIR::WEST_READY_ROOM",
+      "CAND-POST-CROWN-STAIR::EAST_READY_ROOM",
+      "CAND-POST-CROWN-STAIR::MID_LEVEL_COURT",
+      "CAND-POST-CROWN-STAIR::CREST_COURT",
+      "CAND-POST-CROWN-STAIR::PUBLIC_ARCADE",
+      "CAND-POST-CROWN-STAIR::FLANK_GALLERY",
+      "CAND-POST-CROWN-STAIR::RESULT_COURT",
+      "CAND-POST-CROWN-STAIR::VIEWING_LODGE",
+      "CAND-POST-CROWN-STAIR::MEDIA_GALLERY",
+      "CAND-POST-CROWN-STAIR::SERVICE_YARD",
+      "CAND-POST-CROWN-STAIR::RECOVERY_BAY",
+      "CAND-POST-CROWN-STAIR::DRAINAGE_CHANNEL",
+      "CAND-POST-CROWN-STAIR::HISTORY_RECESS",
+      "CAND-POST-CROWN-STAIR::FOUNDING_MASONRY"
+    ],
+    "history_policy": "Story-time cutoff; source facts distinct from fictional traces; no personal memory by slot.",
+    "memo": "Empty establishing, private preparation, approved stage, certified result and authorized aftermath. Final reveal held where applicable.",
+    "novel": "Canonical owner POV, causal movement, historical public records only where permitted.",
+    "render_eligible": false,
+    "publication_eligible": false
+  },
+  "authority": {
+    "primary": "The Architect",
+    "creative": "The Beat Writer / Inklings",
+    "advisory": "Orchestrator-applied design lenses; not independently executed specialist signoff",
+    "qa": "PENDING_INDEPENDENT_UMPIRE"
+  },
+  "holds": [
+    "Atlas siting/geometry, actual physical and access review, visual reference approval, World/Tech, independent QA and source locks.",
+    "OBST-03-06 source VEHICLE classification retained; verify apparatus/risk before release."
+  ]
+}
