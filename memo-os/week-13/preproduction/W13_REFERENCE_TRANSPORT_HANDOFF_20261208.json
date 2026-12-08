@@ -1,0 +1,2956 @@
+{
+  "status": "EXACT_REFERENCE_TRANSPORT_STAGED_NOT_PRIMARY_APPROVAL_OR_RENDER_PERMIT",
+  "date": "2026-12-08",
+  "commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+  "appearance_resolver_state": "COMMISSIONER_APPROVED_VISUAL_PRESENTATION_EVIDENCE",
+  "local_bundle_state": "LOCAL_SUPPLEMENTARY_REFERENCE_BUNDLE_VERIFIED",
+  "source_transport": [
+    {
+      "character_id": "CHAR-JAKE-KALOPER",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-JAKE-KALOPER",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+        "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+        "git_blob_sha": "84d48cd52be96f2fd5f4f58e0cecad1a3d70c496",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 405,
+        "byte_size": 320465,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+        "registered_path": "canon/characters/assets/CHAR-JAKE-KALOPER/primary/73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+        "exact_bytes_verified": false
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-WILSON-LOOK",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-WILSON-LOOK",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+        "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+        "git_blob_sha": "ca4ff2796530d72a02a714528262d640414e7225",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 405,
+        "byte_size": 336378,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+        "registered_path": "canon/characters/assets/CHAR-WILSON-LOOK/primary/IMG_7866(1).jpeg",
+        "exact_bytes_verified": false
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false,
+      "DK_alternate_candidate": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-WILSON-LOOK",
+        "repository_path": "canon/characters/assets/CHAR-WILSON-LOOK/primary/COMMISSIONER_2026-10-12.png",
+        "sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+        "git_blob_sha": "cce192725a9b7f452072884bc13aa41833ddad0c",
+        "media_type": "image/png",
+        "width": 952,
+        "height": 1074,
+        "byte_size": 2209166,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "DK_old_source_gate": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "ACTIVE_VISUAL_CANON_CONFLICT",
+        "character_id": "CHAR-WILSON-LOOK",
+        "review_gate": "ACTIVE_CANON_VISUAL_CONFLICT_HOLD",
+        "source_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10"
+      }
+    },
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-PHILLIP-PITTS",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+        "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+        "git_blob_sha": "214366eb2a7152d9241d9fa414c3d79e4aa3c7d0",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 405,
+        "byte_size": 331140,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "registered_path": "canon/characters/assets/CHAR-PHILLIP-PITTS/primary/IMG_2178.jpeg",
+        "exact_bytes_verified": true,
+        "semantic_authority_check": {
+          "state": "REFERENCE_AUTHORITY_RESOLVED",
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "source_filename": "IMG_2178.jpeg",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "render_quality": "LEGACY_LOW",
+          "active_version": "1.0"
+        }
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-AUSTIN-BYARS",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+        "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+        "git_blob_sha": "a97f54ba3ac177b601b3c1b7b6dc635caece5627",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 405,
+        "byte_size": 328843,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+        "registered_path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+        "exact_bytes_verified": true,
+        "semantic_authority_check": {
+          "state": "REFERENCE_AUTHORITY_RESOLVED",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "source_filename": "IMG_2179.jpeg",
+          "expected_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "render_quality": "LEGACY_LOW",
+          "active_version": "1.0"
+        }
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-BRANDON-PRYOR",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+        "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+        "git_blob_sha": "0393eea5139393b9d06610344523d96cf144adb1",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 290,
+        "byte_size": 230390,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+        "registered_path": "canon/characters/assets/CHAR-BRANDON-PRYOR/primary/76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+        "exact_bytes_verified": true,
+        "semantic_authority_check": {
+          "state": "REFERENCE_AUTHORITY_RESOLVED",
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "source_filename": "76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+          "expected_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "render_quality": "HIGH",
+          "active_version": "1.0"
+        }
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+        "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+        "git_blob_sha": "6c61e84daaef41650eae5cf0eaa0b19621860911",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 290,
+        "byte_size": 237136,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+        "registered_path": "canon/characters/assets/CHAR-JORDAN-HOLLINGSHEAD/primary/0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+        "exact_bytes_verified": false
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-ZACH-WILSON",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-ZACH-WILSON",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+        "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+        "git_blob_sha": "e22aff79deb3a99cf4dd394994c593019025a666",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 290,
+        "byte_size": 225523,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+        "registered_path": "canon/characters/assets/CHAR-ZACH-WILSON/primary/5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+        "exact_bytes_verified": false
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-KEVIN-ZEEK",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-KEVIN-ZEEK",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+        "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+        "git_blob_sha": "be12c8429633fb0a97c23418ecd20f4b9782150e",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 290,
+        "byte_size": 245679,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+        "registered_path": "canon/characters/assets/CHAR-KEVIN-ZEEK/primary/4369C44E-C5C8-46E9-B99F-04A97CEBEC13.jpeg",
+        "exact_bytes_verified": false
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-BOBBY-MITCHELL",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-BOBBY-MITCHELL",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+        "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+        "git_blob_sha": "52820b4656164a6363c5bad451ff47b312c4ae1e",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 391,
+        "byte_size": 324719,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+        "registered_path": "canon/characters/assets/CHAR-BOBBY-MITCHELL/primary/17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+        "exact_bytes_verified": false
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-BEN-WHIPPLE",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-BEN-WHIPPLE",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+        "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+        "git_blob_sha": "89719bde79083cc6d4ab29dfaa68f49fde7a64ab",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 391,
+        "byte_size": 313601,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+        "registered_path": "canon/characters/assets/CHAR-BEN-WHIPPLE/primary/88B8E56B-8320-4524-8425-134FFAE8FBF5.jpeg",
+        "exact_bytes_verified": false
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-DAVID-BABB",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-DAVID-BABB",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+        "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+        "git_blob_sha": "e977045d5698ffba5136601397fa0cd3dbf5f3c2",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 391,
+        "byte_size": 280004,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+        "registered_path": "canon/characters/assets/CHAR-DAVID-BABB/primary/A6F3AA99-CDB1-4265-AB08-3728117089A3.jpeg",
+        "exact_bytes_verified": false
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    },
+    {
+      "character_id": "CHAR-MANNING-WELTY",
+      "approved_presentation": {
+        "state": "BINARY_RETRIEVAL_VERIFIED",
+        "character_id": "CHAR-MANNING-WELTY",
+        "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+        "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+        "git_blob_sha": "ef9dc3a72909f58c9c5a50067963204f4a82e00b",
+        "media_type": "image/png",
+        "width": 362,
+        "height": 391,
+        "byte_size": 322217,
+        "renderer_attachment_proven": false,
+        "subject_binding_proven": false,
+        "generation_eligible": false
+      },
+      "historical_primary": {
+        "expected_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+        "registered_path": "canon/characters/assets/CHAR-MANNING-WELTY/primary/2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+        "exact_bytes_verified": true,
+        "semantic_authority_check": {
+          "state": "REFERENCE_AUTHORITY_RESOLVED",
+          "character_id": "CHAR-MANNING-WELTY",
+          "source_filename": "2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+          "expected_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "render_quality": "HIGH",
+          "active_version": "1.0"
+        }
+      },
+      "candidate_authority_check": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "DERIVED_REFERENCE_CANNOT_SEED_PRODUCTION"
+      },
+      "approved_primary_promotion": false
+    }
+  ],
+  "negative_transport_tests": [
+    {
+      "test": "corrupted",
+      "result": "SOURCE_HASH_MISMATCH"
+    },
+    {
+      "test": "swapped",
+      "result": "SOURCE_HASH_MISMATCH"
+    }
+  ],
+  "selected_asset_slots": [
+    {
+      "folio_id": "W13-P01",
+      "asset_id": "W13-P01-ART",
+      "mode": "NEW_COMMISSION_AFTER_AUTHORITY",
+      "subjects": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P04",
+          "panel_ids": [
+            "W13-P04-V01",
+            "W13-P04-V02"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        },
+        {
+          "folio_id": "W13-P06",
+          "panel_ids": [
+            "W13-P06-V01",
+            "W13-P06-V02"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P02",
+      "asset_id": "W13-P02-MOTIFS",
+      "mode": "ACCEPTED_PANEL_COMPOSITE_OR_APPROVED_ART",
+      "subjects": [],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P04",
+          "panel_ids": [
+            "W13-P04-V01",
+            "W13-P04-V02"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        },
+        {
+          "folio_id": "W13-P11",
+          "panel_ids": [
+            "W13-P11-V01",
+            "W13-P11-V02",
+            "W13-P11-V03"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        },
+        {
+          "folio_id": "W13-P23",
+          "panel_ids": [
+            "W13-P23-V01",
+            "W13-P23-V02",
+            "W13-P23-V03"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        },
+        {
+          "folio_id": "W13-P28",
+          "panel_ids": [
+            "W13-P28-V01",
+            "W13-P28-V02",
+            "W13-P28-V03",
+            "W13-P28-V04"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P04",
+      "asset_id": "SHOT-W13-G-01",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P04",
+      "asset_id": "SHOT-W13-G-02",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P05",
+      "asset_id": "SHOT-W13-G-03",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P06",
+      "asset_id": "SHOT-W13-G-04",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P06",
+      "asset_id": "SHOT-W13-G-05",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P07",
+      "asset_id": "SHOT-W13-G-06",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P07",
+      "asset_id": "SHOT-W13-G-07",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P08",
+      "asset_id": "SHOT-W13-G-08",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P09",
+      "asset_id": "SHOT-W13-G-09",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P09",
+      "asset_id": "SHOT-W13-G-10",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P09",
+      "asset_id": "SHOT-W13-G-11",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P10",
+      "asset_id": "SHOT-W13-G-12",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P11",
+      "asset_id": "SHOT-W13-C-01",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P11",
+      "asset_id": "SHOT-W13-C-02",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P11",
+      "asset_id": "SHOT-W13-C-03",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P12",
+      "asset_id": "SHOT-W13-C-05",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P12",
+      "asset_id": "SHOT-W13-C-06",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "DK_candidate_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P12",
+      "asset_id": "SHOT-W13-C-07",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "DK_candidate_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P13",
+      "asset_id": "SHOT-W13-C-04",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P13",
+      "asset_id": "SHOT-W13-C-08",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P14",
+      "asset_id": "SHOT-W13-C-09",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "DK_candidate_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P14",
+      "asset_id": "SHOT-W13-C-10",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P15",
+      "asset_id": "SHOT-W13-C-11",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "DK_candidate_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P15",
+      "asset_id": "SHOT-W13-C-12",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "DK_candidate_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P15",
+      "asset_id": "SHOT-W13-C-14",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P16",
+      "asset_id": "SHOT-W13-A-01",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P16",
+      "asset_id": "SHOT-W13-A-02",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P17",
+      "asset_id": "SHOT-W13-A-03",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P17",
+      "asset_id": "SHOT-W13-A-04",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P17",
+      "asset_id": "SHOT-W13-A-05",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P18",
+      "asset_id": "SHOT-W13-A-06",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P18",
+      "asset_id": "SHOT-W13-A-07",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P18",
+      "asset_id": "SHOT-W13-A-09",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P18",
+      "asset_id": "SHOT-W13-A-10",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P19",
+      "asset_id": "SHOT-W13-A-11",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P19",
+      "asset_id": "SHOT-W13-A-12",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P19",
+      "asset_id": "SHOT-W13-A-13",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P20",
+      "asset_id": "SHOT-W13-D-01",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P20",
+      "asset_id": "SHOT-W13-D-02",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P20",
+      "asset_id": "SHOT-W13-D-03",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P21",
+      "asset_id": "SHOT-W13-D-05",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P21",
+      "asset_id": "SHOT-W13-D-06",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P22",
+      "asset_id": "SHOT-W13-D-07",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P22",
+      "asset_id": "SHOT-W13-D-08",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P22",
+      "asset_id": "SHOT-W13-D-09",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P23",
+      "asset_id": "SHOT-W13-D-10",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P23",
+      "asset_id": "SHOT-W13-D-11",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P23",
+      "asset_id": "SHOT-W13-D-12",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P24",
+      "asset_id": "SHOT-W13-E-01",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P24",
+      "asset_id": "SHOT-W13-E-02",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P24",
+      "asset_id": "SHOT-W13-E-03",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P25",
+      "asset_id": "SHOT-W13-E-04",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P25",
+      "asset_id": "SHOT-W13-E-05",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P25",
+      "asset_id": "SHOT-W13-E-06",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P26",
+      "asset_id": "SHOT-W13-E-07",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P26",
+      "asset_id": "SHOT-W13-E-08",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P26",
+      "asset_id": "SHOT-W13-E-09",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P27",
+      "asset_id": "SHOT-W13-E-11",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P27",
+      "asset_id": "SHOT-W13-E-12",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P27",
+      "asset_id": "SHOT-W13-E-14",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P28",
+      "asset_id": "SHOT-W13-B-01",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P28",
+      "asset_id": "SHOT-W13-B-03",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P28",
+      "asset_id": "SHOT-W13-B-04",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P28",
+      "asset_id": "SHOT-W13-B-05",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-06",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-10",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-11",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-12",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P31",
+      "asset_id": "W13-P31-PORTRAIT-1",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P20",
+          "shot_id": "SHOT-W13-D-01",
+          "panel_id": "W13-P20-V01"
+        },
+        {
+          "folio_id": "W13-P21",
+          "shot_id": "SHOT-W13-D-05",
+          "panel_id": "W13-P21-V01"
+        },
+        {
+          "folio_id": "W13-P22",
+          "shot_id": "SHOT-W13-D-07",
+          "panel_id": "W13-P22-V01"
+        },
+        {
+          "folio_id": "W13-P22",
+          "shot_id": "SHOT-W13-D-08",
+          "panel_id": "W13-P22-V02"
+        },
+        {
+          "folio_id": "W13-P22",
+          "shot_id": "SHOT-W13-D-09",
+          "panel_id": "W13-P22-V03"
+        },
+        {
+          "folio_id": "W13-P23",
+          "shot_id": "SHOT-W13-D-10",
+          "panel_id": "W13-P23-V01"
+        },
+        {
+          "folio_id": "W13-P23",
+          "shot_id": "SHOT-W13-D-11",
+          "panel_id": "W13-P23-V02"
+        },
+        {
+          "folio_id": "W13-P23",
+          "shot_id": "SHOT-W13-D-12",
+          "panel_id": "W13-P23-V03"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P31",
+      "asset_id": "W13-P31-PORTRAIT-2",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P17",
+          "shot_id": "SHOT-W13-A-04",
+          "panel_id": "W13-P17-V02"
+        },
+        {
+          "folio_id": "W13-P17",
+          "shot_id": "SHOT-W13-A-05",
+          "panel_id": "W13-P17-V03"
+        },
+        {
+          "folio_id": "W13-P18",
+          "shot_id": "SHOT-W13-A-09",
+          "panel_id": "W13-P18-V03"
+        },
+        {
+          "folio_id": "W13-P19",
+          "shot_id": "SHOT-W13-A-11",
+          "panel_id": "W13-P19-V01"
+        },
+        {
+          "folio_id": "W13-P19",
+          "shot_id": "SHOT-W13-A-12",
+          "panel_id": "W13-P19-V02"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P31",
+      "asset_id": "W13-P31-PORTRAIT-3",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P20",
+          "shot_id": "SHOT-W13-D-01",
+          "panel_id": "W13-P20-V01"
+        },
+        {
+          "folio_id": "W13-P20",
+          "shot_id": "SHOT-W13-D-03",
+          "panel_id": "W13-P20-V03"
+        },
+        {
+          "folio_id": "W13-P21",
+          "shot_id": "SHOT-W13-D-05",
+          "panel_id": "W13-P21-V01"
+        },
+        {
+          "folio_id": "W13-P21",
+          "shot_id": "SHOT-W13-D-06",
+          "panel_id": "W13-P21-V02"
+        },
+        {
+          "folio_id": "W13-P22",
+          "shot_id": "SHOT-W13-D-07",
+          "panel_id": "W13-P22-V01"
+        },
+        {
+          "folio_id": "W13-P22",
+          "shot_id": "SHOT-W13-D-08",
+          "panel_id": "W13-P22-V02"
+        },
+        {
+          "folio_id": "W13-P22",
+          "shot_id": "SHOT-W13-D-09",
+          "panel_id": "W13-P22-V03"
+        },
+        {
+          "folio_id": "W13-P23",
+          "shot_id": "SHOT-W13-D-10",
+          "panel_id": "W13-P23-V01"
+        },
+        {
+          "folio_id": "W13-P23",
+          "shot_id": "SHOT-W13-D-12",
+          "panel_id": "W13-P23-V03"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P31",
+      "asset_id": "W13-P31-PORTRAIT-4",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+          "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P24",
+          "shot_id": "SHOT-W13-E-01",
+          "panel_id": "W13-P24-V01"
+        },
+        {
+          "folio_id": "W13-P25",
+          "shot_id": "SHOT-W13-E-04",
+          "panel_id": "W13-P25-V01"
+        },
+        {
+          "folio_id": "W13-P25",
+          "shot_id": "SHOT-W13-E-06",
+          "panel_id": "W13-P25-V03"
+        },
+        {
+          "folio_id": "W13-P26",
+          "shot_id": "SHOT-W13-E-07",
+          "panel_id": "W13-P26-V01"
+        },
+        {
+          "folio_id": "W13-P26",
+          "shot_id": "SHOT-W13-E-08",
+          "panel_id": "W13-P26-V02"
+        },
+        {
+          "folio_id": "W13-P26",
+          "shot_id": "SHOT-W13-E-09",
+          "panel_id": "W13-P26-V03"
+        },
+        {
+          "folio_id": "W13-P27",
+          "shot_id": "SHOT-W13-E-12",
+          "panel_id": "W13-P27-V02"
+        },
+        {
+          "folio_id": "W13-P27",
+          "shot_id": "SHOT-W13-E-14",
+          "panel_id": "W13-P27-V03"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P31",
+      "asset_id": "W13-P31-PORTRAIT-5",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P11",
+          "shot_id": "SHOT-W13-C-01",
+          "panel_id": "W13-P11-V01"
+        },
+        {
+          "folio_id": "W13-P11",
+          "shot_id": "SHOT-W13-C-03",
+          "panel_id": "W13-P11-V03"
+        },
+        {
+          "folio_id": "W13-P13",
+          "shot_id": "SHOT-W13-C-08",
+          "panel_id": "W13-P13-V02"
+        },
+        {
+          "folio_id": "W13-P14",
+          "shot_id": "SHOT-W13-C-09",
+          "panel_id": "W13-P14-V01"
+        },
+        {
+          "folio_id": "W13-P15",
+          "shot_id": "SHOT-W13-C-12",
+          "panel_id": "W13-P15-V02"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P31",
+      "asset_id": "W13-P31-PORTRAIT-6",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "DK_candidate_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P12",
+          "shot_id": "SHOT-W13-C-06",
+          "panel_id": "W13-P12-V02"
+        },
+        {
+          "folio_id": "W13-P12",
+          "shot_id": "SHOT-W13-C-07",
+          "panel_id": "W13-P12-V03"
+        },
+        {
+          "folio_id": "W13-P14",
+          "shot_id": "SHOT-W13-C-09",
+          "panel_id": "W13-P14-V01"
+        },
+        {
+          "folio_id": "W13-P15",
+          "shot_id": "SHOT-W13-C-11",
+          "panel_id": "W13-P15-V01"
+        },
+        {
+          "folio_id": "W13-P15",
+          "shot_id": "SHOT-W13-C-12",
+          "panel_id": "W13-P15-V02"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P32",
+      "asset_id": "W13-P32-PORTRAIT-1",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P06",
+          "shot_id": "SHOT-W13-G-04",
+          "panel_id": "W13-P06-V01"
+        },
+        {
+          "folio_id": "W13-P06",
+          "shot_id": "SHOT-W13-G-05",
+          "panel_id": "W13-P06-V02"
+        },
+        {
+          "folio_id": "W13-P07",
+          "shot_id": "SHOT-W13-G-06",
+          "panel_id": "W13-P07-V01"
+        },
+        {
+          "folio_id": "W13-P08",
+          "shot_id": "SHOT-W13-G-08",
+          "panel_id": "W13-P08-V01"
+        },
+        {
+          "folio_id": "W13-P09",
+          "shot_id": "SHOT-W13-G-09",
+          "panel_id": "W13-P09-V01"
+        },
+        {
+          "folio_id": "W13-P09",
+          "shot_id": "SHOT-W13-G-11",
+          "panel_id": "W13-P09-V03"
+        },
+        {
+          "folio_id": "W13-P10",
+          "shot_id": "SHOT-W13-G-12",
+          "panel_id": "W13-P10-V01"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P32",
+      "asset_id": "W13-P32-PORTRAIT-2",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P16",
+          "shot_id": "SHOT-W13-A-01",
+          "panel_id": "W13-P16-V01"
+        },
+        {
+          "folio_id": "W13-P16",
+          "shot_id": "SHOT-W13-A-02",
+          "panel_id": "W13-P16-V02"
+        },
+        {
+          "folio_id": "W13-P18",
+          "shot_id": "SHOT-W13-A-06",
+          "panel_id": "W13-P18-V01"
+        },
+        {
+          "folio_id": "W13-P18",
+          "shot_id": "SHOT-W13-A-07",
+          "panel_id": "W13-P18-V02"
+        },
+        {
+          "folio_id": "W13-P18",
+          "shot_id": "SHOT-W13-A-09",
+          "panel_id": "W13-P18-V03"
+        },
+        {
+          "folio_id": "W13-P19",
+          "shot_id": "SHOT-W13-A-12",
+          "panel_id": "W13-P19-V02"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P32",
+      "asset_id": "W13-P32-PORTRAIT-3",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P04",
+          "shot_id": "SHOT-W13-G-01",
+          "panel_id": "W13-P04-V01"
+        },
+        {
+          "folio_id": "W13-P04",
+          "shot_id": "SHOT-W13-G-02",
+          "panel_id": "W13-P04-V02"
+        },
+        {
+          "folio_id": "W13-P05",
+          "shot_id": "SHOT-W13-G-03",
+          "panel_id": "W13-P05-V01"
+        },
+        {
+          "folio_id": "W13-P07",
+          "shot_id": "SHOT-W13-G-06",
+          "panel_id": "W13-P07-V01"
+        },
+        {
+          "folio_id": "W13-P07",
+          "shot_id": "SHOT-W13-G-07",
+          "panel_id": "W13-P07-V02"
+        },
+        {
+          "folio_id": "W13-P08",
+          "shot_id": "SHOT-W13-G-08",
+          "panel_id": "W13-P08-V01"
+        },
+        {
+          "folio_id": "W13-P09",
+          "shot_id": "SHOT-W13-G-09",
+          "panel_id": "W13-P09-V01"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P32",
+      "asset_id": "W13-P32-PORTRAIT-4",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P24",
+          "shot_id": "SHOT-W13-E-01",
+          "panel_id": "W13-P24-V01"
+        },
+        {
+          "folio_id": "W13-P24",
+          "shot_id": "SHOT-W13-E-02",
+          "panel_id": "W13-P24-V02"
+        },
+        {
+          "folio_id": "W13-P24",
+          "shot_id": "SHOT-W13-E-03",
+          "panel_id": "W13-P24-V03"
+        },
+        {
+          "folio_id": "W13-P25",
+          "shot_id": "SHOT-W13-E-05",
+          "panel_id": "W13-P25-V02"
+        },
+        {
+          "folio_id": "W13-P25",
+          "shot_id": "SHOT-W13-E-06",
+          "panel_id": "W13-P25-V03"
+        },
+        {
+          "folio_id": "W13-P26",
+          "shot_id": "SHOT-W13-E-07",
+          "panel_id": "W13-P26-V01"
+        },
+        {
+          "folio_id": "W13-P26",
+          "shot_id": "SHOT-W13-E-08",
+          "panel_id": "W13-P26-V02"
+        },
+        {
+          "folio_id": "W13-P26",
+          "shot_id": "SHOT-W13-E-09",
+          "panel_id": "W13-P26-V03"
+        },
+        {
+          "folio_id": "W13-P27",
+          "shot_id": "SHOT-W13-E-11",
+          "panel_id": "W13-P27-V01"
+        },
+        {
+          "folio_id": "W13-P27",
+          "shot_id": "SHOT-W13-E-12",
+          "panel_id": "W13-P27-V02"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P32",
+      "asset_id": "W13-P32-PORTRAIT-5",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P28",
+          "shot_id": "SHOT-W13-B-01",
+          "panel_id": "W13-P28-V01"
+        },
+        {
+          "folio_id": "W13-P28",
+          "shot_id": "SHOT-W13-B-03",
+          "panel_id": "W13-P28-V02"
+        },
+        {
+          "folio_id": "W13-P28",
+          "shot_id": "SHOT-W13-B-05",
+          "panel_id": "W13-P28-V04"
+        },
+        {
+          "folio_id": "W13-P29",
+          "shot_id": "SHOT-W13-B-06",
+          "panel_id": "W13-P29-V01"
+        },
+        {
+          "folio_id": "W13-P29",
+          "shot_id": "SHOT-W13-B-10",
+          "panel_id": "W13-P29-V02"
+        },
+        {
+          "folio_id": "W13-P29",
+          "shot_id": "SHOT-W13-B-12",
+          "panel_id": "W13-P29-V04"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P32",
+      "asset_id": "W13-P32-PORTRAIT-6",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P28",
+          "shot_id": "SHOT-W13-B-01",
+          "panel_id": "W13-P28-V01"
+        },
+        {
+          "folio_id": "W13-P28",
+          "shot_id": "SHOT-W13-B-04",
+          "panel_id": "W13-P28-V03"
+        },
+        {
+          "folio_id": "W13-P28",
+          "shot_id": "SHOT-W13-B-05",
+          "panel_id": "W13-P28-V04"
+        },
+        {
+          "folio_id": "W13-P29",
+          "shot_id": "SHOT-W13-B-10",
+          "panel_id": "W13-P29-V02"
+        },
+        {
+          "folio_id": "W13-P29",
+          "shot_id": "SHOT-W13-B-12",
+          "panel_id": "W13-P29-V04"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P34",
+      "asset_id": "W13-P34-BOOK-CLOSURE",
+      "mode": "OWNER_APPROVED_BOOK_ASSET_OR_NEW_COMMISSION_AFTER_AUTHORITY",
+      "subjects": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "ref": "production/week-13-pittsys-book-20261202",
+          "blob": "2e2f0b52d7aba70c31227c36335546fe500be8c3"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P36",
+      "asset_id": "W13-P36-PREVIEW",
+      "mode": "NEW_COMMISSION_AFTER_AUTHORITY",
+      "subjects": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": [
+        {
+          "path": "memo-os/week-13/preproduction/W13_P36_WEEK14_GOTW_PREVIEW_PACKET_20261208.json",
+          "venue": "LOC-SLOB-FOOTHILL-CAMP"
+        }
+      ],
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P37",
+      "asset_id": "W13-P37-CLOSING-MOTIFS",
+      "mode": "ACCEPTED_PANEL_COMPOSITE_OR_APPROVED_ART",
+      "subjects": [],
+      "source_dependencies": [
+        {
+          "folio_id": "W13-P15",
+          "panel_ids": [
+            "W13-P15-V01",
+            "W13-P15-V02",
+            "W13-P15-V03"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        },
+        {
+          "folio_id": "W13-P10",
+          "panel_ids": [
+            "W13-P10-V01"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        },
+        {
+          "folio_id": "W13-P19",
+          "panel_ids": [
+            "W13-P19-V01",
+            "W13-P19-V02",
+            "W13-P19-V03"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        },
+        {
+          "folio_id": "W13-P23",
+          "panel_ids": [
+            "W13-P23-V01",
+            "W13-P23-V02",
+            "W13-P23-V03"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        },
+        {
+          "folio_id": "W13-P29",
+          "panel_ids": [
+            "W13-P29-V01",
+            "W13-P29-V02",
+            "W13-P29-V03",
+            "W13-P29-V04"
+          ],
+          "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+        }
+      ],
+      "render_eligible": false
+    }
+  ],
+  "alternate_asset_slots": [
+    {
+      "folio_id": "W13-P10",
+      "asset_id": "SHOT-W13-G-13",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+          "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P10",
+      "asset_id": "SHOT-W13-G-14",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P10",
+      "asset_id": "SHOT-W13-G-15",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P11",
+      "asset_id": "SHOT-W13-C-15",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P15",
+      "asset_id": "SHOT-W13-C-13",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P18",
+      "asset_id": "SHOT-W13-A-08",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P19",
+      "asset_id": "SHOT-W13-A-14",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P19",
+      "asset_id": "SHOT-W13-A-15",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P20",
+      "asset_id": "SHOT-W13-D-04",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P23",
+      "asset_id": "SHOT-W13-D-13",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P23",
+      "asset_id": "SHOT-W13-D-14",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P23",
+      "asset_id": "SHOT-W13-D-15",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P27",
+      "asset_id": "SHOT-W13-E-10",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P27",
+      "asset_id": "SHOT-W13-E-13",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P27",
+      "asset_id": "SHOT-W13-E-15",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P28",
+      "asset_id": "SHOT-W13-B-02",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-07",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-08",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-09",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-13",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "subject_slot": "SUBJECT-01",
+          "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "subject_slot": "SUBJECT-02",
+          "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "DK_candidate_sha256": null,
+          "provider_mount_receipt": null
+        }
+      ],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-14",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    },
+    {
+      "folio_id": "W13-P29",
+      "asset_id": "SHOT-W13-B-15",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "source_dependencies": null,
+      "render_eligible": false
+    }
+  ],
+  "totals": {
+    "presentation_files_verified": 12,
+    "original_sources_verified": 4,
+    "narrative_slots": 68,
+    "support_slots": 17,
+    "alternates": 22,
+    "selected_subject_assignments": 98,
+    "primary_promotions": 0,
+    "provider_mounts": 0
+  },
+  "provider_negotiation": {
+    "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+    "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+  },
+  "limit": "Candidate transport and subject-slot plan, not provider observation. Old DK source barred; no primary promotion or generation. Existing approved same-issue portrait reuse still depends on accepted assets.",
+  "bullpen_review": {
+    "consultations": [
+      {
+        "slug": "the_architect",
+        "response": "The system processed 12 presentation files and 4 sources, identifying 68 narrative and 17 support assets. 22 alternatives were mapped, and 98 subject assignments were validated. Corruption/swap tests passed, revealing residual dependencies and the disposition of native renderer registration."
+      },
+      {
+        "slug": "the_librarian",
+        "response": "Assessment: 12 presentation files and 4 original sources verified, with 68 narrative and 17 support assets. 22 alternatives mapped, 98 subject assignments confirmed. Residual dependency: Native renderer route; independent approval required prior to primary promotion, pending capability negotiation."
+      },
+      {
+        "slug": "the_umpire",
+        "response": "Confirmation: 12 presentation files and 4 original sources verified. Narrative and support assets exist, with 22 alternatives mapped and 98 subject assignments. Route registered, capability negotiation untested. Dependency: Residual reliance on original assets; disposition: Candidate evaluation authorized, primary promotion pending independent approval."
+      }
+    ],
+    "inventory": {
+      "status": "succeeded",
+      "output": {
+        "expectedCount": 107,
+        "observedCount": 107,
+        "missing": [],
+        "unexpected": [],
+        "duplicates": [],
+        "aligned": true
+      }
+    }
+  },
+  "review_limit": "Umpire advisory said negotiation untested; actual existing function executed and returned CAPABILITY_EVIDENCE_UNPROVEN. No independent primary approval granted. Asset slots are commissions, not generated images.",
+  "existing_PR_353_independent_reviews": 0
+}
