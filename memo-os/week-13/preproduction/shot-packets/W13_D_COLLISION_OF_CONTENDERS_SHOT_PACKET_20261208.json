@@ -1,0 +1,1856 @@
+{
+  "status": "MATCHUP_REVIEW_PACKET_SOURCE_BOUND_NOT_RENDER_AUTHORITY",
+  "date": "2026-12-08",
+  "feature": "D",
+  "title": "Collision of Contenders",
+  "source_blobs": {
+    "W13_90_SHOT_PRODUCTION_REGISTER_20261208.json": "5d600b92fefd4737e15469f13382fb24d40d1aa2",
+    "W13_NUMBERED_FOLIO_REVIEW_REGISTER_20261208.json": "99ffd8845348b47b865ea0a990ce42aba3dfe03d",
+    "W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json": "b20549b70fa767200af5b68cc172080ef2836f18",
+    "W13_REFERENCE_SOURCE_RECOVERY_20261208.json": "a85b08e51e4ce2ec9827e3932bab2cc773a3f576",
+    "W13_CINEMATIC_PAGE_CANDIDATE_PACKETS_V1.json": "c2d0a6390cb52b57f4e54baa18691505df607a10",
+    "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json": "62c28194e97f4f88e065634b3777eb8686fc8f58"
+  },
+  "location": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+  "existing_parent": "LOC-SLOB-FOOTHILL-CAMP",
+  "location_status": "CANDIDATE_NOT_PROMOTED",
+  "football_result": [
+    "Slob on my Dobb",
+    205.18,
+    "Dr. Duckhook",
+    150.76
+  ],
+  "football_context": "All ten Slob starters reached double figures. Josh Allen 28.48, Christian McCaffrey 26.30 and Bucky Irving 23.80 combined for 78.58. Duckhook's Matthew Golden 26.60 and Jahmyr Gibbs 25.20 combined for 51.80. Trey Smack 18.00 was a starter; Rome Odunze 34.90 was bench only.",
+  "manuscript_handoff": {
+    "turn": "The visitor had not come to accept the September result a second time without argument. He answered with the precision of someone accustomed to difficult lies. The host's advantage accumulated across the yard, as the chair moved from its original place and came to rest. Duckhook could still make a good contest; Slob made it an exceptional one.",
+    "aftermath": "The chair stayed at the camp. The next visitor would be Red Leopards, and Slob would have a fifth consecutive victory behind him. Duckhook could leave with his place in the seven safe on record; Chili would receive a contender, not a defeated mascot.",
+    "implication": "Slob 9–4, five wins in succession, 2099.27 PF, seed 2. Duckhook 8–5, seed 4, safe on record. Red at Slob (P36 GOTW), Duckhook at Chili."
+  },
+  "published_page_order": [
+    {
+      "folio_id": "W13-P20",
+      "source_job": "W13-D-01",
+      "exact_copy": "The first thing Dr. Duckhook saw at the foothill camp was a chair set out for him. The second was Slob on my Dobb standing beside it. A courtesy visit had never required quite so much open ground.",
+      "copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+      "primary": "SHOT-W13-D-01",
+      "alternates": [
+        "SHOT-W13-D-02",
+        "SHOT-W13-D-03",
+        "SHOT-W13-D-04"
+      ],
+      "score_overlay": null,
+      "football_strip": null
+    },
+    {
+      "folio_id": "W13-P21",
+      "source_job": "W13-D-02",
+      "exact_copy": "“Thought you might want to sit down before this one.” “I generally prefer the clubhouse.” September had belonged to Slob by 71.95. Both now had eight wins. Duckhook had just posted his season high; Slob had won four straight.",
+      "copy_sha256": "8954ca949ebfde40a7a2921c7de9ba0fb4c8b87f3307b68da335c03a495b9157",
+      "primary": "SHOT-W13-D-05",
+      "alternates": [
+        "SHOT-W13-D-06"
+      ],
+      "score_overlay": null,
+      "football_strip": null
+    },
+    {
+      "folio_id": "W13-P22",
+      "source_job": "W13-D-03",
+      "exact_copy": "The chair slid across the yard. Duckhook answered with precision; Slob answered again. The visitor was good. The host was relentless.",
+      "copy_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+      "primary": "SHOT-W13-D-09",
+      "alternates": [
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-08"
+      ],
+      "score_overlay": null,
+      "football_strip": "All ten Slob starters reached double figures. Golden 26.60 + Gibbs 25.20 = 51.80 in defeat."
+    },
+    {
+      "folio_id": "W13-P23",
+      "source_job": "W13-D-05S",
+      "exact_copy": "Slob set the chair upright. “Now you can sit.” Duckhook inspected it. “Terrible service.” He accepted a hand up. Fifth straight victory for the host. Red would be the next visitor; Duckhook had Chili ahead.",
+      "copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+      "primary": "SHOT-W13-D-12",
+      "alternates": [
+        "SHOT-W13-D-10",
+        "SHOT-W13-D-11",
+        "SHOT-W13-D-13",
+        "SHOT-W13-D-14",
+        "SHOT-W13-D-15"
+      ],
+      "score_overlay": [
+        "Slob on my Dobb",
+        205.18,
+        "Dr. Duckhook",
+        150.76
+      ],
+      "football_strip": null
+    }
+  ],
+  "coverage_order_rule": "Stable shot IDs identify coverage, not a mandated timeline. Publish only primary page candidates in folio order; alternatives/reserves are reviewed before use. Any extra cast requires explicit folio variation.",
+  "specialist_enforcement": [
+    {
+      "specialist": "Doug Chiang",
+      "domain": "production_design",
+      "shot_ids": [
+        "SHOT-W13-D-01",
+        "SHOT-W13-D-02",
+        "SHOT-W13-D-04",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-08",
+        "SHOT-W13-D-10",
+        "SHOT-W13-D-11",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-15"
+      ],
+      "criterion": "Chair, timber shelter and rack stable; ordinary guest seat never becomes championship trophy.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Dylan Cole",
+      "domain": "environment_design",
+      "shot_ids": [
+        "SHOT-W13-D-01",
+        "SHOT-W13-D-03",
+        "SHOT-W13-D-04",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-14",
+        "SHOT-W13-D-15"
+      ],
+      "criterion": "Road, shelter and foothill ridge remain fixed; do not turn camp into country club.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Joe Letteri",
+      "domain": "character_vfx",
+      "shot_ids": [
+        "SHOT-W13-D-03",
+        "SHOT-W13-D-04",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-06",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-10",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-13"
+      ],
+      "criterion": "Slob massive heavyset human per approved presentation; Duckhook white duck golfer. Older appearance and driver-arm conflicts need exact source review.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Ngila Dickson",
+      "domain": "costume",
+      "shot_ids": [
+        "SHOT-W13-D-03",
+        "SHOT-W13-D-04",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-06",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-10",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-13"
+      ],
+      "criterion": "Overalls, cap, golf attire and props maintain same state; no invented horns or merged identity.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Andy Serkis",
+      "domain": "performance",
+      "shot_ids": [
+        "SHOT-W13-D-01",
+        "SHOT-W13-D-03",
+        "SHOT-W13-D-04",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-06",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-10",
+        "SHOT-W13-D-11",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-13"
+      ],
+      "criterion": "Dry humor and voluntary hand-up, not desperation; host controls result without humiliation.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Rob Alonzo",
+      "domain": "stunt_blocking",
+      "shot_ids": [
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-08",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-10",
+        "SHOT-W13-D-12"
+      ],
+      "criterion": "Non-graphic staged rivalry, no practical combat choreography; chair displaced without permanent injury.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "James Baxter",
+      "domain": "pose_silhouette",
+      "shot_ids": [
+        "SHOT-W13-D-03",
+        "SHOT-W13-D-04",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-06",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-10",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-13"
+      ],
+      "criterion": "Both silhouettes and offered hand legible; no duck-bill or host anatomy distortion.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Frank Masi",
+      "domain": "unit_stills",
+      "shot_ids": [
+        "SHOT-W13-D-01",
+        "SHOT-W13-D-02",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-08",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-11",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-13",
+        "SHOT-W13-D-15"
+      ],
+      "criterion": "Four primary moments include chair start, banter, pressure and reset/hand-up; payoff reads without caption.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "John Knoll",
+      "domain": "vfx_pipeline",
+      "shot_ids": [
+        "SHOT-W13-D-02",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-08",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-10",
+        "SHOT-W13-D-11",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-13"
+      ],
+      "criterion": "Use same yard plate and explicit chair state; no generated exact data or actual render mount claim.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Jill Bogdanowicz",
+      "domain": "color_finishing",
+      "shot_ids": [
+        "SHOT-W13-D-01",
+        "SHOT-W13-D-03",
+        "SHOT-W13-D-04",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-08",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-14"
+      ],
+      "criterion": "Consistent overcast winter earth and feather contrast; no unsupported shift to night.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Thelma Schoonmaker",
+      "domain": "editing",
+      "shot_ids": [
+        "SHOT-W13-D-01",
+        "SHOT-W13-D-02",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-06",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-08",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-10",
+        "SHOT-W13-D-11",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-13",
+        "SHOT-W13-D-14",
+        "SHOT-W13-D-15"
+      ],
+      "criterion": "Four folios in order; P23 stays result payoff; reserve empty-chair bridge is not another page or preview result.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Randy Thom",
+      "domain": "sound_motion",
+      "shot_ids": [
+        "SHOT-W13-D-01",
+        "SHOT-W13-D-02",
+        "SHOT-W13-D-03",
+        "SHOT-W13-D-05",
+        "SHOT-W13-D-07",
+        "SHOT-W13-D-08",
+        "SHOT-W13-D-09",
+        "SHOT-W13-D-11",
+        "SHOT-W13-D-12",
+        "SHOT-W13-D-14",
+        "SHOT-W13-D-15"
+      ],
+      "criterion": "Chair scrape and settling dust are implied visually; no audio asset or actual staged performance.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    }
+  ],
+  "inklings_protected_choices": [
+    "Host's invitation and visitor's golf humor establish rivalry between legitimate contenders; Slob's broad scoring advantage drives fictional pressure.",
+    "Chair upright → displaced → reset. Offered hand and Duckhook accepting it preserve dignity; neither permanently injured.",
+    "P23 bridges to P36 Red at Slob without inventing Week 14 result or showing Red arriving early."
+  ],
+  "reference_gates": {
+    "characters": [
+      {
+        "id": "CHAR-JORDAN-HOLLINGSHEAD",
+        "source_name": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+        "expected_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+        "provider_mount": false,
+        "state": "MISSING_EXACT_SOURCE_BYTES"
+      },
+      {
+        "id": "CHAR-ZACH-WILSON",
+        "source_name": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+        "expected_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+        "provider_mount": false,
+        "state": "MISSING_EXACT_SOURCE_BYTES"
+      }
+    ],
+    "atlas": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion",
+    "scope": "No new world or character promotion."
+  },
+  "shot_contracts": [
+    {
+      "shot_id": "SHOT-W13-D-01",
+      "sequence_order": 1,
+      "folio_id": "W13-P20",
+      "existing_candidate_id": "W13-D-01",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "environmental wide",
+        "virtual_lens_mm_equivalent": 28,
+        "position_and_axis": "Road entrance looking across yard",
+        "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+      },
+      "decisive_instant": "Duckhook arrives to chair and Slob waiting",
+      "composition": {
+        "foreground": "Packed earth",
+        "midground": "chair and two rivals",
+        "background": "shelter, ridge",
+        "focal_hierarchy": "Host welcomes visitor into contest",
+        "text_safe_region": "upper sky"
+      },
+      "continuity": {
+        "state_in_out": "Chair upright; gear rack unchanged",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Host welcomes visitor into contest",
+      "implied_motion": "Cool breeze across yard",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Chair, shelter and rack remain fixed design anchors; chair is guest seat, not championship trophy."
+        },
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Keep foothill ridge, entrance road and shelter geography; no country club substitution or invented new route."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Chair at beginning and reset at finale give distinct decisive frames; hand-up visible at payoff."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Andy Serkis",
+        "Frank Masi",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-02",
+      "sequence_order": 2,
+      "folio_id": "W13-P20",
+      "existing_candidate_id": "W13-D-01",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "insert",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "Chair-height looking toward shelter",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Ordinary chair waits in center of yard",
+      "composition": {
+        "foreground": "Chair seat",
+        "midground": "worn earth",
+        "background": "timber post",
+        "focal_hierarchy": "Plant recurring prop",
+        "text_safe_region": "upper corner"
+      },
+      "continuity": {
+        "state_in_out": "Chair upright",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Plant recurring prop",
+      "implied_motion": "Static",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Doug Chiang",
+        "Frank Masi",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Chair, shelter and rack remain fixed design anchors; chair is guest seat, not championship trophy."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Chair at beginning and reset at finale give distinct decisive frames; hand-up visible at payoff."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Four folios; build pressure rather than arbitrary action; tie P23 to P36 Red visit without future result."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Frank Masi",
+        "John Knoll",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-03",
+      "sequence_order": 3,
+      "folio_id": "W13-P20",
+      "existing_candidate_id": "W13-D-01",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium long",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "From shelter toward road entrance",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Duckhook enters with measured expression",
+      "composition": {
+        "foreground": "Road verge",
+        "midground": "white-feathered golfer",
+        "background": "chair ahead",
+        "focal_hierarchy": "Visitor's credibility",
+        "text_safe_region": "lower band"
+      },
+      "continuity": {
+        "state_in_out": "Current golf attire intact",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Visitor's credibility",
+      "implied_motion": "Unhurried approach",
+      "cast": [
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Joe Letteri",
+          "criterion": "Slob massive heavyset human approved presentation; Duckhook anthropomorphic white duck with bill, golf identity; driver-arm subject to reference."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "criterion": "Slob overalls/cap/keg identity, no invented horns; Duckhook current golf attire and prop continuity."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Slob's hospitality becomes authority, Duckhook retains dry humor; accepted hand is dignity, not desperation."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter",
+        "Jill Bogdanowicz",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-04",
+      "sequence_order": 4,
+      "folio_id": "W13-P20",
+      "existing_candidate_id": "W13-D-01",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium portrait",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Chair side looking toward Slob",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Slob waits in his own camp",
+      "composition": {
+        "foreground": "Chair edge",
+        "midground": "heavyset host",
+        "background": "shelter",
+        "focal_hierarchy": "Host grounded in place",
+        "text_safe_region": "upper ridge"
+      },
+      "continuity": {
+        "state_in_out": "Approved overalls/cap silhouette, no invented horns",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Host grounded in place",
+      "implied_motion": "Still stance",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "James Baxter"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Joe Letteri",
+          "criterion": "Slob massive heavyset human approved presentation; Duckhook anthropomorphic white duck with bill, golf identity; driver-arm subject to reference."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "criterion": "Slob overalls/cap/keg identity, no invented horns; Duckhook current golf attire and prop continuity."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Separate silhouettes, hands and props readable; don't merge duck bill or host anatomy."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter",
+        "Jill Bogdanowicz"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-05",
+      "sequence_order": 5,
+      "folio_id": "W13-P21",
+      "existing_candidate_id": "W13-D-02",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium two-shot",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Eye-level side of established chair axis",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Host offers seat; visitor answers dryly",
+      "composition": {
+        "foreground": "Chair",
+        "midground": "Slob and Duckhook",
+        "background": "timber shelter",
+        "focal_hierarchy": "Competitive banter",
+        "text_safe_region": "lower parchment band"
+      },
+      "continuity": {
+        "state_in_out": "Chair upright; both intact",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Competitive banter",
+      "implied_motion": "Subtle opposed gestures",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Andy Serkis",
+        "James Baxter",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Slob's hospitality becomes authority, Duckhook retains dry humor; accepted hand is dignity, not desperation."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Separate silhouettes, hands and props readable; don't merge duck bill or host anatomy."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Chair at beginning and reset at finale give distinct decisive frames; hand-up visible at payoff."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "8954ca949ebfde40a7a2921c7de9ba0fb4c8b87f3307b68da335c03a495b9157",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "Rob Alonzo",
+        "James Baxter",
+        "Frank Masi",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-06",
+      "sequence_order": 6,
+      "folio_id": "W13-P21",
+      "existing_candidate_id": "W13-D-02",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "reverse medium",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "Over host shoulder, no axis crossing confusion",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Duckhook's unimpressed reply",
+      "composition": {
+        "foreground": "Slob shoulder",
+        "midground": "duck bill and golf attire",
+        "background": "chair",
+        "focal_hierarchy": "Visitor's voice and composure",
+        "text_safe_region": "lower corner"
+      },
+      "continuity": {
+        "state_in_out": "No physical contact; chair unchanged",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Visitor's voice and composure",
+      "implied_motion": "Measured head turn",
+      "cast": [
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Ngila Dickson",
+          "criterion": "Slob overalls/cap/keg identity, no invented horns; Duckhook current golf attire and prop continuity."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Slob's hospitality becomes authority, Duckhook retains dry humor; accepted hand is dignity, not desperation."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Separate silhouettes, hands and props readable; don't merge duck bill or host anatomy."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "8954ca949ebfde40a7a2921c7de9ba0fb4c8b87f3307b68da335c03a495b9157",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-07",
+      "sequence_order": 7,
+      "folio_id": "W13-P22",
+      "existing_candidate_id": "W13-D-03",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "wide",
+        "virtual_lens_mm_equivalent": 28,
+        "position_and_axis": "Yard-side view along same shelter axis",
+        "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+      },
+      "decisive_instant": "Contest intensifies with chair in view",
+      "composition": {
+        "foreground": "Chair",
+        "midground": "separated rival silhouettes",
+        "background": "gear rack",
+        "focal_hierarchy": "Environmental coverage alternative",
+        "text_safe_region": "upper sky"
+      },
+      "continuity": {
+        "state_in_out": "Chair begins upright, later displaced",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Environmental coverage alternative",
+      "implied_motion": "Dust and broad fictional motion",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Dylan Cole",
+        "Rob Alonzo",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Keep foothill ridge, entrance road and shelter geography; no country club substitution or invented new route."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "criterion": "Broad non-graphic action staging; chair displaced, no practical combat steps or lasting injury."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Four folios; build pressure rather than arbitrary action; tie P23 to P36 Red visit without future result."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Rob Alonzo",
+        "James Baxter",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-08",
+      "sequence_order": 8,
+      "folio_id": "W13-P22",
+      "existing_candidate_id": "W13-D-03",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "insert wide",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Low side view of chair, rivals distant",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Chair skids out of its original position",
+      "composition": {
+        "foreground": "Displaced chair",
+        "midground": "worn ground",
+        "background": "blurred silhouettes",
+        "focal_hierarchy": "Prop transition",
+        "text_safe_region": "lower corner"
+      },
+      "continuity": {
+        "state_in_out": "Upright → displaced; no injury",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Prop transition",
+      "implied_motion": "Chair scrape implied",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Doug Chiang",
+        "Frank Masi",
+        "Randy Thom"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Chair, shelter and rack remain fixed design anchors; chair is guest seat, not championship trophy."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Chair at beginning and reset at finale give distinct decisive frames; hand-up visible at payoff."
+        },
+        {
+          "specialist": "Randy Thom",
+          "criterion": "Chair scrape, dust and stillness implied visually; no audio or staged performance claims."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Rob Alonzo",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-09",
+      "sequence_order": 9,
+      "folio_id": "W13-P22",
+      "existing_candidate_id": "W13-D-03",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium wide",
+        "virtual_lens_mm_equivalent": 35,
+        "position_and_axis": "Fixed yard flank, readable depth and chair",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Duckhook remains credible while Slob's pressure accumulates",
+      "composition": {
+        "foreground": "Displaced chair",
+        "midground": "distinct rivals",
+        "background": "shelter",
+        "focal_hierarchy": "Football breadth translated into visible pressure",
+        "text_safe_region": "lower data strip"
+      },
+      "continuity": {
+        "state_in_out": "Chair displaced; both intact",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Football breadth translated into visible pressure",
+      "implied_motion": "Dust and pose rhythm",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Andy Serkis",
+        "Rob Alonzo",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Slob's hospitality becomes authority, Duckhook retains dry humor; accepted hand is dignity, not desperation."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "criterion": "Broad non-graphic action staging; chair displaced, no practical combat steps or lasting injury."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Chair at beginning and reset at finale give distinct decisive frames; hand-up visible at payoff."
+        }
+      ],
+      "football_evidence_strip": "All ten Slob starters reached double figures. Golden 26.60 + Gibbs 25.20 = 51.80 in defeat.",
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "Rob Alonzo",
+        "James Baxter",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-10",
+      "sequence_order": 10,
+      "folio_id": "W13-P23",
+      "existing_candidate_id": "W13-D-05S",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Yard-side looking toward chair",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Slob controls aftermath; Duckhook begins to recover",
+      "composition": {
+        "foreground": "Chair",
+        "midground": "host and intact visitor",
+        "background": "unchanged camp",
+        "focal_hierarchy": "Winner authority without humiliation",
+        "text_safe_region": "lower band"
+      },
+      "continuity": {
+        "state_in_out": "Contest settled; chair not yet reset",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Winner authority without humiliation",
+      "implied_motion": "Dust settling",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Andy Serkis",
+        "James Baxter",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Slob's hospitality becomes authority, Duckhook retains dry humor; accepted hand is dignity, not desperation."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Separate silhouettes, hands and props readable; don't merge duck bill or host anatomy."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Four folios; build pressure rather than arbitrary action; tie P23 to P36 Red visit without future result."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "Rob Alonzo",
+        "James Baxter",
+        "John Knoll",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-11",
+      "sequence_order": 11,
+      "folio_id": "W13-P23",
+      "existing_candidate_id": "W13-D-05S",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "detail",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "Chair-side close view",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Slob places chair upright again",
+      "composition": {
+        "foreground": "Chair legs",
+        "midground": "host's gesture",
+        "background": "packed earth",
+        "focal_hierarchy": "Motif closure insert",
+        "text_safe_region": "upper corner"
+      },
+      "continuity": {
+        "state_in_out": "Displaced → upright",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Motif closure insert",
+      "implied_motion": "Chair settles",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Doug Chiang",
+        "Andy Serkis",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Chair, shelter and rack remain fixed design anchors; chair is guest seat, not championship trophy."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Slob's hospitality becomes authority, Duckhook retains dry humor; accepted hand is dignity, not desperation."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Chair at beginning and reset at finale give distinct decisive frames; hand-up visible at payoff."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Andy Serkis",
+        "Frank Masi",
+        "John Knoll",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-12",
+      "sequence_order": 12,
+      "folio_id": "W13-P23",
+      "existing_candidate_id": "W13-D-05S",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium two-shot",
+        "virtual_lens_mm_equivalent": 40,
+        "position_and_axis": "Eye-level slightly lowered at reset chair",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Duckhook accepts Slob's offered hand after dry reply",
+      "composition": {
+        "foreground": "Upright chair",
+        "midground": "offered hand and two rivals",
+        "background": "shelter",
+        "focal_hierarchy": "Result payoff and dignity",
+        "text_safe_region": "lower score band"
+      },
+      "continuity": {
+        "state_in_out": "Selected Slob victory; both intact",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Result payoff and dignity",
+      "implied_motion": "Hand-up gesture",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Andy Serkis",
+        "James Baxter",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Slob's hospitality becomes authority, Duckhook retains dry humor; accepted hand is dignity, not desperation."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Separate silhouettes, hands and props readable; don't merge duck bill or host anatomy."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Chair at beginning and reset at finale give distinct decisive frames; hand-up visible at payoff."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": [
+        "Slob on my Dobb",
+        205.18,
+        "Dr. Duckhook",
+        150.76
+      ],
+      "source_page_copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "Rob Alonzo",
+        "James Baxter",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-13",
+      "sequence_order": 13,
+      "folio_id": "W13-P23",
+      "existing_candidate_id": "W13-D-05S",
+      "coverage_role": "RESERVE_ONLY",
+      "core": false,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "detail",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "Side close on the offered hand",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Accepted hand-up, identities read through sleeves/feathers",
+      "composition": {
+        "foreground": "Hands and sleeve",
+        "midground": "chair",
+        "background": "yard",
+        "focal_hierarchy": "Reserve inset, not separate page",
+        "text_safe_region": "upper corner"
+      },
+      "continuity": {
+        "state_in_out": "After reset; no invented injury",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Reserve inset, not separate page",
+      "implied_motion": "Contact implied",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Andy Serkis",
+        "James Baxter",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Slob's hospitality becomes authority, Duckhook retains dry humor; accepted hand is dignity, not desperation."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Separate silhouettes, hands and props readable; don't merge duck bill or host anatomy."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Chair at beginning and reset at finale give distinct decisive frames; hand-up visible at payoff."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter",
+        "Frank Masi",
+        "John Knoll",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-14",
+      "sequence_order": 14,
+      "folio_id": "W13-P23",
+      "existing_candidate_id": "W13-D-05S",
+      "coverage_role": "RESERVE_ONLY",
+      "core": false,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "wide",
+        "virtual_lens_mm_equivalent": 28,
+        "position_and_axis": "Road entrance after contest",
+        "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+      },
+      "decisive_instant": "Yard settles around the two competitors",
+      "composition": {
+        "foreground": "Earth",
+        "midground": "rivals and chair",
+        "background": "shelter and ridge",
+        "focal_hierarchy": "Reserve transition to next opponent",
+        "text_safe_region": "upper sky"
+      },
+      "continuity": {
+        "state_in_out": "Both intact, no permanent change",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Reserve transition to next opponent",
+      "implied_motion": "Settling dust",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "registered_primary_filename": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+          "primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "registered_primary_filename": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+          "primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Dylan Cole",
+        "Jill Bogdanowicz",
+        "Randy Thom"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Keep foothill ridge, entrance road and shelter geography; no country club substitution or invented new route."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "criterion": "Overcast earth tones and white-feather contrast; preserve attire through action, no unsupported night shift."
+        },
+        {
+          "specialist": "Randy Thom",
+          "criterion": "Chair scrape, dust and stillness implied visually; no audio or staged performance claims."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-D-15",
+      "sequence_order": 15,
+      "folio_id": "W13-P23",
+      "existing_candidate_id": "W13-D-05S",
+      "coverage_role": "RESERVE_ONLY",
+      "core": false,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "still-life",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Chair-side looking toward road",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Chair stands ready for a later visitor",
+      "composition": {
+        "foreground": "Upright chair",
+        "midground": "open yard",
+        "background": "entrance road",
+        "focal_hierarchy": "Reserve P36 bridge motif",
+        "text_safe_region": "upper sky"
+      },
+      "continuity": {
+        "state_in_out": "No Red arrival or future result shown",
+        "sequence_axis": "Rough foothill training yard below timber shelter; gear rack, road entrance and chair center; maintain same woodland/ridge horizon and clear opponent positions.",
+        "prop_lock": "Chair upright at invitation → displaced during contest → reset upright; gear rack and shelter intact; both rivals intact; no invented title trophy or damage.",
+        "light_lock": "Overcast winter foothill light, muted earth, white feathers and worn denim readable; warm shelter accents only where motivated."
+      },
+      "reader_job": "Reserve P36 bridge motif",
+      "implied_motion": "Quiet camp",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Doug Chiang",
+        "Frank Masi",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-D",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Chair, shelter and rack remain fixed design anchors; chair is guest seat, not championship trophy."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Chair at beginning and reset at finale give distinct decisive frames; hand-up visible at payoff."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Four folios; build pressure rather than arbitrary action; tie P23 to P36 Red visit without future result."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Frank Masi",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    }
+  ],
+  "checks": {
+    "result_matches": true,
+    "shots15": true,
+    "core12": true,
+    "all_primary_pages": true,
+    "all_12_lens_tests": true,
+    "all_target_shots_exist": true,
+    "all_shots_targeted": true,
+    "exact_score": true,
+    "all_render_held": true
+  },
+  "remaining": "Independent editorial/Fact Lock, actual renderer mounts, relevant Atlas/technology acceptance, final registry authority and raster/mobile review remain pending."
+}
