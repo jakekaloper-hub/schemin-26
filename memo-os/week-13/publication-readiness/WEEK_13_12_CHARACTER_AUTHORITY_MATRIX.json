@@ -1,6 +1,6 @@
 {
   "publication_id": "memo.2026.week-13",
-  "status": "REVIEW_INPUT_NOT_ACTIVE_CHARACTER_AUTHORITY",
+  "status": "OWNER_DELEGATED_CANDIDATE_REVIEW_COMPLETE_INDEPENDENT_AUTHORITY_HELD",
   "characters": [
     {
       "character_id": "CHAR-JAKE-KALOPER",
@@ -33,7 +33,30 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "presentation_sha256_verified": true,
+        "visual_observations": "Human light-haired Jedi, earth-tone layered cloak, green blade, adjacent golden retriever; no championship belt visible.",
+        "limitations": "Portrait lower body cropped; hood and no-saber skiing scene rules remain separate.",
+        "local_ai_challenge": {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "source_hashes": [
+            "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8"
+          ],
+          "valid": true,
+          "observations": {
+            "observed_body": "Youthful blond human male",
+            "visible_identity_anchors": "OBIWAN JACOBY",
+            "uncertain_or_cropped": "Background landscape partially obscured",
+            "candidate_verdict": "SUITABLE_FOR_SOURCE_REVIEW",
+            "reason": "Matches core morphology and key props (sword, dog). Requires further assessment of background detail and potential cropping."
+          }
+        },
+        "independent_character_approval": null,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-WILSON-LOOK",
@@ -67,7 +90,32 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "OCT12_CANDIDATE_WITH_OCT18_AND_W12_COMPARISON_PENDING_INDEPENDENT_APPROVAL",
+        "presentation_sha256_verified": true,
+        "visual_observations": "October 12 rear-angle candidate shows fused gorilla/equine body and Arsenal red/gold armor. October 18 appearance crop shows gorilla face and integrated horse trunk. Previously inspected W12 P09 shows one body and four visible hooves.",
+        "limitations": "October 12 candidate alone does not show all four hooves; comparison is not C1 or primary promotion. Old bipedal JPEG remains hard-blocked.",
+        "local_ai_challenge": {
+          "character_id": "CHAR-WILSON-LOOK",
+          "source_hashes": [
+            "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+            "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+            "4cc378efdb1c4cb8e4a8ca4c2e8e130cde336bb71c645a6d5e88d0ece65101cd"
+          ],
+          "valid": true,
+          "observations": {
+            "observed_body": "One integrated gorilla-centaur, visible gorilla head and upper torso fused to equine four-legged lower body.",
+            "visible_identity_anchors": "Arsenal logo on red cloth",
+            "uncertain_or_cropped": "Lower equine legs partially obscured/cropped in images.",
+            "candidate_verdict": "SUITABLE_FOR_SOURCE_REVIEW",
+            "reason": "The image contains a gorilla-centaur with Arsenal branding, aligning with the core requirements. The lower legs are partially obscured, necessitating further review of source material (October12, October18, Week12 prior folio)."
+          }
+        },
+        "independent_character_approval": null,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-PHILLIP-PITTS",
@@ -99,7 +147,13 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "HISTORICAL_ORIGINAL_RETAINED_NO_SUPERSESSION",
+        "presentation_sha256_verified": true,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-AUSTIN-BYARS",
@@ -136,7 +190,13 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "HISTORICAL_ORIGINAL_RETAINED_NO_SUPERSESSION",
+        "presentation_sha256_verified": true,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-BRANDON-PRYOR",
@@ -170,7 +230,13 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "HISTORICAL_ORIGINAL_RETAINED_NO_SUPERSESSION",
+        "presentation_sha256_verified": true,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
@@ -204,7 +270,30 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "presentation_sha256_verified": true,
+        "visual_observations": "Large heavyset human, backwards cap, denim overalls and keg.",
+        "limitations": "Lower body cropped; no horned alternate design; carry approved presentation and scene locks.",
+        "local_ai_challenge": {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "source_hashes": [
+            "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515"
+          ],
+          "valid": true,
+          "observations": {
+            "observed_body": "Visible body of a massive, heavyset human male.",
+            "visible_identity_anchors": "Wearing a backward baseball cap with 'SLOB' text and denim overalls.",
+            "uncertain_or_cropped": "Significant portions of the body are obscured by mud and splashes.",
+            "candidate_verdict": "SUITABLE_FOR_SOURCE_REVIEW",
+            "reason": "Matches core morphology and key props (oversalls, cap, keg) as described. Significant mud obscures details, but the core elements are present."
+          }
+        },
+        "independent_character_approval": null,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-ZACH-WILSON",
@@ -238,7 +327,30 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "presentation_sha256_verified": true,
+        "visual_observations": "White-feathered duck head, orange bill, humanlike golfer torso, golf cap, club and bag.",
+        "limitations": "Lower body not visible; driver-arm detail not established by this crop.",
+        "local_ai_challenge": {
+          "character_id": "CHAR-ZACH-WILSON",
+          "source_hashes": [
+            "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a"
+          ],
+          "valid": true,
+          "observations": {
+            "observed_body": "Duck head with orange bill and white feathers, wearing a green golf cap.",
+            "visible_identity_anchors": "‘Dr. Duckhook’ text overlay.",
+            "uncertain_or_cropped": "Golf attire (vest, shirt) partially visible.",
+            "candidate_verdict": "SUITABLE_FOR_SOURCE_REVIEW",
+            "reason": "Meets core morphology and key props, but requires further assessment of full attire and background."
+          }
+        },
+        "independent_character_approval": null,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-KEVIN-ZEEK",
@@ -270,7 +382,30 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "presentation_sha256_verified": true,
+        "visual_observations": "Red-rosetted feline humanoid, feline muzzle, clawed hands, armor.",
+        "limitations": "Western costume is scene-specific and must preserve species; crop is not full-body QA.",
+        "local_ai_challenge": {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "source_hashes": [
+            "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b"
+          ],
+          "valid": true,
+          "observations": {
+            "observed_body": "Anthropomorphic leopard-warrior with predominantly red fur and black spots",
+            "visible_identity_anchors": "Red coat, leopard muzzle, open snarling mouth",
+            "uncertain_or_cropped": "Armor details, background landscape",
+            "candidate_verdict": "SUITABLE_FOR_SOURCE_REVIEW",
+            "reason": "Matches core subject morphology and key visual elements. Requires further scrutiny of armor and background."
+          }
+        },
+        "independent_character_approval": null,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-BOBBY-MITCHELL",
@@ -304,7 +439,30 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "PRESENTATION_CANDIDATE_WITH_MORPHOLOGY_REVIEW_HOLD",
+        "presentation_sha256_verified": true,
+        "visual_observations": "Feral swamp-hound head, two visible forepaws, mud/moss and chains. No equine body or gorilla torso visible.",
+        "limitations": "Rear limbs occluded; full quadruped silhouette needs comparative evidence. Local vision response incorrectly called it a gorilla-equine creature; reject that observation.",
+        "local_ai_challenge": {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "source_hashes": [
+            "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736"
+          ],
+          "valid": true,
+          "observations": {
+            "observed_body": "Four equine legs, gorilla-equine body",
+            "visible_identity_anchors": "Mud Dogs text overlay",
+            "uncertain_or_cropped": "Significant mud and moss obscuring body details",
+            "candidate_verdict": "SUITABLE_FOR_SOURCE_REVIEW",
+            "reason": "Matches core morphology and key visual elements (mud, chains, snarling face) as described. Significant occlusion requires further scrutiny."
+          }
+        },
+        "independent_character_approval": null,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-BEN-WHIPPLE",
@@ -338,7 +496,30 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "presentation_sha256_verified": true,
+        "visual_observations": "Heavyset human, folded neck, cap, overalls and industrial prop.",
+        "limitations": "Lower body cropped; preserve recognizable human identity and distinguish from Slob.",
+        "local_ai_challenge": {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "source_hashes": [
+            "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f"
+          ],
+          "valid": true,
+          "observations": {
+            "observed_body": "Visible heavyset human figure with overalls and cap",
+            "visible_identity_anchors": "‘Seven Deadly Chins’ text, ‘CHINS’ cap logo",
+            "uncertain_or_cropped": "Lower body obscured, background industrial elements present",
+            "candidate_verdict": "SUITABLE_FOR_SOURCE_REVIEW",
+            "reason": "Meets core morphology and prop requirements, significant occlusion present."
+          }
+        },
+        "independent_character_approval": null,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-DAVID-BABB",
@@ -373,7 +554,30 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "presentation_sha256_verified": true,
+        "visual_observations": "Seated human executive, dark suit, red tie, sunglasses, briefcase.",
+        "limitations": "Seated reference; temporary armor must not replace corporate identity.",
+        "local_ai_challenge": {
+          "character_id": "CHAR-DAVID-BABB",
+          "source_hashes": [
+            "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340"
+          ],
+          "valid": true,
+          "observations": {
+            "observed_body": "Male human seated in a leather chair",
+            "visible_identity_anchors": "Dark sunglasses, suit, cigar",
+            "uncertain_or_cropped": "Background cityscape, financial desk elements",
+            "candidate_verdict": "SUITABLE_FOR_SOURCE_REVIEW",
+            "reason": "Matches core subject and key props. Background details require further scrutiny."
+          }
+        },
+        "independent_character_approval": null,
+        "provider_mount": false
+      }
     },
     {
       "character_id": "CHAR-MANNING-WELTY",
@@ -408,7 +612,13 @@
       "primary_supersession_approved": false,
       "provider_mount": false,
       "authority_state": "HOLD",
-      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance."
+      "reference_resolution": "Use exact original when available; any substitute requires explicit approved source version and independent acceptance.",
+      "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json",
+      "source_review": {
+        "status": "HISTORICAL_ORIGINAL_RETAINED_NO_SUPERSESSION",
+        "presentation_sha256_verified": true,
+        "provider_mount": false
+      }
     }
   ],
   "dk": {
@@ -437,5 +647,6 @@
     ],
     "reference_promotion": "Requires specific authorized source selection, independent C1 and actual provider subject binding; retain prior blocked source history."
   },
-  "rule": "Do not use historical bipedal DK. October 18 appearance approval is not primary supersession or provider mount. No approved source change or mount asserted."
+  "rule": "Do not use historical bipedal DK. October 18 appearance approval is not primary supersession or provider mount. No approved source change or mount asserted.",
+  "owner_delegation_receipt": "memo-os/week-13/preproduction/W13_COMMISSIONER_DELEGATED_AUTHORIZATION_20261208.json"
 }
