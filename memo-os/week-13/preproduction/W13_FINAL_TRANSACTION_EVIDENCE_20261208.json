@@ -1,0 +1,1070 @@
+{
+  "status": "PROVIDER_NORMALIZED_TRANSACTION_REFRESH",
+  "date": "2026-12-08",
+  "source": "mTransactions2",
+  "league_id": "1417621",
+  "week": 13,
+  "window": {
+    "mode": "explicit_week",
+    "unit": "matchup_period",
+    "requested_week": 13,
+    "normalization": "none",
+    "weeks": [
+      13
+    ],
+    "provider_scoring_period_ids": [
+      13
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_bounds_kind": "unavailable",
+    "timezone": "America/New_York",
+    "returned_rows": 43
+  },
+  "limitations": {},
+  "truncated": false,
+  "dropped_invalid_timestamp_count": 0,
+  "counts": {
+    "add/complete": 31,
+    "drop/complete": 5,
+    "waiver/complete": 5,
+    "waiver/failed": 1,
+    "waiver/canceled": 1
+  },
+  "teams": {
+    "1": "ObiWan Jacoby",
+    "2": "Red Leopards",
+    "3": "Slob on my Dobb",
+    "4": "The LLC",
+    "5": "D0nkey K0ng",
+    "6": "Three Dreaded Snake",
+    "7": "The Chili Cheesers ",
+    "8": "His Majesty's Blood",
+    "9": "El Niño",
+    "10": "Mud Dogs",
+    "11": "Seven Deadly Chins",
+    "12": "Dr. Duckhook"
+  },
+  "rows": [
+    {
+      "id": "90fd8697-9d0e-4a7a-8b59-dc3793ca2fa9",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-07",
+      "team_ids": [
+        "6"
+      ],
+      "added": [
+        {
+          "id": "4887558",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4576297",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "7dd1a37d-5448-4040-8090-fb6742f488be",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-06",
+      "team_ids": [
+        "11"
+      ],
+      "added": [
+        {
+          "id": "3050478",
+          "name": "Jake Elliott",
+          "position": "K",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "17427",
+          "name": "Cairo Santos",
+          "position": "K",
+          "team": "CHI"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "9248291d-d2d1-4192-8e6f-0ba4740baa3b",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-06",
+      "team_ids": [
+        "3"
+      ],
+      "added": [
+        {
+          "id": "4869461",
+          "name": "Trey Smack",
+          "position": "K",
+          "team": "GB"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "position": "WR",
+          "team": "HOU"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "ffe6f570-555e-4544-9b5e-7773c964627f",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-06",
+      "team_ids": [
+        "4"
+      ],
+      "added": [
+        {
+          "id": "4032473",
+          "name": "Rashid Shaheed",
+          "position": "WR",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 0
+    },
+    {
+      "id": "a4831dbf-559c-4eca-9ca8-13b6fcc7f41c",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-05",
+      "team_ids": [
+        "11"
+      ],
+      "added": [
+        {
+          "id": "4430871",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 0
+    },
+    {
+      "id": "1f8fdffc-0757-4fd9-af19-554f47ac53eb",
+      "type": "drop",
+      "status": "complete",
+      "date": "2026-12-05",
+      "team_ids": [
+        "11"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "id": "4686468",
+          "name": "Seth McGowan",
+          "position": "RB",
+          "team": "IND"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "9810a798-f826-45a2-afa8-e81018b5bb22",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-05",
+      "team_ids": [
+        "11"
+      ],
+      "added": [
+        {
+          "id": "4429013",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4241463",
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "team": "CLE"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "e8f7e5b1-659b-4798-8194-201fb30003cc",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-05",
+      "team_ids": [
+        "11"
+      ],
+      "added": [
+        {
+          "id": "4360739",
+          "name": "Simi Fehoko",
+          "position": "WR",
+          "team": "ARI"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "-16003",
+          "name": "Bears D/ST",
+          "position": "D/ST",
+          "team": "CHI"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "aac37692-1809-4674-853e-5ff2adff83b0",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "10"
+      ],
+      "added": [
+        {
+          "id": "4567104",
+          "name": "Will Reichard",
+          "position": "K",
+          "team": "MIN"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4249087",
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "7e478241-9456-4df9-aa8d-1e30f51d347e",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "7"
+      ],
+      "added": [
+        {
+          "id": "4883647",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4032473",
+          "name": "Rashid Shaheed",
+          "position": "WR",
+          "team": "SEA"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "4a248ecd-c8fd-4932-aede-025df6eefe48",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "7"
+      ],
+      "added": [
+        {
+          "id": "5082424",
+          "name": "Dominic Zvada",
+          "position": "K",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4362081",
+          "name": "Cameron Dicker",
+          "position": "K",
+          "team": "LAC"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "e16e30fd-f47c-450c-8564-c5d6f01f273d",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "7"
+      ],
+      "added": [
+        {
+          "id": "-16021",
+          "name": "Eagles D/ST",
+          "position": "D/ST",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4682745",
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "14707347-b36e-41a0-a5e0-23a9551c1f27",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "7"
+      ],
+      "added": [
+        {
+          "id": "4430656",
+          "name": "Myles Price",
+          "position": "WR",
+          "team": "MIN"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "-16019",
+          "name": "Giants D/ST",
+          "position": "D/ST",
+          "team": "NYG"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "22c4d754-239a-4f16-8ed2-71bc0eaeac37",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "3"
+      ],
+      "added": [
+        {
+          "id": "4040761",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4710714",
+          "name": "De'Zhaun Stribling",
+          "position": "WR",
+          "team": "SF"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "aa1127fe-7485-4aad-94a5-507ab9da16ff",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "3"
+      ],
+      "added": [
+        {
+          "id": "4710714",
+          "name": "De'Zhaun Stribling",
+          "position": "WR",
+          "team": "SF"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "3676833",
+          "name": "KaVontae Turpin",
+          "position": "WR",
+          "team": "DAL"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "88c5b595-db1a-40fb-9156-59c15db31178",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "2"
+      ],
+      "added": [
+        {
+          "id": "4360423",
+          "name": "Michael Penix Jr.",
+          "position": "QB",
+          "team": "ATL"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "5083315",
+          "name": "Kenyon Sadiq",
+          "position": "TE",
+          "team": "NYJ"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "0843af39-78d0-4e0c-81ea-861504b8edec",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "4"
+      ],
+      "added": [
+        {
+          "id": "4869748",
+          "name": "Zavion Thomas",
+          "position": "WR",
+          "team": "CHI"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4241985",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "team": "JAX"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "c1a7cfb9-af78-4f2f-9f21-0f880d050d54",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-04",
+      "team_ids": [
+        "4"
+      ],
+      "added": [
+        {
+          "id": "4689936",
+          "name": "Jake Bates",
+          "position": "K",
+          "team": "DET"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "3124679",
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "15f0eb16-54e2-44d5-87b9-57432aafa755",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-03",
+      "team_ids": [
+        "10"
+      ],
+      "added": [
+        {
+          "id": "-16009",
+          "name": "Packers D/ST",
+          "position": "D/ST",
+          "team": "GB"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "-16020",
+          "name": "Jets D/ST",
+          "position": "D/ST",
+          "team": "NYJ"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "a1207d5a-3f2e-41c3-9653-cff8028ccdf1",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-03",
+      "team_ids": [
+        "8"
+      ],
+      "added": [
+        {
+          "id": "4367209",
+          "name": "Greg Dulcich",
+          "position": "TE",
+          "team": "MIA"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 0
+    },
+    {
+      "id": "801c176c-50ad-4c0a-abe5-73e491213898",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-03",
+      "team_ids": [
+        "7"
+      ],
+      "added": [
+        {
+          "id": "4032473",
+          "name": "Rashid Shaheed",
+          "position": "WR",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 0
+    },
+    {
+      "id": "69162c79-98c6-4358-b55f-5a7a9319c30f",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-03",
+      "team_ids": [
+        "6"
+      ],
+      "added": [
+        {
+          "id": "2576336",
+          "name": "Ameer Abdullah",
+          "position": "RB",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4685261",
+          "name": "Germie Bernard",
+          "position": "WR",
+          "team": "PIT"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "df3aea58-bce1-4909-a3b9-6de9a8ea10b7",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-03",
+      "team_ids": [
+        "6"
+      ],
+      "added": [
+        {
+          "id": "4576297",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4367209",
+          "name": "Greg Dulcich",
+          "position": "TE",
+          "team": "MIA"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "ce00b4de-647f-4ed3-a692-a5f8489eeb54",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-03",
+      "team_ids": [
+        "2"
+      ],
+      "added": [
+        {
+          "id": "5081335",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WSH"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4426338",
+          "name": "Bo Nix",
+          "position": "QB",
+          "team": "DEN"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "8db1e776-511e-4c39-80a1-0927c183df21",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "3"
+      ],
+      "added": [
+        {
+          "id": "4685504",
+          "name": "Sam Roush",
+          "position": "TE",
+          "team": "CHI"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 0
+    },
+    {
+      "id": "fefb144d-a393-42cd-988f-25c7d8ff874f",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "11"
+      ],
+      "added": [
+        {
+          "id": "4241463",
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "team": "CLE"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4432773",
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
+          "team": "JAX"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "21e10135-12e7-40cd-96e5-39fc9e718a37",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "3"
+      ],
+      "added": [
+        {
+          "id": "4360516",
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4567104",
+          "name": "Will Reichard",
+          "position": "K",
+          "team": "MIN"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "af5149d9-0bd4-4b9b-80f0-ef4fc9d4f5cc",
+      "type": "drop",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "3"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "id": "4432710",
+          "name": "TreVeyon Henderson",
+          "position": "RB",
+          "team": "NE"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "46c42736-8d4e-40e6-97ef-100c55ae4076",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "6"
+      ],
+      "added": [
+        {
+          "id": "4367209",
+          "name": "Greg Dulcich",
+          "position": "TE",
+          "team": "MIA"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4685504",
+          "name": "Sam Roush",
+          "position": "TE",
+          "team": "CHI"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "b219bc9f-37a6-47f1-87df-c5540566b374",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "6"
+      ],
+      "added": [
+        {
+          "id": "4432762",
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4360689",
+          "name": "Tyler Shough",
+          "position": "QB",
+          "team": "NO"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "42f6ebd0-1136-4301-af21-89f950fcf40a",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "6"
+      ],
+      "added": [
+        {
+          "id": "4685504",
+          "name": "Sam Roush",
+          "position": "TE",
+          "team": "CHI"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "2576925",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "b9bd5415-730f-4290-97c0-02bdff98a38c",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "6"
+      ],
+      "added": [
+        {
+          "id": "3068267",
+          "name": "Austin Ekeler",
+          "position": "RB",
+          "team": "WSH"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4819231",
+          "name": "Kaleb Johnson",
+          "position": "RB",
+          "team": "GB"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "c3e26b18-6c31-4361-8f19-af1b64ac9717",
+      "type": "add",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "12"
+      ],
+      "added": [
+        {
+          "id": "3052587",
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "team": "TB"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 0
+    },
+    {
+      "id": "e8c864a0-c91f-43c5-86dc-4af3b28688ae",
+      "type": "waiver",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "12"
+      ],
+      "added": [
+        {
+          "id": "4361432",
+          "name": "Romeo Doubs",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4565185",
+          "name": "Tai Felton",
+          "position": "WR",
+          "team": "MIN"
+        }
+      ],
+      "faab_bid": 3
+    },
+    {
+      "id": "157a3098-2e1f-492e-a608-c5b1353f894c",
+      "type": "waiver",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "7"
+      ],
+      "added": [
+        {
+          "id": "4688380",
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "15864",
+          "name": "Geno Smith",
+          "position": "QB",
+          "team": "NYJ"
+        }
+      ],
+      "faab_bid": 1
+    },
+    {
+      "id": "2a1b8abb-52d1-49c4-b97b-caa4157a7023",
+      "type": "waiver",
+      "status": "failed",
+      "date": "2026-12-02",
+      "team_ids": [
+        "12"
+      ],
+      "added": [
+        {
+          "id": "4360698",
+          "name": "Joe Milton III",
+          "position": "QB",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 5,
+      "failure_reason": "FAILED_INVALIDPLAYERSOURCE"
+    },
+    {
+      "id": "2c3568de-f61d-477b-ab7e-ee9458364a81",
+      "type": "waiver",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "3"
+      ],
+      "added": [
+        {
+          "id": "4360698",
+          "name": "Joe Milton III",
+          "position": "QB",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 11
+    },
+    {
+      "id": "d7c9fecf-5eae-43fa-bfbd-4d2887e4612c",
+      "type": "waiver",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "3"
+      ],
+      "added": [
+        {
+          "id": "3676833",
+          "name": "KaVontae Turpin",
+          "position": "WR",
+          "team": "DAL"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "4032473",
+          "name": "Rashid Shaheed",
+          "position": "WR",
+          "team": "SEA"
+        }
+      ],
+      "faab_bid": 11
+    },
+    {
+      "id": "db2141c0-dff0-4921-a5cc-54074c604cce",
+      "type": "waiver",
+      "status": "complete",
+      "date": "2026-12-02",
+      "team_ids": [
+        "3"
+      ],
+      "added": [
+        {
+          "id": "4432708",
+          "name": "Marvin Harrison Jr.",
+          "position": "WR",
+          "team": "HOU"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 17
+    },
+    {
+      "id": "1d7325b1-5367-4d95-be18-da9863a94c0d",
+      "type": "waiver",
+      "status": "canceled",
+      "date": "2026-12-01",
+      "team_ids": [
+        "3"
+      ],
+      "added": [
+        {
+          "id": "3676833",
+          "name": "KaVontae Turpin",
+          "position": "WR",
+          "team": "DAL"
+        }
+      ],
+      "dropped": [],
+      "faab_bid": 0
+    },
+    {
+      "id": "4f8ce6d3-3e8b-4d82-94d6-888f54006fa0",
+      "type": "drop",
+      "status": "complete",
+      "date": "2026-12-01",
+      "team_ids": [
+        "12"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "id": "3122840",
+          "name": "Deshaun Watson",
+          "position": "QB",
+          "team": "CLE"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "8cb4e092-83e4-4820-b654-c1c734b8f06c",
+      "type": "drop",
+      "status": "complete",
+      "date": "2026-12-01",
+      "team_ids": [
+        "3"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "id": "3886598",
+          "name": "Jauan Jennings",
+          "position": "WR",
+          "team": "MIN"
+        }
+      ],
+      "faab_bid": 0
+    },
+    {
+      "id": "3697363a-e37b-4c4b-a7b6-41c28210049c",
+      "type": "drop",
+      "status": "complete",
+      "date": "2026-12-01",
+      "team_ids": [
+        "8"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "id": "4570037",
+          "name": "Terrance Ferguson",
+          "position": "TE",
+          "team": "LAR"
+        }
+      ],
+      "faab_bid": 0
+    }
+  ],
+  "editorial_candidates": [
+    "Slob acquired Trey Smack on December 6, 18.00 starting points; dropped Marvin Harrison Jr. after December 2 $17 waiver.",
+    "Chili acquired Cam Ward on December 2 $1 waiver, 32.70 starting points in loss.",
+    "Mud Dogs acquired Will Reichard December 4, 14.00 starter points and Packers D/ST December 3, 14.90 starter points.",
+    "Dr. Duckhook acquired Baker Mayfield December 2, 22.06 starter points; failed Joe Milton III claim, not completed."
+  ]
+}
