@@ -40,13 +40,13 @@ def validate_story_gate(packet: dict) -> list[str]:
         errors.append("no supported current-week fact anchor")
     return errors
 
-def validate_manuscript_receipt(receipt: dict, manuscript: bytes, copy: bytes, producer: str) -> list[str]:
+def validate_manuscript_receipt(receipt: dict, manuscript: bytes, copy: bytes, producer: str, *, allow_empty_copy=False) -> list[str]:
     """Opt-in RC guard: exact bytes and structural review binding, not reviewer authentication."""
     if not isinstance(receipt, dict):
         return ["missing manuscript review receipt"]
     errors = []
     for name, payload in (("manuscript", manuscript), ("folio_copy", copy)):
-        if not isinstance(payload, bytes) or not payload.strip():
+        if not isinstance(payload, bytes) or (not payload.strip() and not (name == "folio_copy" and allow_empty_copy and payload == b"")):
             errors.append("missing " + name + " bytes")
         elif receipt.get(name + "_sha256") != hashlib.sha256(payload).hexdigest():
             errors.append(name + " hash mismatch")
@@ -72,7 +72,7 @@ def reader_copy_flags(copy: str) -> list[str]:
 
 def validate_literary_intent_receipt(
     receipt: dict, expected_beats: dict, commissioned_copy: bytes,
-    selected_png: bytes, producer: str,
+    selected_png: bytes, producer: str, *, allow_empty_copy=False,
 ) -> list[str]:
     """Candidate-stage structural evidence guard; not visual QA or authenticated approval.
 
@@ -90,7 +90,7 @@ def validate_literary_intent_receipt(
         return ["missing separately reviewed narrative beats"]
     intent_bytes = json.dumps(expected_beats, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     for name, payload in (("intent", intent_bytes), ("commissioned_copy", commissioned_copy), ("selected_png", selected_png)):
-        if not isinstance(payload, bytes) or not payload.strip():
+        if not isinstance(payload, bytes) or (not payload.strip() and not (name == "commissioned_copy" and allow_empty_copy and payload == b"")):
             errors.append("missing " + name + " bytes")
         elif receipt.get(name + "_sha256") != hashlib.sha256(payload).hexdigest():
             errors.append(name + " hash mismatch")
@@ -152,7 +152,10 @@ def validate_editorial_stage(packet: dict, selected_png: bytes | None = None) ->
     copy = editorial.get("commissioned_copy")
     if not isinstance(manuscript, str) or not manuscript.strip():
         return ["missing manuscript text"]
-    if not isinstance(copy, str) or not copy.strip():
+    # The exact W13 scoreboard is a deterministic data-only folio, never a fake narrative.
+    # The render entrypoint verifies its canonical commission before using this exception.
+    data_only = (packet.get("page_id") == "W13-P03" and packet.get("page_content_mode") == "DETERMINISTIC_ONLY" and editorial.get("content_mode") == "DETERMINISTIC_ONLY" and copy == "" and isinstance(packet.get("deterministic_data_fields"), dict) and isinstance(packet["deterministic_data_fields"].get("module_data"), list) and len(packet["deterministic_data_fields"]["module_data"]) == 6)
+    if not isinstance(copy, str) or (not copy.strip() and not data_only):
         return ["missing commissioned reader copy"]
     producer = editorial.get("producer")
     expected = editorial.get("expected_beats")
@@ -163,8 +166,8 @@ def validate_editorial_stage(packet: dict, selected_png: bytes | None = None) ->
         return ["missing separately reviewed narrative beats"]
     intent = json.dumps(expected, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     receipt = editorial.get("manuscript_review")
-    errors = reader_copy_flags(copy) + validate_manuscript_receipt(
-        receipt, manuscript.encode("utf-8"), copy.encode("utf-8"), producer
+    errors = ([] if data_only else reader_copy_flags(copy)) + validate_manuscript_receipt(
+        receipt, manuscript.encode("utf-8"), copy.encode("utf-8"), producer, allow_empty_copy=data_only
     )
     if not isinstance(receipt, dict) or receipt.get("intent_sha256") != hashlib.sha256(intent).hexdigest():
         errors.append("pre-render narrative intent hash mismatch")
@@ -172,7 +175,7 @@ def validate_editorial_stage(packet: dict, selected_png: bytes | None = None) ->
     post_render = packet.get("status") in ("RENDERED", "PAGE_LOCKED") or selected_png is not None
     if post_render:
         errors.extend(validate_literary_intent_receipt(
-            editorial.get("raster_review"), expected, copy.encode("utf-8"), selected_png, producer
+            editorial.get("raster_review"), expected, copy.encode("utf-8"), selected_png, producer, allow_empty_copy=data_only
         ))
     return errors
 

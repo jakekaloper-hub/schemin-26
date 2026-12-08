@@ -46,6 +46,15 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
     from memo_os_story_gate import requires_editorial_intent, validate_editorial_stage
     week = packet.get("production_week")
     new_candidate = packet.get("publication_candidate") is True or (type(week) is int and week >= 5) or requires_editorial_intent(packet)
+    from week13_folio_commission import is_week13, verify_binding, verify_final_asset
+    w13 = is_week13(packet)
+    editorial_composition = w13 and packet.get("page_content_mode") in ("EDITORIAL_COMPOSITION", "DETERMINISTIC_ONLY")
+    # Non-scene editorial folios do not need invented characters or geography.
+    # Their exact source-bound commission is mandatory before this narrow route.
+    if editorial_composition:
+        errors = verify_binding(ROOT, packet)
+        if errors:
+            return {"state":"PAGE_RENDER_BLOCKED","reason":"FOLIO_COMMISSION_NOT_CURRENT","errors":errors}
     if new_candidate and "scene_direction" not in packet:
         return {"state": "PAGE_RENDER_BLOCKED", "reason": "STORY_FIRST_SCENE_MISSING"}
     if "scene_direction" in packet:
@@ -55,7 +64,7 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
         if not isinstance(scene_packet, dict):
             return {"state": "PAGE_RENDER_BLOCKED", "reason": "STORY_FIRST_SCENE_INVALID"}
         if new_candidate:
-            scene_packet = {**scene_packet, "publication_candidate": True}
+            scene_packet = {**scene_packet, "publication_candidate": not editorial_composition}
         review = preflight(scene_packet)
         if review["status"] != "PREVIS_READY":
             return {"state": "PAGE_RENDER_BLOCKED",
@@ -85,6 +94,10 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
         issue = resolve_issue_authority(ROOT, packet)
         if not issue["ready"]:
             return {"state":"PAGE_RENDER_BLOCKED","reason":"CURRENT_ISSUE_AUTHORITY_UNRESOLVED","detail":issue["reason"]}
+        if w13:
+            errors = verify_binding(ROOT, packet)
+            if errors:
+                return {"state":"PAGE_RENDER_BLOCKED","reason":"FOLIO_COMMISSION_NOT_CURRENT","errors":errors}
         story_doc = issue["story"]
         stories = {row["story_unit_id"]: row for row in story_doc["story_units"]}
         expected_receipt = issue["story_path"]
@@ -172,6 +185,10 @@ def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
           "generation_state":story_doc.get("generation_state")
         }
 
+    if w13 and (selected_png is not None or packet.get("status") in {"RENDERED","PAGE_LOCKED"}):
+        errors = verify_final_asset(packet, selected_png)
+        if errors:
+            return {"state":"PAGE_RENDER_BLOCKED","reason":"FINAL_ASSET_LINEAGE_NOT_READY","errors":errors}
     return {"state":"PAGE_RENDER_ELIGIBLE","page_id":packet["page_id"]}
 
 if __name__ == "__main__":
