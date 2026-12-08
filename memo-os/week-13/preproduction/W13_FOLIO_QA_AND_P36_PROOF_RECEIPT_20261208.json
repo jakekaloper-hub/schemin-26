@@ -1,0 +1,592 @@
+{
+  "date": "2026-12-08",
+  "status": "PRODUCER_QA_CANDIDATE_ONLY",
+  "source_commit": "1ca2f5d6e0bd12c5b59710684759b3d32435fd2d",
+  "register_blob": "751d277b07b1986f42df623030d7761d1f79a57b",
+  "checks": {
+    "37_unique_numbered_pages": true,
+    "35_jobs_preserved": true,
+    "all_page_order_links": true,
+    "all_geometry_1080_1920": true,
+    "all_word_budgets": true,
+    "six_result_overlays_native_parity": true,
+    "scoreboard_native_parity": true,
+    "preview_fixtures_native_parity": true,
+    "preview_highlight_correct": true,
+    "preview_cast_correct": true,
+    "preview_packet_blob_current": true,
+    "preview_history_native": true,
+    "preview_ffhub_base_correct": true,
+    "no_render_or_page_lock_claim": true
+  },
+  "proof": {
+    "file": "W13-P36-W14-GOTW-LAYOUT-PROOF.png",
+    "sha256": "765490a267bb2dc11acd0e64e8d5c5b1389162425785bb08f3381cfe0f711620",
+    "geometry": [
+      1080,
+      1920
+    ],
+    "mobile_review_width": 390,
+    "visual_review": "Producer visually inspected full-size preview and 390px rendition: two unmodified approved lineup portraits, exact fixture rows, highlighted fourth row, headline, manuscript, footer and explicit layout-proof watermark. No final scene artwork or provider mount."
+  },
+  "page_status": [
+    {
+      "folio_id": "W13-P01",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P02",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ]
+    },
+    {
+      "folio_id": "W13-P03",
+      "structural_review": "PASS",
+      "factual_overlays": "MATCH",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ]
+    },
+    {
+      "folio_id": "W13-P04",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P05",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P06",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P07",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P08",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P09",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P10",
+      "structural_review": "PASS",
+      "factual_overlays": "MATCH",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P11",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P12",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character",
+        "D0nkey K0ng current morphology/reference supersession"
+      ]
+    },
+    {
+      "folio_id": "W13-P13",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P14",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character",
+        "D0nkey K0ng current morphology/reference supersession"
+      ]
+    },
+    {
+      "folio_id": "W13-P15",
+      "structural_review": "PASS",
+      "factual_overlays": "MATCH",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character",
+        "D0nkey K0ng current morphology/reference supersession"
+      ]
+    },
+    {
+      "folio_id": "W13-P16",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P17",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P18",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P19",
+      "structural_review": "PASS",
+      "factual_overlays": "MATCH",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P20",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P21",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P22",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P23",
+      "structural_review": "PASS",
+      "factual_overlays": "MATCH",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P24",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P25",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P26",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P27",
+      "structural_review": "PASS",
+      "factual_overlays": "MATCH",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P28",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "owner MasterCraft photograph exact provider mount"
+      ]
+    },
+    {
+      "folio_id": "W13-P29",
+      "structural_review": "PASS",
+      "factual_overlays": "MATCH",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "owner MasterCraft photograph exact provider mount"
+      ]
+    },
+    {
+      "folio_id": "W13-P30",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ]
+    },
+    {
+      "folio_id": "W13-P31",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "D0nkey K0ng current morphology/reference supersession"
+      ]
+    },
+    {
+      "folio_id": "W13-P32",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character"
+      ]
+    },
+    {
+      "folio_id": "W13-P33",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "owner-approved Book artwork and final quote treatment if used"
+      ]
+    },
+    {
+      "folio_id": "W13-P34",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "owner-approved Book artwork and final quote treatment if used"
+      ]
+    },
+    {
+      "folio_id": "W13-P35",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ]
+    },
+    {
+      "folio_id": "W13-P36",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "LAYOUT_PROOF_ONLY",
+      "blockers": [
+        "Independent editorial acceptance",
+        "Registered current-issue Fact Lock",
+        "Primary source/subject binding for both characters",
+        "Slob older spec vs approved appearance reconciliation",
+        "Atlas current-issue acceptance",
+        "Provider mount and final image QA"
+      ]
+    },
+    {
+      "folio_id": "W13-P37",
+      "structural_review": "PASS",
+      "factual_overlays": "NO_RESULT_OVERLAY",
+      "independent_editorial": "PENDING",
+      "fact_lock": "PENDING_AUTHORIZED_ACCEPTANCE",
+      "render": "HELD",
+      "actual_png": "NOT_GENERATED",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ]
+    }
+  ],
+  "remaining": {
+    "character_cast_pages": 31,
+    "final_pngs": 0,
+    "page_locks": 0
+  },
+  "limits": "Native direct ESPN and verified FFHub archive cross-check is producer-side, not authorized independent Steward/Fact Lock. No final literary, Atlas, primary supersession or release approval."
+}
