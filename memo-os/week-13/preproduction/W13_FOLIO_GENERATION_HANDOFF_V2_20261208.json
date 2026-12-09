@@ -220,7 +220,57 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "W13-P01-ART",
+            "subjects": [
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-BRANDON-PRYOR",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-BRANDON-PRYOR",
+                "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+                "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+                "archived_source_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P08",
+                "panel_ids": [
+                  "W13-P08-V01"
+                ],
+                "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
+              },
+              {
+                "folio_id": "W13-P09",
+                "panel_ids": [
+                  "W13-P09-V01",
+                  "W13-P09-V02",
+                  "W13-P09-V03"
+                ],
+                "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
+              },
+              {
+                "folio_id": "W13-P10",
+                "panel_ids": [
+                  "W13-P10-V01"
+                ],
+                "rule": "Use source shot contracts and established aftermath continuity as visual direction; do not require already rendered later folios or copy their pixels."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -267,7 +317,51 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "W13-P02-MOTIFS",
+            "subjects": [],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P04",
+                "panel_ids": [
+                  "W13-P04-V01",
+                  "W13-P04-V02"
+                ],
+                "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+              },
+              {
+                "folio_id": "W13-P11",
+                "panel_ids": [
+                  "W13-P11-V01",
+                  "W13-P11-V02",
+                  "W13-P11-V03"
+                ],
+                "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+              },
+              {
+                "folio_id": "W13-P23",
+                "panel_ids": [
+                  "W13-P23-V01",
+                  "W13-P23-V02",
+                  "W13-P23-V03"
+                ],
+                "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+              },
+              {
+                "folio_id": "W13-P28",
+                "panel_ids": [
+                  "W13-P28-V01",
+                  "W13-P28-V02",
+                  "W13-P28-V03",
+                  "W13-P28-V04"
+                ],
+                "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -301,7 +395,8 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": []
       }
     },
     {
@@ -387,7 +482,39 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-G-01",
+            "subjects": [
+              {
+                "character_id": "CHAR-BRANDON-PRYOR",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BRANDON-PRYOR",
+                "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+                "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+                "archived_source_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-G-02",
+            "subjects": [
+              {
+                "character_id": "CHAR-BRANDON-PRYOR",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BRANDON-PRYOR",
+                "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+                "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+                "archived_source_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -457,7 +584,24 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-G-03",
+            "subjects": [
+              {
+                "character_id": "CHAR-BRANDON-PRYOR",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BRANDON-PRYOR",
+                "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+                "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+                "archived_source_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -545,7 +689,39 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-G-04",
+            "subjects": [
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-G-05",
+            "subjects": [
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -640,7 +816,48 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-G-06",
+            "subjects": [
+              {
+                "character_id": "CHAR-BRANDON-PRYOR",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BRANDON-PRYOR",
+                "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+                "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+                "archived_source_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-G-07",
+            "subjects": [
+              {
+                "character_id": "CHAR-BRANDON-PRYOR",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BRANDON-PRYOR",
+                "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+                "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+                "archived_source_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -708,7 +925,33 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-G-08",
+            "subjects": [
+              {
+                "character_id": "CHAR-BRANDON-PRYOR",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BRANDON-PRYOR",
+                "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+                "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+                "archived_source_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -819,7 +1062,53 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-G-09",
+            "subjects": [
+              {
+                "character_id": "CHAR-BRANDON-PRYOR",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BRANDON-PRYOR",
+                "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+                "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+                "archived_source_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-G-10",
+            "subjects": [],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-G-11",
+            "subjects": [
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -897,7 +1186,24 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-G-12",
+            "subjects": [
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -999,7 +1305,44 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-C-01",
+            "subjects": [
+              {
+                "character_id": "CHAR-PHILLIP-PITTS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-PHILLIP-PITTS",
+                "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+                "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+                "archived_source_git_blob_sha": "61065d0ee5dbffb750da9aeea3f64e664f38a1be",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-C-02",
+            "subjects": [],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-C-03",
+            "subjects": [
+              {
+                "character_id": "CHAR-PHILLIP-PITTS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-PHILLIP-PITTS",
+                "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+                "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+                "archived_source_git_blob_sha": "61065d0ee5dbffb750da9aeea3f64e664f38a1be",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1101,7 +1444,44 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-C-05",
+            "subjects": [],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-C-06",
+            "subjects": [
+              {
+                "character_id": "CHAR-WILSON-LOOK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-WILSON-LOOK",
+                "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+                "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+                "archived_source_git_blob_sha": "cce192725a9b7f452072884bc13aa41833ddad0c",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-C-07",
+            "subjects": [
+              {
+                "character_id": "CHAR-WILSON-LOOK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-WILSON-LOOK",
+                "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+                "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+                "archived_source_git_blob_sha": "cce192725a9b7f452072884bc13aa41833ddad0c",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1183,7 +1563,29 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-C-04",
+            "subjects": [],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-C-08",
+            "subjects": [
+              {
+                "character_id": "CHAR-PHILLIP-PITTS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-PHILLIP-PITTS",
+                "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+                "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+                "archived_source_git_blob_sha": "61065d0ee5dbffb750da9aeea3f64e664f38a1be",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1267,7 +1669,38 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-C-09",
+            "subjects": [
+              {
+                "character_id": "CHAR-PHILLIP-PITTS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-PHILLIP-PITTS",
+                "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+                "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+                "archived_source_git_blob_sha": "61065d0ee5dbffb750da9aeea3f64e664f38a1be",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-WILSON-LOOK",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-WILSON-LOOK",
+                "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+                "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+                "archived_source_git_blob_sha": "cce192725a9b7f452072884bc13aa41833ddad0c",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-C-10",
+            "subjects": [],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1374,7 +1807,53 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-C-11",
+            "subjects": [
+              {
+                "character_id": "CHAR-WILSON-LOOK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-WILSON-LOOK",
+                "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+                "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+                "archived_source_git_blob_sha": "cce192725a9b7f452072884bc13aa41833ddad0c",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-C-12",
+            "subjects": [
+              {
+                "character_id": "CHAR-PHILLIP-PITTS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-PHILLIP-PITTS",
+                "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+                "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+                "archived_source_git_blob_sha": "61065d0ee5dbffb750da9aeea3f64e664f38a1be",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-WILSON-LOOK",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-WILSON-LOOK",
+                "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+                "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+                "archived_source_git_blob_sha": "cce192725a9b7f452072884bc13aa41833ddad0c",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-C-14",
+            "subjects": [],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1459,7 +1938,39 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-A-01",
+            "subjects": [
+              {
+                "character_id": "CHAR-MANNING-WELTY",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-MANNING-WELTY",
+                "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+                "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+                "archived_source_git_blob_sha": "7536e1ad149bcaca17f663f9e97b819bd36e13fa",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-A-02",
+            "subjects": [
+              {
+                "character_id": "CHAR-MANNING-WELTY",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-MANNING-WELTY",
+                "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+                "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+                "archived_source_git_blob_sha": "7536e1ad149bcaca17f663f9e97b819bd36e13fa",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1564,7 +2075,44 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-A-03",
+            "subjects": [],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-A-04",
+            "subjects": [
+              {
+                "character_id": "CHAR-AUSTIN-BYARS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-AUSTIN-BYARS",
+                "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+                "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+                "archived_source_git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-A-05",
+            "subjects": [
+              {
+                "character_id": "CHAR-AUSTIN-BYARS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-AUSTIN-BYARS",
+                "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+                "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+                "archived_source_git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1690,7 +2238,68 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-A-06",
+            "subjects": [
+              {
+                "character_id": "CHAR-MANNING-WELTY",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-MANNING-WELTY",
+                "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+                "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+                "archived_source_git_blob_sha": "7536e1ad149bcaca17f663f9e97b819bd36e13fa",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-A-07",
+            "subjects": [
+              {
+                "character_id": "CHAR-MANNING-WELTY",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-MANNING-WELTY",
+                "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+                "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+                "archived_source_git_blob_sha": "7536e1ad149bcaca17f663f9e97b819bd36e13fa",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-A-09",
+            "subjects": [
+              {
+                "character_id": "CHAR-MANNING-WELTY",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-MANNING-WELTY",
+                "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+                "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+                "archived_source_git_blob_sha": "7536e1ad149bcaca17f663f9e97b819bd36e13fa",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-AUSTIN-BYARS",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-AUSTIN-BYARS",
+                "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+                "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+                "archived_source_git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-A-10",
+            "subjects": [],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1799,7 +2408,53 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-A-11",
+            "subjects": [
+              {
+                "character_id": "CHAR-AUSTIN-BYARS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-AUSTIN-BYARS",
+                "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+                "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+                "archived_source_git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-A-12",
+            "subjects": [
+              {
+                "character_id": "CHAR-MANNING-WELTY",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-MANNING-WELTY",
+                "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+                "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+                "archived_source_git_blob_sha": "7536e1ad149bcaca17f663f9e97b819bd36e13fa",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-AUSTIN-BYARS",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-AUSTIN-BYARS",
+                "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+                "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+                "archived_source_git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-A-13",
+            "subjects": [],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1903,7 +2558,53 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-D-01",
+            "subjects": [
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-D-02",
+            "subjects": [],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-D-03",
+            "subjects": [
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -1991,7 +2692,48 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-D-05",
+            "subjects": [
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-D-06",
+            "subjects": [
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -2100,7 +2842,81 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-D-07",
+            "subjects": [
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-D-08",
+            "subjects": [
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-D-09",
+            "subjects": [
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -2213,7 +3029,72 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-D-10",
+            "subjects": [
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-D-11",
+            "subjects": [
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-D-12",
+            "subjects": [
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -2318,7 +3199,63 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-E-01",
+            "subjects": [
+              {
+                "character_id": "CHAR-BEN-WHIPPLE",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BEN-WHIPPLE",
+                "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+                "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+                "archived_source_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-E-02",
+            "subjects": [
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-E-03",
+            "subjects": [
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -2424,7 +3361,63 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-E-04",
+            "subjects": [
+              {
+                "character_id": "CHAR-BEN-WHIPPLE",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BEN-WHIPPLE",
+                "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+                "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+                "archived_source_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-E-05",
+            "subjects": [
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-E-06",
+            "subjects": [
+              {
+                "character_id": "CHAR-BEN-WHIPPLE",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BEN-WHIPPLE",
+                "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+                "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+                "archived_source_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -2533,7 +3526,81 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-E-07",
+            "subjects": [
+              {
+                "character_id": "CHAR-BEN-WHIPPLE",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BEN-WHIPPLE",
+                "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+                "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+                "archived_source_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-E-08",
+            "subjects": [
+              {
+                "character_id": "CHAR-BEN-WHIPPLE",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BEN-WHIPPLE",
+                "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+                "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+                "archived_source_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-E-09",
+            "subjects": [
+              {
+                "character_id": "CHAR-BEN-WHIPPLE",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BEN-WHIPPLE",
+                "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+                "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+                "archived_source_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -2644,7 +3711,63 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-E-11",
+            "subjects": [
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-E-12",
+            "subjects": [
+              {
+                "character_id": "CHAR-BEN-WHIPPLE",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BEN-WHIPPLE",
+                "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+                "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+                "archived_source_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-E-14",
+            "subjects": [
+              {
+                "character_id": "CHAR-BEN-WHIPPLE",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BEN-WHIPPLE",
+                "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+                "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+                "archived_source_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -2772,7 +3895,87 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-B-01",
+            "subjects": [
+              {
+                "character_id": "CHAR-BOBBY-MITCHELL",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BOBBY-MITCHELL",
+                "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+                "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+                "archived_source_git_blob_sha": "8d47b202142dae4d697d940c4fab59110b2ea549",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-JAKE-KALOPER",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-JAKE-KALOPER",
+                "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+                "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+                "archived_source_git_blob_sha": "8d7648fe510f771509e088fb78b80399b25a0425",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-B-03",
+            "subjects": [
+              {
+                "character_id": "CHAR-BOBBY-MITCHELL",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BOBBY-MITCHELL",
+                "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+                "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+                "archived_source_git_blob_sha": "8d47b202142dae4d697d940c4fab59110b2ea549",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-B-04",
+            "subjects": [
+              {
+                "character_id": "CHAR-JAKE-KALOPER",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JAKE-KALOPER",
+                "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+                "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+                "archived_source_git_blob_sha": "8d7648fe510f771509e088fb78b80399b25a0425",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-B-05",
+            "subjects": [
+              {
+                "character_id": "CHAR-BOBBY-MITCHELL",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BOBBY-MITCHELL",
+                "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+                "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+                "archived_source_git_blob_sha": "8d47b202142dae4d697d940c4fab59110b2ea549",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-JAKE-KALOPER",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-JAKE-KALOPER",
+                "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+                "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+                "archived_source_git_blob_sha": "8d7648fe510f771509e088fb78b80399b25a0425",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -2904,7 +4107,77 @@
           "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
           "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
         },
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "SHOT-W13-B-06",
+            "subjects": [
+              {
+                "character_id": "CHAR-BOBBY-MITCHELL",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BOBBY-MITCHELL",
+                "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+                "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+                "archived_source_git_blob_sha": "8d47b202142dae4d697d940c4fab59110b2ea549",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-B-10",
+            "subjects": [
+              {
+                "character_id": "CHAR-BOBBY-MITCHELL",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BOBBY-MITCHELL",
+                "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+                "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+                "archived_source_git_blob_sha": "8d47b202142dae4d697d940c4fab59110b2ea549",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-JAKE-KALOPER",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-JAKE-KALOPER",
+                "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+                "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+                "archived_source_git_blob_sha": "8d7648fe510f771509e088fb78b80399b25a0425",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-B-11",
+            "subjects": [],
+            "source_dependencies": null
+          },
+          {
+            "asset_id": "SHOT-W13-B-12",
+            "subjects": [
+              {
+                "character_id": "CHAR-BOBBY-MITCHELL",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BOBBY-MITCHELL",
+                "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+                "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+                "archived_source_git_blob_sha": "8d47b202142dae4d697d940c4fab59110b2ea549",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-JAKE-KALOPER",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-JAKE-KALOPER",
+                "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+                "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+                "archived_source_git_blob_sha": "8d7648fe510f771509e088fb78b80399b25a0425",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": null
+          }
+        ]
       }
     },
     {
@@ -2938,7 +4211,8 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": []
       }
     },
     {
@@ -3057,7 +4331,305 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "W13-P31-PORTRAIT-1",
+            "subjects": [
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P20",
+                "shot_id": "SHOT-W13-D-01",
+                "panel_id": "W13-P20-V01"
+              },
+              {
+                "folio_id": "W13-P21",
+                "shot_id": "SHOT-W13-D-05",
+                "panel_id": "W13-P21-V01"
+              },
+              {
+                "folio_id": "W13-P22",
+                "shot_id": "SHOT-W13-D-07",
+                "panel_id": "W13-P22-V01"
+              },
+              {
+                "folio_id": "W13-P22",
+                "shot_id": "SHOT-W13-D-08",
+                "panel_id": "W13-P22-V02"
+              },
+              {
+                "folio_id": "W13-P22",
+                "shot_id": "SHOT-W13-D-09",
+                "panel_id": "W13-P22-V03"
+              },
+              {
+                "folio_id": "W13-P23",
+                "shot_id": "SHOT-W13-D-10",
+                "panel_id": "W13-P23-V01"
+              },
+              {
+                "folio_id": "W13-P23",
+                "shot_id": "SHOT-W13-D-11",
+                "panel_id": "W13-P23-V02"
+              },
+              {
+                "folio_id": "W13-P23",
+                "shot_id": "SHOT-W13-D-12",
+                "panel_id": "W13-P23-V03"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P31-PORTRAIT-2",
+            "subjects": [
+              {
+                "character_id": "CHAR-AUSTIN-BYARS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-AUSTIN-BYARS",
+                "registered_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+                "approved_presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+                "archived_source_git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P17",
+                "shot_id": "SHOT-W13-A-04",
+                "panel_id": "W13-P17-V02"
+              },
+              {
+                "folio_id": "W13-P17",
+                "shot_id": "SHOT-W13-A-05",
+                "panel_id": "W13-P17-V03"
+              },
+              {
+                "folio_id": "W13-P18",
+                "shot_id": "SHOT-W13-A-09",
+                "panel_id": "W13-P18-V03"
+              },
+              {
+                "folio_id": "W13-P19",
+                "shot_id": "SHOT-W13-A-11",
+                "panel_id": "W13-P19-V01"
+              },
+              {
+                "folio_id": "W13-P19",
+                "shot_id": "SHOT-W13-A-12",
+                "panel_id": "W13-P19-V02"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P31-PORTRAIT-3",
+            "subjects": [
+              {
+                "character_id": "CHAR-ZACH-WILSON",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-ZACH-WILSON",
+                "registered_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+                "approved_presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+                "archived_source_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P20",
+                "shot_id": "SHOT-W13-D-01",
+                "panel_id": "W13-P20-V01"
+              },
+              {
+                "folio_id": "W13-P20",
+                "shot_id": "SHOT-W13-D-03",
+                "panel_id": "W13-P20-V03"
+              },
+              {
+                "folio_id": "W13-P21",
+                "shot_id": "SHOT-W13-D-05",
+                "panel_id": "W13-P21-V01"
+              },
+              {
+                "folio_id": "W13-P21",
+                "shot_id": "SHOT-W13-D-06",
+                "panel_id": "W13-P21-V02"
+              },
+              {
+                "folio_id": "W13-P22",
+                "shot_id": "SHOT-W13-D-07",
+                "panel_id": "W13-P22-V01"
+              },
+              {
+                "folio_id": "W13-P22",
+                "shot_id": "SHOT-W13-D-08",
+                "panel_id": "W13-P22-V02"
+              },
+              {
+                "folio_id": "W13-P22",
+                "shot_id": "SHOT-W13-D-09",
+                "panel_id": "W13-P22-V03"
+              },
+              {
+                "folio_id": "W13-P23",
+                "shot_id": "SHOT-W13-D-10",
+                "panel_id": "W13-P23-V01"
+              },
+              {
+                "folio_id": "W13-P23",
+                "shot_id": "SHOT-W13-D-12",
+                "panel_id": "W13-P23-V03"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P31-PORTRAIT-4",
+            "subjects": [
+              {
+                "character_id": "CHAR-BEN-WHIPPLE",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BEN-WHIPPLE",
+                "registered_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+                "approved_presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+                "archived_source_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P24",
+                "shot_id": "SHOT-W13-E-01",
+                "panel_id": "W13-P24-V01"
+              },
+              {
+                "folio_id": "W13-P25",
+                "shot_id": "SHOT-W13-E-04",
+                "panel_id": "W13-P25-V01"
+              },
+              {
+                "folio_id": "W13-P25",
+                "shot_id": "SHOT-W13-E-06",
+                "panel_id": "W13-P25-V03"
+              },
+              {
+                "folio_id": "W13-P26",
+                "shot_id": "SHOT-W13-E-07",
+                "panel_id": "W13-P26-V01"
+              },
+              {
+                "folio_id": "W13-P26",
+                "shot_id": "SHOT-W13-E-08",
+                "panel_id": "W13-P26-V02"
+              },
+              {
+                "folio_id": "W13-P26",
+                "shot_id": "SHOT-W13-E-09",
+                "panel_id": "W13-P26-V03"
+              },
+              {
+                "folio_id": "W13-P27",
+                "shot_id": "SHOT-W13-E-12",
+                "panel_id": "W13-P27-V02"
+              },
+              {
+                "folio_id": "W13-P27",
+                "shot_id": "SHOT-W13-E-14",
+                "panel_id": "W13-P27-V03"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P31-PORTRAIT-5",
+            "subjects": [
+              {
+                "character_id": "CHAR-PHILLIP-PITTS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-PHILLIP-PITTS",
+                "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+                "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+                "archived_source_git_blob_sha": "61065d0ee5dbffb750da9aeea3f64e664f38a1be",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P11",
+                "shot_id": "SHOT-W13-C-01",
+                "panel_id": "W13-P11-V01"
+              },
+              {
+                "folio_id": "W13-P11",
+                "shot_id": "SHOT-W13-C-03",
+                "panel_id": "W13-P11-V03"
+              },
+              {
+                "folio_id": "W13-P13",
+                "shot_id": "SHOT-W13-C-08",
+                "panel_id": "W13-P13-V02"
+              },
+              {
+                "folio_id": "W13-P14",
+                "shot_id": "SHOT-W13-C-09",
+                "panel_id": "W13-P14-V01"
+              },
+              {
+                "folio_id": "W13-P15",
+                "shot_id": "SHOT-W13-C-12",
+                "panel_id": "W13-P15-V02"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P31-PORTRAIT-6",
+            "subjects": [
+              {
+                "character_id": "CHAR-WILSON-LOOK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-WILSON-LOOK",
+                "registered_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+                "approved_presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+                "archived_source_git_blob_sha": "cce192725a9b7f452072884bc13aa41833ddad0c",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P12",
+                "shot_id": "SHOT-W13-C-06",
+                "panel_id": "W13-P12-V02"
+              },
+              {
+                "folio_id": "W13-P12",
+                "shot_id": "SHOT-W13-C-07",
+                "panel_id": "W13-P12-V03"
+              },
+              {
+                "folio_id": "W13-P14",
+                "shot_id": "SHOT-W13-C-09",
+                "panel_id": "W13-P14-V01"
+              },
+              {
+                "folio_id": "W13-P15",
+                "shot_id": "SHOT-W13-C-11",
+                "panel_id": "W13-P15-V01"
+              },
+              {
+                "folio_id": "W13-P15",
+                "shot_id": "SHOT-W13-C-12",
+                "panel_id": "W13-P15-V02"
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3176,7 +4748,310 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "W13-P32-PORTRAIT-1",
+            "subjects": [
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P06",
+                "shot_id": "SHOT-W13-G-04",
+                "panel_id": "W13-P06-V01"
+              },
+              {
+                "folio_id": "W13-P06",
+                "shot_id": "SHOT-W13-G-05",
+                "panel_id": "W13-P06-V02"
+              },
+              {
+                "folio_id": "W13-P07",
+                "shot_id": "SHOT-W13-G-06",
+                "panel_id": "W13-P07-V01"
+              },
+              {
+                "folio_id": "W13-P08",
+                "shot_id": "SHOT-W13-G-08",
+                "panel_id": "W13-P08-V01"
+              },
+              {
+                "folio_id": "W13-P09",
+                "shot_id": "SHOT-W13-G-09",
+                "panel_id": "W13-P09-V01"
+              },
+              {
+                "folio_id": "W13-P09",
+                "shot_id": "SHOT-W13-G-11",
+                "panel_id": "W13-P09-V03"
+              },
+              {
+                "folio_id": "W13-P10",
+                "shot_id": "SHOT-W13-G-12",
+                "panel_id": "W13-P10-V01"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P32-PORTRAIT-2",
+            "subjects": [
+              {
+                "character_id": "CHAR-MANNING-WELTY",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-MANNING-WELTY",
+                "registered_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+                "approved_presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+                "archived_source_git_blob_sha": "7536e1ad149bcaca17f663f9e97b819bd36e13fa",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P16",
+                "shot_id": "SHOT-W13-A-01",
+                "panel_id": "W13-P16-V01"
+              },
+              {
+                "folio_id": "W13-P16",
+                "shot_id": "SHOT-W13-A-02",
+                "panel_id": "W13-P16-V02"
+              },
+              {
+                "folio_id": "W13-P18",
+                "shot_id": "SHOT-W13-A-06",
+                "panel_id": "W13-P18-V01"
+              },
+              {
+                "folio_id": "W13-P18",
+                "shot_id": "SHOT-W13-A-07",
+                "panel_id": "W13-P18-V02"
+              },
+              {
+                "folio_id": "W13-P18",
+                "shot_id": "SHOT-W13-A-09",
+                "panel_id": "W13-P18-V03"
+              },
+              {
+                "folio_id": "W13-P19",
+                "shot_id": "SHOT-W13-A-12",
+                "panel_id": "W13-P19-V02"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P32-PORTRAIT-3",
+            "subjects": [
+              {
+                "character_id": "CHAR-BRANDON-PRYOR",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BRANDON-PRYOR",
+                "registered_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+                "approved_presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+                "archived_source_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P04",
+                "shot_id": "SHOT-W13-G-01",
+                "panel_id": "W13-P04-V01"
+              },
+              {
+                "folio_id": "W13-P04",
+                "shot_id": "SHOT-W13-G-02",
+                "panel_id": "W13-P04-V02"
+              },
+              {
+                "folio_id": "W13-P05",
+                "shot_id": "SHOT-W13-G-03",
+                "panel_id": "W13-P05-V01"
+              },
+              {
+                "folio_id": "W13-P07",
+                "shot_id": "SHOT-W13-G-06",
+                "panel_id": "W13-P07-V01"
+              },
+              {
+                "folio_id": "W13-P07",
+                "shot_id": "SHOT-W13-G-07",
+                "panel_id": "W13-P07-V02"
+              },
+              {
+                "folio_id": "W13-P08",
+                "shot_id": "SHOT-W13-G-08",
+                "panel_id": "W13-P08-V01"
+              },
+              {
+                "folio_id": "W13-P09",
+                "shot_id": "SHOT-W13-G-09",
+                "panel_id": "W13-P09-V01"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P32-PORTRAIT-4",
+            "subjects": [
+              {
+                "character_id": "CHAR-DAVID-BABB",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-DAVID-BABB",
+                "registered_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+                "approved_presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+                "archived_source_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P24",
+                "shot_id": "SHOT-W13-E-01",
+                "panel_id": "W13-P24-V01"
+              },
+              {
+                "folio_id": "W13-P24",
+                "shot_id": "SHOT-W13-E-02",
+                "panel_id": "W13-P24-V02"
+              },
+              {
+                "folio_id": "W13-P24",
+                "shot_id": "SHOT-W13-E-03",
+                "panel_id": "W13-P24-V03"
+              },
+              {
+                "folio_id": "W13-P25",
+                "shot_id": "SHOT-W13-E-05",
+                "panel_id": "W13-P25-V02"
+              },
+              {
+                "folio_id": "W13-P25",
+                "shot_id": "SHOT-W13-E-06",
+                "panel_id": "W13-P25-V03"
+              },
+              {
+                "folio_id": "W13-P26",
+                "shot_id": "SHOT-W13-E-07",
+                "panel_id": "W13-P26-V01"
+              },
+              {
+                "folio_id": "W13-P26",
+                "shot_id": "SHOT-W13-E-08",
+                "panel_id": "W13-P26-V02"
+              },
+              {
+                "folio_id": "W13-P26",
+                "shot_id": "SHOT-W13-E-09",
+                "panel_id": "W13-P26-V03"
+              },
+              {
+                "folio_id": "W13-P27",
+                "shot_id": "SHOT-W13-E-11",
+                "panel_id": "W13-P27-V01"
+              },
+              {
+                "folio_id": "W13-P27",
+                "shot_id": "SHOT-W13-E-12",
+                "panel_id": "W13-P27-V02"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P32-PORTRAIT-5",
+            "subjects": [
+              {
+                "character_id": "CHAR-BOBBY-MITCHELL",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-BOBBY-MITCHELL",
+                "registered_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+                "approved_presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+                "archived_source_git_blob_sha": "8d47b202142dae4d697d940c4fab59110b2ea549",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P28",
+                "shot_id": "SHOT-W13-B-01",
+                "panel_id": "W13-P28-V01"
+              },
+              {
+                "folio_id": "W13-P28",
+                "shot_id": "SHOT-W13-B-03",
+                "panel_id": "W13-P28-V02"
+              },
+              {
+                "folio_id": "W13-P28",
+                "shot_id": "SHOT-W13-B-05",
+                "panel_id": "W13-P28-V04"
+              },
+              {
+                "folio_id": "W13-P29",
+                "shot_id": "SHOT-W13-B-06",
+                "panel_id": "W13-P29-V01"
+              },
+              {
+                "folio_id": "W13-P29",
+                "shot_id": "SHOT-W13-B-10",
+                "panel_id": "W13-P29-V02"
+              },
+              {
+                "folio_id": "W13-P29",
+                "shot_id": "SHOT-W13-B-12",
+                "panel_id": "W13-P29-V04"
+              }
+            ]
+          },
+          {
+            "asset_id": "W13-P32-PORTRAIT-6",
+            "subjects": [
+              {
+                "character_id": "CHAR-JAKE-KALOPER",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-JAKE-KALOPER",
+                "registered_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+                "approved_presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+                "archived_source_git_blob_sha": "8d7648fe510f771509e088fb78b80399b25a0425",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P28",
+                "shot_id": "SHOT-W13-B-01",
+                "panel_id": "W13-P28-V01"
+              },
+              {
+                "folio_id": "W13-P28",
+                "shot_id": "SHOT-W13-B-04",
+                "panel_id": "W13-P28-V03"
+              },
+              {
+                "folio_id": "W13-P28",
+                "shot_id": "SHOT-W13-B-05",
+                "panel_id": "W13-P28-V04"
+              },
+              {
+                "folio_id": "W13-P29",
+                "shot_id": "SHOT-W13-B-10",
+                "panel_id": "W13-P29-V02"
+              },
+              {
+                "folio_id": "W13-P29",
+                "shot_id": "SHOT-W13-B-12",
+                "panel_id": "W13-P29-V04"
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3210,7 +5085,8 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": []
       }
     },
     {
@@ -3259,7 +5135,29 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "W13-P34-BOOK-CLOSURE",
+            "subjects": [
+              {
+                "character_id": "CHAR-PHILLIP-PITTS",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-PHILLIP-PITTS",
+                "registered_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+                "approved_presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+                "archived_source_git_blob_sha": "61065d0ee5dbffb750da9aeea3f64e664f38a1be",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "ref": "production/week-13-pittsys-book-20261202",
+                "blob": "2e2f0b52d7aba70c31227c36335546fe500be8c3"
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3293,7 +5191,8 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": []
       }
     },
     {
@@ -3343,7 +5242,38 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "W13-P36-PREVIEW",
+            "subjects": [
+              {
+                "character_id": "CHAR-KEVIN-ZEEK",
+                "subject_slot": "SUBJECT-01",
+                "source_registry_key": "CHAR-KEVIN-ZEEK",
+                "registered_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+                "approved_presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+                "archived_source_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+                "provider_mount_receipt": null
+              },
+              {
+                "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+                "subject_slot": "SUBJECT-02",
+                "source_registry_key": "CHAR-JORDAN-HOLLINGSHEAD",
+                "registered_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+                "approved_presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+                "archived_source_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+                "provider_mount_receipt": null
+              }
+            ],
+            "source_dependencies": [
+              {
+                "path": "memo-os/week-13/preproduction/W13_P36_WEEK14_GOTW_PREVIEW_PACKET_20261208.json",
+                "venue": "LOC-SLOB-FOOTHILL-CAMP"
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3390,7 +5320,59 @@
         "postflight": "memo-os/native_png_contract.py",
         "original_copy_role": "UNCHANGED_SUPPORT_COPY",
         "revision_input": null,
-        "accepted_raster": null
+        "accepted_raster": null,
+        "reference_slots": [
+          {
+            "asset_id": "W13-P37-CLOSING-MOTIFS",
+            "subjects": [],
+            "source_dependencies": [
+              {
+                "folio_id": "W13-P15",
+                "panel_ids": [
+                  "W13-P15-V01",
+                  "W13-P15-V02",
+                  "W13-P15-V03"
+                ],
+                "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+              },
+              {
+                "folio_id": "W13-P10",
+                "panel_ids": [
+                  "W13-P10-V01"
+                ],
+                "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+              },
+              {
+                "folio_id": "W13-P19",
+                "panel_ids": [
+                  "W13-P19-V01",
+                  "W13-P19-V02",
+                  "W13-P19-V03"
+                ],
+                "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+              },
+              {
+                "folio_id": "W13-P23",
+                "panel_ids": [
+                  "W13-P23-V01",
+                  "W13-P23-V02",
+                  "W13-P23-V03"
+                ],
+                "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+              },
+              {
+                "folio_id": "W13-P29",
+                "panel_ids": [
+                  "W13-P29-V01",
+                  "W13-P29-V02",
+                  "W13-P29-V03",
+                  "W13-P29-V04"
+                ],
+                "rule": "Use only accepted source panels; no automatic crop or identity substitution"
+              }
+            ]
+          }
+        ]
       }
     }
   ],
@@ -3475,5 +5457,411 @@
     "W13-P08",
     "W13-P09",
     "W13-P10"
-  ]
+  ],
+  "current_reference_recovery": {
+    "status": "12_OF_12_HISTORIC_FULL_RESOLUTION_GIT_BLOBS_RECOVERED_CURRENT_AUTHORITY_AND_PROVIDER_MOUNT_NOT_CLAIMED",
+    "source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+    "source_registry_blob": "38883f5d3b68294adb3f77a3dcdc7fbd986125dd",
+    "current_source_registry_blob": "d82119c4e18459f622fae321e290fafecfe0ffd7",
+    "native_reference_registry_blob": "baa4a841f376f4c333731151f92d3d30e8b939c7",
+    "reference_transport_blob": "6f8b6645c5a0e8cfd93d4a047566545cc624fe52",
+    "entries": [
+      {
+        "character_id": "CHAR-BOBBY-MITCHELL",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-BOBBY-MITCHELL/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "8d47b202142dae4d697d940c4fab59110b2ea549",
+        "archived_receipt_sha256": "462e5d6517b5653458c8d32c20692e94d037b134de7aac18325c1af41647eefc",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "git_blob_sha": "52820b4656164a6363c5bad451ff47b312c4ae1e",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 391,
+          "byte_size": 324719,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_00000000b0f081f585aae4372c880d72",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-BEN-WHIPPLE",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-BEN-WHIPPLE/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "37dc961af73085e306a68dd31eb1a8c5460025ae",
+        "archived_receipt_sha256": "291cdcdb8cb7504f66b556208c774d88dec0979e6fe25c68783b272541c63f70",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BEN-WHIPPLE.png",
+          "sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+          "git_blob_sha": "89719bde79083cc6d4ab29dfaa68f49fde7a64ab",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 391,
+          "byte_size": 313601,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_00000000d60081f5925da6c608733499",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-KEVIN-ZEEK",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-KEVIN-ZEEK/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "a3255f97169ea33251d04859b58f45539b3b67f9",
+        "archived_receipt_sha256": "4752363b8e55dabd530caf74bdeb2da4feaee3870377d96c3c7f5eac7027f32c",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-KEVIN-ZEEK.png",
+          "sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+          "git_blob_sha": "be12c8429633fb0a97c23418ecd20f4b9782150e",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 290,
+          "byte_size": 245679,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_0000000029fc820d8dd998b4b0d7d3d2",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-MANNING-WELTY",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-MANNING-WELTY/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "7536e1ad149bcaca17f663f9e97b819bd36e13fa",
+        "archived_receipt_sha256": "b5b0b10e06cf0598bdc9e3501c170d14529bdb4dee31f8ee3453a40048a6099c",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-MANNING-WELTY",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-MANNING-WELTY.png",
+          "sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+          "git_blob_sha": "ef9dc3a72909f58c9c5a50067963204f4a82e00b",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 391,
+          "byte_size": 322217,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_00000000cf4081f59d2209cfeb77d8f5",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-DAVID-BABB",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-DAVID-BABB/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "e8866792133fede5ccd2e75e3a9c9fbb71f5668f",
+        "archived_receipt_sha256": "33e70a9208b47692d9d883707236a2b3a670629e0cb3b3f84c61eacff20fea37",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-DAVID-BABB",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-DAVID-BABB.png",
+          "sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+          "git_blob_sha": "e977045d5698ffba5136601397fa0cd3dbf5f3c2",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 391,
+          "byte_size": 280004,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_000000002c60820c913d24e69b64cd51",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-ZACH-WILSON",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-ZACH-WILSON/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "182c2c6530ea52e06cd9aab0aebb44fab16398d2",
+        "archived_receipt_sha256": "5ff6fc4fc0b2f37d76bbab8651400478e37a709418867b0fd111c993762f9eda",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-ZACH-WILSON",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png",
+          "sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+          "git_blob_sha": "e22aff79deb3a99cf4dd394994c593019025a666",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 290,
+          "byte_size": 225523,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_00000000684c81f88ac9e7373dbf8479",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-JAKE-KALOPER",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-JAKE-KALOPER/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "8d7648fe510f771509e088fb78b80399b25a0425",
+        "archived_receipt_sha256": "cc35af31973f2a35fe0231a269923234185f9908a67545d2b2e1190d052ad9a1",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-JAKE-KALOPER",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "git_blob_sha": "84d48cd52be96f2fd5f4f58e0cecad1a3d70c496",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 405,
+          "byte_size": 320465,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_000000001f6881f59e412a2b70adf3ca",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-BRANDON-PRYOR",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-BRANDON-PRYOR/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "a070a5c0608c9ff0426ff7a90fd6ca2fa8224e6e",
+        "archived_receipt_sha256": "17ee4bcfcd774ac649ca96df01522f16d7c4fd626f9bdd047faefa3a4d381319",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BRANDON-PRYOR.png",
+          "sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+          "git_blob_sha": "0393eea5139393b9d06610344523d96cf144adb1",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 290,
+          "byte_size": 230390,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_00000000204c81f58b663f2d1378a260",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-JORDAN-HOLLINGSHEAD/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "362961d4fb6f5bd5878778854b12a5b5bec1104b",
+        "archived_receipt_sha256": "535d984397cd7aeeda0b83b652d35b4975fd4c0f6c52230174201720ec41a655",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png",
+          "sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+          "git_blob_sha": "6c61e84daaef41650eae5cf0eaa0b19621860911",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 290,
+          "byte_size": 237136,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_0000000032d4820cb641b185754bdbe4",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-WILSON-LOOK",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-WILSON-LOOK/primary/COMMISSIONER_2026-10-12.png",
+        "archived_git_blob_sha": "cce192725a9b7f452072884bc13aa41833ddad0c",
+        "archived_receipt_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+        "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-WILSON-LOOK",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "git_blob_sha": "ca4ff2796530d72a02a714528262d640414e7225",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 405,
+          "byte_size": 336378,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "state": "VISUAL_CANON_CONFLICT_HOLD"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-PHILLIP-PITTS",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-PHILLIP-PITTS/primary/COMMISSIONER_2026-10-12.jpeg",
+        "archived_git_blob_sha": "61065d0ee5dbffb750da9aeea3f64e664f38a1be",
+        "archived_receipt_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "source_role": "EXACT_CURRENT_PRIMARY_RECEIPT_MATCH",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "git_blob_sha": "214366eb2a7152d9241d9fa414c3d79e4aa3c7d0",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 405,
+          "byte_size": 331140,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_000000008124820db5a01e1ad4977d9e",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      },
+      {
+        "character_id": "CHAR-AUSTIN-BYARS",
+        "archived_source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
+        "archived_source_path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/COMMISSIONER_2026-10-12.jpeg",
+        "archived_git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+        "archived_receipt_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+        "archived_receipt_approval": "APPROVED",
+        "git_blob_readback_matches": true,
+        "fresh_sha256_recomputed": false,
+        "current_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+        "source_role": "EXACT_CURRENT_PRIMARY_RECEIPT_MATCH",
+        "current_approved_presentation": {
+          "state": "BINARY_RETRIEVAL_VERIFIED",
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "repository_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png",
+          "sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+          "git_blob_sha": "a97f54ba3ac177b601b3c1b7b6dc635caece5627",
+          "media_type": "image/png",
+          "width": 362,
+          "height": 405,
+          "byte_size": 328843,
+          "renderer_attachment_proven": false,
+          "subject_binding_proven": false,
+          "generation_eligible": false
+        },
+        "registered_native_handle": {
+          "file_id": "file_00000000bae081f9a48f850b293aaa78",
+          "state": "REGISTERED_HANDLE_NOT_LIVE_MOUNT_PROOF"
+        },
+        "actual_renderer_mount": null,
+        "actual_subject_binding": null,
+        "current_primary_promotion": false
+      }
+    ],
+    "limit": "Do not treat historical source version as a current authority promotion. No provider mount or subject binding claimed. DK old bipedal source remains barred. Exact owner MasterCraft photo is not in this character archive."
+  }
 }
