@@ -1,0 +1,3543 @@
+{
+  "status": "EXPANDED_NUMBERED_FOLIO_REVIEW_REGISTER_NOT_RENDER_AUTHORITY",
+  "date": "2026-12-08",
+  "mission": "Continue existing Week 13 PR 353; preserve separate Book PR 352.",
+  "source_blobs": {
+    "W13_RESULT_SELECTED_ISSUE_PACKET_20261208.json": "cf576133f89df49acd8a958e7d7a244b3b943878",
+    "W13_CINEMATIC_PAGE_CANDIDATE_PACKETS_V1.json": "c2d0a6390cb52b57f4e54baa18691505df607a10",
+    "W13_CONDITIONAL_ISSUE_PREVIS_AND_SUPPORT_PACKETS_V1.json": "87184cd2110acc2d24a9a248cc81521516b846d2",
+    "W13_FINAL_DATA_RANKINGS_AND_PLAYOFF_EVIDENCE_20261208.json": "d408e6109d915be746457a59ccdae64e06314119",
+    "W13_REFERENCE_SOURCE_RECOVERY_20261208.json": "a85b08e51e4ce2ec9827e3932bab2cc773a3f576",
+    "W13_FFHUB_CHROME_SCENARIO_CAPTURE_20261208.json": "fad7c711f9201680291c92c30be11bc874d20538",
+    "W13_POWER_RANKINGS_POST_FINAL_20261208.json": "9f52bae7e1bbb14c03ee131dd392887755aa914e",
+    "W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json": "b20549b70fa767200af5b68cc172080ef2836f18"
+  },
+  "book_source": {
+    "ref": "production/week-13-pittsys-book-20261202",
+    "blob": "2e2f0b52d7aba70c31227c36335546fe500be8c3"
+  },
+  "choices": [
+    "Provisional 37 folios from 35 reader jobs: split Power Rankings into 2 and Book settlement/farewell into 2; no extra matchup beats.",
+    "Private owner statement stays outside public GitHub; exact quotation reserved for intended league edition after review.",
+    "Use 19-run FFHub verified baseline, not earlier contaminated scenario pass.",
+    "No active canon, issue release or render authority granted.",
+    "P36 dedicated W14 GOTW preview selected: Red Leopards at Slob on my Dobb. Supersedes generic fixture-only candidate; all six fixtures preserved. Character cast/reference and existing venue now explicit. Prior W12 P32 layout inspected.",
+    "Six result-conditioned manuscripts and 26 matchup folio copies expanded; seven support pages revised; P36 preserved and linked to P10/P23. No new folios or final authority."
+  ],
+  "checks": {
+    "source_bindings": true,
+    "source_facts_bound": true,
+    "job_count": true,
+    "unique_jobs": true,
+    "feature_count": true,
+    "support_count": true,
+    "all_reference_rows": true,
+    "ffhub_runs": true,
+    "rank_agreement": true,
+    "final_data": true,
+    "physical_candidate_count": true,
+    "all_jobs_preserved": true,
+    "no_duplicate_page_ids": true,
+    "all_copy_within_budgets": true,
+    "all_selected_feature_jobs": true,
+    "selected_branch_agrees": true,
+    "b_exact_two": true,
+    "no_optional_c07": true,
+    "all_held": true,
+    "p36_two_character_preview": true,
+    "six_expanded_manuscripts": true,
+    "all_26_matchup_pages_updated": true,
+    "seven_support_pages_updated": true,
+    "37_unique_folios": true,
+    "35_jobs_preserved": true,
+    "all_selected_feature_copy_mirrors": true,
+    "six_score_overlays_unchanged": true,
+    "exact_two_swamp_pages": true,
+    "p36_copy_and_cast_preserved": true,
+    "scoreboard_unchanged": true,
+    "book_financial_data_unchanged": true,
+    "no_render_claim": true,
+    "all_source_copy_hashes_recomputed": true,
+    "all_order_links": true
+  },
+  "pages": [
+    {
+      "folio_id": "W13-P01",
+      "job_id": "SUP-COVER",
+      "variant": "STANDARD",
+      "title": "Cover",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "The Last Seat in the West",
+      "copy_word_count": 6,
+      "source_copy_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
+      "copy_is_unmodified": true,
+      "copy_budget": 12,
+      "expected_beats": {
+        "reader_job": "One issue promise; Western rivalry before the postseason divide"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Dominant art, small masthead and title in a clear negative region; no standing table",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Unique Western arrival panorama; no reuse of final defeated POV.",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": null,
+      "next_folio": "W13-P02"
+    },
+    {
+      "folio_id": "W13-P02",
+      "job_id": "SUP-OPENING",
+      "variant": "STANDARD",
+      "title": "Opening Drive",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "One Sunday remains on the mainland. Red earned another chance in the West. The Snake placed a victory beside September’s defeat. Slob set the chair upright after a fifth straight win, and Mud Dogs offered the Jedi another run. Four teams are safe on record; three are out of the championship race. Pittsy’s Book has settled its last wager. The roads have not separated yet.",
+      "copy_word_count": 65,
+      "source_copy_sha256": "c2e26dc5515df9acb5845d8bc6ea98ee3fbeda8c7b2185ea7d31cbd655a402d2",
+      "copy_is_unmodified": false,
+      "copy_budget": 90,
+      "expected_beats": {
+        "reader_job": "Unify mainland's final two weeks and different competitive stakes"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Art-led geographic orientation; short readable copy, no duplicated scores",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [],
+      "reference_recovery": [],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": null,
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P01",
+      "next_folio": "W13-P03",
+      "prior_review_copy_sha256": "c2e26dc5515df9acb5845d8bc6ea98ee3fbeda8c7b2185ea7d31cbd655a402d2",
+      "copy_revision_sha256": "bd023422ea66ddc256a49d1470c5030628866adaf923fd167c526d9e17da73ee",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "role": "support synthesis"
+      }
+    },
+    {
+      "folio_id": "W13-P03",
+      "job_id": "SUP-SCOREBOARD",
+      "variant": "STANDARD",
+      "title": "Scoreboard",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "",
+      "copy_word_count": 0,
+      "source_copy_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copy_is_unmodified": true,
+      "copy_budget": 0,
+      "expected_beats": {
+        "reader_job": "Sole comprehensive six-result matrix"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Six legible rows with exact full team names; no standings",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [],
+      "reference_recovery": [],
+      "score_overlay": null,
+      "deterministic_data": [
+        [
+          "Mud Dogs",
+          150.52,
+          "ObiWan Jacoby",
+          98.26
+        ],
+        [
+          "Three Dreaded Snake",
+          149.21,
+          "D0nkey K0ng",
+          89.72
+        ],
+        [
+          "Slob on my Dobb",
+          205.18,
+          "Dr. Duckhook",
+          150.76
+        ],
+        [
+          "Red Leopards",
+          144.72,
+          "The Chili Cheesers",
+          125.7
+        ],
+        [
+          "His Majesty's Blood",
+          135.32,
+          "El Niño",
+          91.13
+        ],
+        [
+          "Seven Deadly Chins",
+          144.6,
+          "The LLC",
+          94.34
+        ]
+      ],
+      "additional_instruction": "Exact names and two-decimal final scores; no prose needed; factual typography only.",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P02",
+      "next_folio": "W13-P04"
+    },
+    {
+      "folio_id": "W13-P04",
+      "job_id": "W13-G-01",
+      "variant": "STANDARD",
+      "title": "The town before the duel",
+      "feature": "G",
+      "source_candidate_title": "The town before the duel",
+      "copy": "The morning began with chili. The village had been built for people who needed food, shelter and a road that worked. At the counter, the Outlaw set a hot dog aside. The street still belonged to ordinary life.",
+      "copy_word_count": 38,
+      "source_copy_sha256": "fd46d50fc7ba50102b9eb3a4c301027fe7b27bf2b5d04a20f37d2ba69f6ec547",
+      "copy_is_unmodified": false,
+      "copy_budget": 55,
+      "expected_beats": {
+        "reader_job": "inhabited western geography, food/stable motif",
+        "expanded_reader_job": "Establish a community worth protecting."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "24mm elevated-grounded portrait establishing, warm low sun",
+      "foreground": "street/counter sign",
+      "midground": "Chili at counter; Dark Horse safe near stable",
+      "background": "storefronts, trough, road",
+      "lighting": "Warm tan dust and low sun cooling shadows; current Chili crimson coat sunglasses/chili hat, separate horse; Red spotted feline Stetson/duster; long-gun silhouette non-graphic cinematic framing.",
+      "text_safe_region": "upper sky",
+      "venue": "CAND-W13-CHILI-WESTERN-VILLAGE",
+      "continuity_in": "Enter from established parent; new scene details proposed",
+      "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
+      "cast": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P03",
+      "next_folio": "W13-P05",
+      "copy_revision_sha256": "6a7f0e24f12a0343ccac37d6007cd6ad1bdcbc750acf9e9b9d448be1bf0701c8",
+      "prior_review_copy_sha256": "fd46d50fc7ba50102b9eb3a4c301027fe7b27bf2b5d04a20f37d2ba69f6ec547",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "G",
+        "folio_id": "W13-P04"
+      },
+      "expanded_visual_direction": "Wide street, counter, stable, trough; Dark Horse safe.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Establish a community worth protecting."
+    },
+    {
+      "folio_id": "W13-P05",
+      "job_id": "W13-G-02",
+      "variant": "STANDARD",
+      "title": "The Outlaw's perspective",
+      "feature": "G",
+      "source_candidate_title": "The Outlaw's perspective",
+      "copy": "September had left the Outlaw with a ninety-one-point defeat. Twelve games later, he held the last qualifying place. “Save me one,” he told the attendant. “Expecting company?” “Not the sort that orders lunch.”",
+      "copy_word_count": 33,
+      "source_copy_sha256": "cfc3a51095a2911e98956e7009a7c618e302f14ed5bd2a2fd74a458cc0ae678b",
+      "copy_is_unmodified": false,
+      "copy_budget": 65,
+      "expected_beats": {
+        "reader_job": "home responsibilities and Week 2 memory",
+        "historical_callback": "W2 P01/P07 Special Delivery: chili dog sent and defeat returned; fictional published motif",
+        "expanded_reader_job": "Chili's stake, not generic bravado."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "50mm counter-side medium, warm steam",
+      "foreground": "chili pot and hot dog",
+      "midground": "bearded Chili, sunglasses and crimson coat",
+      "background": "counter and safe stable",
+      "lighting": "Warm tan dust and low sun cooling shadows; current Chili crimson coat sunglasses/chili hat, separate horse; Red spotted feline Stetson/duster; long-gun silhouette non-graphic cinematic framing.",
+      "text_safe_region": "bottom prose block",
+      "venue": "CAND-W13-CHILI-WESTERN-VILLAGE",
+      "continuity_in": "Prior selected beat in G; no alternative branch bleed",
+      "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
+      "cast": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P04",
+      "next_folio": "W13-P06",
+      "copy_revision_sha256": "28149044b826bca4f71748ffc6fe763ec8c1d0c9d2eff5ef742284256aaafa45",
+      "prior_review_copy_sha256": "cfc3a51095a2911e98956e7009a7c618e302f14ed5bd2a2fd74a458cc0ae678b",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "G",
+        "folio_id": "W13-P05"
+      },
+      "expanded_visual_direction": "Counter-side medium; lunch and menu visible; stable in depth.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Chili's stake, not generic bravado."
+    },
+    {
+      "folio_id": "W13-P06",
+      "job_id": "W13-G-03",
+      "variant": "STANDARD",
+      "title": "The visitor",
+      "feature": "G",
+      "source_candidate_title": "The visitor",
+      "copy": "Red had scored 167.12 the previous week and lost. Three straight defeats had taught him the difference between arriving with a reputation and leaving with a result. His amber eyes found the Outlaw, not the crowd.",
+      "copy_word_count": 36,
+      "source_copy_sha256": "1441f825a94e93256e0fa49fe6fbb880ae8ad1da8b5fa6f179e322cd2aa6862e",
+      "copy_is_unmodified": false,
+      "copy_budget": 52,
+      "expected_beats": {
+        "reader_job": "Red's own POV, 91-point history",
+        "expanded_reader_job": "Red's separate motivation."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "50–70mm compressed street approach; red feline identity and Stetson",
+      "foreground": "dust",
+      "midground": "Red Leopards full unmistakable silhouette",
+      "background": "same road",
+      "lighting": "Warm tan dust and low sun cooling shadows; current Chili crimson coat sunglasses/chili hat, separate horse; Red spotted feline Stetson/duster; long-gun silhouette non-graphic cinematic framing.",
+      "text_safe_region": "upper sky margin",
+      "venue": "CAND-W13-CHILI-WESTERN-VILLAGE",
+      "continuity_in": "Prior selected beat in G; no alternative branch bleed",
+      "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
+      "cast": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P05",
+      "next_folio": "W13-P07",
+      "copy_revision_sha256": "8df8b5569105550ce25b57f4bef44b9991e09881c33017067cd40e1511529444",
+      "prior_review_copy_sha256": "1441f825a94e93256e0fa49fe6fbb880ae8ad1da8b5fa6f179e322cd2aa6862e",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "G",
+        "folio_id": "W13-P06"
+      },
+      "expanded_visual_direction": "Compressed approach, rosettes and Western costume, fixed street axis.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Red's separate motivation."
+    },
+    {
+      "folio_id": "W13-P07",
+      "job_id": "W13-G-04",
+      "variant": "STANDARD",
+      "title": "The invitation refused",
+      "feature": "G",
+      "source_candidate_title": "The invitation refused",
+      "copy": "“Figured you'd come back hungry.” “Not for lunch.” “You were more generous with the points last time.” “Ninety-one.” “Yeah. I can count.” Chili checked the stable. The attendant withdrew. Neither had come to settle a bill for lunch.",
+      "copy_word_count": 38,
+      "source_copy_sha256": "221595a49b0deb23ed36b0e1252278f8640d83daa5f92811b3b815c5defdf451",
+      "copy_is_unmodified": false,
+      "copy_budget": 58,
+      "expected_beats": {
+        "reader_job": "opposing desires in one geography",
+        "expanded_reader_job": "Banter becomes a contest."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "35mm low-middle two-shot, fixed street axis",
+      "foreground": "counter edge",
+      "midground": "Chili and Red opposed, separated silhouettes",
+      "background": "stable and trough",
+      "lighting": "Warm tan dust and low sun cooling shadows; current Chili crimson coat sunglasses/chili hat, separate horse; Red spotted feline Stetson/duster; long-gun silhouette non-graphic cinematic framing.",
+      "text_safe_region": "bottom copy",
+      "venue": "CAND-W13-CHILI-WESTERN-VILLAGE",
+      "continuity_in": "Prior selected beat in G; no alternative branch bleed",
+      "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
+      "cast": [
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P06",
+      "next_folio": "W13-P08",
+      "copy_revision_sha256": "7f437a82ad3aaf55e011f48ffe8751a8f4d2514a40f76c7409da8d3231d47663",
+      "prior_review_copy_sha256": "221595a49b0deb23ed36b0e1252278f8640d83daa5f92811b3b815c5defdf451",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "G",
+        "folio_id": "W13-P07"
+      },
+      "expanded_visual_direction": "Opposing two-shot; inhabitants safely withdrawn.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Banter becomes a contest."
+    },
+    {
+      "folio_id": "W13-P08",
+      "job_id": "W13-G-06",
+      "variant": "STANDARD",
+      "title": "A street that belongs to someone",
+      "feature": "G",
+      "source_candidate_title": "A street that belongs to someone",
+      "copy": "The crockery broke, the sign came down, and the lunch slipped from its wrapper. The Outlaw was not smiling anymore. This was no longer September's one-sided afternoon.",
+      "copy_word_count": 27,
+      "source_copy_sha256": "0eef56cc7e9cea0c1ec3bb828eefcce337bc230e00c9990c2547acf40ee59737",
+      "copy_is_unmodified": false,
+      "copy_budget": 35,
+      "expected_beats": {
+        "reader_job": "environmental escalation and consequence",
+        "expanded_reader_job": "Chili remains credible."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "28–35mm environmental wide, dust and smoke, fixed horizon",
+      "foreground": "broken empty crockery",
+      "midground": "both distinct characters",
+      "background": "same awning and trough",
+      "lighting": "Warm tan dust and low sun cooling shadows; current Chili crimson coat sunglasses/chili hat, separate horse; Red spotted feline Stetson/duster; long-gun silhouette non-graphic cinematic framing.",
+      "text_safe_region": "upper sky",
+      "venue": "CAND-W13-CHILI-WESTERN-VILLAGE",
+      "continuity_in": "Prior selected beat in G; no alternative branch bleed",
+      "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
+      "cast": [
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P07",
+      "next_folio": "W13-P09",
+      "copy_revision_sha256": "606c2df6e758e3ab37bf1572df3ce22eff1a9223713c7f9f45bd57fd219d54e9",
+      "prior_review_copy_sha256": "0eef56cc7e9cea0c1ec3bb828eefcce337bc230e00c9990c2547acf40ee59737",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "G",
+        "folio_id": "W13-P08"
+      },
+      "expanded_visual_direction": "Wide action tableau, empty crockery and sign, fixed geography; no procedural violence.",
+      "football_evidence_strip": "Cam Ward 32.70 • Christian Watson 23.30",
+      "result_conditioned_reader_job": "Chili remains credible."
+    },
+    {
+      "folio_id": "W13-P09",
+      "job_id": "W13-G-07",
+      "variant": "STANDARD",
+      "title": "The performance can wait",
+      "feature": "G",
+      "source_candidate_title": "The performance can wait",
+      "copy": "Chili looked toward the stable. There were people waiting for their street back. Red had come expecting a performance; he found a man defending something less disposable than a joke. The visitor still had one last answer.",
+      "copy_word_count": 37,
+      "source_copy_sha256": "ebc685a745785e8594859854a52f7c59398e84ef5d60afed06c6a6ea6a70458b",
+      "copy_is_unmodified": false,
+      "copy_budget": 52,
+      "expected_beats": {
+        "reader_job": "Chili changes intention, Red sees it; pair with G-06 if legible",
+        "protected_choice": "Chili chooses community over performance; Red recognizes this",
+        "historical_callback": "W10 Highland ring audience reversal (native P05–P07)",
+        "expanded_reader_job": "Evidenced late reversal, not literal NFL chronology."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "50mm Chili/85mm Red reaction or asymmetrical diptych",
+      "foreground": "bent sign",
+      "midground": "two separate expressions, no tactical staging",
+      "background": "counter and fixed light",
+      "lighting": "Warm tan dust and low sun cooling shadows; current Chili crimson coat sunglasses/chili hat, separate horse; Red spotted feline Stetson/duster; long-gun silhouette non-graphic cinematic framing.",
+      "text_safe_region": "bottom copy",
+      "venue": "CAND-W13-CHILI-WESTERN-VILLAGE",
+      "continuity_in": "Prior selected beat in G; no alternative branch bleed",
+      "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
+      "cast": [
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P08",
+      "next_folio": "W13-P10",
+      "copy_revision_sha256": "457df35e13527281462bd71b604408628db528848a52cdf8e2612bdf3faf5d85",
+      "prior_review_copy_sha256": "ebc685a745785e8594859854a52f7c59398e84ef5d60afed06c6a6ea6a70458b",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "G",
+        "folio_id": "W13-P09"
+      },
+      "expanded_visual_direction": "Asymmetric reaction composition; same late light; protect Chili's agency.",
+      "football_evidence_strip": "Monday: Red 114.92, Chili 125.70. Charbonnet +29.80; Red finishes 144.72.",
+      "result_conditioned_reader_job": "Evidenced late reversal, not literal NFL chronology."
+    },
+    {
+      "folio_id": "W13-P10",
+      "job_id": "W13-G-09R",
+      "variant": "STANDARD",
+      "title": "The visitor stands",
+      "feature": "G",
+      "source_candidate_title": "The visitor stands",
+      "copy": "From the ground, Chili saw Red above him. “You owe me a lunch.” Red lowered his rifle. “Put it on my tab.” The sign was still waiting to be picked up. Slob and Duckhook were waiting next.",
+      "copy_word_count": 37,
+      "source_copy_sha256": "d873fee34873424c09a06ef6af6b914951ca805a7afbe6500fad33a440467c8c",
+      "copy_is_unmodified": false,
+      "copy_budget": 40,
+      "expected_beats": {
+        "reader_job": "mandatory defeated-POV payoff; Red winner",
+        "protected_choice": "Red restraint and lunch/tab exchange; defeated-character POV",
+        "expanded_reader_job": "Win without conquest; both remain alive."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "24–28mm ground-eye POV looking upward, same street, smoke silhouette",
+      "foreground": "ground and dust",
+      "midground": "Red upright, spotted feline, Stetson/duster",
+      "background": "late-sun buildings",
+      "lighting": "Warm tan dust and low sun cooling shadows; current Chili crimson coat sunglasses/chili hat, separate horse; Red spotted feline Stetson/duster; long-gun silhouette non-graphic cinematic framing.",
+      "text_safe_region": "bottom score strip",
+      "venue": "CAND-W13-CHILI-WESTERN-VILLAGE",
+      "continuity_in": "Prior selected beat in G; no alternative branch bleed",
+      "continuity_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
+      "cast": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": [
+        "Red Leopards",
+        144.72,
+        "The Chili Cheesers",
+        125.7
+      ],
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P09",
+      "next_folio": "W13-P11",
+      "copy_revision_sha256": "e2513c1df2f5c3f2676eadecf44bae7dcfc2cf9265b4bcdf54cde8ac705c487c",
+      "prior_review_copy_sha256": "d873fee34873424c09a06ef6af6b914951ca805a7afbe6500fad33a440467c8c",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "G",
+        "folio_id": "W13-P10"
+      },
+      "expanded_visual_direction": "Mandatory defeated Chili ground POV, Red upright; no separate standing Chili; sign if visible.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Win without conquest; both remain alive."
+    },
+    {
+      "folio_id": "W13-P11",
+      "job_id": "W13-C-01",
+      "variant": "STANDARD",
+      "title": "The names on the wall",
+      "feature": "C",
+      "source_candidate_title": "The names on the wall",
+      "copy": "The clerk laid the morning's packet beside the ledger. A rhino crest hung behind the desk, beside three golden heads. Names had changed with the seasons; September's defeat was still there. The archive kept both kinds of history.",
+      "copy_word_count": 38,
+      "source_copy_sha256": "507645a50f09819b993216e77ae76f0e49a0e08b5be33002720f2726a7bbf181",
+      "copy_is_unmodified": false,
+      "copy_budget": 42,
+      "expected_beats": {
+        "reader_job": "Ordinary archive work and verified franchise lineage; old records retained",
+        "protected_motif": "ledger retains history; no erased result",
+        "expanded_reader_job": "Ordinary work and historical wound."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Wide interior: warm stone, clerical desk, sealed correspondence, visible old rhino and current three-head crest; the book is private preparation, not a second public institution.",
+      "foreground": "ledger and parchment",
+      "midground": "TDS at desk",
+      "background": "crest wall",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
+      "venue": "CAND-W13-TDS-RHINOS-HOLD",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "cast": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P10",
+      "next_folio": "W13-P12",
+      "copy_revision_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+      "prior_review_copy_sha256": "507645a50f09819b993216e77ae76f0e49a0e08b5be33002720f2726a7bbf181",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "C",
+        "folio_id": "W13-P11"
+      },
+      "expanded_visual_direction": "Archive interior, old crest, three-headed imperial identity; fictional physical artifacts.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Ordinary work and historical wound."
+    },
+    {
+      "folio_id": "W13-P12",
+      "job_id": "W13-C-02",
+      "variant": "STANDARD",
+      "title": "An unexpected visitor",
+      "feature": "C",
+      "source_candidate_title": "An unexpected visitor",
+      "copy": "“Is that Arsenal red?” The Snake remembered September: 165.78–95.87. Two consecutive victories had brought him back into the race. The Centaur returned to a rival who was no longer merely the memory of that afternoon.",
+      "copy_word_count": 35,
+      "source_copy_sha256": "8da8150dfb74f7e5f768010339ad2a40e5caf67644f0bcfd79a1011a3995e455",
+      "copy_is_unmodified": false,
+      "copy_budget": 54,
+      "expected_beats": {
+        "reader_job": "Aerial surprise, W2 result and two-win resurgence; no new result",
+        "protected_motif": "ledger retains history; no erased result",
+        "expanded_reader_job": "Centaur's confidence meets revived rival."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Wide dawn estate view: red triplane against pale river mist; one brief, clearly separate portrait inset of the same pilot only if necessary to convey his identity.",
+      "foreground": "estate stonework",
+      "midground": "estate facade",
+      "background": "sky and red triplane",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
+      "venue": "CAND-W13-TDS-RHINOS-HOLD",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "cast": [
+        "CHAR-WILSON-LOOK",
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "state": "HOLD_STALE_PRIMARY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character",
+        "D0nkey K0ng current morphology/reference supersession"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P11",
+      "next_folio": "W13-P13",
+      "copy_revision_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+      "prior_review_copy_sha256": "8da8150dfb74f7e5f768010339ad2a40e5caf67644f0bcfd79a1011a3995e455",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "C",
+        "folio_id": "W13-P12"
+      },
+      "expanded_visual_direction": "Wide estate and recognizable red triplane; integrated gorilla-centaur; no engineering or attack detail.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Centaur's confidence meets revived rival."
+    },
+    {
+      "folio_id": "W13-P13",
+      "job_id": "W13-C-03",
+      "variant": "STANDARD",
+      "title": "Leave them open",
+      "feature": "C",
+      "source_candidate_title": "Leave them open",
+      "copy": "The clerk reached for the shutters. “Leave them open,” said the Snake. He stepped into the light. This entry would be written where everyone could see it.",
+      "copy_word_count": 27,
+      "source_copy_sha256": "1caf108c89868da16de3826b1ac1acb08745c4f97a44e4984d3d0ea9b246cf75",
+      "copy_is_unmodified": false,
+      "copy_budget": 27,
+      "expected_beats": {
+        "reader_job": "TDS chooses composure and continuity over spectacle; fictional clerk",
+        "protected_motif": "open shutters signify accountability",
+        "expanded_reader_job": "Snake chooses not to hide."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Interior-to-courtyard composition, open shutters as recurring visual motif; TDS one body, three heads; ordinary clerk remains safe.",
+      "foreground": "ledger edge",
+      "midground": "TDS and fictional sentries",
+      "background": "courtyard",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
+      "venue": "CAND-W13-TDS-RHINOS-HOLD",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "cast": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P12",
+      "next_folio": "W13-P14",
+      "copy_revision_sha256": "17131829cfb3fbfc7b8957c260c4108539cb9be52eae0a8350633527aeca16b9",
+      "prior_review_copy_sha256": "1caf108c89868da16de3826b1ac1acb08745c4f97a44e4984d3d0ea9b246cf75",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "C",
+        "folio_id": "W13-P13"
+      },
+      "expanded_visual_direction": "Doorway/courtyard transition, shutters fixed, exactly three heads on one body.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Snake chooses not to hide."
+    },
+    {
+      "folio_id": "W13-P14",
+      "job_id": "W13-C-04",
+      "variant": "STANDARD",
+      "title": "The present argument",
+      "feature": "C",
+      "source_candidate_title": "The present argument",
+      "copy": "From the red triplane, the Centaur saw the estate below. September had been his procession. This time the ground belonged to a rival who would not disappear. The next line in the ledger was blank.",
+      "copy_word_count": 35,
+      "source_copy_sha256": "933c05e83d60187c308e0dbb1a55ee76a070504759dd0e7886cc45637b19dae0",
+      "copy_is_unmodified": false,
+      "copy_budget": 44,
+      "expected_beats": {
+        "reader_job": "DK perspective contrasts remembered dominance with unresolved result; no ownership transfer",
+        "protected_motif": "ledger retains history; no erased result",
+        "expanded_reader_job": "Distributed scoring dominance."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Wide, distinct red silhouette and green/gold estate; reverse viewpoint from prior courtyard composition; preserve integrated hybrid pilot in any visible character inset, no operational choreography.",
+      "foreground": "courtyard",
+      "midground": "TDS and facade",
+      "background": "red aircraft silhouette",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
+      "venue": "CAND-W13-TDS-RHINOS-HOLD",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "cast": [
+        "CHAR-WILSON-LOOK",
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "state": "HOLD_STALE_PRIMARY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character",
+        "D0nkey K0ng current morphology/reference supersession"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P13",
+      "next_folio": "W13-P15",
+      "copy_revision_sha256": "deb2cd76cfc9170c7f1b11e32d2df2860be313f10f46c10854bc2b389a9b5205",
+      "prior_review_copy_sha256": "933c05e83d60187c308e0dbb1a55ee76a070504759dd0e7886cc45637b19dae0",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "C",
+        "folio_id": "W13-P14"
+      },
+      "expanded_visual_direction": "Wide non-graphic aerial and ground standoff, archive remains intact.",
+      "football_evidence_strip": "Caleb Williams 31.46 + Tyler Allgeier 25.70 = 57.16.",
+      "result_conditioned_reader_job": "Distributed scoring dominance."
+    },
+    {
+      "folio_id": "W13-P15",
+      "job_id": "W13-C-06T",
+      "variant": "STANDARD",
+      "title": "Put it beside it",
+      "feature": "C",
+      "source_candidate_title": "Put it beside it",
+      "copy": "The clerk pointed at September's entry. “Shall I cross it out?” “No. Put this one beside it.” The red silhouette receded beyond the stonework. Seven wins apiece. Mud Dogs and the Jedi awaited.",
+      "copy_word_count": 33,
+      "source_copy_sha256": "c148f5c8933583131144daa32d68adf857f3a1e411fb55fbd5b07109f512f682",
+      "copy_is_unmodified": false,
+      "copy_budget": 42,
+      "expected_beats": {
+        "reader_job": "Conditional TDS win; refuses to erase earlier defeat; both 7–6",
+        "protected_motif": "ledger retains history; no erased result",
+        "expanded_reader_job": "Restoration without revisionism."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Green/gold archive foreground and two adjacent verified entries, distant red silhouette; TDS owns the emotional close without implying clinch.",
+      "foreground": "estate facade",
+      "midground": "intact TDS and archive",
+      "background": "receding aircraft",
+      "lighting": "Diffuse dawn gold through river mist; green/gold estate and Arsenal red",
+      "text_safe_region": "Reserved negative space or discrete deterministic lettering panel; actual phone proof pending",
+      "venue": "CAND-W13-TDS-RHINOS-HOLD",
+      "continuity_in": "Rhino's Hold proposed morning scene; intact archive; no approved route",
+      "continuity_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "cast": [
+        "CHAR-WILSON-LOOK",
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "state": "HOLD_STALE_PRIMARY",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": [
+        "Three Dreaded Snake",
+        149.21,
+        "D0nkey K0ng",
+        89.72
+      ],
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "Rhino's Hold encounter-local technology and route authorization",
+        "actual provider subject/reference mount for every depicted character",
+        "D0nkey K0ng current morphology/reference supersession"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P14",
+      "next_folio": "W13-P16",
+      "copy_revision_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+      "prior_review_copy_sha256": "c148f5c8933583131144daa32d68adf857f3a1e411fb55fbd5b07109f512f682",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "C",
+        "folio_id": "W13-P15"
+      },
+      "expanded_visual_direction": "Archive-dominant payoff, departing red aircraft framed through open shutters; exact ledger overlay separate.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Restoration without revisionism."
+    },
+    {
+      "folio_id": "W13-P16",
+      "job_id": "W13-A-01",
+      "variant": "STANDARD",
+      "title": "The celebration",
+      "feature": "A",
+      "source_candidate_title": "The celebration",
+      "copy": "The storm had been invited to dinner, and for once it behaved. Four wins had restored El Niño's season; two defeats had put him back on its edge. Inside, the presents were counted, the lights were on, and nobody had asked about the standings.",
+      "copy_word_count": 44,
+      "source_copy_sha256": "d903466a49587efcb98fc00dc46a7a609e447cb15c30432c6394b63a1c793c74",
+      "copy_is_unmodified": false,
+      "copy_budget": 54,
+      "expected_beats": {
+        "reader_job": "warm domestic life before interruption",
+        "expanded_reader_job": "Warmth versus competitive pressure."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "35mm, room-level, hearth and tree across fixed axis",
+      "foreground": "Tree/ribbons",
+      "midground": "El Niño Santa and fictional family silhouettes",
+      "background": "rain-streaked windows",
+      "lighting": "Amber practical hearth/tree vs cool blue rain; HMB hood and red eyes retained under green festive layers; El Niño muscular humanoid elemental Santa; family exits before confrontation.",
+      "text_safe_region": "upper cool window or bottom ivory strip",
+      "venue": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+      "continuity_in": "Enter from established parent; new scene details proposed",
+      "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
+      "cast": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P15",
+      "next_folio": "W13-P17",
+      "copy_revision_sha256": "1393aa816907d128340ba4c6c8c3e6ee519bff9cd4f9aab3231648e4fb74374f",
+      "prior_review_copy_sha256": "d903466a49587efcb98fc00dc46a7a609e447cb15c30432c6394b63a1c793c74",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "A",
+        "folio_id": "W13-P16"
+      },
+      "expanded_visual_direction": "Interior wide; hearth and tree fixed; fictional family silhouettes.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Warmth versus competitive pressure."
+    },
+    {
+      "folio_id": "W13-P17",
+      "job_id": "W13-A-02",
+      "variant": "STANDARD",
+      "title": "An unwelcome guest",
+      "feature": "A",
+      "source_candidate_title": "An unwelcome guest",
+      "copy": "A green coat and two red eyes appeared at the door. Beneath the disguise was the Belt. “Season's greetings.” “You were not on the list.” “I noticed.”",
+      "copy_word_count": 27,
+      "source_copy_sha256": "fbc1ab53029cf370b6e634f5f101897d21660d607b37f3dce2d99860f58903c3",
+      "copy_is_unmodified": false,
+      "copy_budget": 35,
+      "expected_beats": {
+        "reader_job": "holiday disruption, Belt Keeper recognized",
+        "expanded_reader_job": "Champion's intrusion and rematch."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "50mm threshold reveal, cool porch rim, red eyes inside hood",
+      "foreground": "door jamb and sack",
+      "midground": "Grinch costume over HMB hood/armor",
+      "background": "warm gathering room",
+      "lighting": "Amber practical hearth/tree vs cool blue rain; HMB hood and red eyes retained under green festive layers; El Niño muscular humanoid elemental Santa; family exits before confrontation.",
+      "text_safe_region": "upper dark door frame",
+      "venue": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+      "continuity_in": "Prior selected beat in A; no alternative branch bleed",
+      "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
+      "cast": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P16",
+      "next_folio": "W13-P18",
+      "copy_revision_sha256": "0e4f545ceea4b4e5c867a0b55eed20d355119b104f386313058dcb39da578da2",
+      "prior_review_copy_sha256": "fbc1ab53029cf370b6e634f5f101897d21660d607b37f3dce2d99860f58903c3",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "A",
+        "folio_id": "W13-P17"
+      },
+      "expanded_visual_direction": "Threshold reveal, concealed hood and belt; costume overlay only.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Champion's intrusion and rematch."
+    },
+    {
+      "folio_id": "W13-P18",
+      "job_id": "W13-A-03",
+      "variant": "STANDARD",
+      "title": "Not the presents",
+      "feature": "A",
+      "source_candidate_title": "Not the presents",
+      "copy": "El Niño sent his family into the adjoining room and shut the door. The visitor had brought an empty sack. Santa stood between it and the tree. “Not the presents.” Wrapping paper scattered; the doorway stayed shut.",
+      "copy_word_count": 37,
+      "source_copy_sha256": "e511f1fe1f54a072678b595e244770c6349a891259d01293f292ecfd67edfe0b",
+      "copy_is_unmodified": false,
+      "copy_budget": 52,
+      "expected_beats": {
+        "reader_job": "protective stance, family safely withdrawn",
+        "protected_choice": "family withdrawn safely before confrontation",
+        "historical_callback": "W2 P11 No Win for You: champion refused at Storm Bowl; historical fictional episode",
+        "expanded_reader_job": "Family safety and decisive competitive difference."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "40mm balanced two-shot, fixed doorway/tree/hearth",
+      "foreground": "ribbons on floor",
+      "midground": "Santa elemental and green-clad Belt Keeper",
+      "background": "closed family-room door",
+      "lighting": "Amber practical hearth/tree vs cool blue rain; HMB hood and red eyes retained under green festive layers; El Niño muscular humanoid elemental Santa; family exits before confrontation.",
+      "text_safe_region": "bottom neutral panel",
+      "venue": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+      "continuity_in": "Prior selected beat in A; no alternative branch bleed",
+      "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
+      "cast": [
+        "CHAR-AUSTIN-BYARS",
+        "CHAR-MANNING-WELTY"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P17",
+      "next_folio": "W13-P19",
+      "copy_revision_sha256": "d15dc718dd541aaa692da6f4e738ca09f83be175fb84b3accf8bc1fb52ac9861",
+      "prior_review_copy_sha256": "e511f1fe1f54a072678b595e244770c6349a891259d01293f292ecfd67edfe0b",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "A",
+        "folio_id": "W13-P18"
+      },
+      "expanded_visual_direction": "Standoff, displaced paper, same room axis, family entirely out of contest.",
+      "football_evidence_strip": "Brock Purdy 38.82 • Carnell Tate 33.70 • Combined 72.52",
+      "result_conditioned_reader_job": "Family safety and decisive competitive difference."
+    },
+    {
+      "folio_id": "W13-P19",
+      "job_id": "W13-A-05H",
+      "variant": "STANDARD",
+      "title": "The Grinch's exit",
+      "feature": "A",
+      "source_candidate_title": "The Grinch's exit",
+      "copy": "The Grinch left with a ribbon trailing from his sack. El Niño straightened the tree and called his family back. “We're having Christmas anyway.” The champion had Chins ahead; the storm had one last meeting with The LLC.",
+      "copy_word_count": 38,
+      "source_copy_sha256": "4a5c32c414befabfe4742e8a2767f5734b0e5054a573d3fd5de000e9ea3d1719",
+      "copy_is_unmodified": false,
+      "copy_budget": 44,
+      "expected_beats": {
+        "reader_job": "HMB result-dependent comedic payoff",
+        "protected_choice": "family called back; El Niño preserves Christmas even in defeat",
+        "expanded_reader_job": "Winner gets result; loser preserves home."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "35mm doorway-to-porch reverse, cold exterior and warm interior",
+      "foreground": "bow on chair",
+      "midground": "hooded HMB with sack/belt",
+      "background": "crooked lit tree",
+      "lighting": "Amber practical hearth/tree vs cool blue rain; HMB hood and red eyes retained under green festive layers; El Niño muscular humanoid elemental Santa; family exits before confrontation.",
+      "text_safe_region": "bottom score strip",
+      "venue": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+      "continuity_in": "Prior selected beat in A; no alternative branch bleed",
+      "continuity_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
+      "cast": [
+        "CHAR-AUSTIN-BYARS",
+        "CHAR-MANNING-WELTY"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": [
+        "His Majesty's Blood",
+        135.32,
+        "El Niño",
+        91.13
+      ],
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P18",
+      "next_folio": "W13-P20",
+      "copy_revision_sha256": "fd9a746d153fc961915466570616adfee2f57aa53880b7ceb3062f216c0a0020",
+      "prior_review_copy_sha256": "4a5c32c414befabfe4742e8a2767f5734b0e5054a573d3fd5de000e9ea3d1719",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "A",
+        "folio_id": "W13-P19"
+      },
+      "expanded_visual_direction": "Doorway-to-porch reverse, restored tree and safe return; no belt transfer.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Winner gets result; loser preserves home."
+    },
+    {
+      "folio_id": "W13-P20",
+      "job_id": "W13-D-01",
+      "variant": "STANDARD",
+      "title": "A chair for the visitor",
+      "feature": "D",
+      "source_candidate_title": "A chair for the visitor",
+      "copy": "The first thing Dr. Duckhook saw at the foothill camp was a chair set out for him. The second was Slob on my Dobb standing beside it. A courtesy visit had never required quite so much open ground.",
+      "copy_word_count": 38,
+      "source_copy_sha256": "c77d337087c24d703a0f34e01d01ec6498bf5486c3a17c20bf00d8fdd57ab2c0",
+      "copy_is_unmodified": false,
+      "copy_budget": 40,
+      "expected_beats": {
+        "reader_job": "foothill yard and hospitality",
+        "expanded_reader_job": "Host sets terms."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "28mm open yard, overcast horizon",
+      "foreground": "chair",
+      "midground": "host Slob and approaching Duckhook",
+      "background": "shelter/gear rack",
+      "lighting": "Muted earth/overcast light; approved heavyset human Slob, overalls/cap and keg identity, not invented horns; Duckhook white-feathered golfer, driver-arm visual concept subject to current reference.",
+      "text_safe_region": "upper sky",
+      "venue": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+      "continuity_in": "Enter from established parent; new scene details proposed",
+      "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P19",
+      "next_folio": "W13-P21",
+      "copy_revision_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+      "prior_review_copy_sha256": "c77d337087c24d703a0f34e01d01ec6498bf5486c3a17c20bf00d8fdd57ab2c0",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "D",
+        "folio_id": "W13-P20"
+      },
+      "expanded_visual_direction": "Wide arrival, chair and timber shelter, fixed yard axis.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Host sets terms."
+    },
+    {
+      "folio_id": "W13-P21",
+      "job_id": "W13-D-02",
+      "variant": "STANDARD",
+      "title": "The clubhouse",
+      "feature": "D",
+      "source_candidate_title": "The clubhouse",
+      "copy": "“Thought you might want to sit down before this one.” “I generally prefer the clubhouse.” September had belonged to Slob by 71.95. Both now had eight wins. Duckhook had just posted his season high; Slob had won four straight.",
+      "copy_word_count": 39,
+      "source_copy_sha256": "65ef5ee50854cb120c3f7ca52cb572e14ecaa7a20eef15be1cde431f26d304e5",
+      "copy_is_unmodified": false,
+      "copy_budget": 55,
+      "expected_beats": {
+        "reader_job": "equal-record rivalry via friendly banter",
+        "protected_choice": "71.95 first margin, both eight wins, Slob four straight, Duckhook season high",
+        "historical_callback": "W2 P10 Members Only: country-club fictional scene and 71.95 margin, not actual host/site assertion",
+        "expanded_reader_job": "Both legitimate contenders."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "50mm eye-level two-shot; approved human Slob",
+      "foreground": "chair between figures",
+      "midground": "heavyset human host and white-feathered golfer",
+      "background": "timber shelter",
+      "lighting": "Muted earth/overcast light; approved heavyset human Slob, overalls/cap and keg identity, not invented horns; Duckhook white-feathered golfer, driver-arm visual concept subject to current reference.",
+      "text_safe_region": "bottom copy",
+      "venue": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+      "continuity_in": "Prior selected beat in D; no alternative branch bleed",
+      "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P20",
+      "next_folio": "W13-P22",
+      "copy_revision_sha256": "8954ca949ebfde40a7a2921c7de9ba0fb4c8b87f3307b68da335c03a495b9157",
+      "prior_review_copy_sha256": "65ef5ee50854cb120c3f7ca52cb572e14ecaa7a20eef15be1cde431f26d304e5",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "D",
+        "folio_id": "W13-P21"
+      },
+      "expanded_visual_direction": "Eye-level two-shot, chair between rivals.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Both legitimate contenders."
+    },
+    {
+      "folio_id": "W13-P22",
+      "job_id": "W13-D-03",
+      "variant": "STANDARD",
+      "title": "The chair moves",
+      "feature": "D",
+      "source_candidate_title": "The chair moves",
+      "copy": "The chair slid across the yard. Duckhook answered with precision; Slob answered again. The visitor was good. The host was relentless.",
+      "copy_word_count": 21,
+      "source_copy_sha256": "b0e53b7a28d4b63c9be38449489ea4ce1e7b1ba3b161b733a4d4d0e3ede35ce7",
+      "copy_is_unmodified": false,
+      "copy_budget": 24,
+      "expected_beats": {
+        "reader_job": "broad non-graphic action tableau, displaced object",
+        "expanded_reader_job": "Breadth of scoring defeats strong opposition."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "35mm wide fixed axis",
+      "foreground": "displaced empty chair",
+      "midground": "distinct human and duck silhouettes",
+      "background": "gear rack and foothills",
+      "lighting": "Muted earth/overcast light; approved heavyset human Slob, overalls/cap and keg identity, not invented horns; Duckhook white-feathered golfer, driver-arm visual concept subject to current reference.",
+      "text_safe_region": "upper open sky",
+      "venue": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+      "continuity_in": "Prior selected beat in D; no alternative branch bleed",
+      "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P21",
+      "next_folio": "W13-P23",
+      "copy_revision_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+      "prior_review_copy_sha256": "b0e53b7a28d4b63c9be38449489ea4ce1e7b1ba3b161b733a4d4d0e3ede35ce7",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "D",
+        "folio_id": "W13-P22"
+      },
+      "expanded_visual_direction": "Wide environmental action, chair displaced, same shelter axis.",
+      "football_evidence_strip": "All ten Slob starters reached double figures. Golden 26.60 + Gibbs 25.20 = 51.80 in defeat.",
+      "result_conditioned_reader_job": "Breadth of scoring defeats strong opposition."
+    },
+    {
+      "folio_id": "W13-P23",
+      "job_id": "W13-D-05S",
+      "variant": "STANDARD",
+      "title": "Now you can sit",
+      "feature": "D",
+      "source_candidate_title": "Now you can sit",
+      "copy": "Slob set the chair upright. “Now you can sit.” Duckhook inspected it. “Terrible service.” He accepted a hand up. Fifth straight victory for the host. Red would be the next visitor; Duckhook had Chili ahead.",
+      "copy_word_count": 35,
+      "source_copy_sha256": "fc4f077784d9acabdbb543ccb772c66cfb3efa16f82c93357542ec2675a28f77",
+      "copy_is_unmodified": false,
+      "copy_budget": 43,
+      "expected_beats": {
+        "reader_job": "Slob victory and recovered chair motif",
+        "protected_choice": "chair invitation payoff; friendly hand up",
+        "expanded_reader_job": "Slob earns P36 bridge; Duckhook retains dignity."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "40mm matched final, chair upright",
+      "foreground": "chair",
+      "midground": "Slob upright, Duckhook intact",
+      "background": "shelter",
+      "lighting": "Muted earth/overcast light; approved heavyset human Slob, overalls/cap and keg identity, not invented horns; Duckhook white-feathered golfer, driver-arm visual concept subject to current reference.",
+      "text_safe_region": "bottom result strip",
+      "venue": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+      "continuity_in": "Prior selected beat in D; no alternative branch bleed",
+      "continuity_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": [
+        "Slob on my Dobb",
+        205.18,
+        "Dr. Duckhook",
+        150.76
+      ],
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P22",
+      "next_folio": "W13-P24",
+      "copy_revision_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+      "prior_review_copy_sha256": "fc4f077784d9acabdbb543ccb772c66cfb3efa16f82c93357542ec2675a28f77",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "D",
+        "folio_id": "W13-P23"
+      },
+      "expanded_visual_direction": "Chair callback and offered hand; both intact, no desperation.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Slob earns P36 bridge; Duckhook retains dignity."
+    },
+    {
+      "folio_id": "W13-P24",
+      "job_id": "W13-E-01",
+      "variant": "STANDARD",
+      "title": "A costly arrival",
+      "feature": "E",
+      "source_candidate_title": "A costly arrival",
+      "copy": "The LLC arrived as though it had purchased the afternoon. Four wins, eight losses, and a two-hundred-point Sunday on its books. The armor shone; the refuse yard had no reason to be impressed.",
+      "copy_word_count": 33,
+      "source_copy_sha256": "7f0ec6a54718986532db0053a26f6d6c216df7e4d8e325dbab22b9be7ad40e0b",
+      "copy_is_unmodified": false,
+      "copy_budget": 40,
+      "expected_beats": {
+        "reader_job": "refuse-yard geography and corporate contrast",
+        "expanded_reader_job": "Presentation versus difficult season."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "24mm broad terrace reveal, subdued daylight",
+      "foreground": "sorted scrap",
+      "midground": "armored Babb approaching Whipple",
+      "background": "loading ledge and container",
+      "lighting": "Industrial earth and steel, subdued winter light; Babb suit/glasses under temporary armor, Whipple heavyset cap/tank, chainsaw event prop.",
+      "text_safe_region": "upper sky",
+      "venue": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+      "continuity_in": "Enter from established parent; new scene details proposed",
+      "continuity_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
+      "cast": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-DAVID-BABB",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P23",
+      "next_folio": "W13-P25",
+      "copy_revision_sha256": "91e5f0b9991b8f6ea8ca2a98133dc15ab54db614686c972a56d60b1c783f1460",
+      "prior_review_copy_sha256": "7f0ec6a54718986532db0053a26f6d6c216df7e4d8e325dbab22b9be7ad40e0b",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "E",
+        "folio_id": "W13-P24"
+      },
+      "expanded_visual_direction": "Wide loading terrace and container; suit under armor.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Presentation versus difficult season."
+    },
+    {
+      "folio_id": "W13-P25",
+      "job_id": "W13-E-02",
+      "variant": "STANDARD",
+      "title": "This ain't a boardroom",
+      "feature": "E",
+      "source_candidate_title": "This ain't a boardroom",
+      "copy": "“Nice armor. You taking it back with you?” Babb placed his briefcase in the shelter. September had belonged to Chins. This time the corporate raider was the visitor.",
+      "copy_word_count": 28,
+      "source_copy_sha256": "bcc0ba2362c41497d040beeefde6c68c6192bb9e693fb8f31aadb55c6d8f74b7",
+      "copy_is_unmodified": false,
+      "copy_budget": 43,
+      "expected_beats": {
+        "reader_job": "identities and conflicting motivations",
+        "historical_callback": "W2 P12 Hostile Takeover: corporate-office fictional humiliation; not real-world conduct",
+        "expanded_reader_job": "Rematch and competing authority."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "50mm opposed portraits, armor overlay only on Babb",
+      "foreground": "briefcase at shelter",
+      "midground": "heavyset Whipple with event prop, Babb in suit under armor",
+      "background": "industrial shelter",
+      "lighting": "Industrial earth and steel, subdued winter light; Babb suit/glasses under temporary armor, Whipple heavyset cap/tank, chainsaw event prop.",
+      "text_safe_region": "bottom copy",
+      "venue": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+      "continuity_in": "Prior selected beat in E; no alternative branch bleed",
+      "continuity_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
+      "cast": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-DAVID-BABB",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P24",
+      "next_folio": "W13-P26",
+      "copy_revision_sha256": "068567295cbe0d01f04410362f838dd9f57d9b10ef2c74d7af3fd4cb09db0da2",
+      "prior_review_copy_sha256": "bcc0ba2362c41497d040beeefde6c68c6192bb9e693fb8f31aadb55c6d8f74b7",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "E",
+        "folio_id": "W13-P25"
+      },
+      "expanded_visual_direction": "Opposed portraits; briefcase stays safely in shelter.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Rematch and competing authority."
+    },
+    {
+      "folio_id": "W13-P26",
+      "job_id": "W13-E-03",
+      "variant": "STANDARD",
+      "title": "The reckoning",
+      "feature": "E",
+      "source_candidate_title": "The reckoning",
+      "copy": "“This ain't a boardroom.” The container waited below the terrace. Babb had not written the terms of this one.",
+      "copy_word_count": 19,
+      "source_copy_sha256": "247c353e58b83b582370cbd9f21ee2a9170eb361e84696451850c9abd99fac6b",
+      "copy_is_unmodified": false,
+      "copy_budget": 25,
+      "expected_beats": {
+        "reader_job": "non-graphic action/environmental change",
+        "expanded_reader_job": "Scoring imbalance drives payoff."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "35mm wide tableau, ledge established, no actionable violence details",
+      "foreground": "dust and displaced debris",
+      "midground": "both recognizable figures",
+      "background": "same yard",
+      "lighting": "Industrial earth and steel, subdued winter light; Babb suit/glasses under temporary armor, Whipple heavyset cap/tank, chainsaw event prop.",
+      "text_safe_region": "upper negative wall",
+      "venue": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+      "continuity_in": "Prior selected beat in E; no alternative branch bleed",
+      "continuity_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
+      "cast": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-DAVID-BABB",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P25",
+      "next_folio": "W13-P27",
+      "copy_revision_sha256": "cff86a1d78a49fe86a3d211104555cffadda53871a2de3ef7b7ed8b07ba97ff8",
+      "prior_review_copy_sha256": "247c353e58b83b582370cbd9f21ee2a9170eb361e84696451850c9abd99fac6b",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "E",
+        "folio_id": "W13-P26"
+      },
+      "expanded_visual_direction": "Wide terrace and container; no workers near action; non-graphic.",
+      "football_evidence_strip": "Justin Jefferson 44.90 • Seahawks D/ST 18.00",
+      "result_conditioned_reader_job": "Scoring imbalance drives payoff."
+    },
+    {
+      "folio_id": "W13-P27",
+      "job_id": "W13-E-04C",
+      "variant": "STANDARD",
+      "title": "Put it with the recycling",
+      "feature": "E",
+      "source_candidate_title": "Put it with the recycling",
+      "copy": "The sunglasses surfaced first. “Put it with the recycling.” Babb sat upright, intact but less immaculate. Whipple returned to his yard. The champion was coming next; Babb's last mainland contest waited at El Niño.",
+      "copy_word_count": 34,
+      "source_copy_sha256": "9fd6f6325ffb3cba949f05cd81a0da372fd9fefb37c0b12575a048089ce8050b",
+      "copy_is_unmodified": false,
+      "copy_budget": 44,
+      "expected_beats": {
+        "reader_job": "Chins wins; Babb intact among refuse",
+        "protected_choice": "sunglasses/recycling payoff; LLC intact",
+        "expanded_reader_job": "Chins wins; LLC loses sporting route."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "28mm high-angle aftermath, winner above, loser visible intact",
+      "foreground": "terrace edge",
+      "midground": "Whipple foreground and Babb below",
+      "background": "refuse container",
+      "lighting": "Industrial earth and steel, subdued winter light; Babb suit/glasses under temporary armor, Whipple heavyset cap/tank, chainsaw event prop.",
+      "text_safe_region": "bottom result strip",
+      "venue": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+      "continuity_in": "Prior selected beat in E; no alternative branch bleed",
+      "continuity_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
+      "cast": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-DAVID-BABB",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": [
+        "Seven Deadly Chins",
+        144.6,
+        "The LLC",
+        94.34
+      ],
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "Atlas candidate authorization",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P26",
+      "next_folio": "W13-P28",
+      "copy_revision_sha256": "3081045b74caf7fb526d757972b349bbd4e375d0ba3d841b9781f368c1ede3e7",
+      "prior_review_copy_sha256": "9fd6f6325ffb3cba949f05cd81a0da372fd9fefb37c0b12575a048089ce8050b",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "E",
+        "folio_id": "W13-P27"
+      },
+      "expanded_visual_direction": "High-angle aftermath, recognizable intact Babb, same terrace and shelter.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Chins wins; LLC loses sporting route."
+    },
+    {
+      "folio_id": "W13-P28",
+      "job_id": "W13-B-01",
+      "variant": "STANDARD",
+      "title": "Before the sun",
+      "feature": "B",
+      "source_candidate_title": "Before the sun",
+      "copy": "The trees grew twice in the dawn light. Mud Dogs waited at the helm. “Ready?” The Jedi pulled his hood into place. “Better than I've looked on Sundays.” The ride was an invitation.",
+      "copy_word_count": 33,
+      "source_copy_sha256": "57fc225645d6dbef02853ab0cd2c3d4fc2bf8ad352690304a9c376bac14ffbfa",
+      "copy_is_unmodified": false,
+      "copy_budget": 35,
+      "expected_beats": {
+        "reader_job": "peaceful wetland establishing beat",
+        "historical_callback": "W2 P08 Taken for a Ride; W11 P19–P20 misdirection contrasted with W13 voluntary invitation",
+        "expanded_reader_job": "Friendship, home-ground competence."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "24–28mm water-level broad portrait, dawn reflections",
+      "foreground": "lily margins",
+      "midground": "1975 MasterCraft Stars and Stripes, Mud Dogs personally driving as quadruped, beltless Jedi preparing",
+      "background": "cypress reflected in glassy water",
+      "lighting": "Gold sunrise over cool mist; quadruped Mud at helm without human anatomy; Jedi hooded wetsuit/robe no belt, no visible blade while skiing.",
+      "text_safe_region": "upper mist",
+      "venue": "LOC-MUD-DOGS-SWAMP",
+      "continuity_in": "Enter from established parent; new scene details proposed",
+      "continuity_out": "Untouched reflection → wake → still water; friendship persists whichever wins; no physical scars.",
+      "cast": [
+        "CHAR-JAKE-KALOPER",
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "owner MasterCraft photograph exact provider mount"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P27",
+      "next_folio": "W13-P29",
+      "copy_revision_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+      "prior_review_copy_sha256": "57fc225645d6dbef02853ab0cd2c3d4fc2bf8ad352690304a9c376bac14ffbfa",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "B",
+        "folio_id": "W13-P28"
+      },
+      "expanded_visual_direction": "Water-level wide; exact 1975 MasterCraft owner reference; Mud drives, hooded beltless Jedi.",
+      "football_evidence_strip": null,
+      "result_conditioned_reader_job": "Friendship, home-ground competence."
+    },
+    {
+      "folio_id": "W13-P29",
+      "job_id": "W13-B-02",
+      "variant": "STANDARD",
+      "title": "One last Slawski",
+      "feature": "B",
+      "source_candidate_title": "One last Slawski",
+      "copy": "The wake opened a silver seam in the glass. Mud Dogs watched it flatten after another run. Both had four wins and nine losses. The morning was still theirs.",
+      "copy_word_count": 29,
+      "source_copy_sha256": "f0b1c029521b4021b5ce27c93c5477b1edaa13dd534c3a1888a884c7c4252e83",
+      "copy_is_unmodified": false,
+      "copy_budget": 34,
+      "expected_beats": {
+        "reader_job": "spectacular skiing and shared enjoyment, same scene for either winner",
+        "protected_choice": "same peaceful ski sequence regardless of outcome; separate result caption",
+        "expanded_reader_job": "Separate original caption: Mud Dogs took the rematch as well as the helm. The Jedi demanded another run."
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "70mm boat-relative view; ski wake and boat geometry remain coherent",
+      "foreground": "wake and spray",
+      "midground": "beltless Jedi in cold-water outfit, Mud Dogs driving the same 1975 MasterCraft Stars and Stripes",
+      "background": "cypress and sunrise",
+      "lighting": "Gold sunrise over cool mist; quadruped Mud at helm without human anatomy; Jedi hooded wetsuit/robe no belt, no visible blade while skiing.",
+      "text_safe_region": "bottom result strip",
+      "venue": "LOC-MUD-DOGS-SWAMP",
+      "continuity_in": "Prior selected beat in B; no alternative branch bleed",
+      "continuity_out": "Untouched reflection → wake → still water; friendship persists whichever wins; no physical scars.",
+      "cast": [
+        "CHAR-JAKE-KALOPER",
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": [
+        "Mud Dogs",
+        150.52,
+        "ObiWan Jacoby",
+        98.26
+      ],
+      "deterministic_data": null,
+      "additional_instruction": "Use exact expanded copy and visual direction with existing camera/Atlas/reference locks; factual strip separate from fiction. ",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "owner MasterCraft photograph exact provider mount"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P28",
+      "next_folio": "W13-P30",
+      "copy_revision_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "prior_review_copy_sha256": "f0b1c029521b4021b5ce27c93c5477b1edaa13dd534c3a1888a884c7c4252e83",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "feature": "B",
+        "folio_id": "W13-P29"
+      },
+      "expanded_visual_direction": "Boat-relative wide, same vessel and colorway; Jedi skis, no belt or saber; quiet wake.",
+      "football_evidence_strip": "Saquon Barkley 28.10 + Keenan Allen 22.90 = 51.00.",
+      "result_conditioned_reader_job": "Separate original caption: Mud Dogs took the rematch as well as the helm. The Jedi demanded another run."
+    },
+    {
+      "folio_id": "W13-P30",
+      "job_id": "SUP-SPORTS",
+      "variant": "STANDARD",
+      "title": "Sports Desk",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "Justin Jefferson’s 44.90 led every starter. Slob scored 205.18 without Rome Odunze’s 34.90 on the bench. His newly acquired kicker Trey Smack added 18.00; Chili’s one-dollar waiver claim Cam Ward scored 32.70 in defeat. Mud Dogs added 28.90 through Will Reichard and the Packers defense. The week rewarded lineup depth, not just one spectacular performance.",
+      "copy_word_count": 55,
+      "source_copy_sha256": "82e1cc9f267f4fb14b477867a82cb07b6b865d8b14d7d44c4536ac3572ace6fa",
+      "copy_is_unmodified": false,
+      "copy_budget": 90,
+      "expected_beats": {
+        "reader_job": "Distinct player-performance explanation"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Lead one dominant metric and supporting context; no six duplicate recaps",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [],
+      "reference_recovery": [],
+      "score_overlay": null,
+      "deterministic_data": {
+        "highest_starter": [
+          "Justin Jefferson",
+          44.9
+        ],
+        "highest_team": [
+          "Slob on my Dobb",
+          205.18
+        ],
+        "bench": [
+          "Rome Odunze",
+          34.9
+        ],
+        "monday_swing": [
+          "Zach Charbonnet",
+          29.8
+        ],
+        "waiver": [
+          "Trey Smack",
+          18,
+          "Cam Ward",
+          32.7
+        ],
+        "waiver_contributions_mud": [
+          [
+            "Will Reichard",
+            14.0
+          ],
+          [
+            "Packers D/ST",
+            14.9
+          ]
+        ]
+      },
+      "additional_instruction": "Sports Desk owns league-wide high, bench and waiver contribution comparison. Use matchup-specific detail strips for Monday reversal and two-player combinations; avoid redundant standings.",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P29",
+      "next_folio": "W13-P31",
+      "prior_review_copy_sha256": "82e1cc9f267f4fb14b477867a82cb07b6b865d8b14d7d44c4536ac3572ace6fa",
+      "copy_revision_sha256": "5a56911852c825ace6efd0c0e8dc50f26110f2e9dc4b811485869a246c8a534a",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "role": "support synthesis"
+      }
+    },
+    {
+      "folio_id": "W13-P31",
+      "job_id": "SUP-RANK",
+      "variant": "FRONT_SIX",
+      "title": "The Twelve — Front Six",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "Slob takes the top editorial spot after five straight wins and a league-high 205.18. His Majesty’s Blood remains the top official seed. Seven Deadly Chins and Three Dreaded Snake advance in our rankings; D0nkey K0ng slips after the lowest weekly total. Editorial strength is not playoff seeding.",
+      "copy_word_count": 47,
+      "source_copy_sha256": "f3faa64a135766f461e865ded8d8f4dc1a14ec19e32a20a01d835b1ae83e324e",
+      "copy_is_unmodified": false,
+      "copy_budget": 120,
+      "expected_beats": {
+        "reader_job": "Editorial strength hierarchy, not official seed order"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Twelve rows with concise movement/reason; test mobile readability, split only if justified",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-AUSTIN-BYARS",
+        "CHAR-ZACH-WILSON",
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-PHILLIP-PITTS",
+        "CHAR-WILSON-LOOK"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-AUSTIN-BYARS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-ZACH-WILSON",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BEN-WHIPPLE",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-WILSON-LOOK",
+          "state": "HOLD_STALE_PRIMARY",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": [
+        {
+          "rank": 1,
+          "prior_rank": 3,
+          "movement": 2,
+          "team_id": 3,
+          "team": "Slob on my Dobb",
+          "record": "9-4",
+          "week13_points": 205.18,
+          "season_pf": 2099.27,
+          "reason": "League-high weekly and season scoring; five straight wins."
+        },
+        {
+          "rank": 2,
+          "prior_rank": 1,
+          "movement": -1,
+          "team_id": 8,
+          "team": "His Majesty's Blood",
+          "record": "9-4",
+          "week13_points": 135.32,
+          "season_pf": 1978.61,
+          "reason": "Wins again and holds top official seed."
+        },
+        {
+          "rank": 3,
+          "prior_rank": 2,
+          "movement": -1,
+          "team_id": 12,
+          "team": "Dr. Duckhook",
+          "record": "8-5",
+          "week13_points": 150.76,
+          "season_pf": 1984.36,
+          "reason": "Strong season scoring; 150.76 in defeat."
+        },
+        {
+          "rank": 4,
+          "prior_rank": 5,
+          "movement": 1,
+          "team_id": 11,
+          "team": "Seven Deadly Chins",
+          "record": "8-5",
+          "week13_points": 144.6,
+          "season_pf": 1763.14,
+          "reason": "Fifty-point win behind Justin Jefferson's 44.90."
+        },
+        {
+          "rank": 5,
+          "prior_rank": 6,
+          "movement": 1,
+          "team_id": 6,
+          "team": "Three Dreaded Snake",
+          "record": "7-6",
+          "week13_points": 149.21,
+          "season_pf": 1723.16,
+          "reason": "Third consecutive victory, largest Week 13 margin."
+        },
+        {
+          "rank": 6,
+          "prior_rank": 4,
+          "movement": -2,
+          "team_id": 5,
+          "team": "D0nkey K0ng",
+          "record": "7-6",
+          "week13_points": 89.72,
+          "season_pf": 1748.33,
+          "reason": "Lowest weekly score; still third official seed."
+        }
+      ],
+      "additional_instruction": "Reuse approved current-issue portraits only after character QA; exact prior movement and records typeset deterministically.",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "D0nkey K0ng current morphology/reference supersession"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P30",
+      "next_folio": "W13-P32",
+      "prior_review_copy_sha256": "f3faa64a135766f461e865ded8d8f4dc1a14ec19e32a20a01d835b1ae83e324e",
+      "copy_revision_sha256": "3fb5192f381381846cae9e37a4a298c0bd568bae860c3278b16c257bb67ec596",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "role": "support synthesis"
+      }
+    },
+    {
+      "folio_id": "W13-P32",
+      "job_id": "SUP-RANK",
+      "variant": "BACK_SIX",
+      "title": "The Twelve — Back Six",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "Red Leopards rises two places after ending a three-game skid. El Niño and The Chili Cheesers remain in the qualifying race despite defeats. Mud Dogs passes ObiWan Jacoby after winning their rematch. The final week decides playoff places, not this editorial ranking.",
+      "copy_word_count": 42,
+      "source_copy_sha256": "f3faa64a135766f461e865ded8d8f4dc1a14ec19e32a20a01d835b1ae83e324e",
+      "copy_is_unmodified": false,
+      "copy_budget": 120,
+      "expected_beats": {
+        "reader_job": "Editorial strength hierarchy, not official seed order"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Twelve rows with concise movement/reason; test mobile readability, split only if justified",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-MANNING-WELTY",
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-DAVID-BABB",
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-MANNING-WELTY",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BRANDON-PRYOR",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-DAVID-BABB",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": [
+        {
+          "rank": 7,
+          "prior_rank": 9,
+          "movement": 2,
+          "team_id": 2,
+          "team": "Red Leopards",
+          "record": "6-7",
+          "week13_points": 144.72,
+          "season_pf": 1811.15,
+          "reason": "Ends three-game skid with Monday comeback."
+        },
+        {
+          "rank": 8,
+          "prior_rank": 7,
+          "movement": -1,
+          "team_id": 9,
+          "team": "El Niño",
+          "record": "6-7",
+          "week13_points": 91.13,
+          "season_pf": 1806.3,
+          "reason": "91.13 in defeat; still in seventh-place race."
+        },
+        {
+          "rank": 9,
+          "prior_rank": 8,
+          "movement": -1,
+          "team_id": 7,
+          "team": "The Chili Cheesers",
+          "record": "6-7",
+          "week13_points": 125.7,
+          "season_pf": 1775.08,
+          "reason": "125.70 in defeat despite Cam Ward's 32.70; Red won rematch."
+        },
+        {
+          "rank": 10,
+          "prior_rank": 10,
+          "movement": 0,
+          "team_id": 4,
+          "team": "The LLC",
+          "record": "4-9",
+          "week13_points": 94.34,
+          "season_pf": 1806.33,
+          "reason": "Season scoring remains competitive, but ninth defeat."
+        },
+        {
+          "rank": 11,
+          "prior_rank": 12,
+          "movement": 1,
+          "team_id": 10,
+          "team": "Mud Dogs",
+          "record": "4-9",
+          "week13_points": 150.52,
+          "season_pf": 1601.75,
+          "reason": "Wins divisional rematch decisively."
+        },
+        {
+          "rank": 12,
+          "prior_rank": 11,
+          "movement": -1,
+          "team_id": 1,
+          "team": "ObiWan Jacoby",
+          "record": "4-9",
+          "week13_points": 98.26,
+          "season_pf": 1665.68,
+          "reason": "Eighth consecutive defeat; 98.26 points."
+        }
+      ],
+      "additional_instruction": "Reuse approved current-issue portraits only after character QA; exact prior movement and records typeset deterministically.",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P31",
+      "next_folio": "W13-P33",
+      "prior_review_copy_sha256": "4b9277dd42c569537327feb9c9f6ab9e9c510676560f52f45211a1d607e48107",
+      "copy_revision_sha256": "a961c8cc6ec23923528e42784d992d11b57bbb7bf4d42346a08428293409ea7c",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "role": "support synthesis"
+      }
+    },
+    {
+      "folio_id": "W13-P33",
+      "job_id": "SUP-BOOK",
+      "variant": "FINAL_LEDGER",
+      "title": "Pittsy’s Book — Final Ledger",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "The final wagers are settled. The house lost $53.90 in Week 13 and finishes the season down $78.41. Zeek takes Gambler of the Year at +$149.36.",
+      "copy_word_count": 26,
+      "source_copy_sha256": "ac34d090890e803ae94a2a61cd997277aaf12d9aa763c9cc23d35d1d33689c08",
+      "copy_is_unmodified": false,
+      "copy_budget": 90,
+      "expected_beats": {
+        "reader_job": "Original betting lines and settlement"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Existing approved design after selection; no duplicate odds elsewhere",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [],
+      "reference_recovery": [],
+      "score_overlay": null,
+      "deterministic_data": {
+        "reported_total_stakes": 244.66,
+        "reported_house_week_net": -53.9,
+        "reported_house_record": [
+          5,
+          10
+        ],
+        "final_gambler_standings": [
+          [
+            "Zeek",
+            149.36
+          ],
+          [
+            "Byars",
+            79.14
+          ],
+          [
+            "Holli",
+            51.57
+          ],
+          [
+            "QWhips",
+            12.9
+          ],
+          [
+            "Kaloper",
+            5.97
+          ],
+          [
+            "Babb",
+            -18.33
+          ],
+          [
+            "Pryor",
+            -22.75
+          ],
+          [
+            "Qwilly (Wilson)",
+            -50
+          ],
+          [
+            "Zwilson",
+            -129.45
+          ]
+        ],
+        "house_ledger": [
+          [
+            "Week 1",
+            63
+          ],
+          [
+            "Week 2",
+            -132.66
+          ],
+          [
+            "Week 3",
+            -138.05
+          ],
+          [
+            "Week 4",
+            116
+          ],
+          [
+            "Week 8",
+            -132.42
+          ],
+          [
+            "Week 11",
+            -27.88
+          ],
+          [
+            "Week 12",
+            79.5
+          ],
+          [
+            "Week 13",
+            -53.9
+          ],
+          [
+            "Futures",
+            148
+          ]
+        ],
+        "final_house_balance": -78.41
+      },
+      "additional_instruction": "Use separate deterministic financial tables; owner-submitted settlement; no new odds. Preserve historical candidate art; do not present opening lines as final.",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "owner-approved Book artwork and final quote treatment if used"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P32",
+      "next_folio": "W13-P34"
+    },
+    {
+      "folio_id": "W13-P34",
+      "job_id": "SUP-BOOK",
+      "variant": "FAREWELL",
+      "title": "The Book Is Closed Forever",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "Pittsy has declared the Book permanently closed. No playoff lines, no reopening next season. The result of the season belongs in the ledger; the decision to stop deserves its own space. The Snake still has a league game to play.",
+      "copy_word_count": 40,
+      "source_copy_sha256": "ac34d090890e803ae94a2a61cd997277aaf12d9aa763c9cc23d35d1d33689c08",
+      "copy_is_unmodified": false,
+      "copy_budget": 90,
+      "expected_beats": {
+        "reader_job": "Original betting lines and settlement"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Existing approved design after selection; no duplicate odds elsewhere",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-PHILLIP-PITTS",
+          "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+          "provider_mount": false
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": "Respect permanent closure; optional exact owner quote stays in private local file, not public GitHub. No fictional quote attribution or public personal details.",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "owner-approved Book artwork and final quote treatment if used"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P33",
+      "next_folio": "W13-P35",
+      "prior_review_copy_sha256": "026815a8325b68c44073b9bbc00e8654b296aee6e4da87825adf56904f178ae6",
+      "copy_revision_sha256": "18f837318841357e65bf9e504c56c94a92774e565b78dc8c3921ad1401df8e5f",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "role": "support synthesis"
+      }
+    },
+    {
+      "folio_id": "W13-P35",
+      "job_id": "SUP-STATE",
+      "variant": "STANDARD",
+      "title": "State of Play",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "Four teams are safe on record: His Majesty’s Blood, Slob on my Dobb, Dr. Duckhook and Seven Deadly Chins. D0nkey K0ng and Three Dreaded Snake guarantee a berth with a win or tie. Red Leopards, The Chili Cheesers and El Niño remain in contention. The LLC, Mud Dogs and ObiWan Jacoby are eliminated on record. The final seeds remain unresolved.",
+      "copy_word_count": 60,
+      "source_copy_sha256": "6384edb731d9eec82f795bcd2fb73c8edee24ce0b794cde7bbe716ca2a0ad7f3",
+      "copy_is_unmodified": false,
+      "copy_budget": 90,
+      "expected_beats": {
+        "reader_job": "Official seed/division hierarchy and playoff dependencies"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "One table and one concise dependency layer; avoid repeating Power Rankings",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [],
+      "reference_recovery": [],
+      "score_overlay": null,
+      "deterministic_data": {
+        "playoff_count": 7,
+        "record_model": {
+          "scenarios": 729,
+          "method": "All 3^6 remaining win/tie/loss patterns; all division co-leader selections and arbitrary equal-record wildcard permutations. Conservative overapproximation, no official tie-order replay, no probabilities.",
+          "guaranteed": [
+            8,
+            3,
+            12,
+            11
+          ],
+          "eliminated": [
+            1,
+            4,
+            10
+          ],
+          "dk_tds": "Win or tie guarantees qualification; loss can survive but not guaranteed.",
+          "red_chili_elnino": "Winning does not guarantee berth; loss can only leave narrow unresolved tied-record cases within conservative envelope; no exact tiebreak claim."
+        },
+        "ffhub_baseline": [
+          {
+            "team": "His Majesty's Blood",
+            "qualify_pct": 100
+          },
+          {
+            "team": "Slob on my Dobb",
+            "qualify_pct": 100
+          },
+          {
+            "team": "Dr. Duckhook",
+            "qualify_pct": 100
+          },
+          {
+            "team": "Seven Deadly Chins",
+            "qualify_pct": 100
+          },
+          {
+            "team": "Three Dreaded Snake",
+            "qualify_pct": 99.52
+          },
+          {
+            "team": "D0nkey K0ng",
+            "qualify_pct": 98.37
+          },
+          {
+            "team": "El Niño",
+            "qualify_pct": 46.58
+          },
+          {
+            "team": "Red Leopards",
+            "qualify_pct": 31.34
+          },
+          {
+            "team": "The Chili Cheesers",
+            "qualify_pct": 24.19
+          },
+          {
+            "team": "The LLC",
+            "qualify_pct": 0
+          },
+          {
+            "team": "Mud Dogs",
+            "qualify_pct": 0
+          },
+          {
+            "team": "ObiWan Jacoby",
+            "qualify_pct": 0
+          }
+        ]
+      },
+      "additional_instruction": "Keep ESPN seed order, record-proof envelope, and vendor simulation percentages visually distinct. No guaranteed final seeding. Preserve verified 19-run FFHub source.",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P34",
+      "next_folio": "W13-P36",
+      "prior_review_copy_sha256": "6384edb731d9eec82f795bcd2fb73c8edee24ce0b794cde7bbe716ca2a0ad7f3",
+      "copy_revision_sha256": "0a087c01a846f11e137b898891a73a992ebdcaba865cfef2af3ebc4b1f471b66",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "role": "support synthesis"
+      }
+    },
+    {
+      "folio_id": "W13-P36",
+      "job_id": "SUP-NEXT",
+      "variant": "WEEK14_GAME_OF_THE_WEEK_AND_FIXTURES",
+      "title": "The Last Road to the Island",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "Red won their Week 3 meeting 158.44–141.86. Now seventh-place Red visits Slob, the league's scoring leader on five straight wins. One is fighting for a place on Playoff Island; the other is fighting for the best seat.",
+      "copy_word_count": 37,
+      "source_copy_sha256": "f808d38c4282f0b50b7c7113ab6f0e370d87981cd178a5c8d79302409fcfdaa1",
+      "copy_is_unmodified": false,
+      "copy_budget": 90,
+      "expected_beats": {
+        "reader_job": "Identify decisive remaining fixtures",
+        "protected_choice": "Two-character preview of Red at Slob, no result selection, one highlighted fixture row"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Wide medium two-shot, eye-level 35mm equivalent; visitor left, host right, both facing across a clear central lane. Equal visual weight; no victor pose. Use venue depth rather than tight face collage for final scene.",
+      "foreground": "Red Leopards and Slob on my Dobb, opposing but no completed confrontation",
+      "midground": "Tailgate yard and rough training ground",
+      "background": "Foothills and timber/canvas camp",
+      "lighting": "Low winter light and warm firelight",
+      "text_safe_region": "Dedicated title, parchment copy, fixture table, footer",
+      "venue": "LOC-SLOB-FOOTHILL-CAMP",
+      "continuity_in": "Week 13 Red rematch victory and Slob fifth consecutive victory",
+      "continuity_out": "Week 14 fixture unresolved",
+      "cast": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "reference_recovery": [
+        {
+          "id": "CHAR-KEVIN-ZEEK",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false,
+          "approved_presentation_verified": true
+        },
+        {
+          "id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false,
+          "approved_presentation_verified": true
+        }
+      ],
+      "score_overlay": null,
+      "deterministic_data": {
+        "fixtures": [
+          [
+            "ObiWan Jacoby",
+            "Three Dreaded Snake"
+          ],
+          [
+            "D0nkey K0ng",
+            "Mud Dogs"
+          ],
+          [
+            "Dr. Duckhook",
+            "The Chili Cheesers"
+          ],
+          [
+            "Red Leopards",
+            "Slob on my Dobb"
+          ],
+          [
+            "His Majesty's Blood",
+            "Seven Deadly Chins"
+          ],
+          [
+            "The LLC",
+            "El Niño"
+          ]
+        ],
+        "conditional_vendor_estimates": [
+          {
+            "premise": [
+              "Red Leopards"
+            ],
+            "odds": [
+              [
+                "Three Dreaded Snake",
+                98.42
+              ],
+              [
+                "D0nkey K0ng",
+                96.52
+              ],
+              [
+                "Red Leopards",
+                63.71
+              ],
+              [
+                "El Niño",
+                39.18
+              ],
+              [
+                "The Chili Cheesers",
+                2.17
+              ]
+            ]
+          },
+          {
+            "premise": [
+              "Slob on my Dobb"
+            ],
+            "odds": [
+              [
+                "Three Dreaded Snake",
+                100
+              ],
+              [
+                "D0nkey K0ng",
+                99.24
+              ],
+              [
+                "El Niño",
+                46.38
+              ],
+              [
+                "The Chili Cheesers",
+                32.22
+              ],
+              [
+                "Red Leopards",
+                22.16
+              ]
+            ]
+          },
+          {
+            "premise": [
+              "The Chili Cheesers"
+            ],
+            "odds": [
+              [
+                "Three Dreaded Snake",
+                98.54
+              ],
+              [
+                "D0nkey K0ng",
+                95.07
+              ],
+              [
+                "The Chili Cheesers",
+                70.64
+              ],
+              [
+                "Red Leopards",
+                22.84
+              ],
+              [
+                "El Niño",
+                12.91
+              ]
+            ]
+          },
+          {
+            "premise": [
+              "Dr. Duckhook"
+            ],
+            "odds": [
+              [
+                "D0nkey K0ng",
+                100
+              ],
+              [
+                "Three Dreaded Snake",
+                100
+              ],
+              [
+                "El Niño",
+                62.02
+              ],
+              [
+                "Red Leopards",
+                33.41
+              ],
+              [
+                "The Chili Cheesers",
+                4.57
+              ]
+            ]
+          },
+          {
+            "premise": [
+              "El Niño"
+            ],
+            "odds": [
+              [
+                "Three Dreaded Snake",
+                98.9
+              ],
+              [
+                "D0nkey K0ng",
+                96.97
+              ],
+              [
+                "El Niño",
+                74.78
+              ],
+              [
+                "The Chili Cheesers",
+                21.58
+              ],
+              [
+                "Red Leopards",
+                7.77
+              ]
+            ]
+          },
+          {
+            "premise": [
+              "The LLC"
+            ],
+            "odds": [
+              [
+                "D0nkey K0ng",
+                100
+              ],
+              [
+                "Three Dreaded Snake",
+                100
+              ],
+              [
+                "Red Leopards",
+                48.42
+              ],
+              [
+                "The Chili Cheesers",
+                26.1
+              ],
+              [
+                "El Niño",
+                25.48
+              ]
+            ]
+          },
+          {
+            "premise": [
+              "Red Leopards",
+              "The Chili Cheesers",
+              "El Niño"
+            ],
+            "odds": [
+              [
+                "Three Dreaded Snake",
+                88.86
+              ],
+              [
+                "Red Leopards",
+                84.19
+              ],
+              [
+                "D0nkey K0ng",
+                77.05
+              ],
+              [
+                "El Niño",
+                39.05
+              ],
+              [
+                "The Chili Cheesers",
+                10.85
+              ]
+            ]
+          }
+        ]
+      },
+      "additional_instruction": "Follow actual W12 P32 precedent. See source-bound preview packet. No simulated result or final artifact authority.",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "Independent editorial acceptance",
+        "Registered current-issue Fact Lock",
+        "Primary source/subject binding for both characters",
+        "Slob older spec vs approved appearance reconciliation",
+        "Atlas current-issue acceptance",
+        "Provider mount and final image QA"
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P35",
+      "next_folio": "W13-P37",
+      "preview_packet": {
+        "path": "memo-os/week-13/preproduction/W13_P36_WEEK14_GOTW_PREVIEW_PACKET_20261208.json",
+        "blob": "379e55d60704ba46265a75df15acd1de3fe6856a"
+      },
+      "expanded_story_bridge": {
+        "source_folios": [
+          "W13-P10",
+          "W13-P23"
+        ],
+        "reason": "Red survives Western rematch; Slob fifth straight win. Existing preview copy, cast, fixture rows and layout proof unchanged."
+      }
+    },
+    {
+      "folio_id": "W13-P37",
+      "job_id": "SUP-FINAL",
+      "variant": "STANDARD",
+      "title": "The Final Word",
+      "feature": null,
+      "source_candidate_title": null,
+      "copy": "The archive kept both its entries. The Outlaw had a sign to straighten, the storm a tree, and Slob a chair to leave out for the next visitor. The swamp had one more quiet morning. The mainland had one Sunday left. The Book had none. Seven teams would travel as contenders; five would take another road. Nobody needed to pack before the final whistle.",
+      "copy_word_count": 64,
+      "source_copy_sha256": "f59e086b3eaf517cccfdb335c65420cf01a2f6cd3607be717b2da98304ac6c71",
+      "copy_is_unmodified": false,
+      "copy_budget": 90,
+      "expected_beats": {
+        "reader_job": "Literary closing movement toward island and beach"
+      },
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "camera_and_composition": "Art-led, restrained closing prose; no repeated scores or standings",
+      "foreground": null,
+      "midground": null,
+      "background": null,
+      "lighting": null,
+      "text_safe_region": null,
+      "venue": null,
+      "continuity_in": null,
+      "continuity_out": null,
+      "cast": [],
+      "reference_recovery": [],
+      "score_overlay": null,
+      "deterministic_data": null,
+      "additional_instruction": null,
+      "render_eligible": false,
+      "page_lock": false,
+      "review_state": "PROPOSED_NUMBERED_FOLIO_PENDING_AUTHORIZED_ACCEPTANCE",
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority"
+      ],
+      "required_qa": [
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "previous_folio": "W13-P36",
+      "next_folio": null,
+      "prior_review_copy_sha256": "f59e086b3eaf517cccfdb335c65420cf01a2f6cd3607be717b2da98304ac6c71",
+      "copy_revision_sha256": "8bf54da9e841319b055cbe96ae33e95c505f7e1a5626c8ef24b986afcf26ffdf",
+      "expanded_manuscript_ref": {
+        "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+        "blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+        "role": "support synthesis"
+      }
+    }
+  ]
+}

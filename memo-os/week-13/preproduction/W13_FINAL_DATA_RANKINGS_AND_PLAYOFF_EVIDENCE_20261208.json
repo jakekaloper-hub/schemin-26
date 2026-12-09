@@ -1,0 +1,434 @@
+{
+  "status": "VALIDATED_DIRECT_GATEWAY_AND_SECOND_PATH_RECONCILED_PENDING_STEWARD",
+  "source": "Canonical data-gateway/refresh_espn_snapshot.py fetch_once() on authorized Mac; validated 12 teams and roster capacity 19; authenticated Flaim ESPN adapter separately retrieved W13. Direct ESPN JSON normalized and preserved locally.",
+  "observed_date": "2026-12-08",
+  "league_id": 1417621,
+  "season": 2026,
+  "week": 13,
+  "native_normalized_payload_sha256": "f38e63ef0a423f8a3fc3b7ba0edd7fee26c477f768ac4907b0c75f48327d7740",
+  "checks": {
+    "six_provider_winners_match": true,
+    "all_78_completed_games_replayed": true,
+    "weekly_six_games_through_13": true,
+    "all_twelve_records_pf_pa_match": true,
+    "sum_pf_equals_sum_pa": true,
+    "twelve_starter_totals_reconciled": true,
+    "playoff_count": 7
+  },
+  "playoff_model": {
+    "scenarios": 729,
+    "method": "All 3^6 remaining win/tie/loss patterns; all division co-leader selections and arbitrary equal-record wildcard permutations. Conservative overapproximation, no official tie-order replay, no probabilities.",
+    "guaranteed": [
+      8,
+      3,
+      12,
+      11
+    ],
+    "eliminated": [
+      1,
+      4,
+      10
+    ],
+    "dk_tds": "Win or tie guarantees qualification; loss can survive but not guaranteed.",
+    "red_chili_elnino": "Winning does not guarantee berth; loss can only leave narrow unresolved tied-record cases within conservative envelope; no exact tiebreak claim."
+  },
+  "review": "Independent arithmetic implementation checked native provider records. Both retrieval paths ultimately ESPN; independent formal Steward and Umpire acceptance still not observed.",
+  "ffhub": {
+    "observed_at": "2026-12-08T12:55:49Z",
+    "source": "Live TheFFHub browser reload on authorized Mac, league 1417621 ESPN, Week 14 only remaining, standings matched through W13",
+    "capture_sha256": "60b4031a6a5c8192906ced25d1a508d8787068ea414aad0754e1a5ff7436fa0b",
+    "model": "Vendor-disclosed 10000 Monte Carlo simulations using season average and standard deviation, not projections/byes. Unconditioned baseline; no scenario run or restoration required for this read-only baseline.",
+    "rows": [
+      {
+        "team_id": 8,
+        "team": "His Majesty's Blood",
+        "qualify_pct": 100,
+        "seed_pct": [
+          75.31,
+          24.69,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "team_id": 3,
+        "team": "Slob on my Dobb",
+        "qualify_pct": 100,
+        "seed_pct": [
+          24.69,
+          75.31,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "team_id": 12,
+        "team": "Dr. Duckhook",
+        "qualify_pct": 100,
+        "seed_pct": [
+          0,
+          0,
+          0,
+          88.91,
+          11.09,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "team_id": 11,
+        "team": "Seven Deadly Chins",
+        "qualify_pct": 100,
+        "seed_pct": [
+          0,
+          0,
+          0,
+          11.09,
+          88.91,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "team_id": 6,
+        "team": "Three Dreaded Snake",
+        "qualify_pct": 99.45,
+        "seed_pct": [
+          0,
+          0,
+          31.12,
+          0,
+          0,
+          64.93,
+          3.4,
+          0.55,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "team_id": 5,
+        "team": "D0nkey K0ng",
+        "qualify_pct": 98.39,
+        "seed_pct": [
+          0,
+          0,
+          68.88,
+          0,
+          0,
+          18.74,
+          10.77,
+          1.47,
+          0.14,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "team_id": 9,
+        "team": "El Niño",
+        "qualify_pct": 46.49,
+        "seed_pct": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10.66,
+          35.83,
+          24.35,
+          29.16,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "team_id": 2,
+        "team": "Red Leopards",
+        "qualify_pct": 30.4,
+        "seed_pct": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4.72,
+          25.68,
+          42.28,
+          27.32,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "team_id": 7,
+        "team": "The Chili Cheesers",
+        "qualify_pct": 25.27,
+        "seed_pct": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.95,
+          24.32,
+          31.35,
+          43.38,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "team_id": 4,
+        "team": "The LLC",
+        "qualify_pct": 0,
+        "seed_pct": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          67.03,
+          24.78,
+          8.19
+        ]
+      },
+      {
+        "team_id": 10,
+        "team": "Mud Dogs",
+        "qualify_pct": 0,
+        "seed_pct": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          18.08,
+          52.57,
+          29.35
+        ]
+      },
+      {
+        "team_id": 1,
+        "team": "ObiWan Jacoby",
+        "qualify_pct": 0,
+        "seed_pct": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14.89,
+          22.65,
+          62.46
+        ]
+      }
+    ],
+    "note": "Vendor estimates only; 0/100% not proof, source raw text retained privately on Mac. No calibration or model equivalence claimed."
+  },
+  "rankings": {
+    "status": "EDITORIAL_RANKING_CANDIDATE_NUMERIC_MOVEMENT_VERIFIED_AGAINST_ARCHIVE",
+    "date": "2026-12-08",
+    "baseline": {
+      "week": 12,
+      "source": "Original Mac archive W12-P05-Front-Six.png and W12-P06-Back-Six.png, both visually inspected; assembled PDF bytes verified; distribution not established by publication manifest",
+      "pdf_sha256": "7135f5d7543e36e4250838ff05228a9df011208d2cbaa7c95bb51ec6d05027d4",
+      "front_sha256": "a2aea2951c44d9357fe2d9cdaf6ef41964b335e017a887ed1c72142133941fce",
+      "back_sha256": "45029995389158ccb36b712c32dfafa0c0b72be4b0d6aacd10f5c6c1c0afd292",
+      "prior_order": [
+        8,
+        12,
+        3,
+        5,
+        11,
+        6,
+        9,
+        7,
+        2,
+        4,
+        1,
+        10
+      ]
+    },
+    "method": "Editorial judgment emphasizing full-season performance, Week 13 production, win record and recent competitive form; explicitly distinct from official playoff seed and not a forecast. W13 reasons fact-anchored.",
+    "rows": [
+      {
+        "rank": 1,
+        "prior_rank": 3,
+        "movement": 2,
+        "team_id": 3,
+        "team": "Slob on my Dobb",
+        "record": "9-4",
+        "week13_points": 205.18,
+        "season_pf": 2099.27,
+        "reason": "League-high weekly and season scoring; five straight wins."
+      },
+      {
+        "rank": 2,
+        "prior_rank": 1,
+        "movement": -1,
+        "team_id": 8,
+        "team": "His Majesty's Blood",
+        "record": "9-4",
+        "week13_points": 135.32,
+        "season_pf": 1978.61,
+        "reason": "Wins again and holds top official seed."
+      },
+      {
+        "rank": 3,
+        "prior_rank": 2,
+        "movement": -1,
+        "team_id": 12,
+        "team": "Dr. Duckhook",
+        "record": "8-5",
+        "week13_points": 150.76,
+        "season_pf": 1984.36,
+        "reason": "Strong season scoring; 150.76 in defeat."
+      },
+      {
+        "rank": 4,
+        "prior_rank": 5,
+        "movement": 1,
+        "team_id": 11,
+        "team": "Seven Deadly Chins",
+        "record": "8-5",
+        "week13_points": 144.6,
+        "season_pf": 1763.14,
+        "reason": "Fifty-point win behind Justin Jefferson's 44.90."
+      },
+      {
+        "rank": 5,
+        "prior_rank": 6,
+        "movement": 1,
+        "team_id": 6,
+        "team": "Three Dreaded Snake",
+        "record": "7-6",
+        "week13_points": 149.21,
+        "season_pf": 1723.16,
+        "reason": "Third consecutive victory, largest Week 13 margin."
+      },
+      {
+        "rank": 6,
+        "prior_rank": 4,
+        "movement": -2,
+        "team_id": 5,
+        "team": "D0nkey K0ng",
+        "record": "7-6",
+        "week13_points": 89.72,
+        "season_pf": 1748.33,
+        "reason": "Lowest weekly score; still third official seed."
+      },
+      {
+        "rank": 7,
+        "prior_rank": 9,
+        "movement": 2,
+        "team_id": 2,
+        "team": "Red Leopards",
+        "record": "6-7",
+        "week13_points": 144.72,
+        "season_pf": 1811.15,
+        "reason": "Ends three-game skid with Monday comeback."
+      },
+      {
+        "rank": 8,
+        "prior_rank": 7,
+        "movement": -1,
+        "team_id": 9,
+        "team": "El Niño",
+        "record": "6-7",
+        "week13_points": 91.13,
+        "season_pf": 1806.3,
+        "reason": "91.13 in defeat; still in seventh-place race."
+      },
+      {
+        "rank": 9,
+        "prior_rank": 8,
+        "movement": -1,
+        "team_id": 7,
+        "team": "The Chili Cheesers",
+        "record": "6-7",
+        "week13_points": 125.7,
+        "season_pf": 1775.08,
+        "reason": "125.70 in defeat despite Cam Ward's 32.70; Red won rematch."
+      },
+      {
+        "rank": 10,
+        "prior_rank": 10,
+        "movement": 0,
+        "team_id": 4,
+        "team": "The LLC",
+        "record": "4-9",
+        "week13_points": 94.34,
+        "season_pf": 1806.33,
+        "reason": "Season scoring remains competitive, but ninth defeat."
+      },
+      {
+        "rank": 11,
+        "prior_rank": 12,
+        "movement": 1,
+        "team_id": 10,
+        "team": "Mud Dogs",
+        "record": "4-9",
+        "week13_points": 150.52,
+        "season_pf": 1601.75,
+        "reason": "Wins divisional rematch decisively."
+      },
+      {
+        "rank": 12,
+        "prior_rank": 11,
+        "movement": -1,
+        "team_id": 1,
+        "team": "ObiWan Jacoby",
+        "record": "4-9",
+        "week13_points": 98.26,
+        "season_pf": 1665.68,
+        "reason": "Eighth consecutive defeat; 98.26 points."
+      }
+    ],
+    "requirements": "Verify archive transmission before calling prior ranking published; reuse approved current portraits only; two-page split as in W12 proposed pending mobile proof."
+  }
+}

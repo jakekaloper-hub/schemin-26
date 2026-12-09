@@ -1,0 +1,970 @@
+{
+  "status": "ENVIRONMENT_PREVIS_CANDIDATES_NOT_ACTIVE_ATLAS",
+  "source_refs": {
+    "reference_preflight_blob": "109dbd735419053e9bc48fdd0ea4d1ed4f842d21",
+    "physical_zones": "world/data/physical_zones.json",
+    "candidate_registry": "world/data/atlas_location_candidates.json",
+    "expansion": "PR #325 / ATLAS_EXPANSION_44_CANDIDATES_V1.json",
+    "scene_revision_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620"
+  },
+  "design_rule": "No new Atlas geography promoted. Existing parent anchors remain where established; Rhino’s Hold has no approved parent or access route. Exact access and orientation remain under Atlas review. Modern props are Commissioner-directed scene candidates, not world technology amendments.",
+  "checks": [
+    {
+      "name": "six environment records",
+      "pass": true
+    },
+    {
+      "name": "Five proposed scene IDs and one reused location; C replacement unpromoted",
+      "pass": true
+    },
+    {
+      "name": "all three depth layers present",
+      "pass": true
+    },
+    {
+      "name": "all local links resolve",
+      "pass": true
+    },
+    {
+      "name": "normalized staging only",
+      "pass": true
+    },
+    {
+      "name": "Rhino's Hold route and technology approval",
+      "pass": false
+    }
+  ],
+  "venues": [
+    {
+      "feature": "A",
+      "away_team_id": 8,
+      "home_team_id": 9,
+      "location_id": "CAND-W13-ELNINO-HOLIDAY-LODGE",
+      "name": "Holiday Lodge",
+      "development_weight": 80,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": "LOC-STORM-BOWL",
+      "parent_status": "PROVISIONAL_CANON",
+      "region_id": "REG-EASTERN-STORM-COAST",
+      "division_id": "DIV-PIZZA",
+      "persistent_landmarks": [
+        "weather-exposed venue",
+        "service counter"
+      ],
+      "source_world_state": [
+        "Week 2 event memory",
+        "El Niño may manifest as embodied Weather System or explicitly resolved atmospheric disaster"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-BELT-KEEPER-KEEP",
+          "LOC-TRADE-JEDI-MOUNTAIN-BASE",
+          "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-LLC-STORM-CITY",
+          "LOC-STORM-BOWL"
+        ],
+        "route_ids": [
+          "ROUTE-BLACK-CLIFF",
+          "ROUTE-EASTERN-ASCENT",
+          "ROUTE-UPPER-BASIN-CONNECTOR",
+          "ROUTE-PORT-BASIN-CONNECTOR",
+          "ROUTE-STORM-COAST"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Long coastal gathering room: porch/door at entry end; window and tree along left side; hearth opposite; protected adjoining family room separated by closed door. Keep all axes fixed.",
+      "physical_and_civic_proposal": "Rain shutters, coastal light, hearth, red-green decorations; civilian home use and seasonal provisioning proposed.",
+      "historical_source_and_limits": "Week 2 El Niño victory; Storm Bowl parent event memory only; no invented old lodge history.",
+      "visual_continuity": "Amber practical hearth/tree vs cool blue rain; HMB hood and red eyes retained under green festive layers; El Niño muscular humanoid elemental Santa; family exits before confrontation.",
+      "conditional_out": "Gathering ordered → ribbons scattered → either comedic disruption or restored gathering; intact characters and family; cleanup proposed only.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion",
+      "environment": {
+        "name": "Coastal Holiday Lodge",
+        "distinction": "Private seasonal gathering room in the Storm Bowl domain; not a second storm shelter ward, emergency dock or public stadium. CAND-XP-ELNINO-COASTAL-SHELTER-WARD stays a separate civic candidate.",
+        "physical": "Sheltered coastal lodge on an inland-facing terrace behind a windbreak, with a sloped weatherproof roof, deep eaves, rain shutters, raised threshold and a drained porch. Local stone plinth, dark timber and brass fittings distinguish it from a generic alpine cabin. The interior has a continuous floor plane, an enclosed fireplace, a tree beside a window, and a clear doorway into a protected adjacent room. No fabricated cardinal bearing or dimensions.",
+        "civic": "Fictional household uses the room for winter gatherings. Food preparation and gift wrapping occupy the sideboard; storm shutters and spare blankets suggest an ordinary life of coastal preparedness. No new named family members, actual child likenesses, or claims about the owner's real home. Family is out of the encounter before the confrontation; ordinary family celebration returns afterward.",
+        "temporal": "Storm Bowl records Week 2 event memory, but the lodge itself has no verified prior construction date. The W2 El Niño victory and W12 standings motivate the encounter; not evidence of prior family or building damage. No persistent damage without accepted W13 raster/world-state receipt.",
+        "materials": [
+          "wet coastal stone",
+          "dark timber",
+          "brass",
+          "warm textile",
+          "clear rain-streaked glass"
+        ],
+        "palette": [
+          "warm amber hearth",
+          "evergreen decoration",
+          "cold blue-gray exterior",
+          "crimson Santa fabric"
+        ],
+        "weather": "Ordinary coastal rain outside; no uncontrolled supernatural storm propagation. Warm practical interior exposure stays stable; visible red eyes under HMB's hood, not pale face.",
+        "landmarks": [
+          [
+            "porch",
+            0.5,
+            0.06,
+            "raised weatherproof approach"
+          ],
+          [
+            "entry",
+            0.5,
+            0.22,
+            "doorway threshold"
+          ],
+          [
+            "tree_window",
+            0.18,
+            0.46,
+            "tree and side window"
+          ],
+          [
+            "hearth",
+            0.78,
+            0.72,
+            "opposite side of room"
+          ],
+          [
+            "family_room",
+            0.85,
+            0.35,
+            "protected adjoining room, off-action"
+          ],
+          [
+            "sideboard",
+            0.18,
+            0.8,
+            "wrapping and festive food"
+          ],
+          [
+            "chair",
+            0.52,
+            0.65,
+            "bow payoff"
+          ]
+        ],
+        "connections": [
+          [
+            "porch",
+            "entry"
+          ],
+          [
+            "entry",
+            "tree_window"
+          ],
+          [
+            "entry",
+            "family_room"
+          ],
+          [
+            "tree_window",
+            "sideboard"
+          ],
+          [
+            "entry",
+            "hearth"
+          ],
+          [
+            "hearth",
+            "chair"
+          ]
+        ],
+        "state_in": "Tree upright; gifts wrapped; chair empty; safe adjoining room available.",
+        "states": {
+          "AWAY_WIN": "Comic scattered ribbon, crooked illuminated tree, bow on chair, HMB intact departing; family safe.",
+          "HOME_WIN": "Oversized gift parcel and theatrical hearth effect; intact HMB outside; family safe, gathering resumes.",
+          "COMMON": "No outcome or permanent damage before finality."
+        },
+        "shot": [
+          "A-01: entry, tree_window and hearth establish room; family safe",
+          "A-02: porch and entry same door, hooded red-eye reveal",
+          "A-03/A-04: family_room door closed, tree/hearth fixed, no children in action",
+          "A-05H: bow/chair and porch reverse",
+          "A-05E: hearth and parcel, intact exterior exit, no person in flame",
+          "A-06: tree and family return only if selected"
+        ],
+        "reject": "No alpine snow default, invented private family details, face substitution, child harm, fuel procedure, building burning or permanent injury."
+      },
+      "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+      "source_classification": {
+        "parent": "existing Atlas data",
+        "physical_civic_temporal": "new original scene proposal; no promotion",
+        "history": "verified sporting facts distinguished from invented physical history"
+      },
+      "location_review_status": "CANDIDATE_ENVIRONMENT_DESIGN_HOLD_ATLAS_ACCEPTANCE"
+    },
+    {
+      "feature": "B",
+      "away_team_id": 1,
+      "home_team_id": 10,
+      "location_id": "LOC-MUD-DOGS-SWAMP",
+      "name": "Glasswater Reach",
+      "development_weight": 20,
+      "location_state": "EXISTING_PARENT_MICROSITE_PROPOSED",
+      "parent_location_id": "LOC-MUD-DOGS-SWAMP",
+      "parent_status": "PERMANENT_CANON",
+      "region_id": "REG-SOUTHERN-WETLANDS",
+      "division_id": "DIV-BURGERS",
+      "persistent_landmarks": [
+        "mud channels",
+        "raised ground"
+      ],
+      "source_world_state": [
+        "Week 2 and Week 3 history remembered"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-TRADE-JEDI-MOUNTAIN-BASE",
+          "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-DK-MUD-HILL",
+          "LOC-MUD-DOGS-SWAMP"
+        ],
+        "route_ids": [
+          "ROUTE-EASTERN-ASCENT",
+          "ROUTE-UPPER-BASIN-CONNECTOR",
+          "ROUTE-BASIN-MARKET",
+          "ROUTE-DELTA-CAUSEWAY"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Existing swamp; visual micro-site only. Raised launch bank, quiet broad water channel, cypress fringe, lily margins, boat path in open water; no metric distance or real navigational instruction.",
+      "physical_and_civic_proposal": "Winter dawn, wetlands, wildlife and existing local water use; 1975 MasterCraft Stars and Stripes temporary scene request, not permanent motorboat tech law.",
+      "historical_source_and_limits": "Week 2 Mud won; both Week 12 defeats; swamp parent known mud channels and raised ground.",
+      "visual_continuity": "Gold sunrise over cool mist; quadruped Mud at helm without human anatomy; Jedi hooded wetsuit/robe no belt, no visible blade while skiing.",
+      "conditional_out": "Untouched reflection → wake → still water; friendship persists whichever wins; no physical scars.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion",
+      "environment": {
+        "name": "Glasswater Reach",
+        "distinction": "Named previs micro-site of LOC-MUD-DOGS-SWAMP only; no new canonical LOC or candidate required. Existing delta pilot station, granary and tidemark beacon remain distinct candidate facilities.",
+        "physical": "Broad calm side-reach of the slow delta channel; raised muddy launch bank, buttressed cypress-like trees, thin winter mist, shallow lily fringe outside open water, reflected vertical tree line. Southern Wetlands are warm/humid in source; cool seasonal dawn rather than snow. Commissioner specifies 1975 MasterCraft Stars and Stripes, personally driven by Mud Dogs; exact period reference and colorway pending.",
+        "civic": "A lightly used launch and mooring fit the existing wetland travel culture. The host's quadruped anatomy governs composition: show Mud's recognizable head/forebody at the helm from a view that does not invent hands. No implied permanent motorboat industry or unsafe real-world stunt directions.",
+        "temporal": "Week 2 Mud Dogs win and Week 12 losses are sports facts; parent has W2/3 history but exact launch and previous ski session unverified. No new injury or land damage; wake dissipates. Losers Beach is only a future narrative reference, not a departure already made.",
+        "materials": [
+          "mud bank",
+          "moss-covered bark",
+          "period ski-boat hull finish (reference pending)",
+          "water reflection"
+        ],
+        "palette": [
+          "low golden dawn",
+          "blue-gray mist",
+          "peat brown",
+          "olive"
+        ],
+        "weather": "Nearly still water at sunrise, no storm or snowy environment. Light comes from one side of the reach; wake is the only meaningful motion progression.",
+        "landmarks": [
+          [
+            "launch",
+            0.15,
+            0.75,
+            "raised bank"
+          ],
+          [
+            "tree_line",
+            0.12,
+            0.18,
+            "cypress background"
+          ],
+          [
+            "open_reach",
+            0.58,
+            0.5,
+            "reflecting broad channel"
+          ],
+          [
+            "lily_fringe",
+            0.85,
+            0.78,
+            "vegetated edge"
+          ],
+          [
+            "sun_gap",
+            0.84,
+            0.15,
+            "bright horizon opening"
+          ]
+        ],
+        "connections": [
+          [
+            "launch",
+            "open_reach"
+          ],
+          [
+            "open_reach",
+            "tree_line"
+          ],
+          [
+            "open_reach",
+            "lily_fringe"
+          ]
+        ],
+        "state_in": "Glassy water and thin mist.",
+        "states": {
+          "AWAY_WIN": "Same outing; score caption only, no change to landscape.",
+          "HOME_WIN": "Same outing; score caption only, no change to landscape.",
+          "COMMON": "Untouched water to wake to settling reflection."
+        },
+        "shot": [
+          "B-01: launch, tree_line, open_reach, sun_gap",
+          "B-02: wake and skiing silhouette, boat recognizable, preserve fixed horizon; common art plus result overlay"
+        ],
+        "reject": "No third spectacle, open ocean, snow, humanized Mud, championship belt on Jedi, visible sword in ski pose, new permanent geography."
+      },
+      "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+      "source_classification": {
+        "parent": "existing Atlas data",
+        "physical_civic_temporal": "new original scene proposal; no promotion",
+        "history": "verified sporting facts distinguished from invented physical history"
+      },
+      "location_review_status": "CANDIDATE_ENVIRONMENT_DESIGN_HOLD_ATLAS_ACCEPTANCE"
+    },
+    {
+      "feature": "C",
+      "away_team_id": 5,
+      "home_team_id": 6,
+      "location_id": "CAND-W13-TDS-RHINOS-HOLD",
+      "name": "Rhino's Hold",
+      "development_weight": 90,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": null,
+      "parent_status": "NO_APPROVED_PARENT",
+      "region_id": "REG-CENTRAL-BASIN",
+      "region_state": "PROPOSED_UNVERIFIED",
+      "division_id": "DIV-BURGERS",
+      "related_active_location_ids": [
+        "LOC-PITTSYS-BOOK"
+      ],
+      "persistent_landmarks": [
+        "archive hall",
+        "crest wall",
+        "ledger desk",
+        "estate courtyard",
+        "river-facing exterior"
+      ],
+      "source_world_state": [
+        "verified franchise lineage; proposed physical estate",
+        "private odds preparation distinct from public Pittsy's Book",
+        "one integrated four-legged centaur; one three-headed serpent humanoid"
+      ],
+      "mainland_path": {
+        "nodes": [],
+        "route_ids": [],
+        "state": "HOLD_NO_VERIFIED_ROUTE_OR_AIR_NETWORK",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Dawn river-estate composition; archive room with crest wall and ledger desk; courtyard and exterior river-facing facade; consistent illustrative sightlines, not mapped geography.",
+      "physical_and_civic_proposal": "Private historic estate/archive and odds preparation; no public settlement, standing military institution or persistent aviation infrastructure.",
+      "historical_source_and_limits": "Verified 2015–16 Pittsy's Rhino's identity, current 2026 team identity and W2 margin 69.91; estate, display artifacts and history are fictional proposals.",
+      "visual_continuity": "Dawn mist, muted green/gold stone estate, Arsenal-red recognizable triplane; both canonical anatomies preserved. Custom open pilot accommodation is a visual feasibility hold.",
+      "conditional_out": "Both branches retain intact archive and estate, both competitors intact; no outcome until final provider truth.",
+      "authority_gate": "ATLAS_ZONE_ROUTE_TECHNOLOGY_CHARACTER_MOUNT_REVIEW_PENDING",
+      "technology_translation": "REQUIRES_TECH_UNLOCK",
+      "scene_revision_source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
+      "environment": {
+        "name": "Rhino's Hold",
+        "distinction": "Private franchise archive and odds preparation, separate from LOC-PITTSYS-BOOK public institution and Waterfall Temple.",
+        "physical": "Proposed weathered stone river estate, archive room opening visually toward courtyard and river-facing exterior. No actual coordinates or construction measurements.",
+        "civic": "Private recordkeeping and ordinary estate care; fictional sentries react to the spectacle, no new institution or tactical plan.",
+        "temporal": "Pittsy's Rhino's 2015–16 and current Three Dreaded Snake are verified team identities; physical plaques/crests are invented display objects. W2 DK win 165.78–95.87. No invented wars, damage or prior estate events.",
+        "materials": [
+          "weathered stone",
+          "dark timber",
+          "aged brass",
+          "green textile",
+          "parchment"
+        ],
+        "palette": [
+          "dawn gold",
+          "river gray",
+          "imperial green",
+          "antique gold",
+          "Arsenal red"
+        ],
+        "weather": "Quiet dawn river mist; consistent diffuse light; no weather combat or historical reenactment.",
+        "landmarks": [
+          [
+            "archive",
+            0.25,
+            0.3,
+            "private archive interior"
+          ],
+          [
+            "crest_wall",
+            0.12,
+            0.18,
+            "proposed name and crest display"
+          ],
+          [
+            "ledger_desk",
+            0.3,
+            0.4,
+            "private odds-writing desk"
+          ],
+          [
+            "courtyard",
+            0.52,
+            0.55,
+            "estate exterior gathering space"
+          ],
+          [
+            "facade",
+            0.5,
+            0.28,
+            "river-facing stone exterior"
+          ],
+          [
+            "river",
+            0.85,
+            0.65,
+            "distant scenic river context"
+          ],
+          [
+            "sky",
+            0.75,
+            0.08,
+            "wide aerial silhouette zone"
+          ]
+        ],
+        "connections": [
+          [
+            "archive",
+            "crest_wall"
+          ],
+          [
+            "archive",
+            "ledger_desk"
+          ],
+          [
+            "archive",
+            "courtyard"
+          ],
+          [
+            "courtyard",
+            "facade"
+          ],
+          [
+            "facade",
+            "river"
+          ],
+          [
+            "facade",
+            "sky"
+          ]
+        ],
+        "state_in": "Archive and estate intact; all physical details proposed.",
+        "states": {
+          "COMMON": "Morning interrupted; no result or damage established.",
+          "AWAY_WIN": "DK's aircraft departing; estate and TDS intact; sports result only after lock.",
+          "HOME_WIN": "Aircraft recedes; TDS retains estate and archive; sports result only after lock."
+        },
+        "shot": [
+          "C-01: archive/crest/ledger",
+          "C-02: facade/river/sky",
+          "C-03: courtyard/archive",
+          "C-04: courtyard/facade/sky",
+          "C-05: ledger/crest detail if earned",
+          "C-06D/C-06T: matched exterior and archive aftermath",
+          "C-07: archive aftermath only if earned"
+        ],
+        "reject": "No real historical attack recreation, operational attack choreography, physical harm, permanent destruction, new air network, bipedal DK, separate horse, extra TDS heads, or historical artifact claims."
+      },
+      "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+      "source_classification": {
+        "parent": "unresolved; no approved parent",
+        "physical_civic_temporal": "original proposal",
+        "history": "verified league names and results only"
+      },
+      "location_review_status": "CANDIDATE_ENVIRONMENT_DESIGN_HOLD_ATLAS_ACCEPTANCE"
+    },
+    {
+      "feature": "D",
+      "away_team_id": 12,
+      "home_team_id": 3,
+      "location_id": "CAND-W13-SLOB-FOOTHILL-CHALLENGE-YARD",
+      "name": "Foothill Challenge Yard",
+      "development_weight": 75,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": "LOC-SLOB-FOOTHILL-CAMP",
+      "parent_status": "PROVISIONAL_CANON",
+      "region_id": "REG-UPPER-VALLEYS",
+      "division_id": "DIV-WINGS",
+      "persistent_landmarks": [
+        "tailgate yard",
+        "rough training ground"
+      ],
+      "source_world_state": [
+        "operational"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-COUNTRY-CLUB-JACKSON",
+          "LOC-DK-MUD-HILL",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "LOC-SLOB-FOOTHILL-CAMP"
+        ],
+        "route_ids": [
+          "ROUTE-DELTA-CAUSEWAY",
+          "ROUTE-BASIN-MARKET",
+          "ROUTE-UPPER-BASIN-CONNECTOR",
+          "ROUTE-HEARTHROAD"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Open training yard with shelter, gear rack, entrance road and chair at scene center; hill horizon consistent. Proposed child must reconcile existing gear/cookfire candidates.",
+      "physical_and_civic_proposal": "Cool winter daylight, timber and worn earth; equipment maintenance and tailgate hospitality.",
+      "historical_source_and_limits": "Week 2 Slob won by 71.95; documented club association, exact prior venue unresolved.",
+      "visual_continuity": "Muted earth/overcast light; approved heavyset human Slob, overalls/cap and keg identity, not invented horns; Duckhook white-feathered golfer, driver-arm visual concept subject to current reference.",
+      "conditional_out": "Chair at welcome → displaced → upright as callback; both remain intact; no invented historical event or permanent damage.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion",
+      "environment": {
+        "name": "Foothill Challenge Yard",
+        "distinction": "New proposed exterior encounter/training square, adjacent in concept to but not replacement for CAND-XP-SLOB-GEAR-YARD (equipment repair) or COOKFIRE-GROUND (hospitality). Use the distinct challenge function; if Atlas later selects existing yard as adequate, explicitly supersede this candidate, not duplicate.",
+        "physical": "Rough but maintained temperate upland yard on gently graded ground below a timber shelter. Gear rack and fenced boundary imply daily use; one chair anchors the staging; mixed woodland and rolling ridge form a consistent horizon. Grounded architecture uses timber posts, weathered boards and packed earth, not a golf clubhouse or stadium.",
+        "civic": "Hospitality and camp training share a public-facing area while repair work remains separate. Chair is an ordinary guest seat, not a title trophy. The documented Country Club connection is social context only, no unverified reconstruction of the prior venue. Safe companions outside encounter frame.",
+        "temporal": "W2 Slob won 194.92–122.97; current both 8–4, W12 both won. No new historical event or approved permanent damage. Chair moves and is restored within the same scene; camp remains operational.",
+        "materials": [
+          "worn timber",
+          "packed earth",
+          "steel rack",
+          "denim/cloth",
+          "dull metal keg"
+        ],
+        "palette": [
+          "cool gray sky",
+          "brown earth",
+          "deep green",
+          "muted denim"
+        ],
+        "weather": "Cool overcast temperate daylight; no sudden time-of-day reversal. Slob human presentation and Duckhook white duck contrast against yard.",
+        "landmarks": [
+          [
+            "entrance",
+            0.08,
+            0.54,
+            "road arrival"
+          ],
+          [
+            "shelter",
+            0.2,
+            0.14,
+            "timber roof"
+          ],
+          [
+            "rack",
+            0.78,
+            0.18,
+            "gear storage"
+          ],
+          [
+            "chair_home",
+            0.5,
+            0.51,
+            "welcome and final motif"
+          ],
+          [
+            "open_yard",
+            0.5,
+            0.7,
+            "open challenge square"
+          ],
+          [
+            "ridge",
+            0.55,
+            0.05,
+            "fixed horizon"
+          ]
+        ],
+        "connections": [
+          [
+            "entrance",
+            "open_yard"
+          ],
+          [
+            "shelter",
+            "chair_home"
+          ],
+          [
+            "chair_home",
+            "open_yard"
+          ],
+          [
+            "open_yard",
+            "rack"
+          ]
+        ],
+        "state_in": "Chair upright and rack orderly.",
+        "states": {
+          "AWAY_WIN": "Duckhook wins chair callback; Slob intact; chair upright.",
+          "HOME_WIN": "Slob wins and offers chair; Duckhook intact; chair upright.",
+          "COMMON": "Chair displaced during fictional contest, not permanently destroyed."
+        },
+        "shot": [
+          "D-01: entrance/shelter/chair/ridge establish",
+          "D-02: chair central, stable axis and human Slob",
+          "D-03: displaced chair with rack/shelter unchanged",
+          "D-04: optional reaction retaining yard light",
+          "D-05S/D-05D: chair upright in matched ending"
+        ],
+        "reject": "No horns or generic beast Slob, no Country Club setting substitution, fake real grudges or permanent trophy transfer."
+      },
+      "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+      "source_classification": {
+        "parent": "existing Atlas data",
+        "physical_civic_temporal": "new original scene proposal; no promotion",
+        "history": "verified sporting facts distinguished from invented physical history"
+      },
+      "location_review_status": "CANDIDATE_ENVIRONMENT_DESIGN_HOLD_ATLAS_ACCEPTANCE"
+    },
+    {
+      "feature": "E",
+      "away_team_id": 4,
+      "home_team_id": 11,
+      "location_id": "CAND-W13-CHINS-BASIN-REFUSE-YARD",
+      "name": "Basin Refuse Yard",
+      "development_weight": 55,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": "LOC-CHINS-ROAD-COMMONS",
+      "parent_status": "PROVISIONAL_CANON",
+      "region_id": "REG-CENTRAL-BASIN",
+      "division_id": "DIV-PIZZA",
+      "persistent_landmarks": [
+        "roadside hall",
+        "BBQ yard",
+        "caravan court"
+      ],
+      "source_world_state": [
+        "operational"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-LLC-BOARDROOM",
+          "LOC-LLC-STORM-CITY",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-DK-MUD-HILL",
+          "LOC-COUNTRY-CLUB-JACKSON",
+          "LOC-CHINS-ROAD-COMMONS"
+        ],
+        "route_ids": [
+          "ROUTE-INNER-SEA-QUAY",
+          "ROUTE-PORT-BASIN-CONNECTOR",
+          "ROUTE-BASIN-MARKET",
+          "ROUTE-DELTA-CAUSEWAY",
+          "ROUTE-JACKSON-LEVEE"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Working loading terrace overlooking large refuse container, separate shelter/entrances and sorted scrap. Non-metric layout, workers out of encounter.",
+      "physical_and_civic_proposal": "Central Basin industrial service and salvage; proposed refuse economy, no permanent chainsaw technology promotion.",
+      "historical_source_and_limits": "Week 2 Chins won by 9.50; Week 12 both contrasting results; prior LLC narrative closure unresolved.",
+      "visual_continuity": "Industrial earth and steel, subdued winter light; Babb suit/glasses under temporary armor, Whipple heavyset cap/tank, chainsaw event prop.",
+      "conditional_out": "Ordinary yard → dust/debris → intact defeated character in refuse; clear yard for work; cleanup conditional.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion",
+      "environment": {
+        "name": "Basin Refuse Yard",
+        "distinction": "Distinct municipal salvage/refuse service site of Road Commons; no new industrial empire or substitute for Travelers' Oven, Dispute Court, Story Wall, or caravan yard. Function is waste management, not permanent combat arena.",
+        "physical": "Flood-influenced Central Basin lowlands require refuse handling above ordinary wet ground. Proposed raised loading terrace with clearly separated large refuse container and sheltered sorting area; compacted service road and berm/drainage outside scene. Use weathered masonry, corrugated or timber shelter only within event-specific aesthetic; no unapproved modern-world expansion. Visual height relationship required, not real structural or fall specification.",
+        "civic": "Workers sort reusable metal/wood, cover waste and haul it away; ordinary civic service is visible before the contest and resumes after it. No workers or companions in action. Separate Babb's briefcase shelter from refuse; preserve public utility rather than a permanent fight pit.",
+        "temporal": "W2 Chins win 135.38–125.88; W12 Chins win and LLC loss. Road Commons operational, no old landfill history asserted. Corporate arc remains qualified and no actual fraud claim; any debris and cleanup are conditional event consequences.",
+        "materials": [
+          "worn concrete-like masonry",
+          "weathered metal",
+          "timber shelter",
+          "dry earth",
+          "sorted scrap"
+        ],
+        "palette": [
+          "muted steel",
+          "earth tan",
+          "gray daylight",
+          "red cap accent"
+        ],
+        "weather": "Subdued basin winter day with consistent diffuse light, dry work terrace; no invented flooding event. Non-graphic comic payoff with intact characters.",
+        "landmarks": [
+          [
+            "service_entry",
+            0.1,
+            0.3,
+            "ordinary yard access"
+          ],
+          [
+            "sorting_shelter",
+            0.24,
+            0.16,
+            "briefcase stays here"
+          ],
+          [
+            "scrap",
+            0.77,
+            0.2,
+            "sorted materials"
+          ],
+          [
+            "terrace",
+            0.5,
+            0.48,
+            "raised working floor"
+          ],
+          [
+            "ledge",
+            0.5,
+            0.67,
+            "visible height transition"
+          ],
+          [
+            "container",
+            0.55,
+            0.87,
+            "large refuse below"
+          ],
+          [
+            "drainage",
+            0.88,
+            0.75,
+            "site boundary service function"
+          ]
+        ],
+        "connections": [
+          [
+            "service_entry",
+            "sorting_shelter"
+          ],
+          [
+            "service_entry",
+            "terrace"
+          ],
+          [
+            "terrace",
+            "scrap"
+          ],
+          [
+            "terrace",
+            "ledge"
+          ],
+          [
+            "ledge",
+            "container"
+          ]
+        ],
+        "state_in": "Yard functional, workers outside encounter, container below terrace.",
+        "states": {
+          "AWAY_WIN": "Babb upright; Whipple visible intact among refuse; cleanup conditional.",
+          "HOME_WIN": "Whipple upright; Babb intact among refuse; cleanup conditional.",
+          "COMMON": "Dust/debris only; no permanent damage or operational change."
+        },
+        "shot": [
+          "E-01: service_entry, terrace, ledge and container all readable",
+          "E-02: shelter and briefcase stable, armor only Babb",
+          "E-03: same terrace/ledge in broad non-graphic tableau",
+          "E-04C/E-04L: matched high-angle final, intact loser below"
+        ],
+        "reject": "No real harmful disposal or fall mechanics, no actual legal allegations, no armor on Whipple, no permanent new technology."
+      },
+      "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+      "source_classification": {
+        "parent": "existing Atlas data",
+        "physical_civic_temporal": "new original scene proposal; no promotion",
+        "history": "verified sporting facts distinguished from invented physical history"
+      },
+      "location_review_status": "CANDIDATE_ENVIRONMENT_DESIGN_HOLD_ATLAS_ACCEPTANCE"
+    },
+    {
+      "feature": "G",
+      "away_team_id": 2,
+      "home_team_id": 7,
+      "location_id": "CAND-W13-CHILI-WESTERN-VILLAGE",
+      "name": "Western Village",
+      "development_weight": 100,
+      "location_state": "CANDIDATE_NOT_PROMOTED",
+      "parent_location_id": "LOC-CHILI-STABLE",
+      "parent_status": "PERMANENT_CANON",
+      "region_id": "REG-WESTERN-TABLELANDS",
+      "division_id": "DIV-WINGS",
+      "persistent_landmarks": [
+        "stable",
+        "pit smoke",
+        "Dark Horse enclosure"
+      ],
+      "source_world_state": [
+        "operational",
+        "cross-divisional coexistence with TDS is canon"
+      ],
+      "mainland_path": {
+        "nodes": [
+          "LOC-RED-RUINS",
+          "LOC-BRIDGE-MOUNTAIN-LAKE",
+          "LOC-LEAGUE-CHAMBER",
+          "LOC-DK-MUD-HILL",
+          "LOC-COUNTRY-CLUB-JACKSON",
+          "LOC-CHINS-ROAD-COMMONS",
+          "LOC-CHILI-STABLE"
+        ],
+        "route_ids": [
+          "ROUTE-RAIN-ESCARPMENT",
+          "ROUTE-UPPER-BASIN-CONNECTOR",
+          "ROUTE-BASIN-MARKET",
+          "ROUTE-DELTA-CAUSEWAY",
+          "ROUTE-JACKSON-LEVEE",
+          "ROUTE-WESTERN-RANGE"
+        ],
+        "state": "GRAPH_CONNECTED_PARENT_ONLY_NOT_ACTUAL_TRAVEL",
+        "child_access": "PROPOSED_UNVALIDATED"
+      },
+      "scene_layout": "Primary commercial street axis; counter/awning and sign one side; stable with Dark Horse safely inside at far end; trough/wagon opposite; residents in sheltered service lane off-frame. Fixed horizon and late-sun direction.",
+      "physical_and_civic_proposal": "Western Tablelands trade stop, dry winter air, food and repair services, local chili/Sonic-style food callback; proposed village not permanent brand canon.",
+      "historical_source_and_limits": "Week 2 Red 91-point win; Chili hosts explicitly as Commissioner GOTW exception; earlier village history unknown.",
+      "visual_continuity": "Warm tan dust and low sun cooling shadows; current Chili crimson coat sunglasses/chili hat, separate horse; Red spotted feline Stetson/duster; long-gun silhouette non-graphic cinematic framing.",
+      "conditional_out": "Ordered street → displaced sign and crockery → winner ground-level POV and sign recovery; only later approved consequences persist.",
+      "authority_gate": "ATLAS_REVIEW_PENDING; no exact coordinates, time, or canon promotion",
+      "environment": {
+        "name": "Western Village",
+        "distinction": "New proposed dispersed settlement anchored to Chili Stable; does not absorb Shared March, Western Range Deep Well, Dark Horse Rest Corral, Range Grazing Post or West Range Double-Stack. Food counter is scene prop and civic detail, not a new named commercial franchise. Existing GOTW home-venue exception recorded.",
+        "physical": "Dry-frontier trading stop with a main street along existing range approach, broken stone ridge visible beyond buildings, open grassland rather than generic desert. Low timber/stone storefronts, shaded awnings, stable and separate safe Dark Horse enclosure, trough and service wagon. The counter fronts the street and service lane provides ordinary rear access. Fixed visual axis from arrival end to stable end; late-afternoon light from one side, not invented compass coordinates. Foreground texture must read at 390px: dust, repaired boards, patched canvas, worn stone.",
+        "civic": "Settlement exists for travel, water, horse care, meals, repairs and trade. Chili's pot and hot dog/chili cheese establish ordinary service; no endorsement. Inhabitants withdraw safely before fictional action, return when finished. The Dark Horse remains separately sheltered, not a second combatant. Keep food counter, sign and stable structurally recognizable in every view; props earn payoff.",
+        "temporal": "W2 Red 191.90–100.90, 91-point margin; W12 both lost; source stable operational and shared corridor separate. No W2 village site invented. Older site history unverified. Candidate consequence ledger: sign becomes bent, empty crockery displaced, dust on clothing, sign recovered in either selected ending. No permanent territorial takeover, actual property damage or death. Only accepted W13 consequence may persist.",
+        "materials": [
+          "patched canvas",
+          "weathered timber",
+          "dry packed earth",
+          "local broken stone",
+          "dull trough metal",
+          "food steam"
+        ],
+        "palette": [
+          "tan dust",
+          "warm low sun",
+          "rust/crimson coat",
+          "red feline fur",
+          "cool long shadows"
+        ],
+        "weather": "Dry winter day within rain-shadow region with large temperature swings. Morning opening to lower late sun; preserve light side and shift only gradually. Smoke is fictional visual atmosphere, no tactical realism.",
+        "landmarks": [
+          [
+            "range_entry",
+            0.5,
+            0.06,
+            "visitor arrival end"
+          ],
+          [
+            "counter",
+            0.15,
+            0.42,
+            "chili food counter"
+          ],
+          [
+            "sign",
+            0.18,
+            0.35,
+            "bent sign payoff"
+          ],
+          [
+            "awning",
+            0.15,
+            0.5,
+            "patched shaded front"
+          ],
+          [
+            "street",
+            0.5,
+            0.49,
+            "primary visual axis"
+          ],
+          [
+            "trough",
+            0.85,
+            0.52,
+            "opposite fixed marker"
+          ],
+          [
+            "wagon",
+            0.82,
+            0.68,
+            "service prop"
+          ],
+          [
+            "stable",
+            0.5,
+            0.9,
+            "far end; separate Dark Horse sheltered"
+          ],
+          [
+            "service_lane",
+            0.04,
+            0.68,
+            "ordinary rear access, residents off-frame"
+          ],
+          [
+            "ridge",
+            0.75,
+            0.05,
+            "background horizon"
+          ]
+        ],
+        "connections": [
+          [
+            "range_entry",
+            "street"
+          ],
+          [
+            "street",
+            "counter"
+          ],
+          [
+            "counter",
+            "sign"
+          ],
+          [
+            "counter",
+            "awning"
+          ],
+          [
+            "street",
+            "trough"
+          ],
+          [
+            "trough",
+            "wagon"
+          ],
+          [
+            "street",
+            "stable"
+          ],
+          [
+            "counter",
+            "service_lane"
+          ]
+        ],
+        "state_in": "Counter operational, sign upright, hot dog wrapped, Dark Horse separate and safe; village inhabited.",
+        "states": {
+          "AWAY_WIN": "Red stands in low defeated-POV climax; Chili intact; sign recovered; Red departs, no ownership transfer.",
+          "HOME_WIN": "Chili stands in matching climax; Red intact and retrieves hat; sign restored, Dark Horse safe.",
+          "COMMON": "Ordinary activity → withdrawal → temporary dust and displaced empty crockery; branch-specific consequences only after result."
+        },
+        "shot": [
+          "G-01: range_entry, counter, sign, stable, ridge; one establishing view",
+          "G-02: counter/sign/awning, Chili POV, food detail",
+          "G-03: range_entry and same ridge, independent Red POV",
+          "G-04: street axis and fixed counter/trough/stable",
+          "G-05: counter sign/food optional; no civilians in conflict",
+          "G-06/G-07: same street and light; action/reaction distinct, paired if reader value permits",
+          "G-08: street and paper motif, optional quiet bridge",
+          "G-09R/G-09C: identical grounded defeated-character POV concept; preserve street horizon, no gore",
+          "G-10R/G-10C: counter, sign, stable and departure, branch-specific aftercare"
+        ],
+        "reject": "No generic desert cacti without Atlas evidence, human-faced Red, horse fused to Chili, unverified brand institution, tactical firearm choreography, new geography mid-sequence, repeated identical payoff on cover."
+      },
+      "layout_basis": "normalized illustrative staging coordinates 0–1, not geographic coordinates or dimensions",
+      "source_classification": {
+        "parent": "existing Atlas data",
+        "physical_civic_temporal": "new original scene proposal; no promotion",
+        "history": "verified sporting facts distinguished from invented physical history"
+      },
+      "location_review_status": "CANDIDATE_ENVIRONMENT_DESIGN_HOLD_ATLAS_ACCEPTANCE"
+    }
+  ]
+}

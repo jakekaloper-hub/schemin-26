@@ -1,0 +1,746 @@
+{
+  "status": "ISSUE_PREVIS_CONDITIONAL_SLOT_CONTRACT_NOT_FINAL_FOLIO_ASSIGNMENT",
+  "source_blobs": {
+    "memo-os/week-13/preproduction/W13_CINEMATIC_PAGE_CANDIDATE_PACKETS_V1.json": "c2d0a6390cb52b57f4e54baa18691505df607a10",
+    "memo-os/week-13/preproduction/W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json": "62c28194e97f4f88e065634b3777eb8686fc8f58",
+    "memo-os/week-13/preproduction/W13_POSTSEASON_ISLAND_DISTRICT_AND_TRANSITION_PACKETS_V1.json": "4ebaa72ac5de1aac099f2174d681ffd516ca833f",
+    "memo-os/week-13/preproduction/W13_ISSUE_WIDE_EDITORIAL_PREVIS_V1.md": "de24d1aa318202cf1b4524f5fec33b3fc5f8564c",
+    "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+    "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
+    "memo-os/week-13/preproduction/W13_REFERENCE_ATLAS_PREFLIGHT_V1.json": "109dbd735419053e9bc48fdd0ea4d1ed4f842d21",
+    "memo-os/week-13/preproduction/W13_FIVE_MATCHUP_MANUSCRIPTS_AND_CINEMATIC_STORYBOARDS_V1.md": "5075d146f4e61b96fe5788653ce24b529444cefe",
+    "memo-os/week-13/preproduction/W13_TWELVE_CHARACTER_JOURNEYS_INKLINGS_V1.md": "431c1f8460af94ce5d60b010f818693f1e2ef1e8"
+  },
+  "selection_rule": "Select exactly one result branch per decisive feature only after final provider truth; common swamp visual with result overlay. Tie/undecided holds selection and requires a neutral revised outcome manuscript. Slots are conceptual reader jobs, not numbered folios; merge only after complete mobile proof. No arbitrary page count.",
+  "opening_support": [
+    "SUP-COVER",
+    "SUP-OPENING",
+    "SUP-SCOREBOARD"
+  ],
+  "feature_sequence": [
+    {
+      "feature": "G",
+      "slots": [
+        {
+          "id": "G-arrival",
+          "options": [
+            [
+              "G-01",
+              "G-02"
+            ],
+            [
+              "G-01"
+            ],
+            [
+              "G-02"
+            ]
+          ],
+          "default": [
+            "G-01",
+            "G-02"
+          ],
+          "note": "Test separate vs paired; both world and Chili POV must survive, single candidate only if both functions covered by revised packet."
+        },
+        {
+          "id": "G-red",
+          "default": [
+            "G-03"
+          ]
+        },
+        {
+          "id": "G-standoff",
+          "default": [
+            "G-04"
+          ]
+        },
+        {
+          "id": "G-motif",
+          "optional": [
+            "G-05"
+          ]
+        },
+        {
+          "id": "G-action-reversal",
+          "default": [
+            "G-06",
+            "G-07"
+          ],
+          "note": "Test paired composition, split only if both add distinct value."
+        },
+        {
+          "id": "G-silence",
+          "optional": [
+            "G-08"
+          ]
+        },
+        {
+          "id": "G-payoff",
+          "branches": {
+            "AWAY_WIN": [
+              "G-09R"
+            ],
+            "HOME_WIN": [
+              "G-09C"
+            ]
+          },
+          "mandatory": true
+        },
+        {
+          "id": "G-aftercare",
+          "optional_branches": {
+            "AWAY_WIN": [
+              "G-10R"
+            ],
+            "HOME_WIN": [
+              "G-10C"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "feature": "C",
+      "slots": [
+        {
+          "id": "C-world",
+          "default": [
+            "C-01"
+          ]
+        },
+        {
+          "id": "C-arrival",
+          "default": [
+            "C-02"
+          ]
+        },
+        {
+          "id": "C-action",
+          "default": [
+            "C-03"
+          ]
+        },
+        {
+          "id": "C-reversal",
+          "default": [
+            "C-04"
+          ]
+        },
+        {
+          "id": "C-pause",
+          "optional": [
+            "C-05"
+          ]
+        },
+        {
+          "id": "C-payoff",
+          "branches": {
+            "AWAY_WIN": [
+              "C-06D"
+            ],
+            "HOME_WIN": [
+              "C-06T"
+            ]
+          },
+          "mandatory": true
+        },
+        {
+          "id": "C-after",
+          "optional": [
+            "C-07"
+          ]
+        }
+      ],
+      "scene_revision": {
+        "state": "HOLD_REPLACEMENT_PREVIS_PENDING_AUTHORITY",
+        "source_path": "memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",
+        "source_blob": "0a00d688e0b9f8e03410a9271ba7eb249a1d7620",
+        "note": "Replacement reader and visual candidates bound; slots are editorial only. No selection or render until Fact Lock, Atlas, technology, character and editorial review."
+      }
+    },
+    {
+      "feature": "A",
+      "slots": [
+        {
+          "id": "A-world",
+          "default": [
+            "A-01"
+          ]
+        },
+        {
+          "id": "A-intruder",
+          "default": [
+            "A-02"
+          ]
+        },
+        {
+          "id": "A-protection",
+          "default": [
+            "A-03"
+          ]
+        },
+        {
+          "id": "A-disruption",
+          "optional": [
+            "A-04"
+          ]
+        },
+        {
+          "id": "A-payoff",
+          "branches": {
+            "AWAY_WIN": [
+              "A-05H"
+            ],
+            "HOME_WIN": [
+              "A-05E"
+            ]
+          },
+          "mandatory": true
+        },
+        {
+          "id": "A-after",
+          "optional": [
+            "A-06"
+          ]
+        }
+      ]
+    },
+    {
+      "feature": "D",
+      "slots": [
+        {
+          "id": "D-arrival",
+          "default": [
+            "D-01"
+          ]
+        },
+        {
+          "id": "D-banter",
+          "default": [
+            "D-02"
+          ]
+        },
+        {
+          "id": "D-action",
+          "default": [
+            "D-03"
+          ]
+        },
+        {
+          "id": "D-reaction",
+          "optional": [
+            "D-04"
+          ]
+        },
+        {
+          "id": "D-payoff",
+          "branches": {
+            "AWAY_WIN": [
+              "D-05D"
+            ],
+            "HOME_WIN": [
+              "D-05S"
+            ]
+          },
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "feature": "E",
+      "slots": [
+        {
+          "id": "E-arrival",
+          "default": [
+            "E-01",
+            "E-02"
+          ],
+          "note": "Test paired arrival and portrait, no loss of geography or identity."
+        },
+        {
+          "id": "E-action",
+          "default": [
+            "E-03"
+          ]
+        },
+        {
+          "id": "E-payoff",
+          "branches": {
+            "AWAY_WIN": [
+              "E-04L"
+            ],
+            "HOME_WIN": [
+              "E-04C"
+            ]
+          },
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "feature": "B",
+      "slots": [
+        {
+          "id": "B-dawn",
+          "default": [
+            "B-01"
+          ]
+        },
+        {
+          "id": "B-ski",
+          "default": [
+            "B-02"
+          ],
+          "result_overlay": {
+            "AWAY_WIN": "ObiWan Jacoby result caption only",
+            "HOME_WIN": "Mud Dogs result caption only"
+          },
+          "mandatory": true,
+          "note": "Maximum two beats; never generate alternative victory action."
+        }
+      ]
+    }
+  ],
+  "closing_support": [
+    "SUP-SPORTS",
+    "SUP-RANK",
+    "SUP-BOOK",
+    "SUP-STATE",
+    "SUP-NEXT",
+    "SUP-FINAL"
+  ],
+  "support_module_candidates": [
+    {
+      "id": "SUP-COVER",
+      "module": "Cover",
+      "job": "One issue promise; Western rivalry before the postseason divide",
+      "copy": "The Last Seat in the West",
+      "image": "Unique two-character Western settlement arrival composition, not the final defeated-POV shot",
+      "cast": [
+        2,
+        7
+      ],
+      "data": [],
+      "requires": [
+        "Commissioner title/cover decision",
+        "current character source bindings",
+        "Western environment packet",
+        "distinct from G-09"
+      ],
+      "layout": "Dominant art, small masthead and title in a clear negative region; no standing table",
+      "page_id": null,
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16"
+      },
+      "render_eligible": false,
+      "status": "CANDIDATE_NOT_FINAL_FOLIO",
+      "reference_gate": "CURRENT_OWNER_SPECIFIC_BINDING_REQUIRED",
+      "copy_budget": 12,
+      "reader_copy_candidate": {
+        "body": "The Last Seat in the West",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+        "source_section": "SUP-COVER",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 6,
+        "expected_beats": {
+          "reader_job": "One issue promise; Western rivalry before the postseason divide"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
+    },
+    {
+      "id": "SUP-OPENING",
+      "module": "Opening Drive",
+      "job": "Unify mainland's final two weeks and different competitive stakes",
+      "copy": "Two weeks. Two roads.",
+      "image": "Existing mainland parent geography and qualified conceptual destination foreshadowing; no assigned qualifiers",
+      "cast": [],
+      "data": [
+        "weekly thesis",
+        "approved world event callouts",
+        "current fact receipt"
+      ],
+      "requires": [
+        "Creative DNA opening_drive packet",
+        "world-state continuity",
+        "Fact Lock",
+        "Atlas approval"
+      ],
+      "layout": "Art-led geographic orientation; short readable copy, no duplicated scores",
+      "page_id": null,
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16"
+      },
+      "render_eligible": false,
+      "status": "CANDIDATE_NOT_FINAL_FOLIO",
+      "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "When Week Thirteen began, three clubs had eight wins. Three more had six. The strange part was how little that told us about the Sunday ahead. Red Leopards had outscored seventh-place Chili. The LLC had more points than some teams inside the field. Mud Dogs was already outside the seven-team playoff field, yet still had two games to play. A championship race does not make every other game an exhibition. The mainland had twelve teams, and every one still had an opponent.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+        "source_section": "SUP-OPENING",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 82,
+        "expected_beats": {
+          "reader_job": "Unify mainland's final two weeks and different competitive stakes"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
+    },
+    {
+      "id": "SUP-SCOREBOARD",
+      "module": "Scoreboard",
+      "job": "Sole comprehensive six-result matrix",
+      "copy": "The Week 13 Scoreboard",
+      "image": "Clean typographic layout, no character art required",
+      "cast": [],
+      "data": [
+        "six final home/away names and scores",
+        "final winner flags",
+        "margins"
+      ],
+      "requires": [
+        "all six provider final winner states",
+        "Fact Lock",
+        "deterministic score typography"
+      ],
+      "layout": "Six legible rows with exact full team names; no standings",
+      "page_id": null,
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16"
+      },
+      "render_eligible": false,
+      "status": "CANDIDATE_NOT_FINAL_FOLIO",
+      "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
+      "copy_budget": 0,
+      "reader_copy_candidate": {
+        "body": "",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+        "source_section": "SUP-SCOREBOARD",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 0,
+        "expected_beats": {
+          "reader_job": "Sole comprehensive six-result matrix"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
+    },
+    {
+      "id": "SUP-SPORTS",
+      "module": "Sports Desk",
+      "job": "Distinct player-performance explanation",
+      "copy": "The Football Desk",
+      "image": "Editorial typography and selected football data, no fabricated player portraits",
+      "cast": [],
+      "data": [
+        "actual W13 starter points",
+        "material bench differential",
+        "verified unusual performance or transaction if relevant"
+      ],
+      "requires": [
+        "fresh final player detail",
+        "arithmetic reconciliation",
+        "no reuse of GOTW historical bench example unless omitted there"
+      ],
+      "layout": "Lead one dominant metric and supporting context; no six duplicate recaps",
+      "page_id": null,
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16"
+      },
+      "render_eligible": false,
+      "status": "CANDIDATE_NOT_FINAL_FOLIO",
+      "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "Last week, Chili lost to Slob by 24.17. The Steelers defense scored 32.90 on his bench; his starting Giants defense scored 7.40. The difference, 25.50, would have reversed the result in hindsight. Red Leopards got 49.00 from DeVonta Smith and still lost by 41.32. One roster had enough points in the wrong place; the other needed more points on the field. The two meet this week with the seventh seed in dispute.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+        "source_section": "SUP-SPORTS",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 72,
+        "expected_beats": {
+          "reader_job": "Distinct player-performance explanation"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
+    },
+    {
+      "id": "SUP-RANK",
+      "module": "Power Rankings",
+      "job": "Editorial strength hierarchy, not official seed order",
+      "copy": "The Twelve",
+      "image": "Accepted same-issue matchup portraits or current approved owner reference only",
+      "cast": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "data": [
+        "twelve ranking rows",
+        "prior published ranking rows",
+        "movement",
+        "source-backed reason"
+      ],
+      "requires": [
+        "previous actual published ranking baseline",
+        "Creative DNA power_rankings validator",
+        "Fact Lock",
+        "accepted portraits or verified references"
+      ],
+      "layout": "Twelve rows with concise movement/reason; test mobile readability, split only if justified",
+      "page_id": null,
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16"
+      },
+      "render_eligible": false,
+      "status": "CANDIDATE_NOT_FINAL_FOLIO",
+      "reference_gate": "CURRENT_OWNER_SPECIFIC_BINDING_REQUIRED",
+      "copy_budget": 120,
+      "reader_copy_candidate": {
+        "body": "These are editorial power rankings, not playoff seeds. A team can produce an excellent Sunday and lose; it can win without playing its best lineup. The movement below will reflect actual production and the verified prior ranking, not simply rearrange the standings.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+        "source_section": "SUP-RANK",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 42,
+        "expected_beats": {
+          "reader_job": "Editorial strength hierarchy, not official seed order"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
+    },
+    {
+      "id": "SUP-BOOK",
+      "module": "Pittsy's Book",
+      "job": "Original betting lines and settlement",
+      "copy": "Pittsy’s Book — Week 13",
+      "image": "Reuse owner-selected PR #352 original artwork; do not recreate or claim accepted",
+      "cast": [],
+      "data": [
+        "owner-approved lines",
+        "verified outcomes",
+        "settlement calculations if supplied"
+      ],
+      "requires": [
+        "owner selection",
+        "actual selected-raster QA",
+        "complete line evidence",
+        "Fact Lock"
+      ],
+      "layout": "Existing approved design after selection; no duplicate odds elsewhere",
+      "page_id": null,
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16"
+      },
+      "render_eligible": false,
+      "status": "CANDIDATE_NOT_FINAL_FOLIO",
+      "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "The posted lines govern the settlement. Before Monday night, Zach Charbonnet's performance could swing the Book's season balance by $260.26, assuming His Majesty's Blood and Seven Deadly Chins covered. The bookmaker's own contest was only one part of his Sunday reckoning.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+        "source_section": "SUP-BOOK",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 41,
+        "expected_beats": {
+          "reader_job": "Original betting lines and settlement"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
+    },
+    {
+      "id": "SUP-STATE",
+      "module": "State of Play",
+      "job": "Official seed/division hierarchy and playoff dependencies",
+      "copy": "The Road to Seven",
+      "image": "Compact deterministic data panel and restrained editorial map if approved",
+      "cast": [],
+      "data": [
+        "official seeds",
+        "division records",
+        "verified qualification/clinch/elimination scenarios",
+        "model limitations"
+      ],
+      "requires": [
+        "post-W13 standings",
+        "exact tie-rule reconciliation",
+        "FFHub if available, otherwise do not claim odds"
+      ],
+      "layout": "One table and one concise dependency layer; avoid repeating Power Rankings",
+      "page_id": null,
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16"
+      },
+      "render_eligible": false,
+      "status": "CANDIDATE_NOT_FINAL_FOLIO",
+      "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "Entering Week Thirteen, Three Dreaded Snake, The Chili Cheesers and El Niño were all 6–6. Only the first two occupied playoff positions. Red Leopards trailed by one win. Six wins bought two of them a place in the field and left the third outside it.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+        "source_section": "SUP-STATE",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 45,
+        "expected_beats": {
+          "reader_job": "Official seed/division hierarchy and playoff dependencies"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
+    },
+    {
+      "id": "SUP-NEXT",
+      "module": "Week 14 Outlook",
+      "job": "Identify decisive remaining fixture dependencies",
+      "copy": "The Final Regular-Season Sunday",
+      "image": "Simple fixtures and stakes; optional integration into State of Play",
+      "cast": [],
+      "data": [
+        "six W14 fixtures",
+        "post-W13 material consequences"
+      ],
+      "requires": [
+        "Fact Lock",
+        "current qualification context",
+        "nonduplication test"
+      ],
+      "layout": "Six fixture lines only if each adds new information; merge into SUP-STATE otherwise",
+      "optional": true,
+      "page_id": null,
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16"
+      },
+      "render_eligible": false,
+      "status": "CANDIDATE_NOT_FINAL_FOLIO",
+      "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "The remaining fixture list pairs every club with a divisional opponent. Three Dreaded Snake hosts ObiWan Jacoby, D0nkey K0ng visits Mud Dogs, and Red Leopards visits Slob on my Dobb. His Majesty's Blood visits Seven Deadly Chins, The LLC visits El Niño, and Dr. Duckhook visits The Chili Cheesers. Their implications depend on Week Thirteen's verified results.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+        "source_section": "SUP-NEXT",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 57,
+        "expected_beats": {
+          "reader_job": "Identify decisive remaining fixture dependencies"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
+    },
+    {
+      "id": "SUP-FINAL",
+      "module": "The Final Word",
+      "job": "Literary closing movement toward island and beach",
+      "copy": "The mainland had not emptied yet.",
+      "image": "Quiet mainland horizon or road motif, not invented island coordinates or assigned travelers",
+      "cast": [],
+      "data": [],
+      "requires": [
+        "final outcome context",
+        "approved world-state and geography",
+        "distinct from Opening Drive"
+      ],
+      "layout": "Art-led, restrained closing prose; no repeated scores or standings",
+      "page_id": null,
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "ratio": "9:16"
+      },
+      "render_eligible": false,
+      "status": "CANDIDATE_NOT_FINAL_FOLIO",
+      "reference_gate": "NO_CHARACTER_ASSUMED; re-open gate if cast added",
+      "copy_budget": 90,
+      "reader_copy_candidate": {
+        "body": "There will be time for the island, and for the beach. First there is one more Sunday on the mainland. The stable still has a door to close, the archive has a ledger to keep, and the swamp has room for another run. Nobody has to pack before the league has finished.",
+        "source_path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+        "source_blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e",
+        "source_section": "SUP-FINAL",
+        "status": "PROPOSED_EDITORIAL_AND_FACT_REVIEW_PENDING",
+        "word_count": 52,
+        "expected_beats": {
+          "reader_job": "Literary closing movement toward island and beach"
+        },
+        "manuscript_review": null,
+        "raster_review": null
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "64 possible binary winner configurations, with and without optional beats",
+      "pass": true,
+      "cases": 128
+    },
+    {
+      "name": "tie/undecided states hold rather than invent winner",
+      "pass": true
+    },
+    {
+      "name": "all 40 shot candidates addressed by sequence",
+      "pass": true
+    },
+    {
+      "name": "nine support module candidates; all unnumbered and render blocked",
+      "pass": true
+    },
+    {
+      "name": "all six environments referenced and postseason candidate remains not active",
+      "pass": true
+    },
+    {
+      "name": "nine support candidate bodies bound to exact manuscript pilot blob; final reporting remains pending",
+      "pass": true
+    },
+    {
+      "name": "Feature C slot structure unchanged; replacement scene remains held",
+      "pass": true
+    }
+  ],
+  "render_gate": "ALL HOLD; no final artwork or canon promotion. Actual result, prior rankings, references, environment approval and independent QA required."
+}

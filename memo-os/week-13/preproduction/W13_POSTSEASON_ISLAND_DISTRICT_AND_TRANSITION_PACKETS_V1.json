@@ -1,0 +1,1333 @@
+{
+  "status": "POSTSEASON_DEVELOPMENT_OVERLAY_NOT_ACTIVE_ATLAS",
+  "source_blobs": {
+    "planning/postseason/ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json": "2edc3efcb8e50dba35f851a0a861c785680bffad",
+    "planning/postseason/ISLAND_SITE_EVOLUTION_2015_2025.founder_v2.json": "8d8be4e13ab28d55a3db7da29e942bb876217fa6",
+    "planning/postseason/FOUNDER_CHAMPIONSHIP_ISLAND_DECISIONS_2026-11-18.md": "f077effbba5763394561d06b9862a04cc2b4595a"
+  },
+  "source_branch": "feat/postseason-island-historical-foundation-20261118",
+  "authority": "Founder F01–F11; preserve all prior topology/site IDs, no promotion.",
+  "checks": [
+    {
+      "name": "23 unique node IDs",
+      "pass": true
+    },
+    {
+      "name": "45 unique edges match current declared count",
+      "pass": true
+    },
+    {
+      "name": "all endpoints resolve",
+      "pass": true
+    },
+    {
+      "name": "all public required destinations reachable",
+      "pass": true
+    },
+    {
+      "name": "public excluded from contender fortress in public-mode graph",
+      "pass": true
+    },
+    {
+      "name": "all required contender destinations reachable from entry",
+      "pass": true
+    },
+    {
+      "name": "all nine existing site IDs retained",
+      "pass": true
+    },
+    {
+      "name": "W15 round-specific venues exactly three",
+      "pass": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "MAINLAND_PUBLIC_LITTORAL",
+      "name": "Mainland public landing",
+      "zone": "mainland",
+      "use": "public",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Port terrace with sheltered waiting buildings, freight handling and water-facing arrival hall; rocky maritime setting, not an invented exact mainland port.",
+        "civic": "Seasonal ticket/credential processing, stores, workers, public and contender arrival streams; transport continues outside tournament.",
+        "historical_and_temporal": "First Week 15 view may show departure without named qualifiers until bracket lock; source mainland anchor remains unselected."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-001"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAUSEWAY_OUTER_GATE",
+      "name": "Mainland causeway gatehouse",
+      "zone": "causeway",
+      "use": "security",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Fortified gatehouse at mainland approach, stone base and later seasonal control fixtures; layered arch silhouette.",
+        "civic": "Seasonal screening and queue separation; retain storm closure authority and cargo/service access as design goals.",
+        "historical_and_temporal": "Preserve proposed crossing geometry; no historic construction date or engineering claim."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-001",
+        "CAND-ISL-EDGE-002"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAUSEWAY_RIDGE",
+      "name": "Monumental causeway spine",
+      "zone": "causeway",
+      "use": "shared",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Monumental exposed stone-and-modern structural crossing with water visible on both sides, windswept high-contrast silhouette and fixed approach relationship.",
+        "civic": "Shared seasonal transport and supply passage; public, freight and credentialed contender cohorts must be separately authorized; rescue alternatives proposed.",
+        "historical_and_temporal": "Do not show completed precise spans or prove load capacity. Causeway Trial heritage candidate is distinct from everyday crossing function."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-002",
+        "CAND-ISL-EDGE-003"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "ISLAND_ENTRY_CHECK",
+      "name": "Island entry screening and rescue interchange",
+      "zone": "island_north",
+      "use": "security",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Island-side fortified interchange overlooking exposed shore; covered inspection galleries, arrival square and separated corridor entrances.",
+        "civic": "Credential routing to public lodging, media, service and contender precinct. No actual security design or capacity certified.",
+        "historical_and_temporal": "Week 15 story pivot: separate entrants by verified eligibility; never identify players from predicted odds."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-003",
+        "CAND-ISL-EDGE-004",
+        "CAND-ISL-EDGE-005",
+        "CAND-ISL-EDGE-006",
+        "CAND-ISL-EDGE-026"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "HARBOR_RELIEF",
+      "name": "Emergency harbor and ferry dock",
+      "zone": "island_north",
+      "use": "service",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Protected inlet with stone quay, sheltered ferry dock and service storage against coastal rock.",
+        "civic": "Secondary relief supply and rescue transport, not main arrival route; emergency availability requires site approval.",
+        "historical_and_temporal": "Retain historic shore fabric as proposed interpretation; no verified ferry schedule or rescue capability."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-004",
+        "CAND-ISL-EDGE-035"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "BROADCAST_HQ",
+      "name": "Broadcast control and commentary headquarters",
+      "zone": "island_north",
+      "use": "media",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Modern low-profile production building integrated against older stone walls, enclosed commentary windows and control-room lighting.",
+        "civic": "Island-only camera/screen/reporting exception per F08; feed routing to arenas subject to power and network design.",
+        "historical_and_temporal": "Do not retroject modern screens into early historical seasons or assume mainland distribution exists."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-005",
+        "CAND-ISL-EDGE-027",
+        "CAND-ISL-EDGE-036",
+        "CAND-ISL-EDGE-037",
+        "CAND-ISL-EDGE-038",
+        "CAND-ISL-EDGE-039",
+        "CAND-ISL-EDGE-040",
+        "CAND-ISL-EDGE-041"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "TAILGATE_COMMONS",
+      "name": "Outer spectator tailgate grounds",
+      "zone": "island_west",
+      "use": "spectator",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Open communal ground on western side, rugged shelter rows, food stalls and distant arena silhouettes only when approved horizon supports.",
+        "civic": "Spectator and veteran gathering, food service and public circulation hub; no luxury theme park.",
+        "historical_and_temporal": "Seasonal opening only. Shared memories belong to fictional character history, not unverifiable real attendance."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-006",
+        "CAND-ISL-EDGE-007",
+        "CAND-ISL-EDGE-009",
+        "CAND-ISL-EDGE-010",
+        "CAND-ISL-EDGE-011",
+        "CAND-ISL-EDGE-012",
+        "CAND-ISL-EDGE-013",
+        "CAND-ISL-EDGE-014",
+        "CAND-ISL-EDGE-044"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "LOSERS_BEACH",
+      "name": "Losers' Beach settlement",
+      "zone": "island_west",
+      "use": "seasonal_lodging",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "West-island beach settlement behind rugged shore, sheltered lodging terraces, weathered boardwalk or stone lane, modest pavilions and visible tournament context where horizon allows. Not tropical resort.",
+        "civic": "Bittersweet village: tavern, meal and repair services, veteran lodging, humor and companionship; shared seasonal spaces not inherited private estates. Ordinary recreation separated from title grounds.",
+        "historical_and_temporal": "Initial nonqualifiers arrive after W14 bracket; later eliminated contenders descend via edge 042. No winner privileges or fabricated historic attendance; exact sightlines and coastal safety pending."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-007",
+        "CAND-ISL-EDGE-008",
+        "CAND-ISL-EDGE-042",
+        "CAND-ISL-EDGE-043"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "BEACH_PAVILIONS",
+      "name": "Veteran beach pavilions and tavern streets",
+      "zone": "island_west",
+      "use": "seasonal_lodging",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Low seasonal shelters, weathered rooflines, communal seating and village lane close to but distinct from exposed shoreline.",
+        "civic": "Veteran gatherings and conversation; repeat-visitor preferences do not imply competitive or sovereign privilege.",
+        "historical_and_temporal": "W15 individual character scenes can use this existing node after eligibility and location gates; do not duplicate LOSERS_BEACH or CAND-RECOVERY-BEACH."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-008"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "IRON_QUARRY",
+      "name": "Iron Quarry QF stadium",
+      "zone": "island_west",
+      "use": "quarterfinal",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Quarry bowl with rock terraces, covered arbiter platform and clearly separate spectator viewpoint; stone texture and grounded elevation.",
+        "civic": "Quarterfinal-only candidate; worker maintenance, public/contender/service access; hazard control requires qualified review.",
+        "historical_and_temporal": "Proposed 2017+ usage from historical creative source; actual prior sports results not evidence of venue construction."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-009",
+        "CAND-ISL-EDGE-020",
+        "CAND-ISL-EDGE-029",
+        "CAND-ISL-EDGE-039"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "SALTWIND_STEPS",
+      "name": "Saltwind Steps QF stadium",
+      "zone": "island_east",
+      "use": "quarterfinal",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Exposed stepped limestone court against sea-facing cliff; wind-shaped vegetation and weather instruments.",
+        "civic": "Quarterfinal-only, controlled seasonal access and separate audience movement; storm closures possible.",
+        "historical_and_temporal": "Proposed 2017+ physical reconstruction; no literal high-risk stunts, unverified wind speed or route geometry."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-010",
+        "CAND-ISL-EDGE-021",
+        "CAND-ISL-EDGE-030",
+        "CAND-ISL-EDGE-040"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "BREAKWATER_GROUNDS",
+      "name": "Breakwater Grounds QF stadium",
+      "zone": "island_south",
+      "use": "quarterfinal",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Harbor-edge seawall court with elevated galleries, sheltered approach and tide marks as visual motif.",
+        "civic": "Quarterfinal-only; tides and coastal closures constrain operations, separate public/contender and service corridors.",
+        "historical_and_temporal": "Proposed 2021+ usage; retain harbor context without asserting current seawall engineering."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-011",
+        "CAND-ISL-EDGE-022",
+        "CAND-ISL-EDGE-031",
+        "CAND-ISL-EDGE-041"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CONTENDER_FORTRESS",
+      "name": "Fortress contenders' residence",
+      "zone": "island_central",
+      "use": "contestant",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Central defended residence of stone courts and protected internal galleries; modern services discreetly layered onto older fabric.",
+        "civic": "Verified qualifiers only; fair shared lodging and equal access to round venue corridors, no inherited sovereign privileges.",
+        "historical_and_temporal": "W15 threshold scene for all seven qualifiers if bracket confirmed. Later elimination transfer to Losers Beach only after result lock."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-019",
+        "CAND-ISL-EDGE-020",
+        "CAND-ISL-EDGE-021",
+        "CAND-ISL-EDGE-022",
+        "CAND-ISL-EDGE-023",
+        "CAND-ISL-EDGE-024",
+        "CAND-ISL-EDGE-025",
+        "CAND-ISL-EDGE-026",
+        "CAND-ISL-EDGE-042"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "BYE_HOUSE",
+      "name": "Protected bye residence",
+      "zone": "island_central",
+      "use": "contestant",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Quieter protected residence within contender district, inward court and restrained heraldic detail.",
+        "civic": "For verified bye holder under league's bracket, not an extra competitive arena or privileged scoring advantage.",
+        "historical_and_temporal": "No character assigned before final seeding and actual bye rule verification."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-019"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CROWN_STAIR",
+      "name": "Crown Stair semifinal stadium",
+      "zone": "island_north",
+      "use": "semifinal",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Monumental ascending stone court and later grandstands; repeated stair geometry and distinct gate silhouette.",
+        "civic": "Semifinal-only, public access distinct from contender tunnel and service route.",
+        "historical_and_temporal": "Historical fictional semifinal candidate from 2015; no W15 quarterfinal staging here."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-012",
+        "CAND-ISL-EDGE-023",
+        "CAND-ISL-EDGE-032",
+        "CAND-ISL-EDGE-037"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "GROVE_STANDARDS",
+      "name": "Grove of Standards semifinal stadium",
+      "zone": "island_central",
+      "use": "semifinal",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Forest-shaded competition amphitheater with persistent standards, stone seating and tree buffer.",
+        "civic": "Semifinal-only, protected natural setting and seasonal stewardship.",
+        "historical_and_temporal": "Historical fictional semifinal candidate from 2015; no W15 quarterfinal staging, no invented tree damage."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-013",
+        "CAND-ISL-EDGE-024",
+        "CAND-ISL-EDGE-033",
+        "CAND-ISL-EDGE-038"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CHAMPIONS_WALK",
+      "name": "Champions' Walk memorial axis",
+      "zone": "island_central",
+      "use": "public_history",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Central memorial axis with long stone path and chronological inscriptions, visible approach to museum/Last Field.",
+        "civic": "Public remembrance independent from contestant privileges; inscriptions depend on verified league outcomes.",
+        "historical_and_temporal": "No current champion added before actual final; no false names, owner identities or historical record."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-014",
+        "CAND-ISL-EDGE-015",
+        "CAND-ISL-EDGE-017"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "FARRELL_SANCTUARY",
+      "name": "Protected Michael Farrell memorial precinct",
+      "zone": "island_central",
+      "use": "memorial",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Protected quiet memorial precinct, restrained stone and planting, physically distinct from spectacle.",
+        "civic": "Dignified remembrance, separate public memorial access, no betting or combat gimmicks.",
+        "historical_and_temporal": "Michael Farrell memorial handled respectfully; avoid invented personal biography, dates or inscriptions pending source."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-016"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "MUSEUM_TROPHY_HALL",
+      "name": "Championship museum and trophy gallery",
+      "zone": "island_central",
+      "use": "public_history",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Museum/gallery with old stone rooms and later exhibition additions, framed championship material.",
+        "civic": "Public historical archive; trophy display and league history only after source/owner resolution.",
+        "historical_and_temporal": "2015–2025 sports facts separate from imagined physical history; no fabricated artifacts or names."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-015",
+        "CAND-ISL-EDGE-016"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "LAST_FIELD",
+      "name": "Last Field championship stadium",
+      "zone": "island_upland",
+      "use": "final",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Central rock upland fixed stone championship oval, twin finalist gates and later grandstand additions.",
+        "civic": "Championship only, no semifinal/quarterfinal reuse. Public approach, secure finalists, private suites and media remain distinct.",
+        "historical_and_temporal": "Founder favors island location; active Central Basin CAND-CHAMP-LAST-FIELD conflict not resolved. No W15 use as match site."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-017",
+        "CAND-ISL-EDGE-018",
+        "CAND-ISL-EDGE-025",
+        "CAND-ISL-EDGE-028",
+        "CAND-ISL-EDGE-036",
+        "CAND-ISL-EDGE-045"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "LAST_FIELD_SUITES",
+      "name": "Championship private suites and press balconies",
+      "zone": "island_upland",
+      "use": "hospitality",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Later hospitality arcades and press balconies built visually subordinate to founding stone oval.",
+        "civic": "Controlled guest/media access; no invented capacity, booking or access rights.",
+        "historical_and_temporal": "Modern 2026 presentation only; no retrojection into 2015."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-018"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "UTILITY_PLANT",
+      "name": "Water, energy, waste, maintenance and standby generation",
+      "zone": "island_south",
+      "use": "service",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Discreet service compound in southern precinct with water, waste and backup-energy functions visually separated from arenas.",
+        "civic": "Supports power/water/maintenance, especially broadcast; no actual system capacity or technical design certified.",
+        "historical_and_temporal": "Power source and external network reach unresolved. No permanent mainland modernity amendment."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-027",
+        "CAND-ISL-EDGE-028",
+        "CAND-ISL-EDGE-029",
+        "CAND-ISL-EDGE-030",
+        "CAND-ISL-EDGE-031",
+        "CAND-ISL-EDGE-032",
+        "CAND-ISL-EDGE-033",
+        "CAND-ISL-EDGE-034"
+      ],
+      "promotion": "HOLD"
+    },
+    {
+      "id": "EMERGENCY_PIER",
+      "name": "South coast emergency evacuation pier",
+      "zone": "island_south",
+      "use": "service",
+      "status": "PROPOSED_ONLY",
+      "coordinates": null,
+      "proposed_development": {
+        "physical": "Southern coast relief landing distinct from spectator promenade, sheltered service structures and sea access.",
+        "civic": "Emergency-only concept and alternate evacuation endpoint; topology is not an engineering or safety approval.",
+        "historical_and_temporal": "Retain source edge relationships; do not portray guaranteed evacuation or completed capacity."
+      },
+      "linked_edge_ids": [
+        "CAND-ISL-EDGE-034",
+        "CAND-ISL-EDGE-035",
+        "CAND-ISL-EDGE-043",
+        "CAND-ISL-EDGE-044",
+        "CAND-ISL-EDGE-045"
+      ],
+      "promotion": "HOLD"
+    }
+  ],
+  "edges": [
+    {
+      "id": "CAND-ISL-EDGE-001",
+      "from": "MAINLAND_PUBLIC_LITTORAL",
+      "to": "CAUSEWAY_OUTER_GATE",
+      "modes": [
+        "public",
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-002",
+      "from": "CAUSEWAY_OUTER_GATE",
+      "to": "CAUSEWAY_RIDGE",
+      "modes": [
+        "public",
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-003",
+      "from": "CAUSEWAY_RIDGE",
+      "to": "ISLAND_ENTRY_CHECK",
+      "modes": [
+        "public",
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-004",
+      "from": "ISLAND_ENTRY_CHECK",
+      "to": "HARBOR_RELIEF",
+      "modes": [
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-005",
+      "from": "ISLAND_ENTRY_CHECK",
+      "to": "BROADCAST_HQ",
+      "modes": [
+        "media",
+        "service"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-006",
+      "from": "ISLAND_ENTRY_CHECK",
+      "to": "TAILGATE_COMMONS",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-007",
+      "from": "TAILGATE_COMMONS",
+      "to": "LOSERS_BEACH",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-008",
+      "from": "LOSERS_BEACH",
+      "to": "BEACH_PAVILIONS",
+      "modes": [
+        "public",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-009",
+      "from": "TAILGATE_COMMONS",
+      "to": "IRON_QUARRY",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-010",
+      "from": "TAILGATE_COMMONS",
+      "to": "SALTWIND_STEPS",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-011",
+      "from": "TAILGATE_COMMONS",
+      "to": "BREAKWATER_GROUNDS",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-012",
+      "from": "TAILGATE_COMMONS",
+      "to": "CROWN_STAIR",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-013",
+      "from": "TAILGATE_COMMONS",
+      "to": "GROVE_STANDARDS",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-014",
+      "from": "TAILGATE_COMMONS",
+      "to": "CHAMPIONS_WALK",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-015",
+      "from": "CHAMPIONS_WALK",
+      "to": "MUSEUM_TROPHY_HALL",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-016",
+      "from": "MUSEUM_TROPHY_HALL",
+      "to": "FARRELL_SANCTUARY",
+      "modes": [
+        "memorial_public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-017",
+      "from": "CHAMPIONS_WALK",
+      "to": "LAST_FIELD",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-018",
+      "from": "LAST_FIELD",
+      "to": "LAST_FIELD_SUITES",
+      "modes": [
+        "private_guest",
+        "media"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-019",
+      "from": "CONTENDER_FORTRESS",
+      "to": "BYE_HOUSE",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-020",
+      "from": "CONTENDER_FORTRESS",
+      "to": "IRON_QUARRY",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-021",
+      "from": "CONTENDER_FORTRESS",
+      "to": "SALTWIND_STEPS",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-022",
+      "from": "CONTENDER_FORTRESS",
+      "to": "BREAKWATER_GROUNDS",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-023",
+      "from": "CONTENDER_FORTRESS",
+      "to": "CROWN_STAIR",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-024",
+      "from": "CONTENDER_FORTRESS",
+      "to": "GROVE_STANDARDS",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-025",
+      "from": "CONTENDER_FORTRESS",
+      "to": "LAST_FIELD",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-026",
+      "from": "ISLAND_ENTRY_CHECK",
+      "to": "CONTENDER_FORTRESS",
+      "modes": [
+        "contender",
+        "security"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-027",
+      "from": "UTILITY_PLANT",
+      "to": "BROADCAST_HQ",
+      "modes": [
+        "service",
+        "media"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-028",
+      "from": "UTILITY_PLANT",
+      "to": "LAST_FIELD",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-029",
+      "from": "UTILITY_PLANT",
+      "to": "IRON_QUARRY",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-030",
+      "from": "UTILITY_PLANT",
+      "to": "SALTWIND_STEPS",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-031",
+      "from": "UTILITY_PLANT",
+      "to": "BREAKWATER_GROUNDS",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-032",
+      "from": "UTILITY_PLANT",
+      "to": "CROWN_STAIR",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-033",
+      "from": "UTILITY_PLANT",
+      "to": "GROVE_STANDARDS",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-034",
+      "from": "UTILITY_PLANT",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-035",
+      "from": "HARBOR_RELIEF",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-036",
+      "from": "BROADCAST_HQ",
+      "to": "LAST_FIELD",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-037",
+      "from": "BROADCAST_HQ",
+      "to": "CROWN_STAIR",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-038",
+      "from": "BROADCAST_HQ",
+      "to": "GROVE_STANDARDS",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-039",
+      "from": "BROADCAST_HQ",
+      "to": "IRON_QUARRY",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-040",
+      "from": "BROADCAST_HQ",
+      "to": "SALTWIND_STEPS",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-041",
+      "from": "BROADCAST_HQ",
+      "to": "BREAKWATER_GROUNDS",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-042",
+      "from": "CONTENDER_FORTRESS",
+      "to": "LOSERS_BEACH",
+      "modes": [
+        "post_elimination",
+        "security"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-043",
+      "from": "LOSERS_BEACH",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-044",
+      "from": "TAILGATE_COMMONS",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    },
+    {
+      "id": "CAND-ISL-EDGE-045",
+      "from": "LAST_FIELD",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY"
+    }
+  ],
+  "sites": [
+    {
+      "id": "CAND-POST-LAST-FIELD",
+      "name": "Last Field",
+      "zone": "central_upland",
+      "round_categories": [
+        "CHAMPIONSHIP_ONLY"
+      ],
+      "topology_node_id": "LAST_FIELD",
+      "mapping_state": "RELATED_EXISTING_NODE_CANDIDATE_ONLY",
+      "morphology": "fixed stone championship oval on central rock upland",
+      "infrastructure": [
+        "twin finalist gates",
+        "central certification dais",
+        "public stands",
+        "champion procession",
+        "capped suite arcades",
+        "independent memorial approach"
+      ],
+      "risks": [
+        "Final Field Central Basin vs island unresolved",
+        "Farrell name chronology unverified"
+      ],
+      "proposed_usage_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "week15_role": "NOT_WEEK15_MATCH_VENUE",
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAND-POST-OLD-RING",
+      "name": "Old Ring",
+      "zone": "inner_quarry",
+      "round_categories": [
+        "HERITAGE_NON_BRACKET"
+      ],
+      "topology_node_id": null,
+      "mapping_state": "HERITAGE_SITE_NOT_IN_ACTIVE_TOPOLOGY",
+      "morphology": "oldest shallow stone competition circle, close spectator banks",
+      "infrastructure": [
+        "outer crowd bank",
+        "low seating",
+        "stone gate",
+        "accessible heritage path"
+      ],
+      "risks": [
+        "retired venue not reusable without current maintenance proof"
+      ],
+      "proposed_usage_years": [],
+      "week15_role": "NOT_WEEK15_MATCH_VENUE",
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAND-POST-IRON-QUARRY",
+      "name": "Iron Quarry",
+      "zone": "inland_quarry",
+      "round_categories": [
+        "QUARTERFINAL"
+      ],
+      "topology_node_id": "IRON_QUARRY",
+      "mapping_state": "RELATED_EXISTING_NODE_CANDIDATE_ONLY",
+      "morphology": "stone quarry bowl with vertical terraces and marked approach lanes",
+      "infrastructure": [
+        "terraces",
+        "covered arbiters' platform",
+        "controlled course lanes",
+        "pit safety"
+      ],
+      "risks": [
+        "rockfall control",
+        "water drainage"
+      ],
+      "proposed_usage_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "week15_role": "CONDITIONAL_ROUND_VENUE_ON_VERIFIED_BRACKET_AND_ATLAS_APPROVAL",
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAND-POST-VETERANS-YARD",
+      "name": "Veterans' Yard",
+      "zone": "western_fold",
+      "round_categories": [
+        "HERITAGE_NON_BRACKET"
+      ],
+      "topology_node_id": null,
+      "mapping_state": "HERITAGE_SITE_NOT_IN_ACTIVE_TOPOLOGY",
+      "morphology": "smaller inland ancestral training square with worn terraces",
+      "infrastructure": [
+        "low walls",
+        "repairable gates",
+        "covered benches"
+      ],
+      "risks": [
+        "seasonal restoration"
+      ],
+      "proposed_usage_years": [],
+      "week15_role": "NOT_WEEK15_MATCH_VENUE",
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAND-POST-SALTWIND",
+      "name": "Saltwind Steps",
+      "zone": "eastern_cliff",
+      "round_categories": [
+        "QUARTERFINAL"
+      ],
+      "topology_node_id": "SALTWIND_STEPS",
+      "mapping_state": "RELATED_EXISTING_NODE_CANDIDATE_ONLY",
+      "morphology": "elevated limestone steps on windward sea-facing cliff",
+      "infrastructure": [
+        "windward lookout",
+        "stepped spectator seats",
+        "weather instruments",
+        "safety traverse"
+      ],
+      "risks": [
+        "coastal crosswind",
+        "storm closures"
+      ],
+      "proposed_usage_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "week15_role": "CONDITIONAL_ROUND_VENUE_ON_VERIFIED_BRACKET_AND_ATLAS_APPROVAL",
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAND-POST-BREAKWATER",
+      "name": "Breakwater Grounds",
+      "zone": "harbor",
+      "round_categories": [
+        "QUARTERFINAL"
+      ],
+      "topology_node_id": "BREAKWATER_GROUNDS",
+      "mapping_state": "RELATED_EXISTING_NODE_CANDIDATE_ONLY",
+      "morphology": "tidal-controlled seawall court near protected harbor",
+      "infrastructure": [
+        "sea wall",
+        "elevated galleries",
+        "marked sheltered lanes",
+        "dry emergency route"
+      ],
+      "risks": [
+        "tidal access",
+        "storm surge"
+      ],
+      "proposed_usage_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "week15_role": "CONDITIONAL_ROUND_VENUE_ON_VERIFIED_BRACKET_AND_ATLAS_APPROVAL",
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAND-POST-CROWN-STAIR",
+      "name": "Crown Stair",
+      "zone": "central_upland",
+      "round_categories": [
+        "SEMIFINAL"
+      ],
+      "topology_node_id": "CROWN_STAIR",
+      "mapping_state": "RELATED_EXISTING_NODE_CANDIDATE_ONLY",
+      "morphology": "monumental competition court with ceremonial ascending steps",
+      "infrastructure": [
+        "grandstands",
+        "separate competitor tunnel",
+        "herald chamber",
+        "public approach"
+      ],
+      "risks": [
+        "large-scale crowd access"
+      ],
+      "proposed_usage_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "week15_role": "NOT_WEEK15_MATCH_VENUE",
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAND-POST-GROVE",
+      "name": "Grove of Standards",
+      "zone": "sheltered_grove",
+      "round_categories": [
+        "SEMIFINAL"
+      ],
+      "topology_node_id": "GROVE_STANDARDS",
+      "mapping_state": "RELATED_EXISTING_NODE_CANDIDATE_ONLY",
+      "morphology": "forest-shaded tournament amphitheater with persistent markers",
+      "infrastructure": [
+        "protected natural stands",
+        "tree buffer",
+        "standard markers",
+        "crowd ring path"
+      ],
+      "risks": [
+        "tree damage",
+        "fire and storm safety"
+      ],
+      "proposed_usage_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "week15_role": "NOT_WEEK15_MATCH_VENUE",
+      "promotion": "HOLD"
+    },
+    {
+      "id": "CAND-POST-CAUSEWAY",
+      "name": "Causeway Trial",
+      "zone": "southern_tide",
+      "round_categories": [
+        "HERITAGE_NON_BRACKET"
+      ],
+      "topology_node_id": "CAUSEWAY_RIDGE",
+      "mapping_state": "RELATED_EXISTING_NODE_CANDIDATE_ONLY",
+      "morphology": "raised shore-crossing stone route with tidal checkpoint spans",
+      "infrastructure": [
+        "raised spans",
+        "guarded endpoints",
+        "tidal shelters",
+        "rescue landing"
+      ],
+      "risks": [
+        "tides",
+        "evacuation",
+        "unverified historic competition before 2022"
+      ],
+      "proposed_usage_years": [],
+      "week15_role": "NOT_WEEK15_MATCH_VENUE",
+      "promotion": "HOLD"
+    }
+  ],
+  "route_audit": {
+    "public_reach": [
+      "MAINLAND_PUBLIC_LITTORAL",
+      "CAUSEWAY_OUTER_GATE",
+      "CAUSEWAY_RIDGE",
+      "ISLAND_ENTRY_CHECK",
+      "TAILGATE_COMMONS",
+      "LOSERS_BEACH",
+      "IRON_QUARRY",
+      "SALTWIND_STEPS",
+      "BREAKWATER_GROUNDS",
+      "CROWN_STAIR",
+      "GROVE_STANDARDS",
+      "CHAMPIONS_WALK",
+      "BEACH_PAVILIONS",
+      "MUSEUM_TROPHY_HALL",
+      "LAST_FIELD"
+    ],
+    "contender_reach_from_entry": [
+      "ISLAND_ENTRY_CHECK",
+      "CONTENDER_FORTRESS",
+      "BYE_HOUSE",
+      "IRON_QUARRY",
+      "SALTWIND_STEPS",
+      "BREAKWATER_GROUNDS",
+      "CROWN_STAIR",
+      "GROVE_STANDARDS",
+      "LAST_FIELD"
+    ],
+    "contender_reach_from_mainland": [
+      "MAINLAND_PUBLIC_LITTORAL"
+    ],
+    "media_from_hq": [
+      "BROADCAST_HQ",
+      "LAST_FIELD",
+      "CROWN_STAIR",
+      "GROVE_STANDARDS",
+      "IRON_QUARRY",
+      "SALTWIND_STEPS",
+      "BREAKWATER_GROUNDS",
+      "LAST_FIELD_SUITES"
+    ],
+    "service_from_entry_directed": [
+      "ISLAND_ENTRY_CHECK",
+      "HARBOR_RELIEF",
+      "BROADCAST_HQ"
+    ],
+    "service_from_entry_undirected": [
+      "ISLAND_ENTRY_CHECK",
+      "CAUSEWAY_RIDGE",
+      "HARBOR_RELIEF",
+      "BROADCAST_HQ",
+      "CAUSEWAY_OUTER_GATE",
+      "UTILITY_PLANT",
+      "MAINLAND_PUBLIC_LITTORAL",
+      "LAST_FIELD",
+      "IRON_QUARRY",
+      "SALTWIND_STEPS",
+      "BREAKWATER_GROUNDS",
+      "CROWN_STAIR",
+      "GROVE_STANDARDS",
+      "EMERGENCY_PIER"
+    ],
+    "issues": [
+      {
+        "id": "ISLAND-INGRESS-01",
+        "finding": "Mainland→gate→ridge→entry edges 001–003 do not explicitly carry contender mode. Entry→fortress is labeled contender/security. The contiguous public ingress exists, but dedicated contender-mode path does not.",
+        "proposal": "Require Atlas owner to clarify shared physical causeway versus credentialed contender cohort overlay and approved mode transition at entry; do not edit original topology or claim dedicated route verified.",
+        "state": "HOLD"
+      },
+      {
+        "id": "ISLAND-SERVICE-02",
+        "finding": "Directed service-mode traversal from island entry does not reach UTILITY_PLANT; undirected traversal may connect through BROADCAST_HQ if reciprocal service operation is intended.",
+        "proposal": "Resolve directionality/return access with Atlas and Groundskeeper; no invented new edge or guaranteed operational capacity.",
+        "state": "HOLD"
+      },
+      {
+        "id": "ISLAND-MEMORIAL-03",
+        "finding": "Museum→Farrell Sanctuary uses memorial_public instead of public. Public-mode traversal alone excludes the sanctuary; this may be deliberate controlled access.",
+        "proposal": "Explicit controlled memorial mode transition, independent of tournament spectacle; do not relabel automatically.",
+        "state": "HOLD"
+      },
+      {
+        "id": "ISLAND-SITING-04",
+        "finding": "No exact mainland port anchor, island geometry, span load, tide/closure or verified arena-to-beach horizon.",
+        "proposal": "Keep provisional location and only conceptual camera relationships; qualified physical review and founder/Atlas promotion needed.",
+        "state": "HOLD"
+      },
+      {
+        "id": "ISLAND-LAST-FIELD-05",
+        "finding": "Active CAND-CHAMP-LAST-FIELD still lists Central Basin while Founder F04/F09 prefer fixed island Last Field.",
+        "proposal": "Propose explicit supersession crosswalk preserving old record, not competing final or silent rewrite; retain championship-only classification.",
+        "state": "HOLD"
+      },
+      {
+        "id": "ISLAND-POWER-06",
+        "finding": "Broadcast power source and external network reach remain unresolved.",
+        "proposal": "Isolate island event-only modern media and utility design; no mainland broadcast claim.",
+        "state": "HOLD"
+      }
+    ],
+    "source_count_note": "Current source has 45 declared and actual edges; earlier 41-declared discrepancy is not present in this readback. No source alteration."
+  },
+  "transition": {
+    "week13": "Foreshadow mainland departure; no actual migration or names assigned.",
+    "week14": "Confirm all seven qualifiers, bye if applicable and five nonqualifiers from final provider bracket, exact tie rules and Fact Lock; route assignment only after approval.",
+    "week15": {
+      "qualifiers": "MAINLAND_PUBLIC_LITTORAL → CAUSEWAY_OUTER_GATE → CAUSEWAY_RIDGE → ISLAND_ENTRY_CHECK → CONTENDER_FORTRESS (shared ingress/contender mode HOLD).",
+      "nonqualifiers": "MAINLAND_PUBLIC_LITTORAL → CAUSEWAY_OUTER_GATE → CAUSEWAY_RIDGE → ISLAND_ENTRY_CHECK → TAILGATE_COMMONS → LOSERS_BEACH → BEACH_PAVILIONS (conceptual public mode only).",
+      "bye": "CONTENDER_FORTRESS → BYE_HOUSE only after verified bracket.",
+      "rounds": "Iron Quarry, Saltwind Steps and Breakwater Grounds quarterfinal only; exact fixture-to-venue assignment pending actual bracket and Atlas signoff.",
+      "later_elimination": "CONTENDER_FORTRESS → LOSERS_BEACH via existing edge 042 (post_elimination/security), only after official result. No real principal permanent death."
+    }
+  },
+  "emergency_contract": {
+    "post_elimination_descent": "CONTENDER_FORTRESS -> LOSERS_BEACH, escorted and distinct from title-ground traffic",
+    "crowd_emergency_egress": "TAILGATE_COMMONS and LOSERS_BEACH connect to EMERGENCY_PIER; operations cannot rely on causeway alone",
+    "last_field_emergency_egress": "LAST_FIELD to EMERGENCY_PIER restricted route, separate from ordinary spectators",
+    "hard_gate": "Physical capacity and safety engineering requires qualified site review; topology alone is not an evacuation approval",
+    "evidence_status": "PLANNING_ONLY"
+  },
+  "holds": [
+    "mainland crossing anchor and exact island placement unknown",
+    "causeway load/hydrology/weather engineering not verified",
+    "power source and network reach outside island unresolved",
+    "Last Field Central Basin earlier proposal not yet formally superseded",
+    "all IDs candidate not permanent LOC/ROUTE"
+  ],
+  "publication": "No new artwork, coordinates, venue promotion, participant assignment or engineering certification."
+}

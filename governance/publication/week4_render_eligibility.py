@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from week4_page_fidelity import validate_packet as validate_story_fidelity
+from current_issue_authority import resolve_issue_authority
 
 ROOT = Path(__file__).resolve().parents[2]
 AUTH = ROOT / "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json"
@@ -37,12 +38,23 @@ def dk_authority_valid():
     text = (str(row.get("canonical_architecture", "")) + "\n" + SPEC.read_text()).upper()
     return all(x in text for x in ["ONE BODY", "GORILLA", "FOUR-LEGGED", "ARSENAL"])
 
-def render_eligibility(packet: dict) -> dict:
+def render_eligibility(packet: dict, selected_png: bytes | None = None) -> dict:
     # New production candidates cannot bypass creative review by omitting
     # scene_direction or publication_candidate metadata. Historical Week 4
     # packets remain on their established, separately controlled route.
+    sys.path.insert(0, str(ROOT / "memo-os"))
+    from memo_os_story_gate import requires_editorial_intent, validate_editorial_stage
     week = packet.get("production_week")
-    new_candidate = packet.get("publication_candidate") is True or (type(week) is int and week >= 5)
+    new_candidate = packet.get("publication_candidate") is True or (type(week) is int and week >= 5) or requires_editorial_intent(packet)
+    from week13_folio_commission import is_week13, verify_binding, verify_final_asset
+    w13 = is_week13(packet)
+    editorial_composition = w13 and packet.get("page_content_mode") in ("EDITORIAL_COMPOSITION", "DETERMINISTIC_ONLY")
+    # Non-scene editorial folios do not need invented characters or geography.
+    # Their exact source-bound commission is mandatory before this narrow route.
+    if editorial_composition:
+        errors = verify_binding(ROOT, packet)
+        if errors:
+            return {"state":"PAGE_RENDER_BLOCKED","reason":"FOLIO_COMMISSION_NOT_CURRENT","errors":errors}
     if new_candidate and "scene_direction" not in packet:
         return {"state": "PAGE_RENDER_BLOCKED", "reason": "STORY_FIRST_SCENE_MISSING"}
     if "scene_direction" in packet:
@@ -52,11 +64,15 @@ def render_eligibility(packet: dict) -> dict:
         if not isinstance(scene_packet, dict):
             return {"state": "PAGE_RENDER_BLOCKED", "reason": "STORY_FIRST_SCENE_INVALID"}
         if new_candidate:
-            scene_packet = {**scene_packet, "publication_candidate": True}
+            scene_packet = {**scene_packet, "publication_candidate": not editorial_composition}
         review = preflight(scene_packet)
         if review["status"] != "PREVIS_READY":
             return {"state": "PAGE_RENDER_BLOCKED",
                     "reason": "SCENE_DIRECTION_NOT_READY", "review": review}
+    # W13+ requires reviewed reader copy before rendering and selected raster proof after it.
+    editorial_errors = validate_editorial_stage(packet, selected_png)
+    if editorial_errors:
+        return {"state":"PAGE_RENDER_BLOCKED","reason":"EDITORIAL_INTENT_NOT_READY","errors":editorial_errors}
     required = [
       "page_id","page_number","page_function","narrative_purpose","story_beat",
       "fact_dependencies","character_ids","character_authority_refs","exact_reference_assets",
@@ -71,7 +87,23 @@ def render_eligibility(packet: dict) -> dict:
     if missing:
         return {"state":"PAGE_RENDER_BLOCKED","reason":"PAGE_PACKET_INVALID","missing":missing}
 
-    story_doc, stories = story_authority_matrix()
+    # Resolve the owning issue against the governed, exact-byte release evidence.
+    # A missing/unapproved register still fails closed; never use Week 4 as fallback.
+    current_issue = requires_editorial_intent(packet)
+    if current_issue:
+        issue = resolve_issue_authority(ROOT, packet)
+        if not issue["ready"]:
+            return {"state":"PAGE_RENDER_BLOCKED","reason":"CURRENT_ISSUE_AUTHORITY_UNRESOLVED","detail":issue["reason"]}
+        if w13:
+            errors = verify_binding(ROOT, packet)
+            if errors:
+                return {"state":"PAGE_RENDER_BLOCKED","reason":"FOLIO_COMMISSION_NOT_CURRENT","errors":errors}
+        story_doc = issue["story"]
+        stories = {row["story_unit_id"]: row for row in story_doc["story_units"]}
+        expected_receipt = issue["story_path"]
+    else:
+        story_doc, stories = story_authority_matrix()
+        expected_receipt = "memo-os/week-4/publication-readiness/WEEK_04_STORY_AUTHORITY_REGISTER.json"
     sid = packet.get("story_authority_id")
     current = stories.get(sid)
     if not current:
@@ -85,13 +117,12 @@ def render_eligibility(packet: dict) -> dict:
           "expected":current.get("story_authority_hash"),
           "supplied":packet.get("story_authority_hash")
         }
-    expected_receipt = "memo-os/week-4/publication-readiness/WEEK_04_STORY_AUTHORITY_REGISTER.json"
     if packet.get("story_authority_receipt") != expected_receipt:
         return {"state":"PAGE_RENDER_BLOCKED","reason":"PAGE_PACKET_STALE","detail":"STORY_AUTHORITY_RECEIPT_INVALID"}
     if current.get("status") != "CURRENT":
         return {"state":"PAGE_RENDER_BLOCKED","reason":"PAGE_PACKET_STALE","detail":"STORY_AUTHORITY_NOT_CURRENT"}
 
-    fidelity=validate_story_fidelity(packet)
+    fidelity=validate_story_fidelity(packet, story_doc, receipt_path=expected_receipt)
     if fidelity.get("state")!="PASS":
         return {
           "state":"PAGE_RENDER_BLOCKED",
@@ -100,12 +131,18 @@ def render_eligibility(packet: dict) -> dict:
         }
 
     chars = packet.get("character_ids") or []
-    matrix = character_matrix()
+    matrix = issue["characters"] if current_issue else character_matrix()
     unregistered = [cid for cid in chars if cid not in matrix]
     if unregistered:
         return {"state":"PAGE_RENDER_BLOCKED","reason":"CHARACTER_AUTHORITY_UNREGISTERED","characters":unregistered}
 
-    if "CHAR-WILSON-LOOK" in chars and not dk_authority_valid():
+    if current_issue and chars:
+        visual_conflicts = load(AUTH).get("source_visual_conflicts", [])
+        active = [r.get("character_id") for r in visual_conflicts if r.get("state") == "ACTIVE_CANON_VISUAL_CONFLICT_HOLD" and r.get("character_id") in chars]
+        if active:
+            return {"state":"PAGE_RENDER_BLOCKED","reason":"CHARACTER_AUTHORITY_FAIL","characters":active}
+
+    if not current_issue and "CHAR-WILSON-LOOK" in chars and not dk_authority_valid():
         return {"state":"PAGE_RENDER_BLOCKED","reason":"CHARACTER_AUTHORITY_FAIL","character_id":"CHAR-WILSON-LOOK"}
 
     if chars:
@@ -148,13 +185,18 @@ def render_eligibility(packet: dict) -> dict:
           "generation_state":story_doc.get("generation_state")
         }
 
+    if w13 and (selected_png is not None or packet.get("status") in {"RENDERED","PAGE_LOCKED"}):
+        errors = verify_final_asset(packet, selected_png)
+        if errors:
+            return {"state":"PAGE_RENDER_BLOCKED","reason":"FINAL_ASSET_LINEAGE_NOT_READY","errors":errors}
     return {"state":"PAGE_RENDER_ELIGIBLE","page_id":packet["page_id"]}
 
 if __name__ == "__main__":
     import argparse
     p = argparse.ArgumentParser()
     p.add_argument("packet")
+    p.add_argument("--selected-png", type=Path, help="Actual selected PNG for post-render review")
     args = p.parse_args()
-    result = render_eligibility(load(Path(args.packet)))
+    result = render_eligibility(load(Path(args.packet)), args.selected_png.read_bytes() if args.selected_png else None)
     print(json.dumps(result, indent=2))
     raise SystemExit(0 if result["state"] == "PAGE_RENDER_ELIGIBLE" else 2)

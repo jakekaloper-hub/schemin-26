@@ -1,0 +1,3528 @@
+{
+  "status": "MULTI_SHOT_FOLIO_ASSEMBLY_SPECIFICATION_PROPOSED_NO_RENDER",
+  "date": "2026-12-08",
+  "feature": "B",
+  "title": "One Last Slawski",
+  "source_bindings": {
+    "shot_packet": {
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_B_ONE_LAST_SLAWSKI_SHOT_PACKET_20261208.json",
+      "blob": "53c6e3dd33d005db7535e93bc8b26cc3f0d6e784"
+    },
+    "folio_register": {
+      "path": "memo-os/week-13/preproduction/W13_NUMBERED_FOLIO_REVIEW_REGISTER_20261208.json",
+      "blob": "99ffd8845348b47b865ea0a990ce42aba3dfe03d"
+    },
+    "expanded_manuscripts": {
+      "path": "memo-os/week-13/preproduction/W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json",
+      "blob": "b20549b70fa767200af5b68cc172080ef2836f18"
+    },
+    "manuscript_pilot": {
+      "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_EXCELLENCE_PILOT_20261204.md",
+      "blob": "511d948cffff7f3ba0d23a1f16317ca80caa583e"
+    },
+    "december7_rebind_commit": "05bdcf65a6f87c7c885def9b5b15ca92f0a2ec99",
+    "editorial_gate": {
+      "path": "memo-os/memo_os_story_gate.py",
+      "blob": "17ad0288a9d76f82406a2394f325acd1aed9afa9"
+    },
+    "page_contract": {
+      "path": "memo-os/PAGE_PRODUCTION_CONTRACT_V1.md",
+      "blob": "c2e53c018db16576cc8ebd6c70e18e09dfb4c61b"
+    },
+    "creative_dna": {
+      "path": "memo-os/creative-dna/COMMISSIONER_CREATIVE_DNA_V1.md",
+      "blob": "d4d46f23236bc665f516965cfe95436606ed7a09"
+    },
+    "forensics": {
+      "path": "memo-os/week-13/preproduction/W01_W12_HISTORICAL_MANUSCRIPT_FORENSICS_20261204.md",
+      "blob": "578b88227f6e7b5c24b07579a6dab297b92ea762"
+    }
+  },
+  "prior_folio_layout_evidence": [
+    {
+      "file": "W12-P12-The-Last-Six-Feet.png",
+      "sha256": "544b173b2591133eb30add34349e25d3308918b6dec2c893b9d0913a389f925c",
+      "observed": "Single dominant cinematic establishing composition with integrated prose and separate sports/history panel."
+    },
+    {
+      "file": "W12-P13-The-Bank-Knows-Its-Own.png",
+      "sha256": "e0ff30f0764ab842e9353c4e65cfd5a920cf3603b129cc4fd38a20c8f16ff044",
+      "observed": "Three chronological wide image bands separated by narrow gold diagonals, in-scene copy plus final performance panel."
+    },
+    {
+      "file": "W12-P15-The-Birthday-Gift.png",
+      "sha256": "613485a576d6cce7833d573a0bc7815ed8c687ec62add6e62c536a031422bbf7",
+      "observed": "Three visual moments: encounter, gift insert, emotional reaction; footer carries exact result and odds."
+    },
+    {
+      "file": "W12-P16-A-Blank-Line.png",
+      "sha256": "788f9891312641afb82ab343cd14a296204c0c8ce78b6941440e7e9e1c00cc8e",
+      "observed": "Context, document detail, character response; prose and performance occupy distinct zones."
+    },
+    {
+      "file": "W12-P22-The-Price-of-the-Job.png",
+      "sha256": "c6a3346de68ccf7b18ec122dbe6803085c4368d6243fd4e1cbca8e4e206ad7e0",
+      "observed": "Three narrative bands: dialogue, document, gesture; short adjacent copy and data footer."
+    },
+    {
+      "file": "W12-P23-Check-My-Work.png",
+      "sha256": "01f2af1e6ebcd1e4dcd3ecc21595a3e26d9c67ba346323bc8f1cdf2a3d367b5c",
+      "observed": "Three bands combining character choice and document close-ups; actual literary audit flagged altered intended disclosure, so layout only is precedent."
+    }
+  ],
+  "football_result": [
+    "Mud Dogs",
+    150.52,
+    "ObiWan Jacoby",
+    98.26
+  ],
+  "football_context": "Saquon Barkley 28.10 and Keenan Allen 22.90 combined for 51.00. Kenneth Walker III led ObiWan with 21.00. Mud Dogs' newly acquired Will Reichard 14.00 and Packers D/ST 14.90 supplied 28.90. ObiWan eighth consecutive defeat.",
+  "inklings_protected_choices": [
+    "Quiet hospitality rather than combat; contrasting season trajectories without real-owner psychology.",
+    "Two published pages only. Keep exact selected score and caption: Mud Dogs took the rematch as well as the helm. The Jedi demanded another run.",
+    "No premature Losers Beach departure."
+  ],
+  "specialist_enforcement": [
+    {
+      "specialist": "Doug Chiang",
+      "domain": "production_design",
+      "shot_ids": [
+        "SHOT-W13-B-01",
+        "SHOT-W13-B-02",
+        "SHOT-W13-B-06",
+        "SHOT-W13-B-10",
+        "SHOT-W13-B-15"
+      ],
+      "criterion": "Match the exact owner-supplied 1975 MasterCraft Stars and Stripes photo in every visible hull, windshield and graphics appearance; one vessel only. Do not guess colorway.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Dylan Cole",
+      "domain": "environment_design",
+      "shot_ids": [
+        "SHOT-W13-B-01",
+        "SHOT-W13-B-06",
+        "SHOT-W13-B-07",
+        "SHOT-W13-B-10",
+        "SHOT-W13-B-11",
+        "SHOT-W13-B-14"
+      ],
+      "criterion": "Keep launch bank, tree line, open reach and sun gap in consistent spatial relationships; no new mapped route or snow.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Joe Letteri",
+      "domain": "character_vfx",
+      "shot_ids": [
+        "SHOT-W13-B-01",
+        "SHOT-W13-B-03",
+        "SHOT-W13-B-04",
+        "SHOT-W13-B-05",
+        "SHOT-W13-B-09",
+        "SHOT-W13-B-10"
+      ],
+      "criterion": "Mud remains a four-legged hound with recognizable head/forebody, not humanized; Jedi remains human. Actual reference and anatomy checks required.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Ngila Dickson",
+      "domain": "costume",
+      "shot_ids": [
+        "SHOT-W13-B-03",
+        "SHOT-W13-B-04",
+        "SHOT-W13-B-05",
+        "SHOT-W13-B-07",
+        "SHOT-W13-B-09",
+        "SHOT-W13-B-10",
+        "SHOT-W13-B-13"
+      ],
+      "criterion": "Jedi hood and waterside costume consistent; no championship belt, visible saber in ski pose or altered Mud collar/chain.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Andy Serkis",
+      "domain": "performance",
+      "shot_ids": [
+        "SHOT-W13-B-01",
+        "SHOT-W13-B-04",
+        "SHOT-W13-B-05",
+        "SHOT-W13-B-10",
+        "SHOT-W13-B-12",
+        "SHOT-W13-B-13"
+      ],
+      "criterion": "Invitation and willing participation read as companionship. No invented owner feelings, racing rivalry, injury or humiliation.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Rob Alonzo",
+      "domain": "stunt_blocking",
+      "shot_ids": [
+        "SHOT-W13-B-03",
+        "SHOT-W13-B-06",
+        "SHOT-W13-B-07",
+        "SHOT-W13-B-08",
+        "SHOT-W13-B-09",
+        "SHOT-W13-B-10"
+      ],
+      "criterion": "Non-dangerous observational stills, no operational boating or stunt instructions; Mud's helm posture must be visually credible without invented hands.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "James Baxter",
+      "domain": "pose_silhouette",
+      "shot_ids": [
+        "SHOT-W13-B-01",
+        "SHOT-W13-B-03",
+        "SHOT-W13-B-05",
+        "SHOT-W13-B-07",
+        "SHOT-W13-B-09",
+        "SHOT-W13-B-10"
+      ],
+      "criterion": "At 390px, separate Mud, boat and Jedi; distinguish pilot and skier; never fuse bodies or silhouettes.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Frank Masi",
+      "domain": "unit_stills",
+      "shot_ids": [
+        "SHOT-W13-B-01",
+        "SHOT-W13-B-02",
+        "SHOT-W13-B-05",
+        "SHOT-W13-B-07",
+        "SHOT-W13-B-08",
+        "SHOT-W13-B-10",
+        "SHOT-W13-B-11"
+      ],
+      "criterion": "P28 invitation/launch and P29 ski relationship must read instantly; wider shots preserve context and composition room for copy. Do not substitute a quiet end still for skiing.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "John Knoll",
+      "domain": "vfx_pipeline",
+      "shot_ids": [
+        "SHOT-W13-B-02",
+        "SHOT-W13-B-06",
+        "SHOT-W13-B-07",
+        "SHOT-W13-B-08",
+        "SHOT-W13-B-09",
+        "SHOT-W13-B-10",
+        "SHOT-W13-B-11",
+        "SHOT-W13-B-15"
+      ],
+      "criterion": "Bind one exact vessel source and consistent water/reflection layers; no generated exact model lettering, score or owner caption; actual renderer mount held.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Jill Bogdanowicz",
+      "domain": "color_finishing",
+      "shot_ids": [
+        "SHOT-W13-B-01",
+        "SHOT-W13-B-02",
+        "SHOT-W13-B-06",
+        "SHOT-W13-B-08",
+        "SHOT-W13-B-10",
+        "SHOT-W13-B-11",
+        "SHOT-W13-B-14"
+      ],
+      "criterion": "Cool thin mist and one golden dawn direction; keep actual vessel palette reference-bound, avoid contradictory light or snow.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Thelma Schoonmaker",
+      "domain": "editing",
+      "shot_ids": [
+        "SHOT-W13-B-01",
+        "SHOT-W13-B-05",
+        "SHOT-W13-B-06",
+        "SHOT-W13-B-10",
+        "SHOT-W13-B-11",
+        "SHOT-W13-B-12",
+        "SHOT-W13-B-13",
+        "SHOT-W13-B-15"
+      ],
+      "criterion": "Two page-leading frames only; selected 01 and 10. Other shots are alternate/insert coverage; no third published farewell or new event.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Randy Thom",
+      "domain": "sound_motion",
+      "shot_ids": [
+        "SHOT-W13-B-01",
+        "SHOT-W13-B-02",
+        "SHOT-W13-B-06",
+        "SHOT-W13-B-08",
+        "SHOT-W13-B-10",
+        "SHOT-W13-B-11",
+        "SHOT-W13-B-14"
+      ],
+      "criterion": "Still reflection, visible wake, then flattening; implied atmosphere only, no audio asset or practical towing procedure.",
+      "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    }
+  ],
+  "reference_gates": {
+    "characters": [
+      {
+        "id": "CHAR-JAKE-KALOPER",
+        "source_name": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+        "expected_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+        "provider_mount": false,
+        "state": "MISSING_EXACT_SOURCE_BYTES"
+      },
+      {
+        "id": "CHAR-BOBBY-MITCHELL",
+        "source_name": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+        "expected_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+        "provider_mount": false,
+        "state": "MISSING_EXACT_SOURCE_BYTES"
+      }
+    ],
+    "boat": {
+      "model": "1975 MasterCraft Stars and Stripes",
+      "owner_reference_sha256": "da27de6a526fab528e5c6590c27f3370d7fdeb3fc3690a2360f582cd409cd99b",
+      "source": "December 7 Commissioner addendum and handoff",
+      "source_bytes_mount_verified": false,
+      "hold": "Exact owner photograph required for any final vessel depiction; no substitute or invented colorway."
+    }
+  },
+  "editorial_disposition": "Use multi-shot folios where each panel carries a distinct story beat. One-shot compositions remain deliberate exceptions. The Closer's proposed minimum-three rule is rejected because the controlling Creative DNA and inspected W12 P12 explicitly allow story-earned variation. No new PNGs, no arbitrary page count change.",
+  "folios": [
+    {
+      "issue_id": "memo.2026.week-13",
+      "page_id": "W13-P28",
+      "source_candidate_id": "W13-B-01",
+      "page_role": "matchup narrative",
+      "page_state": "PLANNED",
+      "title": "Before the sun",
+      "creative_dna_patterns": [
+        "cinematic_sequence",
+        "matchup_progression_receipt"
+      ],
+      "layout_pattern": "dawn wide, pilot, hood, invitation",
+      "layout_rationale": "Dominant water-level frame and three shorter character details; exact same boat at rest, no new action or third page.",
+      "read_order": "Top-to-bottom; left-to-right only within paired detail bands. Use thin restrained gold separators, optional diagonal edges only after testing no content crop.",
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "format": "PNG",
+        "aspect_ratio": "9:16",
+        "coordinate_origin": "top-left"
+      },
+      "header": {
+        "rect": [
+          36,
+          40,
+          1008,
+          144
+        ],
+        "week": "SCHEMIN’ ’26 • WEEK 13",
+        "matchup": "One Last Slawski",
+        "headline": "Before the sun"
+      },
+      "panels": [
+        {
+          "panel_id": "W13-P28-V01",
+          "shot_id": "SHOT-W13-B-01",
+          "read_order": 1,
+          "role": "DOMINANT_STORY_FRAME",
+          "panel_rect_xywh": [
+            36,
+            196,
+            1008,
+            544
+          ],
+          "aspect_ratio": 1.8529411764705883,
+          "render_as": "individual unlettered image asset planned to exact panel shape; no whole-page PNG at this stage",
+          "image_tells": "Mud waits at helm while hooded Jedi prepares for invited ride",
+          "distinct_reader_job": "Establish place and invitation",
+          "source_copy_anchor": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+          "priority_specialists": [
+            "Dylan Cole",
+            "James Baxter",
+            "Frank Masi"
+          ],
+          "fit_instruction": "Compose into panel shape from the outset; no destructive crop; preserve identities and landmark relationships; no baked text.",
+          "review": "PLANNED_NOT_RENDERED"
+        },
+        {
+          "panel_id": "W13-P28-V02",
+          "shot_id": "SHOT-W13-B-03",
+          "read_order": 2,
+          "role": "SUPPORTING_STORY_FRAME",
+          "panel_rect_xywh": [
+            36,
+            752,
+            498,
+            295
+          ],
+          "aspect_ratio": 1.688135593220339,
+          "render_as": "individual unlettered image asset planned to exact panel shape; no whole-page PNG at this stage",
+          "image_tells": "Mud's recognizable quadruped head and forebody at helm",
+          "distinct_reader_job": "Host identity and home competence",
+          "source_copy_anchor": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+          "priority_specialists": [
+            "Joe Letteri",
+            "Rob Alonzo",
+            "James Baxter"
+          ],
+          "fit_instruction": "Compose into panel shape from the outset; no destructive crop; preserve identities and landmark relationships; no baked text.",
+          "review": "PLANNED_NOT_RENDERED"
+        },
+        {
+          "panel_id": "W13-P28-V03",
+          "shot_id": "SHOT-W13-B-04",
+          "read_order": 3,
+          "role": "SUPPORTING_STORY_FRAME",
+          "panel_rect_xywh": [
+            546,
+            752,
+            498,
+            295
+          ],
+          "aspect_ratio": 1.688135593220339,
+          "render_as": "individual unlettered image asset planned to exact panel shape; no whole-page PNG at this stage",
+          "image_tells": "Jedi pulls hood into place before invitation",
+          "distinct_reader_job": "Guest's understated voice",
+          "source_copy_anchor": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+          "priority_specialists": [
+            "Joe Letteri",
+            "Ngila Dickson",
+            "Andy Serkis"
+          ],
+          "fit_instruction": "Compose into panel shape from the outset; no destructive crop; preserve identities and landmark relationships; no baked text.",
+          "review": "PLANNED_NOT_RENDERED"
+        },
+        {
+          "panel_id": "W13-P28-V04",
+          "shot_id": "SHOT-W13-B-05",
+          "read_order": 4,
+          "role": "SUPPORTING_STORY_FRAME",
+          "panel_rect_xywh": [
+            36,
+            1059,
+            1008,
+            343
+          ],
+          "aspect_ratio": 2.938775510204082,
+          "render_as": "individual unlettered image asset planned to exact panel shape; no whole-page PNG at this stage",
+          "image_tells": "Mud and Jedi exchange readiness joke",
+          "distinct_reader_job": "Alternate invitation moment",
+          "source_copy_anchor": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+          "priority_specialists": [
+            "Andy Serkis",
+            "James Baxter",
+            "Frank Masi"
+          ],
+          "fit_instruction": "Compose into panel shape from the outset; no destructive crop; preserve identities and landmark relationships; no baked text.",
+          "review": "PLANNED_NOT_RENDERED"
+        }
+      ],
+      "copy": {
+        "rect": [
+          56,
+          1420,
+          968,
+          340
+        ],
+        "text": "The trees grew twice in the dawn light. Mud Dogs waited at the helm. “Ready?” The Jedi pulled his hood into place. “Better than I've looked on Sundays.” The ride was an invitation.",
+        "sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+        "words": 33,
+        "max_words": 35,
+        "typesetting": "Deterministic editorial typography over dark integrated gradient or readable matte. Target 36–42px serif body, 43–50px leading, no truncation; actual 390px QA pending."
+      },
+      "data": null,
+      "footer": {
+        "rect": [
+          36,
+          1800,
+          1008,
+          84
+        ],
+        "folio": "P28",
+        "source": "ESPN / FLAIM",
+        "no_generated_text": true
+      },
+      "image_tells": "Mud waits at helm while hooded Jedi prepares for invited ride; Mud's recognizable quadruped head and forebody at helm; Jedi pulls hood into place before invitation; Mud and Jedi exchange readiness joke",
+      "prose_tells": "The trees grew twice in the dawn light. Mud Dogs waited at the helm. “Ready?” The Jedi pulled his hood into place. “Better than I've looked on Sundays.” The ride was an invitation.",
+      "data_tells": "No duplicated score panel on this page",
+      "editorial_intent": {
+        "manuscript": "By the time the sun reached the cypress tops, Mud Dogs had found a stretch of water so still that the trees appeared to grow in both directions.\n\nThe Jedi pulled his hood into place over the wetsuit. His seven-week slide had not made him any better at pretending to enjoy the cold. Mud Dogs waited at the helm of the 1975 MasterCraft Stars and Stripes, chain catching the first light.\n\n“Ready?”\n\n“Better than I've looked on Sundays.”\n\nThe boat moved out of the mist. Its wake opened a silver seam in the glass, and ObiWan followed on skis, throwing a crescent of water across the reflected sunrise. Somewhere among the lilies a bird rose from the reeds.\n\nThey made another pass before returning to shore. Mud Dogs watched the wake flatten into the reflected trees.\n\nThere would be time enough to settle the score, and time enough for the long road to the beach. For one morning, the Commonwealth could wait.\n\nThe morning was not a contest of speed. The two made another pass, and the boat's wake slowly lost its shape. The season could have supplied a great many reasons for either of them to be somewhere else. Instead, Mud Dogs remained at the helm and the Jedi remained a willing guest.\n\n\n\nMud Dogs took the rematch as well as the helm. The Jedi demanded another run. Both had four wins and nine losses. Mud would receive the Centaur next; the Jedi would visit the Snake. The championship route was closed to both, but the water was still theirs for the morning.",
+        "commissioned_copy": "The trees grew twice in the dawn light. Mud Dogs waited at the helm. “Ready?” The Jedi pulled his hood into place. “Better than I've looked on Sundays.” The ride was an invitation.",
+        "producer": "Memo OS production assembly candidate",
+        "expected_beats": {
+          "reader_job": "peaceful wetland establishing beat",
+          "historical_callback": "W2 P08 Taken for a Ride; W11 P19–P20 misdirection contrasted with W13 voluntary invitation",
+          "expanded_reader_job": "Friendship, home-ground competence.",
+          "visual_1": "Mud waits at helm while hooded Jedi prepares for invited ride — Establish place and invitation",
+          "visual_2": "Mud's recognizable quadruped head and forebody at helm — Host identity and home competence",
+          "visual_3": "Jedi pulls hood into place before invitation — Guest's understated voice",
+          "visual_4": "Mud and Jedi exchange readiness joke — Alternate invitation moment"
+        },
+        "manuscript_review": null,
+        "raster_review": null,
+        "hash_verification": "SHA-256 source and canonical expected-beat hash to be calculated in executable preflight; no acceptance asserted."
+      },
+      "continuity_in": "Enter from established parent; new scene details proposed",
+      "continuity_out": "Untouched reflection → wake → still water; friendship persists whichever wins; no physical scars.",
+      "previous_page": "W13-P27",
+      "next_page": "W13-P29",
+      "cast": [
+        "CHAR-JAKE-KALOPER",
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "actual_panel_cast": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "venue": "LOC-MUD-DOGS-SWAMP",
+      "reference_assets": [
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "owner MasterCraft photograph exact provider mount"
+      ],
+      "render_eligible": false,
+      "page_lock": false
+    },
+    {
+      "issue_id": "memo.2026.week-13",
+      "page_id": "W13-P29",
+      "source_candidate_id": "W13-B-02",
+      "page_role": "matchup narrative",
+      "page_state": "PLANNED",
+      "title": "One last Slawski",
+      "creative_dna_patterns": [
+        "cinematic_sequence",
+        "matchup_progression_receipt"
+      ],
+      "layout_pattern": "motion bridge, skiing, fading wake, quiet close",
+      "layout_rationale": "Small wake-start band, dominant skiing scene, reflection detail and quiet two-character close. Exactly two published folios; preserve result caption.",
+      "read_order": "Top-to-bottom; left-to-right only within paired detail bands. Use thin restrained gold separators, optional diagonal edges only after testing no content crop.",
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "format": "PNG",
+        "aspect_ratio": "9:16",
+        "coordinate_origin": "top-left"
+      },
+      "header": {
+        "rect": [
+          36,
+          40,
+          1008,
+          144
+        ],
+        "week": "SCHEMIN’ ’26 • WEEK 13",
+        "matchup": "One Last Slawski",
+        "headline": "One last Slawski"
+      },
+      "panels": [
+        {
+          "panel_id": "W13-P29-V01",
+          "shot_id": "SHOT-W13-B-06",
+          "read_order": 1,
+          "role": "SUPPORTING_STORY_FRAME",
+          "panel_rect_xywh": [
+            36,
+            196,
+            1008,
+            309
+          ],
+          "aspect_ratio": 3.262135922330097,
+          "render_as": "individual unlettered image asset planned to exact panel shape; no whole-page PNG at this stage",
+          "image_tells": "Boat has left still reflection and wake appears",
+          "distinct_reader_job": "Motion bridge within second beat",
+          "source_copy_anchor": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+          "priority_specialists": [
+            "Dylan Cole",
+            "John Knoll",
+            "Randy Thom"
+          ],
+          "fit_instruction": "Compose into panel shape from the outset; no destructive crop; preserve identities and landmark relationships; no baked text.",
+          "review": "PLANNED_NOT_RENDERED"
+        },
+        {
+          "panel_id": "W13-P29-V02",
+          "shot_id": "SHOT-W13-B-10",
+          "read_order": 2,
+          "role": "DOMINANT_STORY_FRAME",
+          "panel_rect_xywh": [
+            36,
+            517,
+            1008,
+            490
+          ],
+          "aspect_ratio": 2.057142857142857,
+          "render_as": "individual unlettered image asset planned to exact panel shape; no whole-page PNG at this stage",
+          "image_tells": "Mud drives while ObiWan skis; long cypress reflections frame scene",
+          "distinct_reader_job": "Mandatory second folio and quiet result",
+          "source_copy_anchor": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+          "priority_specialists": [
+            "Dylan Cole",
+            "James Baxter",
+            "Frank Masi"
+          ],
+          "fit_instruction": "Compose into panel shape from the outset; no destructive crop; preserve identities and landmark relationships; no baked text.",
+          "review": "PLANNED_NOT_RENDERED"
+        },
+        {
+          "panel_id": "W13-P29-V03",
+          "shot_id": "SHOT-W13-B-11",
+          "read_order": 3,
+          "role": "SUPPORTING_STORY_FRAME",
+          "panel_rect_xywh": [
+            36,
+            1019,
+            498,
+            267
+          ],
+          "aspect_ratio": 1.8651685393258426,
+          "render_as": "individual unlettered image asset planned to exact panel shape; no whole-page PNG at this stage",
+          "image_tells": "Reflections re-form as wake flattens",
+          "distinct_reader_job": "Quiet decrescendo insert",
+          "source_copy_anchor": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+          "priority_specialists": [
+            "John Knoll",
+            "Jill Bogdanowicz",
+            "Randy Thom"
+          ],
+          "fit_instruction": "Compose into panel shape from the outset; no destructive crop; preserve identities and landmark relationships; no baked text.",
+          "review": "PLANNED_NOT_RENDERED"
+        },
+        {
+          "panel_id": "W13-P29-V04",
+          "shot_id": "SHOT-W13-B-12",
+          "read_order": 4,
+          "role": "SUPPORTING_STORY_FRAME",
+          "panel_rect_xywh": [
+            546,
+            1019,
+            498,
+            267
+          ],
+          "aspect_ratio": 1.8651685393258426,
+          "render_as": "individual unlettered image asset planned to exact panel shape; no whole-page PNG at this stage",
+          "image_tells": "Host and guest remain near the same water after pass, without new action",
+          "distinct_reader_job": "Alternate ending inset; skiing primary retained",
+          "source_copy_anchor": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+          "priority_specialists": [
+            "Andy Serkis",
+            "Frank Masi",
+            "Thelma Schoonmaker"
+          ],
+          "fit_instruction": "Compose into panel shape from the outset; no destructive crop; preserve identities and landmark relationships; no baked text.",
+          "review": "PLANNED_NOT_RENDERED"
+        }
+      ],
+      "copy": {
+        "rect": [
+          56,
+          1302,
+          968,
+          268
+        ],
+        "text": "The wake opened a silver seam in the glass. Mud Dogs watched it flatten after another run. Both had four wins and nine losses. The morning was still theirs.",
+        "sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+        "words": 29,
+        "max_words": 34,
+        "typesetting": "Deterministic editorial typography over dark integrated gradient or readable matte. Target 36–42px serif body, 43–50px leading, no truncation; actual 390px QA pending."
+      },
+      "data": {
+        "rect": [
+          56,
+          1582,
+          968,
+          180
+        ],
+        "football_strip": "Saquon Barkley 28.10 + Keenan Allen 22.90 = 51.00.",
+        "score_overlay": [
+          "Mud Dogs",
+          150.52,
+          "ObiWan Jacoby",
+          98.26
+        ],
+        "source": "Final ESPN/Flaim evidence; deterministic typesetting only."
+      },
+      "footer": {
+        "rect": [
+          36,
+          1800,
+          1008,
+          84
+        ],
+        "folio": "P29",
+        "source": "ESPN / FLAIM",
+        "no_generated_text": true
+      },
+      "image_tells": "Boat has left still reflection and wake appears; Mud drives while ObiWan skis; long cypress reflections frame scene; Reflections re-form as wake flattens; Host and guest remain near the same water after pass, without new action",
+      "prose_tells": "The wake opened a silver seam in the glass. Mud Dogs watched it flatten after another run. Both had four wins and nine losses. The morning was still theirs.",
+      "data_tells": "Exact football mechanism or score in separate deterministic region",
+      "editorial_intent": {
+        "manuscript": "By the time the sun reached the cypress tops, Mud Dogs had found a stretch of water so still that the trees appeared to grow in both directions.\n\nThe Jedi pulled his hood into place over the wetsuit. His seven-week slide had not made him any better at pretending to enjoy the cold. Mud Dogs waited at the helm of the 1975 MasterCraft Stars and Stripes, chain catching the first light.\n\n“Ready?”\n\n“Better than I've looked on Sundays.”\n\nThe boat moved out of the mist. Its wake opened a silver seam in the glass, and ObiWan followed on skis, throwing a crescent of water across the reflected sunrise. Somewhere among the lilies a bird rose from the reeds.\n\nThey made another pass before returning to shore. Mud Dogs watched the wake flatten into the reflected trees.\n\nThere would be time enough to settle the score, and time enough for the long road to the beach. For one morning, the Commonwealth could wait.\n\nThe morning was not a contest of speed. The two made another pass, and the boat's wake slowly lost its shape. The season could have supplied a great many reasons for either of them to be somewhere else. Instead, Mud Dogs remained at the helm and the Jedi remained a willing guest.\n\n\n\nMud Dogs took the rematch as well as the helm. The Jedi demanded another run. Both had four wins and nine losses. Mud would receive the Centaur next; the Jedi would visit the Snake. The championship route was closed to both, but the water was still theirs for the morning.",
+        "commissioned_copy": "The wake opened a silver seam in the glass. Mud Dogs watched it flatten after another run. Both had four wins and nine losses. The morning was still theirs.",
+        "producer": "Memo OS production assembly candidate",
+        "expected_beats": {
+          "reader_job": "spectacular skiing and shared enjoyment, same scene for either winner",
+          "protected_choice": "same peaceful ski sequence regardless of outcome; separate result caption",
+          "expanded_reader_job": "Separate original caption: Mud Dogs took the rematch as well as the helm. The Jedi demanded another run.",
+          "visual_1": "Boat has left still reflection and wake appears — Motion bridge within second beat",
+          "visual_2": "Mud drives while ObiWan skis; long cypress reflections frame scene — Mandatory second folio and quiet result",
+          "visual_3": "Reflections re-form as wake flattens — Quiet decrescendo insert",
+          "visual_4": "Host and guest remain near the same water after pass, without new action — Alternate ending inset; skiing primary retained"
+        },
+        "manuscript_review": null,
+        "raster_review": null,
+        "hash_verification": "SHA-256 source and canonical expected-beat hash to be calculated in executable preflight; no acceptance asserted."
+      },
+      "continuity_in": "Prior selected beat in B; no alternative branch bleed",
+      "continuity_out": "Untouched reflection → wake → still water; friendship persists whichever wins; no physical scars.",
+      "previous_page": "W13-P28",
+      "next_page": "W13-P30",
+      "cast": [
+        "CHAR-JAKE-KALOPER",
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "actual_panel_cast": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "venue": "LOC-MUD-DOGS-SWAMP",
+      "reference_assets": [
+        {
+          "id": "CHAR-JAKE-KALOPER",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        },
+        {
+          "id": "CHAR-BOBBY-MITCHELL",
+          "state": "MISSING_EXACT_SOURCE_BYTES",
+          "provider_mount": false
+        }
+      ],
+      "required_qa": [
+        "character",
+        "world",
+        "factual",
+        "composition",
+        "copy",
+        "mobile",
+        "independent Umpire"
+      ],
+      "blockers": [
+        "independent current-issue editorial acceptance",
+        "registered current-issue Fact Lock and render authority",
+        "actual provider subject/reference mount for every depicted character",
+        "owner MasterCraft photograph exact provider mount"
+      ],
+      "render_eligible": false,
+      "page_lock": false
+    }
+  ],
+  "shot_assets": [
+    {
+      "shot_id": "SHOT-W13-B-01",
+      "sequence_order": 1,
+      "folio_id": "W13-P28",
+      "existing_candidate_id": "W13-B-01",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "water-level wide",
+        "virtual_lens_mm_equivalent": 24,
+        "position_and_axis": "At launch bank near reflection line",
+        "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+      },
+      "decisive_instant": "Mud waits at helm while hooded Jedi prepares for invited ride",
+      "composition": {
+        "foreground": "Cypress reflection",
+        "midground": "boat, Mud and Jedi",
+        "background": "raised bank and trees",
+        "focal_hierarchy": "Establish place and invitation",
+        "text_safe_region": "upper mist"
+      },
+      "continuity": {
+        "state_in_out": "Vessel at rest; dawn, no wake",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Establish place and invitation",
+      "implied_motion": "Still reflection",
+      "cast": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Dylan Cole",
+        "James Baxter",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Keep cypress fringe, lily margin, quiet open channel and raised bank in the same Southern Wetlands; no new Atlas route."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Boat and skier distinct in portrait; Mud visible at helm without anthropomorphic hands; no fused silhouettes."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Two distinct page-leading frames: invitation/launch and wide ski/wake. Exact reference mounts held."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Joe Letteri",
+        "Andy Serkis",
+        "James Baxter",
+        "Frank Masi",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-01-ASSET",
+        "disposition": "DOMINANT_STORY_FRAME",
+        "proposed_folio": "W13-P28",
+        "selected_panel": "W13-P28-V01",
+        "alternate_slot": null,
+        "planned_panel_rect_xywh": [
+          36,
+          196,
+          1008,
+          544
+        ],
+        "aspect_ratio": 1.8529411764705883,
+        "scene_subject": "Mud waits at helm while hooded Jedi prepares for invited ride",
+        "camera_and_depth": {
+          "shot_scale": "water-level wide",
+          "virtual_lens_mm_equivalent": 24,
+          "position_and_axis": "At launch bank near reflection line",
+          "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+        },
+        "framing": {
+          "foreground": "Cypress reflection",
+          "midground": "boat, Mud and Jedi",
+          "background": "raised bank and trees",
+          "focal_hierarchy": "Establish place and invitation",
+          "text_safe_region": "upper mist"
+        },
+        "continuity": {
+          "state_in_out": "Vessel at rest; dawn, no wake",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Still reflection",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          },
+          {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Included in proposed visual edit; independently review before selection."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Doug Chiang",
+          "domain": "production_design",
+          "shot_check": "Match the exact owner-supplied 1975 MasterCraft Stars and Stripes photo in every visible hull, windshield and graphics appearance; one vessel only. Do not guess colorway.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Dylan Cole",
+          "domain": "environment_design",
+          "shot_check": "Keep launch bank, tree line, open reach and sun gap in consistent spatial relationships; no new mapped route or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Joe Letteri",
+          "domain": "character_vfx",
+          "shot_check": "Mud remains a four-legged hound with recognizable head/forebody, not humanized; Jedi remains human. Actual reference and anatomy checks required.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "domain": "performance",
+          "shot_check": "Invitation and willing participation read as companionship. No invented owner feelings, racing rivalry, injury or humiliation.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "James Baxter",
+          "domain": "pose_silhouette",
+          "shot_check": "At 390px, separate Mud, boat and Jedi; distinguish pilot and skier; never fuse bodies or silhouettes.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Frank Masi",
+          "domain": "unit_stills",
+          "shot_check": "P28 invitation/launch and P29 ski relationship must read instantly; wider shots preserve context and composition room for copy. Do not substitute a quiet end still for skiing.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "domain": "color_finishing",
+          "shot_check": "Cool thin mist and one golden dawn direction; keep actual vessel palette reference-bound, avoid contradictory light or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "domain": "editing",
+          "shot_check": "Two page-leading frames only; selected 01 and 10. Other shots are alternate/insert coverage; no third published farewell or new event.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Randy Thom",
+          "domain": "sound_motion",
+          "shot_check": "Still reflection, visible wake, then flattening; implied atmosphere only, no audio asset or practical towing procedure.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-02",
+      "sequence_order": 2,
+      "folio_id": "W13-P28",
+      "existing_candidate_id": "W13-B-01",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "beauty wide",
+        "virtual_lens_mm_equivalent": 35,
+        "position_and_axis": "From raised bank at low oblique angle",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Exact period MasterCraft at rest in dawn light",
+      "composition": {
+        "foreground": "Waterline",
+        "midground": "one vessel",
+        "background": "cypress fringe",
+        "focal_hierarchy": "Vessel continuity alternate",
+        "text_safe_region": "upper mist"
+      },
+      "continuity": {
+        "state_in_out": "Owner photo exact colorway unresolved; no guessed details",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Vessel continuity alternate",
+      "implied_motion": "Gentle reflection",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Doug Chiang",
+        "John Knoll",
+        "Jill Bogdanowicz"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Exact owner-specified MasterCraft, launch bank and one boat; no invented colorway, dock infrastructure or permanent motorboat tech."
+        },
+        {
+          "specialist": "John Knoll",
+          "criterion": "One vessel source and consistent environment, reflections/wake believable; separate score overlay, no generated exact model label."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "criterion": "Gold/cool dawn, same direction and vessel palette as owner photo; no unsupported colorway."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-02-ASSET",
+        "disposition": "ALTERNATE_COVERAGE_NOT_IN_DEFAULT_EDIT",
+        "proposed_folio": "W13-P28",
+        "selected_panel": null,
+        "alternate_slot": "W13-P28-V02",
+        "planned_panel_rect_xywh": [
+          36,
+          752,
+          498,
+          295
+        ],
+        "aspect_ratio": 1.688135593220339,
+        "scene_subject": "Exact period MasterCraft at rest in dawn light",
+        "camera_and_depth": {
+          "shot_scale": "beauty wide",
+          "virtual_lens_mm_equivalent": 35,
+          "position_and_axis": "From raised bank at low oblique angle",
+          "lens_rationale": "Preserve readable relational perspective and character separation."
+        },
+        "framing": {
+          "foreground": "Waterline",
+          "midground": "one vessel",
+          "background": "cypress fringe",
+          "focal_hierarchy": "Vessel continuity alternate",
+          "text_safe_region": "upper mist"
+        },
+        "continuity": {
+          "state_in_out": "Owner photo exact colorway unresolved; no guessed details",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Gentle reflection",
+        "subject_reference_binding": [],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Retain as genuine coverage option or inset. A changed panel order, cast or protected narrative beat requires documented editorial adaptation; no automatic additional folio."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Doug Chiang",
+          "domain": "production_design",
+          "shot_check": "Match the exact owner-supplied 1975 MasterCraft Stars and Stripes photo in every visible hull, windshield and graphics appearance; one vessel only. Do not guess colorway.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Frank Masi",
+          "domain": "unit_stills",
+          "shot_check": "P28 invitation/launch and P29 ski relationship must read instantly; wider shots preserve context and composition room for copy. Do not substitute a quiet end still for skiing.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "John Knoll",
+          "domain": "vfx_pipeline",
+          "shot_check": "Bind one exact vessel source and consistent water/reflection layers; no generated exact model lettering, score or owner caption; actual renderer mount held.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "domain": "color_finishing",
+          "shot_check": "Cool thin mist and one golden dawn direction; keep actual vessel palette reference-bound, avoid contradictory light or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Randy Thom",
+          "domain": "sound_motion",
+          "shot_check": "Still reflection, visible wake, then flattening; implied atmosphere only, no audio asset or practical towing procedure.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-03",
+      "sequence_order": 3,
+      "folio_id": "W13-P28",
+      "existing_candidate_id": "W13-B-01",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium profile",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Boat-relative profile, controls not emphasized",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Mud's recognizable quadruped head and forebody at helm",
+      "composition": {
+        "foreground": "Gunwale",
+        "midground": "Mud head and forebody",
+        "background": "reflection",
+        "focal_hierarchy": "Host identity and home competence",
+        "text_safe_region": "upper background"
+      },
+      "continuity": {
+        "state_in_out": "No invented human hands; Mud drives",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Host identity and home competence",
+      "implied_motion": "Quiet boat at rest",
+      "cast": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Joe Letteri",
+        "Rob Alonzo",
+        "James Baxter"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Joe Letteri",
+          "criterion": "Mud remains four-legged swamp hound with recognizable head/forebody at helm; Jedi human, no invented anatomy."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "criterion": "Non-dangerous visual staging only; no operational towing, controls, boat-handling instructions or near-miss."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Boat and skier distinct in portrait; Mud visible at helm without anthropomorphic hands; no fused silhouettes."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Rob Alonzo",
+        "James Baxter"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-03-ASSET",
+        "disposition": "SUPPORTING_STORY_FRAME",
+        "proposed_folio": "W13-P28",
+        "selected_panel": "W13-P28-V02",
+        "alternate_slot": null,
+        "planned_panel_rect_xywh": [
+          36,
+          752,
+          498,
+          295
+        ],
+        "aspect_ratio": 1.688135593220339,
+        "scene_subject": "Mud's recognizable quadruped head and forebody at helm",
+        "camera_and_depth": {
+          "shot_scale": "medium profile",
+          "virtual_lens_mm_equivalent": 50,
+          "position_and_axis": "Boat-relative profile, controls not emphasized",
+          "lens_rationale": "Preserve readable relational perspective and character separation."
+        },
+        "framing": {
+          "foreground": "Gunwale",
+          "midground": "Mud head and forebody",
+          "background": "reflection",
+          "focal_hierarchy": "Host identity and home competence",
+          "text_safe_region": "upper background"
+        },
+        "continuity": {
+          "state_in_out": "No invented human hands; Mud drives",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Quiet boat at rest",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Included in proposed visual edit; independently review before selection."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Joe Letteri",
+          "domain": "character_vfx",
+          "shot_check": "Mud remains a four-legged hound with recognizable head/forebody, not humanized; Jedi remains human. Actual reference and anatomy checks required.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "domain": "costume",
+          "shot_check": "Jedi hood and waterside costume consistent; no championship belt, visible saber in ski pose or altered Mud collar/chain.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "domain": "stunt_blocking",
+          "shot_check": "Non-dangerous observational stills, no operational boating or stunt instructions; Mud's helm posture must be visually credible without invented hands.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "James Baxter",
+          "domain": "pose_silhouette",
+          "shot_check": "At 390px, separate Mud, boat and Jedi; distinguish pilot and skier; never fuse bodies or silhouettes.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-04",
+      "sequence_order": 4,
+      "folio_id": "W13-P28",
+      "existing_candidate_id": "W13-B-01",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium portrait",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "From bank beside Jedi, eye level",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Jedi pulls hood into place before invitation",
+      "composition": {
+        "foreground": "Robe edge",
+        "midground": "hooded beltless Jedi",
+        "background": "boat soft focus",
+        "focal_hierarchy": "Guest's understated voice",
+        "text_safe_region": "lower strip"
+      },
+      "continuity": {
+        "state_in_out": "No belt; no visible saber for ski action",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Guest's understated voice",
+      "implied_motion": "Hood settles",
+      "cast": [
+        "CHAR-JAKE-KALOPER"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Joe Letteri",
+          "criterion": "Mud remains four-legged swamp hound with recognizable head/forebody at helm; Jedi human, no invented anatomy."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "criterion": "Jedi hood/wetsuit, no championship belt or visible saber while skiing; Mud chain/moss identity preserved."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Friendly invitation and quiet aftermath; Mud wins football, no race or combat added."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-04-ASSET",
+        "disposition": "SUPPORTING_STORY_FRAME",
+        "proposed_folio": "W13-P28",
+        "selected_panel": "W13-P28-V03",
+        "alternate_slot": null,
+        "planned_panel_rect_xywh": [
+          546,
+          752,
+          498,
+          295
+        ],
+        "aspect_ratio": 1.688135593220339,
+        "scene_subject": "Jedi pulls hood into place before invitation",
+        "camera_and_depth": {
+          "shot_scale": "medium portrait",
+          "virtual_lens_mm_equivalent": 70,
+          "position_and_axis": "From bank beside Jedi, eye level",
+          "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+        },
+        "framing": {
+          "foreground": "Robe edge",
+          "midground": "hooded beltless Jedi",
+          "background": "boat soft focus",
+          "focal_hierarchy": "Guest's understated voice",
+          "text_safe_region": "lower strip"
+        },
+        "continuity": {
+          "state_in_out": "No belt; no visible saber for ski action",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Hood settles",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Included in proposed visual edit; independently review before selection."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Joe Letteri",
+          "domain": "character_vfx",
+          "shot_check": "Mud remains a four-legged hound with recognizable head/forebody, not humanized; Jedi remains human. Actual reference and anatomy checks required.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "domain": "costume",
+          "shot_check": "Jedi hood and waterside costume consistent; no championship belt, visible saber in ski pose or altered Mud collar/chain.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "domain": "performance",
+          "shot_check": "Invitation and willing participation read as companionship. No invented owner feelings, racing rivalry, injury or humiliation.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-05",
+      "sequence_order": 5,
+      "folio_id": "W13-P28",
+      "existing_candidate_id": "W13-B-01",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium two-shot",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "From bank at invitation eye line",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Mud and Jedi exchange readiness joke",
+      "composition": {
+        "foreground": "Water edge",
+        "midground": "Mud at helm and Jedi",
+        "background": "cypress",
+        "focal_hierarchy": "Alternate invitation moment",
+        "text_safe_region": "lower band"
+      },
+      "continuity": {
+        "state_in_out": "Same boat and launch, no start instructions",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Alternate invitation moment",
+      "implied_motion": "Quiet exchange",
+      "cast": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Andy Serkis",
+        "James Baxter",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Friendly invitation and quiet aftermath; Mud wins football, no race or combat added."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Boat and skier distinct in portrait; Mud visible at helm without anthropomorphic hands; no fused silhouettes."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Two distinct page-leading frames: invitation/launch and wide ski/wake. Exact reference mounts held."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter",
+        "Frank Masi",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-05-ASSET",
+        "disposition": "SUPPORTING_STORY_FRAME",
+        "proposed_folio": "W13-P28",
+        "selected_panel": "W13-P28-V04",
+        "alternate_slot": null,
+        "planned_panel_rect_xywh": [
+          36,
+          1059,
+          1008,
+          343
+        ],
+        "aspect_ratio": 2.938775510204082,
+        "scene_subject": "Mud and Jedi exchange readiness joke",
+        "camera_and_depth": {
+          "shot_scale": "medium two-shot",
+          "virtual_lens_mm_equivalent": 50,
+          "position_and_axis": "From bank at invitation eye line",
+          "lens_rationale": "Preserve readable relational perspective and character separation."
+        },
+        "framing": {
+          "foreground": "Water edge",
+          "midground": "Mud at helm and Jedi",
+          "background": "cypress",
+          "focal_hierarchy": "Alternate invitation moment",
+          "text_safe_region": "lower band"
+        },
+        "continuity": {
+          "state_in_out": "Same boat and launch, no start instructions",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Quiet exchange",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          },
+          {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Included in proposed visual edit; independently review before selection."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Joe Letteri",
+          "domain": "character_vfx",
+          "shot_check": "Mud remains a four-legged hound with recognizable head/forebody, not humanized; Jedi remains human. Actual reference and anatomy checks required.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "domain": "costume",
+          "shot_check": "Jedi hood and waterside costume consistent; no championship belt, visible saber in ski pose or altered Mud collar/chain.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "domain": "performance",
+          "shot_check": "Invitation and willing participation read as companionship. No invented owner feelings, racing rivalry, injury or humiliation.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "James Baxter",
+          "domain": "pose_silhouette",
+          "shot_check": "At 390px, separate Mud, boat and Jedi; distinguish pilot and skier; never fuse bodies or silhouettes.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Frank Masi",
+          "domain": "unit_stills",
+          "shot_check": "P28 invitation/launch and P29 ski relationship must read instantly; wider shots preserve context and composition room for copy. Do not substitute a quiet end still for skiing.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "domain": "editing",
+          "shot_check": "Two page-leading frames only; selected 01 and 10. Other shots are alternate/insert coverage; no third published farewell or new event.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-06",
+      "sequence_order": 6,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "wide",
+        "virtual_lens_mm_equivalent": 35,
+        "position_and_axis": "Bank-side observer looking toward open channel",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Boat has left still reflection and wake appears",
+      "composition": {
+        "foreground": "Water",
+        "midground": "same vessel",
+        "background": "cypress fringe",
+        "focal_hierarchy": "Motion bridge within second beat",
+        "text_safe_region": "upper mist"
+      },
+      "continuity": {
+        "state_in_out": "At rest → underway; no maneuver detail",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Motion bridge within second beat",
+      "implied_motion": "Wake begins",
+      "cast": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Dylan Cole",
+        "John Knoll",
+        "Randy Thom"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Keep cypress fringe, lily margin, quiet open channel and raised bank in the same Southern Wetlands; no new Atlas route."
+        },
+        {
+          "specialist": "John Knoll",
+          "criterion": "One vessel source and consistent environment, reflections/wake believable; separate score overlay, no generated exact model label."
+        },
+        {
+          "specialist": "Randy Thom",
+          "criterion": "Implied quiet water, wake and flattening reflection; no sound deliverable or dangerous stunt."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Rob Alonzo",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-06-ASSET",
+        "disposition": "SUPPORTING_STORY_FRAME",
+        "proposed_folio": "W13-P29",
+        "selected_panel": "W13-P29-V01",
+        "alternate_slot": null,
+        "planned_panel_rect_xywh": [
+          36,
+          196,
+          1008,
+          309
+        ],
+        "aspect_ratio": 3.262135922330097,
+        "scene_subject": "Boat has left still reflection and wake appears",
+        "camera_and_depth": {
+          "shot_scale": "wide",
+          "virtual_lens_mm_equivalent": 35,
+          "position_and_axis": "Bank-side observer looking toward open channel",
+          "lens_rationale": "Preserve readable relational perspective and character separation."
+        },
+        "framing": {
+          "foreground": "Water",
+          "midground": "same vessel",
+          "background": "cypress fringe",
+          "focal_hierarchy": "Motion bridge within second beat",
+          "text_safe_region": "upper mist"
+        },
+        "continuity": {
+          "state_in_out": "At rest → underway; no maneuver detail",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Wake begins",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Included in proposed visual edit; independently review before selection."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Doug Chiang",
+          "domain": "production_design",
+          "shot_check": "Match the exact owner-supplied 1975 MasterCraft Stars and Stripes photo in every visible hull, windshield and graphics appearance; one vessel only. Do not guess colorway.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Dylan Cole",
+          "domain": "environment_design",
+          "shot_check": "Keep launch bank, tree line, open reach and sun gap in consistent spatial relationships; no new mapped route or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "domain": "stunt_blocking",
+          "shot_check": "Non-dangerous observational stills, no operational boating or stunt instructions; Mud's helm posture must be visually credible without invented hands.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "John Knoll",
+          "domain": "vfx_pipeline",
+          "shot_check": "Bind one exact vessel source and consistent water/reflection layers; no generated exact model lettering, score or owner caption; actual renderer mount held.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "domain": "color_finishing",
+          "shot_check": "Cool thin mist and one golden dawn direction; keep actual vessel palette reference-bound, avoid contradictory light or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "domain": "editing",
+          "shot_check": "Two page-leading frames only; selected 01 and 10. Other shots are alternate/insert coverage; no third published farewell or new event.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Randy Thom",
+          "domain": "sound_motion",
+          "shot_check": "Still reflection, visible wake, then flattening; implied atmosphere only, no audio asset or practical towing procedure.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-07",
+      "sequence_order": 7,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "long wide",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Observer view across channel with full boat and skier relationship",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Jedi skis behind the boat in clear daylight",
+      "composition": {
+        "foreground": "Water",
+        "midground": "separated boat and skier",
+        "background": "cypress",
+        "focal_hierarchy": "Establish action relation",
+        "text_safe_region": "upper background"
+      },
+      "continuity": {
+        "state_in_out": "Same vessel; Jedi beltless, no saber",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Establish action relation",
+      "implied_motion": "Spray and wake",
+      "cast": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Rob Alonzo",
+        "James Baxter",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Rob Alonzo",
+          "criterion": "Non-dangerous visual staging only; no operational towing, controls, boat-handling instructions or near-miss."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Boat and skier distinct in portrait; Mud visible at helm without anthropomorphic hands; no fused silhouettes."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Two distinct page-leading frames: invitation/launch and wide ski/wake. Exact reference mounts held."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Ngila Dickson",
+        "Rob Alonzo",
+        "James Baxter",
+        "Frank Masi",
+        "John Knoll"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-07-ASSET",
+        "disposition": "ALTERNATE_COVERAGE_NOT_IN_DEFAULT_EDIT",
+        "proposed_folio": "W13-P29",
+        "selected_panel": null,
+        "alternate_slot": "W13-P29-V01",
+        "planned_panel_rect_xywh": [
+          36,
+          196,
+          1008,
+          309
+        ],
+        "aspect_ratio": 3.262135922330097,
+        "scene_subject": "Jedi skis behind the boat in clear daylight",
+        "camera_and_depth": {
+          "shot_scale": "long wide",
+          "virtual_lens_mm_equivalent": 50,
+          "position_and_axis": "Observer view across channel with full boat and skier relationship",
+          "lens_rationale": "Preserve readable relational perspective and character separation."
+        },
+        "framing": {
+          "foreground": "Water",
+          "midground": "separated boat and skier",
+          "background": "cypress",
+          "focal_hierarchy": "Establish action relation",
+          "text_safe_region": "upper background"
+        },
+        "continuity": {
+          "state_in_out": "Same vessel; Jedi beltless, no saber",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Spray and wake",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          },
+          {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Retain as genuine coverage option or inset. A changed panel order, cast or protected narrative beat requires documented editorial adaptation; no automatic additional folio."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Dylan Cole",
+          "domain": "environment_design",
+          "shot_check": "Keep launch bank, tree line, open reach and sun gap in consistent spatial relationships; no new mapped route or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "domain": "costume",
+          "shot_check": "Jedi hood and waterside costume consistent; no championship belt, visible saber in ski pose or altered Mud collar/chain.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "domain": "stunt_blocking",
+          "shot_check": "Non-dangerous observational stills, no operational boating or stunt instructions; Mud's helm posture must be visually credible without invented hands.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "James Baxter",
+          "domain": "pose_silhouette",
+          "shot_check": "At 390px, separate Mud, boat and Jedi; distinguish pilot and skier; never fuse bodies or silhouettes.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Frank Masi",
+          "domain": "unit_stills",
+          "shot_check": "P28 invitation/launch and P29 ski relationship must read instantly; wider shots preserve context and composition room for copy. Do not substitute a quiet end still for skiing.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "John Knoll",
+          "domain": "vfx_pipeline",
+          "shot_check": "Bind one exact vessel source and consistent water/reflection layers; no generated exact model lettering, score or owner caption; actual renderer mount held.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-08",
+      "sequence_order": 8,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "water-level detail",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "Observational low angle at reflection/wake, no equipment procedure",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Skis and wake cut the glass",
+      "composition": {
+        "foreground": "Water spray",
+        "midground": "skis",
+        "background": "soft cypress reflection",
+        "focal_hierarchy": "Sensory insert",
+        "text_safe_region": "upper mist"
+      },
+      "continuity": {
+        "state_in_out": "No dangerous maneuver, no new boat",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Sensory insert",
+      "implied_motion": "Water spray",
+      "cast": [
+        "CHAR-JAKE-KALOPER"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Frank Masi",
+        "Jill Bogdanowicz",
+        "Randy Thom"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Two distinct page-leading frames: invitation/launch and wide ski/wake. Exact reference mounts held."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "criterion": "Gold/cool dawn, same direction and vessel palette as owner photo; no unsupported colorway."
+        },
+        {
+          "specialist": "Randy Thom",
+          "criterion": "Implied quiet water, wake and flattening reflection; no sound deliverable or dangerous stunt."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Rob Alonzo",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-08-ASSET",
+        "disposition": "ALTERNATE_COVERAGE_NOT_IN_DEFAULT_EDIT",
+        "proposed_folio": "W13-P29",
+        "selected_panel": null,
+        "alternate_slot": "W13-P29-V01",
+        "planned_panel_rect_xywh": [
+          36,
+          196,
+          1008,
+          309
+        ],
+        "aspect_ratio": 3.262135922330097,
+        "scene_subject": "Skis and wake cut the glass",
+        "camera_and_depth": {
+          "shot_scale": "water-level detail",
+          "virtual_lens_mm_equivalent": 70,
+          "position_and_axis": "Observational low angle at reflection/wake, no equipment procedure",
+          "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+        },
+        "framing": {
+          "foreground": "Water spray",
+          "midground": "skis",
+          "background": "soft cypress reflection",
+          "focal_hierarchy": "Sensory insert",
+          "text_safe_region": "upper mist"
+        },
+        "continuity": {
+          "state_in_out": "No dangerous maneuver, no new boat",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Water spray",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Retain as genuine coverage option or inset. A changed panel order, cast or protected narrative beat requires documented editorial adaptation; no automatic additional folio."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Rob Alonzo",
+          "domain": "stunt_blocking",
+          "shot_check": "Non-dangerous observational stills, no operational boating or stunt instructions; Mud's helm posture must be visually credible without invented hands.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Frank Masi",
+          "domain": "unit_stills",
+          "shot_check": "P28 invitation/launch and P29 ski relationship must read instantly; wider shots preserve context and composition room for copy. Do not substitute a quiet end still for skiing.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "John Knoll",
+          "domain": "vfx_pipeline",
+          "shot_check": "Bind one exact vessel source and consistent water/reflection layers; no generated exact model lettering, score or owner caption; actual renderer mount held.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "domain": "color_finishing",
+          "shot_check": "Cool thin mist and one golden dawn direction; keep actual vessel palette reference-bound, avoid contradictory light or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Randy Thom",
+          "domain": "sound_motion",
+          "shot_check": "Still reflection, visible wake, then flattening; implied atmosphere only, no audio asset or practical towing procedure.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-09",
+      "sequence_order": 9,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium long",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "Boat-relative observational view, avoid controls close-up",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Mud remains visibly at helm underway",
+      "composition": {
+        "foreground": "Gunwale",
+        "midground": "recognizable Mud silhouette",
+        "background": "trailing wake",
+        "focal_hierarchy": "Host's continuing control",
+        "text_safe_region": "upper mist"
+      },
+      "continuity": {
+        "state_in_out": "Quadruped, no human hands; same boat",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Host's continuing control",
+      "implied_motion": "Wake and passing reflections",
+      "cast": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Joe Letteri",
+        "Rob Alonzo",
+        "James Baxter"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Joe Letteri",
+          "criterion": "Mud remains four-legged swamp hound with recognizable head/forebody at helm; Jedi human, no invented anatomy."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "criterion": "Non-dangerous visual staging only; no operational towing, controls, boat-handling instructions or near-miss."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Boat and skier distinct in portrait; Mud visible at helm without anthropomorphic hands; no fused silhouettes."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Rob Alonzo",
+        "James Baxter",
+        "John Knoll"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-09-ASSET",
+        "disposition": "ALTERNATE_COVERAGE_NOT_IN_DEFAULT_EDIT",
+        "proposed_folio": "W13-P29",
+        "selected_panel": null,
+        "alternate_slot": "W13-P29-V01",
+        "planned_panel_rect_xywh": [
+          36,
+          196,
+          1008,
+          309
+        ],
+        "aspect_ratio": 3.262135922330097,
+        "scene_subject": "Mud remains visibly at helm underway",
+        "camera_and_depth": {
+          "shot_scale": "medium long",
+          "virtual_lens_mm_equivalent": 70,
+          "position_and_axis": "Boat-relative observational view, avoid controls close-up",
+          "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+        },
+        "framing": {
+          "foreground": "Gunwale",
+          "midground": "recognizable Mud silhouette",
+          "background": "trailing wake",
+          "focal_hierarchy": "Host's continuing control",
+          "text_safe_region": "upper mist"
+        },
+        "continuity": {
+          "state_in_out": "Quadruped, no human hands; same boat",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Wake and passing reflections",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Retain as genuine coverage option or inset. A changed panel order, cast or protected narrative beat requires documented editorial adaptation; no automatic additional folio."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Joe Letteri",
+          "domain": "character_vfx",
+          "shot_check": "Mud remains a four-legged hound with recognizable head/forebody, not humanized; Jedi remains human. Actual reference and anatomy checks required.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "domain": "costume",
+          "shot_check": "Jedi hood and waterside costume consistent; no championship belt, visible saber in ski pose or altered Mud collar/chain.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "domain": "stunt_blocking",
+          "shot_check": "Non-dangerous observational stills, no operational boating or stunt instructions; Mud's helm posture must be visually credible without invented hands.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "James Baxter",
+          "domain": "pose_silhouette",
+          "shot_check": "At 390px, separate Mud, boat and Jedi; distinguish pilot and skier; never fuse bodies or silhouettes.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "John Knoll",
+          "domain": "vfx_pipeline",
+          "shot_check": "Bind one exact vessel source and consistent water/reflection layers; no generated exact model lettering, score or owner caption; actual renderer mount held.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-10",
+      "sequence_order": 10,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "environmental wide",
+        "virtual_lens_mm_equivalent": 28,
+        "position_and_axis": "Boat-relative wide or shore viewpoint retaining both silhouettes",
+        "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+      },
+      "decisive_instant": "Mud drives while ObiWan skis; long cypress reflections frame scene",
+      "composition": {
+        "foreground": "Wake",
+        "midground": "vessel and skier",
+        "background": "calm swamp horizon",
+        "focal_hierarchy": "Mandatory second folio and quiet result",
+        "text_safe_region": "lower score band"
+      },
+      "continuity": {
+        "state_in_out": "Selected Mud win via separate caption; no race or confrontation",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Mandatory second folio and quiet result",
+      "implied_motion": "Wake dissolving across water",
+      "cast": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Dylan Cole",
+        "James Baxter",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Keep cypress fringe, lily margin, quiet open channel and raised bank in the same Southern Wetlands; no new Atlas route."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Boat and skier distinct in portrait; Mud visible at helm without anthropomorphic hands; no fused silhouettes."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Two distinct page-leading frames: invitation/launch and wide ski/wake. Exact reference mounts held."
+        }
+      ],
+      "football_evidence_strip": "Saquon Barkley 28.10 + Keenan Allen 22.90 = 51.00.",
+      "deterministic_score_overlay": [
+        "Mud Dogs",
+        150.52,
+        "ObiWan Jacoby",
+        98.26
+      ],
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "Rob Alonzo",
+        "James Baxter",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-10-ASSET",
+        "disposition": "DOMINANT_STORY_FRAME",
+        "proposed_folio": "W13-P29",
+        "selected_panel": "W13-P29-V02",
+        "alternate_slot": null,
+        "planned_panel_rect_xywh": [
+          36,
+          517,
+          1008,
+          490
+        ],
+        "aspect_ratio": 2.057142857142857,
+        "scene_subject": "Mud drives while ObiWan skis; long cypress reflections frame scene",
+        "camera_and_depth": {
+          "shot_scale": "environmental wide",
+          "virtual_lens_mm_equivalent": 28,
+          "position_and_axis": "Boat-relative wide or shore viewpoint retaining both silhouettes",
+          "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+        },
+        "framing": {
+          "foreground": "Wake",
+          "midground": "vessel and skier",
+          "background": "calm swamp horizon",
+          "focal_hierarchy": "Mandatory second folio and quiet result",
+          "text_safe_region": "lower score band"
+        },
+        "continuity": {
+          "state_in_out": "Selected Mud win via separate caption; no race or confrontation",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Wake dissolving across water",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          },
+          {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Included in proposed visual edit; independently review before selection."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Doug Chiang",
+          "domain": "production_design",
+          "shot_check": "Match the exact owner-supplied 1975 MasterCraft Stars and Stripes photo in every visible hull, windshield and graphics appearance; one vessel only. Do not guess colorway.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Dylan Cole",
+          "domain": "environment_design",
+          "shot_check": "Keep launch bank, tree line, open reach and sun gap in consistent spatial relationships; no new mapped route or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Joe Letteri",
+          "domain": "character_vfx",
+          "shot_check": "Mud remains a four-legged hound with recognizable head/forebody, not humanized; Jedi remains human. Actual reference and anatomy checks required.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "domain": "costume",
+          "shot_check": "Jedi hood and waterside costume consistent; no championship belt, visible saber in ski pose or altered Mud collar/chain.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "domain": "performance",
+          "shot_check": "Invitation and willing participation read as companionship. No invented owner feelings, racing rivalry, injury or humiliation.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "domain": "stunt_blocking",
+          "shot_check": "Non-dangerous observational stills, no operational boating or stunt instructions; Mud's helm posture must be visually credible without invented hands.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "James Baxter",
+          "domain": "pose_silhouette",
+          "shot_check": "At 390px, separate Mud, boat and Jedi; distinguish pilot and skier; never fuse bodies or silhouettes.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Frank Masi",
+          "domain": "unit_stills",
+          "shot_check": "P28 invitation/launch and P29 ski relationship must read instantly; wider shots preserve context and composition room for copy. Do not substitute a quiet end still for skiing.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "John Knoll",
+          "domain": "vfx_pipeline",
+          "shot_check": "Bind one exact vessel source and consistent water/reflection layers; no generated exact model lettering, score or owner caption; actual renderer mount held.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "domain": "color_finishing",
+          "shot_check": "Cool thin mist and one golden dawn direction; keep actual vessel palette reference-bound, avoid contradictory light or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "domain": "editing",
+          "shot_check": "Two page-leading frames only; selected 01 and 10. Other shots are alternate/insert coverage; no third published farewell or new event.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Randy Thom",
+          "domain": "sound_motion",
+          "shot_check": "Still reflection, visible wake, then flattening; implied atmosphere only, no audio asset or practical towing procedure.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-11",
+      "sequence_order": 11,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "water insert",
+        "virtual_lens_mm_equivalent": 85,
+        "position_and_axis": "From calm bank looking at fading wake",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Reflections re-form as wake flattens",
+      "composition": {
+        "foreground": "Ripple",
+        "midground": "reappearing tree lines",
+        "background": "mist",
+        "focal_hierarchy": "Quiet decrescendo insert",
+        "text_safe_region": "upper corner"
+      },
+      "continuity": {
+        "state_in_out": "After pass, no extra trip or departure",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Quiet decrescendo insert",
+      "implied_motion": "Ripple flattens",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Randy Thom"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "John Knoll",
+          "criterion": "One vessel source and consistent environment, reflections/wake believable; separate score overlay, no generated exact model label."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "criterion": "Gold/cool dawn, same direction and vessel palette as owner photo; no unsupported colorway."
+        },
+        {
+          "specialist": "Randy Thom",
+          "criterion": "Implied quiet water, wake and flattening reflection; no sound deliverable or dangerous stunt."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-11-ASSET",
+        "disposition": "SUPPORTING_STORY_FRAME",
+        "proposed_folio": "W13-P29",
+        "selected_panel": "W13-P29-V03",
+        "alternate_slot": null,
+        "planned_panel_rect_xywh": [
+          36,
+          1019,
+          498,
+          267
+        ],
+        "aspect_ratio": 1.8651685393258426,
+        "scene_subject": "Reflections re-form as wake flattens",
+        "camera_and_depth": {
+          "shot_scale": "water insert",
+          "virtual_lens_mm_equivalent": 85,
+          "position_and_axis": "From calm bank looking at fading wake",
+          "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+        },
+        "framing": {
+          "foreground": "Ripple",
+          "midground": "reappearing tree lines",
+          "background": "mist",
+          "focal_hierarchy": "Quiet decrescendo insert",
+          "text_safe_region": "upper corner"
+        },
+        "continuity": {
+          "state_in_out": "After pass, no extra trip or departure",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Ripple flattens",
+        "subject_reference_binding": [],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Included in proposed visual edit; independently review before selection."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Dylan Cole",
+          "domain": "environment_design",
+          "shot_check": "Keep launch bank, tree line, open reach and sun gap in consistent spatial relationships; no new mapped route or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Frank Masi",
+          "domain": "unit_stills",
+          "shot_check": "P28 invitation/launch and P29 ski relationship must read instantly; wider shots preserve context and composition room for copy. Do not substitute a quiet end still for skiing.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "John Knoll",
+          "domain": "vfx_pipeline",
+          "shot_check": "Bind one exact vessel source and consistent water/reflection layers; no generated exact model lettering, score or owner caption; actual renderer mount held.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "domain": "color_finishing",
+          "shot_check": "Cool thin mist and one golden dawn direction; keep actual vessel palette reference-bound, avoid contradictory light or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "domain": "editing",
+          "shot_check": "Two page-leading frames only; selected 01 and 10. Other shots are alternate/insert coverage; no third published farewell or new event.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Randy Thom",
+          "domain": "sound_motion",
+          "shot_check": "Still reflection, visible wake, then flattening; implied atmosphere only, no audio asset or practical towing procedure.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-12",
+      "sequence_order": 12,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "wide quiet",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Shore-side observer with same cypress axis",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Host and guest remain near the same water after pass, without new action",
+      "composition": {
+        "foreground": "Reflected trees",
+        "midground": "boat and Jedi in scene depth",
+        "background": "mist",
+        "focal_hierarchy": "Alternate ending inset; skiing primary retained",
+        "text_safe_region": "lower score band"
+      },
+      "continuity": {
+        "state_in_out": "After selected second beat; no new page",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Alternate ending inset; skiing primary retained",
+      "implied_motion": "Stillness returning",
+      "cast": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Andy Serkis",
+        "Frank Masi",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Friendly invitation and quiet aftermath; Mud wins football, no race or combat added."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Two distinct page-leading frames: invitation/launch and wide ski/wake. Exact reference mounts held."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Exactly two folios; 15 coverage candidates are alternative/inset only, no separate third farewell."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Andy Serkis",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-12-ASSET",
+        "disposition": "SUPPORTING_STORY_FRAME",
+        "proposed_folio": "W13-P29",
+        "selected_panel": "W13-P29-V04",
+        "alternate_slot": null,
+        "planned_panel_rect_xywh": [
+          546,
+          1019,
+          498,
+          267
+        ],
+        "aspect_ratio": 1.8651685393258426,
+        "scene_subject": "Host and guest remain near the same water after pass, without new action",
+        "camera_and_depth": {
+          "shot_scale": "wide quiet",
+          "virtual_lens_mm_equivalent": 50,
+          "position_and_axis": "Shore-side observer with same cypress axis",
+          "lens_rationale": "Preserve readable relational perspective and character separation."
+        },
+        "framing": {
+          "foreground": "Reflected trees",
+          "midground": "boat and Jedi in scene depth",
+          "background": "mist",
+          "focal_hierarchy": "Alternate ending inset; skiing primary retained",
+          "text_safe_region": "lower score band"
+        },
+        "continuity": {
+          "state_in_out": "After selected second beat; no new page",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Stillness returning",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          },
+          {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Included in proposed visual edit; independently review before selection."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Andy Serkis",
+          "domain": "performance",
+          "shot_check": "Invitation and willing participation read as companionship. No invented owner feelings, racing rivalry, injury or humiliation.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "domain": "editing",
+          "shot_check": "Two page-leading frames only; selected 01 and 10. Other shots are alternate/insert coverage; no third published farewell or new event.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-13",
+      "sequence_order": 13,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "RESERVE_ONLY",
+      "core": false,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium two-shot",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Near launch after pass only if source staging permits",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Jedi's request for another run conveyed by expression, not real quote",
+      "composition": {
+        "foreground": "Water edge",
+        "midground": "hooded Jedi and Mud",
+        "background": "boat",
+        "focal_hierarchy": "Reserve humor callback",
+        "text_safe_region": "lower strip"
+      },
+      "continuity": {
+        "state_in_out": "No extra narrative beat; optional inset only",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Reserve humor callback",
+      "implied_motion": "Relaxed pose",
+      "cast": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+          "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+          "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+          "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+          "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Andy Serkis",
+        "James Baxter",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Friendly invitation and quiet aftermath; Mud wins football, no race or combat added."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Boat and skier distinct in portrait; Mud visible at helm without anthropomorphic hands; no fused silhouettes."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Exactly two folios; 15 coverage candidates are alternative/inset only, no separate third farewell."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Ngila Dickson",
+        "Andy Serkis",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-13-ASSET",
+        "disposition": "ALTERNATE_COVERAGE_NOT_IN_DEFAULT_EDIT",
+        "proposed_folio": "W13-P29",
+        "selected_panel": null,
+        "alternate_slot": "W13-P29-V01",
+        "planned_panel_rect_xywh": [
+          36,
+          196,
+          1008,
+          309
+        ],
+        "aspect_ratio": 3.262135922330097,
+        "scene_subject": "Jedi's request for another run conveyed by expression, not real quote",
+        "camera_and_depth": {
+          "shot_scale": "medium two-shot",
+          "virtual_lens_mm_equivalent": 50,
+          "position_and_axis": "Near launch after pass only if source staging permits",
+          "lens_rationale": "Preserve readable relational perspective and character separation."
+        },
+        "framing": {
+          "foreground": "Water edge",
+          "midground": "hooded Jedi and Mud",
+          "background": "boat",
+          "focal_hierarchy": "Reserve humor callback",
+          "text_safe_region": "lower strip"
+        },
+        "continuity": {
+          "state_in_out": "No extra narrative beat; optional inset only",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Relaxed pose",
+        "subject_reference_binding": [
+          {
+            "character_id": "CHAR-BOBBY-MITCHELL",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-BOBBY-MITCHELL.png",
+            "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+            "registered_primary_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+            "primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          },
+          {
+            "character_id": "CHAR-JAKE-KALOPER",
+            "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-JAKE-KALOPER.png",
+            "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+            "registered_primary_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+            "primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+            "provider_mount": false,
+            "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+          }
+        ],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Retain as genuine coverage option or inset. A changed panel order, cast or protected narrative beat requires documented editorial adaptation; no automatic additional folio."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Ngila Dickson",
+          "domain": "costume",
+          "shot_check": "Jedi hood and waterside costume consistent; no championship belt, visible saber in ski pose or altered Mud collar/chain.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "domain": "performance",
+          "shot_check": "Invitation and willing participation read as companionship. No invented owner feelings, racing rivalry, injury or humiliation.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "domain": "editing",
+          "shot_check": "Two page-leading frames only; selected 01 and 10. Other shots are alternate/insert coverage; no third published farewell or new event.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-14",
+      "sequence_order": 14,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "RESERVE_ONLY",
+      "core": false,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "environmental still",
+        "virtual_lens_mm_equivalent": 35,
+        "position_and_axis": "Water-level observer matching opening reflection",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Cypress reflection at quiet close",
+      "composition": {
+        "foreground": "Reflection",
+        "midground": "lily margin",
+        "background": "trees",
+        "focal_hierarchy": "Reserve environmental motif",
+        "text_safe_region": "upper mist"
+      },
+      "continuity": {
+        "state_in_out": "No additional location or departure",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Reserve environmental motif",
+      "implied_motion": "Nearly motionless water",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Dylan Cole",
+        "Frank Masi",
+        "Randy Thom"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Keep cypress fringe, lily margin, quiet open channel and raised bank in the same Southern Wetlands; no new Atlas route."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Two distinct page-leading frames: invitation/launch and wide ski/wake. Exact reference mounts held."
+        },
+        {
+          "specialist": "Randy Thom",
+          "criterion": "Implied quiet water, wake and flattening reflection; no sound deliverable or dangerous stunt."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Jill Bogdanowicz",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-14-ASSET",
+        "disposition": "ALTERNATE_COVERAGE_NOT_IN_DEFAULT_EDIT",
+        "proposed_folio": "W13-P29",
+        "selected_panel": null,
+        "alternate_slot": "W13-P29-V01",
+        "planned_panel_rect_xywh": [
+          36,
+          196,
+          1008,
+          309
+        ],
+        "aspect_ratio": 3.262135922330097,
+        "scene_subject": "Cypress reflection at quiet close",
+        "camera_and_depth": {
+          "shot_scale": "environmental still",
+          "virtual_lens_mm_equivalent": 35,
+          "position_and_axis": "Water-level observer matching opening reflection",
+          "lens_rationale": "Preserve readable relational perspective and character separation."
+        },
+        "framing": {
+          "foreground": "Reflection",
+          "midground": "lily margin",
+          "background": "trees",
+          "focal_hierarchy": "Reserve environmental motif",
+          "text_safe_region": "upper mist"
+        },
+        "continuity": {
+          "state_in_out": "No additional location or departure",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Nearly motionless water",
+        "subject_reference_binding": [],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Retain as genuine coverage option or inset. A changed panel order, cast or protected narrative beat requires documented editorial adaptation; no automatic additional folio."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Dylan Cole",
+          "domain": "environment_design",
+          "shot_check": "Keep launch bank, tree line, open reach and sun gap in consistent spatial relationships; no new mapped route or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "domain": "color_finishing",
+          "shot_check": "Cool thin mist and one golden dawn direction; keep actual vessel palette reference-bound, avoid contradictory light or snow.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Randy Thom",
+          "domain": "sound_motion",
+          "shot_check": "Still reflection, visible wake, then flattening; implied atmosphere only, no audio asset or practical towing procedure.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-B-15",
+      "sequence_order": 15,
+      "folio_id": "W13-P29",
+      "existing_candidate_id": "W13-B-02",
+      "coverage_role": "RESERVE_ONLY",
+      "core": false,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "wide",
+        "virtual_lens_mm_equivalent": 35,
+        "position_and_axis": "Same launch bank, no practical boating steps",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Boat rests in same side-reach after outing",
+      "composition": {
+        "foreground": "Bank",
+        "midground": "same vessel",
+        "background": "cypress",
+        "focal_hierarchy": "Reserve continuity test only",
+        "text_safe_region": "upper mist"
+      },
+      "continuity": {
+        "state_in_out": "Optional reset still, not third scene; exact photo required",
+        "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+        "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+        "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+      },
+      "reader_job": "Reserve continuity test only",
+      "implied_motion": "Quiet reflection",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Doug Chiang",
+        "John Knoll",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-B",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Exact owner-specified MasterCraft, launch bank and one boat; no invented colorway, dock infrastructure or permanent motorboat tech."
+        },
+        {
+          "specialist": "John Knoll",
+          "criterion": "One vessel source and consistent environment, reflections/wake believable; separate score overlay, no generated exact model label."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Exactly two folios; 15 coverage candidates are alternative/inset only, no separate third farewell."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "SPECIFICATION_ONLY_NO_NEW_RENDER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "John Knoll",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true,
+      "visual_asset_spec": {
+        "asset_id": "SHOT-W13-B-15-ASSET",
+        "disposition": "ALTERNATE_COVERAGE_NOT_IN_DEFAULT_EDIT",
+        "proposed_folio": "W13-P29",
+        "selected_panel": null,
+        "alternate_slot": "W13-P29-V01",
+        "planned_panel_rect_xywh": [
+          36,
+          196,
+          1008,
+          309
+        ],
+        "aspect_ratio": 3.262135922330097,
+        "scene_subject": "Boat rests in same side-reach after outing",
+        "camera_and_depth": {
+          "shot_scale": "wide",
+          "virtual_lens_mm_equivalent": 35,
+          "position_and_axis": "Same launch bank, no practical boating steps",
+          "lens_rationale": "Preserve readable relational perspective and character separation."
+        },
+        "framing": {
+          "foreground": "Bank",
+          "midground": "same vessel",
+          "background": "cypress",
+          "focal_hierarchy": "Reserve continuity test only",
+          "text_safe_region": "upper mist"
+        },
+        "continuity": {
+          "state_in_out": "Optional reset still, not third scene; exact photo required",
+          "sequence_axis": "Existing swamp parent only; raised launch bank, broad calm channel, cypress fringe and lily margins. One exact owner-referenced vessel; illustrative side-reach, no new navigable route or site promotion.",
+          "prop_lock": "1975 MasterCraft Stars and Stripes exact owner photograph required; same vessel/colorway across all shots; Mud personally at helm, quadruped, no invented hands; hooded beltless Jedi skiing, no saber on water. Reflection → wake → flattened reflection.",
+          "light_lock": "Cool thin dawn mist, gold reflection; same sunrise direction throughout; no snow, open ocean or artificial night shift."
+        },
+        "implied_motion": "Quiet reflection",
+        "subject_reference_binding": [],
+        "asset_instruction": "Develop this precise cinematic still as its own future visual asset, without page typography or fabricated text; match shared environment, actual source references and costume state. No generation authorized now.",
+        "alternate_rule": "Retain as genuine coverage option or inset. A changed panel order, cast or protected narrative beat requires documented editorial adaptation; no automatic additional folio."
+      },
+      "individual_specialist_test_bindings": [
+        {
+          "specialist": "Doug Chiang",
+          "domain": "production_design",
+          "shot_check": "Match the exact owner-supplied 1975 MasterCraft Stars and Stripes photo in every visible hull, windshield and graphics appearance; one vessel only. Do not guess colorway.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "John Knoll",
+          "domain": "vfx_pipeline",
+          "shot_check": "Bind one exact vessel source and consistent water/reflection layers; no generated exact model lettering, score or owner caption; actual renderer mount held.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "domain": "editing",
+          "shot_check": "Two page-leading frames only; selected 01 and 10. Other shots are alternate/insert coverage; no third published farewell or new event.",
+          "rejection": "Fail if visible or source evidence contradicts this criterion; unresolved evidence stays HOLD.",
+          "evidence": "Future selected raster, region and exact hash; no PASS yet."
+        }
+      ],
+      "all_twelve_scene_lenses_remain_required": true
+    }
+  ],
+  "checks": {
+    "exact_15_shot_contracts": true,
+    "all_shots_have_visual_asset_spec": true,
+    "all_folios_present": true,
+    "all_original_primaries_retained": true,
+    "all_source_copy_exact": true,
+    "all_score_data_unchanged": true,
+    "all_lenses_retained": true,
+    "all_specialist_bindings_retained": true,
+    "all_panels_in_source_folio": true,
+    "all_panels_in_bounds_and_nonoverlapping": true,
+    "all_panels_unique": true,
+    "no_cast_variations_selected": true,
+    "two_swamp_pages": true,
+    "all_held": true
+  },
+  "totals": {
+    "folios": 2,
+    "individual_shot_specs": 15,
+    "proposed_panel_assets": 8,
+    "alternates": 7,
+    "multipanel_folios": 2,
+    "individual_specialist_test_bindings": 79
+  },
+  "remaining": "Independent editorial/Fact Lock, exact reference mounts, Atlas and technology approval, current issue authority and actual image acceptance remain held."
+}

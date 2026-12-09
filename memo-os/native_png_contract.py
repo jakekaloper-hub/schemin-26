@@ -10,7 +10,9 @@ class NativePNGError(ValueError):
     pass
 
 def validate_png(path):
-    data = Path(path).read_bytes()
+    return validate_png_bytes(Path(path).read_bytes())
+
+def validate_png_bytes(data):
     if not data.startswith(SIGNATURE):
         raise NativePNGError("NOT_PNG")
     offset = 8
