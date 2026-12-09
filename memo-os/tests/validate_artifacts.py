@@ -36,12 +36,21 @@ def inspect(manifest, manifest_path):
             errors.append(f"{label}: file missing: {value}")
             return None
         return path
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from reader_handoff import applies, check_assembly
     pdf = checked_path(manifest.get("pdf_path"), "PDF")
     pages = manifest.get("pages", [])
     expected = manifest.get("expected_pages")
+    assembly = None
     if pdf:
         if sha256(pdf) != manifest.get("published_artifact_sha256"):
             errors.append("PDF: actual SHA256 differs from manifest")
+        if applies(manifest.get("week"), manifest.get("season", 2026)):
+            try:
+                assembly = check_assembly(manifest, base, pdf)
+            except (OSError, TypeError, ValueError) as exc:
+                errors.append(f"PDF reader handoff: {exc}")
         try:
             document = fitz.open(pdf)
             if document.needs_pass or not document.is_pdf:
@@ -51,6 +60,17 @@ def inspect(manifest, manifest_path):
             else:
                 for i in range(document.page_count):
                     sheet = document.load_page(i)
+                    if assembly:
+                        images = sheet.get_image_info(xrefs=True)
+                        if (sheet.rect != fitz.Rect(0, 0, 540, 960) or sheet.rotation
+                                or len(images) != 1 or not images[0]["xref"]
+                                or images[0]["width"] != 1080 or images[0]["height"] != 1920):
+                            errors.append(f"PDF page {i+1}: reader page geometry or image mismatch")
+                        else:
+                            raw = document.xref_stream_raw(images[0]["xref"])
+                            expected_image = assembly["pages"][i]["embedded_jpeg_sha256"]
+                            if hashlib.sha256(raw).hexdigest() != expected_image:
+                                errors.append(f"PDF page {i+1}: embedded reader image mismatch")
                     if sheet.rect.width <= 0 or sheet.rect.height <= 0:
                         errors.append(f"PDF page {i+1}: invalid dimensions")
                     # Render at phone-like width to check ability to process
