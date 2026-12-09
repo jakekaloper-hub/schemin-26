@@ -66,8 +66,20 @@ class EnvironmentReferencePhase3Tests(unittest.TestCase):
             self.assertEqual(actual,expected,loc["id"])
 
     def test_candidate_store_unchanged(self):
-        c=self.load("world/data/atlas_location_candidates.json")
-        self.assertEqual(len(c["candidates"]),48)
+        path=ROOT/"world/data/atlas_location_candidates.json"
+        before=path.read_bytes()
+        candidates=json.loads(before)["candidates"]
+        ids=[row["id"] for row in candidates]
+        self.assertEqual(len(ids),len(set(ids)))
+        rhino="CAND-W13-TDS-RHINOS-HOLD"
+        self.assertEqual(len([cid for cid in ids if cid != rhino]),48)
+        if rhino in ids:
+            row=next(row for row in candidates if row["id"]==rhino)
+            self.assertEqual(row["lifecycle_status"],"FUTURE_UNLOCK_CANDIDATE")
+            self.assertIn("memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",row["source_provenance"])
+        for loc in self.load("world/data/locations.json")["locations"]:
+            self.assertEqual(resolve_environment_reference(loc["id"])["status"],"CURRENT_ENVIRONMENT_REFERENCE_RESOLVED")
+        self.assertEqual(path.read_bytes(),before)
 
 if __name__=="__main__":
     unittest.main(verbosity=2)
