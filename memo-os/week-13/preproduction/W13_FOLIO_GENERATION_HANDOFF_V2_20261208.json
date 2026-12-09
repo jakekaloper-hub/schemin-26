@@ -4133,18 +4133,10 @@
           }
         ],
         "owner_prop_reference": {
-          "file_id": "file_0000000048cc81f58c5a0e61daf0163f",
-          "filename": "ss-1.jpeg",
-          "registered_sha256": "da27de6a526fab528e5c6590c27f3370d7fdeb3fc3690a2360f582cd409cd99b",
-          "state": "EXACT_OWNER_PHOTO_VISUALLY_READ_FROM_REGISTERED_PROJECT_FILE_HANDLE",
-          "registered_original_geometry": [
-            7319,
-            4708
-          ],
-          "registered_original_encoding": "WebP",
-          "visual_requirements": "White low-profile ski boat hull; broad navy band with large white stars, thin red and white border stripes, distinctive white vintage block-letter MASTER CRAFT on aft star band (not cursive script); blue-and-white deck and upholstery, low curved white-framed wraparound windshield, central engine cover and upright chrome ski pylon. No guessed hull, graphics or colors. Source photograph governs.",
-          "fresh_raw_sha256_recomputed": false,
-          "provider_mount_proven": false
+          "registry_key": "feature_b_boat",
+          "required_file_id": "file_0000000048cc81f58c5a0e61daf0163f",
+          "visual_readback": "AVAILABLE",
+          "provider_mount": "UNPROVEN"
         }
       }
     },
@@ -4359,18 +4351,10 @@
           }
         ],
         "owner_prop_reference": {
-          "file_id": "file_0000000048cc81f58c5a0e61daf0163f",
-          "filename": "ss-1.jpeg",
-          "registered_sha256": "da27de6a526fab528e5c6590c27f3370d7fdeb3fc3690a2360f582cd409cd99b",
-          "state": "EXACT_OWNER_PHOTO_VISUALLY_READ_FROM_REGISTERED_PROJECT_FILE_HANDLE",
-          "registered_original_geometry": [
-            7319,
-            4708
-          ],
-          "registered_original_encoding": "WebP",
-          "visual_requirements": "White low-profile ski boat hull; broad navy band with large white stars, thin red and white border stripes, distinctive white vintage block-letter MASTER CRAFT on aft star band (not cursive script); blue-and-white deck and upholstery, low curved white-framed wraparound windshield, central engine cover and upright chrome ski pylon. No guessed hull, graphics or colors. Source photograph governs.",
-          "fresh_raw_sha256_recomputed": false,
-          "provider_mount_proven": false
+          "registry_key": "feature_b_boat",
+          "required_file_id": "file_0000000048cc81f58c5a0e61daf0163f",
+          "visual_readback": "AVAILABLE",
+          "provider_mount": "UNPROVEN"
         }
       }
     },
@@ -5683,7 +5667,7 @@
     "W13-P10"
   ],
   "current_reference_recovery": {
-    "status": "12_OF_12_HISTORIC_FULL_RESOLUTION_GIT_BLOBS_RECOVERED_CURRENT_AUTHORITY_AND_PROVIDER_MOUNT_NOT_CLAIMED",
+    "status": "12_OF_12_HISTORIC_FULL_RESOLUTION_SOURCE_BYTES_REHASHED_CURRENT_AUTHORITY_AND_PROVIDER_MOUNT_NOT_CLAIMED",
     "source_commit": "a0cf1872d6fa1c122d0345479735473361e5fbac",
     "source_registry_blob": "38883f5d3b68294adb3f77a3dcdc7fbd986125dd",
     "current_source_registry_blob": "d82119c4e18459f622fae321e290fafecfe0ffd7",
@@ -5698,7 +5682,7 @@
         "archived_receipt_sha256": "462e5d6517b5653458c8d32c20692e94d037b134de7aac18325c1af41647eefc",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -5721,7 +5705,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "462e5d6517b5653458c8d32c20692e94d037b134de7aac18325c1af41647eefc",
+        "observed_archived_byte_count": 3069667,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-BEN-WHIPPLE",
@@ -5731,7 +5718,7 @@
         "archived_receipt_sha256": "291cdcdb8cb7504f66b556208c774d88dec0979e6fe25c68783b272541c63f70",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -5754,7 +5741,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "291cdcdb8cb7504f66b556208c774d88dec0979e6fe25c68783b272541c63f70",
+        "observed_archived_byte_count": 2726102,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-KEVIN-ZEEK",
@@ -5764,7 +5754,7 @@
         "archived_receipt_sha256": "4752363b8e55dabd530caf74bdeb2da4feaee3870377d96c3c7f5eac7027f32c",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -5787,7 +5777,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "4752363b8e55dabd530caf74bdeb2da4feaee3870377d96c3c7f5eac7027f32c",
+        "observed_archived_byte_count": 2720659,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-MANNING-WELTY",
@@ -5797,7 +5790,7 @@
         "archived_receipt_sha256": "b5b0b10e06cf0598bdc9e3501c170d14529bdb4dee31f8ee3453a40048a6099c",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -5820,7 +5813,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "b5b0b10e06cf0598bdc9e3501c170d14529bdb4dee31f8ee3453a40048a6099c",
+        "observed_archived_byte_count": 2950604,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-DAVID-BABB",
@@ -5830,7 +5826,7 @@
         "archived_receipt_sha256": "33e70a9208b47692d9d883707236a2b3a670629e0cb3b3f84c61eacff20fea37",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -5853,7 +5849,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "33e70a9208b47692d9d883707236a2b3a670629e0cb3b3f84c61eacff20fea37",
+        "observed_archived_byte_count": 2477087,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-ZACH-WILSON",
@@ -5863,7 +5862,7 @@
         "archived_receipt_sha256": "5ff6fc4fc0b2f37d76bbab8651400478e37a709418867b0fd111c993762f9eda",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -5886,7 +5885,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "5ff6fc4fc0b2f37d76bbab8651400478e37a709418867b0fd111c993762f9eda",
+        "observed_archived_byte_count": 2845619,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-JAKE-KALOPER",
@@ -5896,7 +5898,7 @@
         "archived_receipt_sha256": "cc35af31973f2a35fe0231a269923234185f9908a67545d2b2e1190d052ad9a1",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -5919,7 +5921,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "cc35af31973f2a35fe0231a269923234185f9908a67545d2b2e1190d052ad9a1",
+        "observed_archived_byte_count": 3187845,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-BRANDON-PRYOR",
@@ -5929,7 +5934,7 @@
         "archived_receipt_sha256": "17ee4bcfcd774ac649ca96df01522f16d7c4fd626f9bdd047faefa3a4d381319",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -5952,7 +5957,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "17ee4bcfcd774ac649ca96df01522f16d7c4fd626f9bdd047faefa3a4d381319",
+        "observed_archived_byte_count": 3412016,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
@@ -5962,7 +5970,7 @@
         "archived_receipt_sha256": "535d984397cd7aeeda0b83b652d35b4975fd4c0f6c52230174201720ec41a655",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -5985,7 +5993,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "535d984397cd7aeeda0b83b652d35b4975fd4c0f6c52230174201720ec41a655",
+        "observed_archived_byte_count": 2743466,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-WILSON-LOOK",
@@ -5995,7 +6006,7 @@
         "archived_receipt_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
         "source_role": "HISTORICALLY_APPROVED_VERSION_CURRENT_AUTHORITY_RECONCILIATION_REQUIRED",
         "current_approved_presentation": {
@@ -6017,7 +6028,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+        "observed_archived_byte_count": 2209166,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-PHILLIP-PITTS",
@@ -6027,7 +6041,7 @@
         "archived_receipt_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
         "source_role": "EXACT_CURRENT_PRIMARY_RECEIPT_MATCH",
         "current_approved_presentation": {
@@ -6050,7 +6064,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "observed_archived_byte_count": 200005,
+        "archived_receipt_byte_match": true
       },
       {
         "character_id": "CHAR-AUSTIN-BYARS",
@@ -6060,7 +6077,7 @@
         "archived_receipt_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
         "archived_receipt_approval": "APPROVED",
         "git_blob_readback_matches": true,
-        "fresh_sha256_recomputed": false,
+        "fresh_sha256_recomputed": true,
         "current_primary_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
         "source_role": "EXACT_CURRENT_PRIMARY_RECEIPT_MATCH",
         "current_approved_presentation": {
@@ -6083,7 +6100,10 @@
         },
         "actual_renderer_mount": null,
         "actual_subject_binding": null,
-        "current_primary_promotion": false
+        "current_primary_promotion": false,
+        "observed_archived_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+        "observed_archived_byte_count": 238145,
+        "archived_receipt_byte_match": true
       }
     ],
     "limit": "Do not treat historical source version as a current authority promotion. No provider mount or subject binding claimed. DK old bipedal source remains barred. Exact owner MasterCraft photo is not in this character archive.",
@@ -6244,6 +6264,29 @@
       "visual_handles_read": 12,
       "boat_visual_handle_read": true,
       "provider_mounts_verified": 0
+    },
+    "verification": {
+      "date": "2026-12-09",
+      "method": "Retrieved exact immutable GitHub base64 blobs, decoded raw bytes and recomputed SHA-256 with known-answer self-test; 12/12 archived receipt and Git blob matches.",
+      "source_role_changes": 0,
+      "provider_mounts": 0
+    },
+    "feature_b_boat": {
+      "file_id": "file_0000000048cc81f58c5a0e61daf0163f",
+      "name": "ss-1.jpeg",
+      "registered_sha256": "da27de6a526fab528e5c6590c27f3370d7fdeb3fc3690a2360f582cd409cd99b",
+      "source": "W13_CURRENT_PREPRODUCTION_HANDOFF_V1.md December 7",
+      "visual_readback": "PASS_REGISTERED_IMAGE_VISUALLY_INSPECTED_2026-12-09",
+      "observed_file_metadata_bytes": 580802,
+      "visual_constraints": [
+        "White low-profile hull",
+        "Navy continuous band with white five-point stars bordered by thin red stripes",
+        "White period block-style Master Craft wordmark, not cursive",
+        "Low wraparound windshield with light frame",
+        "Blue and white foredeck and interior accents, white upholstery, central chrome pylon"
+      ],
+      "fresh_raw_byte_hash_verified": false,
+      "provider_mount_receipt": null
     }
   }
 }
