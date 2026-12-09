@@ -1,0 +1,337 @@
+{
+  "issue": "Schemin ’26 — Week 13",
+  "status": "user-designated approved PNG set; repository ingestion",
+  "date": "2026-12-09",
+  "reader_order_count": 28,
+  "source_folder": "~/Desktop/wk13",
+  "image_dimensions_pixels": {
+    "width": 941,
+    "height": 1672
+  },
+  "source_draft": "memo-os/week-13/preproduction/W13_NUMBERED_FOLIO_REVIEW_REGISTER_20261208.json",
+  "folio_reconciliation": "The 37-slot draft plan is represented here by 28 selected reader pages. A source_folio_refs list records a narrative mapping; a multi-folio reference indicates a combined page, not separate raster pages.",
+  "no_standalone_page_in_approved_set": [
+    "W13-P01 Cover",
+    "W13-P13 Leave them open",
+    "W13-P16 The celebration",
+    "W13-P35 State of Play"
+  ],
+  "combined_page_caveat": "P05, P06, P09, P32, and P34 are mapped to nearby or combined pages on visual review. Copy coverage of P13, P16, and P35 needs editorial reconciliation if the 37-folio plan remains controlling.",
+  "dimension_note": "Existing approved raster dimensions are 941 × 1672 pixels; the draft commission specifies 1080 × 1920 pixels. No image resampling was applied.",
+  "duplicate_excluded": "01F2589A-CE3F-4529-863C-7AF3B2031EBC 2.png is byte-identical to the selected scoreboard.",
+  "files": [
+    {
+      "reader_order": 1,
+      "file": "W13-F01-Opening-Drive.png",
+      "title": "Opening Drive",
+      "source_folio_refs": [
+        "W13-P02"
+      ],
+      "source_desktop_file": "7C9793D9-6523-4D59-8609-59B2C1A38D18.png",
+      "sha256": "8baea28a7ad786aecbb664c534974a36dc52000641f8f17fd8e0f21229942b02",
+      "bytes": 2872151
+    },
+    {
+      "reader_order": 2,
+      "file": "W13-F02-Scoreboard.png",
+      "title": "Scoreboard",
+      "source_folio_refs": [
+        "W13-P03"
+      ],
+      "source_desktop_file": "01F2589A-CE3F-4529-863C-7AF3B2031EBC.png",
+      "sha256": "f241a6b9a9cadc6a3985acdb810cdbc14d90841063d3ae8f659e86a9a6b8fa99",
+      "bytes": 2373655
+    },
+    {
+      "reader_order": 3,
+      "file": "W13-F03-The-Town-Before-the-Duel.png",
+      "title": "The town before the duel",
+      "source_folio_refs": [
+        "W13-P04",
+        "W13-P05",
+        "W13-P06"
+      ],
+      "source_desktop_file": "44B03277-F6F2-4A97-8A69-FDBB285E86B5.png",
+      "sha256": "44268f6f69d7f6d32489914cf04d127aa468790597ad4bbde5f3eb5fe9de2418",
+      "bytes": 2841222
+    },
+    {
+      "reader_order": 4,
+      "file": "W13-F04-The-Invitation-Refused.png",
+      "title": "The invitation refused",
+      "source_folio_refs": [
+        "W13-P07"
+      ],
+      "source_desktop_file": "279DABD8-2825-403A-93D7-16E7F66F7B44.png",
+      "sha256": "2363f79f967ec202da254f0999d3b38bb0418df9890d0875f02e7971c217677d",
+      "bytes": 2642837
+    },
+    {
+      "reader_order": 5,
+      "file": "W13-F05-A-Street-That-Belongs-to-Someone.png",
+      "title": "A street that belongs to someone",
+      "source_folio_refs": [
+        "W13-P08"
+      ],
+      "source_desktop_file": "1D157B78-D544-47D6-99F8-ABDAC8366693.png",
+      "sha256": "129ac123d931c57e6997f4efe47bf5a9ff38a21777bbc162c469ce62ccce344a",
+      "bytes": 2815797
+    },
+    {
+      "reader_order": 6,
+      "file": "W13-F06-The-Visitor-Stands.png",
+      "title": "The visitor stands",
+      "source_folio_refs": [
+        "W13-P09",
+        "W13-P10"
+      ],
+      "source_desktop_file": "5B18DB1F-3047-425B-B060-9D7DDE5CD004.png",
+      "sha256": "e8b400c5428ebcdf0161180e6a590759e4997186af82e456f37c59b3f57b42eb",
+      "bytes": 2874384
+    },
+    {
+      "reader_order": 7,
+      "file": "W13-F07-The-Names-on-the-Wall.png",
+      "title": "The names on the wall",
+      "source_folio_refs": [
+        "W13-P11"
+      ],
+      "source_desktop_file": "1039766A-02DB-489C-B58D-D20ED7E1E7CA.png",
+      "sha256": "04833ceba0eab61c220749ce8aa850ef4e347bec8e30d249ca18dfb9c27f59c6",
+      "bytes": 2777879
+    },
+    {
+      "reader_order": 8,
+      "file": "W13-F08-An-Unexpected-Visitor.png",
+      "title": "An unexpected visitor",
+      "source_folio_refs": [
+        "W13-P12"
+      ],
+      "source_desktop_file": "8001FC52-85D7-4CF1-B91B-C2713ADE7E5D.png",
+      "sha256": "fd30dbaa0b3a3071bfa1dc26fb3b25755eba551980c9166b2a8ea215a420c89e",
+      "bytes": 2672547
+    },
+    {
+      "reader_order": 9,
+      "file": "W13-F09-The-Present-Argument.png",
+      "title": "The present argument",
+      "source_folio_refs": [
+        "W13-P14"
+      ],
+      "source_desktop_file": "4279542B-67F4-4AB8-AB89-42393A20D083.png",
+      "sha256": "513efb4499fe6ecf826bb5b1e14f6d4afabd7f80bb465541b5d50b273f156c9a",
+      "bytes": 2730683
+    },
+    {
+      "reader_order": 10,
+      "file": "W13-F10-Put-It-Beside-It.png",
+      "title": "Put it beside it",
+      "source_folio_refs": [
+        "W13-P15"
+      ],
+      "source_desktop_file": "67D2FAEB-51A3-4636-9330-C4239EEB3114.png",
+      "sha256": "3e695b4b672b314ec8380c6b85ebf6c991fa37b44b2b5cb065113bc91c729509",
+      "bytes": 2732605
+    },
+    {
+      "reader_order": 11,
+      "file": "W13-F11-An-Unwelcome-Guest.png",
+      "title": "An unwelcome guest",
+      "source_folio_refs": [
+        "W13-P17"
+      ],
+      "source_desktop_file": "FC837625-E36B-4999-B34F-F06245369074.png",
+      "sha256": "2bb5f924cc6e585e240d923552a4f8e396e3857e21752b836762d7c9e31b92bf",
+      "bytes": 2863720
+    },
+    {
+      "reader_order": 12,
+      "file": "W13-F12-Not-the-Presents.png",
+      "title": "Not the presents",
+      "source_folio_refs": [
+        "W13-P18"
+      ],
+      "source_desktop_file": "A1D58C71-22B4-4786-9F2C-F380867C9025.png",
+      "sha256": "a9be14a678c77a288fe2d1b90f3c5f55e0f195d6a97307a826a027ff0df677d7",
+      "bytes": 2922696
+    },
+    {
+      "reader_order": 13,
+      "file": "W13-F13-The-Grinchs-Exit.png",
+      "title": "The Grinch's exit",
+      "source_folio_refs": [
+        "W13-P19"
+      ],
+      "source_desktop_file": "92E1B534-5BFA-4652-ACAA-7807E1897B45.png",
+      "sha256": "bf2db1df494641d5aba67d14df076e9333f828b5ba42d2b7f579edbd0751d035",
+      "bytes": 3760390
+    },
+    {
+      "reader_order": 14,
+      "file": "W13-F14-A-Chair-for-the-Visitor.png",
+      "title": "A chair for the visitor",
+      "source_folio_refs": [
+        "W13-P20"
+      ],
+      "source_desktop_file": "280EC884-F49E-4443-ABAC-2D8395901702.png",
+      "sha256": "0c63e76d9a6f5c05ad5eef093551f606ece6393e23811ffbe3160de99d66a378",
+      "bytes": 2742889
+    },
+    {
+      "reader_order": 15,
+      "file": "W13-F15-The-Clubhouse.png",
+      "title": "The clubhouse",
+      "source_folio_refs": [
+        "W13-P21"
+      ],
+      "source_desktop_file": "F4BADFE0-42C0-4E81-857E-0DFAAF2EE4DF.png",
+      "sha256": "a08626010a1a59ae50c8cb8f8c1b0801d6968fc3715d1aa34f31b1791687fe0f",
+      "bytes": 2755384
+    },
+    {
+      "reader_order": 16,
+      "file": "W13-F16-The-Chair-Moves.png",
+      "title": "The chair moves",
+      "source_folio_refs": [
+        "W13-P22"
+      ],
+      "source_desktop_file": "887B7B07-618C-47E7-A30C-24A069CB558D.png",
+      "sha256": "e24b454f85543edd25200ebbe7bee40120a2dac6f83ffbe1b32ab7c30a1e53e3",
+      "bytes": 2845948
+    },
+    {
+      "reader_order": 17,
+      "file": "W13-F17-Now-You-Can-Sit.png",
+      "title": "Now you can sit",
+      "source_folio_refs": [
+        "W13-P23"
+      ],
+      "source_desktop_file": "A030693D-D03D-4B25-A43B-DEDAD69F5E8D.png",
+      "sha256": "9b7fd221d41dde5cc3de8b7e213688e2722f22043694d8bd8d717917ca6e9142",
+      "bytes": 2834117
+    },
+    {
+      "reader_order": 18,
+      "file": "W13-F18-A-Costly-Arrival.png",
+      "title": "A costly arrival",
+      "source_folio_refs": [
+        "W13-P24"
+      ],
+      "source_desktop_file": "0308C53E-46CE-435F-9396-78A44B32906B.png",
+      "sha256": "0e15e6e97fe741f76b562fa20e0c9f10da028fd5f10a2f11f91f7394bb89200f",
+      "bytes": 2780686
+    },
+    {
+      "reader_order": 19,
+      "file": "W13-F19-The-Confrontation-at-the-Refuse-Yard.png",
+      "title": "The confrontation at the refuse yard",
+      "source_folio_refs": [
+        "W13-P25"
+      ],
+      "source_desktop_file": "7EE5BE7C-071B-4791-9884-B1675994F990.png",
+      "sha256": "f2fe1af27567caa786936d971a7912821696975eb3e55506b7fd7ec906e42226",
+      "bytes": 3705477
+    },
+    {
+      "reader_order": 20,
+      "file": "W13-F20-The-Reckoning-at-the-Loading-Terrace.png",
+      "title": "The reckoning at the loading terrace",
+      "source_folio_refs": [
+        "W13-P26"
+      ],
+      "source_desktop_file": "5C60BEF5-EDBA-44C2-B626-A90623AE60B4.png",
+      "sha256": "216bfa72d9d3a6023a52f557da5392103b38ed502480546622229abc4dc76a86",
+      "bytes": 3857392
+    },
+    {
+      "reader_order": 21,
+      "file": "W13-F21-The-Disposal.png",
+      "title": "The Disposal",
+      "source_folio_refs": [
+        "W13-P27"
+      ],
+      "source_desktop_file": "E7FB11F0-ADD3-4929-B999-C7F919815A79.png",
+      "sha256": "e63449a04c24abd28a1491a5a05093dadf9fd86d53599363373149f7bb72cbaa",
+      "bytes": 2835033
+    },
+    {
+      "reader_order": 22,
+      "file": "W13-F22-Before-the-Sun.png",
+      "title": "Before the Sun",
+      "source_folio_refs": [
+        "W13-P28"
+      ],
+      "source_desktop_file": "2F928FC9-02B6-4516-BEC3-63843143A2CA.png",
+      "sha256": "a6b321d027109180b24bd0e35abc44f673c502b3f25c4b78913d66e6fde01190",
+      "bytes": 3768710
+    },
+    {
+      "reader_order": 23,
+      "file": "W13-F23-One-Last-Slawski.png",
+      "title": "One Last Slawski",
+      "source_folio_refs": [
+        "W13-P29"
+      ],
+      "source_desktop_file": "70DBF778-7D21-4579-A3FF-FCE1FCECF3A4.png",
+      "sha256": "ea9bf704f820ccf3b9d2c7f290ae1f05d7a03202f6f7dc0d91b2b34ad0a4682b",
+      "bytes": 2815053
+    },
+    {
+      "reader_order": 24,
+      "file": "W13-F24-Sports-Desk.png",
+      "title": "Sports Desk",
+      "source_folio_refs": [
+        "W13-P30"
+      ],
+      "source_desktop_file": "1A9A5C9F-F983-4B34-9A68-823F4CB30DB0.png",
+      "sha256": "2a926474118b682c097a299a906466a03228cdf06b406bb36d8265866923a8d1",
+      "bytes": 3166042
+    },
+    {
+      "reader_order": 25,
+      "file": "W13-F25-The-Twelve.png",
+      "title": "The Twelve",
+      "source_folio_refs": [
+        "W13-P31",
+        "W13-P32"
+      ],
+      "source_desktop_file": "85991AD4-8C54-4E37-A7D0-99E64BCB7BED.png",
+      "sha256": "7b0232ef5b261bf8cef006d724a94e661c356f46b1ab5a27fc0d8c0af4a7915e",
+      "bytes": 3562753
+    },
+    {
+      "reader_order": 26,
+      "file": "W13-F26-Pittsys-Book-Final-Ledger.png",
+      "title": "Pittsy's Book — The Final Ledger",
+      "source_folio_refs": [
+        "W13-P33",
+        "W13-P34"
+      ],
+      "source_desktop_file": "704A86A0-85BC-4CD0-A378-98DC289BD175.png",
+      "sha256": "36330ef501c91afd1d00b689d43a2817756edea05023f065a8b6fd90fa3ff857",
+      "bytes": 2766513
+    },
+    {
+      "reader_order": 27,
+      "file": "W13-F27-The-Last-Road-to-the-Island.png",
+      "title": "The Last Road to the Island",
+      "source_folio_refs": [
+        "W13-P36"
+      ],
+      "source_desktop_file": "171E461D-C964-45FB-9950-324338144E9F.png",
+      "sha256": "1faad6e21a3093d82ded645af82d42ea155624b2b6c164700d2286ca9c954b11",
+      "bytes": 2607066
+    },
+    {
+      "reader_order": 28,
+      "file": "W13-F28-The-Final-Word.png",
+      "title": "The Final Word",
+      "source_folio_refs": [
+        "W13-P37"
+      ],
+      "source_desktop_file": "012902D8-4C81-44E3-8AD7-FFE6939CC398.png",
+      "sha256": "b70be41ecf1b683546cbb31f3d1e91b28fc2e9a5b373338517da4cefa638becd",
+      "bytes": 2937374
+    }
+  ]
+}
