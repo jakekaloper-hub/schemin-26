@@ -36,12 +36,20 @@ def inspect(manifest, manifest_path):
             errors.append(f"{label}: file missing: {value}")
             return None
         return path
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from reader_handoff import applies, check_assembly
     pdf = checked_path(manifest.get("pdf_path"), "PDF")
     pages = manifest.get("pages", [])
     expected = manifest.get("expected_pages")
     if pdf:
         if sha256(pdf) != manifest.get("published_artifact_sha256"):
             errors.append("PDF: actual SHA256 differs from manifest")
+        if applies(manifest.get("week"), manifest.get("season", 2026)):
+            try:
+                check_assembly(manifest, base, pdf)
+            except (OSError, TypeError, ValueError) as exc:
+                errors.append(f"PDF reader handoff: {exc}")
         try:
             document = fitz.open(pdf)
             if document.needs_pass or not document.is_pdf:

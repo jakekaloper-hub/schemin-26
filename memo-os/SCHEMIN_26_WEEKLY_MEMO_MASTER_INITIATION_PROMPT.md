@@ -237,6 +237,9 @@ Include actual Week 2 failure modes:
 For each, define whether to patch, regenerate, or rebuild.
 
 ## Final assembly and audit
+
+For new candidates from Week 13, production uses the [reader intake and assembly workflow](README.md#page-intake-and-reader-assembly-from-week-13) beginning with the first scene brief. Use the same approved reader slots for the phone proofs, PDF assembly, and release check.
+
 Require:
 
 - only approved page assets;

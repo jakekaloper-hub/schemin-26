@@ -1,8 +1,21 @@
 #!/usr/bin/env python3
 """Replay the proven W12 macOS export, without granting release authority."""
-import argparse, hashlib, json, os, re, struct, subprocess, tempfile, zlib
+import argparse, hashlib, json, os, re, struct, subprocess, sys, tempfile, zlib
 from pathlib import Path
 from native_png_contract import validate_png
+from reader_handoff import applies, reader_pages, selection
+
+
+# The release command and pre-assembly checks share the same validators.
+sys.path.insert(0, str(Path(__file__).resolve().parent / "tests"))
+from validate_character_provenance import validate_selected_page
+from validate_evidence import validate_playoff_tables
+
+
+def check_page_reviews(page, root):
+    errors = validate_selected_page(page, root)
+    require(not errors, " / ".join(errors))
+
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -36,7 +49,7 @@ def replay_dimensions(path):
     require(min(dims) > 0 and abs(dims[1] - dims[0]*16/9) / (dims[0]*16/9) <= 0.003, "WRONG_REPLAY_RATIO")
     return dims
 
-def page_lock_evidence(root, entry, week, folio, h):
+def page_lock_evidence(root, entry, week, folio, h, role=None):
     # Pre-assembly evidence, not a replacement for authenticated release review.
     ref=entry.get("page_lock_receipt")
     require(isinstance(ref,dict),"PAGE_LOCK_RECEIPT_REQUIRED")
@@ -49,6 +62,8 @@ def page_lock_evidence(root, entry, week, folio, h):
     lock=json.loads(raw)
     require(isinstance(lock,dict) and lock.get("page_state")=="LOCKED" and lock.get("week")==week
             and lock.get("folio")==folio and lock.get("page_sha256")==h,"PAGE_LOCK_RECEIPT_SCOPE_MISMATCH")
+    if role is not None:
+        require(lock.get("role") == role, "PAGE_LOCK_ROLE_MISMATCH")
     reviews=lock.get("review_receipts")
     require(isinstance(reviews,list),"PAGE_LOCK_REVIEWS_REQUIRED")
     scopes=set()
@@ -62,13 +77,44 @@ def page_lock_evidence(root, entry, week, folio, h):
         evidence=(root/relative).resolve()
         require(not relative.is_absolute() and evidence.is_relative_to(root) and evidence.is_file()
                 and sha(evidence)==review.get("evidence_sha256"),"PAGE_LOCK_REVIEW_EVIDENCE_MISMATCH")
+        if role is not None and "review_receipts" in entry:
+            recorded = [r for r in entry["review_receipts"] if isinstance(r, dict) and r.get("scope") == scope]
+            require(len(recorded) == 1 and
+                    {k: v for k, v in recorded[0].items() if k != "pdf_sha256"} ==
+                    {k: v for k, v in review.items() if k != "pdf_sha256"}, "PAGE_LOCK_REVIEW_CHANGED")
         scopes.add(scope)
     require(scopes=={"visual","mobile"},"PAGE_LOCK_REVIEWS_INCOMPLETE")
     return ref["sha256"]
 
+def load_reader_inputs(root, manifest, week, count):
+    require(manifest.get("expected_pages") == count, "WRONG_PAGE_COUNT")
+    root = root.resolve()
+    files, hashes = [], set()
+    pages = reader_pages(manifest)
+    errors = validate_playoff_tables(manifest, root)
+    require(not errors, " / ".join(errors))
+    for page in pages:
+        name = page.get("asset_path")
+        require(isinstance(name, str) and name and not Path(name).is_absolute(), "MISSING_OR_UNSAFE_SOURCE")
+        path = (root / name).resolve()
+        require(path.is_relative_to(root) and path.is_file(), "MISSING_OR_UNSAFE_SOURCE")
+        metadata = validate_png(path)
+        digest = sha(path)
+        require(digest == page.get("asset_sha256"), "SOURCE_HASH_MISMATCH")
+        require(digest not in hashes, "DUPLICATE_SOURCE_HASH")
+        hashes.add(digest)
+        folio = f"P{page['slot']:02d}"
+        page_lock_evidence(root, page, week, folio, digest, page.get("role"))
+        check_page_reviews(page, root)
+        files.append((path, digest, (metadata["width"], metadata["height"])))
+    return files
+
+
 def load_inputs(root, manifest, week, count, replay=False):
     require(type(week) is int and 1 <= week <= 18 and type(count) is int and 1 <= count <= 99, "INVALID_ISSUE")
     require(type(manifest.get("week")) is int and manifest["week"] == week, "WRONG_WEEK")
+    if not replay and applies(week, manifest.get("season", 2026)):
+        return load_reader_inputs(root, manifest, week, count)
     entries = manifest.get("selected")
     require(isinstance(entries, list) and len(entries) == count, "WRONG_PAGE_COUNT")
     require(not manifest.get("missing"), "MANIFEST_MISSING_PAGES")
@@ -150,7 +196,10 @@ def compile_issue(root, manifest_path, output, week, count, replay=False, limit=
     receipt=output.with_suffix(".receipt.json")
     require(not receipt.exists() and not receipt.is_symlink(),"RECEIPT_EXISTS")
     manifest_digest=sha(manifest_path)
-    files=load_inputs(root,json.loads(manifest_path.read_text()),week,count,replay)
+    manifest = json.loads(manifest_path.read_text())
+    if applies(week, manifest.get("season", 2026)) and not replay:
+        require(root.resolve() == manifest_path.resolve().parent, "USE_RELEASE_CANDIDATE_ROOT")
+    files=load_inputs(root,manifest,week,count,replay)
     with tempfile.TemporaryDirectory(prefix=".memo-export-",dir=output.parent) as d:
         scratch=Path(d);candidate=scratch/"compiled.pdf"
         attempts=[]
@@ -169,6 +218,10 @@ def compile_issue(root, manifest_path, output, week, count, replay=False, limit=
                 "historical_aspect_tolerance":0.003 if replay else 0,
                 "manifest_sha256":manifest_digest,"approval_evidence":"HISTORICAL_UNCERTIFIED" if replay else "STRUCTURALLY_BOUND_NOT_AUTHENTICATED","pdf_sha256":sha(candidate),"pdf_bytes":size,
                 "quality_attempts":attempts,"page_count":count,"pages":[{"folio":f"P{i:02d}","source":f.name,"sha256":h,"dimensions":list(dim),**row} for i,((f,h,dim),row) in enumerate(zip(files,rows),1)]}
+        if applies(week, manifest.get("season", 2026)) and not replay:
+            record["season"] = manifest.get("season", 2026)
+            record["issue_id"] = manifest.get("issue_id")
+            record["reader_selection"] = selection(manifest)
         temp_receipt=scratch/"receipt.json"
         temp_receipt.write_text(json.dumps(record,indent=2)+"\n")
         # Receipt first: interruption can leave an orphan receipt, never an unreceipted

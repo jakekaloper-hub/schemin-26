@@ -63,7 +63,7 @@ manual_approval_required:
 
 ## Forward native raster authority (effective 2026-10-28)
 
-All newly commissioned weekly memo pages, including Week 7 pages not yet approved and all subsequent issues, must be authored as **complete native 1080 × 1920 PNGs (9:16)**. This is the page master, not merely an export target. Preserve integrated editorial copy, score modules, character identity and scene framing. Reject 1024 × 1536 pages as new master candidates. Do not resize/stretch or crop historical 2:3 outputs and declare them compliant: regenerate/recompose into 9:16 or explicitly mark legacy-only. Preexisting published issues and immutable accepted source assets retain their historical geometry. The Commissioner remains responsible for any eventual PDF assembly. A page is not locked until actual PNG IHDR dimensions, mobile readability and human visual QA pass. See `memo-os/native_png_contract.py` for machine validation.
+All newly commissioned weekly memo pages, including Week 7 pages not yet approved and all subsequent issues, must be authored as **complete native 1080 × 1920 PNGs (9:16)**. This is the page master, not merely an export target. Preserve integrated editorial copy, score modules, character identity and scene framing. Reject 1024 × 1536 pages as new master candidates. Do not resize/stretch or crop historical 2:3 outputs and declare them compliant: regenerate/recompose into 9:16 or explicitly mark legacy-only. Preexisting published issues and immutable accepted source assets retain their historical geometry. Production prepares the reader PDF. The Commissioner retains the release decision. A page is not locked until actual PNG IHDR dimensions, mobile readability and human visual QA pass. See `memo-os/native_png_contract.py` for machine validation.
 
 ## State rules
 
@@ -87,3 +87,7 @@ Every contract must answer:
 - What does prose communicate that the image cannot show?
 
 If both answers are materially identical, return to composition/copy.
+
+## Week 13 reader handoff
+
+From the first proof, use the reader slots in the existing issue manifest. Stage each original PNG, review the generated phone proof, and select the exact approved revision in its slot. Follow the [intake and reader assembly commands](README.md#page-intake-and-reader-assembly-from-week-13).

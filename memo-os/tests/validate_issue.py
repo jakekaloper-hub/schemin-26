@@ -12,7 +12,11 @@ def validate(d):
     if len(set(assets))!=len(assets): errors.append("duplicate page asset")
     for p in pages:
         n=p.get("slot")
-        if p.get("printed_page")!=n: errors.append(f"page {n}: printed label mismatch")
+        if d.get("print_page_numbers") is False:
+            if p.get("printed_page") is not None:
+                errors.append(f"page {n}: printed label forbidden by commission")
+        elif p.get("printed_page") != n:
+            errors.append(f"page {n}: printed label mismatch")
         if not isinstance(p.get("asset_sha256"),str) or not re.fullmatch(r"[0-9a-fA-F]{64}",p["asset_sha256"]): errors.append(f"page {n}: missing SHA256")
         if p.get("role") not in {"RESULT","SETUP","ESCALATION","EDITORIAL","COVER"}: errors.append(f"page {n}: unknown page role")
         if p.get("role")=="RESULT":

@@ -9,6 +9,12 @@ class Gate(unittest.TestCase):
         d=good();d["pages"][0]["final_scores"]["A"]=11;self.assertTrue(validate(d))
     def test_bad_printed_number(self):
         d=good();d["pages"][0]["printed_page"]=17;self.assertTrue(validate(d))
+    def test_unprinted_reader_slots(self):
+        d = good()
+        d["print_page_numbers"] = False
+        self.assertTrue(any("printed label forbidden" in e for e in validate(d)))
+        d["pages"][0]["printed_page"] = None
+        self.assertEqual(validate(d), [])
     def test_missing_page(self):
         d=good();d["expected_pages"]=2;self.assertTrue(validate(d))
     def test_duplicate_art(self):
