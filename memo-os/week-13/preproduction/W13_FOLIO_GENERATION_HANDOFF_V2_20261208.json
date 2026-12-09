@@ -1,5 +1,5 @@
 {
-  "status": "V2_DIRECT_FOLIO_DISPATCH_PREPARED_EXISTING_RENDER_AUTHORITY_HELD",
+  "status": "V2_DISPATCH_RECONCILED_COMMISSIONER_REVISION_PENDING_EXISTING_RENDER_AUTHORITY_HELD",
   "date": "2026-12-08",
   "commission_sha256": "786e7ffae7a9fa29268613ee2a30d6523580c45d3164b1c8538ecc081da97bcb",
   "source_blobs": {
@@ -15,7 +15,7 @@
     "memo-os/week-13/publication-readiness/WEEK_13_12_CHARACTER_AUTHORITY_MATRIX.json": "5185624f30f23927b611b4bf6cbf56cf4320f16a"
   },
   "scope": "Source-bound operational instructions for the existing approved 37 folios. No changed commissioned copy, shots, identity, Atlas, or authority.",
-  "invocation": "Generate Pxx: retrieve exact current commission packet at packet_index and verify its commission/copy/intent/data hashes, then use selected assets and exact layout. Generate the complete native 1080x1920 folio after actual upstream authorization; no unsolicited draft PNG or isolated shot output. Intermediate asset work remains internal. User chooses and saves preferred completed folio; actual accepted raster QA and Page Lock remain mandatory.",
+  "invocation": "Generate Pxx: resolve the exact original V2 source packet and current Commissioner revision recorded here. Before renderer invocation require the existing governance/publication/week4_render_eligibility.py entrypoint to return PAGE_RENDER_ELIGIBLE for the exact accepted commission. Do not use the standalone historical prompt or abbreviated caption as the current final copy. Apply current no-pagination rule. If revised narrative or layout has not been accepted and bound, or source mounts/authority are missing, do not invoke renderer. After render, require existing native PNG byte check, final asset manifest, deterministic typesetting, actual 390px visual review and independent Page Lock. Do not display candidate as accepted.",
   "source_rules": "Use actual verified character sources and existing scene specialist contracts. No silent alternative, invented source, or generated data. P01 title and P02 independent motif option clarify existing source-mode choices, not an approved source or a new folio. No spending or final publication.",
   "inklings_source_review": [
     {
@@ -208,6 +208,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P01_GENERATION_PROMPT_V2.md",
         "blob": "62aedd17681f8c64194024b500d9de6514278ef9"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -242,6 +255,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P02_GENERATION_PROMPT_V2.md",
         "blob": "0bda6a4e8513207a136782f175768c6fe159b1d4"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -263,6 +289,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P03_GENERATION_PROMPT_V2.md",
         "blob": "81fe33f460a69fc457ca13b2ccb72d7423d11b24"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -323,6 +362,32 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P04_GENERATION_PROMPT_V2.md",
         "blob": "915549e342b213db9a0e88ca09a8d38252e94016"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P04",
+          "words": 138,
+          "narrative_blocks": [
+            "The morning began with chili.",
+            "In the Western Territories, that was no particular sign of trouble. Smoke rose from the food counter beside the stable. The Outlaw watched the pot, straightened a crooked menu board and looked along the main street toward the range. A hot dog lay wrapped on the counter beside a paper cup of chili cheese. The Dark Horse shifted in the enclosure beyond the stable door.",
+            "The village was not built to host a grand tournament. It existed because people needed a place to eat, repair their gear, draw water and wait for the road to improve. Its awnings were patched rather than matched. Its doors carried marks made by ordinary use. At this hour, the shadows of the buildings stretched across the street like long fingers.",
+            "Chili was glad of the ordinary noise."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -364,6 +429,35 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P05_GENERATION_PROMPT_V2.md",
         "blob": "b3608d6d235c15e8c358bfe89eec14cbf3502b71"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P05",
+          "words": 126,
+          "narrative_blocks": [
+            "His season had become a strange alternation: a victory followed by a defeat, a victory followed by a defeat. Twelve weeks had produced six of each. The latest loss had brought the table's bottom qualifying place uncomfortably close to the range outside his door.",
+            "He removed the lid from the pot and let the steam rise.",
+            "There had been an afternoon much earlier in the year when Red Leopards had put ninety-one points between them. It was the sort of margin that could become an anecdote for the winner and a whole season's unfinished business for the loser.",
+            "The Outlaw glanced at the road again.",
+            "“Save me one,” he told the counter attendant, nodding at the hot dog.",
+            "“Expecting company?”",
+            "“Not the sort that orders lunch.”"
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -424,6 +518,34 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P06_GENERATION_PROMPT_V2.md",
         "blob": "6e22fc4a15ac721316cc95caa5c50b5e93ba3b70"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P06",
+          "words": 228,
+          "narrative_blocks": [
+            "Red Leopards saw the village emerge from the dry haze long before anyone in the street could see him clearly.",
+            "He had not come dressed for the coast. The red predator wore a long dust jacket and a broad Stetson, its brim cutting a shadow over his amber eyes. The jacket shifted as he walked, revealing the dark rosettes of his coat. His white-handled holsters and the long gun carried across his back belonged to the Western dress of the encounter, not to a different identity.",
+            "Three defeats had followed his last victory. The previous week he had scored enough to win plenty of ordinary contests and still been beaten by more than forty points. The earlier season, when he had defeated this opponent by ninety-one, seemed a great distance away despite the fact that they were still within the same year.",
+            "The first storefront came into view. Red saw the food counter, the stable entrance and the Outlaw waiting beside the post.",
+            "He could still remember what it felt like to walk away from the first meeting with nothing left to prove. That was not the same as having nothing left to lose.",
+            "The dust settled around his boots. He looked at the Outlaw rather than the crowd. The last three defeats had taught him the difference between arriving with a reputation and leaving with a result."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -485,6 +607,40 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P07_GENERATION_PROMPT_V2.md",
         "blob": "831237162a3995ee84db056c339fa94d0721a1b7"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P07",
+          "words": 178,
+          "narrative_blocks": [
+            "The Outlaw lifted the brim of his hat.",
+            "“Figured you'd come back hungry.”",
+            "Red looked at the pot. “Not for lunch.”",
+            "Chili smiled. “You were more generous with the points last time.”",
+            "“Ninety-one.”",
+            "“Yeah. I can count.”",
+            "For a moment the exchange was ordinary league banter: the kind that outlasted a result and made the next one harder to forget. The Outlaw glanced toward the stable. The Dark Horse was already safely inside. The counter attendant gathered the remaining plates and withdrew with the other inhabitants into the sheltered side of the settlement.",
+            "The village fell quiet by degrees, as though someone had taken a hand off the world's volume.",
+            "Chili left his lunch on the counter.",
+            "Red stopped at the edge of the main street. Neither needed to explain the significance of the afternoon. The visitor had five wins. The host had six. Beyond the last two weeks lay the island, and there were only seven places in the contest that mattered.",
+            "“Let's see if you've got another one in you,” Chili said.",
+            "Red did not smile."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -527,6 +683,32 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P08_GENERATION_PROMPT_V2.md",
         "blob": "dc45ef3c06550c4e53744a173aa53894a6095460"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P08",
+          "words": 146,
+          "narrative_blocks": [
+            "The first dramatic exchange sent a shiver through the awnings. Dust rose beneath the low light, and a wooden sign swung on its hinge. The silence gave way to the chaos of a Western showdown: smoke drifting across the familiar street, empty crockery breaking, a wagon wheel settling crookedly against the trough.",
+            "The Outlaw moved through the haze with the red of his duster catching the sunlight. Across the street, Red's great silhouette appeared and disappeared among the shadows. The confrontation was no longer the clean, one-sided memory of Week 2. It belonged to the present, to two seasons that had taken their own difficult courses toward the same narrow opening.",
+            "At the counter, the untouched hot dog slipped from its paper wrapper onto the boards. A splash of chili marked the edge of the menu.",
+            "For the first time that morning, the Outlaw stopped smiling."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -605,6 +787,39 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P09_GENERATION_PROMPT_V2.md",
         "blob": "963ea88f1088d91f0742a836e85d6b3418a68b56"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P09",
+          "words": 251,
+          "narrative_blocks": [
+            "The village had been quiet when he opened the pot. Now a broken sign lay across the boards. There were people waiting for the street to become theirs again.",
+            "He looked toward the stable and then back toward his opponent.",
+            "The performance could wait.",
+            "Red saw the change in him. He had come expecting the man who could turn anything into a show. The Outlaw now looked like someone defending something less disposable than a joke.",
+            "For a beat neither moved. Dust and smoke crossed the distance between them.",
+            "The sun was lower now. The two figures stood at different ends of the same street, their Western costumes marked by dust, their silhouettes unmistakable.",
+            "The first meeting was not going to decide this one. The old margin could be written in a book; it could not make the next score appear.",
+            "The Outlaw's glance passed the food counter once more. Red fixed his amber eyes on the figure before him. In the empty street, the wind turned a scrap of wrapping paper over twice and carried it toward the trough.",
+            "The final exchange arrived like a hard cut in the afternoon.",
+            "When the dust began to settle, one character was standing.",
+            "The Outlaw had not simply surrendered the street. He had made the visitor earn every moment of silence. Red recognized that the afternoon had outgrown its audience. When the last answer arrived, it belonged to a rival who had found another chance rather than a man collecting an old debt."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -650,6 +865,39 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P10_GENERATION_PROMPT_V2.md",
         "blob": "c99f81699dcda35f57646239aad09bc30b351dda"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P10",
+          "words": 270,
+          "narrative_blocks": [
+            "From the ground, the Outlaw could see the sky between the buildings.",
+            "Above him stood Red Leopards, Stetson rim dark against the late sun, dust jacket hanging heavy. A pale curl of barrel smoke caught the light as the victorious predator looked down. The angle made him appear larger than the street, but he did not repeat the old number.",
+            "He had won again. That was enough for this moment.",
+            "Chili lay still for a beat, then propped himself up and looked toward the counter.",
+            "“You owe me a lunch,” he said.",
+            "Red lowered the long gun from the dramatic tableau and turned his gaze to the fallen sign. There were no more points to score in this encounter, and no reason to take the village with him.",
+            "“Put it on my tab.”",
+            "The Outlaw retrieved the bent sign and placed it against the counter. The visitor departed down the road in the same direction from which he had come. He had earned another live week, but there was still a meeting with Slob waiting at the end of the season.",
+            "Chili looked at the stable and the quiet street. His six wins remained six. His home remained his. He would have to face Duckhook next with rather less room for error.",
+            "Behind the counter, the pot was still warm.",
+            "The sign waited beside the counter. Chili could pick it up; Red could leave without taking the village with him. Their two six-win records now pointed toward different opponents. Red would visit the strongest scoring club in the realm; Chili would receive Duckhook. Neither could call the island home yet."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -729,6 +977,29 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P11_GENERATION_PROMPT_V2.md",
         "blob": "5af53e823abd483b75c4e30c91855fb021ee41ee"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P11",
+          "words": 51,
+          "narrative_blocks": [
+            "The morning's packet lay on the desk, sealed for Pittsy's Book. Behind it hung the oldest name in the archive: Pittsy's Rhino's. The newer crests had changed their shapes with the seasons. None had been crossed out. A clerk opened the shutters on the river mist and returned to the ledger."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -806,6 +1077,31 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P12_GENERATION_PROMPT_V2.md",
         "blob": "e758d83d99c05e019485ba6a5237ea42ddcb53bb"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P12",
+          "words": 67,
+          "narrative_blocks": [
+            "Then a red silhouette appeared above the estate.",
+            "“Is that Arsenal red?” the clerk asked.",
+            "The Snake did not need to look twice. He remembered the barber's chair and the score it had accompanied: 165.78–95.87. September had been an expensive afternoon. Two consecutive wins had brought him back into the race, and this time the Centaur would find him on ground that held more than a grudge."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -864,6 +1160,30 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P13_GENERATION_PROMPT_V2.md",
         "blob": "933a44e8c710fac7dac003d2992c1d67a7001444"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P13",
+          "words": 20,
+          "narrative_blocks": [
+            "The clerk reached for the shutters.",
+            "“Leave them open,” the Snake said. “The Book doesn't close because I have company.”"
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -923,6 +1243,31 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P14_GENERATION_PROMPT_V2.md",
         "blob": "e71bc611a2460981c40d0e4bf43256b8b7456e6a"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P14",
+          "words": 126,
+          "narrative_blocks": [
+            "From above, the Centaur could see the river estate. The triplane had made his arrival impossible to overlook. The first meeting had been a procession; he had every reason to remember it. But the figure in green and gold below had won twice in succession, and the next line in the ledger was still blank.",
+            "The bookmaker could price the contest. He could not write the result.",
+            "The clerk kept the old entry open. Above the grounds, the red silhouette had announced the visitor's confidence; below, the Snake refused to let September announce the result. The contest acquired a different balance, the kind that comes not from a single miraculous answer but from enough answers in succession. The estate and the records it housed remained intact."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1003,6 +1348,33 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P15_GENERATION_PROMPT_V2.md",
         "blob": "eacd2cc64f4d3b24d44b1cc80aa5d8a42d17dc6e"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P15",
+          "words": 105,
+          "narrative_blocks": [
+            "The clerk pointed at the old entry.",
+            "“Shall I cross it out?”",
+            "“No. Put this one beside it.”",
+            "The Snake watched the red silhouette recede beyond the stonework. The old defeat had not changed, and he had no desire to pretend otherwise. Both records now stood at seven wins. One Sunday remained; neither record established a final division title.",
+            "The Centaur had not lost his franchise or his place in the race. He had lost this afternoon. Seven wins apiece meant another week of business for both contenders. The Snake's separate decision to close Pittsy's Book did not close the archive or his championship campaign."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1063,6 +1435,31 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P16_GENERATION_PROMPT_V2.md",
         "blob": "9db6394b150afe9811a216ec3e463cfc8c5c889c"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P16",
+          "words": 143,
+          "narrative_blocks": [
+            "The storm had been invited to dinner, and for once it behaved.",
+            "Beyond the windows of the coastal lodge, the evening pressed against the shutters. Inside, ribbons hung from the branches of a Christmas tree. Light ran across the floor in warm pools, and El Niño, dressed in Santa's coat over his shifting storm-water form, was attempting the unfamiliar business of keeping an evening peaceful. The presents had been counted. The children had been asked to wait. There was a fire in the hearth and no football in the conversation.",
+            "For a character whose season had risen and fallen like the sea, this was a small triumph of order. Four victories in succession had carried him toward the race; two defeats had pushed him to its edge again. The house was not a scoreboard, though. Tonight he intended to keep it that way."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1140,6 +1537,34 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P17_GENERATION_PROMPT_V2.md",
         "blob": "14412d08ed68072b2058ae0355e2a563675a4322"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P17",
+          "words": 126,
+          "narrative_blocks": [
+            "The knock came precisely when the celebration had found its rhythm.",
+            "In the doorway stood a green-coated figure beneath a shadowed hood, two red eyes glowing in the darkness. Beneath the ridiculous disguise, metal caught the light: runes, old armor, and the unmistakable belt. His Majesty's Blood stepped inside as if invitation were a courtesy invented for other people.",
+            "“Season's greetings,” he said.",
+            "El Niño regarded the grin, the crooked cap and the belt. “You were not on the list.”",
+            "“I noticed.”",
+            "The guest placed an empty sack beside the presents. He had arrived with the best record position in the realm and the memory of the first meeting, when the storm had beaten him. He was not content to be a champion at a distance."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1239,6 +1664,33 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P18_GENERATION_PROMPT_V2.md",
         "blob": "d9247aaa9c41c0d3e6939df67e443e623654f264"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P18",
+          "words": 153,
+          "narrative_blocks": [
+            "El Niño ushered the family into the adjoining room. The doors closed on their surprise. Whatever happened next would belong to the two contestants, not the gathering.",
+            "The fire flickered. Beyond the glass, a pale flash of coastal weather was answered by the Belt Keeper's reflected armor. Santa lifted his head. The Grinch looked at the tree as though calculating the value of every ribbon.",
+            "“Not the presents,” El Niño said.",
+            "The champion bowed, with an expression that made the gesture considerably less reassuring.",
+            "The door to the adjoining room remained closed. The storm had no intention of giving the visitor an audience of children. A few ribbons and sheets of wrapping paper came loose as the two grown rivals confronted each other. The visitor's theatrical confidence found a result; the host's protective choice still held. The lights on the tree did not need to go out for the Belt Keeper to win."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1320,6 +1772,34 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P19_GENERATION_PROMPT_V2.md",
         "blob": "de33320e197124e41b74354b459df473deb034d6"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P19",
+          "words": 206,
+          "narrative_blocks": [
+            "When the contest was over, the decorations looked as though Christmas had been packed by somebody in a great hurry. A ribbon trailed from the Grinch's sack. The tree leaned, still lit, over an absurd heap of wrapping paper. In the adjoining doorway the family watched the grown-up spectacle with wide-eyed disbelief, safely clear of it.",
+            "The Belt Keeper paused on the porch, his championship belt shining incongruously beneath green fur. He had come to spoil the party, and his exit was as theatrical as his arrival. He left behind one enormous bow attached to an empty chair.",
+            "El Niño surveyed the room. He did not summon another storm. He straightened the tree, retrieved a surviving present, and turned to his family.",
+            "“We're having Christmas anyway.”",
+            "Outside, the champion vanished into the coastal night. Inside, the celebration resumed, considerably messier than before. The league could settle its own accounts; there were still lights on the tree.",
+            "HMB left the lodge with a fourth consecutive victory and a meeting with Chins ahead. El Niño had lost a contest, not the family celebration. There would be time to worry about The LLC later. For now, there was a crooked tree to straighten and a gift still worth opening."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1400,6 +1880,30 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P20_GENERATION_PROMPT_V2.md",
         "blob": "9d372038de3ce33d668436c36acbc400e5ed0f4a"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P20",
+          "words": 27,
+          "narrative_blocks": [
+            "The first thing Dr. Duckhook saw at the foothill camp was a chair set out for him.",
+            "The second was Slob on My Dobb standing beside it."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1461,6 +1965,33 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P21_GENERATION_PROMPT_V2.md",
         "blob": "6dbcafd5fca2db4f506e75af9c5a228ba1db9d55"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P21",
+          "words": 154,
+          "narrative_blocks": [
+            "“Thought you might want to sit down before this one,” the Frat Star said.",
+            "Duckhook looked at the chair, then at the host. “I generally prefer the clubhouse.”",
+            "They knew one another's company well enough that the invitation did not need an explanation. The Country Club of Jackson belonged to their shared social history; the score from the first meeting belonged very definitely to Slob. Back then, seventy-one points had separated the two. The weeks since had done something curious to that distance: they had erased it from the standings.",
+            "Slob had won four in succession. Duckhook had just recorded his highest score of the season. Both had eight wins. The Commonwealth's crowded summit was close enough to see, and there was not room on it for every boast.",
+            "The host stepped away from the chair. Duckhook adjusted his bucket hat. The old familiarity remained, but the afternoon was no longer a courtesy visit."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1543,6 +2074,33 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P22_GENERATION_PROMPT_V2.md",
         "blob": "05dd92f2d59f5ca82f6113061bab35e87d05831e"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P22",
+          "words": 200,
+          "narrative_blocks": [
+            "The yard opened around them. On one side stood the timber shelter; on the other, the rough training ground. Behind it the foothills lifted toward the winter sky. Slob's great heavyset silhouette belonged to the place as naturally as the weathered posts. Duckhook, bright white against the darker earth, looked absurdly out of place and perfectly at ease.",
+            "The first exchange rattled the gear rack. Slob glanced at the chair as though the seating arrangement still mattered. The next exchange sent it skidding into the yard. Slob laughed, and Duckhook answered with the expression of a golfer who had just been shown a bad lie.",
+            "The contest found its rhythm between the shelter and the open ground. There was force, and there was precision; neither seemed sufficient on its own. The watching camp fell quiet.",
+            "At last the chair came to rest.",
+            "The visitor had not come to accept the September result a second time without argument. He answered with the precision of someone accustomed to difficult lies. The host's advantage accumulated across the yard, as the chair moved from its original place and came to rest. Duckhook could still make a good contest; Slob made it an exceptional one."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1628,6 +2186,34 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P23_GENERATION_PROMPT_V2.md",
         "blob": "ce853c713afccbdea909f40260069b5c4c668ab7"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P23",
+          "words": 134,
+          "narrative_blocks": [
+            "Slob dragged the chair upright and set it where it had stood at the beginning. He looked down at Duckhook, who was already brushing dust from his golf outfit.",
+            "“Now you can sit.”",
+            "Duckhook inspected the chair as though it were a difficult green.",
+            "“Terrible service,” he said, and accepted a hand up.",
+            "The host's laughter carried across the foothills. The result belonged to him again, and the camp could enjoy it. The rivalry had not ended; their next meetings would find the same two characters on rather different ground.",
+            "The chair stayed at the camp. The next visitor would be Red Leopards, and Slob would have a fifth consecutive victory behind him. Duckhook could leave with his place in the seven safe on record; Chili would receive a contender, not a defeated mascot."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1708,6 +2294,31 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P24_GENERATION_PROMPT_V2.md",
         "blob": "8f6a7766931a197e80761ed5ee55cb80cb0f0635"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P24",
+          "words": 86,
+          "narrative_blocks": [
+            "The LLC arrived at the refuse yard looking as though it had purchased the afternoon.",
+            "Polished plates covered the familiar dark suit. The sunglasses remained; the briefcase rested in the crook of an armored arm. Babb inspected the loading terrace, the stacks of sorted scrap and the enormous container below it.",
+            "Seven Deadly Chins stood near the shelter, cap low over his eyes. The yard did not smell of a boardroom. It smelled of honest work and things the world had decided it no longer needed."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1788,6 +2399,32 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P25_GENERATION_PROMPT_V2.md",
         "blob": "67813b3a0c196ea861d43decf3192ddd54496784"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P25",
+          "words": 100,
+          "narrative_blocks": [
+            "“Nice armor,” he said. “You taking it back with you?”",
+            "The corporate raider smiled. A season that included a two-hundred-point afternoon had somehow brought him here with four wins and eight losses. Presentation was one thing he could still control.",
+            "Whipple had seven wins. He did not need to explain why the contest mattered. He knew what it was to have a place worth protecting.",
+            "He set down the familiar tools of the yard and raised the chainsaw as a theatrical emblem of the encounter. Babb placed his briefcase in the shelter. The two faced one another on the terrace."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1870,6 +2507,33 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P26_GENERATION_PROMPT_V2.md",
         "blob": "e936e0c82c7188150c56ae852b20ef0d41eeddb7"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P26",
+          "words": 124,
+          "narrative_blocks": [
+            "The yard's ordinary sounds faded. Metal rang against metal, dust hung in the light, and the great container below the ledge waited like a punchline nobody had delivered yet.",
+            "“This ain't a boardroom,” Whipple said.",
+            "Babb gave him the look of a man who had discovered that the terms of a transaction were not entirely his to dictate.",
+            "The confrontation reached its final moment at the loading edge.",
+            "The briefcase was still where the visitor had left it. The yard did not need a new owner or a new contract; it needed the afternoon's contest to end. The expensive plates over Babb's familiar suit had become a statement of presentation rather than protection. The enormous container had been visible from the moment he arrived."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -1954,6 +2618,33 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P27_GENERATION_PROMPT_V2.md",
         "blob": "a2ae8e5d17f05d0eafe2e74d09f788bee5e5979b"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P27",
+          "words": 142,
+          "narrative_blocks": [
+            "The armored figure disappeared over the ledge and landed in the enormous heap of refuse with a noise worthy of the yard. Whipple stood on the terrace and peered down. The sunglasses surfaced first.",
+            "“Put it with the recycling.”",
+            "Babb sat upright amid the debris, intact but considerably less immaculate. His armor had protected the presentation, not the result.",
+            "Whipple returned to the shelter and let the yard resume its work. He had won the rematch. The next contest would bring the champion himself.",
+            "Whipple let the ordinary work of the yard resume. The champion was coming next, and the eighth win meant his own place in the field was safe on record. Babb could recover his briefcase and clean his sunglasses, but the last mainland contest at El Niño could not recover a playoff place. The result remained a sporting loss."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -2056,6 +2747,32 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P28_GENERATION_PROMPT_V2.md",
         "blob": "4878d7d6d772e17a9bb1b8a49f87915c199da662"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P28",
+          "words": 78,
+          "narrative_blocks": [
+            "By the time the sun reached the cypress tops, Mud Dogs had found a stretch of water so still that the trees appeared to grow in both directions.",
+            "The Jedi pulled his hood into place over the wetsuit. His seven-week slide had not made him any better at pretending to enjoy the cold. Mud Dogs waited at the helm of the 1975 MasterCraft Stars and Stripes, chain catching the first light.",
+            "“Ready?”",
+            "“Better than I've looked on Sundays.”"
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -2161,6 +2878,33 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P29_GENERATION_PROMPT_V2.md",
         "blob": "0da01350c20b36e38d0587cee530ac8d7b39528c"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "HISTORICAL_ABBREVIATED_COPY_NOT_CURRENT_FINAL",
+        "revision_input": {
+          "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+          "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+          "folio_id": "W13-P29",
+          "words": 186,
+          "narrative_blocks": [
+            "The boat moved out of the mist. Its wake opened a silver seam in the glass, and ObiWan followed on skis, throwing a crescent of water across the reflected sunrise. Somewhere among the lilies a bird rose from the reeds.",
+            "They made another pass before returning to shore. Mud Dogs watched the wake flatten into the reflected trees.",
+            "There would be time enough to settle the score, and time enough for the long road to the beach. For one morning, the Commonwealth could wait.",
+            "The morning was not a contest of speed. The two made another pass, and the boat's wake slowly lost its shape. The season could have supplied a great many reasons for either of them to be somewhere else. Instead, Mud Dogs remained at the helm and the Jedi remained a willing guest.",
+            "Mud Dogs took the rematch as well as the helm. The Jedi demanded another run. Both had four wins and nine losses. Mud would receive the Centaur next; the Jedi would visit the Snake. The championship route was closed to both, but the water was still theirs for the morning."
+          ],
+          "layout_revision": "Keep selected shot sequence, character and environment constraints. Reflow frames and integrate verbatim narrative paragraphs/dialogue into motivated text-safe areas and scene-specific editorial zones; no common collage template, no detached caption-only bottom block, no visible pagination. Preserve existing factual overlays separately, avoid duplicate ending caption if same text appears in narrative; document adaptation and verify mobile fit.",
+          "acceptance": "PENDING_SOURCE_BOUND_LAYOUT_AND_EDITORIAL_REVIEW"
+        },
+        "accepted_raster": null
       }
     },
     {
@@ -2182,6 +2926,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P30_GENERATION_PROMPT_V2.md",
         "blob": "7ed7286ccd0f7aa6e16332727bc8a7508fb35d55"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -2288,6 +3045,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P31_GENERATION_PROMPT_V2.md",
         "blob": "97ce346bb74f13896c78eb02dc54b6a98f3d311e"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -2394,6 +3164,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P32_GENERATION_PROMPT_V2.md",
         "blob": "28e9ff8226c51d1ba169dec175b576f916936b15"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -2415,6 +3198,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P33_GENERATION_PROMPT_V2.md",
         "blob": "3c088c240813e64230992065d8134fe1eec147eb"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -2451,6 +3247,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P34_GENERATION_PROMPT_V2.md",
         "blob": "f6000e3724c725f8e92914865801c8534fcad108"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -2472,6 +3281,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P35_GENERATION_PROMPT_V2.md",
         "blob": "91e0170ca9281d7d495d97fa6977307fcfc0d486"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -2509,6 +3331,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P36_GENERATION_PROMPT_V2.md",
         "blob": "bb7f1d39b7b984868c7868ce42edefdd8e56d688"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     },
     {
@@ -2543,6 +3378,19 @@
       "revision_prompt_v2": {
         "path": "memo-os/week-13/preproduction/folio-revision-prompts-v2/W13-P37_GENERATION_PROMPT_V2.md",
         "blob": "ead180ac08b867de4435d5769036ff2a6b49a611"
+      },
+      "current_dispatch": {
+        "state": "HELD",
+        "visible_pagination": false,
+        "native_canvas": [
+          1080,
+          1920
+        ],
+        "preflight": "governance/publication/week4_render_eligibility.py",
+        "postflight": "memo-os/native_png_contract.py",
+        "original_copy_role": "UNCHANGED_SUPPORT_COPY",
+        "revision_input": null,
+        "accepted_raster": null
       }
     }
   ],
@@ -2591,5 +3439,41 @@
     "blob": "b33fc5dd296861519618e549b0b0f8e3476af24a",
     "folios": 37,
     "scope": "P01 previous V4 normalized to V2, all pages individually revised. Prompt-level only; current commission unchanged."
-  }
+  },
+  "current_commissioner_revision": {
+    "path": "memo-os/week-13/preproduction/W13_MANUSCRIPT_INTEGRATION_REVISION_20261209.json",
+    "blob": "7d6e4a0b134f0755a25b2f05afb7827b83c86c37",
+    "original_handoff_blob": "df29242cfddff93ab3912671cab5804b4e5cb916",
+    "original_handoff_commit": "c6710136887fbde190623f3360c06c79091a1262",
+    "status": "COMMISSIONER_DIRECTED_REVISION_INPUT_NOT_RENDER_APPROVAL",
+    "scope": "37 folios: no visible pagination; 26 matchup folios revised source narrative input pending fit and acceptance; original commission remains unchanged."
+  },
+  "current_dispatch_order": [
+    "W13-P28",
+    "W13-P29",
+    "W13-P24",
+    "W13-P25",
+    "W13-P26",
+    "W13-P27",
+    "W13-P20",
+    "W13-P21",
+    "W13-P22",
+    "W13-P23",
+    "W13-P16",
+    "W13-P17",
+    "W13-P18",
+    "W13-P19",
+    "W13-P11",
+    "W13-P12",
+    "W13-P13",
+    "W13-P14",
+    "W13-P15",
+    "W13-P04",
+    "W13-P05",
+    "W13-P06",
+    "W13-P07",
+    "W13-P08",
+    "W13-P09",
+    "W13-P10"
+  ]
 }
