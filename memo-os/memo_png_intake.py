@@ -10,7 +10,7 @@ import tempfile
 from pathlib import Path
 
 from PIL import Image
-from compile_memo_pdf import compile_issue, load_inputs, check_page_reviews, page_lock_evidence, require, sha, validate_playoff_tables
+from compile_memo_pdf import compile_issue, load_inputs, check_page_reviews, page_lock_evidence, require, sha, validate_playoff_tables, verify
 from native_png_contract import validate_png
 from reader_handoff import applies, reader_pages, check_assembly
 from validate_character_provenance import validate_scene_brief
@@ -69,15 +69,22 @@ def assemble(manifest_path, output):
         manifest = json.loads(original)
         candidate_slot(manifest, 1)
         receipt = output.with_suffix(".receipt.json")
-        if not output.exists():
+        reused = output.exists()
+        if not reused:
             compile_issue(root, manifest_path, output, manifest["week"], manifest["expected_pages"])
         else:
-            load_inputs(root, manifest, manifest["week"], manifest["expected_pages"])
+            sources = load_inputs(root, manifest, manifest["week"], manifest["expected_pages"])
         require(receipt.is_file(), "ASSEMBLY_RECEIPT_REQUIRED")
         manifest.update(pdf_path=str(output.relative_to(root)), pdf_page_count=manifest["expected_pages"],
                         published_artifact_sha256=sha(output), assembly_receipt_path=str(receipt.relative_to(root)),
                         assembly_receipt_sha256=sha(receipt))
-        check_assembly(manifest, root, output)
+        record = check_assembly(manifest, root, output)
+        if reused:
+            attempts = record.get("quality_attempts")
+            require(isinstance(attempts, list) and attempts and isinstance(attempts[-1], dict)
+                    and attempts[-1].get("quality") in (97, 94, 90, 85), "ASSEMBLY_QUALITY_MISSING")
+            with tempfile.TemporaryDirectory(dir=root) as temporary:
+                verify(output, sources, Path(temporary), attempts[-1]["quality"])
         write_manifest(manifest_path, original, manifest)
         return {"pdf_path": manifest["pdf_path"], "sha256": manifest["published_artifact_sha256"],
                 "status": "ASSEMBLED_FOR_REVIEW"}
@@ -135,6 +142,7 @@ def select(manifest_path, slot, digest, lock_name, previous):
         page_lock_evidence(root, {"page_lock_receipt": ref}, week, folio, digest, page["role"])
         prior = page.get("asset_sha256")
         if prior == digest and page.get("page_lock_receipt") == ref:
+            check_page_reviews(page, root)
             return {"slot": slot, "asset_sha256": digest, "changed": False}
         require(prior == previous, "SELECTION_CHANGED_SUPPLY_CURRENT_DIGEST")
         require(all(p is page or p.get("asset_sha256") != digest for p in manifest["pages"]),

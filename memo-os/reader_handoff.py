@@ -33,6 +33,7 @@ def selection(manifest):
 
 def check_assembly(manifest, root, pdf):
     """The issue manifest can gain review receipts after export; compare its selected rows."""
+    root = root.resolve()
     path_value = manifest.get("assembly_receipt_path")
     if not isinstance(path_value, str) or not path_value or Path(path_value).is_absolute():
         raise ValueError("ASSEMBLY_RECEIPT_REQUIRED")
@@ -50,3 +51,15 @@ def check_assembly(manifest, root, pdf):
             or record.get("pdf_sha256") != hashlib.sha256(pdf.read_bytes()).hexdigest()
             or record.get("reader_selection") != selection(manifest)):
         raise ValueError("ASSEMBLY_RECEIPT_SCOPE_OR_SELECTION_MISMATCH")
+    expected = record["reader_selection"]
+    reported = record.get("pages")
+    if (record.get("pdf_bytes") != pdf.stat().st_size or record.get("page_count") != len(expected)
+            or not isinstance(reported, list) or len(reported) != len(expected)):
+        raise ValueError("ASSEMBLY_RECEIPT_PAGE_COUNT_OR_SIZE")
+    for page, row in zip(expected, reported):
+        if (not isinstance(row, dict) or row.get("folio") != f"P{page['slot']:02d}"
+                or row.get("sha256") != page["asset_sha256"] or row.get("dimensions") != [1080, 1920]
+                or not isinstance(row.get("embedded_jpeg_sha256"), str)
+                or len(row["embedded_jpeg_sha256"]) != 64):
+            raise ValueError("ASSEMBLY_RECEIPT_PAGE_IDENTITY")
+    return record

@@ -124,11 +124,23 @@ class ReaderHandoff(unittest.TestCase):
         pdf = self.root / "example.pdf"
         pdf.write_bytes(b"fixture bytes")
         report = {"mode": "candidate_export", "season": 2026, "week": 13, "pdf_sha256": compiler.sha(pdf),
-                  "reader_selection": selection(manifest)}
+                  "reader_selection": selection(manifest), "pdf_bytes": pdf.stat().st_size, "page_count": 3,
+                  "pages": [{"folio": f"P{p['slot']:02d}", "sha256": p["asset_sha256"], "dimensions": [1080, 1920],
+                             "embedded_jpeg_sha256": "0" * 64} for p in reader_pages(manifest)]}
         receipt = self.root / "example.receipt.json"
         receipt.write_text(json.dumps(report))
         manifest.update(assembly_receipt_path=receipt.name, assembly_receipt_sha256=compiler.sha(receipt))
         check_assembly(manifest, self.root, pdf)
+        alias = self.root / "alias"
+        alias.symlink_to(self.root, target_is_directory=True)
+        check_assembly(manifest, alias, pdf)
+        with tempfile.TemporaryDirectory() as outside:
+            external = Path(outside) / "receipt.json"
+            external.write_bytes(receipt.read_bytes())
+            link = self.root / "outside.json"
+            link.symlink_to(external)
+            with self.assertRaisesRegex(ValueError, "ASSEMBLY_RECEIPT_INACCESSIBLE"):
+                check_assembly({**manifest, "assembly_receipt_path": link.name}, alias, pdf)
         manifest["pages"][0]["asset_sha256"] = "0" * 64
         with self.assertRaisesRegex(ValueError, "SCOPE_OR_SELECTION_MISMATCH"):
             check_assembly(manifest, self.root, pdf)
@@ -196,3 +208,5 @@ class ReaderHandoff(unittest.TestCase):
         receipt = pdf.with_suffix(".receipt.json")
         doc.update(assembly_receipt_path=receipt.name, assembly_receipt_sha256=compiler.sha(receipt))
         check_assembly(doc, self.root, pdf)
+        from validate_artifacts import inspect
+        self.assertEqual(inspect(doc, self.manifest), [])

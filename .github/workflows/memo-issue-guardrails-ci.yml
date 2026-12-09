@@ -106,8 +106,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install reader proof dependency
-        run: python -m pip install --disable-pip-version-check pillow
+      - name: Install reader proof dependencies
+        run: python -m pip install --disable-pip-version-check pymupdf pillow
       - name: Run actual native PDF assembly and adversarial verification
         working-directory: memo-os/tests
         run: python -m unittest -v test_compile_memo_pdf.py test_reader_handoff.py

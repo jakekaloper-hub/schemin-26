@@ -119,8 +119,14 @@ class SelectedPageReviewTests(unittest.TestCase):
             "slot": 23, "role": "SETUP", "asset_path": "selected.png",
             "asset_sha256": self.digest("selected.png"), "characters": ["dog"],
             "character_generation_receipts": [{
-                "character_id": "dog", "mounted_sha256": self.digest("dog.png"),
-                "generation_operator_id": "artist",
+                "character_id": "dog", "owner_id": "owner", "canonical_asset_path": "dog.png",
+                "expected_sha256": self.digest("dog.png"), "mounted_sha256": self.digest("dog.png"),
+                "generation_reference_id": "reference", "subject_slot": "dog", "subject_binding_id": "binding",
+                "subject_binding_proven": True, "renderer_route": "fixture", "mount_receipt_id": "mount",
+                "capability_receipt_id": "capability", "output_instance_id": "output",
+                "generation_operator_id": "artist", "independent_reviewer_id": "reader",
+                "reviewed_raster_path": "selected.png", "raster_sha256": self.digest("selected.png"),
+                "raster_qa_decision": "PASS",
             }]
         }
         self.packet = {
@@ -161,6 +167,31 @@ class SelectedPageReviewTests(unittest.TestCase):
 
     def test_real_bound_phone_and_scene_images_pass(self):
         self.assertEqual(validate_selected_page(self.page, self.base), [])
+
+    def test_stale_character_revision_blocks_selection_and_assembly(self):
+        import json
+        import sys
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from memo_png_intake import select, stage
+        from compile_memo_pdf import load_inputs
+
+        self.page.update(slot=1, role="COVER")
+        self.packet["slot"] = 1
+        self.bind_packet()
+        self.page["character_generation_receipts"][0]["raster_sha256"] = self.digest("shot.png")
+        manifest = {"week": 13, "season": 2026, "expected_pages": 1, "publication_state": "REVIEW",
+                    "league_playoff_table_slots": [], "pages": [self.page]}
+        path = self.base / "manifest.json"
+        path.write_text(json.dumps(manifest))
+        staged = stage(path, 1, self.base / "selected.png")
+        lock = {"page_state": "LOCKED", "week": 13, "folio": "P01", "role": "COVER",
+                "page_sha256": staged["asset_sha256"], "review_receipts": self.page["review_receipts"]}
+        (self.base / "lock.json").write_text(json.dumps(lock))
+        with self.assertRaisesRegex(ValueError, "final-raster hash mismatch"):
+            select(path, 1, staged["asset_sha256"], "lock.json", self.page["asset_sha256"])
+        self.page["page_lock_receipt"] = {"path": "lock.json", "sha256": self.digest("lock.json")}
+        with self.assertRaisesRegex(ValueError, "final-raster hash mismatch"):
+            load_inputs(self.base, manifest, 13, 1)
 
     def test_brief_before_any_generation_or_review(self):
         self.packet.pop("scene_proof_sha256")
