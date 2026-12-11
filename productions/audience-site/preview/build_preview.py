@@ -33,7 +33,7 @@ def wrap(path,name):
  text=path.read_text();names=re.findall(r'export function (\w+)\(',text)
  return f'const {name}=(()=>{{\n'+text.replace('export function ','function ')+f'\nreturn {{{",".join(names)}}};\n}})();\n'
 def safe_json(obj):return json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
-def build(catalog_path,output,art_path=None,no_editions=True):
+def build(catalog_path,output,art_path=None,no_editions=True,local_review_modules=None):
  data=json.loads(Path(catalog_path).read_text());validate_catalog(data)
  if not no_editions and art_path is None:raise ValueError('EXPLICIT_PRIVATE_ART_DIRECTORY_REQUIRED')
  art_path=Path(art_path) if art_path is not None else None
@@ -57,6 +57,10 @@ window.addEventListener('pagehide',()=>{URL.revokeObjectURL(coreURL);URL.revokeO
 """.replace('CORE64',json.dumps(base64.b64encode(core).decode())).replace('MODULE64',json.dumps(base64.b64encode(module).decode()))
  files=[(BASE.parent/'src/observer-world.mjs','ObserverWorld'),(BASE.parent/'src/observer-weather.mjs','ObserverWeather'),(BASE/'spatial.mjs','Spatial'),(BASE/'renderer.mjs','WorldRenderer'),(BASE/'regional-assets.mjs','RegionalAssets'),(BASE/'atlas-site-assets.mjs','AtlasSites'),(BASE/'three-world.mjs','ThreeWorldRenderer'),(BASE/'memory.mjs','EditionMemory'),(BASE/'place-history.mjs','PlaceHistory')]
  bundle=bootstrap+'\n'.join(wrap(path,name) for path,name in files)+(BASE/'app.mjs').read_text()+'\n'+(BASE/'memory-ui.mjs').read_text()+'\n'+(BASE/'place-history-ui.mjs').read_text()
+ if local_review_modules:
+  import runpy
+  review=runpy.run_path(str(BASE/'local-scene/package_review.py'))
+  bundle+='\n'+review['package_review'](local_review_modules,output)
  html=(BASE/'index.template.html').read_text().replace('__CATALOG__',safe_json(data)).replace('__MEMORY_INDEX__',safe_json(manifest)).replace('__MEMORY_ASSETS__',safe_json(assets)).replace('__BUNDLE__',bundle.replace('</script','<\\/script'))
  edition_note=(f"{len(manifest['memories'])} locations open historical artwork from the supplied private issue; those images do not approve present-day geometry." if manifest else "No private edition artwork is included in this repository preview. Original folios require a separate explicit private build.")
  html=html.replace('__EDITION_NOTE__',edition_note)
@@ -70,7 +74,8 @@ if __name__=='__main__':
  mode=p.add_mutually_exclusive_group()
  mode.add_argument('--private-editions',action='store_true',help='Opt in to private source artwork; never use in repository CI')
  mode.add_argument('--no-editions',action='store_true',help='Explicit safe default: world only')
+ p.add_argument('--local-review-modules',help='Opt in to local scene imports using pinned npm packages in this node_modules directory; serve the output folder over HTTP')
  a=p.parse_args()
  if a.art and not a.private_editions:p.error('--art requires --private-editions')
  if a.private_editions and not a.art:p.error('--private-editions requires --art')
- print(json.dumps(build(a.catalog,a.output,a.art,no_editions=not a.private_editions),indent=2))
+ print(json.dumps(build(a.catalog,a.output,a.art,no_editions=not a.private_editions,local_review_modules=a.local_review_modules),indent=2))
