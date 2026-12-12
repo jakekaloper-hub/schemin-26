@@ -56,6 +56,7 @@ def handoff():
         work_key="test/artifact/v1",
         artifact="artifact.json",
         artifact_version=1,
+        artifact_sha256=hashlib.sha256(b'{"test":"facts"}').hexdigest(),
         source_snapshot="source:sha256:test-fixture",
         ack_state="VALIDATED",
     )
@@ -93,6 +94,28 @@ class StewardReceiptTests(unittest.TestCase):
         h["steward_receipt"] = signed(h, self.path)
         with patch.dict(os.environ, {"SCK_STEWARD_RECEIPT_VERIFICATION_KEY": ""}):
             self.assertEqual(receipt.verify(h), "MISSING_TRUSTED_STEWARD_VERIFIER")
+
+    def test_declared_artifact_digest_must_match_signed_digest(self):
+        h = handoff()
+        h["steward_receipt"] = signed(h, self.path)
+        h["artifact_sha256"] = "0" * 64
+        self.assertEqual(receipt.verify(h), "STEWARDSHIP_ARTIFACT_MISMATCH")
+
+    def test_missing_or_malformed_declared_digest_fails_closed(self):
+        for value in (None, "", "z" * 64, 42):
+            with self.subTest(value=value):
+                h = handoff()
+                h["steward_receipt"] = signed(h, self.path)
+                h["artifact_sha256"] = value
+                self.assertEqual(receipt.verify(h), "MALFORMED_STEWARD_RECEIPT")
+
+    def test_non_ascii_and_non_hex_signatures_fail_closed(self):
+        for value in ("é" * 64, "z" * 64, "A" * 64):
+            with self.subTest(value=value):
+                h = handoff()
+                h["steward_receipt"] = signed(h, self.path)
+                h["steward_receipt"]["signature"] = value
+                self.assertEqual(receipt.verify(h), "MALFORMED_STEWARD_RECEIPT")
 
     def test_tampered_signature_rejected(self):
         h = handoff()
