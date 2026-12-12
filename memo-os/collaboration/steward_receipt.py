@@ -52,7 +52,7 @@ def verify(handoff):
     if not isinstance(receipt, dict) or set(receipt) != {"payload", "signature"}:
         return "MISSING_STEWARD_RECEIPT"
     payload, signature = receipt["payload"], receipt["signature"]
-    if not isinstance(payload, dict) or not isinstance(signature, str) or len(signature) != 64:
+    if not isinstance(payload, dict) or not isinstance(signature, str) or len(signature) != 64 or not set(signature).issubset(HEX):
         return "MALFORMED_STEWARD_RECEIPT"
     key = os.environ.get("SCK_STEWARD_RECEIPT_VERIFICATION_KEY", "").encode()
     principal = os.environ.get("SCK_STEWARD_TRUSTED_PRINCIPAL", "")
@@ -80,6 +80,11 @@ def verify(handoff):
     sha = payload["artifact_sha256"]
     if not isinstance(sha, str) or len(sha) != 64 or not set(sha).issubset(HEX):
         return "MALFORMED_STEWARD_RECEIPT"
+    declared = handoff.get("artifact_sha256")
+    if not isinstance(declared, str) or len(declared) != 64 or not set(declared).issubset(HEX):
+        return "MALFORMED_STEWARD_RECEIPT"
+    if not hmac.compare_digest(sha, declared):
+        return "STEWARDSHIP_ARTIFACT_MISMATCH"
     actual = _hash_on_disk(handoff["artifact"])
     if actual is None:
         return "SOURCE_ARTIFACT_NOT_FOUND"
