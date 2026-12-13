@@ -19,16 +19,16 @@ HEX = set("0123456789abcdef")
 def _hash_on_disk(relative_path):
     if not isinstance(relative_path, str) or not relative_path:
         return None
-    root = ROOT.resolve()
-    path = (root / relative_path).resolve()
-    if not path.is_relative_to(root) or not path.is_file():
-        return None
     digest = hashlib.sha256()
     try:
+        root = ROOT.resolve()
+        path = (root / relative_path).resolve()
+        if not path.is_relative_to(root) or not path.is_file():
+            return None
         with path.open("rb") as handle:
             for chunk in iter(lambda: handle.read(65536), b""):
                 digest.update(chunk)
-    except OSError:
+    except (OSError, ValueError, RuntimeError):
         return None
     return digest.hexdigest()
 
@@ -59,7 +59,11 @@ def verify(handoff):
     issuer = os.environ.get("SCK_STEWARD_TRUSTED_ISSUER", "")
     if len(key) < 32 or not principal or not issuer:
         return "MISSING_TRUSTED_STEWARD_VERIFIER"
-    expected = hmac.new(key, _canonical(payload), hashlib.sha256).hexdigest()
+    try:
+        canonical = _canonical(payload)
+    except (TypeError, ValueError, RecursionError):
+        return "MALFORMED_STEWARD_RECEIPT"
+    expected = hmac.new(key, canonical, hashlib.sha256).hexdigest()
     if not hmac.compare_digest(expected, signature):
         return "STEWARDSHIP_SIGNATURE_INVALID"
     required = {

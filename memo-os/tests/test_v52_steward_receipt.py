@@ -117,6 +117,26 @@ class StewardReceiptTests(unittest.TestCase):
                 h["steward_receipt"]["signature"] = value
                 self.assertEqual(receipt.verify(h), "MALFORMED_STEWARD_RECEIPT")
 
+    def test_malformed_payload_serialization_fails_closed(self):
+        for value in ("\ud800", {"a": 1, 2: 3}, object()):
+            h = handoff()
+            h["steward_receipt"] = signed(h, self.path)
+            h["steward_receipt"]["payload"]["source_snapshot"] = value
+            self.assertEqual(receipt.verify(h), "MALFORMED_STEWARD_RECEIPT")
+
+    def test_signed_invalid_artifact_path_fails_closed(self):
+        h = handoff()
+        h["artifact"] = "bad\x00path"
+        h["steward_receipt"] = signed(h, self.path)
+        self.assertEqual(receipt.verify(h), "SOURCE_ARTIFACT_NOT_FOUND")
+
+    def test_signed_symlink_loop_fails_closed(self):
+        (self.root / "loop").symlink_to("loop")
+        h = handoff()
+        h["artifact"] = "loop"
+        h["steward_receipt"] = signed(h, self.path)
+        self.assertEqual(receipt.verify(h), "SOURCE_ARTIFACT_NOT_FOUND")
+
     def test_tampered_signature_rejected(self):
         h = handoff()
         h["steward_receipt"] = signed(h, self.path)
