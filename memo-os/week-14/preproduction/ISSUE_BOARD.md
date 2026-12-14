@@ -16,6 +16,19 @@ The Memo OS three-phase sequence is setup/journey/provocation, climax/score even
 | 14–15 | His Majesty’s Blood at Seven Deadly Chins | Return to the host’s Basin Refuse Yard and loading terrace → an impossible tide of living scrap tears through the plant’s façade as the Belt Keeper overwhelms the yard → Chins and the Keeper act in the aftermath; retain damage as proposed scene continuity pending Atlas review. |
 | 16–17 | The LLC at El Niño | Babb arrives at the Storm Bowl service counter with dry shoes → El Niño recreates the Week 3 executive terrace out of rain and strips away its staircase → Babb comes down in one sock to give the result among the people who have to hear it. |
 
+### Matchup picture and scoring cues
+
+| Folios | Picture to carry across the page turn | Football caption at that moment |
+|---|---|---|
+| 4–6 | Frame both sled runs from the same chalk line. Reveal Slob's practice grooves, then the folded surrender flag under Red and the radio at his feet. | Allen 44.14, Young 39.48. Both lineups had finished. The broadcast can still affect Red's place. |
+| 7–9 | Mark the two counters clearly. Keep the real chili dog under the tin until the official result chooses who serves it. | Chili led by 1.58. Pittsburgh belongs to Chili, Jacksonville to Duckhook. Credit a decisive defensive play only if supported by the scoring record. |
+| 10–11 | Leave Falls Path on foot. Show Snake pulling away in the same wide as ObiWan and the golden retriever on the verge. The dog finishes before the sign turns over. | Lawrence needed a 43.88 net gain on Tuten and Boswell to tie. Treat the rematch result and Snake's eventual seed separately. |
+| 12–13 | Establish both swamp routes before the Centaur sinks. Follow the roll to the fork. Return to the wide as the host swims home and the visitor takes dry ground. | Otton's 21.50 from a Sunday pickup helped build an 11.42 lead. Meyers and Metcalf remained. |
+| 14–15 | Keep Chins's miniature race cars, the Keeper's belt on the scale, and the empty container visible before the salvage crosses the yard. End on the flattened cars. | Smith-Njigba and Hubbard combined for 88.70. The Keeper led 212.68–139.02 with two starters left. |
+| 16–17 | Let the spectators hear the falling shoe before they can hear Babb. Hold at their eye level when he reads both numbers. | The LLC led 144.73–107.04 with both lineups spent. The Jacksonville broadcast still mattered to El Niño's standing. |
+
+All margins here describe the December 14 morning reading. Replace them with final figures wherever the released story speaks from after the game.
+
 ## Chapter two • Fourteen weeks, twelve teams
 
 | Position | Reader question | Composition and acceptance |
