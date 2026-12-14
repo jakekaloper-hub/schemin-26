@@ -2,6 +2,8 @@
 
 **Separate next-day opener.** End the Week 14 finale on the mainland. This issue begins the next morning at the causeway, after the league has posted the seven seeds, first-seed bye, three Week 15 fixtures and five nonqualifiers. Proposed scale: twelve portrait folios. The reader sees all twelve owners, understands what the six competitors will face, and leaves on the opening signal with every quarterfinal still ahead.
 
+**Continuity from Week 14.** The last mainland appearance leaves ObiWan and his golden retriever together on the roadside. Snake drives away alone. Begin this issue later at the public procession. If the field confirms Snake, his herald can recall his third-place finish in 2025 and return in 2026. Use the confirmed roster for beach attendance; keep the retriever with ObiWan if he appears there. The estate wagon stays out of the procession.
+
 **Opening copy.** “The chariots took most of the morning to get across. At the last gate the crowd could finally see who was riding in them. One driver handed over a week’s worth of luggage. The man beside him had brought a single change of clothes. They were both planning to stay.”
 
 ## Phase I · Twelve come ashore
