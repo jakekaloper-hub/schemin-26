@@ -2,6 +2,21 @@
 
 **Editorial decision.** This edition settles the last six games and tells the story of the whole regular season. The following day’s separate Playoff Island opener owns the chariot procession, arrivals, first-round draw, stadiums, trials, bye-house observation and Losers’ Beach gathering. The semifinal and final remain later chapters. FFHub qualification odds are retired for this closeout. Use the official Week 14 results, final standings and posted bracket for the relevant facts.
 
+## Closer’s commission for the Monday movie board
+
+Deliver the regular-season finale in 28 portrait folios. Use the six divisional rematches to show what changed for all twelve owners, then settle the season in standings, turning points and six editorial awards. Run the board in reader order. Record the source, responsible desk and unresolved decision against the affected page.
+
+| When | Desk | Return to the board |
+|---|---|---|
+| Before kickoff | Closer, Beat Writer and Inklings | Read pages 1–28 aloud against the thumbnails. Test each matchup from both owners’ viewpoints. Trace the surrender flag from the yard to the radio and the Final Word. Check the move from the Storm Bowl to Sports Desk. Carry a decisive season fact into the last image. |
+| Before kickoff | Librarian and production specialist | Mount the approved character originals and crops against each appearance. The six host cards currently lack approved visual references. Recover the accepted environment frames and identify each exact sublocation, especially the Basin Refuse Yard loading terrace. Keep both hitchhikers visible outside the wagon. Use the October 18 approved Snake presentation, three heads on one humanoid body. |
+| Before kickoff | Scout, Sports Desk and awards desk | Retain the dated morning harvest. Set up a scored-event log for Pittsburgh and Jacksonville with the fantasy owner, old and new defensive total, net margin and source. Track all nine live starters in four fantasy games. Prepare six award comparisons with the strongest alternative and equivalent time window. Keep paid waivers distinct from free agents. |
+| Before kickoff | Layout and production | Proof the names and all twelve standings rows at phone size. Check that every page has the intended copy, reference, numbered shots or layout, space for exact data and the consequence of a score correction. Composite deterministic text above the artwork. |
+| After the league posts results | Scout, Umpire and Closer | Reconcile six final boxes, 84 season games, twelve final records and the posted seventh seed and bye. Verify any decisive play, resolve the proper endings, recompute streaks and award evidence, and replace provisional text throughout. |
+| Before release | Production specialist and Closer | Check facts, characters, continuity, originality and mobile readability on each PNG. Assemble approved masters in order. Inspect the exported PDF on a phone, including the last line on every page. Record outstanding fixes or release acceptance. |
+
+The separate opening ceremony receives the confirmed field, seeding, bye, Losers’ Beach assignments and approved continuity or owner personalization. Its release target is the following day. Week 14 closes on the regular season.
+
 ## Chapter one • The last divisional round
 
 The Memo OS three-phase sequence is setup/journey/provocation, climax/score event, aftermath/consequence. The following is the operative physical reader order. New set dressing, dialogue, fantastical equipment and damage are proposed fiction. First meetings and recurring venue features have separate historical sources.
