@@ -1,6 +1,6 @@
 # Week 14 location and character source register
 
-Six host cards and twelve source manifests verified at the Week 13 production revision. The named route and landmarks govern the scene. Manifest resolution is distinct from recovering and attaching original reference bytes for the Week 14 renderer.
+Six host cards and twelve source manifests verified at the Week 13 production revision. The named route and landmarks govern the scene. The [December 14 reference preflight](REFERENCE_PREFLIGHT.json) records exact original-byte checks for all twelve owners in private staging, twelve verified public presentation crops, the six structural venue plates and the Week 13 chair and loading-terrace continuity frames. Two registered originals were already public. Ten recovered originals remain in private staging. Eleven pass the current semantic identity check. The historical Arsenal Centaur cover conflicts with the four-legged anatomy ruling. Each of the six official cinematic plates and provider-observed per-subject attachments remains outstanding.
 
 | Fixture | Region and approach | Persistent features | Card status | Source records |
 |---|---|---|---|---|
