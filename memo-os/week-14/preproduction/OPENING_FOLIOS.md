@@ -10,7 +10,7 @@
 
 There were twelve owners in September and, come Monday morning, all twelve could still find something to argue about. At Slob’s camp the subject was a keg. Red wanted to know how often a man had to move one before he admitted he was practicing.
 
-Over at the stable a boy had saved one chili dog for the winner. That took some foresight. The two men in charge of settling the matter were standing in the same yard waiting for somebody in Jacksonville to tackle somebody else.
+Over at the stable a boy had hidden the last chili dog under an upturned tin. The winner got to serve it. The two men in charge of settling the matter were standing in the same yard waiting for somebody in Jacksonville to tackle somebody else.
 
 By the time the last score came in, we’d owe that boy a name. First, the six games. Then the fourteen weeks it took to get here.
 
