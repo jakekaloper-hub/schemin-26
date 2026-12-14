@@ -17,6 +17,22 @@ Deliver the regular-season finale in 28 portrait folios. Use the six divisional 
 
 The separate opening ceremony receives the confirmed field, seeding, bye, Losers’ Beach assignments and approved continuity or owner personalization. Its release target is the following day. Week 14 closes on the regular season.
 
+## Finale direction from Weeks 10–12
+
+Week 10’s published reader moves from a commissioner’s letter to full-width action, finds room for a quiet world view, then lets a person in the landscape carry the Final Word. Week 11’s Mountain Lake Bridge manuscript picks up an earlier camera position and gives the waiting carter a reason to watch. Week 12’s Atlas detail pack pairs places with surfaces and objects: the swamp dock tether, the cabin shutters, the office archive shelves. Use those specific techniques within the current cut.
+
+| Folios | Direction for the PNG |
+|---|---|
+| 1–3 | Give the cover one instantly readable image and the opening one human voice. Let the six-game scorecard on 3 carry the full numerical load. |
+| 4–6 | Match the training lane from the same side on both runs. Give Slob the final reaction when Red folds the flag. Leave room for the radio to enter the frame at his foot. |
+| 7–9 | The boy with the supper tin is the reader’s witness. Show him noticing which man leans toward the broadcast on each change of possession. Return to his hands lifting the tin after the defensive result. |
+| 10–11 | The mirror establishes who is driving. Stay in the dog-height roadside wide for the betrayal. The wagon disappears first; the retriever finishes second. Keep the following panel quiet enough for the altered sign to land. |
+| 12–13 | Keep wet hoofprints and the dry bank in one view. A close frame of the silver bead coming level after the crossing makes the gift legible without inventing another property for it. |
+| 14–15 | From the crew’s eye level, establish the cap, shelter and empty container. Give the flying salvage the largest frame. Come down to the two flattened model cars for the repair bill. |
+| 16–18 | Let the spectators hear Babb’s shoe before they hear his speech. Stay at counter height for the Jacksonville question. Answer it on Sports Desk with the checked football result. |
+| 19–27 | Change pace by department. Standings need readable rows, division portraits need a turning moment, the streak graphic needs a week axis, and the acquisitions spread needs the actual cost beside the production the owner used. |
+| 28 | Return to the opening yard at chair height. Give the reader the verified consequence once, then end on Red’s flag or Slob’s hand on the radio. The next-day opener owns the Island. |
+
 ## Chapter one • The last divisional round
 
 The Memo OS three-phase sequence is setup/journey/provocation, climax/score event, aftermath/consequence. The following is the operative physical reader order. New set dressing, dialogue, fantastical equipment and damage are proposed fiction. First meetings and recurring venue features have separate historical sources.
