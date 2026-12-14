@@ -16,6 +16,17 @@ The Memo OS three-phase sequence is setup/journey/provocation, climax/score even
 | 14–15 | His Majesty’s Blood at Seven Deadly Chins | Return to the host’s Basin Refuse Yard and loading terrace → an impossible tide of living scrap tears through the plant’s façade as the Belt Keeper overwhelms the yard → Chins and the Keeper act in the aftermath; retain damage as proposed scene continuity pending Atlas review. |
 | 16–17 | The LLC at El Niño | Babb arrives at the Storm Bowl service counter with dry shoes → El Niño recreates the Week 3 executive terrace out of rain and strips away its staircase → Babb comes down in one sock to give the result among the people who have to hear it. |
 
+### Whose eyes carry the turn
+
+| Pages | Visitor’s turn | Host’s turn |
+|---|---|---|
+| 4–6 | Red has learned a big score can still lose. Beating Chili again in Week 13 makes sitting down to hear Chili’s game especially hard. | Slob washed the flag at 4–4. After five straight wins he finally gets to make his speech and chooses to bring Red the radio instead. |
+| 7–9 | The duck who started 1–3 survived Snake by 0.32 during a five-win run. Hold on him letting the decoy pass. | Red broke Chili’s twelve-week alternation. Let Chili hear the cook call him due and erase the word himself. |
+| 10–11 | Eight losses after 4–1 have reduced ObiWan’s confidence to the question mark on his sign. He accepts a lift from the man he eliminated last December. | Three wins since 4–6 put Snake behind the wheel. In the mirror he sees the sign he could have been holding himself. |
+| 12–13 | The Centaur left here 3–0 and arrives after an 89.72 week. The owner who just found Otton on the wire backs out of a bad route while his host watches. | The visitor started Mud Dogs’ eight-loss slide. Beating Chins with 151.26 restored the host’s confidence. He leads the crossing and decides who gets the gift. |
+| 14–15 | The Keeper once needed this very opponent for his first win. After his 223.14 Week 12 he can leave the belt in the dust and help Chins up. | Chins went from 1–3 to 5–3. When the crew looks to him, he leaves the model race unfinished and gets their haul clear. |
+| 16–17 | Babb’s Week 10 speech reads differently after three losses. In the end he gives the score from the counter in his own words. | Four wins took El Niño to 6–4. Slob’s 4.26 escape began three defeats. This time El Niño sits with the boy to hear the answer himself. |
+
 ### Matchup picture and scoring cues
 
 | Folios | Picture to carry across the page turn | Football caption at that moment |
