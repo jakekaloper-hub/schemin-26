@@ -159,6 +159,20 @@ function processRounds(q,rounds,o){
  }
  return {fixtures,summaries,nextRound};
 }
+function readOwnerPersonalization(entrants) {
+ const slots=new Set(entrants.map(t=>String(t.team_id)));
+ const profiles={};
+ for(const team of read('ESPN_OWNER_LINEAGE_2015_2026.proposal.json').current_roster){
+  const slot=String(team.current_slot);
+  if(!slots.has(slot))continue;
+  const file=path.join(root,'canon','characters',team.character_id,'PLAYOFF_ISLAND_2026.json');
+  if(!fs.existsSync(file))continue;
+  const profile=JSON.parse(fs.readFileSync(file,'utf8'));
+  must(profile.character_id===team.character_id&&profile.season===2026,'Playoff profile identity mismatch');
+  profiles[slot]=profile;
+ }
+ return profiles;
+}
 export function bindPostseasonIssue(bundle,{week,testMode=false,verifyEvidence,verifyDrawPrecommit}={}){
  const o={testMode,verifyEvidence,verifyDrawPrecommit},manifest=loadTemplate();
  const issue=manifest.issues.find(i=>i.week===week);must(issue,'Unknown postseason week');
@@ -177,6 +191,7 @@ export function bindPostseasonIssue(bundle,{week,testMode=false,verifyEvidence,v
  }else must(bundle.rounds.length===0,'Round evidence before qualification');
  const currentFacts=summary?summary.rows.map(r=>({fixture_id:r.pairing.fixture_id,venue_candidate_id:r.pairing.venue_candidate_id,home_id:r.pairing.home_id,away_id:r.pairing.away_id})):null;
  const closedFacts=summary?.closed?{results:summary.rows.map(r=>({fixture_id:r.pairing.fixture_id,home_points:r.result.home_points,away_points:r.result.away_points,winner_id:r.result.winner_id,result_snapshot_id:r.result.snapshot_id})),noncontender_eligibility_count:summary.state.beach_count,contender_team_ids:summary.state.contender_team_ids,champion:summary.state.champion,physical_attendance_verified:false}:null;
+ const profiles=q&&!testMode?readOwnerPersonalization(q.entrants):{};
  const folios=issue.pages.map(p=>{
   let binding=null,status='HOLD_REQUIRED_EVIDENCE';
   if(p.phase){
@@ -195,7 +210,13 @@ export function bindPostseasonIssue(bundle,{week,testMode=false,verifyEvidence,v
   else if(p.fact_dependency==='HISTORICAL_RECORD'){status='USE_TIME_SCOPED_HISTORICAL_LOCATION_CONTEXT';}
   else if(p.fact_dependency==='ISSUE_COVER_LOCK'){status='HOLD_EDITORIAL_COVER_LOCK';}
   else if(p.fact_dependency==='MEMORIAL_ACCESS_AND_EDITORIAL_APPROVAL'){status='HOLD_MEMORIAL_APPROVAL';}
-  return {folio_id:p.folio_id,role:p.role,location_handle:p.location_handle,status,binding,render_eligible:false,publication_eligible:false};
+  const cast=binding?.home_id?[binding.home_id,binding.away_id]:
+   binding?.entrants?binding.entrants.map(t=>t.team_id):
+   binding?.bye_team_id?[binding.bye_team_id]:
+   binding?.pairings?binding.pairings.flatMap(f=>[f.home_id,f.away_id]):
+   binding?.contender_team_ids??[];
+  const owner_personalization=cast.filter(id=>Object.hasOwn(profiles,id)).map(id=>profiles[id]);
+  return {owner_personalization,folio_id:p.folio_id,role:p.role,location_handle:p.location_handle,status,binding,render_eligible:false,publication_eligible:false};
  });
  return {...baseOutput,qualification:q?{snapshot_id:q.snapshot_id}:null,round:issue.round,round_closed:summary?.closed??false,prior_round_certified:prior?.closed??false,folios};
 }
