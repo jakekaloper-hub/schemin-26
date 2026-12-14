@@ -1,38 +1,35 @@
-# Week 14 • working issue board
+# Week 14 • The regular-season finale
 
-Stage: conditional preproduction. Monday's six home fixtures repeat Week 3. Week 13 promised Red Leopards visiting Slob as Game of the Week and closed Pittsy's Book. Read each September inset as a memory and return to the December host. New props, speech and actions are fictional candidates. No new wager is asserted.
+**Editorial decision.** This edition settles the last six games and tells the story of the whole regular season. The following day’s separate Playoff Island opener owns the chariot procession, arrivals, first-round draw, stadiums, trials, bye-house observation and Losers’ Beach gathering. The semifinal and final remain later chapters. FFHub qualification odds are retired for this closeout. Use the official Week 14 results, final standings and posted bracket for the relevant facts.
 
-| Reader position | Story or department | Visual beat and factual dependency |
+## Chapter one • The last divisional round
+
+The Memo OS three-phase sequence is setup/journey/provocation, climax/score event, aftermath/consequence. The following is the operative physical reader order. New set dressing, dialogue, fantastical equipment and damage are proposed fiction. First meetings and recurring venue features have separate historical sources.
+
+| Positions | Sequence | Arrival → action → aftermath |
 |---|---|---|
-| 1 | The white flag | A square of white cloth divides two recognizable silhouettes in Slob's training yard. Slob has the pole. Red has yet to take a seat. No winner on the cover. |
-| 2 | Opening Drive | Look back from the fire to the training ground. Explain why another game can decide a visitor's night. Mark this as the Monday frame before returning to the contest. |
-| 3 | Six results | One typeset six-row scoreboard, populated from one settled source. |
-| 4 | The Alpine Wager returns | One September summit inset. December cuts to a rope on home ground; the cloth on it calls back the old flag. No new bet. |
-| 5 | Whose ground holds? | Pull low alongside Slob's boots, then reverse to the grooves Red's claws leave in dirt. Verify both starting quarterbacks' numbers independently. |
-| 6 | What Red does with the flag | After the result, Red folds the offered flag and sits on it on the hard wooden chair. He hooks his glove on the back. Slob turns up the radio. |
-| 7 | The special is back | At the stable, Duckhook steps behind Chili's temporary supper counter and hands the taunt to the next customer. Recall Week 3 at Jackson. |
-| 8 | The tongs change hands | Wide shot includes the queue, pit and radio. Changing NFL possession changes who listens and who cooks. Late insert needs the actual defensive scoring. |
-| 9 | The last order | The result selects who serves and who eats in public. Cut back to Red touching his glove and leaving it on the chair. |
-| 10 | Who gets to tell it? | The September bridge appears only in memory. At the waterfall temple, Snake offers the visitor a paddle. |
-| 11 | The long way back | Frame from the waterline: ObiWan rows while Snake finally tells the other side of the swim. The three remaining starters determine the score caption. |
-| 12 | The second crossing | Mud Dogs takes one strip of dry earth between two channels. Frame the visitor's full equine body so the cost of yielding is visible. |
-| 13 | Right of way | Reverse from the second bank. The centaur backs up. His alternative route and the verified final settle different halves of the story. |
-| 14 | The home call | The Road Commons crowd turns toward the visitor's total. Chins stays with the spectators outside. Remember the spin at Southern Speedway. |
-| 15 | Who calls the score? | The Belt Keeper crosses to stand beside Chins. The host reads the final numbers aloud to his own people. |
-| 16 | The dry side | Week 3 terrace inset. In December at the Storm Bowl, Babb speaks from cover and loses the crowd to the wind. |
-| 17 | Down here | El Niño stills the air around the listeners. Babb leaves his briefcase under cover and steps into the wet to be heard. Use the home team's actual season consequence. |
-| 18 | Sports Desk | Actual starter, decisive performance and transaction; reconcile player role with the lineup and transaction record. |
-| 19 | Three divisions | Four teams per division, twelve unique names, final records. |
-| 20 | The last place | Reconstruct qualification from the final scores and actual tiebreak criterion, if used. |
-| 21 | Seven through | Seven seeds, one bye; figures and text identifications await the posted field. |
-| 22 | Five places at the beach | Future empty shore with five separately identified mainland portraits. Nobody has traveled early. |
-| 23 | The draw | Three official Week 15 quarterfinal pairings. Separate unassigned venue studies of Iron Quarry, Saltwind Steps and Breakwater Grounds. |
-| 24 | The glove | Return to Red by the fire. Only now lift the glove from the chair or let it hang. Select the final gesture from the official field. |
+| 1–3 | Cover, Opening Drive, six results | Flag and keg sled in the foothill yard → explain how one last defense can keep another owner waiting → give all six verified scores in one place. Cover shows the contest before a winner. |
+| 4–6 | Red Leopards at Slob on my Dobb | Recall the Alpine Wager and its white flag → a loaded keg sled turns the summit challenge into a contest on Slob’s rough training ground → the flag and the chair come together as the owners turn to the last broadcast. Red’s qualification is a separate outcome. |
+| 7–9 | Dr. Duckhook at The Chili Cheesers | Return the Wednesday chili-dog joke to the Dark Horse stable yard → the two owners defend opposite ends of a supper-counter game as Jacksonville and Pittsburgh trade possessions → the last actual defensive margin selects who offers the meal and who eats the joke in public. |
+| 10–11 | ObiWan Jacoby at Three Dreaded Snake | The September swim returns at a different body of water → a fantasy lightsaber contest at the Waterfall Temple splits one three-headed silhouette into three shadows in the spray → light markers reveal the story result, and the loser gets a choice about the return trip. |
+| 12–13 | D0nkey K0ng at Mud Dogs | The eliminated swamp host leads the Arsenal Centaur into mud channels → the visitor must read the ground, follow the canine and carry what he is given → secret gifts, a shell level and a wax shoreline rubbing, can return as personal equipment only if the centaur qualifies and the Island rules allow them. |
+| 14–15 | His Majesty’s Blood at Seven Deadly Chins | Return to the host’s Basin Refuse Yard and loading terrace → an impossible tide of living scrap tears through the plant’s façade as the Belt Keeper overwhelms the yard → Chins and the Keeper act in the aftermath; retain damage as proposed scene continuity pending Atlas review. |
+| 16–17 | The LLC at El Niño | Babb arrives at the Storm Bowl service counter with dry shoes → El Niño recreates the Week 3 executive terrace out of rain and strips away its staircase → Babb comes down in one sock to give the result among the people who have to hear it. |
 
-## Location and story authority
+## Chapter two • Fourteen weeks, twelve teams
 
-[Week 3 complete manuscript](https://github.com/jakekaloper-hub/schemin-26/blob/d63775228e7aa0dcab3b06d086dc410724e097d5/memo-os/week-3/WEEK_3_COMPLETE_MANUSCRIPT_V1.md) · [Week 13 Week 14 preview commission](https://github.com/jakekaloper-hub/schemin-26/blob/d63775228e7aa0dcab3b06d086dc410724e097d5/memo-os/week-13/preproduction/W13_P36_WEEK14_GOTW_PREVIEW_PACKET_20261208.json) · [Six home location cards](https://github.com/jakekaloper-hub/schemin-26/tree/d63775228e7aa0dcab3b06d086dc410724e097d5/world/location-control-plane/locations) · [Postseason Island founder decisions](https://github.com/jakekaloper-hub/schemin-26/blob/e729ba7935feead9d31c67b595f0326322d41968/planning/postseason/FOUNDER_CHAMPIONSHIP_ISLAND_DECISIONS_2026-11-18.md)
+| Position | Reader question | Composition and acceptance |
+|---|---|---|
+| 18 | What settled Week 14? | One verified swing, a starting performance and a transaction decision. Any NFL play attribution requires a scoring-change source. |
+| 19 | Where did everybody finish? | Three four-team division tables. Count the unique names after the final render. Give the seventh-place decision here if a tiebreak mattered. |
+| 20–22 | How did each division arrive here? | One page per division, four owner portraits per page. Give every club an opening condition, a turning week, the result of that turn and a consequence at the close. |
+| 23 | How did the season change shape? | A table or stepped plot of record over time. Highlight the strongest sustained run and the largest recovery using the settled 14-week ledger. |
+| 24 | What will these owners remember? | Two close calls and a meaningful upset or rivalry reversal. Pair each with what changed for the next week. |
+| 25 | Who carried a fantasy lineup? Who had the best offensive season? | Fantasy MVP weighs realized fantasy starts and decisive contributions. Offensive Player of the Year weighs regular-season offensive output and consistency. Show the evidence side by side. |
+| 26 | Who bought the most value? | Best draft return and best keeper get separate comparisons with actual acquisition cost and points delivered. Record keeper-round and term where confirmed. |
+| 27 | Which waiver acquisition and which general manager changed a season? | Identify provider transaction type, date, price where recorded and production after acquisition. Compare GM decisions across draft, lineup and waivers, with a documented alternative finalist. |
+| 28 | What closed the regular season? | Final Word returns to the people who heard the last result together. One final fact, one physical gesture. End the regular season here. |
 
-## Next production return
+**Postgame pass.** Re-read Week 14’s six boxes and all 12 team records, recompute highs/lows and longest winning/losing stretches through Week 14, settle any tied ranking and compare candidates at the same cutoff. Mark awards as editorial selections. Release the verified finale first. Prepare the separate opening issue in parallel and target the next day for its release.
 
-Scout closes scores, remaining starters and bracket separately. Librarian reconciles original character and venue source images to each appearance, then the Beat Writer selects the result branches and Visual Direction completes the compact page packets. Umpire inspects the independent phone proof. This board is the layout and story candidate; artwork, proof and publication each require their own evidence.
+[Integrated workflow](../../SCHEMIN_26_WEEKLY_MEMO_OS_V5_4_ACCEPTANCE_TEST_HARDENING_PATCH.md) · [Source register](LOCATION_AND_CHARACTER_SOURCES.md) · [Week 3 manuscript](https://github.com/jakekaloper-hub/schemin-26/blob/d63775228e7aa0dcab3b06d086dc410724e097d5/memo-os/week-3/WEEK_3_COMPLETE_MANUSCRIPT_V1.md)
