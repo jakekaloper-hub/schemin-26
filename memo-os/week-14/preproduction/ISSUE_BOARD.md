@@ -2,6 +2,15 @@
 
 **Editorial decision.** This edition settles the last six games and tells the story of the whole regular season. The following day’s separate Playoff Island opener owns the chariot procession, arrivals, first-round draw, stadiums, trials, bye-house observation and Losers’ Beach gathering. The semifinal and final remain later chapters. FFHub qualification odds are retired for this closeout. Use the official Week 14 results, final standings and posted bracket for the relevant facts.
 
+## Monday summit decisions
+
+The 28-position reading order and the split between the finale and opening night are settled for pre-production. Art acceptance, Week 14 standings, and the season award decisions remain open.
+
+- **Pages 7–9.** Chili led by 1.58 before kickoff. With the rest of the scores unchanged, Jacksonville D/ST gains in tenths relative to Pittsburgh D/ST: +1.50 leaves Chili ahead by 0.08; +1.60 puts Duckhook ahead by 0.02. Retain the tied-score exception only for a separate correction or official ruling. The winner serves the rival.
+- **Pages 14–15.** Give the causal chain the clearest sightline: belt on scale, salvage moving, Chins showing the cap, empty bin, flattened cars. The crew’s attention supplies his point of view; the full four-win recovery belongs on P21.
+- **Pages 17–19.** The Storm Bowl child asks about Jacksonville. The next page answers with the two defensive totals or, after settlement, the official winner and margin. A receiver or scoreboard can join the scenes without implying the same child appears at the stable and Storm Bowl. Keep the actual tiebreak explanation with the twelve names on P19.
+- **Proof selection.** An internal staging proof, revised manuscript or passing text-fit test cannot certify character likeness or phone readability on the eventual full PNG. Keep the current copy revision, reference identifiers, native image and matching phone proof together when a page reaches acceptance.
+
 ## Preproduction review against the Week 10 working method
 
 **Disposition: creative development remains open.** The 28-position order stands. Fifteen positions have reader candidates. Pages 5–17 have intermediate proofs or shot inputs. Candidate coverage measures output; acceptance requires the current copy, references and sequence to survive review together.
