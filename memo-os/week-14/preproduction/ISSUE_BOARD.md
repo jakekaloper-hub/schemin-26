@@ -2,6 +2,21 @@
 
 **Editorial decision.** This edition settles the last six games and tells the story of the whole regular season. The following day’s separate Playoff Island opener owns the chariot procession, arrivals, first-round draw, stadiums, trials, bye-house observation and Losers’ Beach gathering. The semifinal and final remain later chapters. FFHub qualification odds are retired for this closeout. Use the official Week 14 results, final standings and posted bracket for the relevant facts.
 
+## Preproduction review against the Week 10 working method
+
+**Disposition: creative development remains open.** The 28-position order stands. Fifteen positions have reader candidates. Pages 5–17 have intermediate proofs or shot inputs. Candidate coverage measures output; acceptance requires the current copy, references and sequence to survive review together.
+
+| Historical pass | Week 14 readback and decision |
+|---|---|
+| Research and fact selection | The twelve pregame records and 78 settled games reconcile. The six unresolved fixtures have result branches. Preserve the pregame snapshot; update all affected consumers from the same posted settlement. |
+| Founder revisions and personalization | The hitchhike replaces the retired duel, and both defensive units motivate the supper-counter scene. Comparing the long manuscript with the six shorter P12–17 packets exposed a loss of midseason character motivation. The working reader copy now restores one consequential season turn on each of those pages. Recheck copy fit with these exact revisions. |
+| Location, cast and prop rehearsal | Keep the temple separate from the mainland turnout, the dry briefcase on the counter, the speech on the terrace, and the swamp gifts in the saddle pouch. A proposed venue treatment remains a candidate. Confirm subject and setting against actual bound references. |
+| Whole-issue composition review | The first act has distinct actions and a traceable flag. In the recap, P18/19/23/24 repeat the yard masthead and similar body hierarchies. Keep the week grid on P23; stage P18 around who is listening, P19 around the three clubs at 6–7, and P24 around the scale of the margins. Preserve the data legibility. Rehearse 17→18 and 24→25 with the intervening pages present. The alternate P18 experiment has no selection status. |
+| Source-to-proof verification | Week 10 compared the draft, storycards, scene briefs and requests after each revision. Week 14 has not demonstrated that parity across all 28 positions. Compare the chosen phone copy, image inputs, current native candidate and its phone proof per position. Inspect revised folios in physical order. P28 has two branches and occupies one position. |
+| Independent read and close | Record each discrepancy against the image the reviewer actually saw. After settlement, Umpire rechecks both the factual layer and its appearance in the selected PNG. Assemble only individually accepted files in the existing order. |
+
+Precedents: [Week 10 production entrypoint](https://github.com/jakekaloper-hub/schemin-26/blob/13b8bcfcbc3673a2e97d598ccebb70464c20e945/memo-os/week-10/preproduction/README.md) · [Week 10 personalization](https://github.com/jakekaloper-hub/schemin-26/blob/13b8bcfcbc3673a2e97d598ccebb70464c20e945/memo-os/week-10/preproduction/PERSONALIZATION_PASS_2026-11-17.md) · [Week 11 Closer direction](https://github.com/jakekaloper-hub/schemin-26/blob/ad45e44fe12f3d4629e3ce457aa4b34f73f7ce22/memo-os/week-11/production-evidence/W11_CLOSER_PRODUCTION_DIRECTION_2026-11-24.md) · [Week 12 regular-issue selection and ordered replay](https://github.com/jakekaloper-hub/schemin-26/blob/6b41205fb9e6344eacf3eeefda9e4292d331c05b/memo-os/incidents/W12_PDF_ASSEMBLY_RECOVERY_20261202.md).
+
 ## Closer’s commission for the Monday movie board
 
 Deliver the regular-season finale in 28 portrait folios. Use the six divisional rematches to show what changed for all twelve owners, then settle the season in standings, turning points and six editorial awards. Run the board in reader order. Record the source, responsible desk and unresolved decision against the affected page.
