@@ -1,43 +1,58 @@
-# Opening ceremonies · portrait PNG shot board
+# Opening special · production shot board
 
-Companion to the nine-page reader cut in [Opening Program](OPENING_PROGRAM.md). Page numbers here are the published reading order of the hype edition. Status: production planning; asset mounts, likeness, finished raster review and commissioner acceptance are outstanding.
+Read alongside the [twelve-page manuscript](OPENING_PROGRAM.md). One native 1080 × 1920 PNG per page. Cover is one exposure; all interiors are ordered top to bottom. Use the current Atlas causeway, entry interchange and public Bracket Court precinct for the parade route. Street rails, wheels and spectators establish foreground, moving chariots occupy midground and the approaching fortified gate and memorial locate the procession in the background. Choose a repeatable rail post and one side of the travel axis. The selection interior is a staged room reached through the champions’ hall; resolve its visual plate before rendering. Maintain the same morning light on exterior reverses. A consistent chariot undercarriage carries team-specific trim and accommodates each approved body plan. Record the time jump into beach attire with a resort changing-room/reception threshold in P12. Never send a contender back to a chariot after dismount.
 
-## Sequence and continuity
+## 1 · Playoff Island
 
-One composited PNG per page. Author each page natively at **1080 × 1920 (9:16)** under the [page production contract](../../../memo-os/PAGE_PRODUCTION_CONTRACT_V1.md). Use the accepted Schemin Memo portrait master and its typography and margins. Proof at actual phone width. Each numbered shot below is a visible image area in top-to-bottom reading order. Give the largest image to the narrative turn. Where several actions share a continuous frame, stage them in depth instead of shrinking each face into a tile. Light must wrap around subjects, and feet, hooves, coils, props and furniture must cast contact shadows onto the same surface. Keep camera travel toward the island consistent from the cover to the memorial. Establish the committee axis once, then keep each pair on its assigned side until the venue cut. Separate the empty grounds photographs from the competitors with a typeset **Grounds preview** credit. The draw remains pending.
+One uninterrupted landscape. Anchor the causeway at bottom left; retain its gate and sunlight direction for P2. Reserve quiet sky for title. 95% art.
 
-Working art/text percentages and copy ceilings below guide layout; protect names and facts first. All names, years, records, seeds, quotes and bracket labels are composited from approved copy. Mount the current owner package, primary reference and dated 2026 playoff overlay for every recognizable principal. The five beach looks derive from LOSERS_BEACH_WARDROBE_2026.json. Bind the active companion reference to ObiWan’s golden retriever. The opening field, historical table and Jake’s roommate recollection have separate provenance in the parent manuscript. Any proposed dramatic gesture is editorial staging.
+## 2 · The wheels reach town
 
-### 1 · Playoff Island
-**One exposure.** Island reveal, approximately 95% art; title and edition line only. From the mainland approach, causeway stones command the foreground, tiny standards carry the eye through the middle distance, and fortifications resolve through restrained marine haze. Reserve quiet sky for the title. Keep the horizon, travel direction and morning light for page 2. Pass if the island reads at thumbnail size without the title. No inset, bracket, statue portrait or resort reveal.
+Four shots: high gate-to-street establishing view; wheel at crowd level; Ben with hammer secured inside the rail; Duck with a strip of festive trim. Match parade travel left to right. Two typeset owner introductions, up to 22 words each.
 
-### 2 · The walk past Michael
-**Four exposures.** 85% art; one short memorial caption. (1) Gate-height wide, including the full statue of Michael raising the trophy, plinth, feet and the procession’s single direction. All twelve pass; hold the five beach-bound owners in the background with the retriever. (2) Low near-side frame: Ben kisses his fingers and touches the foot; Jordan waits with his shades in hand, Wilson inclined with axe lowered behind him. (3) Medium procession reverse on the established axis: Snake’s three heads rise from one body, Kevin lowers his folded flag, Byars’s hand settles on the belt. (4) Largest and quietest frame: from behind Zach’s shoulder, his removed white bucket hat at the bottom edge, Michael and the raised trophy above. Use the roommate caption here. No speech balloon. Hold recognizable facial rendering for an approved Michael reference. Carry the plinth stone into the Walk.
+## 3 · The Book passes its author
 
-### 3 · Eleven champions
-**Two exposures, one typeset ledger.** 48% art; eleven year/name/W–L rows plus one sentence. (1) Track along the stone from the memorial side, low foreground edge leading toward the first six entries, 2015–2020. (2) Continue down the same wall at the same camera height toward 2021–2025 and the empty 2026 space; use the reverse on the wall lettering only after a visible corner or other axis anchor. Typeset rows on calm bands following each image. Preserve historical spelling, longer names and the two 7–7 records. Omit the optional finals scores first if the proof crowds. Leave the empty space as the cut to the committee wall. No inferred portraits of past owners.
+Three shots: low tracking wide with both chariots on one street; book/cape/axe in Wilson’s frame; one continuous serpent body and three different eyelines in Snake’s. End with the crowd craning farther along the same barrier. Two short captions.
 
-### 4 · Seven seats at the table
-**Four exposures.** 65% art; three fixture rows, one bye and the equipment question. (1) Overhead hero: establish seven occupied positions at a horseshoe, accommodating Wilson’s four hooves and Snake’s coil at their own stations. Anchor the presentation wall at the open end. (2) Wall insert, precisely typeset the three seeded pairings and separate first-seed bye; three scout photographs in a distinct strip. (3) Table-height lateral shot: Ben’s hammer by him, Zach sets his white hat beside the putter, Wilson’s thumb holds the book and his axe stays with him; opposite, trident, rock and empty chain identify Snake. (4) From inside the horseshoe, Jordan tilts the plunger past the tabletop, Kevin holds the folded flag with dart prop beside him, Byars sets down burgers with sword sheathed and belt visible. End with Zach putting the hat back on in the same depth of field. Never seat either large nonhuman body in a human chair. Put the wall copy on its own layer; nobody needs to read it over a shoulder.
+## 4 · The last wheel stops
 
-### 5 · Pride Says Duck
-**Three exposures.** 80% art; exact seeded matchup, Ben’s quote and grounds label. (1) Ben turns as the posted names come into focus beyond him. (2) Hero two-shot from the same table axis: Zach looks up beneath the white brim; a pale glint in Ben’s mask echoes the brim. Use an actual eyeline for recognition even if the mask’s surface is too matte for a clear reflection. (3) Separate empty Iron Quarry scout still from the west upper bench: pale cut face, opposing ramps, lower shelf. Keep the first blind turn visible to the reader. Avoid challenge equipment until approved. Cut on the shape of the cut stone to the corner of Wilson’s book.
+Four shots: Kevin from the spectator side; Jordan’s reveal from the same rail; Byars visible behind belt and tray with sword secured; final wheel at rest, memorial plinth ahead. Three one-line herald captions; give the stop a wordless lower strip. No present-round opponent cards yet.
 
-### 6 · The Book and the Rock
-**Three exposures.** 82% art; seeded names, one short caption and grounds label. (1) Close on Wilson bookmarking Pittsy’s Book with his thumb. (2) Wider hero: reveal one integrated gorilla-centaur with four planted hooves, embroidered cape and axe. Across from him one serpent head watches the thumb, the other two watch Wilson. One continuous body, rock, trident and empty necklace in the same physical space. (3) Empty Saltwind scout still: sheltered lee arcade in foreground, parallel terraces across the middle distance, snapped wind marker and sea horizon beyond. Let the diagonal cloth edge lead to the folded flag on page 7. Preserve a separate silhouette for each head at phone size.
+## 5 · At Michael’s feet
 
-### 7 · The Flag Stays Folded
-**Three exposures.** 82% art; seeded names, one short caption and grounds label. (1) Kevin’s hand on the frayed folded white flag; its corner stays visible. (2) Reverse to Jordan recognizing it behind his shades. Keep Jordan’s jeweled plunger, ancient spiked armor and supplied costume reference distinct from Ben’s mask and pads. Pull Kevin’s shoulder into the foreground to establish who sees whom. (3) Empty Breakwater scout still: twin raised quays frame the enclosed basin; the dry inland court is visible behind it. Use the water reflection to lead into the burger-tray reflection on page 8. No game board or implied arena assignment.
+Four shots: full figure, trophy and procession from stopped wheels; five residents passing in one deep frame; six contenders’ gestures staggered in one continuous side view; largest closing still over Zach’s bare head, white hat down, open doorway beyond. Use approved likeness for recognizable features. No invented memory, sales graphics or herald banter.
 
-### 8 · The first key, the first signal
-**Four exposures.** 83% art; identify seed one, one short caption. (1) Close on the registrar placing the bye-house key into Byars’s open hand. (2) Match that hand setting the key beside his bracket card in the observation room. Find the belt in the burger-tray reflection, then the same gold in his eyes; cloak and sword stay his. (3) Across the public staging area, the six gather in their established pairs, seen from the common threshold rather than placed inside the proposed arenas. (4) Three starters raise their flags. Hold cloth aloft before the start, with the outcome blank. The lift motivates a head turn at the resort. Never use an invented panoramic line of sight from the bye house.
+## 6 · Eleven names on the way in
 
-### 9 · Five for now
-**Three exposures.** 85% art; five full team names in a single readable roll call, plus the two-line chair exchange. (1) Arrival at resort reception, Chili’s straw hat and cooler leading; The LLC opens the chair sling, El Niño carries the cloud-striped board, and all five are placed on one shoreline. (2) At sand level four-legged Mud Dogs noses open the paw-print tote and a bocce ball rolls free; the retriever follows, then returns to ObiWan’s towel. Suggest successive action through the ball’s position and the wet towel; show one dog per exposure. (3) Hero wide from behind five distinct chairs. Heads turn toward the opening signal, water beyond. “How many chairs?” “Five for now.” Keep these five and their beach looks available for subsequent weeks; stop here before any elimination.
+Three shots: axial hallway with both walls and destination; matched left-wall read; right-wall read ending at the threshold. Composite year, period franchise name and regular-season W–L from the ledger. Use no fabricated champion likenesses. Set finals score only in the 2016 inset. Five beach-bound owners may walk the hall; only seven enter the committee.
 
-## Historical copy placement · nine-page production decision
+## 7 · Seven places
 
-Page 3 carries the dated 2016 inset attached to its ledger row. Pages 5, 6 and 7 each carry two short season captions. Page 8 carries the seventh beside the bye key. Use the exact copy and [data handoff](SEASON_PATHS.json) in the Opening Program. Replace redundant explanatory copy before reducing type. Allow up to 60 caption words per two-owner page and 35 on the bye page, excluding seeded nameplates. At phone width the reader must be able to associate each W–L with the correct principal before reaching the separate empty arena strip. For page 3 cut the optional finals-score column; use the single verified 2016 final in the inset. The earlier regular-season length is thirteen games; in 2026 it is fourteen. Keep the memorial caption, island cover and five-chair ending free of statistical overlays.
+Three shots: from hall through the door, keeping the curve visible; high oblique with all seven identifiable (adapt Wilson’s and Snake’s stations to their anatomy); insert of the registrar’s hand and three grounds photographs facing down. Hold the individual calls for P8–10. Introduce no eighth seat. Put Zach’s hat back on and Jordan’s shades back in place at entry.
+
+## 8 · Pride says Duck
+
+Three shots: registrar’s seeded card and both faces at the round table; mask/hat/hammer/putter reaction across the circle; separate empty Quarry wide labeled Grounds preview. End with the visible grade teasing an endurance or load-bearing trial. Do not assign a named challenge.
+
+## 9 · The Book and the rock
+
+Three shots: pairing card into marked page; low, wide opponent reverse for four hooves, one coil, three heads, empty necklace; separate Saltwind scout photo showing sheltered and exposed lanes in one frame. Camera suggests wind, balance and timing. No creature duplicated to fill the circle.
+
+## 10 · The flag stays folded
+
+Three shots: the seeded call in Kevin’s foreground; Jordan’s recognition and jeweled handle on the reverse, flag still folded; separate empty Breakwater image from the dry court. Two approaches and a shared objective suggest timing and positional play. For P8–10 use printed fixture truth and separate ground previews until the official venue/trial inputs clear.
+
+## 11 · The seventh card
+
+Four shots: card at the seventh place; key handoff; matched hand placing it beside the tray, sword and belt visible; three starter flags rising in the public staging area. No implied title result, winner or competitor in a proposed arena. End on the collective turn toward the sound.
+
+## 12 · Five for now
+
+Three shots, this single beach page only: wide shoreward route with stadium sound behind; medium reception group inheriting the established beach wardrobe; rear wide of five chairs turned toward the ceremony, one dog beside ObiWan. Give sadness a visible action: an owner sits with the unused gear still across their knees. Leave room for the water beyond.
+
+## PNG and continuity proof
+
+Keep all owner names, records, historical years, seed labels, opponent cards and score captions on deterministic type layers. Page 6 is the only dense ledger. Proof the longest name and the 2016 inset at phone size before including finals scores. Keep page 7’s overhead readable and preserve the exact seating arrangement in every pairing reverse. Treat the three arena stills as cards viewed from the room: same border, separate label, no principals inside unassigned grounds. The reader can see how each ground works without mistaking the proposal for a certified draw. Once selection is authenticated, replace the appropriate scout card and caption against the source receipt. At the memorial use an approved likeness for the face; keep the raised trophy and full silhouette clear. Verify all twelve gestures and exactly five resort residents plus the dog. Use the primary character packages and their playoff overlays; mount Jordan’s supplied costume reference. Cover stays independent of matchup imagery. Validate the native PNG headers, mobile read, chronology, final raster identities and human acceptance under Memo OS.
 
 ## Twelve-specialty review disposition
 The production desk, story desk and Bullpen QA reviewed the complete issue across the twelve advisory domains in the [reference bench](../../../memo-os/cinematography/PRODUCTION_SPECIALIST_REFERENCE_BENCH_V1.json). Decisions below are Schemin production directions. The credited reference professionals did not personally review these pages.
@@ -57,4 +72,3 @@ The production desk, story desk and Bullpen QA reviewed the complete issue acros
 | Editing | Vary dominant geometry: causeway diagonal, vertical plinth, horizontal ledger, horseshoe, reaction pair, wide creature silhouette, flag insert, flags raised, row of chairs. |
 | Sound and motion | In a silent PNG, motion needs visible evidence: stopped footsteps at the statue, fingers pinning the book, moving cloth at Saltwind, flags lifting, five heads turning at the resort. |
 
-**Final proof.** Assemble the nine thumbnails in reader order, then inspect every PNG at actual phone size. Check proper names against the issue table, native dimensions with the existing validator, clean crops on the cover, visible ocular/hand motion at the memorial, ledger readability, separate verified bracket and provisional venue photos, consistent scale and props, correct bye, five beach principals plus one dog. Record character/world/fact/continuity and human acceptance on the finished masters. The board is planning evidence; actual PNGs must pass these checks.
