@@ -1,7 +1,9 @@
-# Week 14 • regular-season finale
+# Week 14 • Regular-season finale
 
-The commission is split. [Open the revised 28-position issue board](preproduction/ISSUE_BOARD.md) for the six Week 14 rematches, twelve season arcs and regular-season honors. The subsequent day’s Playoff Island opening is a separate issue. Both page counts are working budgets.
+[Tuesday’s 28-page production board](preproduction/ISSUE_BOARD.md) · [Opening copy and six final scores](preproduction/OPENING_FOLIOS.md) · [Locations and owner references](preproduction/LOCATION_AND_CHARACTER_SOURCES.md)
 
-Use the [six home venues and character manifests](preproduction/LOCATION_AND_CHARACTER_SOURCES.md). Carry forward the Week 13 feature promise and the closed Book. The Scout’s final source is the posted league record. No new FFHub forecast is commissioned. The active internal manuscripts, season desk, award ledger and consultation receipts are tracked in private Bullpen PR 187. The next return is the settled 14-week fact pass, accepted render references and individual phone proofs.
+The six finals, standings, division winners and closing scene are settled. The working edition has sixteen earlier candidate images for fifteen positions, including two possible endings. Only Flag Goes Home remains in the reader order. The private Tuesday review on Bullpen #187 covers the verified starter totals, six editorial awards, current shot packets and each remaining page check. Cinematic venue references, the four-legged Centaur source and native and phone acceptance remain open.
+
+The Week 13 cover promise stands. Pittsy’s Book stays closed and qualification forecasts are retired. The [separate opening program](https://github.com/jakekaloper-hub/schemin-26/pull/355) owns the posted bracket, ceremony and next-day preview. Both editions remain drafts.
 
 [Memo OS](../_INDEX.md)
