@@ -12,3 +12,7 @@ This package is the owner-scoped authority boundary. Before a recognizable rende
 
 ## Missing-reference behavior
 If the exact active reference asset cannot be resolved, return HUMAN_REVIEW_REQUIRED. Never substitute historical art or infer a redesign from team name.
+
+## 2026 Playoff Island
+
+Apply [Pittsy’s playoff choices](PLAYOFF_ISLAND_2026.json) alongside the active character reference from Week 15 onward.
