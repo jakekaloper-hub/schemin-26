@@ -1,6 +1,6 @@
 # Opening special · production shot board
 
-Read alongside the [twelve-page manuscript](OPENING_PROGRAM.md). One native 1080 × 1920 PNG per page. Cover is one exposure; all interiors are ordered top to bottom. Use the current Atlas causeway, entry interchange and public Bracket Court precinct for the parade route. Street rails, wheels and spectators establish foreground, moving chariots occupy midground and the approaching fortified gate and memorial locate the procession in the background. Choose a repeatable rail post and one side of the travel axis. The selection interior is a staged room reached through the champions’ hall; resolve its visual plate before rendering. Maintain the same morning light on exterior reverses. A consistent chariot undercarriage carries team-specific trim and accommodates each approved body plan. Record the time jump into beach attire with a resort changing-room/reception threshold in P12. Never send a contender back to a chariot after dismount.
+Read alongside the [twelve-page manuscript](OPENING_PROGRAM.md). One native 1080 × 1920 PNG per page. Cover is one exposure; all interiors are ordered top to bottom. Follow the [Atlas placements, scripts and twelve specialist cues for every exposure](OPENING_SHOT_CUES.md). Establish the repeatable Market Court rail post and one side of the travel axis. Match the public archive to the screened fortress through a page turn. Maintain the same morning light on exterior reverses. A consistent chariot undercarriage carries team-specific trim and accommodates each approved body plan. Record the time jump into beach attire with a resort changing-room/reception threshold in P12. Never send a contender back to a chariot after dismount.
 
 ## 1 · Playoff Island
 
@@ -16,11 +16,11 @@ Three shots: low tracking wide with both chariots on one street; book/cape/axe i
 
 ## 4 · The last wheel stops
 
-Four shots: Kevin from the spectator side; Jordan’s reveal from the same rail; Byars visible behind belt and tray with sword secured; final wheel at rest, memorial plinth ahead. Three one-line herald captions; give the stop a wordless lower strip. No present-round opponent cards yet.
+Four shots: Kevin from the spectator side; Jordan’s reveal from the same rail; Byars visible behind belt and tray with sword secured; final wheel at rest, pedestrian approach ahead. Three one-line herald captions; give the stop a wordless lower strip. No present-round opponent cards yet.
 
 ## 5 · At Michael’s feet
 
-Four shots: full figure, trophy and procession from stopped wheels; five residents passing in one deep frame; six contenders’ gestures staggered in one continuous side view; largest closing still over Zach’s bare head, white hat down, open doorway beyond. Use approved likeness for recognizable features. No invented memory, sales graphics or herald banter.
+Four shots: full statue, raised trophy and procession arriving on foot; five residents passing in one deep frame; six contenders’ gestures staggered in one continuous side view; largest closing still over Zach’s bare head, white hat down, open doorway beyond. Use approved likeness for recognizable features. No invented memory, sales graphics or herald banter.
 
 ## 6 · Eleven names on the way in
 
@@ -28,7 +28,7 @@ Three shots: axial hallway with both walls and destination; matched left-wall re
 
 ## 7 · Seven places
 
-Three shots: from hall through the door, keeping the curve visible; high oblique with all seven identifiable (adapt Wilson’s and Snake’s stations to their anatomy); insert of the registrar’s hand and three grounds photographs facing down. Hold the individual calls for P8–10. Introduce no eighth seat. Put Zach’s hat back on and Jordan’s shades back in place at entry.
+Three shots: from the fortress preparation-room threshold, keeping the curve visible; high oblique with all seven identifiable (adapt Wilson’s and Snake’s stations to their anatomy); insert of the registrar’s hand and three grounds photographs facing down. Hold the individual calls for P8–10. Introduce no eighth seat. Put Zach’s hat back on and Jordan’s shades back in place at entry.
 
 ## 8 · Pride says Duck
 
@@ -48,7 +48,7 @@ Four shots: card at the seventh place; key handoff; matched hand placing it besi
 
 ## 12 · Five for now
 
-Three shots, this single beach page only: wide shoreward route with stadium sound behind; medium reception group inheriting the established beach wardrobe; rear wide of five chairs turned toward the ceremony, one dog beside ObiWan. Give sadness a visible action: an owner sits with the unused gear still across their knees. Leave room for the water beyond.
+Three shots, this single beach page only: wide shoreward route with stadium sound behind; medium reception group inheriting the established beach wardrobe; rear wide of five chairs turned toward the ceremony, one dog beside ObiWan. Give sadness a visible action: El Niño holds the dry board across his knees while Mud Dogs stays on four legs. Leave room for the water beyond.
 
 ## PNG and continuity proof
 
@@ -60,7 +60,7 @@ The production desk, story desk and Bullpen QA reviewed the complete issue acros
 | Specialist domain | Decision applied across the issue |
 |---|---|
 | Production design | Give each recurring object one owner and one resting place. Show the selection wall, key and chairs as real objects whose state changes on camera. |
-| Environment design | Match causeway gate to memorial approach; anchor each scout plate on the actual dossier features. Keep committee, observation room and resort geographically distinct. |
+| Environment design | Carry the gateward direction through the public pedestrian approach; anchor each scout plate on the actual dossier features. Keep committee, observation room and resort geographically distinct. |
 | Character VFX | Resolve owner to active reference for every shot. Audit body count and topology in wide frames, especially Wilson, Snake, Mud Dogs and the retriever. |
 | Costume | Track hat in hand/on table/back on head, Jordan’s shades off/on, closed flag and unearned-logo-free necklace. Jordan puts the shades back on entering committee. Use established beach wardrobe on arrival. |
 | Performance | Give each shot an actor with a reason to move. Ben’s question gets a specific opponent, Zach stays behind for Michael, and Jordan’s sightline explains the folded flag. |
@@ -69,6 +69,6 @@ The production desk, story desk and Bullpen QA reviewed the complete issue acros
 | Unit stills | Choose a single decisive instant per exposure. Use shallow focus for the thumb and flag; deeper focus for statue, head count, architecture and five chairs. |
 | VFX pipeline | Composite each crowded scene against a common camera, horizon and lighting reference; integrate all subjects in one finished raster. Use authored typography for the ledger and bracket. |
 | Color finishing | Hold morning daylight across the opening. Match stone, cloth and skin across intercuts. Reserve gold for local material reflections, retain shadow detail in Ben’s mask and Austin’s cloak. |
-| Editing | Vary dominant geometry: causeway diagonal, vertical plinth, horizontal ledger, horseshoe, reaction pair, wide creature silhouette, flag insert, flags raised, row of chairs. |
+| Editing | Vary dominant geometry: causeway diagonal, vertical plinth, horizontal ledger, round tabletop, reaction pair, wide creature silhouette, flag insert, flags raised, row of chairs. |
 | Sound and motion | In a silent PNG, motion needs visible evidence: stopped footsteps at the statue, fingers pinning the book, moving cloth at Saltwind, flags lifting, five heads turning at the resort. |
 

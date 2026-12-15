@@ -1,6 +1,6 @@
 # The Opening of Playoff Island · twelve portrait PNGs
 
-This is the active reader sequence. Seven owner-specific chariots carry the playoff field through the public streets. The five other owners accompany the procession in its trailing vehicles. All twelve stop and dismount at the memorial; seven receive places at the selection table. The final folio follows the five shoreward. The costumes, crowds and civic procession belong to the Commonwealth. Use the eleven verified title seasons for the island’s history and the [season evidence](SEASON_PATHS.json) for the seven herald introductions. [Production shot board](OPENING_SHOT_BOARD.md).
+This is the active reader sequence. Seven owner-specific chariots carry the playoff field through the public streets. The five other owners accompany the procession in its trailing vehicles. All twelve dismount at the end of the parade and walk to the memorial; seven receive places at the selection table. The final folio follows the five shoreward. The costumes, crowds and civic procession belong to the Commonwealth. Use the eleven verified title seasons for the island’s history and the [season evidence](SEASON_PATHS.json) for the seven herald introductions. [Production shot board](OPENING_SHOT_BOARD.md) · [Shot scripts, Atlas placements and reference plates](OPENING_SHOT_CUES.md).
 
 ## 1 · Playoff Island
 
@@ -16,15 +16,15 @@ The first wheel passes through the gate. Spectators lean over the street rail be
 
 ## 4 · The last wheel stops
 
-**Red Leopards · 6–8:** Kevin’s folded white flag is lashed to the rail of a field-green chariot. He beat The Chili Cheesers in Week 13; both finished 6–8 and Red took the last seat. **Slob on my Dobb · 10–4:** the jeweled plunger rises over the crowd before Jordan and his ancient pads come into view. Six wins running, the last against Red. **His Majesty’s Blood · 10–4:** Byars hands a burger down from a black-and-gold chariot. The fan looks up into gold eyes. The defending champion started 0–2 and closed with five wins. At the memorial forecourt the final wheel stops.
+**Red Leopards · 6–8:** Kevin’s folded white flag is lashed to the rail of a field-green chariot. He beat The Chili Cheesers in Week 13; both finished 6–8 and Red took the last seat. **Slob on my Dobb · 10–4:** the jeweled plunger rises over the crowd before Jordan and his ancient pads come into view. Six wins running, the last against Red. **His Majesty’s Blood · 10–4:** Byars hands a burger down from a black-and-gold chariot. The fan looks up into gold eyes. The defending champion started 0–2 and closed with five wins. At the edge of Market Court the final wheel stops. The crowd opens a lane to Champions’ Walk.
 
 ## 5 · At Michael’s feet
 
-All twelve dismount before the plinth and approach on foot. Michael Farrell holds the trophy high. In the near file Chili uncovers his head; El Niño stills his hands; The LLC pauses at the plinth; Mud Dogs settles on all fours; ObiWan bows beside the retriever. Ben kisses two fingers and touches the statue’s foot. Jordan removes his shades. Wilson lowers his axe. Snake turns all three heads upward. Kevin lowers the folded flag; Byars rests a hand on the belt. Zach takes off the white hat and stays when the others move on. Only caption: **“Before he was the name on the trophy, Michael Farrell was Zach Wilson’s roommate.”**
+The page turn carries the twelve on foot along Champions’ Walk, through the museum threshold and into the sanctuary. Michael Farrell holds the trophy high. In the near file Chili uncovers his head; El Niño stills his hands; The LLC pauses at the plinth; Mud Dogs settles on all fours; ObiWan bows beside the retriever. Ben kisses two fingers and touches the statue’s foot. Jordan removes his shades. Wilson lowers his axe. Snake turns all three heads upward. Kevin lowers the folded flag; Byars rests a hand on the belt. Zach takes off the white hat and stays when the others move on. Only caption: **“Before he was the name on the trophy, Michael Farrell was Zach Wilson’s roommate.”**
 
 ## 6 · Eleven names on the way in
 
-The camera crosses the threshold with the entrants. The champions are on both walls of the passage. Present 2015–2020 on the left and 2021–2025 on the right; the unfilled 2026 space leads to an open door. Through it the reader catches the curve of the table. Caption beside 2016: “Four teams made that field. Austin’s Hyena’s went 9–4 and beat The Gunslingers 217.70–206.88 for the title.”
+The camera crosses the threshold with the entrants. The champions are on both walls of the passage. Present 2015–2020 on the left and 2021–2025 on the right; the unfilled 2026 space ends the wall. Match its blank brass plate to a nameplate inside the screened fortress on the next page. Caption beside 2016: “Four teams made that field. Austin’s Hyena’s went 9–4 and beat The Gunslingers 217.70–206.88 for the title.”
 
 | Season | Champion | Regular-season W–L | Runner-up | Championship score |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Six owners have heard an opponent’s name. The registrar turns the seventh card
 
 ## 12 · Five for now
 
-From the hall exit a shoreward sign sends five owners down a different path. Cut to resort reception in their beach clothes. The Chili Cheesers carries a straw hat over the cooler; The LLC unrolls the company chair sling; El Niño brings the cloud-striped board; Mud Dogs noses the bocce tote into place; ObiWan dries the retriever with his striped towel. At the signal all five stop. The board stays dry. Nobody opens the bocce set. Last line: **“How many chairs?” “Five for now.”**
+Back in Tailgate Commons a shoreward sign sends five owners down a different path. Cut to resort reception in their beach clothes. The Chili Cheesers carries a straw hat over the cooler; The LLC unrolls the company chair sling; El Niño brings the cloud-striped board; Mud Dogs noses the bocce tote into place; ObiWan dries the retriever with his striped towel. At the signal all five stop. The board stays dry. Nobody opens the bocce set. Last line: **“How many chairs?” “Five for now.”**
 
 ## Evidence and production references
 
