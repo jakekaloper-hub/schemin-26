@@ -1,6 +1,6 @@
 # The Opening of Playoff Island · twelve portrait PNGs
 
-This is the active reader sequence. Seven owner-specific chariots carry the playoff field through the public streets. The five other owners accompany the procession in its trailing vehicles. All twelve dismount at the end of the parade and walk to the memorial; seven receive places at the selection table. The final folio follows the five shoreward. The costumes, crowds and civic procession belong to the Commonwealth. Use the eleven verified title seasons for the island’s history and the [season evidence](SEASON_PATHS.json) for the seven herald introductions. [Production shot board](OPENING_SHOT_BOARD.md) · [Shot scripts, Atlas placements and reference plates](OPENING_SHOT_CUES.md).
+This is the active reader sequence. Seven owner-specific chariots carry the playoff field through the public streets. Only the seven playoff qualifiers dismount. The five Losers’ Beach owners may appear in the public procession on pages 1–4. Keep them off camera throughout pages 5–11, including crowd shots, reflections and cutaways. Page 12 opens their separate shoreward arrival. The costumes, crowds and civic procession belong to the Commonwealth. Use the eleven verified title seasons for the island’s history and the [season evidence](SEASON_PATHS.json) for the seven herald introductions. [Production shot board](OPENING_SHOT_BOARD.md) · [Shot scripts, Atlas placements and reference plates](OPENING_SHOT_CUES.md).
 
 ## 1 · Playoff Island
 
@@ -20,7 +20,7 @@ The first wheel passes through the gate. Spectators lean over the street rail be
 
 ## 5 · At Michael’s feet
 
-The page turn carries the twelve on foot along Champions’ Walk, through the museum threshold and into the sanctuary. Michael Farrell holds the trophy high. In the near file Chili uncovers his head; El Niño stills his hands; The LLC pauses at the plinth; Mud Dogs settles on all fours; ObiWan bows beside the retriever. Ben kisses two fingers and touches the statue’s foot. Jordan removes his shades. Wilson lowers his axe. Snake turns all three heads upward. Kevin lowers the folded flag; Byars rests a hand on the belt. Zach takes off the white hat and stays when the others move on. Only caption: **“Before he was the name on the trophy, Michael Farrell was Zach Wilson’s roommate.”**
+The page turn carries the seven qualifiers on foot along Champions’ Walk, through the museum threshold and into the sanctuary. Michael Farrell holds the trophy high. Ben kisses two fingers and touches the statue’s foot. Jordan removes his shades. Wilson lowers his axe. Snake turns all three heads upward. Kevin lowers the folded flag; Byars rests a hand on the belt. Zach takes off the white hat and stays when the others move on. Only caption: **“Before he was the name on the trophy, Michael Farrell was Zach Wilson’s roommate.”**
 
 ## 6 · Eleven names on the way in
 
@@ -42,7 +42,7 @@ The camera crosses the threshold with the entrants. The champions are on both wa
 
 ## 7 · Seven places
 
-The seven gather at a **literal round table**, with one position for each qualifier. A circular tabletop, seven nameplates, folded scouting proposals and three empty presentation stands. The registrar stands outside the circle. Establish the shared question: **“What did you bring across?”** The only sound suggested by the last image is the first card sliding out of its envelope.
+Use the accepted committee-room plate. The seven gather at a **literal round table**, with one position for each qualifier. A circular tabletop, seven nameplates, folded scouting proposals and three empty presentation stands. The registrar stands outside the circle. Establish the shared question: **“What did you bring across?”** The only sound suggested by the last image is the first card sliding out of its envelope.
 
 ## 8 · Pride says Duck
 
