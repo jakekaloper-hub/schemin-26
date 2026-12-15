@@ -2,6 +2,21 @@
 
 **Separate next-day opener.** End the Week 14 finale on the mainland. This issue begins the next morning at the causeway, after the league has posted the seven seeds, first-seed bye, three Week 15 fixtures and five nonqualifiers. Proposed scale: twelve portrait folios. The reader sees all twelve owners, understands what the six competitors will face, and leaves on the opening signal with every quarterfinal still ahead.
 
+## Six portrait PNGs · 2026 opening-day hype edition
+
+Use this condensed cut of the twelve-folio master for the league introduction. Stage the causeway crossing, Champions’ Walk, Bracket Court and bye-house vantage as the island’s recurring framework. The chariots, herald salute, key presentation and three-flag montage are the 2026 ceremony treatment. The eleven title results on the Walk are historical; the production does not claim those ceremonies happened in each prior season.
+
+| PNG | Reader-facing direction |
+|---|---|
+| 1 · The gate opens | At wheel height, the first chariot clears the causeway gate. Reverse to the seven contender standards moving inland. One small lower frame follows The Chili Cheesers, El Niño, The LLC, Mud Dogs and ObiWan Jacoby with the golden retriever down the beach path. Use the existing line “Everybody crossed. The clerk at the island end had two lists.” |
+| 2 · Seven names at Bracket Court | Pass the eleven completed seasons on Champions’ Walk, with the 2026 space empty. Give the protected Michael Farrell memorial its own quiet sightline. The herald calls the seven contenders; typeset the three seeded fixtures and the first seed’s bye as the large readable center of the page. Hand the bye-house key to the Belt Keeper. |
+| 3 · Pride says Duck | #5 Seven Deadly Chins at #4 Dr. Duckhook. Two portraits across the court rail: white bucket hat reflected in Ben’s mask, sledgehammer and putter visible below. Use Ben’s own “Pride says bring me Dr. Duck.” Venue scout inset: Iron Quarry from its western upper bench, pale cut face, opposing gates and lower shelf. |
+| 4 · The book and the rock | #6 D0nkey K0ng at #3 Three Dreaded Snake. Keep all four hooves in frame as Wilson closes Pittsy’s Book; one of Snake’s three heads follows his thumb. Start the necklace empty. Venue scout inset: Saltwind Steps from the lee arcade across the parallel terraces, wind markers and sea horizon. |
+| 5 · The flag stays folded | #7 Red Leopards at #2 Slob on my Dobb. Jordan recognizes the folded white flag before Kevin says a word. Give the royal plunger and the dart prop separate silhouettes. Venue scout inset: Breakwater Grounds from the raised promenade, with the enclosed tide-gated basin between two quays and the dry court inland. |
+| 6 · The view from seed one | In the bye house, reflect the championship belt in the burger tray, then find the Belt Keeper’s gold eyes. Cut to the three starters raising flags and the six entrants awaiting the signal. One small beach cutaway catches Mud Dogs with the bocce cord still stretched. Return to the flags for the final image. |
+
+While arena assignments are proposed, keep the matchup portraits at Bracket Court and label the separate empty venue panels “Island grounds tour.” On official draw acceptance, the corresponding pages can move their entrants into the assigned grounds and name the authorized challenge. Use the existing arrival, bracketing, equipment and arena reference packets for the full-size PNGs.
+
 ## Tuesday field · December 15, 2026
 
 [ESPN standings](https://fantasy.espn.com/football/league/standings?leagueId=1417621&seasonId=2026) and [Week 15 schedule](https://fantasy.espn.com/football/league/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=15) agree. The three quarterfinals below follow the posted championship schedule, away first. Slot numbers identify ESPN teams. Use seeds on the reader page.
