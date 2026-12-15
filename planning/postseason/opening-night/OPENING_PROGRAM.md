@@ -8,7 +8,7 @@ This is the active reader sequence. Seven owner-specific chariots carry the play
 
 ## 1 · Playoff Island
 
-One full-bleed mainland view. Water in the foreground, causeway in the middle distance, fortified island beyond seven individually recognizable qualifying characters approaching in their chariots. Title: **Playoff Island · Schemin ’26 Opening Ceremonies**. Deck: “Eleven seasons have put a name on the trophy. The twelfth procession is crossing.”
+One full-bleed mainland view. Water in the foreground, causeway in the middle distance, fortified island beyond the causeway. The civic gate leads into the page 002 chariot reveal. Title: **Playoff Island · Schemin ’26 Opening Ceremonies**. Deck: “Eleven seasons have put a name on the trophy. The twelfth procession is crossing.”
 
 Cover introduction: “Seven teams cross the causeway. At Market Court they leave their chariots and walk to Michael Farrell’s statue. Inside the fortress, six will hear an opponent’s name. Defending champion His Majesty’s Blood holds the bye.”
 

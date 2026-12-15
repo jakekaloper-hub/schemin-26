@@ -12,6 +12,8 @@ Location names below are proposal node/feature handles from the [founder route](
 
 [All-page reset and identity receipts](OPENING_PRODUCTION_RESET.md) · This audit controls production method and cast. Previous cover proofs are rejected.
 
+Use the [approved parade-art reference index](PARADE_ART_REFERENCES.md) for P002–004. Favor the actual object or existing banner found in the artwork.
+
 ## Cast continuity
 
 Only the seven playoff qualifiers dismount. The five Losers’ Beach owners may appear in the public procession on pages 1–4. Keep them off camera throughout pages 5–11, including crowd shots, reflections and cutaways. Page 12 opens their separate shoreward arrival.
@@ -28,7 +30,7 @@ Art · Island panorama; venues sheet R1C1
 
 | Shot | Reader text or silent beat | Design / environment / costume | Character VFX / performance / silhouette | Blocking / unit stills / compositing | Color / edit / sound and motion |
 |---|---|---|---|---|---|
-| P01-S01 · Island | Include every word of the cover row and its header and footer in this generation. | Set the seven entrants on anatomically suitable decks. Show the approved island behind them. Include each owner’s playoff look. | Mount all seven primary character images and overlays. Give each entrant a unique pose, action and readable body silhouette. Keep each chariot and its rider distinct from the draft animals. | Stage a broad bend so the reader can see all seven as individuals. Hold one deep-focus view with the gate behind. Include the locked copy and reference material in the page job. | Carry morning light, gate and travel direction into P2. Check the seven characters independently of their flags. |
+| P01-S01 · Island | Entire page 001 manuscript including header and footer. | Stage the established island, laurel gate and causeway in one complete page. | Hold first character introductions for street level on P002. | Frame the island from the mainland, preserving the gate and the wheel approach. | Match morning light and gate orientation to P002. |
 
 ### Page 2
 
