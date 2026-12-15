@@ -193,6 +193,8 @@ export function bindPostseasonIssue(bundle,{week,testMode=false,verifyEvidence,v
  const currentFacts=summary?summary.rows.map(r=>({fixture_id:r.pairing.fixture_id,venue_candidate_id:r.pairing.venue_candidate_id,home_id:r.pairing.home_id,away_id:r.pairing.away_id})):null;
  const closedFacts=summary?.closed?{results:summary.rows.map(r=>({fixture_id:r.pairing.fixture_id,home_id:r.pairing.home_id,away_id:r.pairing.away_id,home_points:r.result.home_points,away_points:r.result.away_points,winner_id:r.result.winner_id,result_snapshot_id:r.result.snapshot_id})),noncontender_eligibility_count:summary.state.beach_count,contender_team_ids:summary.state.contender_team_ids,champion:summary.state.champion,physical_attendance_verified:false}:null;
  const profiles=q&&!testMode?readOwnerPersonalization(q.entrants):{};
+ const beachRoster=q&&!testMode?read('ESPN_OWNER_LINEAGE_2015_2026.proposal.json').current_roster:[];
+ const beachWardrobe=beachRoster.length?read('LOSERS_BEACH_WARDROBE_2026.json'):null;
  const folios=issue.pages.map(p=>{
   let binding=null,status='HOLD_REQUIRED_EVIDENCE';
   if(p.phase){
@@ -231,7 +233,16 @@ export function bindPostseasonIssue(bundle,{week,testMode=false,verifyEvidence,v
    }
    return {...profile,folio_direction:direction};
   });
-  return {owner_personalization,folio_id:p.folio_id,role:p.role,location_handle:p.location_handle,status,binding,render_eligible:false,publication_eligible:false};
+  let beach_cast;
+  if(beachWardrobe&&(p.role==='ARRIVAL'||p.role==='BEACH')){
+   const exits=new Set([...priorWins,...(binding?.results??[])].map(eliminated));
+   const entrants=new Set(q.entrants.map(t=>String(t.team_id)));
+   beach_cast=beachRoster.filter(t=>!entrants.has(String(t.current_slot))||exits.has(String(t.current_slot))).map(t=>({
+    character_id:t.character_id,team:t.current_team_name,wardrobe:beachWardrobe.looks_by_character[t.character_id],
+    physical_attendance_verified:false
+   }));
+  }
+  return {...(beach_cast?{beach_cast,beach_style_source:'planning/postseason/LOSERS_BEACH_WARDROBE_2026.json'}:{}),owner_personalization,folio_id:p.folio_id,role:p.role,location_handle:p.location_handle,status,binding,render_eligible:false,publication_eligible:false};
  });
  return {...baseOutput,qualification:q?{snapshot_id:q.snapshot_id}:null,round:issue.round,round_closed:summary?.closed??false,prior_round_certified:prior?.closed??false,folios};
 }

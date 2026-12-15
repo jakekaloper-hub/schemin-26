@@ -30,6 +30,13 @@ for(const [index,week] of [15,16,17].entries()){
  const beach=output.folios.find(p=>p.role==='BEACH');
  const losers=round.result_locks.map(({payload:r})=>slotToId[r.home_id===r.winner_id?r.away_id:r.home_id]);
  assert.deepEqual(ids(beach),losers);
+ assert.equal(beach.beach_cast.length,[8,10,11][index]);
+ assert.equal(new Set(beach.beach_cast.map(t=>t.wardrobe)).size,beach.beach_cast.length);
+ assert.ok(beach.beach_cast.every(t=>t.wardrobe&&!t.physical_attendance_verified));
+ assert.ok(losers.every(id=>beach.beach_cast.some(t=>t.character_id===id)));
+ const early=bindPostseasonIssue({...full,rounds:full.rounds.slice(0,index)},{...o,week});
+ assert.equal(early.folios.find(p=>p.role==='BEACH').beach_cast.length,[5,8,10][index]);
+ if(week===15)assert.deepEqual(output.folios.find(p=>p.role==='ARRIVAL').beach_cast,early.folios.find(p=>p.role==='BEACH').beach_cast);
  assert.equal(beach.binding.physical_attendance_verified,false);
  if(week===15){
   assert.equal(output.folios.find(p=>p.role==='ARRIVAL').owner_personalization.length,7);
