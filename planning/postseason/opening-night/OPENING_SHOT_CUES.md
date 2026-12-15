@@ -89,7 +89,7 @@ Art · R3C2 Trophy Hall; R3C1 for outdoor approach only
 
 Atlas · CONTENDER_FORTRESS::SHARED_PREP_ROOM
 
-Art · R2C2 Contender Fortress; interior and seven-place furniture staged
+Art · R2C2 Contender Fortress. Library reference **Week-15-Contender-Fortress-Committee-Room.png** (1536 × 1024) establishes the screened entry camera-left, sea windows camera-right, round oak table, five chairs and two brass floor marks. Proposed blocking from this camera: rear center Byars, upper right Duckhook, lower right Slob, near right floor Snake, near left floor D0nkey, lower left Red, upper left Ben. Preserve world positions on the P8–11 reverses. Replace the blank tabletop brass strips with seven individually aligned, typeset team plates on the occupied master. The wide room image is a set reference for portrait compositions.
 
 | Shot | Reader text or silent beat | Design / environment / costume | Character VFX / performance / silhouette | Blocking / unit stills / compositing | Color / edit / sound and motion |
 |---|---|---|---|---|---|
