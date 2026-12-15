@@ -2,20 +2,41 @@
 
 **Separate next-day opener.** End the Week 14 finale on the mainland. This issue begins the next morning at the causeway, after the league has posted the seven seeds, first-seed bye, three Week 15 fixtures and five nonqualifiers. Proposed scale: twelve portrait folios. The reader sees all twelve owners, understands what the six competitors will face, and leaves on the opening signal with every quarterfinal still ahead.
 
-## Six portrait PNGs · 2026 opening-day hype edition
+## Opening-day hype edition · nine portrait PNGs
 
-Use this condensed cut of the twelve-folio master for the league introduction. Stage the causeway crossing, Champions’ Walk, Bracket Court and bye-house vantage as the island’s recurring framework. The chariots, herald salute, key presentation and three-flag montage are the 2026 ceremony treatment. The eleven title results on the Walk are historical; the production does not claim those ceremonies happened in each prior season.
+This is the reader sequence for the opening special. The twelve-folio master below supplies source material and rehearsal blocking; use the page order here for this cut. The island cover comes first. All twelve cross the memorial threshold; the seven contenders continue to committee. The five beach arrivals get their reveal at the end.
 
-| PNG | Reader-facing direction |
-|---|---|
-| 1 · The gate opens | At wheel height, the first chariot clears the causeway gate. Reverse to the seven contender standards moving inland. One small lower frame follows The Chili Cheesers, El Niño, The LLC, Mud Dogs and ObiWan Jacoby with the golden retriever down the beach path. Use the existing line “Everybody crossed. The clerk at the island end had two lists.” |
-| 2 · Seven names at Bracket Court | Pass the eleven completed seasons on Champions’ Walk, with the 2026 space empty. Give the protected Michael Farrell memorial its own quiet sightline. The herald calls the seven contenders; typeset the three seeded fixtures and the first seed’s bye as the large readable center of the page. Hand the bye-house key to the Belt Keeper. |
-| 3 · Pride says Duck | #5 Seven Deadly Chins at #4 Dr. Duckhook. Two portraits across the court rail: white bucket hat reflected in Ben’s mask, sledgehammer and putter visible below. Use Ben’s own “Pride says bring me Dr. Duck.” Venue scout inset: Iron Quarry from its western upper bench, pale cut face, opposing gates and lower shelf. |
-| 4 · The book and the rock | #6 D0nkey K0ng at #3 Three Dreaded Snake. Keep all four hooves in frame as Wilson closes Pittsy’s Book; one of Snake’s three heads follows his thumb. Start the necklace empty. Venue scout inset: Saltwind Steps from the lee arcade across the parallel terraces, wind markers and sea horizon. |
-| 5 · The flag stays folded | #7 Red Leopards at #2 Slob on my Dobb. Jordan recognizes the folded white flag before Kevin says a word. Give the royal plunger and the dart prop separate silhouettes. Venue scout inset: Breakwater Grounds from the raised promenade, with the enclosed tide-gated basin between two quays and the dry court inland. |
-| 6 · The view from seed one | In the bye house, reflect the championship belt in the burger tray, then find the Belt Keeper’s gold eyes. Cut to the three starters raising flags and the six entrants awaiting the signal. One small beach cutaway catches Mud Dogs with the bocce cord still stretched. Return to the flags for the final image. |
+**1 · Playoff Island.** Full-bleed island establishing photograph from the mainland approach. The long causeway enters low in frame and leads the eye to the fortified coastline; seven contender standards are small enough to give the crossing scale. Use the approved island geography for any visible precinct. Reader type: **PLAYOFF ISLAND** / **Schemin ’26 · Opening Ceremonies**. Save faces, bracket, resort and statue close-up for the interior.
 
-While arena assignments are proposed, keep the matchup portraits at Bracket Court and label the separate empty venue panels “Island grounds tour.” On official draw acceptance, the corresponding pages can move their entrants into the assigned grounds and name the authorized challenge. Use the existing arrival, bracketing, equipment and arena reference packets for the full-size PNGs.
+**2 · The walk past Michael.** Match the cover’s road axis from wheel height. All twelve dismount and walk past the statue on foot, in one direction toward the stadium. First show the whole figure of Michael Farrell holding the trophy high, feet and plinth in the same frame; use an approved likeness or reference for a recognizable portrait. Follow the seven in three linked shots. Ben kisses two fingers and touches the statue’s foot; Jordan takes off his shades and waits behind him. Wilson lowers his axe and inclines his head; all three of Snake’s heads turn together. Kevin lowers the folded flag. Byars rests one hand on his belt and looks up at the trophy. Zach removes the white bucket hat and lets the line pass him. Hold his eyeline across the gutter, then reverse from behind his shoulder so Michael and the raised trophy fill the frame. Caption: **“Before he was the name on the trophy, Michael Farrell was Zach Wilson’s roommate.”** The roommate detail comes from Jake. Use silence and the present-day pause for recollection. A specific shared anecdote, private dialogue or likeness of Michael needs an authentic source. The five other owners pass quietly in the wide shot, with the retriever beside ObiWan. Let the full sequence breathe before the herald speaks.
+
+**3 · Eleven champions.** Two shots along Champions’ Walk with a consistent camera height. The first follows the names from 2015–2020; the reverse picks up 2021–2025 and the open 2026 space. Typeset the ledger below as two clean sections. On the PNG, use year, period-correct champion and regular-season W–L as the primary columns. Add finals scores only if legible at phone size. Caption: **“Two champions came in at 7–7. Both names are on the walk.”** Keep historical franchise names; any portrait requires that season’s verified owner reference. Source: Flaim ESPN standings, league 1417621, queried separately for each season; finals from the historical fixture ledger.
+
+| Season | Champion | Regular-season W–L | Runner-up | Championship score |
+|---|---|---|---|---|
+| 2015 | Discount Belichick | 7–6 | Austin's Hyena's | 211.50–187.00 |
+| 2016 | Austin's Hyena's | 9–4 | The Gunslingers | 217.70–206.88 |
+| 2017 | The Fournecators | 8–5 | The Gunslingers | 144.20–80.42 |
+| 2018 | Kardiac Kids | 9–4 | Christopher Columbus | 160.69–153.26 |
+| 2019 | Please, Please, Please, please | 7–6 | Make Amarica Great Again | 158.30–113.46 |
+| 2020 | Where Mahomies at? | 10–3 | The Grinch | 189.19–188.44 |
+| 2021 | Dewars White Label | 10–4 | The Third Coming | 178.06–96.58 |
+| 2022 | El Niño | 7–7 | Where Mahomies at? | 111.56–78.30 |
+| 2023 | Eggs Benedict | 7–7 | Arm Chair GM | 192.88–140.76 |
+| 2024 | ObiWan Jacoby | 10–4 | The King | 187.52–161.68 |
+| 2025 | The Immortal | 9–5 | ObiWan Jacoby | 161.07–109.56 |
+
+**4 · Seven seats at the table.** Interior of the selection committee room. Open with an overhead that counts exactly seven occupied seats. Use a horseshoe arrangement and leave the presentation wall unobstructed. On it, show the three verified seeded fixtures and His Majesty’s Blood’s bye, then a separate strip of three grounds photographs. Go eye-level for the equipment question: **“What did you bring across?”** Ben rests the hammer by his chair; Zach sets down his putter beside his white hat. Wilson marks Pittsy’s Book with a thumb, axe at his side; Snake’s trident stands by his rock and his necklace starts empty. Kevin checks his dart prop; Jordan has to tilt the jeweled plunger to clear the table. Byars sets down the burger tray with his sword still at his side. Let each pair react to the posted names. The contenders witness the selections; the bracket sets opponents and the authenticated draw selects trials. Identify the photographs as grounds under review until the live draw clears.
+
+**5 · Pride Says Duck.** #5 Seven Deadly Chins at #4 Dr. Duckhook. The commissioner’s question gets Ben’s own answer: **“Pride says bring me Dr. Duck.”** Cut from the hat reflected in his mask to Iron Quarry’s pale cuts and opposing ramps. Tease hauling and physical endurance with an empty course detail under the label **Grounds preview**. Use a named trial or put this pair on the course only after assignment approval.
+
+**6 · The Book and the Rock.** #6 D0nkey K0ng at #3 Three Dreaded Snake. One head tracks Wilson’s thumb in Pittsy’s Book; the other two watch him. Scout Saltwind from the sheltered arcade to the exposed lanes; the abrupt change in a wind marker shows what balance on these terraces can cost. Keep the champion’s trophy on Wilson’s cape an embroidered emblem.
+
+**7 · The Flag Stays Folded.** #7 Red Leopards at #2 Slob on my Dobb. Jordan recognizes the frayed corner of Kevin’s flag before either says a word. Move from their committee reaction to Breakwater’s two raised quays and dry inland court. An overhead view gives the audience both the basin and the space available for a contest of nerve or strategy. Keep any challenge suggestion explicitly prospective.
+
+**8 · The first key, the first signal.** The registrar hands the bye-house key to #1 His Majesty’s Blood. From his seat, the bracket card rests beside the burger tray; the belt catches the same gold light as his eyes. Crosscut three flags rising to the six competitors preparing to start. No scores or quarterfinal finishes. The resort hears the signal across the water; use it to carry the reader into the last page.
+
+**9 · Five for now.** End on arrival at Losers’ Beach resort. In one shoreline frame Chili holds a straw hat over his chili-pepper cooler; The LLC unrolls his monogrammed chair sling; El Niño carries the cloud-striped board; Mud Dogs sets down the paw-print tote and gets the bocce set out; ObiWan dries the retriever with his sand-striped towel. Match the silhouettes to the approved character references and the [beach wardrobe rack](../LOSERS_BEACH_WARDROBE_2026.json). Give the final foreground to five chairs turned toward the ceremony. Reader line: **“How many chairs?” “Five for now.”** Keep the resort to this short coda.
 
 ## Tuesday field · December 15, 2026
 
