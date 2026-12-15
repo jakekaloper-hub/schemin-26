@@ -2,6 +2,8 @@
 
 Read with the [manuscript and title ledger](OPENING_PROGRAM.md), [shot board](OPENING_SHOT_BOARD.md) and [regular-season evidence](SEASON_PATHS.json). Page numbers identify native portrait PNGs. Shot numbers follow the top-to-bottom phone reading order. The page script assigns all reader-facing type. Set it after illustration.
 
+Use the [V4 reader manuscript](OPENING_READER_COPY_V4.md) for final type. The shot rows below locate the copy and identify silent beats. Keep the complete page 001 introduction in the final raster.
+
 ## Art and geography
 
 The Library master **Playoff Island: Commonwealth Venues.png** is a four-row, three-column contact sheet. Read rows from the top and columns from the left. Use clean, label-free crops as architecture references. **Golden Sunset Playoff Island.png** supplies the island profile, waterfall, harbor and causeway. **Iron Quarry Arena at Sunset.png** supplies the dock, hoist and arched approach. Both sunset images inform structure and materials. Relight the opening for one morning. The academy-style Week 12 “Seven Places” art has a different field. Use the active character packages, playoff overlays and Jordan’s owner costume reference for the entrants. Use the [beach wardrobe rack](../LOSERS_BEACH_WARDROBE_2026.json) for the five residents. The inspected environment images do not establish an approved facial likeness for Michael Farrell. Compose the trophy-raising figure from behind for the memorial wide unless an approved likeness is mounted.
@@ -24,7 +26,7 @@ Art · Island panorama; venues sheet R1C1
 
 | Shot | Reader text or silent beat | Design / environment / costume | Character VFX / performance / silhouette | Blocking / unit stills / compositing | Color / edit / sound and motion |
 |---|---|---|---|---|---|
-| P01-S01 · Island | Title in quiet sky · Playoff Island. Deck · Eleven seasons have put a name on the trophy. The twelfth procession is crossing. | Place seven standards along the causeway. Preserve the gatehouse and tidal horizon. Use each entrant’s palette on a small pennon. | Distant figures share one scale. Let them lean gently with the carriage motion. Separate flag outlines against sky. | Sight from mainland toward gate. Hold one deep-focus wide. Reserve clean upper sky for the typeset title. | Morning highlights come from one side. Carry the gate into P2. Unequal flag folds suggest a breeze crossing the convoy. |
+| P01-S01 · Island | Title in quiet sky · Playoff Island. Deck · Eleven seasons have put a name on the trophy. The twelfth procession is crossing. | Place seven standards along the causeway. Preserve the gatehouse and tidal horizon. Composite the six sourced team marks and Snake’s provisional full name onto the seven chariot standards; retain the approved gate laurels separately. | Distant figures share one scale. Let them lean gently with the carriage motion. Separate flag outlines against sky. | Sight from mainland toward gate. Hold one deep-focus wide. Reserve clean upper sky for the typeset title. | Morning highlights come from one side. Carry the gate into P2. Unequal flag folds suggest a breeze crossing the convoy. |
 
 ### Page 2
 

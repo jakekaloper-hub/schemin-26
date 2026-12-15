@@ -4,7 +4,7 @@ Read alongside the [twelve-page manuscript](OPENING_PROGRAM.md). One native 1080
 
 ## 1 · Playoff Island
 
-One uninterrupted landscape. Anchor the causeway at bottom left; retain its gate and sunlight direction for P2. Reserve quiet sky for title. 95% art.
+One uninterrupted landscape. Anchor the causeway at bottom left; retain its gate and sunlight direction for P2. Reserve quiet sky for title. Preserve one landscape exposure. Set the publication header, title, deck, introduction and numbered league footer from the [V4 reader manuscript](OPENING_READER_COPY_V4.md).
 
 ## 2 · The wheels reach town
 

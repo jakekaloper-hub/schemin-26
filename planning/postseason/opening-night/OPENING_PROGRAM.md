@@ -2,9 +2,13 @@
 
 This is the active reader sequence. Seven owner-specific chariots carry the playoff field through the public streets. Only the seven playoff qualifiers dismount. The five Losers’ Beach owners may appear in the public procession on pages 1–4. Keep them off camera throughout pages 5–11, including crowd shots, reflections and cutaways. Page 12 opens their separate shoreward arrival. The costumes, crowds and civic procession belong to the Commonwealth. Use the eleven verified title seasons for the island’s history and the [season evidence](SEASON_PATHS.json) for the seven herald introductions. [Production shot board](OPENING_SHOT_BOARD.md) · [Shot scripts, Atlas placements and reference plates](OPENING_SHOT_CUES.md).
 
+[V2–V4 reader manuscript and production review](OPENING_READER_COPY_V4.md) governs final reader text on all twelve pages. The shot board governs staging.
+
 ## 1 · Playoff Island
 
 One full-bleed mainland view. Water in the foreground, causeway in the middle distance, fortified island and seven approaching standards at the horizon. Title: **Playoff Island · Schemin ’26 Opening Ceremonies**. Deck: “Eleven seasons have put a name on the trophy. The twelfth procession is crossing.”
+
+Cover introduction: “Seven teams cross the causeway. At Market Court they leave their chariots and walk to Michael Farrell’s statue. Inside the fortress, six will hear an opponent’s name. Defending champion His Majesty’s Blood holds the bye.”
 
 ## 2 · The wheels reach town
 
