@@ -12,21 +12,23 @@ There were twelve owners in September and, come Monday morning, all twelve could
 
 Over at the stable a boy had hidden the last chili dog under an upturned tin. The winner got to serve it. The two men in charge of settling the matter were standing in the same yard waiting for somebody in Jacksonville to tackle somebody else.
 
-By the time the last score came in, we’d owe that boy a name. First, the six games. Then the fourteen weeks it took to get here.
+Back at camp, Slob had a speech in his pocket. By the time the boy lifted that tin, the speech would still be there. First, the six games. Then the fourteen weeks it took to get here.
 
 *Frame:* Put the boy and the upturned tin in the foreground. A hand reaches beyond him toward the radio. Save the close view of the food for the reveal on page 9.
 
 ## 3 • Six games on the board
 
-Monday morning edition of the scorecard. Away team first. Replace the two numeric columns and the status column from the same official final snapshot before release.
+Final scores · December 15, 2026 · Away first, in reader order.
 
-| Away | Home | Away score | Home score | Remaining at the Monday reading |
+| Away | Home | Away score | Home score | Winner and margin |
 |---|---|---:|---:|---|
-| Red Leopards | Slob on my Dobb | 144.18 | 162.44 | Both lineups complete |
-| Dr. Duckhook | The Chili Cheesers | 147.26 | 148.84 | Jacksonville and Pittsburgh defenses |
-| ObiWan Jacoby | Three Dreaded Snake | 70.60 | 114.48 | Trevor Lawrence against Bhayshul Tuten and Chris Boswell |
-| D0nkey K0ng | Mud Dogs | 114.56 | 103.14 | DK Metcalf against Jakobi Meyers |
-| His Majesty’s Blood | Seven Deadly Chins | 212.68 | 139.02 | Brenton Strange and Cam Little for the visitor |
-| The LLC | El Niño | 144.73 | 107.04 | Both lineups complete |
+| Red Leopards | Slob on my Dobb | 144.18 | 162.44 | Slob on my Dobb by 18.26 |
+| Dr. Duckhook | The Chili Cheesers | 162.26 | 156.64 | Dr. Duckhook by 5.62 |
+| ObiWan Jacoby | Three Dreaded Snake | 80.50 | 141.38 | Three Dreaded Snake by 60.88 |
+| D0nkey K0ng | Mud Dogs | 126.66 | 126.94 | Mud Dogs by 0.28 |
+| His Majesty's Blood | Seven Deadly Chins | 221.68 | 139.02 | His Majesty's Blood by 82.66 |
+| The LLC | El Niño | 144.73 | 107.04 | The LLC by 37.69 |
 
-*Phone composition:* Six vertically stacked pairs in this order. Print the full owner name, then align its score on the right. Put the remaining starters or final status below the pair. The first pair on the card opens the very next page. Source: [Week 14 ESPN scoreboard](https://fantasy.espn.com/football/league/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=14).
+*Phone composition.* Six stacked pairs. Set the full team names against right-aligned scores. One “Final” label covers the board. The first pair opens the following page. Verify all twelve names again after export.
+
+[ESPN scoreboard](https://fantasy.espn.com/football/league/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=14) · [Monday snapshot](https://github.com/jakekaloper-hub/schemin-26/blob/1d64ac3978a43017c775f0e340a7321a00d222c2/memo-os/week-14/preproduction/OPENING_FOLIOS.md)
