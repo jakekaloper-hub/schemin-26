@@ -105,6 +105,6 @@ The Memo OS three-phase sequence is setup/journey/provocation, climax/score even
 
 ## Before art acceptance
 
-Use the [source register](LOCATION_AND_CHARACTER_SOURCES.md) for all six host scenes. Resolve the four-legged Centaur source conflict. For each position match the exact copy, original attachments, native 1080 × 1920 master and 390-pixel readback. Inspect 15 → 16, 17 → 18 and 24 → 25 in physical order. Count the cover, one scorecard and one ending among 28 unique positions. Candidate art and layout studies remain unapproved. The Book stays closed and qualification forecasts are retired.
+Follow the [Inklings decisions](LOCATION_REVIEW.md) for all six views. On page 14 establish an empty container below the yellow rail before the cap rescue. Use Wilson Look’s Bullpen-approved four-hoof proportions on pages 12–13 and the visible torso on page 20. The bipedal cover stays excluded. For each position match the exact copy, original attachments, native 1080 × 1920 master and 390-pixel readback. Inspect 15 → 16, 17 → 18 and 24 → 25 in physical order. Count the cover, one scorecard and one ending among 28 unique positions. Candidate art and layout studies remain unapproved. The Book stays closed and qualification forecasts are retired.
 
 [Memo workflow](../../SCHEMIN_26_WEEKLY_MEMO_OS_V5_4_ACCEPTANCE_TEST_HARDENING_PATCH.md) · [Week 3 manuscript](https://github.com/jakekaloper-hub/schemin-26/blob/d63775228e7aa0dcab3b06d086dc410724e097d5/memo-os/week-3/WEEK_3_COMPLETE_MANUSCRIPT_V1.md)
