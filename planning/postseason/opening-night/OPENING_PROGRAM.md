@@ -58,7 +58,7 @@ Use these lines in the nine-PNG reader cut. [Season evidence](SEASON_PATHS.json)
 - **Red Leopards · 6–8.** “Three straight losses made Week 13 count. Red beat The Chili Cheesers 144.72–125.70. Both finished 6–8; Red took the last seat.”
 - **Slob on my Dobb · 10–4.** “Six straight wins to close. The sixth was 162.44–144.18 over Red Leopards. Jordan sees the same flag again.”
 
-**Page 8 · His Majesty’s Blood · 10–4.** “The defending champion started 0–2. A twelve-hundredths win over Mud Dogs kept the recovery going. Five straight wins to finish earned the view from the bye house.” Match the gold on the key to the title page’s empty 2026 space; the belt carries the 2025 history, the key carries this season’s first seed. The opening ceremony awards no playoff win.
+**Page 8 · His Majesty’s Blood · 10–4.** “The defending champion started 0–2. A twelve-hundredths win over Mud Dogs kept the recovery going. Five straight wins to finish earned the view from the bye house.” Match the gold on the key to the title page’s empty 2026 space; the belt carries the 2025 history, the key carries this season’s first seed. Set a small credit below the key when legible: “2016 · Austin’s Hyena’s. 2025 · The Immortal. 2026 · His Majesty’s Blood.” The [owner-lineage ledger](../ESPN_OWNER_LINEAGE_2015_2026.proposal.json) corroborates the 2016 alias and supports the 2025 owner link. The first two labels name title seasons; place the third beside the current first-seed bye. The opening ceremony awards no playoff win.
 
 ## Twelve-folio master source notes · December 15, 2026
 
