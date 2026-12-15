@@ -4,6 +4,8 @@
 
 ## Opening-day hype edition · nine portrait PNGs
 
+See the [nine-page specialist shot board](OPENING_SHOT_BOARD.md) for composition, transitions and PNG checks.
+
 This is the reader sequence for the opening special. The twelve-folio master below supplies source material and rehearsal blocking; use the page order here for this cut. The island cover comes first. All twelve cross the memorial threshold; the seven contenders continue to committee. The five beach arrivals get their reveal at the end.
 
 **1 · Playoff Island.** Full-bleed island establishing photograph from the mainland approach. The long causeway enters low in frame and leads the eye to the fortified coastline; seven contender standards are small enough to give the crossing scale. Use the approved island geography for any visible precinct. Reader type: **PLAYOFF ISLAND** / **Schemin ’26 · Opening Ceremonies**. Save faces, bracket, resort and statue close-up for the interior.
@@ -38,7 +40,9 @@ This is the reader sequence for the opening special. The twelve-folio master bel
 
 **9 · Five for now.** End on arrival at Losers’ Beach resort. In one shoreline frame Chili holds a straw hat over his chili-pepper cooler; The LLC unrolls his monogrammed chair sling; El Niño carries the cloud-striped board; Mud Dogs sets down the paw-print tote and gets the bocce set out; ObiWan dries the retriever with his sand-striped towel. Match the silhouettes to the approved character references and the [beach wardrobe rack](../LOSERS_BEACH_WARDROBE_2026.json). Give the final foreground to five chairs turned toward the ceremony. Reader line: **“How many chairs?” “Five for now.”** Keep the resort to this short coda.
 
-## Tuesday field · December 15, 2026
+## Twelve-folio master source notes · December 15, 2026
+
+Numbered references below use the longer master. For the nine-PNG edition use the reader cut above and its shot board.
 
 [ESPN standings](https://fantasy.espn.com/football/league/standings?leagueId=1417621&seasonId=2026) and [Week 15 schedule](https://fantasy.espn.com/football/league/scoreboard?leagueId=1417621&seasonId=2026&matchupPeriodId=15) agree. The three quarterfinals below follow the posted championship schedule, away first. Slot numbers identify ESPN teams. Use seeds on the reader page.
 
