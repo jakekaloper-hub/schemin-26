@@ -5,7 +5,7 @@
 
 ## Resume existing issue before new planning
 
-Load the current issue index, its Founder context, latest actual artifact and next uncompleted step. For current Week10 use [week-10/_INDEX.md](week-10/_INDEX.md), including the retained FFHub/analytics handoff. Week9's [index](week-9/_INDEX.md) and [thread continuity](week-9/THREAD_CONTINUITY.md) remain available for that issue. Preserve questionnaire answers, delegation and supersession history; this is the existing Commissioner Context Pass.
+Load the current issue index, its Founder context, latest actual artifact and next uncompleted step. For Week 14 open [the current issue index](week-14/_INDEX.md), then its working board and venue register. For Week 10 use [week-10/_INDEX.md](week-10/_INDEX.md), including the retained FFHub/analytics handoff. Week9's [index](week-9/_INDEX.md) and [thread continuity](week-9/THREAD_CONTINUITY.md) remain available for that issue. Preserve questionnaire answers, delegation and supersession history; this is the existing Commissioner Context Pass.
 
 ## Load order
 
