@@ -15,7 +15,7 @@
 
 **Page 4.** Bring The Chili Cheesers, El Niño, The LLC, Mud Dogs and ObiWan Jacoby into the same beach frame. Keep the golden retriever beside ObiWan. The consolation ladder is separate. Its empty opponent slot gives ObiWan no championship bye.
 
-**Page 5.** Red unpacks the same folded white flag. The first man to recognize it is the one whose name has just gone up opposite his. Let the reader see both names before either man speaks. Whipple gets the opponent he asked for. Attribute his career record to him if quoted. Use Kevin Zeek’s base references until an individual playoff brief is available. Six other qualifiers have postseason files on this branch.
+**Page 5.** Red unpacks the same folded white flag. The first man to recognize it is the one whose name has just gone up opposite his. Let the reader see both names before either man speaks. Whipple gets the opponent he asked for. Attribute his career record to him if quoted. Use [Kevin Zeek’s playoff brief](../../../canon/characters/CHAR-KEVIN-ZEEK/PLAYOFF_ISLAND_2026.json) with his base reference. All seven playoff profiles are on this branch.
 
 **Pages 6–12.** Snake arrives without the estate wagon, with no 2026 elimination trophies yet. The swamp gifts travel in the saddle pouch pending steward review. The defending champion watches on the bye. Keep the 2017–25 six-finals statistic historical. This editorial handoff does not assign a ground, certify the draw, approve any equipment or issue machine evidence. Preserve the binding checks and waiting graphic until the verified inputs exist.
 
@@ -34,9 +34,30 @@
 
 **Production insert for the parade (P2–3).** Shoot from behind the arrival gate as the first axle clears the opening; reverse from the crowd to the crest and face of its owner; finally use the high end-on shot to show the whole chariot train threading through the temporary standards. Give each of the seven a two-line herald card: one verified regular-season achievement and the opponent, decision or turning week that earned the applause. Put four on P2 and three along the upper margin of P3. Seed one receives the bye insignia only after qualification lock. Keep the eleven-year wall and all seven names legible in separate frames. Chariot decoration can echo an established owner prop. The Roman-style stadium entrance is new staging for this edition.
 
+**Herald cards · P2, in procession order.** Use each first line as the herald’s introduction and the second as the printed score caption. Hold playoff opponents for P5.
+
+| Herald | Score caption |
+|---|---|
+| His Majesty’s Blood. The defending champion has brought enough burgers for the whole court. | 221.68 points in the regular-season finale. First seed and the only bye. |
+| Slob on my Dobb. For the second Sunday running, the fellow in the ancient pads had plenty to celebrate. | 205.18 against Dr. Duckhook in Week 13. Beat Red Leopards 162.44–144.18 in Week 14. |
+| Three Dreaded Snake. The passenger seat was empty when he reached the gate. | Beat D0nkey K0ng 149.21–89.72, then ObiWan Jacoby 141.38–80.50 to close the season. |
+| Dr. Duckhook. Give the man in the white hat a moment. His last round took until Monday night. | Beat The Chili Cheesers 162.26–156.64 in the finale. |
+
+**Herald cards · P3, above Champions’ Walk.**
+
+| Herald | Score caption |
+|---|---|
+| Seven Deadly Chins. The mask turns toward the bracket before the herald finishes his name. | Beat The LLC 144.60–94.34 in Week 13. Enters as the fifth seed. |
+| D0nkey K0ng. The Book is open. Anybody care to explain the last twenty-eight hundredths? | Mud Dogs edged him 126.94–126.66 in Week 14. He crosses as the sixth seed. |
+| Red Leopards. Keep an eye on that folded flag. He brought it all the way back. | Beat The Chili Cheesers 144.72–125.70 in Week 13. Takes the seventh place on the island. |
+
+Score captions checked against Flaim’s final ESPN Week 13 and 14 scoreboard for league 1417621. Herald lines are editorial copy.
+
 **Owner personalization.** Pull each confirmed entrant’s `owner_personalization` from the postseason folio binding. For [The People’s Champ](../../../canon/characters/CHAR-BEN-WHIPPLE/PACKAGE.md), use the mask and shoulder pads in the parade and the sledgehammer in the equipment insert as a ceremonial prop. Keep the opponent reveal at the court. Carry each owner’s details forward through their applicable rounds.
 
-**Equipment department.** Candidate ceremonial weapon/implement reveals for the close-ups are a quarry standard tipped with a luminous stone, a streamer staff that shows the Saltwind gust, and a tide-lit pennant reflected in the Breakwater basin. Each design denotes its event and owner. Submit them against the drawn trial and the existing equipment policy. If the Arsenal Centaur qualifies, recognize Mud Dogs’ shell in the ready room and show whether the steward admits it or returns it to the saddle pouch. Announce the approved choices after the arena and trial cards.
+**Equipment department.** Candidate ceremonial weapon/implement reveals for the close-ups are a quarry standard tipped with a luminous stone, a streamer staff that shows the Saltwind gust, and a tide-lit pennant reflected in the Breakwater basin. Each design denotes its event and owner. Submit them against the drawn trial and the existing equipment policy. For the Arsenal Centaur, recognize Mud Dogs’ shell in the ready room and show whether the steward admits it or returns it to the saddle pouch. Announce the approved choices after the arena and trial cards.
+
+**Page 4 · Beach camera and continuity.** From the tavern doorway, frame Chili counting five chairs around The LLC’s table. El Niño holds the door open; Mud Dogs rolls a bocce ball past the threshold and the golden retriever follows it. ObiWan dries the dog with the same sand-striped towel he carried in. End on an empty patch of sand beside the five chairs. Pick up that same ball on Page 11, when Mud Dogs has the measuring cord out. At the first signal on Page 12, the argument stops with the cord still stretched. Keep drinks and incidental games in the background so the five faces read on a phone.
 
 ## Phase II · The public ceremony
 
@@ -45,6 +66,10 @@
 | 5 · The names go up | At the Bracket Court within Tailgate Commons, a registrar posts the official three pairings in order. Give each pair its own line and cut to both owners finding their opponent among the crowd. The final name remains on a separate card. Pan to the bye-holder accepting the key to the protected annex. | “Six have an opponent. His Majesty’s Blood has a week to study all six.” List the three ESPN fixtures and the bye in large type. No semifinal opponent or outcome implied. |
 | 6 · What the draw decides | Three sealed draw cards wait at the same public court. Stage the announcement three times, one card and one pair per fixture. The registrar reveals the precommitted draw, names the approved stadium and reads the objective. The official bracket already determines whom each person faces. The draw selects the contest within that arena. | Candidate call: “[Club] and [club]. [Assigned ground]. Your draw is [committed challenge].” Until assignments and draws exist, keep this as a blank production form. The number drawn never sets the fantasy result. |
 | 7 · What they carry | In the paired ready rooms give each competitor one equal, event-appropriate set of sporting or ceremonial implements to choose from. Show six unhurried individual choices, one insert per owner. A heavier-looking token might be passed over for a familiar grip; leave the actual props open until the contest and current character references are known. A ceremonial prop can travel with a character without receiving a mechanical advantage. | “They had been told what they would face. What to carry was up to them.” Give each owner one concise rationale. The implement selection and chariot procession are new staging directions; the verified draw remains unchanged. |
+
+**Page 5 · Pairing reveal, top to bottom.** Typeset the three official rows with both seeds before showing the reactions. Under Seven Deadly Chins at Dr. Duckhook, catch the white brim reflected in Whipple’s hockey mask. He asked for this one. Under D0nkey K0ng at Three Dreaded Snake, Wilson closes Pittsy’s Book on the marked page. Across from him, one of Snake’s three heads follows the book while the other two watch Wilson. Under Red Leopards at Slob on my Dobb, Jordan recognizes the folded white flag by its frayed corner. Kevin leaves it folded. Give the bye its own line beneath all three fixtures.
+
+**Page 7 · Ready-room inserts.** Match cut Ben setting down the hammer to Duck settling his putter beside a white hat. Frame Wilson’s axe and book separately, then Snake’s bare chain against emerald armor. Finish with Kevin’s dart prop and Jordan’s jeweled plunger handle in adjacent lockers. These are personal belongings. The sporting implements for the trial receive their own reveal after the draw.
 
 ## Phase III · Three stadia, one spectator with a bye
 
