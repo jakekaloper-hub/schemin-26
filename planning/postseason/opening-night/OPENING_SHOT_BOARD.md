@@ -35,6 +35,10 @@ Working art/text percentages and copy ceilings below guide layout; protect names
 ### 9 · Five for now
 **Three exposures.** 85% art; five full team names in a single readable roll call, plus the two-line chair exchange. (1) Arrival at resort reception, Chili’s straw hat and cooler leading; The LLC opens the chair sling, El Niño carries the cloud-striped board, and all five are placed on one shoreline. (2) At sand level four-legged Mud Dogs noses open the paw-print tote and a bocce ball rolls free; the retriever follows, then returns to ObiWan’s towel. Suggest successive action through the ball’s position and the wet towel; show one dog per exposure. (3) Hero wide from behind five distinct chairs. Heads turn toward the opening signal, water beyond. “How many chairs?” “Five for now.” Keep these five and their beach looks available for subsequent weeks; stop here before any elimination.
 
+## Historical copy placement · nine-page production decision
+
+Page 3 carries the dated 2016 inset attached to its ledger row. Pages 5, 6 and 7 each carry two short season captions. Page 8 carries the seventh beside the bye key. Use the exact copy and [data handoff](SEASON_PATHS.json) in the Opening Program. Replace redundant explanatory copy before reducing type. Allow up to 60 caption words per two-owner page and 35 on the bye page, excluding seeded nameplates. At phone width the reader must be able to associate each W–L with the correct principal before reaching the separate empty arena strip. For page 3 cut the optional finals-score column; use the single verified 2016 final in the inset. The earlier regular-season length is thirteen games; in 2026 it is fourteen. Keep the memorial caption, island cover and five-chair ending free of statistical overlays.
+
 ## Twelve-specialty review disposition
 The production desk, story desk and Bullpen QA reviewed the complete issue across the twelve advisory domains in the [reference bench](../../../memo-os/cinematography/PRODUCTION_SPECIALIST_REFERENCE_BENCH_V1.json). Decisions below are Schemin production directions. The credited reference professionals did not personally review these pages.
 

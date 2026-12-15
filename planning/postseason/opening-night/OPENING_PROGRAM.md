@@ -40,6 +40,26 @@ This is the reader sequence for the opening special. The twelve-folio master bel
 
 **9 · Five for now.** End on arrival at Losers’ Beach resort. In one shoreline frame Chili holds a straw hat over his chili-pepper cooler; The LLC unrolls his monogrammed chair sling; El Niño carries the cloud-striped board; Mud Dogs sets down the paw-print tote and gets the bocce set out; ObiWan dries the retriever with his sand-striped towel. Match the silhouettes to the approved character references and the [beach wardrobe rack](../LOSERS_BEACH_WARDROBE_2026.json). Give the final foreground to five chairs turned toward the ceremony. Reader line: **“How many chairs?” “Five for now.”** Keep the resort to this short coda.
 
+## History and seven roads to the island · reader copy
+
+Use these lines in the nine-PNG reader cut. [Season evidence](SEASON_PATHS.json) contains all fourteen decisions for each entrant. The records are regular-season W–L. Match the season captions to the existing portraits and let the image carry the character's reaction.
+
+**Page 3 · Engraved inset below the 2016 entry.** “2016 · Four teams made the field. Austin’s Hyena’s went 9–4, beat The Real Austin’s Hyenas in the semifinal, then beat The Gunslingers 217.70–206.88 for the title.” Set the two similarly named semifinal teams exactly as recorded. Print the inset in place of the optional finals-score column. Keep all eleven names. Do not depict a 2016 walk, ceremony or owner likeness from present-day references.
+
+**Page 5 · Seven Deadly Chins at Dr. Duckhook.** Put the first caption beside Ben’s mask and the second beside the white brim. Ben’s owner quote supplies the spoken line.
+- **Seven Deadly Chins · 8–6.** “Duck beat him by 1.50 on opening weekend. At 1–3, Whipple answered with four straight wins. Now he gets Duck again.”
+- **Dr. Duckhook · 9–5.** “A 1–3 start became 6–3. When The Chili Cheesers needed the finale, Duck took it 162.26–156.64.”
+
+**Page 6 · D0nkey K0ng at Three Dreaded Snake.** Print Wilson’s line at the marked page in Pittsy’s Book. Give the empty necklace to Snake as the visual counterpoint to Wilson’s book.
+- **D0nkey K0ng · 7–7.** “Wilson opened 3–0. Snake beat him in Week 13, then Mud Dogs edged him by 0.28. He arrives with the same book and a rematch.”
+- **Three Dreaded Snake · 8–6.** “Four and six with four games left. Snake won them all, including a 149.21–89.72 win over the opponent now across the table.”
+
+**Page 7 · Red Leopards at Slob on my Dobb.** Keep the white flag folded between the two captions. Recognition on Jordan’s face connects last week to this week.
+- **Red Leopards · 6–8.** “Three straight losses made Week 13 count. Red beat The Chili Cheesers 144.72–125.70. Both finished 6–8; Red took the last seat.”
+- **Slob on my Dobb · 10–4.** “Six straight wins to close. The sixth was 162.44–144.18 over Red Leopards. Jordan sees the same flag again.”
+
+**Page 8 · His Majesty’s Blood · 10–4.** “The defending champion started 0–2. A twelve-hundredths win over Mud Dogs kept the recovery going. Five straight wins to finish earned the view from the bye house.” Match the gold on the key to the title page’s empty 2026 space; the belt carries the 2025 history, the key carries this season’s first seed. The opening ceremony awards no playoff win.
+
 ## Twelve-folio master source notes · December 15, 2026
 
 Numbered references below use the longer master. For the nine-PNG edition use the reader cut above and its shot board.
