@@ -86,3 +86,16 @@ The Mac corrected PDF is 36,581,202 bytes (SHA-256 `bd28ed501722153f4740860429e1
 - Corrected PDF accessibility is verified in the Library, but no new distribution or owner acceptance occurred in this recovery pass. Preserve draft PR #355 and the current publication assets until the two gates are reconciled or explicitly waived by the commissioner.
 
 Bullpen routing: Librarian (source/receipt reconciliation), Beat Writer (character canon), Umpire (completion-evidence challenge), Closer (preserve accepted production; surface unresolved gates). This is a host-performed evidence review using the private Bullpen invocation contract, not a claim that its external runtime executed or that independent external custodians approved the result.
+
+## 2026-12-16 — quarterfinal draw gate verification
+
+**Disposition: structurally valid unsigned proposal; official draw remains HOLD.** Source inspected at commit `11df2548669fc8b6cac0ba7c540fc4c5f3d66da2`. The current `W15_CUSTODIAN_SUBMISSION.json` contains zero attestations and zero draw receipts. A targeted search of the active Week 15 Mac output and local project directories found no matching receipt filename; this is not proof that no external custody record exists.
+
+Verified against exact branch source using Node v24.24.0:
+
+- Three canonical SHA-256 envelopes recomputed successfully (qualification, pairing, proposed pool policy); qualification → pairing → pool and the obstacle lexicon digest matched. The fixed bracket runtime accepted seven entrants, three pending fixtures, and team 8 (His Majesty's Blood) on bye. This checks structure, not upstream signature identity.
+- All seven proposed venue/obstacle pairs passed the candidate physical-affordance function with default conditions (not live venue conditions or a safety/authority sign-off): Iron Quarry OBST-10-01 / OBST-08-10; Saltwind Steps OBST-08-02 / OBST-01-04; Breakwater Grounds OBST-09-08 / OBST-09-01 / OBST-12-04.
+- `node planning/postseason/test_postseason_trusted_evidence.mjs` passed all 9 checks, including rejected tampering, wrong role, duplicate signatures and non-distinct authority keys; the pinned template's 19 source blobs matched. The test uses ephemeral synthetic keys only; no production keys were created or enrolled.
+- Invoking `prepareRoundDrawReceipts` with the actual unsigned proposal and without a trusted verifier correctly rejected it. No production challenge selection was computed. No result or visual artifact was modified.
+
+**Resume gate:** receive separately enrolled ESPN gateway custodian attestations for qualification and pairing, joint Atlas/World-Tech attestation for pool policy, and obtain authentic ceremonial precommit attestations for the three draw receipts. Validate through the operator-controlled trust store and the existing binding path, then reconcile P008–P010 in a separate candidate revision. Do not replace grounds-preview artwork, substitute rehearsal tickets, or claim official draw approval without that evidence. Native-master and corrected reader-edition final acceptance remain separate gates.
