@@ -1,6 +1,6 @@
 # Week 15 opening special · production reset
 
-**Disposition:** Stop rendering. All twelve folios reopened for preflight. Earlier P001 renders, the hand-held blank-program experiment and their type passes are rejected references. The committee room retains approval as a set only. The separate 18-page competitive issue has its own pagination. This audit concerns the twelve-page opening special.
+**Historical disposition (2026-12-15 preflight):** Stop rendering. See the [2026-12-16 recovery checkpoint](#2026-12-16-recovery-checkpoint--ole-miss-correction) below for the later recovered edition; do not restart accepted artwork merely because of this earlier reset. All twelve folios reopened for preflight. Earlier P001 renders, the hand-held blank-program experiment and their type passes are rejected references. The committee room retains approval as a set only. The separate 18-page competitive issue has its own pagination. This audit concerns the twelve-page opening special.
 
 ## What failed
 
@@ -42,7 +42,7 @@ Page 001 is one establishing landscape from the mainland. Follow the causeway in
 | 001 | Establish the island and the stakes, using its approved civic banners. | Read the complete manuscript at phone size and match the gate to the first wheel on 002. |
 | 002 | Ben Whipple’s in-world character is The People’s Champ, entered as Seven Deadly Chins (8–6, #5). Zach Wilson enters as Dr. Duckhook (9–5, #4). Ben’s spiked shoulders, hockey mask and sledgehammer belong together. Zach keeps his white bucket hat, relaxed beach look and Odyssey TRTL putter. Both started 1–3. | Ben’s four-game streak and Zach’s five-game streak sit next to their respective portraits. The child and bauble provide a visual reason for Zach’s gesture. |
 | 003 | Wilson Look’s D0nkey K0ng (7–7, #6) has one gorilla-centaur body, four hooves, red trophy cape trimmed in gold, existing battle axe and Pittsy’s Book. Phillip Pitts’s Three Dreaded Snake (8–6, #3) has three heads on one body, battle-worn emerald and black samurai armor, gold accents, trident and rock. | Keep the necklace empty. Wilson lost the finale by 0.28. Snake won four straight. Hand the Book to Wilson while keeping authorship with Pitts. |
-| 004 | Red Leopards (6–8, #7), Slob on my Dobb (10–4, #2) and His Majesty’s Blood (10–4, #1) are the remaining three. Dress Kevin’s red leopard in period-inspired field attire. Jordan’s ancient spiked UGA-style pads, shades, headband and minimal costume follow his supplied photo. Byars carries sword and burger tray beneath the dark cloak, gold eyes and belt in frame. | Keep Kevin’s folded white story prop distinct from his team standard. Jordan carries a golden Royal Plunger with jeweled handle. Byars owns the bye. Only the seven qualifiers dismount at Market Court. |
+| 004 | Red Leopards (6–8, #7), Slob on my Dobb (10–4, #2) and His Majesty’s Blood (10–4, #1) are the remaining three. Dress Kevin’s red leopard in period-inspired field attire. Jordan’s ancient spiked pads, shades, headband and minimal costume follow the supplied shape reference; apply the commissioner’s later Ole Miss Rebels branding correction, not Georgia/UGA marks. Byars carries sword and burger tray beneath the dark cloak, gold eyes and belt in frame. | Keep Kevin’s folded white story prop distinct from his team standard. Jordan carries a golden Royal Plunger with jeweled handle. Byars owns the bye. Only the seven qualifiers dismount at Market Court. |
 | 005 | Seven memorial gestures across four exposures. Ben touches the foot, Jordan removes shades, Wilson lowers axe, Snake looks up, Kevin lowers folded flag, Byars touches belt, Zach removes hat and lingers. Preserve the exact roommate line as the sole narrative caption. | Michael holds the trophy high. Until a facial reference is approved, use a rear silhouette. No eliminated owner, photo cameo or accompanying retriever. |
 | 006 | Print period franchise names and regular-season records for all eleven title seasons, 2015–2025. Four teams qualified in 2016. Austin's Hyena's beat The Gunslingers 217.70–206.88 in the final. | Read both walls at phone size. Keep the 2026 slot blank. El Niño and ObiWan Jacoby appear as historical inscriptions only. Use the indoor Trophy Hall architecture. |
 | 007 | Use accepted fortress interior, literal circular tabletop, five chairs and two open stations. Align seven authored plates with seven entrants. Zach restores hat, Jordan restores shades. Registrar stands. | Check all names, three face-down cards, same floor, same hand holding Book, no foreknowledge of a draw. The two open floor stations are occupied by the centaur and serpent. |
@@ -54,3 +54,35 @@ Page 001 is one establishing landscape from the mainland. Follow the causeway in
 
 
 The eleven season inscriptions are period franchise names. Only the seven qualifiers pass the memorial and appear through page 011. The five beach residents return on page 012. The page 005 statue face and official venue/challenge draws remain separate open decisions. Earlier artifacts remain available as history. No folio was rendered or approved in this audit.
+
+
+## 2026-12-16 recovery checkpoint — Ole Miss correction
+
+**Disposition: recovered reader edition; native-master and authenticated-draw gates remain open.** Bullpen resume reconciled the existing output against the earlier production reset. The active Mac folder `wk15.1` contains twelve named PNGs P001–P012 and an assembled corrected PDF; the sibling backup within it (`wk15.1 - Original before Ole Miss`) preserves the original files. No generation, resizing, replacement or deletion was performed in this recovery pass. The original design and approvals are retained; the commissioner's Ole Miss correction takes precedence over any historical Georgia costume-reference marks.
+
+The recovered Library reader edition `Schemin-26-Week-15-Opening-Ceremonies-Ole-Miss.pdf` was opened and rendered across all twelve pages in folio order. All-page contact-sheet inspection and full-size review of P004 identified Ole Miss treatment in Jordan's featured scenes, including P004 and P010. The five revised Mac PNGs are P004, P005, P006, P007 and P010; the other seven match their pre-correction backups byte for byte. No fresh commissioner approval is claimed for the corrected edition.
+
+| Folio | Actual PNG dimensions | Compared with original | Mac PNG SHA-256 |
+|---|---|---|---|
+| 001 | 941 × 1672 | IDENTICAL | 122dbb94e57b72e57c01760f2f25d90622c6ecacf227868b513030cb22e9a9c4 |
+| 002 | 916 × 1717 | IDENTICAL | fa5e73be27acb032bbfd7826f12ac1ab2f7fc6365bd57e755d26b7d0203481c2 |
+| 003 | 941 × 1672 | IDENTICAL | b4a8981c5676a6cd0646d00f1f4aa8b49506d55a5c45c780632fd6a57f5c1dc4 |
+| 004 | 916 × 1717 | CHANGED | 525c0cdb346a982f6adfb3948b4860d636b545c5eca3a408a2744dad50b4c3ac |
+| 005 | 940 × 1673 | CHANGED | 7d3b2de70031fa44d6289eab9962263750d0c36c34296dfcb172b16f5b07d236 |
+| 006 | 940 × 1673 | CHANGED | 7af7b629f8455b9ce2a3f64bff287f9585320ebf41281073af08a643a5061062 |
+| 007 | 941 × 1672 | CHANGED | 86a10bcd1b615339e2f9b997283861f51ff00a663d32412948a405c099b8f266 |
+| 008 | 941 × 1672 | IDENTICAL | 61d70efc4e68cd89e88036644c0e9ae34eb327f4f89be83766878d342ae48b2c |
+| 009 | 941 × 1671 | IDENTICAL | 8d5ce940d91af107226946f58737558bfd64fea72c283ff2ed4d84aa330bf74d |
+| 010 | 941 × 1672 | CHANGED | 5574fe9fe83938a4defe8c75278ad148cb53200556dd4f20ebf0f0accda2dd93 |
+| 011 | 941 × 1672 | IDENTICAL | 569841e462bbd819df408ca12ce7f53ef11feab15dbce6ae39ed032c5336dea3 |
+| 012 | 941 × 1672 | IDENTICAL | 6ba7dfa0b38678cc774abe5fffcc34110c5b3a2c9b9f825381396e3d18dd5076 |
+
+The Mac corrected PDF is 36,581,202 bytes (SHA-256 `bd28ed501722153f4740860429e11ae1cf47a03103eb941350070c9d2ab3bdb7`). The separately recovered Library corrected PDF is 36,537,943 bytes (SHA-256 `99d83ffa32010cbf72b635cd8143f71a4589f40871e15eeccce63c475490f0a6`); its twelve embedded raster dimensions correspond to the Mac folio dimensions. These PDF files are not byte-identical, and raster-byte equivalence between them is not asserted. The original Mac PDF is preserved (SHA-256 `a48e4311d4b1f77719e5dde0c78be33605eb265c3bbb4c4a9308773f0e88c996`). These are evidence receipts, not tracked binaries.
+
+**Open gates:**
+
+- All twelve recovered PNGs fail the native 1080 × 1920 dimensions requirement. P002 and P004 additionally have a materially different aspect ratio from the target. Do not mislabel an upscale or padded derivative as a native master. Do not regenerate accepted artwork just to conceal this issue.
+- P008–P010 in the recovered Library edition remain labeled grounds previews. The branch's custodian submission still has no signed attestations or draw receipts. Treat the recorded fixtures as separate from ceremonial trial authentication; do not substitute rehearsal tickets for official results or declare the later draw verified without the actual signed evidence.
+- Corrected PDF accessibility is verified in the Library, but no new distribution or owner acceptance occurred in this recovery pass. Preserve draft PR #355 and the current publication assets until the two gates are reconciled or explicitly waived by the commissioner.
+
+Bullpen routing: Librarian (source/receipt reconciliation), Beat Writer (character canon), Umpire (completion-evidence challenge), Closer (preserve accepted production; surface unresolved gates). This is a host-performed evidence review using the private Bullpen invocation contract, not a claim that its external runtime executed or that independent external custodians approved the result.
