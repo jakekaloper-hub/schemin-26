@@ -14,3 +14,7 @@ This package is the owner-scoped authority boundary. Before a recognizable rende
 
 ## Missing-reference behavior
 If the exact active reference asset cannot be resolved, return HUMAN_REVIEW_REQUIRED. Never substitute historical art or infer a redesign from team name.
+
+## 2026 Playoff Island
+
+Apply [Jordan’s owner choices](PLAYOFF_ISLAND_2026.json) and [costume reference](PLAYOFF_ISLAND_2026_COSTUME.svg) alongside his active primary reference. The source costume photo establishes the silhouette only. **2026-12-16 correction:** Ole Miss Rebels is Jordan’s affiliation; Georgia/UGA branding is rejected for current and subsequent production. Preserve the golden jeweled Royal Plunger and established character identity.

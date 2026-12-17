@@ -1,0 +1,118 @@
+{
+  "status": "UNSIGNED_SUBMISSION_FOR_ENROLLED_CUSTODIANS",
+  "observed_at": "2026-12-15T18:07:16.693Z",
+  "espn_source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1417621?view=mMatchupScore&view=mSettings",
+  "espn_response_sha256": "0455a7e568937d68ae3ff014904cb6cb0839f3fe96aaa71f0fffb0647d394330",
+  "flaim_source": "get_matchups week 15 and get_standings; ESPN 1417621, 2026",
+  "bye_fixture_id": 85,
+  "scoreboard_state": "All winners-bracket fixtures undecided at capture",
+  "proposed_policy": "Intersection of the Atlas architectural shortlist and World/Tech eligible entries, subject to venue conditions, controls and authority signature. External signer may reject the proposal. No selection has been computed from this proposal.",
+  "qualification_lock": {
+    "kind": "QUALIFICATION",
+    "source": "ESPN",
+    "snapshot_id": "ESPN-1417621-2026-QF-SEEDS-20261215",
+    "captured_at": "2026-12-15T18:07:16.693Z",
+    "payload": {
+      "league_id": "1417621",
+      "season": 2026,
+      "reseed": false,
+      "qualification_locked": true,
+      "entrants": [
+        {
+          "team_id": "8",
+          "seed": 1
+        },
+        {
+          "team_id": "3",
+          "seed": 2
+        },
+        {
+          "team_id": "6",
+          "seed": 3
+        },
+        {
+          "team_id": "12",
+          "seed": 4
+        },
+        {
+          "team_id": "11",
+          "seed": 5
+        },
+        {
+          "team_id": "5",
+          "seed": 6
+        },
+        {
+          "team_id": "2",
+          "seed": 7
+        }
+      ]
+    },
+    "sha256": "0c4215c69a320d0753472b8486d8002b2580c9fbf23408806e1b3e6fca0d000a"
+  },
+  "pairing_lock": {
+    "kind": "PAIRING",
+    "source": "ESPN",
+    "snapshot_id": "ESPN-1417621-2026-W15-86-87-88",
+    "captured_at": "2026-12-15T18:07:16.693Z",
+    "payload": {
+      "league_id": "1417621",
+      "season": 2026,
+      "week": 15,
+      "round": "QF",
+      "qualification_sha256": "0c4215c69a320d0753472b8486d8002b2580c9fbf23408806e1b3e6fca0d000a",
+      "fixtures": [
+        {
+          "fixture_id": "86",
+          "venue_candidate_id": "CAND-POST-IRON-QUARRY",
+          "home_id": "12",
+          "away_id": "11"
+        },
+        {
+          "fixture_id": "87",
+          "venue_candidate_id": "CAND-POST-SALTWIND",
+          "home_id": "6",
+          "away_id": "5"
+        },
+        {
+          "fixture_id": "88",
+          "venue_candidate_id": "CAND-POST-BREAKWATER",
+          "home_id": "3",
+          "away_id": "2"
+        }
+      ]
+    },
+    "sha256": "1525c26269fa6dd85dbef6581ecb53c8067bc8d4472410115fa269b1b9538935"
+  },
+  "pool_policy": {
+    "kind": "POOL_POLICY",
+    "source": "WORLD_TECH_ATLAS",
+    "snapshot_id": "W15-ATLAS-SHORTLIST-FOR-SIGNATURE-01",
+    "captured_at": "2026-12-15T18:08:00.862Z",
+    "payload": {
+      "league_id": "1417621",
+      "season": 2026,
+      "round": "QF",
+      "pairing_sha256": "1525c26269fa6dd85dbef6581ecb53c8067bc8d4472410115fa269b1b9538935",
+      "lexicon_sha256": "7e03b839930a85d9fb6cbe3425e168c5c7488b5d673eb7cdc27ee26089e53890",
+      "venue_pools": {
+        "CAND-POST-IRON-QUARRY": [
+          "OBST-10-01",
+          "OBST-08-10"
+        ],
+        "CAND-POST-SALTWIND": [
+          "OBST-08-02",
+          "OBST-01-04"
+        ],
+        "CAND-POST-BREAKWATER": [
+          "OBST-09-08",
+          "OBST-09-01",
+          "OBST-12-04"
+        ]
+      }
+    },
+    "sha256": "89438b38836b04e1b5494f71b3da025348596792a74f3f5812d3f6269eb8e7bd"
+  },
+  "attestations": [],
+  "draw_receipts": []
+}

@@ -159,24 +159,42 @@ function processRounds(q,rounds,o){
  }
  return {fixtures,summaries,nextRound};
 }
+function readOwnerPersonalization(entrants) {
+ const slots=new Set(entrants.map(t=>String(t.team_id)));
+ const profiles={};
+ for(const team of read('ESPN_OWNER_LINEAGE_2015_2026.proposal.json').current_roster){
+  const slot=String(team.current_slot);
+  if(!slots.has(slot))continue;
+  const file=path.join(root,'canon','characters',team.character_id,'PLAYOFF_ISLAND_2026.json');
+  if(!fs.existsSync(file))continue;
+  const profile=JSON.parse(fs.readFileSync(file,'utf8'));
+  must(profile.character_id===team.character_id&&profile.season===2026,'Playoff profile identity mismatch');
+  profiles[slot]=profile;
+ }
+ return profiles;
+}
 export function bindPostseasonIssue(bundle,{week,testMode=false,verifyEvidence,verifyDrawPrecommit}={}){
  const o={testMode,verifyEvidence,verifyDrawPrecommit},manifest=loadTemplate();
  const issue=manifest.issues.find(i=>i.week===week);must(issue,'Unknown postseason week');
  must(exactKeys(bundle,['qualification_lock','rounds']),'Malformed binding bundle');
  must(Array.isArray(bundle.rounds),'Invalid round chain');
  const baseOutput={schema:'schemin.postseason.event_folio_binding.v1',week,source_class:testMode?'SYNTHETIC_TEST_ONLY':'UPSTREAM_VERIFIED_EVIDENCE_REQUIRED',render_eligible:false,publication_eligible:false,world_writeback:false,reference_authority:'UNBOUND_APPROVED_ASSET_BYTES_REQUIRED',visual_gate:'HOLD_ATLAS_TECH_CHARACTER_ENVIRONMENT_AND_INDEPENDENT_QA'};
- let q=null,summary=null,prior=null;
+ let q=null,summary=null,prior=null,priorWins=[];
  if(bundle.qualification_lock!==null){
   const b=qualification(bundle.qualification_lock,o);evaluateIslandTournament(b,{testMode});
   // Project the requested issue from evidence through that round only. Never expose later data.
   const rank=ROUNDS.findIndex(r=>r.week===week);
   const all=processRounds(bundle.qualification_lock,bundle.rounds,o);
   const visible=all.summaries.filter(s=>ROUNDS.findIndex(r=>r.key===s.round)<=rank);
+  priorWins=visible.filter(s=>s.week<week).flatMap(s=>s.rows.map(row=>row.result)).filter(Boolean);
   summary=visible.find(s=>s.week===week)||null;prior=visible.filter(s=>s.week<week).at(-1)||null;
   q={snapshot_id:b.snapshot_id,entrants:b.entrants,bye_team_id:b.entrants.find(x=>x.seed===1).team_id,initial_beach_eligibility_count:5,physical_attendance_verified:false};
  }else must(bundle.rounds.length===0,'Round evidence before qualification');
  const currentFacts=summary?summary.rows.map(r=>({fixture_id:r.pairing.fixture_id,venue_candidate_id:r.pairing.venue_candidate_id,home_id:r.pairing.home_id,away_id:r.pairing.away_id})):null;
- const closedFacts=summary?.closed?{results:summary.rows.map(r=>({fixture_id:r.pairing.fixture_id,home_points:r.result.home_points,away_points:r.result.away_points,winner_id:r.result.winner_id,result_snapshot_id:r.result.snapshot_id})),noncontender_eligibility_count:summary.state.beach_count,contender_team_ids:summary.state.contender_team_ids,champion:summary.state.champion,physical_attendance_verified:false}:null;
+ const closedFacts=summary?.closed?{results:summary.rows.map(r=>({fixture_id:r.pairing.fixture_id,home_id:r.pairing.home_id,away_id:r.pairing.away_id,home_points:r.result.home_points,away_points:r.result.away_points,winner_id:r.result.winner_id,result_snapshot_id:r.result.snapshot_id})),noncontender_eligibility_count:summary.state.beach_count,contender_team_ids:summary.state.contender_team_ids,champion:summary.state.champion,physical_attendance_verified:false}:null;
+ const profiles=q&&!testMode?readOwnerPersonalization(q.entrants):{};
+ const beachRoster=q&&!testMode?read('ESPN_OWNER_LINEAGE_2015_2026.proposal.json').current_roster:[];
+ const beachWardrobe=beachRoster.length?read('LOSERS_BEACH_WARDROBE_2026.json'):null;
  const folios=issue.pages.map(p=>{
   let binding=null,status='HOLD_REQUIRED_EVIDENCE';
   if(p.phase){
@@ -195,7 +213,36 @@ export function bindPostseasonIssue(bundle,{week,testMode=false,verifyEvidence,v
   else if(p.fact_dependency==='HISTORICAL_RECORD'){status='USE_TIME_SCOPED_HISTORICAL_LOCATION_CONTEXT';}
   else if(p.fact_dependency==='ISSUE_COVER_LOCK'){status='HOLD_EDITORIAL_COVER_LOCK';}
   else if(p.fact_dependency==='MEMORIAL_ACCESS_AND_EDITORIAL_APPROVAL'){status='HOLD_MEMORIAL_APPROVAL';}
-  return {folio_id:p.folio_id,role:p.role,location_handle:p.location_handle,status,binding,render_eligible:false,publication_eligible:false};
+  const eliminated=result=>result.home_id===result.winner_id?result.away_id:result.home_id;
+  const cast=p.role==='BEACH'&&binding?.results?binding.results.map(eliminated):
+   binding?.home_id?[binding.home_id,binding.away_id]:
+   binding?.entrants?binding.entrants.map(t=>t.team_id):
+   binding?.bye_team_id?[binding.bye_team_id]:
+   binding?.pairings?binding.pairings.flatMap(f=>[f.home_id,f.away_id]):
+   binding?.contender_team_ids??[];
+  const owner_personalization=cast.filter(id=>Object.hasOwn(profiles,id)).map(id=>{
+   const {storyroom_2026,...profile}=profiles[id];
+   if(!storyroom_2026)return profile;
+   const direction={provenance:storyroom_2026.provenance};
+   if(p.role==='BYE')direction.scene='From the bye-house public sightline, catch the owner reacting to one of the three arena reports. Keep their signature prop beside them; a bye earns no elimination trophy.';
+   else if(p.role!=='BEACH')direction.scene=storyroom_2026.rounds[String(week)];
+   if(binding.official_result||binding.results)direction.aftermath=storyroom_2026.aftermath;
+   if(profile.character_id==='CHAR-PHILLIP-PITTS'){
+    const now=binding.official_result?[{...binding.official_result,home_id:binding.home_id,away_id:binding.away_id}]:binding.results??[];
+    direction.earned_logo_team_ids=[...priorWins,...now].filter(result=>result.winner_id===id).map(eliminated);
+   }
+   return {...profile,folio_direction:direction};
+  });
+  let beach_cast;
+  if(beachWardrobe&&(p.role==='ARRIVAL'||p.role==='BEACH')){
+   const exits=new Set([...priorWins,...(binding?.results??[])].map(eliminated));
+   const entrants=new Set(q.entrants.map(t=>String(t.team_id)));
+   beach_cast=beachRoster.filter(t=>!entrants.has(String(t.current_slot))||exits.has(String(t.current_slot))).map(t=>({
+    character_id:t.character_id,team:t.current_team_name,wardrobe:beachWardrobe.looks_by_character[t.character_id],
+    physical_attendance_verified:false
+   }));
+  }
+  return {...(beach_cast?{beach_cast,beach_style_source:'planning/postseason/LOSERS_BEACH_WARDROBE_2026.json'}:{}),owner_personalization,folio_id:p.folio_id,role:p.role,location_handle:p.location_handle,status,binding,render_eligible:false,publication_eligible:false};
  });
  return {...baseOutput,qualification:q?{snapshot_id:q.snapshot_id}:null,round:issue.round,round_closed:summary?.closed??false,prior_round_certified:prior?.closed??false,folios};
 }
