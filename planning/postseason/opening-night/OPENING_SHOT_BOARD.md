@@ -16,7 +16,7 @@ Four shots: high gate-to-street establishing view; wheel at crowd level; Ben wit
 
 ## 3 · The Book passes its author
 
-Three shots: low tracking wide with both chariots on one street; book/cape/axe in Wilson’s frame; one continuous serpent body and three different eyelines in Snake’s. End with the crowd craning farther along the same barrier. Two short captions.
+Three shots: low tracking wide with both chariots on one street; book/cape/axe in Wilson’s frame; one bipedal reptilian humanoid body (two arms, two legs, no coiled lower body) and three different eyelines in Snake’s. End with the crowd craning farther along the same barrier. Two short captions.
 
 ## 4 · The last wheel stops
 
@@ -40,7 +40,7 @@ Three shots: registrar’s seeded card and both faces at the round table; mask/h
 
 ## 9 · The Book and the rock
 
-Three shots: pairing card into marked page; low, wide opponent reverse for four hooves, one coil, three heads, empty necklace; separate Saltwind scout photo showing sheltered and exposed lanes in one frame. Camera suggests wind, balance and timing. No creature duplicated to fill the circle.
+Three shots: pairing card into marked page; low, wide opponent reverse for four hooves, one bipedal reptilian humanoid with two arms and two legs, three heads, empty necklace; separate Saltwind scout photo showing sheltered and exposed lanes in one frame. Camera suggests wind, balance and timing. No creature duplicated to fill the circle.
 
 ## 10 · The flag stays folded
 
