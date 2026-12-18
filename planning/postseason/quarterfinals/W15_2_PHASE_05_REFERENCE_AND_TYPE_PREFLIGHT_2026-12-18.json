@@ -261,7 +261,32 @@
       "visual_observation": "Mac exact source inspected: rear-facing gorilla upper body and integrated equine hindquarters/long tail, red Arsenal cape/axe, obscured leg count; not positive full four-hoof proof.",
       "state": "NONACTIVE_VISUAL_CANDIDATE_NOT_APPROVED_PRIMARY",
       "may_mount": false,
-      "required": "Unambiguous approved four-leg silhouette; explicit Commissioner source supersession with independent C1, approved active expected hash and exact mount. Do NOT reuse legacy bipedal JPG or silently promote candidate."
+      "required": "Unambiguous approved four-leg silhouette; explicit Commissioner source supersession with independent C1, approved active expected hash and exact mount. Do NOT reuse legacy bipedal JPG or silently promote candidate.",
+      "local_materialization_verified": true,
+      "dimensions": [
+        952,
+        1074
+      ],
+      "materialization": "GitHub exact blob base64 decode and separately matched Mac bytes; local temporary candidate audited, not mounted."
+    },
+    "comparative_lineup_audit": {
+      "source": "canon/characters/APPROVED_LINEUP_2026_10_18.json",
+      "classification": "COMPARATIVE_ONLY_NOT_PRIMARY",
+      "mac_pid": 36391,
+      "rows": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "visual": "Front/side gorilla-equine silhouette but bottom title truncates feet; no four-hoof proof."
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "visual": "Three heads, torso, arms; lower legs below titled frame; no full-body bipedal proof."
+        }
+      ]
     }
   },
   "renderer_capability": {
