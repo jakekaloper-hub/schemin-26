@@ -410,10 +410,10 @@
       "owner": "the_architect",
       "reviewer": "the_umpire",
       "priority": "P0",
-      "status": "READY",
+      "status": "COMPLETE",
       "created_at": "2026-12-18",
-      "started_at": null,
-      "completed_at": null,
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
       "dependencies": [
         "MEMO-W15-206"
       ],
@@ -438,10 +438,22 @@
           "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_BOARD_2026-12-18.md",
           "status": "OBSERVED",
           "note": "Reversible storyline source amendment 36/38 treatments; all 12 pairing-only; both branches preserved, no full recompile or role/approval signoff yet."
+        },
+        {
+          "type": "compiled_candidate_and_independent_qa",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILE_QA_2026-12-18.json",
+          "status": "PASS",
+          "note": "Exact 38-treatment source-bound compiler and 2467/2467 independent checks; all world/source/render/fact gates remain held."
+        },
+        {
+          "type": "scoped_authority_decisions",
+          "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_207_CLOSURE_AND_GATES_2026-12-18.md",
+          "status": "PASS",
+          "note": "Source and role/access review; Commissioner approved exact supplementary appearance only, requested separate future broadcast exception; no primary replacement or World/Tech release."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Compile 36-treatment continuation overlay into versioned Phase06 candidate; compare base, run validators and independent Umpire review, prepare scoped source/Atlas/World-Tech decisions. Preserve both alternatives and owner slots; no rendering.",
+      "next_action": "Bounded compile and gate review complete. Resume MEMO-W15-208/209 and wait for certified MEMO-W15-210; do not render or repeat compilation absent changed input.",
       "aliases": [
         "week 15.2",
         "week 15 quarterfinals",
@@ -485,10 +497,16 @@
           "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
           "status": "PARTIAL",
           "note": "Corrected supplementary art recovered; authoritative selection/C1 pending."
+        },
+        {
+          "type": "commissioner_supplemental_appearance_only",
+          "ref": "planning/postseason/quarterfinals/W15_2_SCOPED_SALTWIND_APPEARANCE_AUTHORITY_2026-12-18.json",
+          "status": "PASS",
+          "note": "Explicit source guidance permission for exact corrected Look Book Pitts & Wilson; no primary supersession or actual renderer mount. Independent exact morphology evidence verified; independent C1/native path still held."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Present evidence-backed source approval to Founder/relevant reviewers; no automatic composite primary promotion.",
+      "next_action": "Commissioner supplemental-only approval recorded. Resolve independent C1 and appropriate renderer-addressable selected source path, especially Wilson conflicting bipedal primary (no A/B use); both owner slots open. No raw private composite upload or primary replacement inferred.",
       "aliases": [
         "week 15.2 Saltwind reference approval"
       ],
@@ -528,10 +546,22 @@
           "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
           "status": "PARTIAL",
           "note": "90 refs, 44 unique, source scope reviewed; 63 nonpublic access held."
+        },
+        {
+          "type": "exact_candidate_access",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_SCOPED_AUTHORITY_DOSSIER_2026-12-18.proposal.json",
+          "status": "OBSERVED",
+          "note": "1623/1623 candidate adapter assertions, all 90 treatments/feature placements, null actual LOC/access, Saltwind stairs-only link gap remains."
+        },
+        {
+          "type": "world_tech_future_exception",
+          "ref": "planning/postseason/quarterfinals/W15_2_SCOPED_BROADCAST_EXCEPTION_FUTURE_REVIEW_2026-12-18.md",
+          "status": "OBSERVED",
+          "note": "Commissioner requested preparation for future review, not technical ratification; 6/6 regression checks and 8/8 heritage pass, no world mutations."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Obtain actual scoped authorization; preserve official draw and tech holds.",
+      "next_action": "Obtain actual Atlas role-specific admission, equivalent Saltwind level ingress and supervised transitions, venue fit/weather; World/Tech/Founder review separate broadcast proposal, default editorial-only. No automatic actual promotion.",
       "aliases": [
         "week 15.2 atlas approval"
       ],
@@ -1930,6 +1960,46 @@
       "to": "COMPLETE",
       "source": "archive/publications/2026/week-15/LEGACY_READER_CUSTODY_2026-12-18.md",
       "note": "Exact remote GitHub LFS object verified independently; archived as corrected legacy reader, not new native or publication acceptance."
+    },
+    {
+      "task_id": "MEMO-W15-207",
+      "at": "2026-12-18",
+      "event": "CONTINUATION_COMPILATION_STARTED",
+      "to": "IN_PROGRESS",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_PAGE_CONTRACTS.proposal.json",
+      "note": "Scoped recompile initiated with candidate source and role holds."
+    },
+    {
+      "task_id": "MEMO-W15-207",
+      "at": "2026-12-18",
+      "event": "INDEPENDENT_COMPILE_QA",
+      "to": "VERIFYING",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILE_QA_2026-12-18.json",
+      "note": "2467/2467 PASS on exact final candidate; no actual raster or render permission."
+    },
+    {
+      "task_id": "MEMO-W15-207",
+      "at": "2026-12-18",
+      "event": "BOUNDED_SCOPED_HANDOFF_COMPLETE",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_207_CLOSURE_AND_GATES_2026-12-18.md",
+      "note": "Acceptance scope complete; parallel gates remain held."
+    },
+    {
+      "task_id": "MEMO-W15-208",
+      "at": "2026-12-18",
+      "event": "FOUNDER_SUPPLEMENTARY_APPEARANCE_PERMISSION",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_SCOPED_SALTWIND_APPEARANCE_AUTHORITY_2026-12-18.json",
+      "note": "Approved exact appearance guidance only; independent C1/renderer path unresolved."
+    },
+    {
+      "task_id": "MEMO-W15-209",
+      "at": "2026-12-18",
+      "event": "FUTURE_BROADCAST_EXCEPTION_REQUEST",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_SCOPED_BROADCAST_EXCEPTION_FUTURE_REVIEW_2026-12-18.md",
+      "note": "Requested future review, active technology and site access remain unresolved."
     }
   ]
 }

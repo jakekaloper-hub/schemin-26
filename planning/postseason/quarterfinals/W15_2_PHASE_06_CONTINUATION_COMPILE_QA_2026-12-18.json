@@ -1,0 +1,182 @@
+{
+  "schema": "schemin.week15.2.phase06.continuation.qa.v1",
+  "status": "PASS_STRUCTURAL_COPY_AND_CANDIDATE_ONLY_RENDER_HELD",
+  "date": "2026-12-18",
+  "base_branch_head": "8fa9fce7b4181dd31c09ae9cdc5484d8716931d9",
+  "compiled_contract_commit": "f6354e24b94db63baf96816e1ea4616b6b4d6d24",
+  "exact_compiled_contract_blob": "ad77a8f83e1ac73f76c7082240e9810c2dd9a084",
+  "exact_compiled_intent_blob": "176e306debe6f598df7e779fb6124bb0084ca5ab",
+  "independent_candidate_audit": {
+    "passed": 2467,
+    "checks": 2467,
+    "violations": [],
+    "warnings": [
+      "P031 text estimated distributed footprint 55%: final visual/mobile high risk",
+      "P032 text estimated distributed footprint 65%: final visual/mobile high risk"
+    ],
+    "scene_statuses": {
+      "PREVIS_READY": 2,
+      "HOLD": 36
+    },
+    "creative_deficiencies": [],
+    "type_metrics": {
+      "P031": {
+        "headline_wrapped": [
+          "Poolside Play-by-Play"
+        ],
+        "body_wrapped": [
+          [
+            "The Chili Cheesers: “Duck owes me a",
+            "rematch. For now, you and me, El",
+            "Niño.”"
+          ],
+          [
+            "El Niño: “Let’s see if that wall ever",
+            "cracks.”"
+          ],
+          [
+            "ObiWan Jacoby: “I’ve got the week off.",
+            "Snake still owes me a ride.”"
+          ],
+          [
+            "Mud Dogs: “Beat Kong by a whisker.",
+            "Your turn, LLC.”"
+          ],
+          [
+            "The LLC: “Even the golden toilet gets",
+            "better coverage than my season.”"
+          ]
+        ],
+        "body_lines": 11,
+        "max_body_line_width_px": 921.88,
+        "headline_line_width_max_px": 768.58,
+        "text_height_plus_reserved_px": 935,
+        "new_copy_footprint_percent": 55,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true
+      },
+      "P032": {
+        "headline_wrapped": [
+          "Three More Chairs"
+        ],
+        "body_wrapped": [
+          [
+            "The beach welcomes the",
+            "quarterfinals’ three eliminated",
+            "contenders."
+          ],
+          [
+            "Mud Dogs: “Room for three more.”"
+          ],
+          [
+            "The LLC: “Try the pool. Nobody’s",
+            "asking you for a score.”"
+          ],
+          [
+            "ObiWan Jacoby: “Leave the arena at",
+            "the gate.”"
+          ],
+          [
+            "El Niño: “Five became eight. Pull up a",
+            "chair.”"
+          ],
+          [
+            "See you at the shore."
+          ]
+        ],
+        "body_lines": 11,
+        "max_body_line_width_px": 900.06,
+        "headline_line_width_max_px": 661.3,
+        "text_height_plus_reserved_px": 1151,
+        "new_copy_footprint_percent": 65,
+        "dynamic_field_layout_reserve_px": 206,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true
+      }
+    },
+    "contract_git_blob": "ad77a8f83e1ac73f76c7082240e9810c2dd9a084",
+    "intent_git_blob": "176e306debe6f598df7e779fb6124bb0084ca5ab",
+    "scope": "Read-only proposed candidate structurally evaluated; no actual raster, mount, result, or release authority."
+  },
+  "validator": {
+    "path": "planning/postseason/quarterfinals/validate_w15_2_phase06_continuation.py",
+    "scene_direction": "memo-os/scene_direction.py",
+    "creative_dna": "memo-os/creative-dna/validate_creative_dna.py",
+    "font_measurement": "Pillow 48px DejaVuSans and 76px Playfair Display, effective width 936px; no raster or human mobile proof",
+    "treatments_measured": 38
+  },
+  "atlas": {
+    "assertions_passed": 1623,
+    "assertions_total": 1623,
+    "raw_feature_occurrences": 92,
+    "treatment_handle_placements": 90,
+    "unique_handles": 44,
+    "role_counts": {
+      "CONTENDER": 4,
+      "PUBLIC": 27,
+      "CONTESTANT": 44,
+      "OFFICIAL": 5,
+      "SERVICE": 7,
+      "GUEST": 1,
+      "POST_ELIMINATION": 2
+    },
+    "adapter_blob": "c0736b26fd53e4a9f028326e0727ecd2abacc5e4",
+    "actual_active_locations": 0,
+    "actual_travel_authorizations": 0,
+    "scope": "Independent exact-source read-only candidate adapter tests, including three negative inputs: active LOC, 2026 after-round, fake ingress. All contexts DRAFT_CONTEXT_ONLY, all three layers match, no render/publish/writeback."
+  },
+  "world_tech_regression": {
+    "path": "planning/postseason/test_world_tech_exception.mjs",
+    "source_blob": "cda4c6332a0a044549dd713f9434bcda8feadc63",
+    "corrected_blob": "ddfa190816d6f4c988f29152bd6e811d20e3bbf4",
+    "baseline_exit": 1,
+    "patched_exit": 0,
+    "patched_checks": 6,
+    "broadcast_heritage_checks": 8,
+    "negative_control_fail_closed": [
+      "PROMOTED status",
+      "ACTIVE distribution state",
+      "ACTIVE release gate"
+    ],
+    "node": "v24.14.0",
+    "device": "Mac isolated temp",
+    "world_mutations": 0
+  },
+  "librarian": {
+    "wardrobe_blob": "0da9fdaa55cb3a34ca5230436276ca7a7b95f7ba",
+    "appearance_authority_blob": "0c9731a6204b825ef8896d336bc3ab26a9d58f2d",
+    "broadcast_proposal_blob": "1538486d01d84ba44e95c80e06ffcaf2615f8c41",
+    "raw_private_reference_upload": false,
+    "actual_mounts": 0
+  },
+  "core_route": {
+    "revision": "ec5503d242ce28a09d66961b18632a5e6fc5ca75",
+    "execution": "Mac temp exact immutable Core",
+    "pid": 38100,
+    "command": "resume",
+    "literal_route_directors": [
+      "the_librarian",
+      "the_groundskeeper",
+      "the_gm",
+      "the_commissioner"
+    ],
+    "scoped_primary": "the_architect",
+    "activated_counterweights": [
+      "the_setup_man",
+      "the_gm"
+    ],
+    "counterweight_effect": "Bounded one-line wardrobe and fail-closed status-test repairs plus additive source-specific compiler; no broad OS refactor, no duplication of canonical role registry; scoped explicit gate decisions rather than new world state. Independent agent QA prompted exact P014 camera, P031 windows, P032 reference-count, Pitts label and Iron practice-line corrections."
+  },
+  "gates": {
+    "active_location_ids": 0,
+    "actual_authorized_render_jobs": 0,
+    "selected_results": null,
+    "world_tech_ratification": false,
+    "independent_actual_render_character_C1": false,
+    "mobile_raster_qa": false,
+    "pregame_numeric_odds": "HOLD_AUTHORIZED_TEXT_NOT_RECOVERED"
+  }
+}
