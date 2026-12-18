@@ -127,3 +127,14 @@ Host-agent cross-record current-source checks: Iron 10/10, Saltwind 10/10, Break
 | Release | HELD | formal independent Umpire/Closer and actual issue contract, not current host-agent review |
 
 **Decision:** Phase 02 candidate source review complete, official tournament spatial/draw authority not fully cleared. Neutral scene planning may remain a candidate-only preparatory possibility, but user specifically asked to reconcile before moving into choreography; stop here. Do not begin Phase03 or manufacture selected challenge, new active IDs, route, film, rendered art, winner, or Week16. No 18-page competitive issue rebaseline this phase.
+
+## 8. Commissioner follow-up — Mac source recovery before GitHub intake (2026-12-18)
+Commissioner directed that the original draw artifacts be recovered from the Mac first, then preserved in Schemin '26 GitHub as the primary source repository before production. No new draw or creative selection requested.
+
+Additional read-only Mac search beyond Phase 02 filename discovery:
+- Process 35583 enumerated local relevant Git project roots and the current Week 15 production folder.
+- Process 35598 scanned 14,910 text files (JSON/JSONL/Markdown/log/etc.; excluded dependencies, Git internals, credential-named files and overlarge files) across 15 Schemin/Bullpen/Commonwealth/related project roots plus the Week 15 folder for the exact Week 15 fixture key, current pool ID, pairing digest, ceremonial precommit role and W15 custodian filename. Zero matches.
+- Process 35610 inspected local refs/reflog history for opening-night custody/rehearsal paths in five relevant local Git repositories; no matching local history or relevant draw ref surfaced. It did not rewrite or fetch refs.
+- Process 35653 enumerated the current Week 15 Mac source folder and targeted related filenames in Desktop/Documents/Downloads. Current folder contains the twelve corrected opening PNGs, assembled Ole Miss PDF, and original-before-Ole-Miss backup. No selected challenge receipt found.
+
+Disposition: SOURCE_NOT_RECOVERED_ON_MAC; no original draw evidence exists **within the searched accessible scope** to transfer. Do not infer absence outside it. No new draw, trust key, or signed production evidence created. Recover the existing custodian artifact (or its known exact path) before copying original bytes and receipt hashes into GitHub with source provenance; no deletion of the local originals. If a commissioner-supplied screenshot establishes creative selection, retain it separately from cryptographic precontest authentication. Until then, GitHub records the missing source and Phase 03 challenge-specific choreography remains held. No decision among new or rehearsal options is requested.
