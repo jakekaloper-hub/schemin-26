@@ -31,3 +31,25 @@ lineup_presentation_approval_2026_10_18:
   visual_delta_path: "canon/characters/lineup_2026_10_18/CHAR-PHILLIP-PITTS.json"
   primary_reference_supersession: false
   approved_for_unverified_provider_generation: false
+
+playoff_presentation_approval_2026_12_18:
+  classification: "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE"
+  approval_state: "APPROVED_BY_FOUNDER_2026_12_18"
+  scope: "Week 15.2 onward, 2026 playoffs, scoped current full-body appearance; no retroactive W15.1 change or historical primary supersession"
+  scope_key: "SCHEMIN_2026_POSTSEASON_W15_2_ONWARD"
+  approved_scopes: ["W15_2_STANDALONE_C1_SOURCE_SELECTION"]
+  reference_id: "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+  repository_path: "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png"
+  expected_sha256: "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+  git_blob_sha: "071ec9291272970ad9792f3fd1d463da9693a155"
+  repository_byte_size: 2722074
+  media_type: "image/png"
+  dimensions: [1024, 1536]
+  primary_reference_supersession: false
+  full_body_proof: "INDEPENDENT_STANDALONE_VISUAL_QA_PASS"
+  source_selection_only: true
+  fresh_context_fetch: "REQUIRED_AT_ACTUAL_JOB"
+  renderer_mount: "NOT_PROVEN"
+  final_character_qa: "PENDING_PER_FOLIO"
+  release_eligible: false
+  gear_review_receipt: "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_APPROVED_BODY_REFERENCES_AND_GEAR_2026-12-18.json"

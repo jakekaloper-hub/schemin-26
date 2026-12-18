@@ -116,7 +116,48 @@
       "binding_state": "VISUAL_CANON_CONFLICT_HOLD",
       "raw_hash_recomputed": false,
       "visual_conflict_register": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
-      "approved_active_render_seed": false
+      "approved_active_render_seed": false,
+      "postseason_appearance_reference_override": {
+        "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+        "approval_date": "2026-12-18",
+        "approval_state": "APPROVED",
+        "selection_state": "APPROVED_SCOPED_REFERENCE_SOURCE",
+        "source_kind": "GENERATED",
+        "scope_key": "SCHEMIN_2026_POSTSEASON_W15_2_ONWARD",
+        "approved_scopes": [
+          "W15_2_STANDALONE_C1_SOURCE_SELECTION"
+        ],
+        "scope": "Week 15.2 onward, 2026 playoffs, scoped current full-body appearance; no retroactive W15.1 change or historical primary supersession",
+        "primary_identity_supersession": false,
+        "mime_type": "image/png",
+        "actual_mount": null,
+        "independent_final_character_qa": "PENDING_PER_FOLIO",
+        "release_eligible": false,
+        "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "character_id": "CHAR-WILSON-LOOK",
+        "approval_evidence": "Commissioner approved both standalone character designs, directed localized leather axe harness correction, then said everything else regarding D0nkey K0ng looks good. Independent visual QA accepted corrected V2; additional shield art is separate review-only equipment candidate.",
+        "repository_path": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+        "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331",
+        "bytes": 2414478,
+        "dimensions": {
+          "width": 1199,
+          "height": 1312
+        },
+        "historical_primary_identity_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+        "reference_lineage": [
+          {
+            "folio": "P009 - The Book and the rock.png (exact Mac wk15.1)",
+            "sha256": "8d5ce940d91af107226946f58737558bfd64fea72c283ff2ed4d84aa330bf74d"
+          },
+          {
+            "folio": "Standalone review V1",
+            "sha256": "ebcefc1e3806cc48d7fef3b5e571b0680afe3d09d361a2161f44db31a26e5329"
+          }
+        ],
+        "visual_scope_limit": "Current four-hoof body, gorilla upper identity, two arms, one integrated equine lower body, crimson/gold costume, axe visibly attached by two leather retention loops and buckle; not pixel extraction, not approved source for shield reverse geometry. Historical bipedal primary is blocked for visual conditioning. No actual renderer mount or C1.",
+        "mount_rule": "Exact approved scoped selection-only validation permitted; actual byte attachment, subject binding, job receipt, visual C1 and authorization independently required. Old bipedal source remains blocked; no automatic eligibility."
+      }
     },
     {
       "character_id": "CHAR-PHILLIP-PITTS",
@@ -128,7 +169,48 @@
       "live_library_check": "MATCHED_REGISTERED_LIBRARY_HANDLE_2026-10-06",
       "renderer_reference_id": "file_000000008124820db5a01e1ad4977d9e",
       "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
-      "raw_hash_recomputed": false
+      "raw_hash_recomputed": false,
+      "postseason_appearance_reference_override": {
+        "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+        "approval_date": "2026-12-18",
+        "approval_state": "APPROVED",
+        "selection_state": "APPROVED_SCOPED_REFERENCE_SOURCE",
+        "source_kind": "GENERATED",
+        "scope_key": "SCHEMIN_2026_POSTSEASON_W15_2_ONWARD",
+        "approved_scopes": [
+          "W15_2_STANDALONE_C1_SOURCE_SELECTION"
+        ],
+        "scope": "Week 15.2 onward, 2026 playoffs, scoped current full-body appearance; no retroactive W15.1 change or historical primary supersession",
+        "primary_identity_supersession": false,
+        "mime_type": "image/png",
+        "actual_mount": null,
+        "independent_final_character_qa": "PENDING_PER_FOLIO",
+        "release_eligible": false,
+        "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+        "character_id": "CHAR-PHILLIP-PITTS",
+        "approval_evidence": "Commissioner explicitly approved both standalone character designs. Independently verified current three-headed bipedal body. Later request for added waist daggers is separate equipment design direction, not exact revised raster approval.",
+        "repository_path": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+        "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+        "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155",
+        "bytes": 2722074,
+        "dimensions": {
+          "width": 1024,
+          "height": 1536
+        },
+        "historical_primary_identity_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "reference_lineage": [
+          {
+            "folio": "December 17 corrected Look Book",
+            "sha256": "ce257f333436971daaf662c4fca9e3f7b1b6d3a5ddf989f559b27c699a4dcb87"
+          },
+          {
+            "folio": "Standalone review V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+          }
+        ],
+        "visual_scope_limit": "Exactly three heads with one humanoid torso, two upper and two lower limbs, no tail/coil; dark gold-trim armor, trophy chain, trident and rock. Historical primary retained as identity anchor where required. This does not establish actual renderer mount or C1.",
+        "mount_rule": "Exact approved scoped selection-only validation permitted; actual required historical identity anchor and approved appearance byte attachment, subject binding and actual job receipt, C1 visual QA and authorization separately required."
+      }
     },
     {
       "character_id": "CHAR-BRANDON-PRYOR",

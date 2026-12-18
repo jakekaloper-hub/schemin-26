@@ -476,10 +476,10 @@
       "owner": "the_librarian",
       "reviewer": "the_umpire",
       "priority": "P0",
-      "status": "WAITING_EXTERNAL",
+      "status": "COMPLETE",
       "created_at": "2026-12-18",
-      "started_at": null,
-      "completed_at": null,
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
       "dependencies": [
         "MEMO-W15-207"
       ],
@@ -509,10 +509,16 @@
           "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_STANDALONE_REFERENCE_CANDIDATES_2026-12-18.json",
           "status": "OBSERVED",
           "note": "Exact Mac Week 15.1 P009 source separately hash-verified and used for Wilson; both isolated candidates independent visual QA PASS_FOR_OWNER_REVIEW. No owner acceptance, C1, historical source promotion or actual mount inferred."
+        },
+        {
+          "type": "commissioner_approved_scoped_body_sources",
+          "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_APPROVED_BODY_REFERENCES_AND_GEAR_2026-12-18.json",
+          "status": "PASS",
+          "note": "Wilson V2 exact corrected Mac P009-based body/harness and Pitts exact V1 bipedal reference approved; independent visual QA, 18/18 runtime tests and two actual PNG scope-selection byte checks passed. Historical source authority and old Wilson bipedal block retained; no mount, C1 or rendering. Latest gear variants review-only."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Commissioner review of separately generated Wilson (actual Week 15.1 P009 body) and Pitts (corrected December 17 Look Book morphology) reference candidates. No candidate promotion, formal independent C1, authorized renderer source mount or owner slot closure until explicit approval and exact source binding.",
+      "next_action": "Scoped body-source selection complete. Consume approved exact supplemental path in future authorized per-intent workflow; keep owner-feedback slots open, pending gear-only exact artwork review, actual job attachment/subject binding and independent final C1. Old bipedal image remains blocked.",
       "aliases": [
         "week 15.2 Saltwind reference approval"
       ],
@@ -531,10 +537,10 @@
       "owner": "the_architect",
       "reviewer": "the_umpire",
       "priority": "P0",
-      "status": "WAITING_EXTERNAL",
+      "status": "COMPLETE",
       "created_at": "2026-12-18",
-      "started_at": null,
-      "completed_at": null,
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
       "dependencies": [
         "MEMO-W15-207"
       ],
@@ -570,10 +576,16 @@
           "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_209_CANDIDATE_STAGING_AND_ROUTE_INTENTS_2026-12-18.proposal.json",
           "status": "PASS",
           "note": "Reversible role-bounded candidate editorial staging authorized for established feature framing and detached reaction shots; no actual arena access, proposed physical routes or modern technology approved."
+        },
+        {
+          "type": "role_specific_editorial_staging_verified",
+          "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_209_EDITORIAL_ROLE_STAGING_OVERLAY_2026-12-18.proposal.json",
+          "status": "PASS",
+          "note": "Commissioner candidate-only editorial staging approval for all existing candidate feature contexts. 782/782 exact-source/structural checks, 6/6 deliberate tampering rejected, 38 treatments, 90 placements/44 handles, plus eight detached supplemental references from existing feature catalog. No physical travel/admission/geometry, active locations or tech authorized."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Proceed with candidate-only detached editorial staging under existing role constraints. Before physical role admission or unratified tech, resolve conceptual route intents, geometry and body fit, supervised result transitions, and separately scoped World/Tech review. No automatic active LOC or render permission.",
+      "next_action": "Complete only for authorized bounded role-specific nonphysical editorial workflow using the overlay. Physical ingress, body fit, neutral escorts, venue conditions and modern broadcast remain unapproved and must not be simulated as certified; candidate routes/locations stay inactive. Any physical or technical depiction beyond approved editorial fallback requires independent Atlas/World-Tech review.",
       "aliases": [
         "week 15.2 atlas approval"
       ],
@@ -635,7 +647,7 @@
       "owner": "the_architect",
       "reviewer": "the_umpire",
       "priority": "P0",
-      "status": "NOT_STARTED",
+      "status": "WAITING_EXTERNAL",
       "created_at": "2026-12-18",
       "started_at": null,
       "completed_at": null,
@@ -651,9 +663,16 @@
         "Scoped fact lock applicable to pilot, actual reference mount receipt and per-intent authorization",
         "One actual native 1080×1920 artifact and independent C1/technical/publication fidelity checks; no mass generation until pass"
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "type": "preproduction_handoff_scoped_approval",
+          "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_209_SCOPED_CLOSURE_2026-12-18.md",
+          "status": "OBSERVED",
+          "note": "Source-selection and editorial framing work complete within approved scope. Additive current-story overlay and evidence must be incorporated and independently validated before any pilot intent; no actual reference mount, no pilot authorization or native output."
+        }
+      ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "After approved source and role workflow, request pilot-specific authorization; do not use conditional outcome data without final lock.",
+      "next_action": "Before execution: resolve current exact gear-art choice if visible; consume role and creative/source reconciliation overlays with exact approved reference IDs, recompile/version selected pilot intent and independent QA, acquire explicit pilot-specific authorization and actual source/subject mount receipt; no conditional outcome data without final lock; never issue generation via source-selection validator.",
       "aliases": [
         "week 15.2 native png pilot"
       ],
@@ -2028,6 +2047,30 @@
       "to": "WAITING_EXTERNAL",
       "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_209_CANDIDATE_STAGING_AND_ROUTE_INTENTS_2026-12-18.proposal.json",
       "note": "Candidate-only staging permission received; physical route/admission and World/Tech unapproved."
+    },
+    {
+      "task_id": "MEMO-W15-208",
+      "at": "2026-12-18",
+      "event": "SCOPED_BODY_SOURCE_SELECTION_COMPLETE",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_APPROVED_BODY_REFERENCES_AND_GEAR_2026-12-18.json",
+      "note": "Commissioner approved designs and delegated localized correction; revised Wilson harness verified; Pitts approved; new gear review-only. No primary supersession or production release."
+    },
+    {
+      "task_id": "MEMO-W15-209",
+      "at": "2026-12-18",
+      "event": "BOUNDED_EDITORIAL_STAGING_SCOPE_COMPLETE",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_209_EDITORIAL_ROLE_STAGING_OVERLAY_2026-12-18.proposal.json",
+      "note": "Only actual authorized candidate-only editorial workflow completed; independent checks passed, all live physical/access/World-Tech holds preserved."
+    },
+    {
+      "task_id": "MEMO-W15-211",
+      "at": "2026-12-18",
+      "event": "PILOT_EXECUTION_GATES_RETAINED",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_209_SCOPED_CLOSURE_2026-12-18.md",
+      "note": "Preproduction scoped completions not render permission; current-story overlay, explicit pilot and actual source-binding/C1 gates."
     }
   ]
 }

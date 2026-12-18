@@ -176,3 +176,176 @@ def resolve_approved_lineup_presentation(character_ids, repository_root=None):
         "T16": "HOLD",
         "next_gate": "Existing PRIMARY source and native binding controls plus actual generated-image identity QA",
     }
+
+
+# This scope is intentionally source-selection only. It cannot issue the
+# REFERENCE_AUTHORITY_RESOLVED receipt consumed by generation eligibility.
+W15_2_SCOPED_SOURCE_SELECTION = "W15_2_STANDALONE_C1_SOURCE_SELECTION"
+SCOPED_REFERENCE_RECORDS = "playoff_appearance_reference_overrides_2026_12_18"
+POSTSEASON_SCOPE_KEY = "SCHEMIN_2026_POSTSEASON_W15_2_ONWARD"
+
+
+def validate_scoped_supplemental_reference(
+    character_id,
+    candidate,
+    source_payload_base64,
+    *,
+    scope,
+    source_registry=None,
+    authority_registry=None,
+):
+    """Verify exact Commissioner-approved W15.2 supplemental PNG bytes.
+
+    This is not the primary reference router, a mount receipt or a renderer
+    permit. Historical primary metadata is retained unchanged, and only the
+    separately registered exact image may pass this source-selection check.
+    """
+    import base64
+    import binascii
+    import re
+    from .verified_reference_transport import (
+        ReferenceTransportError,
+        verify_repository_png,
+    )
+
+    def blocked(reason):
+        return {
+            "state": "SCOPED_REFERENCE_SOURCE_BLOCKED",
+            "reason": reason,
+            "generation_eligible": False,
+            "renderer_attachment_proven": False,
+            "subject_binding_proven": False,
+            "C1_visual_QA_passed": False,
+        }
+
+    if scope != W15_2_SCOPED_SOURCE_SELECTION:
+        return blocked("SCOPED_REFERENCE_SCOPE_UNAUTHORIZED")
+    if not isinstance(character_id, str):
+        return blocked("SCOPED_REFERENCE_CHARACTER_INVALID")
+    if not isinstance(candidate, dict):
+        return blocked("SCOPED_REFERENCE_CANDIDATE_METADATA_REQUIRED")
+    historical = expected_source(character_id, source_registry)
+    if not historical:
+        return blocked("HISTORICAL_PRIMARY_IDENTITY_UNRESOLVED")
+    authority = authority_registry if authority_registry is not None else load_authority_registry()
+    if not isinstance(authority, dict):
+        return blocked("SCOPED_REFERENCE_REGISTRY_INVALID")
+    records = authority.get(SCOPED_REFERENCE_RECORDS, [])
+    if not isinstance(records, list):
+        return blocked("SCOPED_REFERENCE_REGISTRY_INVALID")
+    eligible_records = [
+        x for x in records
+        if isinstance(x, dict)
+        and x.get("character_id") == character_id
+        and x.get("selection_state") == "APPROVED_SCOPED_REFERENCE_SOURCE"
+        and x.get("scope_key") == POSTSEASON_SCOPE_KEY
+        and x.get("approved_scopes") == [W15_2_SCOPED_SOURCE_SELECTION]
+    ]
+    if len(eligible_records) != 1:
+        return blocked("SCOPED_REFERENCE_APPROVAL_UNRESOLVED")
+    record = eligible_records[0]
+    if (
+        record.get("classification")
+        != "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE"
+        or record.get("approval_state") != "APPROVED"
+        or not isinstance(record.get("approval_evidence"), str)
+        or not record["approval_evidence"].strip()
+        or not isinstance(record.get("approval_date"), str)
+        or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", record["approval_date"])
+        or record.get("primary_identity_supersession") is not False
+        or record.get("historical_primary_identity_sha256") != historical.get("expected_sha256")
+        or record.get("sha256") == historical.get("expected_sha256")
+        or record.get("source_kind") != "GENERATED"
+        or not isinstance(record.get("reference_lineage"), list)
+        or not record["reference_lineage"]
+    ):
+        return blocked("SCOPED_REFERENCE_APPROVAL_EVIDENCE_INVALID")
+    for lineage in record["reference_lineage"]:
+        if (
+            not isinstance(lineage, dict)
+            or not isinstance(lineage.get("sha256"), str)
+            or not re.fullmatch(r"[0-9a-f]{64}", lineage["sha256"])
+        ):
+            return blocked("SCOPED_REFERENCE_LINEAGE_INVALID")
+
+    path = record.get("repository_path")
+    reference_id = record.get("reference_id")
+    sha = record.get("sha256")
+    blob = record.get("git_blob_sha")
+    byte_size = record.get("bytes")
+    dims = record.get("dimensions")
+    if (
+        not isinstance(reference_id, str)
+        or not reference_id.startswith(f"PLAYOFF_APPEARANCE:{character_id}:")
+        or not isinstance(path, str)
+        or not path.startswith(f"canon/characters/assets/{character_id}/approved/")
+        or not path.endswith(".png")
+        or any(part in ("", ".", "..") for part in path.split("/"))
+        or "\\" in path
+        or not isinstance(sha, str)
+        or not re.fullmatch(r"[0-9a-f]{64}", sha)
+        or not isinstance(blob, str)
+        or not re.fullmatch(r"[0-9a-f]{40}", blob)
+        or type(byte_size) is not int
+        or byte_size <= 0
+        or not isinstance(dims, dict)
+        or set(dims) != {"width", "height"}
+        or any(type(dims[k]) is not int or dims[k] <= 0 for k in ("width", "height"))
+        or record.get("mime_type") != "image/png"
+    ):
+        return blocked("SCOPED_REFERENCE_APPROVED_FIELDS_INVALID")
+
+    expected_candidate = {
+        "character_id": character_id,
+        "reference_id": reference_id,
+        "sha256": sha,
+        "git_blob_sha": blob,
+        "repository_path": path,
+        "filename": path.rsplit("/", 1)[-1],
+        "source_kind": "GENERATED",
+        "bytes": byte_size,
+        "dimensions": dims,
+        "mime_type": "image/png",
+    }
+    if any(candidate.get(key) != value for key, value in expected_candidate.items()):
+        return blocked("SCOPED_REFERENCE_CANDIDATE_MISMATCH")
+    for conflict in authority.get("source_visual_conflicts", []):
+        if (
+            conflict.get("character_id") == character_id
+            and conflict.get("state") == "ACTIVE_CANON_VISUAL_CONFLICT_HOLD"
+            and sha == conflict.get("affected_expected_sha256")
+        ):
+            return blocked("SCOPED_REFERENCE_VISUAL_CANON_CONFLICT")
+    if not isinstance(source_payload_base64, str) or not source_payload_base64.strip():
+        return blocked("SCOPED_REFERENCE_EXACT_BYTES_REQUIRED")
+    try:
+        compact = "".join(source_payload_base64.split())
+        base64.b64decode(compact, validate=True)
+        proof = verify_repository_png(
+            character_id,
+            path,
+            compact,
+            sha,
+            (dims["width"], dims["height"]),
+            blob,
+        )
+    except (binascii.Error, ValueError, ReferenceTransportError):
+        return blocked("SCOPED_REFERENCE_BINARY_PROOF_FAILED")
+    if proof["byte_size"] != byte_size:
+        return blocked("SCOPED_REFERENCE_BYTE_SIZE_MISMATCH")
+    return {
+        "state": "SCOPED_REFERENCE_SOURCE_SELECTED",
+        "scope": scope,
+        "scope_key": POSTSEASON_SCOPE_KEY,
+        "character_id": character_id,
+        "reference_id": reference_id,
+        "historical_primary_identity_sha256": historical["expected_sha256"],
+        "primary_identity_supersession": False,
+        "source_integrity": proof,
+        "generation_eligible": False,
+        "renderer_attachment_proven": False,
+        "subject_binding_proven": False,
+        "C1_visual_QA_passed": False,
+        "release_eligible": False,
+        "next_gate": "Formal governed C1 route + actual provider attachment, subject binding and independent output QA",
+    }
