@@ -62,20 +62,12 @@
       "blob_sha": "7778862d75dc810347659d9d23c631b051a42542"
     },
     {
-      "path": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
-      "blob_sha": "144b3633fda2835ddb8da9b556ed960c415cf245"
-    },
-    {
       "path": "memo-os/PUBLICATION_FIDELITY_CONTRACT_V1.md",
       "blob_sha": "a2b1bd9b41b20259cda13bc28fc3b12d18278450"
     },
     {
       "path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
       "blob_sha": "097b203e31ac7563a75cfe0c481fb35a04d880ed"
-    },
-    {
-      "path": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
-      "blob_sha": "baa4a841f376f4c333731151f92d3d30e8b939c7"
     },
     {
       "path": "memo-os/SCHEMIN_26_WEEKLY_MEMO_OS_V5_5_INTEGRATED_PREPRODUCTION_PATCH.md",
@@ -8299,6 +8291,16 @@
       "pitts_w14_limitation": "Accepted seated P010/P011 confirm upper-body identity not legs. W15.1 coil forbidden."
     },
     "candidate_depiction_scope": "Five candidate design scopes independently reviewed for reversible preparation only; no live fit/Atlas/World-Tech authorization/actual mount or job.",
-    "release_eligible": false
+    "release_eligible": false,
+    "superseded_baseline_authority_refs": [
+      {
+        "path": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "blob_sha": "144b3633fda2835ddb8da9b556ed960c415cf245"
+      },
+      {
+        "path": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "blob_sha": "baa4a841f376f4c333731151f92d3d30e8b939c7"
+      }
+    ]
   }
 }
