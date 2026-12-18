@@ -1,0 +1,128 @@
+{
+  "status": "PASS_BOUND_SCOPE_REGISTRY_AND_EXACT_READBACK",
+  "date": "2026-12-18",
+  "verified_commit": "238f5650bfb143360a9a48f9a189d60020c02279",
+  "readback": [
+    {
+      "path": "planning/postseason/LOSERS_BEACH_WARDROBE_2026.json",
+      "sha": "0da9fdaa55cb3a34ca5230436276ca7a7b95f7ba",
+      "expected": "0da9fdaa55cb3a34ca5230436276ca7a7b95f7ba",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/test_world_tech_exception.mjs",
+      "sha": "ddfa190816d6f4c988f29152bd6e811d20e3bbf4",
+      "expected": "ddfa190816d6f4c988f29152bd6e811d20e3bbf4",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_SCOPED_AUTHORITY_DOSSIER_2026-12-18.proposal.json",
+      "sha": "581390760d7147fa6003ca59254ecff6d27ed4e6",
+      "expected": "581390760d7147fa6003ca59254ecff6d27ed4e6",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_SCOPED_SALTWIND_APPEARANCE_AUTHORITY_2026-12-18.json",
+      "sha": "0c9731a6204b825ef8896d336bc3ab26a9d58f2d",
+      "expected": "0c9731a6204b825ef8896d336bc3ab26a9d58f2d",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_SCOPED_BROADCAST_EXCEPTION_FUTURE_REVIEW_2026-12-18.md",
+      "sha": "1538486d01d84ba44e95c80e06ffcaf2615f8c41",
+      "expected": "1538486d01d84ba44e95c80e06ffcaf2615f8c41",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_PAGE_CONTRACTS.proposal.json",
+      "sha": "ad77a8f83e1ac73f76c7082240e9810c2dd9a084",
+      "expected": "ad77a8f83e1ac73f76c7082240e9810c2dd9a084",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_GENERATION_INTENT_PACKETS.proposal.json",
+      "sha": "176e306debe6f598df7e779fb6124bb0084ca5ab",
+      "expected": "176e306debe6f598df7e779fb6124bb0084ca5ab",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/quarterfinals/compile_w15_2_phase06_continuation.py",
+      "sha": "3025967f5e6a0b1343428643114007e1a003d06d",
+      "expected": "3025967f5e6a0b1343428643114007e1a003d06d",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILE_QA_2026-12-18.json",
+      "sha": "75c905d3726845d9f8249ccd7d63aafba9d583c8",
+      "expected": "75c905d3726845d9f8249ccd7d63aafba9d583c8",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_MEMO_W15_207_CLOSURE_AND_GATES_2026-12-18.md",
+      "sha": "215503048bc35b5d29dfebead596a21748eb11d8",
+      "expected": "215503048bc35b5d29dfebead596a21748eb11d8",
+      "pass": true
+    },
+    {
+      "path": "planning/postseason/quarterfinals/validate_w15_2_phase06_continuation.py",
+      "sha": "7005b22a8567861367d5db9fe4aa1c91b00339aa",
+      "expected": "7005b22a8567861367d5db9fe4aa1c91b00339aa",
+      "pass": true
+    },
+    {
+      "path": "governance/execution-control/TASK_REGISTRY_V1.json",
+      "sha": "1f6409bc27f2be62fc0fdf78e5663c7840561022",
+      "expected": "1f6409bc27f2be62fc0fdf78e5663c7840561022",
+      "pass": true
+    },
+    {
+      "path": "memo-os/week-15/_INDEX.md",
+      "sha": "edc3fc8e5bf52978f046a619d371063f08a88dc9",
+      "expected": "edc3fc8e5bf52978f046a619d371063f08a88dc9",
+      "pass": true
+    }
+  ],
+  "core": {
+    "revision": "ec5503d242ce28a09d66961b18632a5e6fc5ca75",
+    "module_blob": "a328622da2970a58f4d1d7469ad890b888189344",
+    "runtime_result": {
+      "full": {
+        "valid": true,
+        "errors": []
+      },
+      "week15": {
+        "valid": true,
+        "errors": []
+      },
+      "counts": {
+        "NOT_STARTED": 2,
+        "READY": 0,
+        "IN_PROGRESS": 0,
+        "BLOCKED": 0,
+        "WAITING_EXTERNAL": 4,
+        "DEFERRED": 0,
+        "VERIFYING": 0,
+        "COMPLETE": 9,
+        "SUPERSEDED": 0,
+        "CANCELLED": 0,
+        "REOPENED": 0
+      },
+      "next": null,
+      "states": {
+        "MEMO-W15-207": "COMPLETE",
+        "MEMO-W15-208": "WAITING_EXTERNAL",
+        "MEMO-W15-209": "WAITING_EXTERNAL",
+        "MEMO-W15-210": "WAITING_EXTERNAL",
+        "MEMO-W15-211": "NOT_STARTED",
+        "MEMO-W15-212": "NOT_STARTED"
+      },
+      "node": "v24.24.0"
+    },
+    "scope": "Fresh local exact source validation after connector readback; no executable Week15 task until explicit external gates."
+  },
+  "source_state": {
+    "literal_world_promotion": false,
+    "actual_jobs": 0,
+    "certified_results": null
+  }
+}
