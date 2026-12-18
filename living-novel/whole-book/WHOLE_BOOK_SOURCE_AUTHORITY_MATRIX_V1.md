@@ -75,3 +75,7 @@ A prior passage may be recovered only when:
 - it respects current POV knowledge;
 - it does not overwrite hard manuscript canon;
 - it creates consequence rather than recap.
+
+## December 18 candidate reconciliation (not authority promotion)
+
+Hard-canon manuscript cutoff stays Chapter III. Chapter IV exact main blob `5e415122c911614018f15b5aca15d8e1bb70f2e5` is soft and differs from the October 14 reviewed candidate. [Current candidate intake](../weekly-ledger/2026_W01_W15_2_RECONCILIATION_V1.md) confirms 84 decided regular-season outcomes through W14; Memo-derived fiction remains SOURCE/PROPOSAL, W15.1 legacy reader custody HISTORICAL, W15.2 outcomes ORACLE. This supersedes the old operational implication that Week 4 was not yet final, without promoting any new prose. Canonical cutoff does not equal evidence cutoff. Current character locks apply prospectively: Wilson integrated four-hoof centaur; Snake one bipedal humanoid body, three heads, two arms, two legs (no coil); Jordan scoped postseason Ole Miss/handlebar approval, no full-body or renderer gate implied. See [Workshop](../production/season-2026-catchup/REVIEW_AND_RESUME_2026-12-18.md). No automatic canon or world-state mutation.

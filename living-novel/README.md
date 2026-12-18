@@ -63,3 +63,12 @@ The Commissioner-approved twelve-character appearance plate is documented at can
 Novel illustrators and scene architects preserve current character anatomy, silhouette, gear, companions and negative rules. Consult world/location-control-plane/evidence/APPROVED_LINEUP_SPATIAL_RECONCILIATION_2026_10_18.json for each existing homeland and region. A backdrop in the approved lineup is visual mood, not new Atlas geography, measured terrain, or proof of travel/venue events. League facts still require existing ESPN/Flaim evidence and temporal canon.
 
 This registration does not promote primary source SHA versions. Provider reference binding, C1 generated visual acceptance, and independent T15/T16 review remain on HOLD; no final character-bearing production art may be released without them.
+
+## Week 15.2 catch-up candidate — December 18, 2026
+
+- [Verified regular-season ledger and classified Memo intake](weekly-ledger/2026_W01_W15_2_RECONCILIATION_V1.md): 84 provider-decided encounters; Week 15.1 legacy reader; Week 15.2 schedule/conditional scenario separation.
+- [Retrospective editorial review and resume gate](production/season-2026-catchup/REVIEW_AND_RESUME_2026-12-18.md): reviewed hard canon without mutation, current Chapter IV revision candidate, continuation prose, and independent approval holds.
+- [Causal continuation draft](production/season-2026-catchup/CAUSAL_CONTINUATION_DRAFT_2026-12-18.md): unnumbered scene units, not published or accepted chapters.
+- [Candidate continuity deltas](production/season-2026-catchup/OPEN_LOOP_DELTA_CANDIDATE_2026-12-18.md): preserve the canonical end-of-W3 ledger; no speculative quarterfinal result.
+
+The current twelve-owner POV restriction in `os/NOVEL_POV_CONSTITUTION_V1.md` applies prospectively; original hard manuscripts must not be silently rewritten. No branch merge, render authorization, new geography or canon promotion implied.
