@@ -81,7 +81,8 @@
       "P029-W2",
       "P029-W3",
       "P032"
-    ]
+    ],
+    "actual_character_reference_candidates": 1
   },
   "patches": [
     {
@@ -727,6 +728,31 @@
     "conditional_treatment_id": "P032",
     "conditional_rule": "Only if certified loser selection includes Jordan; retain new mustache in beach costume and remove scenic dart patch.",
     "prior_reference": "Existing older bearded registered JPEG remains historical identity anchor; do not rebind or submit legacy beard as final. Current visual candidate, exact identity/reference and actual mount review pending.",
-    "previously_accepted_week15_1": "Untouched; do not automatically rewrite previously accepted output."
+    "previously_accepted_week15_1": "Untouched; do not automatically rewrite previously accepted output.",
+    "candidate_reference": {
+      "status": "GENERATED_FOR_OWNER_VISUAL_REVIEW_NOT_ACTIVE_REFERENCE",
+      "candidate_filename": "exec-7af7444e-1bac-4591-801d-f5bf7b22dbd7.png",
+      "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+      "format": "PNG",
+      "width": 1312,
+      "height": 1199,
+      "source_reader_pdf": {
+        "name": "Schemin-26-Week-15-Opening-Ceremonies-Ole-Miss.pdf",
+        "sha256": "99d83ffa32010cbf72b635cd8143f71a4589f40871e15eeccce63c475490f0a6",
+        "reference_scope": "Corrected W15.1 reader edition; extracted embedded visual references, not native PNG masters."
+      },
+      "source_extracts": [
+        {
+          "folio": "P010",
+          "sha256": "f237af9ddb9d32e32bc2943f6caf3156b3afe282d4b1a160d81deb872df9ae19"
+        },
+        {
+          "folio": "P004",
+          "sha256": "ba63a5238007a504098106a419b6cc474e023d16b31e14f3ace454c5264e9a95"
+        }
+      ],
+      "review": "Visual inspection: strong handlebar mustache and unobstructed chin, same long curled hair, sunglasses, spiked armor, Ole Miss badge and jeweled golden plunger. Waist-up portrait does not establish lower-body continuity; headband not shown (as in P010), preserve if required in actual folios. Minor skin texture/shadow may remain; no full beard. Pending owner/independent C1 review and exact active asset registration; no historical source replacement.",
+      "custody": "Generated image delivered inline, stored as separate candidate (not committed image bytes; source-of-truth metadata and semantic lock in GitHub). No actual folio render or approved reference mount."
+    }
   }
 }
