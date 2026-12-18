@@ -6,14 +6,9 @@ This directory is the project adapter for Bullpen's Unified Execution Control Pl
 
 `TASK_REGISTRY_V1.json` is the normalized machine-readable state for active/materially useful work. It does **not** replace domain authority. Every task points to a controlling `source_authority` and, where available, evidence receipts/tests.
 
-## Initial migrated scope
+## Current migrated scope
 
-Only live/current work is seeded:
-- Character Reference Portability;
-- Week 4 Weekly Memo;
-- Living Novel next causal story gate.
-
-Historical checklists are not imported merely because they exist.
+Live/materially useful work is seeded; see [Week 15 issue index](../../memo-os/week-15/_INDEX.md) for the current Memo OS cycle and exact stage checkpoints. Week 15.1 recovery and unresolved custody/draw gates, Week 15.2 Phase 01–06 bounded completions and authorization/render dependencies are registered. Existing older projects remain distinct; no historical checklist imported solely because it exists. For Week 15.2, use exact task ID `MEMO-W15-207` or the Week 15 aliases, not fuzzy prior-week matches. A retrospective registration event records today's evidence reconciliation, not an invented historical execution event.
 
 ## Query path
 

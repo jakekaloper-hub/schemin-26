@@ -1,0 +1,1409 @@
+{
+  "schema": "schemin.memo.w15.2.phase05.reference_type_preflight.candidate.v1",
+  "date": "2026-12-18",
+  "source_commit": "8f7d1936444a8d5cbb7e1dc30bb08b478c7bccf9",
+  "source_contract": {
+    "path": "planning/postseason/quarterfinals/W15_2_PHASE_04_MEMO_PAGE_CONTRACTS.proposal.json",
+    "blob_sha": "1e47cb0bd5782ef60b6e6b07c2e97e5ca02e5b7e"
+  },
+  "reference_byte_recovery": {
+    "method": "Read-only authorized Mac recovery found 4 of 12 exact original byte files. Library materialization of all 12 registered originals into local temporary scratch succeeded, followed by independent fresh root Python SHA-256/size verification and Pillow decode. Root inspected temporary contact sheet; no source images uploaded to public GitHub, no native renderer invocation or actual mount. GitHub is durable source-of-truth for evidence; original bytes remain in their existing Library/private source custody; scratch not persistent. Historical renderer-ID metadata is not used as proof of actual binding.",
+    "total": 12,
+    "hash_matches": 12,
+    "jpeg_decode_count": 12,
+    "rows": [
+      {
+        "id": "CHAR-KEVIN-ZEEK",
+        "name": "4369C44E-C5C8-46E9-B99F-04A97CEBEC13.jpeg",
+        "expected": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+        "actual_sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+        "byte_match": true,
+        "dimensions": [
+          1021,
+          1536
+        ],
+        "format": "JPEG",
+        "size_bytes": 474768,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact older red feline spotlight; playoff rosette/flag overlay and separate beach wardrobe. No old lettering.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-JORDAN-HOLLINGSHEAD",
+        "name": "0435E914-64B3-4350-8A41-758173DDC98D.jpeg",
+        "expected": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+        "actual_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+        "byte_match": true,
+        "dimensions": [
+          1022,
+          1536
+        ],
+        "format": "JPEG",
+        "size_bytes": 481355,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Original older spotlight contains old Georgia/UGA references; current Ole Miss overlay supersedes wardrobe only. Preserve identity, no old words/logos imported; inspect current overlay and comparison before mount.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "VERIFY_OLE_MISS_OVERLAY_AND_C1_BEFORE_MOUNT",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-WILSON-LOOK",
+        "name": "IMG_7866(1).jpeg",
+        "expected": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+        "actual_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+        "byte_match": true,
+        "dimensions": [
+          1086,
+          1448
+        ],
+        "format": "JPEG",
+        "size_bytes": 810974,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Registered Week 3 cover visibly legacy bipedal gorilla; blocked, no reactivation. Oct12 candidate is unpromoted and rear view does not clearly prove all four hooves. C1/supersession needed.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "HOLD_STALE_VISUAL_CONFLICT_NO_MOUNT",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-PHILLIP-PITTS",
+        "name": "IMG_2178.jpeg",
+        "expected": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "actual_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "byte_match": true,
+        "dimensions": [
+          1015,
+          1224
+        ],
+        "format": "JPEG",
+        "size_bytes": 200005,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact registered original visibly three heads, one muscular torso, two arms; cropped below hips, no legs shown, does not establish bipedal morphology. Current package/Dec17 lock governs. Need body-proof approved reference or current suitable comparative source; stale coil prohibited.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "HOLD_FULL_BODY_REFERENCE_PROOF_AND_BEACH_COIL_SUPERSESSION",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-AUSTIN-BYARS",
+        "name": "IMG_2179.jpeg",
+        "expected": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+        "actual_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+        "byte_match": true,
+        "dimensions": [
+          858,
+          1606
+        ],
+        "format": "JPEG",
+        "size_bytes": 238145,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact cloak/cover/belt identity source; preserve gold-eyes/belt/suite overlay, no generic king/crown/vampire redesign.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-BEN-WHIPPLE",
+        "name": "88B8E56B-8320-4524-8425-134FFAE8FBF5.jpeg",
+        "expected": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+        "actual_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+        "byte_match": true,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "format": "JPEG",
+        "size_bytes": 468673,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact older stocky bearded human spotlight; current mask, spikes/hammer overlay plus patient-brick-wall request. No copied lettering.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-ZACH-WILSON",
+        "name": "5B8C182F-FEBF-40A3-8DDA-1B4B62386B10.jpeg",
+        "expected": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+        "actual_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+        "byte_match": true,
+        "dimensions": [
+          1020,
+          1536
+        ],
+        "format": "JPEG",
+        "size_bytes": 508338,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact older duck-golfer spotlight; white bucket hat and playoff overlay control outfit, no older lettering or scores.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-JAKE-KALOPER",
+        "name": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+        "expected": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+        "actual_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+        "byte_match": true,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "format": "JPEG",
+        "size_bytes": 765962,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact older Jedi with separate retriever; beach attire/NO BELT current. No old text.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-BRANDON-PRYOR",
+        "name": "76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+        "expected": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+        "actual_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+        "byte_match": true,
+        "dimensions": [
+          1022,
+          1536
+        ],
+        "format": "JPEG",
+        "size_bytes": 767855,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact older Chili Outlaw with Dark Horse, beach attire/scene cast controls; do not introduce unauthorized mount/props or old text.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-DAVID-BABB",
+        "name": "A6F3AA99-CDB1-4265-AB08-3728117089A3.jpeg",
+        "expected": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+        "actual_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+        "byte_match": true,
+        "dimensions": [
+          1023,
+          1536
+        ],
+        "format": "JPEG",
+        "size_bytes": 413410,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact older Hostile Takeover source, beach overlay required; no old typography.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-MANNING-WELTY",
+        "name": "2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+        "expected": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+        "actual_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+        "byte_match": true,
+        "dimensions": [
+          1021,
+          1536
+        ],
+        "format": "JPEG",
+        "size_bytes": 520546,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact older Weather System character, beach wardrobe later; no old text.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "actual_mount_receipt": null
+      },
+      {
+        "id": "CHAR-BOBBY-MITCHELL",
+        "name": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+        "expected": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+        "actual_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+        "byte_match": true,
+        "dimensions": [
+          1018,
+          1536
+        ],
+        "format": "JPEG",
+        "size_bytes": 558760,
+        "registered_source_authority": "canon/characters/reference_sources_v1.json",
+        "native_binding_authority": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "visual_authority": "canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json",
+        "visual_observation": "Exact older swamp creature, not ordinary dog; beach wardrobe later; no old text.",
+        "reference_availability": "BYTE_MATCHED_LOCAL_TEMPORARY_COPY",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "actual_mount_receipt": null
+      }
+    ],
+    "wilson_candidate": {
+      "path": "canon/characters/assets/CHAR-WILSON-LOOK/primary/COMMISSIONER_2026-10-12.png",
+      "git_blob": "cce192725a9b7f452072884bc13aa41833ddad0c",
+      "sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+      "bytes": 2209166,
+      "visual_observation": "Mac exact source inspected: rear-facing gorilla upper body and integrated equine hindquarters/long tail, red Arsenal cape/axe, obscured leg count; not positive full four-hoof proof.",
+      "state": "NONACTIVE_VISUAL_CANDIDATE_NOT_APPROVED_PRIMARY",
+      "may_mount": false,
+      "required": "Unambiguous approved four-leg silhouette; explicit Commissioner source supersession with independent C1, approved active expected hash and exact mount. Do NOT reuse legacy bipedal JPG or silently promote candidate.",
+      "local_materialization_verified": true,
+      "dimensions": [
+        952,
+        1074
+      ],
+      "materialization": "GitHub exact blob base64 decode and separately matched Mac bytes; local temporary candidate audited, not mounted."
+    },
+    "comparative_lineup_audit": {
+      "source": "canon/characters/APPROVED_LINEUP_2026_10_18.json",
+      "classification": "COMPARATIVE_ONLY_NOT_PRIMARY",
+      "mac_pid": 36391,
+      "rows": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "visual": "Front/side gorilla-equine silhouette but bottom title truncates feet; no four-hoof proof."
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "visual": "Three heads, torso, arms; lower legs below titled frame; no full-body bipedal proof."
+        }
+      ]
+    }
+  },
+  "renderer_capability": {
+    "actual_surface": "ImageGen current tool exposes referenced_image_paths (local) or recent images, not historic referenced_image_ids in registered source contract.",
+    "route": "Path A fresh SHA matched local bytes possible after semantic/current-source QA and exact job attachment. No stale visual/alternate source automatically authorized; no tool call or actual mount.",
+    "actual_generation_invocations": 0,
+    "actual_mounts": 0
+  },
+  "type_proof": {
+    "method": "Pillow FreeType measured widths, greedy word-wrap; no bitmap or actual raster produced. Text area includes title/furniture and dynamic placeholder reserve. Layout estimate only, not 390px human review.",
+    "font_paths": {
+      "body": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "headline": "/usr/share/fonts/truetype/artifacts/playfair-display/PlayfairDisplay_700Bold.ttf"
+    },
+    "font_hashes": {
+      "body": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+      "headline": "4f3b87b5aa297eed5e5a48dbd9941356ca0313d4725b02c29a298cb042b7b31b"
+    },
+    "canvas": [
+      1080,
+      1920
+    ],
+    "usable_text_width_px": 936,
+    "body_px": 48,
+    "headline_px": 76,
+    "header_px": 42,
+    "native_to_mobile_scale": 0.3611111111111111,
+    "results": [
+      {
+        "id": "P001",
+        "headline_wrapped": [
+          "The Quarterfinals"
+        ],
+        "body_wrapped": [
+          [
+            "PRO SCHEMIN ’26"
+          ],
+          [
+            "WEEK 15.2 · PLAYOFF ISLAND"
+          ],
+          [
+            "Three arenas. Six contenders. One",
+            "waiting champion."
+          ]
+        ],
+        "body_lines": 4,
+        "max_body_line_width_px": 831.27,
+        "headline_line_width_max_px": 628.05,
+        "text_height_plus_reserved_px": 502,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P002",
+        "headline_wrapped": [
+          "Six Contenders. Three",
+          "Arenas."
+        ],
+        "body_wrapped": [
+          [
+            "IRON QUARRY"
+          ],
+          [
+            "#5 Seven Deadly Chins"
+          ],
+          [
+            "#4 Dr. Duckhook"
+          ],
+          [
+            "SALTWIND STEPS"
+          ],
+          [
+            "#6 D0nkey K0ng"
+          ],
+          [
+            "#3 Three Dreaded Snake"
+          ],
+          [
+            "BREAKWATER GROUNDS"
+          ],
+          [
+            "#7 Red Leopards"
+          ],
+          [
+            "#2 Slob on my Dobb"
+          ],
+          [
+            "#1 His Majesty’s Blood · BYE"
+          ]
+        ],
+        "body_lines": 10,
+        "max_body_line_width_px": 688.53,
+        "headline_line_width_max_px": 777.88,
+        "text_height_plus_reserved_px": 1020,
+        "new_copy_footprint_percent": 60,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P003",
+        "headline_wrapped": [
+          "The Waiting Champion"
+        ],
+        "body_wrapped": [
+          [
+            "#1 His Majesty’s Blood · BYE"
+          ],
+          [
+            "“They’re playing for the right to knock",
+            "on my door.”"
+          ]
+        ],
+        "body_lines": 3,
+        "max_body_line_width_px": 921.09,
+        "headline_line_width_max_px": 805.02,
+        "text_height_plus_reserved_px": 433,
+        "new_copy_footprint_percent": 30,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P004",
+        "headline_wrapped": [
+          "One Point and a Half"
+        ],
+        "body_wrapped": [
+          [
+            "WEEK 1: Dr. Duckhook 147.32 —",
+            "Seven Deadly Chins 145.82"
+          ],
+          [
+            "2025 QUARTERFINAL: Dr. Duckhook",
+            "171.80 — Seven Deadly Chins 112.90"
+          ],
+          [
+            "Seven Deadly Chins: “Neither hurts as",
+            "much as picking a different opponent",
+            "would have.”"
+          ],
+          [
+            "Dr. Duckhook: “Last year it was a",
+            "walk. September it was a putt. Both",
+            "went in.”"
+          ]
+        ],
+        "body_lines": 10,
+        "max_body_line_width_px": 922.75,
+        "headline_line_width_max_px": 723.88,
+        "text_height_plus_reserved_px": 866,
+        "new_copy_footprint_percent": 50,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P005",
+        "headline_wrapped": [
+          "The Flag Drops"
+        ],
+        "body_wrapped": [
+          [
+            "Stone Carry Circuit"
+          ],
+          [
+            "Two gates. Two stones. One quarry."
+          ],
+          [
+            "Seven Deadly Chins: “Then don't bring",
+            "the wrong club.”"
+          ]
+        ],
+        "body_lines": 4,
+        "max_body_line_width_px": 933.03,
+        "headline_line_width_max_px": 536.67,
+        "text_height_plus_reserved_px": 502,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P006",
+        "headline_wrapped": [
+          "A First Impression"
+        ],
+        "body_wrapped": [
+          [
+            "First circuit complete. Both stones in",
+            "their rests."
+          ]
+        ],
+        "body_lines": 2,
+        "max_body_line_width_px": 877.8,
+        "headline_line_width_max_px": 651.25,
+        "text_height_plus_reserved_px": 364,
+        "new_copy_footprint_percent": 25,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P007",
+        "headline_wrapped": [
+          "The Wrong Club"
+        ],
+        "body_wrapped": [
+          [
+            "Dr. Duckhook: “That’s not an",
+            "Odyssey.”"
+          ],
+          [
+            "Seven Deadly Chins: “Didn’t ask.”"
+          ]
+        ],
+        "body_lines": 3,
+        "max_body_line_width_px": 817.53,
+        "headline_line_width_max_px": 570.66,
+        "text_height_plus_reserved_px": 433,
+        "new_copy_footprint_percent": 30,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P008",
+        "headline_wrapped": [
+          "The Long Round"
+        ],
+        "body_wrapped": [
+          [
+            "Seven Deadly Chins: “Last year",
+            "doesn’t carry your stone for you.”"
+          ],
+          [
+            "Dr. Duckhook: “Then quit carrying last",
+            "year.”"
+          ]
+        ],
+        "body_lines": 4,
+        "max_body_line_width_px": 919.94,
+        "headline_line_width_max_px": 581.45,
+        "text_height_plus_reserved_px": 492,
+        "new_copy_footprint_percent": 30,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P009",
+        "headline_wrapped": [
+          "It’s Not Augusta"
+        ],
+        "body_wrapped": [
+          [
+            "Dr. Duckhook: “You don’t rush the",
+            "short ones.”"
+          ],
+          [
+            "Seven Deadly Chins: “Take your time.",
+            "I've got all day.”"
+          ],
+          [
+            "Dr. Duckhook: “You just gave me",
+            "another break to read.”"
+          ],
+          [
+            "Seven Deadly Chins: “Then read it.”"
+          ]
+        ],
+        "body_lines": 7,
+        "max_body_line_width_px": 904.7,
+        "headline_line_width_max_px": 546.97,
+        "text_height_plus_reserved_px": 689,
+        "new_copy_footprint_percent": 40,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P010",
+        "headline_wrapped": [
+          "The Last Yard"
+        ],
+        "body_wrapped": [
+          [
+            "Both reach the final marker. Neither",
+            "yields."
+          ]
+        ],
+        "body_lines": 2,
+        "max_body_line_width_px": 863.98,
+        "headline_line_width_max_px": 475.52,
+        "text_height_plus_reserved_px": 364,
+        "new_copy_footprint_percent": 25,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P011-W11",
+        "headline_wrapped": [
+          "Line ’Em Up"
+        ],
+        "body_wrapped": [
+          [
+            "Seven Deadly Chins: “Put my number",
+            "back on the board.”"
+          ]
+        ],
+        "body_lines": 2,
+        "max_body_line_width_px": 905,
+        "headline_line_width_max_px": 422.3,
+        "text_height_plus_reserved_px": 364,
+        "new_copy_footprint_percent": 25,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P011-W12",
+        "headline_wrapped": [
+          "The Endless Read"
+        ],
+        "body_wrapped": [
+          [
+            "Seven Deadly Chins: “I'm not rattled. I",
+            "just have somewhere else to be.”"
+          ]
+        ],
+        "body_lines": 2,
+        "max_body_line_width_px": 924.19,
+        "headline_line_width_max_px": 617.62,
+        "text_height_plus_reserved_px": 364,
+        "new_copy_footprint_percent": 25,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P012-W11",
+        "headline_wrapped": [
+          "He Wanted Duck"
+        ],
+        "body_wrapped": [
+          [
+            "Seven Deadly Chins: “I told you. I’ve",
+            "got all day.”"
+          ],
+          [
+            "Dr. Duckhook: “Fair enough. See you",
+            "on the practice green.”"
+          ]
+        ],
+        "body_lines": 4,
+        "max_body_line_width_px": 881.36,
+        "headline_line_width_max_px": 582.06,
+        "text_height_plus_reserved_px": 636,
+        "new_copy_footprint_percent": 40,
+        "dynamic_field_layout_reserve_px": 144,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P012-W12",
+        "headline_wrapped": [
+          "The Short Ones Count"
+        ],
+        "body_wrapped": [
+          [
+            "Dr. Duckhook: “The short ones count",
+            "the same.”"
+          ]
+        ],
+        "body_lines": 2,
+        "max_body_line_width_px": 885.92,
+        "headline_line_width_max_px": 779.09,
+        "text_height_plus_reserved_px": 508,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 144,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P013",
+        "headline_wrapped": [
+          "The Rematch"
+        ],
+        "body_wrapped": [
+          [
+            "SALTWIND STEPS · #6 D0nkey K0ng ·",
+            "#3 Three Dreaded Snake"
+          ],
+          [
+            "WEEK 2: D0nkey K0ng 165.78 —",
+            "Three Dreaded Snake 95.87"
+          ],
+          [
+            "WEEK 13: Three Dreaded Snake",
+            "149.21 — D0nkey K0ng 89.72"
+          ],
+          [
+            "D0nkey K0ng: “September and",
+            "December are two pages. I brought",
+            "the whole book.”"
+          ],
+          [
+            "Three Dreaded Snake: “Then I hope",
+            "you left room for an ending.”"
+          ]
+        ],
+        "body_lines": 11,
+        "max_body_line_width_px": 895.5,
+        "headline_line_width_max_px": 461.47,
+        "text_height_plus_reserved_px": 935,
+        "new_copy_footprint_percent": 55,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P014",
+        "headline_wrapped": [
+          "The Flag Goes Up"
+        ],
+        "body_wrapped": [
+          [
+            "Twin Staff Balance"
+          ],
+          [
+            "Axe and trident are set aside. Both",
+            "face the same neutral trial."
+          ],
+          [
+            "D0nkey K0ng: “I'm not the same",
+            "contender you saw last December.”"
+          ],
+          [
+            "Three Dreaded Snake: “Good. I don't",
+            "like repeating myself.”"
+          ]
+        ],
+        "body_lines": 7,
+        "max_body_line_width_px": 882.33,
+        "headline_line_width_max_px": 606.2,
+        "text_height_plus_reserved_px": 689,
+        "new_copy_footprint_percent": 40,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P015",
+        "headline_wrapped": [
+          "The First Collision"
+        ],
+        "body_wrapped": [
+          [
+            "September is gone. December is",
+            "gone. The ring remembers neither."
+          ]
+        ],
+        "body_lines": 2,
+        "max_body_line_width_px": 838.08,
+        "headline_line_width_max_px": 652.02,
+        "text_height_plus_reserved_px": 364,
+        "new_copy_footprint_percent": 25,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P016",
+        "headline_wrapped": [
+          "Three Pairs of Eyes"
+        ],
+        "body_wrapped": [
+          [
+            "D0nkey K0ng: “Which one of you's",
+            "calling the shots?”"
+          ],
+          [
+            "Three Dreaded Snake: “All of us.”"
+          ]
+        ],
+        "body_lines": 3,
+        "max_body_line_width_px": 832.34,
+        "headline_line_width_max_px": 671.64,
+        "text_height_plus_reserved_px": 433,
+        "new_copy_footprint_percent": 30,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P017",
+        "headline_wrapped": [
+          "Red Against Emerald"
+        ],
+        "body_wrapped": [
+          [
+            "D0nkey K0ng: “You got December.”"
+          ],
+          [
+            "Three Dreaded Snake: “And you still",
+            "came back.”"
+          ],
+          [
+            "D0nkey K0ng: “That's what you",
+            "forgot.”"
+          ]
+        ],
+        "body_lines": 5,
+        "max_body_line_width_px": 865.52,
+        "headline_line_width_max_px": 730.03,
+        "text_height_plus_reserved_px": 561,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P018",
+        "headline_wrapped": [
+          "The Same Ground"
+        ],
+        "body_wrapped": [
+          [
+            "They trade ground, not excuses.",
+            "Neither will surrender the center."
+          ]
+        ],
+        "body_lines": 2,
+        "max_body_line_width_px": 794.44,
+        "headline_line_width_max_px": 632.45,
+        "text_height_plus_reserved_px": 364,
+        "new_copy_footprint_percent": 25,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P019",
+        "headline_wrapped": [
+          "Both Still Standing"
+        ],
+        "body_wrapped": [
+          [
+            "One final exchange. One last answer.",
+            "Nothing has been decided."
+          ]
+        ],
+        "body_lines": 2,
+        "max_body_line_width_px": 894.25,
+        "headline_line_width_max_px": 659.91,
+        "text_height_plus_reserved_px": 364,
+        "new_copy_footprint_percent": 25,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P020-W5",
+        "headline_wrapped": [
+          "Tear the Page"
+        ],
+        "body_wrapped": [
+          [
+            "The boundary is won. The banner is",
+            "only a ceremonial copy."
+          ],
+          [
+            "D0nkey K0ng: “That's how you close a",
+            "book.”"
+          ]
+        ],
+        "body_lines": 4,
+        "max_body_line_width_px": 924.09,
+        "headline_line_width_max_px": 471.27,
+        "text_height_plus_reserved_px": 492,
+        "new_copy_footprint_percent": 30,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P020-W6",
+        "headline_wrapped": [
+          "The Triple Strike"
+        ],
+        "body_wrapped": [
+          [
+            "The boundary is won. Three heads",
+            "turn as one."
+          ],
+          [
+            "Three Dreaded Snake: “Don't turn that",
+            "rock over, or you will get bit.”"
+          ]
+        ],
+        "body_lines": 4,
+        "max_body_line_width_px": 929.28,
+        "headline_line_width_max_px": 596.98,
+        "text_height_plus_reserved_px": 492,
+        "new_copy_footprint_percent": 30,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P021-W5",
+        "headline_wrapped": [
+          "The Last Chapter"
+        ],
+        "body_wrapped": [
+          [
+            "Three Dreaded Snake: “Don't mistake",
+            "a page for the last chapter.”"
+          ],
+          [
+            "Both leave the ring standing."
+          ]
+        ],
+        "body_lines": 3,
+        "max_body_line_width_px": 906.95,
+        "headline_line_width_max_px": 601.89,
+        "text_height_plus_reserved_px": 577,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 144,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P021-W6",
+        "headline_wrapped": [
+          "A New Chapter"
+        ],
+        "body_wrapped": [
+          [
+            "D0nkey K0ng: “I'll bring a new",
+            "chapter.”"
+          ],
+          [
+            "Both leave the ring standing."
+          ]
+        ],
+        "body_lines": 3,
+        "max_body_line_width_px": 729.39,
+        "headline_line_width_max_px": 519.2,
+        "text_height_plus_reserved_px": 577,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 144,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P022",
+        "headline_wrapped": [
+          "The Throne at Low Tide"
+        ],
+        "body_wrapped": [
+          [
+            "WEEK 3: Red Leopards 158.44 — Slob",
+            "on my Dobb 141.86"
+          ],
+          [
+            "WEEK 14: Slob on my Dobb 162.44 —",
+            "Red Leopards 144.18"
+          ],
+          [
+            "Host: “And are we talking about a",
+            "championship or—”"
+          ],
+          [
+            "Both: “Yes.”"
+          ]
+        ],
+        "body_lines": 7,
+        "max_body_line_width_px": 907.86,
+        "headline_line_width_max_px": 831.16,
+        "text_height_plus_reserved_px": 689,
+        "new_copy_footprint_percent": 40,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P023",
+        "headline_wrapped": [
+          "The Flag Goes Up"
+        ],
+        "body_wrapped": [
+          [
+            "Tidal Marker Recovery"
+          ],
+          [
+            "Separate rooms. Equal routes. The",
+            "marshal checks both marker lanes.",
+            "The civic flag and horn send them",
+            "toward the same gilded door."
+          ]
+        ],
+        "body_lines": 5,
+        "max_body_line_width_px": 844.11,
+        "headline_line_width_max_px": 606.2,
+        "text_height_plus_reserved_px": 551,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P024",
+        "headline_wrapped": [
+          "There’s a Line"
+        ],
+        "body_wrapped": [
+          [
+            "Red Leopards: “There’s a line.”"
+          ],
+          [
+            "Slob on my Dobb: “You’re looking at",
+            "the line.”"
+          ],
+          [
+            "The flag separates them. The marker",
+            "course comes first."
+          ]
+        ],
+        "body_lines": 5,
+        "max_body_line_width_px": 894.08,
+        "headline_line_width_max_px": 489.09,
+        "text_height_plus_reserved_px": 561,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P025",
+        "headline_wrapped": [
+          "Race to the Marker"
+        ],
+        "body_wrapped": [
+          [
+            "Slob on my Dobb reaches the first",
+            "checkpoint. Red Leopards answers at",
+            "the next. Both recover on equal",
+            "routes; the contest returns to dry",
+            "ground."
+          ]
+        ],
+        "body_lines": 5,
+        "max_body_line_width_px": 896.23,
+        "headline_line_width_max_px": 658.83,
+        "text_height_plus_reserved_px": 541,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P026",
+        "headline_wrapped": [
+          "Remember September?"
+        ],
+        "body_wrapped": [
+          [
+            "Red Leopards: “Remember",
+            "September?”"
+          ],
+          [
+            "Slob on my Dobb: “You remember the",
+            "last week?”"
+          ],
+          [
+            "Red Leopards: “I remember both.”"
+          ],
+          [
+            "His Majesty’s Blood: “Give the pawn a",
+            "water sentence.”"
+          ],
+          [
+            "The wooden pawn, not a contender."
+          ]
+        ],
+        "body_lines": 8,
+        "max_body_line_width_px": 913.41,
+        "headline_line_width_max_px": 817.64,
+        "text_height_plus_reserved_px": 758,
+        "new_copy_footprint_percent": 45,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P027",
+        "headline_wrapped": [
+          "A Very Serious Sporting",
+          "Event"
+        ],
+        "body_wrapped": [
+          [
+            "Red Leopards: “Why is there a",
+            "castle?”"
+          ],
+          [
+            "Slob on my Dobb: “Because",
+            "apparently this is a very serious",
+            "sporting event.”"
+          ],
+          [
+            "Their target-board contest remains",
+            "unresolved."
+          ]
+        ],
+        "body_lines": 7,
+        "max_body_line_width_px": 841.66,
+        "headline_line_width_max_px": 830.31,
+        "text_height_plus_reserved_px": 773,
+        "new_copy_footprint_percent": 45,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P028",
+        "headline_wrapped": [
+          "Bathroom Rights"
+        ],
+        "body_wrapped": [
+          [
+            "The last marker is within reach. Slob",
+            "on my Dobb presses; Red Leopards",
+            "answers. Both fight back into their",
+            "own lane. The flag suspends the",
+            "result."
+          ]
+        ],
+        "body_lines": 5,
+        "max_body_line_width_px": 876.12,
+        "headline_line_width_max_px": 596.81,
+        "text_height_plus_reserved_px": 541,
+        "new_copy_footprint_percent": 35,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P029-W2",
+        "headline_wrapped": [
+          "Predator’s Bullseye"
+        ],
+        "body_wrapped": [
+          [
+            "Red Leopards reclaims the final",
+            "marker. His symbolic dart finds the",
+            "bullseye. The rival pennant drops."
+          ]
+        ],
+        "body_lines": 3,
+        "max_body_line_width_px": 839.41,
+        "headline_line_width_max_px": 676.31,
+        "text_height_plus_reserved_px": 423,
+        "new_copy_footprint_percent": 30,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P029-W3",
+        "headline_wrapped": [
+          "Royal Flush"
+        ],
+        "body_wrapped": [
+          [
+            "Slob on my Dobb completes the final",
+            "marker and wins the comic target",
+            "contest."
+          ],
+          [
+            "Red Leopards: “I’m stuck.”"
+          ],
+          [
+            "Slob on my Dobb: “That’s why I",
+            "brought the good one.”"
+          ]
+        ],
+        "body_lines": 6,
+        "max_body_line_width_px": 888.95,
+        "headline_line_width_max_px": 409.25,
+        "text_height_plus_reserved_px": 620,
+        "new_copy_footprint_percent": 40,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P030-W2",
+        "headline_wrapped": [
+          "Occupied"
+        ],
+        "body_wrapped": [
+          [
+            "Red Leopards: “Occupied.”"
+          ],
+          [
+            "Slob on my Dobb: “You better leave",
+            "the seat up.”"
+          ],
+          [
+            "Slob on my Dobb: “Pack the bag.",
+            "Leave the darts.”"
+          ],
+          [
+            "Red Leopards: “Safe travels.”"
+          ]
+        ],
+        "body_lines": 6,
+        "max_body_line_width_px": 858.45,
+        "headline_line_width_max_px": 335.02,
+        "text_height_plus_reserved_px": 774,
+        "new_copy_footprint_percent": 45,
+        "dynamic_field_layout_reserve_px": 144,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P030-W3",
+        "headline_wrapped": [
+          "Championship Dreams:",
+          "Flushed"
+        ],
+        "body_wrapped": [
+          [
+            "A theatrical ribbon swirl. The plunger",
+            "pops free. Red Leopards walks out",
+            "unharmed."
+          ],
+          [
+            "Slob on my Dobb: “Championship",
+            "dreams: flushed.”"
+          ],
+          [
+            "Red Leopards: “Next year we’re doing",
+            "this on a bouncy castle.”"
+          ]
+        ],
+        "body_lines": 7,
+        "max_body_line_width_px": 912.94,
+        "headline_line_width_max_px": 832.61,
+        "text_height_plus_reserved_px": 917,
+        "new_copy_footprint_percent": 55,
+        "dynamic_field_layout_reserve_px": 144,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P031",
+        "headline_wrapped": [
+          "The Beach Is Watching"
+        ],
+        "body_wrapped": [
+          [
+            "ObiWan Jacoby: “I remember thinking",
+            "the drive there was the hard part.”"
+          ],
+          [
+            "The LLC: “I’m not keeping a",
+            "consolation ledger.”"
+          ],
+          [
+            "Mud Dogs: “Five chairs. Anyone bring",
+            "three more?”"
+          ]
+        ],
+        "body_lines": 6,
+        "max_body_line_width_px": 902.91,
+        "headline_line_width_max_px": 791.22,
+        "text_height_plus_reserved_px": 620,
+        "new_copy_footprint_percent": 40,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      },
+      {
+        "id": "P032",
+        "headline_wrapped": [
+          "Three More Chairs"
+        ],
+        "body_wrapped": [
+          [
+            "The beach welcomes the",
+            "quarterfinals’ three eliminated",
+            "contenders."
+          ],
+          [
+            "See you at the shore."
+          ]
+        ],
+        "body_lines": 4,
+        "max_body_line_width_px": 734.38,
+        "headline_line_width_max_px": 661.3,
+        "text_height_plus_reserved_px": 698,
+        "new_copy_footprint_percent": 45,
+        "dynamic_field_layout_reserve_px": 206,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER"
+      }
+    ],
+    "readback": "All 38 pass measured width and text-height estimate, but no final raster/390px human check. Full-page layout must permit distributed typography pockets or larger copy treatment; conservative height footprint includes title/header/spacing and reserved score/arrival lines, does NOT assert exact art/text area. Highest P002 lineup, P013/P004 history, P030 variants, P026 HMB insert. Exact copy source unchanged; fixed substantive text cannot be auto-shrunk or silently rewritten."
+  },
+  "architectural_readback": {
+    "feature_references": 88,
+    "unique_feature_handles": 44,
+    "missing": 0,
+    "restricted": 0,
+    "all_render_held": true,
+    "source": "Phase05 independent source review exact 8f7d193... Phase02 crosswalk and candidate architecture.",
+    "access_controls": [
+      "Official-only marshal platform, wind markers",
+      "service-only DRY_RESCUE_ACCESS and recovery views separated/escorted",
+      "public threshold P013 off contestant-only level lee court",
+      "P026 dry baffle approach and symbolic HMB suite insert only",
+      "P031 BEACH_PAVILIONS guest CABANA_ROW background, edge 008 candidate public",
+      "P032 edge 042 post_elimination/security candidate, after all certified"
+    ],
+    "status": "CANDIDATE_ART_WORKFLOW_APPROVAL_HELD"
+  },
+  "tests": {
+    "actual_core_mac_regression": {
+      "scene_direction": "11/11",
+      "memo_os_story_gate": "7/7",
+      "creative_dna": "26/26",
+      "execution_receipts": "Mac PID 36309, 36345; exact source code matched baseline; 44 source regression assertions passed, not current page/raster QA"
+    },
+    "phase04_structural_checks": "270/270 host candidate structural checks, no proof of final assets, fact or result verification",
+    "uat_raster_status": "NOT_RUN_NO_ARTIFACT"
+  },
+  "scope": "Preproduction source availability and type estimate only. No final input thumb approval or assignment of current winners, no image/PDF, no canonical asset promotion, no external private bytes publication."
+}

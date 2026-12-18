@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "checkpoint_id": "W15_2_PHASE06_CREATIVE_CUSTODY_CONTINUATION_2026-12-18",
+  "project": "Schemin '26",
+  "workflow": "weekly-memo-week-15-2",
+  "stage": "Phase06 continued editorial amendment and verified legacy reader archive; no rendering",
+  "owner": "the_librarian",
+  "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_BOARD_2026-12-18.md",
+  "completed_at": "2026-12-18T19:52:00.314112+00:00",
+  "input_fingerprints": [
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "digest_algo": "git_blob",
+      "digest": "3e03bb5ce8046a29707dcada8fb154b74cbea14e"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_RECOMPILED_MEMO_PAGE_CONTRACTS.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "37a3939b28582da4ba47109e8fd33f9e53ebeb88"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_RECOMPILED_GENERATION_INTENT_PACKETS.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "52a19a5e142b5a77d4b36be77c9288b1fbbe4862"
+    },
+    {
+      "path": "canon/characters/CHAR-JORDAN-HOLLINGSHEAD/PLAYOFF_ISLAND_2026.json",
+      "digest_algo": "git_blob",
+      "digest": "1149ff901b6fc4d7d3ce654909dc40c4e002ed14"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "archive/publications/2026/week-15/Schemin-26-Week-15-Opening-Ceremonies-Ole-Miss.pdf",
+      "digest_algo": "git_blob",
+      "digest": "6c82dbcbd02e8717542a61ba41a30c6c4fa9fbff"
+    },
+    {
+      "path": "archive/publications/2026/week-15/LEGACY_READER_CUSTODY_2026-12-18.md",
+      "digest_algo": "git_blob",
+      "digest": "04a7a6d367ec33b1f392657c47dbff2b6eef2303"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMBAT_BEACH_RESULTS_2026-12-18.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "55cad08a6c5beb2c4369e2fa51d82f1da957b127"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_BOARD_2026-12-18.md",
+      "digest_algo": "git_blob",
+      "digest": "2e02125f045a457d47b10c78ca9e3d058eecfcf4"
+    },
+    {
+      "path": "memo-os/week-15/_INDEX.md",
+      "digest_algo": "git_blob",
+      "digest": "4d34775b9abf936a765063b122ff8c122766c733"
+    },
+    {
+      "path": "governance/execution-control/TASK_REGISTRY_V1.json",
+      "digest_algo": "git_blob",
+      "digest": "545f9829348181f0bf9e9c999205a22d8eee5210"
+    }
+  ],
+  "evidence": [
+    "archive/publications/2026/week-15/LEGACY_READER_CUSTODY_2026-12-18.md",
+    "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_BOARD_2026-12-18.md",
+    "commit:d436f447a3e595e76ec27f84b34ad3aae15ffccc",
+    "test:pinned-core-registry-and-independent-lfs-readback"
+  ],
+  "invalidation_triggers": [
+    "Source character or owner feedback changes",
+    "Actual certified results, approved pregame odds or Atlas/World-Tech authority changes",
+    "Continuation amendment, base contracts, intent, custody pointer/receipt or registry/index changes",
+    "Commissioner scope change; actual render gates separate"
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "schema": "schemin.week15.2.atlas_scoped_access_delta.proposal.v1",
+  "status": "COMMISSIONER_AUTHORIZED_CANDIDATE_EDITORIAL_STAGING_ONLY_PHYSICAL_ROUTE_INTENTS_UNAPPROVED",
+  "date": "2026-12-18",
+  "source_commit": "1e0cf46e107f5418cb54ebfa1f556004894d4fd0",
+  "owner_task": "MEMO-W15-209",
+  "scope": "Additive sidecar only. Commissioner authorized reversible editorial staging on previously validated candidate features. Two Saltwind access intents and three escorted result-surface intents stay proposed/unapproved; no authoritative world state changed.",
+  "source_refs": [
+    {
+      "path": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+      "git_blob_sha": "726844df0b25f995f24c8955b919e6fe9bcf2c60"
+    },
+    {
+      "path": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+      "git_blob_sha": "1e0aa416e6b880717e73a398a3813a6beb18a34f"
+    },
+    {
+      "path": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+      "git_blob_sha": "394f1d7411d4512d68619adb4e776f87d6ba8dd2"
+    },
+    {
+      "path": "planning/postseason/ATLAS_GEOGRAPHY_RECONCILIATION_V2.proposal.json",
+      "git_blob_sha": "489380844dca4412def1e3130cf505887d5762fc"
+    },
+    {
+      "path": "planning/postseason/ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+      "git_blob_sha": "2edc3efcb8e50dba35f851a0a861c785680bffad"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_EDITORIAL_CHALLENGE_SELECTIONS.proposal.json",
+      "git_blob_sha": "0abc8e3db0323052c07f57a2e5ea8cd5b6c60b5e"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_02_LOCATION_BINDINGS.proposal.json",
+      "git_blob_sha": "be7aa5f5c8686040c31490f1f21b9240e4ba3968"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_SCOPED_AUTHORITY_DOSSIER_2026-12-18.proposal.json",
+      "git_blob_sha": "581390760d7147fa6003ca59254ecff6d27ed4e6"
+    },
+    {
+      "path": "planning/postseason/architecture/ARENA_ARCHITECTURE_INDEX.proposal.json",
+      "git_blob_sha": "6e7f6c2ac3d146e4b544d74c90ff1578bf2fb9e4"
+    },
+    {
+      "path": "planning/postseason/arena_physical_affordances.mjs",
+      "git_blob_sha": "c90c285cb79c23944ce3a027f894d27619566c93"
+    },
+    {
+      "path": "planning/postseason/ISLAND_SPATIAL_STAGE_ENGINE_V1.proposal.json",
+      "git_blob_sha": "64b54031389788e599f4e9d20e2bf4c7fd632645"
+    }
+  ],
+  "existing_graph": {
+    "raw_topology_nodes": 23,
+    "raw_topology_edges": 45,
+    "atlas_active_mutation": false,
+    "venues": [
+      {
+        "venue": "CAND-POST-IRON-QUARRY",
+        "features": 20,
+        "internal_links": 17,
+        "expected_external_edges": [
+          "CAND-ISL-EDGE-009",
+          "CAND-ISL-EDGE-020",
+          "CAND-ISL-EDGE-029",
+          "CAND-ISL-EDGE-039"
+        ]
+      },
+      {
+        "venue": "CAND-POST-SALTWIND",
+        "features": 20,
+        "internal_links": 17,
+        "expected_external_edges": [
+          "CAND-ISL-EDGE-010",
+          "CAND-ISL-EDGE-021",
+          "CAND-ISL-EDGE-030",
+          "CAND-ISL-EDGE-040"
+        ]
+      },
+      {
+        "venue": "CAND-POST-BREAKWATER",
+        "features": 21,
+        "internal_links": 19,
+        "expected_external_edges": [
+          "CAND-ISL-EDGE-011",
+          "CAND-ISL-EDGE-022",
+          "CAND-ISL-EDGE-031",
+          "CAND-ISL-EDGE-041"
+        ]
+      }
+    ]
+  },
+  "source_diagnosis": {
+    "saltwind": "Existing gate nodes have illustrative level 0; Lee Court level 1; only existing contestant path includes STAIR_LANES. Level values are not measured elevations. Court is level/protected; entirely horizontal gate-to-court path cannot be inferred. Sidecar adjacency establishes only a request to prove step-free graded approach, no actual route asserted.",
+    "all_three_result_gaps": "Public corridors/boards and contestant finish points have no source link; mode isolation and identity remain intact. Scoped escort exception is proposed separately, not credential switching, not a public shortcut."
+  },
+  "preserve": {
+    "geometry": true,
+    "features": true,
+    "internal_links": true,
+    "external_interfaces": true,
+    "history_trace_anchors": true,
+    "permanent_silhouettes": true,
+    "existing_route_modes": true,
+    "locations_json": true,
+    "routes_json": true,
+    "founder_topology": true,
+    "source_types": true,
+    "phase06_compiled_holds": true
+  },
+  "proposed_ingress_intents": [
+    {
+      "id": "PROPOSAL-W15-209-SALTWIND-WEST-STAIR_FREE_INGRESS",
+      "venue": "CAND-POST-SALTWIND",
+      "from": "WEST_GATE",
+      "to": "LEE_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_ONLY_HOLD_EQUIVALENT_BODY_COMPATIBLE_GEOMETRY",
+      "active_route_id": null,
+      "active_location_id": null,
+      "authorized": false,
+      "reverse_authorized": false,
+      "actual_alignment": null,
+      "measured_geometry": null,
+      "scope": "Adjacency intent, not construction; a separately inspected non-exposed step-free graded approach from existing lower gate to level Lee Court if feasible.",
+      "separation": "Contestant-only; no public, service, medical, media or restricted feature traversal; preserve opposing entry axis.",
+      "body_fit": "Apply identical approval criterion to both two-foot and four-hoof bodies. No forced stairs, jump, mechanical lift, unapproved sea edge or extra competitive task.",
+      "timing": "Entry/preparation only, not trial scoring/timing, matched effort and waiting opportunity; neutral marshal permission.",
+      "required_gates": [
+        "ATLAS_GEOGRAPHY_PROMOTION_OR_SCOPED_CANDIDATE_ART_AUTHORIZATION",
+        "ATLAS_ARCHITECT_AUTHORIZED_GEOMETRY_AND_ROLE_SEPARATION",
+        "INDEPENDENT_BODY_FIT_AND_SITE_CONDITIONS_REVIEW",
+        "INDEPENDENT_UMPIRE_SCOPE_CHECK",
+        "MATCHED_STEP_FREE_GRADE_AND_BODY_CLEARANCE_PROVEN",
+        "FOOTING_WIND_RAIN_BARRIER_AND_EGRESS_REVIEW",
+        "WORLD_TECH_APPROVAL_IF_ANY_TECHNOLOGY_NEEDED"
+      ]
+    },
+    {
+      "id": "PROPOSAL-W15-209-SALTWIND-EAST-STAIR_FREE_INGRESS",
+      "venue": "CAND-POST-SALTWIND",
+      "from": "EAST_GATE",
+      "to": "LEE_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_ONLY_HOLD_EQUIVALENT_BODY_COMPATIBLE_GEOMETRY",
+      "active_route_id": null,
+      "active_location_id": null,
+      "authorized": false,
+      "reverse_authorized": false,
+      "actual_alignment": null,
+      "measured_geometry": null,
+      "scope": "Adjacency intent, not construction; a separately inspected non-exposed step-free graded approach from existing lower gate to level Lee Court if feasible.",
+      "separation": "Contestant-only; no public, service, medical, media or restricted feature traversal; preserve opposing entry axis.",
+      "body_fit": "Apply identical approval criterion to both two-foot and four-hoof bodies. No forced stairs, jump, mechanical lift, unapproved sea edge or extra competitive task.",
+      "timing": "Entry/preparation only, not trial scoring/timing, matched effort and waiting opportunity; neutral marshal permission.",
+      "required_gates": [
+        "ATLAS_GEOGRAPHY_PROMOTION_OR_SCOPED_CANDIDATE_ART_AUTHORIZATION",
+        "ATLAS_ARCHITECT_AUTHORIZED_GEOMETRY_AND_ROLE_SEPARATION",
+        "INDEPENDENT_BODY_FIT_AND_SITE_CONDITIONS_REVIEW",
+        "INDEPENDENT_UMPIRE_SCOPE_CHECK",
+        "MATCHED_STEP_FREE_GRADE_AND_BODY_CLEARANCE_PROVEN",
+        "FOOTING_WIND_RAIN_BARRIER_AND_EGRESS_REVIEW",
+        "WORLD_TECH_APPROVAL_IF_ANY_TECHNOLOGY_NEEDED"
+      ]
+    }
+  ],
+  "proposed_escorted_result_intents": [
+    {
+      "id": "PROPOSAL-W15-209-IRON-QUARRY-ESCORTED_RESULT",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "from": "STONE_FLOOR",
+      "to": "PUBLIC_RESULT_COURT",
+      "mode": "ESCORTED_POST_RESULT",
+      "mode_scope": "Proposal-local escort semantic only, not an existing Atlas route mode or credential transfer.",
+      "status": "PROPOSED_ONLY_HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+      "active_route_id": null,
+      "active_location_id": null,
+      "actual_alignment": null,
+      "measured_geometry": null,
+      "authorized": false,
+      "reverse_authorized": false,
+      "from_access": "CONTESTANT",
+      "to_access": "PUBLIC",
+      "credential_rule": "Retain original qualified contestant credential. No ordinary public credential conversion or unrestricted public access; scoped escorted temporary access to result surface only. Atlas neutral role authority must explicitly approve the exception, compatible with island entry-only role switching rule.",
+      "required_gates": [
+        "ATLAS_GEOGRAPHY_PROMOTION_OR_SCOPED_CANDIDATE_ART_AUTHORIZATION",
+        "ATLAS_ARCHITECT_AUTHORIZED_GEOMETRY_AND_ROLE_SEPARATION",
+        "INDEPENDENT_BODY_FIT_AND_SITE_CONDITIONS_REVIEW",
+        "INDEPENDENT_UMPIRE_SCOPE_CHECK",
+        "OFFICIAL_ESPN_CERTIFIED_MATCHUP_RESULT_AND_FIELD_SETTLED",
+        "AUTHORIZED_NEUTRAL_ESCORT_AND_RELEASE_CLEARANCE",
+        "PROTECTED_RESULT_ROUTE_BODY_FIT_AND_PUBLIC_SEPARATION_PROVEN"
+      ],
+      "fallback": "Discrete unrelated editorial result/reaction panels; no passage or body movement represented.",
+      "reception_boundary": "No direct arena-to-beach route, no assumption of return path or reverse passage, no service/medical bypass; existing 042 fortress-to-beach post-elimination escorted itinerary remains held."
+    },
+    {
+      "id": "PROPOSAL-W15-209-SALTWIND-ESCORTED_RESULT",
+      "venue": "CAND-POST-SALTWIND",
+      "from": "LEE_COURT",
+      "to": "RESULT_LOGGIA",
+      "mode": "ESCORTED_POST_RESULT",
+      "mode_scope": "Proposal-local escort semantic only, not an existing Atlas route mode or credential transfer.",
+      "status": "PROPOSED_ONLY_HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+      "active_route_id": null,
+      "active_location_id": null,
+      "actual_alignment": null,
+      "measured_geometry": null,
+      "authorized": false,
+      "reverse_authorized": false,
+      "from_access": "CONTESTANT",
+      "to_access": "PUBLIC",
+      "credential_rule": "Retain original qualified contestant credential. No ordinary public credential conversion or unrestricted public access; scoped escorted temporary access to result surface only. Atlas neutral role authority must explicitly approve the exception, compatible with island entry-only role switching rule.",
+      "required_gates": [
+        "ATLAS_GEOGRAPHY_PROMOTION_OR_SCOPED_CANDIDATE_ART_AUTHORIZATION",
+        "ATLAS_ARCHITECT_AUTHORIZED_GEOMETRY_AND_ROLE_SEPARATION",
+        "INDEPENDENT_BODY_FIT_AND_SITE_CONDITIONS_REVIEW",
+        "INDEPENDENT_UMPIRE_SCOPE_CHECK",
+        "OFFICIAL_ESPN_CERTIFIED_MATCHUP_RESULT_AND_FIELD_SETTLED",
+        "AUTHORIZED_NEUTRAL_ESCORT_AND_RELEASE_CLEARANCE",
+        "PROTECTED_RESULT_ROUTE_BODY_FIT_AND_PUBLIC_SEPARATION_PROVEN"
+      ],
+      "fallback": "Discrete unrelated editorial result/reaction panels; no passage or body movement represented.",
+      "reception_boundary": "No direct arena-to-beach route, no assumption of return path or reverse passage, no service/medical bypass; existing 042 fortress-to-beach post-elimination escorted itinerary remains held."
+    },
+    {
+      "id": "PROPOSAL-W15-209-BREAKWATER-ESCORTED_RESULT",
+      "venue": "CAND-POST-BREAKWATER",
+      "from": "DRY_COURT",
+      "to": "RESULT_LOGGIA",
+      "mode": "ESCORTED_POST_RESULT",
+      "mode_scope": "Proposal-local escort semantic only, not an existing Atlas route mode or credential transfer.",
+      "status": "PROPOSED_ONLY_HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+      "active_route_id": null,
+      "active_location_id": null,
+      "actual_alignment": null,
+      "measured_geometry": null,
+      "authorized": false,
+      "reverse_authorized": false,
+      "from_access": "CONTESTANT",
+      "to_access": "PUBLIC",
+      "credential_rule": "Retain original qualified contestant credential. No ordinary public credential conversion or unrestricted public access; scoped escorted temporary access to result surface only. Atlas neutral role authority must explicitly approve the exception, compatible with island entry-only role switching rule.",
+      "required_gates": [
+        "ATLAS_GEOGRAPHY_PROMOTION_OR_SCOPED_CANDIDATE_ART_AUTHORIZATION",
+        "ATLAS_ARCHITECT_AUTHORIZED_GEOMETRY_AND_ROLE_SEPARATION",
+        "INDEPENDENT_BODY_FIT_AND_SITE_CONDITIONS_REVIEW",
+        "INDEPENDENT_UMPIRE_SCOPE_CHECK",
+        "OFFICIAL_ESPN_CERTIFIED_MATCHUP_RESULT_AND_FIELD_SETTLED",
+        "AUTHORIZED_NEUTRAL_ESCORT_AND_RELEASE_CLEARANCE",
+        "PROTECTED_RESULT_ROUTE_BODY_FIT_AND_PUBLIC_SEPARATION_PROVEN"
+      ],
+      "fallback": "Discrete unrelated editorial result/reaction panels; no passage or body movement represented.",
+      "reception_boundary": "No direct arena-to-beach route, no assumption of return path or reverse passage, no service/medical bypass; existing 042 fortress-to-beach post-elimination escorted itinerary remains held."
+    }
+  ],
+  "world_tech_boundary": {
+    "potential_future_scope": "Premodern-compatible if actual accessible graded path can be established without unratified equipment; no assumed modern lift or electronic gate; require separate World/Tech review for any new powered device.",
+    "editorial_fallback": "P014 separate ready-room and detached official wind-marker viewpoints; P015 onward level Lee Court. No continuous ingress or stairs/cliff traversal. Protected finish terrace only as backdrop. For result pages, discrete editorial scenes; no direct access/sightline claim. P031 public paper report or abstract non-diegetic windows only, no actual broadcasting.",
+    "guard_codes": [
+      "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+      "HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+      "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION"
+    ],
+    "route_042": {
+      "edge": "CAND-ISL-EDGE-042",
+      "from": "CONTENDER_FORTRESS",
+      "to": "LOSERS_BEACH",
+      "authorized": false,
+      "gates": [
+        "ATLAS_GEOGRAPHY_PROMOTION",
+        "ESPN_ELIMINATION_CERTIFIED",
+        "ESCORT_AUTHORIZED"
+      ],
+      "rule": "Only exactly 3 certified distinct losing owners after round; unchanged existing route and no direct stadium→beach."
+    },
+    "future_distribution_gap": {
+      "independent_source_review_checks": "25/25",
+      "current_candidate_hq_media_edges": [
+        "CAND-ISL-EDGE-039",
+        "CAND-ISL-EDGE-040",
+        "CAND-ISL-EDGE-041"
+      ],
+      "no_verified_signal_or_power_at": [
+        "BYE_HOUSE",
+        "BEACH_PAVILIONS",
+        "LOSERS_BEACH"
+      ],
+      "scope_a": "Future venue media gallery and broadcast HQ exception only if separately ratified",
+      "scope_b": "Optional future Bye House observation room and Beach Pavilions common watch room extension requires separate connectivity, power, role and access proof",
+      "default": "Non-diegetic editorial windows/authorized paper reports; no functioning modern screens or assumed signal infrastructure."
+    }
+  },
+  "authorization_requests": [
+    {
+      "owner": "Atlas Architect / neutral role authority",
+      "scope": "Confirm feasible independent protected step-free contestant approaches from both existing gates to Lee Court or reject; review grade/clearance/footing/barrier/drain/wind and recovery under both anatomies; no exact scale supplied by this source."
+    },
+    {
+      "owner": "Atlas Architect / neutral role authority",
+      "scope": "Review scoped escorted local result-surface exception without changing credentials or public access; prove three venue-specific physical path separations and role/timing controls or reject."
+    },
+    {
+      "owner": "World/Tech",
+      "scope": "Confirm technology ceiling remains premodern-compatible; separate any proposed powered solution/electronic security or media from this packet. Nothing ratified."
+    },
+    {
+      "owner": "Independent Umpire",
+      "scope": "Verify exact source blobs, conceptual graph reachability only, unchanged active world, role denials, both branch protections, and explicit evidence before any release."
+    }
+  ],
+  "tests_scope": "Prior independent exact-source adapter checks (1623/1623) and World/Tech source checks (25/25) support bounded planning; this additive intent is not a proven physical route, native raster, or real authorization. No additional physical validation claimed.",
+  "actual_approval_receipts": [],
+  "actual_geometry_approval": false,
+  "actual_role_admission": false,
+  "actual_world_tech_ratified": false,
+  "active_location_id": null,
+  "active_route_id": null,
+  "travel_authorized": false,
+  "render_eligible": false,
+  "actual_renderer_jobs": 0,
+  "actual_results": null,
+  "world_writes": [],
+  "live_site_updates": [],
+  "canon_promotion": false,
+  "owner_editorial_decision": {
+    "decision": "Authorize candidate-only editorial staging",
+    "status": "AUTHORIZED_REVERSIBLE_NONPHYSICAL_CREATIVE_STAGING_ONLY",
+    "approved_scope": "Use established arena candidate features and separate entrance/reaction shots for editorial framing. No actual physical travel, admission, active LOC IDs or technical approval. Keep all source role distinctions and access guard codes.",
+    "candidate_treatments": 38,
+    "distinct_treatment_feature_placements": 90,
+    "unique_location_handles": 44,
+    "independent_preceding_source_adapter_assertions": {
+      "passed": 1623,
+      "total": 1623
+    },
+    "validation_source": "planning/postseason/quarterfinals/W15_2_PHASE_06_SCOPED_AUTHORITY_DOSSIER_2026-12-18.proposal.json",
+    "physical_route_approval": false,
+    "actual_geom_approval": false,
+    "live_technology_approved": false,
+    "renderer_authorized": false
+  }
+}

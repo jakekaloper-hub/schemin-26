@@ -1,0 +1,61 @@
+{
+  "schema": "schemin.week15.2.scoped_supplemental_appearance_authority.v1",
+  "status": "COMMISSIONER_AUTHORIZED_SUPPLEMENTAL_APPEARANCE_ONLY_INDEPENDENT_C1_AND_RENDERER_MOUNT_HELD",
+  "date": "2026-12-18",
+  "source_commit": "8fa9fce7b4181dd31c09ae9cdc5484d8716931d9",
+  "owner_decision": "Authorize scoped supplemental appearance references only",
+  "scope": "Exact December 17 corrected Look Book reader artwork as supplementary morphology evidence only for Phillip Pitts and Wilson Look; no replacement of either historical primary, no release, no actual renderer mount, no new art. Independent character QA remains required. Explicit response to scoped source question.",
+  "source_asset": {
+    "filename": "Schemin-26-W15-The-Look-Book-Character-Lock-Corrected.png",
+    "sha256": "ce257f333436971daaf662c4fca9e3f7b1b6d3a5ddf989f559b27c699a4dcb87",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "source_role": "APPROVED_SUPPLEMENTARY_VISUAL_FORM_GUIDANCE_ONLY",
+    "repository_binary": null,
+    "raw_private_reference_not_uploaded": true,
+    "not_betting_or_text_authority": true
+  },
+  "characters": [
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "scope": "Exactly three heads, one humanoid torso, two arms, two humanoid legs and feet; no coil.",
+      "independent_source_observation": "Librarian fresh exact hash and visual inspection reproduced full bipedal shape; cropped primary IMG_2178.jpeg retains historical identity and does not prove legs.",
+      "historical_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+      "primary_superseded": false,
+      "independent_c1": "PENDING_PER_APPROVED_SOURCE_AND_FOLIO",
+      "actual_mount": null
+    },
+    {
+      "character_id": "CHAR-WILSON-LOOK",
+      "scope": "Integrated gorilla-equine centaur, four hoof contacts, no bipedal substitution.",
+      "independent_source_observation": "Librarian fresh exact hash and direct image inspection; W14 P012/P013 accepted precedent corroborates four hooves; historical primary visibly bipedal and not render-eligible.",
+      "historical_primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+      "primary_superseded": false,
+      "primary_conflict": "VISUAL_CANON_CONFLICT_HOLD; no old Path A/B render source",
+      "independent_c1": "PENDING_PER_APPROVED_SOURCE_AND_FOLIO",
+      "actual_mount": null
+    }
+  ],
+  "affected_fixed_treatments": [
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "P019",
+    "P020-W5",
+    "P020-W6",
+    "P021-W5",
+    "P021-W6"
+  ],
+  "dynamic_treatment": "P032 only if selected certified loser; mount only selected owner identities and required authorized reference assets, no automatic source mounting",
+  "owner_feedback_open": [
+    "Phillip Pitts",
+    "Wilson Look"
+  ],
+  "render_authorized": false,
+  "release_eligible": false
+}
