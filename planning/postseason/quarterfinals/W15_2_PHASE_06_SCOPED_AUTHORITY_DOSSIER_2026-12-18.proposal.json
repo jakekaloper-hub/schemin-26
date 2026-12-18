@@ -1,0 +1,1743 @@
+{
+  "schema": "schemin.week15.2.phase06.scoped_authority_dossier.v1",
+  "status": "CANDIDATE_CONTEXT_VALIDATED_ACTUAL_AUTHORITIES_HELD",
+  "source_commit": "8fa9fce7b4181dd31c09ae9cdc5484d8716931d9",
+  "candidate_context_validation": {
+    "assertions_passed": 1623,
+    "assertions_total": 1623,
+    "raw_feature_occurrences": 92,
+    "treatment_handle_placements": 90,
+    "unique_handles": 44,
+    "role_counts": {
+      "CONTENDER": 4,
+      "PUBLIC": 27,
+      "CONTESTANT": 44,
+      "OFFICIAL": 5,
+      "SERVICE": 7,
+      "GUEST": 1,
+      "POST_ELIMINATION": 2
+    },
+    "adapter_blob": "c0736b26fd53e4a9f028326e0727ecd2abacc5e4",
+    "actual_active_locations": 0,
+    "actual_travel_authorizations": 0,
+    "scope": "Independent exact-source read-only candidate adapter tests, including three negative inputs: active LOC, 2026 after-round, fake ingress. All contexts DRAFT_CONTEXT_ONLY, all three layers match, no render/publish/writeback."
+  },
+  "per_treatment": [
+    {
+      "treatment_id": "P001",
+      "venue": null,
+      "features": []
+    },
+    {
+      "treatment_id": "P002",
+      "venue": null,
+      "features": []
+    },
+    {
+      "treatment_id": "P003",
+      "venue": "BYE_HOUSE",
+      "features": [
+        {
+          "handle": "BYE_HOUSE::OBSERVATION_ROOM",
+          "role": "CONTENDER",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Sheltered public-report viewing room.",
+            "civilization": "No private rival surveillance.",
+            "memory": "No premature result or unauthorized media."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P004",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Open court outside arena with certified result board and view down towards quarry.",
+            "civilization": "Spectators assemble; eliminated contender transitions under authorized island route, no new beach shortcut.",
+            "memory": "Screenplay mentions court; geometry proposed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Stepped extraction face retained as spectator bank; tread geometry and accessible alternatives require review.",
+            "civilization": "Public history, overhead views of both gates, sheltered seating cutouts.",
+            "memory": "Existing feature; historic fabric proposed, no precise construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::HISTORY_RECESS",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Protected public alcove containing dated record labels, not original relics unless archive transfer verified.",
+            "civilization": "Read prior fixture records and trace labels; no personal ownership assertion.",
+            "memory": "2026 proposal; historical labels gated by cutoff."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P005",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::WEST_READY_ROOM",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Enclosed staging chamber outside field envelope, equipment check and quiet bench.",
+            "civilization": "Private fictional POV, no public filming.",
+            "memory": "Proposed 2026 child feature; original date unknown."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::EAST_READY_ROOM",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Equivalent chamber with same access rights; no team ownership.",
+            "civilization": "Private fictional POV and mirrored preparation.",
+            "memory": "Proposed 2026 child feature; original date unknown."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::WEST_GATE",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Stone portal opens into protected western approach; no passage into public gallery.",
+            "civilization": "Equal access, entry identity, independent preparation.",
+            "memory": "Proposal aligned to existing opposing gate axis."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::EAST_GATE",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Stone portal opens into equivalent protected eastern approach.",
+            "civilization": "Equal access and opposing reverse coverage.",
+            "memory": "Proposal aligned to existing opposing gate axis."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM",
+          "role": "OFFICIAL",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Protected official overlook separated from movement lanes.",
+            "civilization": "2017 trace anchor, referee hand signals, shared neutral briefing.",
+            "memory": "Historic anchor named; geometry proposed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P006",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Inherited graded quarry path separated from stone face by inspected boundary.",
+            "civilization": "Existing 2020 and 2022 trace anchors; physical history without unsafe defects.",
+            "memory": "Exact position proposed; historic anchor name source-linked."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::EASTERN_QUARRY_RAMP",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Equivalent prepared east lane rises to same receiving shelf.",
+            "civilization": "Counterpressure, equal opponent route.",
+            "memory": "Proposed matched feature; no historic trace inferred."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Broad original extraction shelf, removable stage attachments above intact stone; inset marker mount.",
+            "civilization": "Counterplay and historical marker close-up; marshal controls access.",
+            "memory": "Existing feature; 2018 marker original held in archive per screenplay."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P007",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Neutral, graded, replaceable impact surface with visible old cut-stone perimeter.",
+            "civilization": "Decisive confrontation, temporary stage insertion and removal.",
+            "memory": "Existing feature; not a new stadium."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P008",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Broad original extraction shelf, removable stage attachments above intact stone; inset marker mount.",
+            "civilization": "Counterplay and historical marker close-up; marshal controls access.",
+            "memory": "Existing feature; 2018 marker original held in archive per screenplay."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P009",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Neutral, graded, replaceable impact surface with visible old cut-stone perimeter.",
+            "civilization": "Decisive confrontation, temporary stage insertion and removal.",
+            "memory": "Existing feature; not a new stadium."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P010",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Neutral, graded, replaceable impact surface with visible old cut-stone perimeter.",
+            "civilization": "Decisive confrontation, temporary stage insertion and removal.",
+            "memory": "Existing feature; not a new stadium."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM",
+          "role": "OFFICIAL",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Protected official overlook separated from movement lanes.",
+            "civilization": "2017 trace anchor, referee hand signals, shared neutral briefing.",
+            "memory": "Historic anchor named; geometry proposed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P011-W11",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Neutral, graded, replaceable impact surface with visible old cut-stone perimeter.",
+            "civilization": "Decisive confrontation, temporary stage insertion and removal.",
+            "memory": "Existing feature; not a new stadium."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P011-W12",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Neutral, graded, replaceable impact surface with visible old cut-stone perimeter.",
+            "civilization": "Decisive confrontation, temporary stage insertion and removal.",
+            "memory": "Existing feature; not a new stadium."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P012-W11",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Open court outside arena with certified result board and view down towards quarry.",
+            "civilization": "Spectators assemble; eliminated contender transitions under authorized island route, no new beach shortcut.",
+            "memory": "Screenplay mentions court; geometry proposed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Stepped extraction face retained as spectator bank; tread geometry and accessible alternatives require review.",
+            "civilization": "Public history, overhead views of both gates, sheltered seating cutouts.",
+            "memory": "Existing feature; historic fabric proposed, no precise construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::HISTORY_RECESS",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Protected public alcove containing dated record labels, not original relics unless archive transfer verified.",
+            "civilization": "Read prior fixture records and trace labels; no personal ownership assertion.",
+            "memory": "2026 proposal; historical labels gated by cutoff."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::RECOVERY_BAY",
+          "role": "SERVICE",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Quiet protected support room off service circulation; controlled access.",
+            "civilization": "Fictional recovery and neutral attendants; no real injuries asserted.",
+            "memory": "2026 proposal; distinct from proposed central Recovery Hall."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P012-W12",
+      "venue": "CAND-POST-IRON-QUARRY",
+      "features": [
+        {
+          "handle": "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Open court outside arena with certified result board and view down towards quarry.",
+            "civilization": "Spectators assemble; eliminated contender transitions under authorized island route, no new beach shortcut.",
+            "memory": "Screenplay mentions court; geometry proposed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Stepped extraction face retained as spectator bank; tread geometry and accessible alternatives require review.",
+            "civilization": "Public history, overhead views of both gates, sheltered seating cutouts.",
+            "memory": "Existing feature; historic fabric proposed, no precise construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::HISTORY_RECESS",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Protected public alcove containing dated record labels, not original relics unless archive transfer verified.",
+            "civilization": "Read prior fixture records and trace labels; no personal ownership assertion.",
+            "memory": "2026 proposal; historical labels gated by cutoff."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-IRON-QUARRY::RECOVERY_BAY",
+          "role": "SERVICE",
+          "source": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+          "source_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+          "layers": {
+            "physical": "Quiet protected support room off service circulation; controlled access.",
+            "civilization": "Fictional recovery and neutral attendants; no real injuries asserted.",
+            "memory": "2026 proposal; distinct from proposed central Recovery Hall."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P013",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::LEE_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Recessed inland court backed by stone, protected from prevailing exposure.",
+            "civilization": "Same-venue weather-compatible option only after draw eligibility and controls; no automatic relocation.",
+            "memory": "Existing feature; date unresolved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Leeward seating alcoves and open viewing windows, independent from stage access.",
+            "civilization": "Public views of vertical course and surf horizon.",
+            "memory": "2026 proposed layout; older seating form unverified."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::PUBLIC_CONCOURSE",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Covered inland spine with dry stone floor and protected public stairs.",
+            "civilization": "Spectator admission, vendors and weather announcements.",
+            "memory": "2026 proposal; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P014",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::WEST_READY_ROOM",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Wind-protected chamber with quiet bench and equipment inspection threshold.",
+            "civilization": "Fictional preparation; no private press access.",
+            "memory": "2026 proposed child feature."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::EAST_READY_ROOM",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Equivalent protected chamber outside stage footprint.",
+            "civilization": "Fictional preparation with same privileges.",
+            "memory": "2026 proposed child feature."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::WEST_GATE",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Limestone portal on inland approach, opens toward lower protected lane.",
+            "civilization": "Separate contestant entry, equal access.",
+            "memory": "Proposed detail preserves source gate axis."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::EAST_GATE",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Equivalent portal within inland-facing protected circulation, not an exposed sea edge.",
+            "civilization": "Separate contestant entry, equal access.",
+            "memory": "Proposed detail preserves source gate axis."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::WIND_MARKERS",
+          "role": "OFFICIAL",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Neutral exposed indicator station with simple fabric flags and approved measurement where permitted.",
+            "civilization": "Officials communicate weather state equally to both contenders.",
+            "memory": "Existing feature; era-specific technology remains held."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P015",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::LEE_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Recessed inland court backed by stone, protected from prevailing exposure.",
+            "civilization": "Same-venue weather-compatible option only after draw eligibility and controls; no automatic relocation.",
+            "memory": "Existing feature; date unresolved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Leeward seating alcoves and open viewing windows, independent from stage access.",
+            "civilization": "Public views of vertical course and surf horizon.",
+            "memory": "2026 proposed layout; older seating form unverified."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P016",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::LEE_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Recessed inland court backed by stone, protected from prevailing exposure.",
+            "civilization": "Same-venue weather-compatible option only after draw eligibility and controls; no automatic relocation.",
+            "memory": "Existing feature; date unresolved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P017",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::LEE_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Recessed inland court backed by stone, protected from prevailing exposure.",
+            "civilization": "Same-venue weather-compatible option only after draw eligibility and controls; no automatic relocation.",
+            "memory": "Existing feature; date unresolved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::WIND_MARKERS",
+          "role": "OFFICIAL",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Neutral exposed indicator station with simple fabric flags and approved measurement where permitted.",
+            "civilization": "Officials communicate weather state equally to both contenders.",
+            "memory": "Existing feature; era-specific technology remains held."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P018",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::LEE_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Recessed inland court backed by stone, protected from prevailing exposure.",
+            "civilization": "Same-venue weather-compatible option only after draw eligibility and controls; no automatic relocation.",
+            "memory": "Existing feature; date unresolved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::WIND_MARKERS",
+          "role": "OFFICIAL",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Neutral exposed indicator station with simple fabric flags and approved measurement where permitted.",
+            "civilization": "Officials communicate weather state equally to both contenders.",
+            "memory": "Existing feature; era-specific technology remains held."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Leeward seating alcoves and open viewing windows, independent from stage access.",
+            "civilization": "Public views of vertical course and surf horizon.",
+            "memory": "2026 proposed layout; older seating form unverified."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P019",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::LEE_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Recessed inland court backed by stone, protected from prevailing exposure.",
+            "civilization": "Same-venue weather-compatible option only after draw eligibility and controls; no automatic relocation.",
+            "memory": "Existing feature; date unresolved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P020-W5",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::LEE_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Recessed inland court backed by stone, protected from prevailing exposure.",
+            "civilization": "Same-venue weather-compatible option only after draw eligibility and controls; no automatic relocation.",
+            "memory": "Existing feature; date unresolved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::RESULT_LOGGIA",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Covered public result court with neutral sightline toward finish terrace.",
+            "civilization": "Certified results, historical panels and onward public routes.",
+            "memory": "2026 proposed; no future winner displayed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P020-W6",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::LEE_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Recessed inland court backed by stone, protected from prevailing exposure.",
+            "civilization": "Same-venue weather-compatible option only after draw eligibility and controls; no automatic relocation.",
+            "memory": "Existing feature; date unresolved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::RESULT_LOGGIA",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Covered public result court with neutral sightline toward finish terrace.",
+            "civilization": "Certified results, historical panels and onward public routes.",
+            "memory": "2026 proposed; no future winner displayed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P021-W5",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::RESULT_LOGGIA",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Covered public result court with neutral sightline toward finish terrace.",
+            "civilization": "Certified results, historical panels and onward public routes.",
+            "memory": "2026 proposed; no future winner displayed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::RECOVERY_BAY",
+          "role": "SERVICE",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Quiet protected recovery room accessible only by supervised service circulation.",
+            "civilization": "Recovery and nonfatal fictional consequences, no real injuries claimed.",
+            "memory": "2026 proposal."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P021-W6",
+      "venue": "CAND-POST-SALTWIND",
+      "features": [
+        {
+          "handle": "CAND-POST-SALTWIND::RESULT_LOGGIA",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Covered public result court with neutral sightline toward finish terrace.",
+            "civilization": "Certified results, historical panels and onward public routes.",
+            "memory": "2026 proposed; no future winner displayed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-SALTWIND::RECOVERY_BAY",
+          "role": "SERVICE",
+          "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+          "source_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+          "layers": {
+            "physical": "Quiet protected recovery room accessible only by supervised service circulation.",
+            "civilization": "Recovery and nonfatal fictional consequences, no real injuries claimed.",
+            "memory": "2026 proposal."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P022",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::PUBLIC_PROMENADE",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Raised dry public corridor with basin sightlines; outside controlled water area.",
+            "civilization": "Licensed spectators, food, maritime view and announcements.",
+            "memory": "2026 candidate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::SPECTATOR_GALLERY",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Elevated bench gallery above landward quay, behind barriers.",
+            "civilization": "Spectator and beach-resident viewing without water access.",
+            "memory": "2026 candidate; historic layout unknown."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Isolated watercourse inside seawall; matched courses and approved controlled water.",
+            "civilization": "Direct water trials after water-rescue and tide approval; no access to actual harbor gates.",
+            "memory": "Source feature; water system dimensions unverified."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::RAISED_QUAY",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Paired dry walkways on either side of basin, with equivalent grade and footing.",
+            "civilization": "Both contestants transition under neutral marshal clearance.",
+            "memory": "Source feature; precise geometry proposed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::HISTORY_RECESS",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Dry record wall showing dated labels and documented archive references.",
+            "civilization": "Public history; no original object claimed without transfer.",
+            "memory": "2026 candidate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P023",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::WEST_READY_ROOM",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Dry sheltered equipment and preparation room.",
+            "civilization": "Private character scene, equal access.",
+            "memory": "2026 candidate; origin unknown."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::EAST_READY_ROOM",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Equivalent dry chamber outside stage footprint.",
+            "civilization": "Private preparation; no media access.",
+            "memory": "2026 candidate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::WEST_GATE",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Protected inland quay entrance aligned to inherited opposing axis.",
+            "civilization": "Independent entrance from equal preparation chamber.",
+            "memory": "Source axis preserved; detailed threshold proposed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::EAST_GATE",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Equivalent quay entrance behind seawall, not an open-ocean entrance.",
+            "civilization": "Independent entrance and equivalent equipment checks.",
+            "memory": "Source axis preserved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P024",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P025",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::RAISED_QUAY",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Paired dry walkways on either side of basin, with equivalent grade and footing.",
+            "civilization": "Both contestants transition under neutral marshal clearance.",
+            "memory": "Source feature; precise geometry proposed."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Isolated watercourse inside seawall; matched courses and approved controlled water.",
+            "civilization": "Direct water trials after water-rescue and tide approval; no access to actual harbor gates.",
+            "memory": "Source feature; water system dimensions unverified."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_RESCUE_ACCESS",
+          "role": "SERVICE",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Dedicated dry landing reachable from service side, isolated from public route.",
+            "civilization": "Neutral rescue and recovery access; no routine competition shortcut.",
+            "memory": "2023 source anchor, trace preservation unresolved."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P026",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::BAFFLE_PLATFORM",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Protected removable trial platform above controlled water; detached from seawall foundations.",
+            "civilization": "Neutral apparatus for transition or approved marker retrieval.",
+            "memory": "Source feature; replaceable components only."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "BYE_HOUSE::OBSERVATION_ROOM",
+          "role": "CONTENDER",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Sheltered public-report viewing room.",
+            "civilization": "No private rival surveillance.",
+            "memory": "No premature result or unauthorized media."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P027",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P028",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P029-W2",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P029-W3",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P030-W2",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::RESULT_LOGGIA",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Public covered result court, view toward dry arena.",
+            "civilization": "Certified results and historical record labels.",
+            "memory": "2026 candidate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::HISTORY_RECESS",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Dry record wall showing dated labels and documented archive references.",
+            "civilization": "Public history; no original object claimed without transfer.",
+            "memory": "2026 candidate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::RECOVERY_BAY",
+          "role": "SERVICE",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Protected dry care chamber beyond rescue landing.",
+            "civilization": "Fictional recovery and supervised return; no real medical claims.",
+            "memory": "2026 candidate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "BYE_HOUSE::OBSERVATION_ROOM",
+          "role": "CONTENDER",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Sheltered public-report viewing room.",
+            "civilization": "No private rival surveillance.",
+            "memory": "No premature result or unauthorized media."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P030-W3",
+      "venue": "CAND-POST-BREAKWATER",
+      "features": [
+        {
+          "handle": "CAND-POST-BREAKWATER::DRY_COURT",
+          "role": "CONTESTANT",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Stone convergence court above the basin's waterline; dry protected surface.",
+            "civilization": "Decisive confrontation or compatible dry trial after approved draw; no ad hoc outcome.",
+            "memory": "Source feature; no unsupported construction date."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::RESULT_LOGGIA",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Public covered result court, view toward dry arena.",
+            "civilization": "Certified results and historical record labels.",
+            "memory": "2026 candidate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::HISTORY_RECESS",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Dry record wall showing dated labels and documented archive references.",
+            "civilization": "Public history; no original object claimed without transfer.",
+            "memory": "2026 candidate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "CAND-POST-BREAKWATER::RECOVERY_BAY",
+          "role": "SERVICE",
+          "source": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+          "source_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+          "layers": {
+            "physical": "Protected dry care chamber beyond rescue landing.",
+            "civilization": "Fictional recovery and supervised return; no real medical claims.",
+            "memory": "2026 candidate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "BYE_HOUSE::OBSERVATION_ROOM",
+          "role": "CONTENDER",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Sheltered public-report viewing room.",
+            "civilization": "No private rival surveillance.",
+            "memory": "No premature result or unauthorized media."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P031",
+      "venue": "BEACH_PAVILIONS",
+      "features": [
+        {
+          "handle": "BEACH_PAVILIONS::COMMON_TAVERN",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Low sheltered stone and timber room with shared tables.",
+            "civilization": "Neutral host and patrons; conversation without invented personal memory.",
+            "memory": "Existing handle; veteran anecdotes need evidence."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "BEACH_PAVILIONS::COMMON_WATCH_ROOM",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Shared record board or permitted media room.",
+            "civilization": "Residents follow approved outcomes.",
+            "memory": "No future result display."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "BEACH_PAVILIONS::DINING_TERRACE",
+          "role": "PUBLIC",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Covered dining recess facing shore.",
+            "civilization": "Shared hospitality, never competitive advantage.",
+            "memory": "No invented regular bartender."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_ATLAS_PROMOTION_AND_EVENT_ADMISSION"
+        },
+        {
+          "handle": "BEACH_PAVILIONS::CABANA_ROW",
+          "role": "GUEST",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Modest temporary shelters without estates.",
+            "civilization": "Neutral booking rules.",
+            "memory": "No assigned cabana or tenure."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    },
+    {
+      "treatment_id": "P032",
+      "venue": "LOSERS_BEACH",
+      "features": [
+        {
+          "handle": "CONTENDER_FORTRESS::SHOREWARD_RELEASE",
+          "role": "POST_ELIMINATION",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Neutral escorted release vestibule.",
+            "civilization": "Certified elimination only.",
+            "memory": "No current identities before lock."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        },
+        {
+          "handle": "LOSERS_BEACH::SHOREWARD_RECEPTION",
+          "role": "POST_ELIMINATION",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Quiet neutral arrival terrace off existing escorted route.",
+            "civilization": "Receive certified eliminated contenders with dignity.",
+            "memory": "No predicted arrivals or humiliation mandate."
+          },
+          "active_location_id": null,
+          "travel_authorized": false,
+          "render_eligible": false,
+          "approval_receipt": null,
+          "approval_status": "HOLD_RESTRICTED_FEATURE_ACCESS"
+        }
+      ]
+    }
+  ],
+  "guard_codes": {
+    "schematic": "CANDIDATE_SCHEMATIC_ONLY_NO_PROMOTED_LOC",
+    "all": "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+    "saltwind": "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+    "public_transition": "HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+    "iron": "HOLD_INSPECTED_DRY_QUARRY_FOOTING_LOAD_AND_RECOVERY",
+    "saltwindWeather": "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+    "breakwater": "HOLD_CONTROLLED_TIDAL_WINDOW_CONTAINED_ROUTE_RESCUE",
+    "suite": "HOLD_BYE_SUITE_ROLE_ADMISSION_AND_NO_DIRECT_LIVE_SIGHTLINE",
+    "beach": "HOLD_PUBLIC_RESORT_ADMISSION_INFRASTRUCTURE_AND_ELECTRONIC_FEEDS",
+    "reception": "HOLD_ESCORTED_ROUTE_042_AND_THREE_CERTIFIED_UNIQUE_ELIMINATIONS"
+  },
+  "source_findings": [
+    {
+      "finding": "Saltwind graph only links WEST/EAST_READY_ROOM to own GATE, then STAIR_LANES then LEE_COURT. No equivalent stair-free verified path.",
+      "source": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+      "blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+      "decision": "Separate prep/court editorial panels. No continuous entrant route depiction, no invented alternative, no climb/stairs, keep finish terrace backdrop only. Request Atlas/Architect equivalent level ingress proof or governed geometry amendment for two-foot and four-hoof morphologies."
+    },
+    {
+      "finding": "Public result court/loggia and contestant tracks lack verified connecting link; no real backstage access.",
+      "decision": "Discrete editorial reaction/result panels; require supervised neutral role transition proof before continuous route or staging."
+    },
+    {
+      "finding": "World/Tech Founder F08 creative direction only; modern electronic feed/power enclave not ratified.",
+      "source": "planning/postseason/ISLAND_WORLD_TECH_EXCEPTION_RATIFICATION_V1.md",
+      "blob": "954cb888ccc9af3afa0b4a849dbf7a1f3312d7dd",
+      "decision": "Use no active screens or literal arena feed, public paper board or detached abstract page-design windows; no identifiable additional duelists. Physical pool/bar appearance from 15.1 precedent, not hydraulic or licensed equipment claim. User decision sought for future electronic exception."
+    },
+    {
+      "finding": "Pitts contradictory coiled beach wardrobe versus current bipedal semantic lock; change only anatomy phrase, preserve cloth/gold trim/parasol.",
+      "source": "planning/postseason/LOSERS_BEACH_WARDROBE_2026.json",
+      "previous_blob": "10607d93aa82fdc77c87716cd181d45620bd591c",
+      "decision": "Minimal higher-authority correction. No source supersession, mount or new owner outfit."
+    },
+    {
+      "finding": "Wilson old primary visually bipedal; exact corrected composite and W14 full body corroborate real four-hoof character. Pitts primary cropped lacks legs, corrected composite shows two humanoid legs.",
+      "decision": "Exact corrected Look Book SHA-256 ce257f333436971daaf662c4fca9e3f7b1b6d3a5ddf989f559b27c699a4dcb87 remains supplementary evidence only; request explicit scoped appearance-source selection and independent C1. Wilson old reference remains VISUAL_CANON_CONFLICT_HOLD for A/B regardless of hashes; no raw private source uploaded, no numeric odds."
+    },
+    {
+      "finding": "Jordan approved exact W15.2 scoped handlebar PNG verified, waist-up only.",
+      "decision": "11 fixed treatments and conditional P032 if Jordan loser; preserve both expected refs; headband/limbs verified in full-body C1, no actual mount.",
+      "asset": "canon/characters/assets/CHAR-JORDAN-HOLLINGSHEAD/approved/PLAYOFF_ISLAND_2026_W15_2_HANDLEBAR.png",
+      "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+    }
+  ],
+  "result_status": "HOLD_ALL_FINAL_CERTIFICATES_AND_FACT_LOCK",
+  "actual_outcomes": null,
+  "publication_eligible": false,
+  "render_authorized": false
+}
