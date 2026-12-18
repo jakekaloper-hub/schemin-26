@@ -1,8 +1,647 @@
 {
   "version": "1.0.0",
   "authority": "PROJECT_CONTROL_REGISTRY.md + domain source authorities",
-  "generated_at": "2026-10-01",
+  "generated_at": "2026-12-18",
   "tasks": [
+    {
+      "task_id": "MEMO-W15-101",
+      "title": "Recover Week 15.1 opening reader edition",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Opening reader recovery",
+      "milestone": "Recover Week 15.1 opening reader edition",
+      "workstream": "Opening reader recovery",
+      "owner": "the_librarian",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "COMPLETE",
+      "created_at": "2026-12-18",
+      "started_at": "2026-12-16",
+      "completed_at": "2026-12-16",
+      "dependencies": [],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-102",
+        "MEMO-W15-103"
+      ],
+      "acceptance_criteria": [
+        "12 ordered reader pages recovered",
+        "Exact corrected Library PDF digest verified; preserve technical nonconformance and differences"
+      ],
+      "evidence": [
+        {
+          "type": "recovery_receipt",
+          "ref": "planning/postseason/opening-night/OPENING_PRODUCTION_RESET.md",
+          "status": "PASS",
+          "note": "12 pages, five corrected, seven unchanged; corrected Library PDF verified; 0/12 native masters; recovery only."
+        }
+      ],
+      "source_authority": "planning/postseason/opening-night/OPENING_PRODUCTION_RESET.md",
+      "next_action": "No regeneration; proceed to custody and corrected-reader disposition.",
+      "aliases": [
+        "week 15.1 reader recovery"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-102",
+      "title": "Reconcile Week 15.1 artifact custody and reader acceptance",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Opening custody",
+      "milestone": "Reconcile Week 15.1 artifact custody and reader acceptance",
+      "workstream": "Opening custody",
+      "owner": "the_librarian",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W15-101"
+      ],
+      "blocked_by": [],
+      "blocks": [],
+      "acceptance_criteria": [
+        "Commissioner selects exact reader version and disposition of nonnative master gate",
+        "Authorize/verify GitHub artifact storage without relabeling legacy art",
+        "Mac versus Library provenance reconciled"
+      ],
+      "evidence": [
+        {
+          "type": "reader_custody",
+          "ref": "planning/postseason/opening-night/OPENING_PRODUCTION_RESET.md",
+          "status": "PARTIAL",
+          "note": "Exact Library PDF recovered; Mac receipt differs; no new corrected-edition acceptance or tracked folio binaries."
+        }
+      ],
+      "source_authority": "memo-os/week-15/_INDEX.md",
+      "next_action": "Confirm which recovered reader edition is authoritative and authorize publication/storage of exact bytes; no automatic native rebuild.",
+      "aliases": [
+        "week 15.1 corrected reader",
+        "opening edition custody"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-103",
+      "title": "Authenticate Week 15 ceremonial draw separately",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Ceremonial authentication",
+      "milestone": "Authenticate Week 15 ceremonial draw separately",
+      "workstream": "Ceremonial authentication",
+      "owner": "the_commissioner",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W15-101"
+      ],
+      "blocked_by": [],
+      "blocks": [],
+      "acceptance_criteria": [
+        "Separate enrolled custodian evidence and authentic draw receipts",
+        "Official selection remains null until verified"
+      ],
+      "evidence": [
+        {
+          "type": "unsigned_draw",
+          "ref": "planning/postseason/opening-night/W15_CUSTODIAN_SUBMISSION.json",
+          "status": "PENDING",
+          "note": "No attestations or draw receipts; no false promotion."
+        }
+      ],
+      "source_authority": "planning/postseason/opening-night/OPENING_PRODUCTION_RESET.md",
+      "next_action": "Await authentic custodian and draw evidence; editorial fictional challenge selection is independent.",
+      "aliases": [
+        "week 15 official draw"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-201",
+      "title": "Week 15.2 Phase 01 — source reconciliation",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Quarterfinal reversible preproduction",
+      "milestone": "Week 15.2 Phase 01 — source reconciliation",
+      "workstream": "Quarterfinal reversible preproduction",
+      "owner": "the_librarian",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "COMPLETE",
+      "created_at": "2026-12-18",
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
+      "dependencies": [],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-202"
+      ],
+      "acceptance_criteria": [
+        "Documented bounded Phase 01 deliverable and source evidence",
+        "Preserved result, render, and world-approval gates"
+      ],
+      "evidence": [
+        {
+          "type": "phase_board",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_01_SOURCE_RECONCILIATION_2026-12-18.md",
+          "status": "PASS",
+          "note": "Verified source and scope boundaries; no current results or draw."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_01_SOURCE_RECONCILIATION_2026-12-18.md",
+      "next_action": "No repeat of completed scoped preproduction; continue only at unresolved dependencies.",
+      "aliases": [
+        "week 15.2 phase 01",
+        "quarterfinal phase 01"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-202",
+      "title": "Week 15.2 Phase 02 — candidate arena source binding",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Quarterfinal reversible preproduction",
+      "milestone": "Week 15.2 Phase 02 — candidate arena source binding",
+      "workstream": "Quarterfinal reversible preproduction",
+      "owner": "the_architect",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "COMPLETE",
+      "created_at": "2026-12-18",
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
+      "dependencies": [
+        "MEMO-W15-201"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-203"
+      ],
+      "acceptance_criteria": [
+        "Documented bounded Phase 02 deliverable and source evidence",
+        "Preserved result, render, and world-approval gates"
+      ],
+      "evidence": [
+        {
+          "type": "phase_board",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_02_TOURNAMENT_LOCATION_AUTHORITY_2026-12-18.md",
+          "status": "PASS",
+          "note": "Three-layer candidate reconciliation; no live location/tech authorization."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_02_TOURNAMENT_LOCATION_AUTHORITY_2026-12-18.md",
+      "next_action": "No repeat of completed scoped preproduction; continue only at unresolved dependencies.",
+      "aliases": [
+        "week 15.2 phase 02",
+        "quarterfinal phase 02"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-203",
+      "title": "Week 15.2 Phase 03 — dual-outcome combat manuscripts and shot board",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Quarterfinal reversible preproduction",
+      "milestone": "Week 15.2 Phase 03 — dual-outcome combat manuscripts and shot board",
+      "workstream": "Quarterfinal reversible preproduction",
+      "owner": "the_beat_writer",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "COMPLETE",
+      "created_at": "2026-12-18",
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
+      "dependencies": [
+        "MEMO-W15-202"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-204"
+      ],
+      "acceptance_criteria": [
+        "Documented bounded Phase 03 deliverable and source evidence",
+        "Preserved result, render, and world-approval gates"
+      ],
+      "evidence": [
+        {
+          "type": "phase_board",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_03_INKLINGS_COMBAT_MANUSCRIPT_2026-12-18.md",
+          "status": "PASS",
+          "note": "15 shared exchanges, six alternate signatures; editorial options only."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_03_INKLINGS_COMBAT_MANUSCRIPT_2026-12-18.md",
+      "next_action": "No repeat of completed scoped preproduction; continue only at unresolved dependencies.",
+      "aliases": [
+        "week 15.2 phase 03",
+        "quarterfinal phase 03"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-204",
+      "title": "Week 15.2 Phase 04 — 32-slot reader flatplan and 38 draft treatments",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Quarterfinal reversible preproduction",
+      "milestone": "Week 15.2 Phase 04 — 32-slot reader flatplan and 38 draft treatments",
+      "workstream": "Quarterfinal reversible preproduction",
+      "owner": "the_groundskeeper",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "COMPLETE",
+      "created_at": "2026-12-18",
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
+      "dependencies": [
+        "MEMO-W15-203"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-205"
+      ],
+      "acceptance_criteria": [
+        "Documented bounded Phase 04 deliverable and source evidence",
+        "Preserved result, render, and world-approval gates"
+      ],
+      "evidence": [
+        {
+          "type": "phase_board",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_04_PREPRODUCTION_READER_BOARD_2026-12-18.md",
+          "status": "PASS",
+          "note": "32 reader slots, 38 planned contracts; no page jobs."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_04_PREPRODUCTION_READER_BOARD_2026-12-18.md",
+      "next_action": "No repeat of completed scoped preproduction; continue only at unresolved dependencies.",
+      "aliases": [
+        "week 15.2 phase 04",
+        "quarterfinal phase 04"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-205",
+      "title": "Week 15.2 Phase 05 — reference and type preflight",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Quarterfinal reversible preproduction",
+      "milestone": "Week 15.2 Phase 05 — reference and type preflight",
+      "workstream": "Quarterfinal reversible preproduction",
+      "owner": "the_librarian",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "COMPLETE",
+      "created_at": "2026-12-18",
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
+      "dependencies": [
+        "MEMO-W15-204"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-206"
+      ],
+      "acceptance_criteria": [
+        "Documented bounded Phase 05 deliverable and source evidence",
+        "Preserved result, render, and world-approval gates"
+      ],
+      "evidence": [
+        {
+          "type": "phase_board",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_05_PRODUCTION_PREFLIGHT_BOARD_2026-12-18.md",
+          "status": "PASS",
+          "note": "12 registered bytes verified, 38 draft intent packets, no mounts."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_05_PRODUCTION_PREFLIGHT_BOARD_2026-12-18.md",
+      "next_action": "No repeat of completed scoped preproduction; continue only at unresolved dependencies.",
+      "aliases": [
+        "week 15.2 phase 05",
+        "quarterfinal phase 05"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-206",
+      "title": "Week 15.2 Phase 06 — recompiled visual direction and independent structural audit",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Quarterfinal reversible preproduction",
+      "milestone": "Week 15.2 Phase 06 — recompiled visual direction and independent structural audit",
+      "workstream": "Quarterfinal reversible preproduction",
+      "owner": "the_architect",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "COMPLETE",
+      "created_at": "2026-12-18",
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
+      "dependencies": [
+        "MEMO-W15-205"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-207",
+        "MEMO-W15-210"
+      ],
+      "acceptance_criteria": [
+        "Documented bounded Phase 06 deliverable and source evidence",
+        "Preserved result, render, and world-approval gates"
+      ],
+      "evidence": [
+        {
+          "type": "phase_board",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+          "status": "PASS",
+          "note": "Owner-approved Jordan asset locked; 725/725 independent, 311/311 root, 38/38 typography; 0 renders."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "next_action": "No repeat of completed scoped preproduction; continue only at unresolved dependencies.",
+      "aliases": [
+        "week 15.2 phase 06",
+        "quarterfinal phase 06"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-207",
+      "title": "Week 15.2 remaining production-gate dossier and handoff",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Quarterfinal authorization",
+      "milestone": "Week 15.2 remaining production-gate dossier and handoff",
+      "workstream": "Quarterfinal authorization",
+      "owner": "the_architect",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "READY",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W15-206"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-208",
+        "MEMO-W15-209"
+      ],
+      "acceptance_criteria": [
+        "Review scoped source and role-specific Atlas/World-Tech approval needs against latest board",
+        "Obtain or request appropriate authority without implying any render permission"
+      ],
+      "evidence": [
+        {
+          "type": "phase06_board",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+          "status": "OBSERVED",
+          "note": "Evidence and candidate scope present; all 38 held."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "next_action": "Resume here: prepare bounded approval decisions, leave both result alternatives and owner slots open; no actual rendering.",
+      "aliases": [
+        "week 15.2",
+        "week 15 quarterfinals",
+        "week 15.2 quarterfinal preproduction review",
+        "week 15 resume",
+        "week 15.2 production"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-208",
+      "title": "Resolve Pitts and Wilson Look scoped source approvals",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Character source approval",
+      "milestone": "Resolve Pitts and Wilson Look scoped source approvals",
+      "workstream": "Character source approval",
+      "owner": "the_librarian",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W15-207"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-211"
+      ],
+      "acceptance_criteria": [
+        "Independently approved scoped current body reference selection for each; Wilson four hooves, Pitts three heads on two-legged torso",
+        "Keep both owner feedback slots open without assuming approvals"
+      ],
+      "evidence": [
+        {
+          "type": "visual_evidence",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+          "status": "PARTIAL",
+          "note": "Corrected supplementary art recovered; authoritative selection/C1 pending."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "next_action": "Present evidence-backed source approval to Founder/relevant reviewers; no automatic composite primary promotion.",
+      "aliases": [
+        "week 15.2 Saltwind reference approval"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-209",
+      "title": "Resolve candidate arena and role-access authorizations",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Atlas and World/Tech approval",
+      "milestone": "Resolve candidate arena and role-access authorizations",
+      "workstream": "Atlas and World/Tech approval",
+      "owner": "the_architect",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W15-207"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-211"
+      ],
+      "acceptance_criteria": [
+        "Actual authorized role-specific candidate art workflow/access for each location",
+        "No active LOC or real tech promotion absent authorization"
+      ],
+      "evidence": [
+        {
+          "type": "atlas_crosswalk",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+          "status": "PARTIAL",
+          "note": "90 refs, 44 unique, source scope reviewed; 63 nonpublic access held."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "next_action": "Obtain actual scoped authorization; preserve official draw and tech holds.",
+      "aliases": [
+        "week 15.2 atlas approval"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-210",
+      "title": "Certify Week 15 fantasy outcomes and exact scoped fact fields",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "League truth and conditional finish",
+      "milestone": "Certify Week 15 fantasy outcomes and exact scoped fact fields",
+      "workstream": "League truth and conditional finish",
+      "owner": "the_scout",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W15-206"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-212"
+      ],
+      "acceptance_criteria": [
+        "Independent provider finality and verified winner for each exact fixture",
+        "Atomically select both matching finish and aftermath; P032 only after all three results"
+      ],
+      "evidence": [
+        {
+          "type": "truth_gate",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_RECOMPILED_MEMO_PAGE_CONTRACTS.proposal.json",
+          "status": "PENDING",
+          "note": "8 possible combined outcomes; certified results null."
+        }
+      ],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "next_action": "Wait for actual certified ESPN/Flaim final evidence; no inferred outcome.",
+      "aliases": [
+        "week 15.2 final results"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-211",
+      "title": "Authorize and verify scoped actual reference mount/native PNG pilot",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Renderer pilot",
+      "milestone": "Authorize and verify scoped actual reference mount/native PNG pilot",
+      "workstream": "Renderer pilot",
+      "owner": "the_architect",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "NOT_STARTED",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W15-208",
+        "MEMO-W15-209"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W15-212"
+      ],
+      "acceptance_criteria": [
+        "Scoped fact lock applicable to pilot, actual reference mount receipt and per-intent authorization",
+        "One actual native 1080×1920 artifact and independent C1/technical/publication fidelity checks; no mass generation until pass"
+      ],
+      "evidence": [],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "next_action": "After approved source and role workflow, request pilot-specific authorization; do not use conditional outcome data without final lock.",
+      "aliases": [
+        "week 15.2 native png pilot"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W15-212",
+      "title": "Generate selected Week 15.2 folios, assemble and certify release",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 15 Playoff Island Production",
+      "phase": "Final production and publication",
+      "milestone": "Generate selected Week 15.2 folios, assemble and certify release",
+      "workstream": "Final production and publication",
+      "owner": "the_groundskeeper",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "NOT_STARTED",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W15-210",
+        "MEMO-W15-211"
+      ],
+      "blocked_by": [],
+      "blocks": [],
+      "acceptance_criteria": [
+        "32 selected native final folios and actual artifact receipts",
+        "Final independent copy, character, mobile, technical and publication fidelity QA",
+        "Commissioner acceptance and publication manifest"
+      ],
+      "evidence": [],
+      "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "next_action": "Only after pilot and certified outcomes: render selected branch folios and assemble, no release until all gates.",
+      "aliases": [
+        "week 15.2 render and release"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
     {
       "task_id": "CHAR-PORT-001",
       "title": "Recover and identity-map current Twelve character references",
@@ -536,30 +1175,32 @@
         {
           "type": "program",
           "ref": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
-          "status": "PROPOSED",
-          "note": "Architecture and lifecycle proposed in PR #130; not ratified or released."
+          "status": "PENDING",
+          "note": "Architecture and lifecycle proposed in PR #130; not ratified or released. Legacy status PROPOSED preserved semantically; normalized to canonical schema only."
         },
         {
           "type": "issue",
           "ref": "https://github.com/jakekaloper-hub/schemin-26/issues/129",
-          "status": "OPEN"
+          "status": "PENDING",
+          "note": "Legacy status OPEN preserved semantically; normalized to canonical schema only."
         },
         {
           "type": "pull_request",
           "ref": "https://github.com/jakekaloper-hub/schemin-26/pull/130",
-          "status": "OPEN"
+          "status": "PENDING",
+          "note": "Legacy status OPEN preserved semantically; normalized to canonical schema only."
         },
         {
           "type": "method_lens_review",
           "ref": "living-novel/migrations/TWELVE_PRINCIPAL_POV_SEVEN_LENS_CHALLENGE_2026-10-07.md",
-          "status": "ADVISORY_ONLY",
-          "note": "Internal method-lens prototype; does not satisfy Full Seven council acceptance."
+          "status": "OBSERVED",
+          "note": "Internal method-lens prototype; does not satisfy Full Seven council acceptance. Legacy status ADVISORY_ONLY preserved semantically; normalized to canonical schema only."
         },
         {
           "type": "provider_snapshot",
           "ref": "living-novel/migrations/TWELVE_PRINCIPAL_POV_PHASE0_CENSUS_2026-10-07.md",
-          "status": "CORROBORATING_ONLY",
-          "note": "Flaim ESPN Week 4 values and winner fields match published totals; no explicit aggregate DECIDED finality field returned."
+          "status": "OBSERVED",
+          "note": "Flaim ESPN Week 4 values and winner fields match published totals; no explicit aggregate DECIDED finality field returned. Legacy status CORROBORATING_ONLY preserved semantically; normalized to canonical schema only."
         }
       ],
       "source_authority": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
@@ -939,7 +1580,320 @@
       ],
       "supersedes": [],
       "superseded_by": null
+    },
+    {
+      "task_id": "FULL_SEVEN_ARCHITECTURE_REVIEW",
+      "title": "Full Seven architecture review",
+      "project": "Schemin '26 Living Novel",
+      "program": "Twelve-principal POV Migration",
+      "roadmap": "Founder-directed Twelve-principal POV migration",
+      "phase": "Existing external novel blocker",
+      "milestone": "Full Seven architecture review",
+      "workstream": "Existing external novel blocker",
+      "owner": "the_architect",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [],
+      "blocked_by": [],
+      "blocks": [
+        "NOVEL-POV-MIG-001"
+      ],
+      "acceptance_criteria": [
+        "Full Seven published-method review and internal challenge authority evidence"
+      ],
+      "evidence": [
+        {
+          "type": "existing_blocker",
+          "ref": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+          "status": "PENDING",
+          "note": "No completion evidence checked in Week 15 audit; retains the original open blocker."
+        }
+      ],
+      "source_authority": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+      "next_action": "Retain unresolved blocker; route to original novel authority separately; no extra work authorized in Week 15 maintenance.",
+      "aliases": [],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MANNING_EL_NINO_CANON_GATE",
+      "title": "Manning / El Niño identity gate",
+      "project": "Schemin '26 Living Novel",
+      "program": "Twelve-principal POV Migration",
+      "roadmap": "Founder-directed Twelve-principal POV migration",
+      "phase": "Existing external novel blocker",
+      "milestone": "Manning / El Niño identity gate",
+      "workstream": "Existing external novel blocker",
+      "owner": "the_librarian",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [],
+      "blocked_by": [],
+      "blocks": [
+        "NOVEL-POV-MIG-001"
+      ],
+      "acceptance_criteria": [
+        "Character Director, World Architect and Umpire approvals of identity/path"
+      ],
+      "evidence": [
+        {
+          "type": "existing_blocker",
+          "ref": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+          "status": "PENDING",
+          "note": "No approval inferred; existing novel blocker."
+        }
+      ],
+      "source_authority": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+      "next_action": "Retain unresolved blocker; route to original novel authority separately; no extra work authorized in Week 15 maintenance.",
+      "aliases": [],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "EXACT_BYTE_HARD_CANON_MIGRATION_APPROVAL",
+      "title": "Exact-byte hard-canon migration approval",
+      "project": "Schemin '26 Living Novel",
+      "program": "Twelve-principal POV Migration",
+      "roadmap": "Founder-directed Twelve-principal POV migration",
+      "phase": "Existing external novel blocker",
+      "milestone": "Exact-byte hard-canon migration approval",
+      "workstream": "Existing external novel blocker",
+      "owner": "the_commissioner",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [],
+      "blocked_by": [],
+      "blocks": [
+        "NOVEL-POV-MIG-001"
+      ],
+      "acceptance_criteria": [
+        "Approved exact-byte canon transactions and receipts"
+      ],
+      "evidence": [
+        {
+          "type": "existing_blocker",
+          "ref": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+          "status": "PENDING",
+          "note": "No canon change or approval in Week 15 maintenance."
+        }
+      ],
+      "source_authority": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+      "next_action": "Retain unresolved blocker; route to original novel authority separately; no extra work authorized in Week 15 maintenance.",
+      "aliases": [],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "WEEK_4_PROVIDER_FINALITY_FOR_CHAPTER_IV",
+      "title": "Week 4 provider finality for Chapter IV",
+      "project": "Schemin '26 Living Novel",
+      "program": "Twelve-principal POV Migration",
+      "roadmap": "Founder-directed Twelve-principal POV migration",
+      "phase": "Existing external novel blocker",
+      "milestone": "Week 4 provider finality for Chapter IV",
+      "workstream": "Existing external novel blocker",
+      "owner": "the_scout",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-18",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [],
+      "blocked_by": [],
+      "blocks": [
+        "NOVEL-POV-MIG-001"
+      ],
+      "acceptance_criteria": [
+        "Provider-final Week 4 evidence relevant to Chapter IV"
+      ],
+      "evidence": [
+        {
+          "type": "existing_blocker",
+          "ref": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+          "status": "PENDING",
+          "note": "No fresh Week 4 result lookup; historic blocker preserved."
+        }
+      ],
+      "source_authority": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+      "next_action": "Retain unresolved blocker; route to original novel authority separately; no extra work authorized in Week 15 maintenance.",
+      "aliases": [],
+      "supersedes": [],
+      "superseded_by": null
     }
   ],
-  "history": []
+  "history": [
+    {
+      "task_id": "MEMO-W15-101",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/opening-night/OPENING_PRODUCTION_RESET.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-102",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "WAITING_EXTERNAL",
+      "source": "memo-os/week-15/_INDEX.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-103",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/opening-night/OPENING_PRODUCTION_RESET.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-201",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_01_SOURCE_RECONCILIATION_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-202",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_02_TOURNAMENT_LOCATION_AUTHORITY_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-203",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_03_INKLINGS_COMBAT_MANUSCRIPT_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-204",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_04_PREPRODUCTION_READER_BOARD_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-205",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_05_PRODUCTION_PREFLIGHT_BOARD_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-206",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-207",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "READY",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-208",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-209",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-210",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-211",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "NOT_STARTED",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "MEMO-W15-212",
+      "at": "2026-12-18",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "NOT_STARTED",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "note": "Registered existing verified stage or genuine outstanding task on Dec18; not a synthetic prior transition or approval."
+    },
+    {
+      "task_id": "NOVEL-POV-MIG-001",
+      "at": "2026-12-18",
+      "event": "SCHEMA_NORMALIZATION_ONLY",
+      "to": "IN_PROGRESS",
+      "source": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+      "note": "5 legacy evidence enums normalized with previous labels retained in notes; 4 formerly dangling blockers registered as unresolved records; no substantive novel change."
+    },
+    {
+      "task_id": "FULL_SEVEN_ARCHITECTURE_REVIEW",
+      "at": "2026-12-18",
+      "event": "EXISTING_BLOCKER_REFERENCE_RECONCILED",
+      "to": "WAITING_EXTERNAL",
+      "source": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+      "note": "Previously referenced external blocker now has a durable unresolved task record; no acceptance."
+    },
+    {
+      "task_id": "MANNING_EL_NINO_CANON_GATE",
+      "at": "2026-12-18",
+      "event": "EXISTING_BLOCKER_REFERENCE_RECONCILED",
+      "to": "WAITING_EXTERNAL",
+      "source": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+      "note": "Previously referenced external blocker now has a durable unresolved task record; no acceptance."
+    },
+    {
+      "task_id": "EXACT_BYTE_HARD_CANON_MIGRATION_APPROVAL",
+      "at": "2026-12-18",
+      "event": "EXISTING_BLOCKER_REFERENCE_RECONCILED",
+      "to": "WAITING_EXTERNAL",
+      "source": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+      "note": "Previously referenced external blocker now has a durable unresolved task record; no acceptance."
+    },
+    {
+      "task_id": "WEEK_4_PROVIDER_FINALITY_FOR_CHAPTER_IV",
+      "at": "2026-12-18",
+      "event": "EXISTING_BLOCKER_REFERENCE_RECONCILED",
+      "to": "WAITING_EXTERNAL",
+      "source": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
+      "note": "Previously referenced external blocker now has a durable unresolved task record; no acceptance."
+    }
+  ]
 }

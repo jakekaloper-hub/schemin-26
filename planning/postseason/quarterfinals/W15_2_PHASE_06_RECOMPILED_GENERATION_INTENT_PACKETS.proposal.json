@@ -13083,9 +13083,35 @@
     }
   ],
   "candidate_structural_validator": {
-    "status": "PENDING_FRESH_INDEPENDENT_PHASE06_READBACK",
+    "status": "PASS_STRUCTURAL_COPY_TYPOGRAPHY_ONLY_RENDER_HELD",
     "prior": "Phase05 2 PREVIS_READY/36 HOLD; all 38 still no actual run.",
-    "render_true": 0
+    "render_true": 0,
+    "audited_commit": "aba5db94181778dcff08b812fcdace825fa20945",
+    "audited_intent_blob": "a218bf162490f0080253a43de687375a3dee20ab",
+    "independent_umpire_assertions": {
+      "passed": 725,
+      "total": 725
+    },
+    "root_assertions": {
+      "passed": 311,
+      "total": 311
+    },
+    "creative_dna_deficiencies": 0,
+    "measured_typography": {
+      "passed": 38,
+      "total": 38
+    },
+    "scene_preflight": {
+      "PREVIS_READY": 2,
+      "HOLD": 36,
+      "can_render": 0
+    },
+    "evidence": {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "blob_sha": "3e03bb5ce8046a29707dcada8fb154b74cbea14e",
+      "commit": "9dec05cd418b215e423d44a2e3bb0889931ed657"
+    },
+    "scope": "Recorded independent readback of exact previous content. This correction changes top-level reporting only, no per-treatment content/guard, expected or actual mount, result, authority, or release eligibility."
   },
   "phase06": {
     "approved_jordan_commit": "c55ef79f3c11240c79aba0101d5e4487e9d15dfa",
@@ -13173,7 +13199,7 @@
       "pitts_w14_limitation": "Accepted seated P010/P011 confirm upper-body identity not legs. W15.1 coil forbidden."
     },
     "atlas_visual_scope": "Candidate reversible prep only: 90 references / 44 unique, no missing/explicit restricted class, role-scoped access not authorized.",
-    "type_measurement_scope": "10 changed treatment copy measured on actual 48px DejaVuSans & 76px Playfair at 936px usable width; all 38 to be independently rechecked. Actual raster QA pending.",
+    "type_measurement_scope": "10 revised copies remeasured; independent Umpire reproduced 38/38 actual Pillow 48px DejaVuSans / 76px Playfair at 936px usable width. Exact audit at aba5db94181778dcff08b812fcdace825fa20945; actual raster/mobile QA remains pending.",
     "actual_folio_jobs": 0
   }
 }
