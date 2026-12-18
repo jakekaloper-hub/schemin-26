@@ -1,0 +1,732 @@
+{
+  "schema": "schemin.memo.w15.2.owner_feedback.amendment.v1",
+  "date": "2026-12-18",
+  "status": "INTEGRATED_EDITORIAL_DELTA_PENDING_RECOMPILE_QA_AND_APPROVAL",
+  "baseline_commit": "178a5ca432f18c6fb9d660f70cfff8d203b8f5f9",
+  "base_contract": {
+    "path": "planning/postseason/quarterfinals/W15_2_PHASE_04_MEMO_PAGE_CONTRACTS.proposal.json",
+    "blob_sha": "1e47cb0bd5782ef60b6e6b07c2e97e5ca02e5b7e"
+  },
+  "base_intents": {
+    "path": "planning/postseason/quarterfinals/W15_2_PHASE_05_GENERATION_INTENT_PACKETS.proposal.json",
+    "blob_sha": "d8763330e33b62f310d5e0437cae31acbb170268"
+  },
+  "intake": {
+    "channel": "Founder relay and owner group-message screenshot; private raw message not published",
+    "screenshot_sha256": "ca4d843bde9e21e2031bba73b1ce56156f96a3567df203b9b1ef0dad51af7cfa",
+    "new_substantive_owners": 0,
+    "substantive_owner_count": 5,
+    "open": [
+      "Phillip Pitts",
+      "Wilson Look"
+    ],
+    "notes": [
+      {
+        "owner": "Austin Byars",
+        "team": "His Majesty’s Blood",
+        "intent": "Imperial spectator persona, theatrical execution demands and approval/disapproval hand gestures; bye only, no real authority over the contest."
+      },
+      {
+        "owner": "Jordan Hollingshead",
+        "team": "Slob on my Dobb",
+        "intent": "Both possible winners refuse the champion’s asserted approval; preserve conditional golden throne/plunger or rear-costume dart comedy."
+      },
+      {
+        "owner": "Ben Whipple",
+        "team": "Seven Deadly Chins",
+        "intent": "He considers the champion over-serious; proposes joining Duckhook in the shared aim of dethroning HMB. Remains patient brick wall; prior duel mechanics stay intact."
+      },
+      {
+        "owner": "Zach Wilson",
+        "team": "Dr. Duckhook",
+        "intent": "The greater good is that one of the two defeats HMB. Distinct from Wilson Look, whose input remains open."
+      }
+    ],
+    "interpretation": "Treat Whipple’s table-top phrasing as a shared figurative dethroning objective; no literal physical attack on bye spectator, no guarantee of next-round opponent. All replacement dialogue is original fictional character manuscript, not verbatim owner quotations. Proposed defiance at Saltwind and beach is editorial inference, not new Pitts/Look consent."
+  },
+  "scope": {
+    "reader_slots": 32,
+    "treatments": 38,
+    "shared_clashes": 15,
+    "alternate_finishes": 6,
+    "affected_treatments": 10,
+    "actual_results": null,
+    "official_draw": null,
+    "active_loc_promotion": false,
+    "active_generation_queue": [],
+    "actual_pngs": 0,
+    "fixed_amendment_treatments": 18,
+    "conditional_amendment_treatments": [
+      "P032"
+    ],
+    "total_reopened_treatments": 19,
+    "additional_unmodified_treatments": 19,
+    "reopened_treatment_ids": [
+      "P003",
+      "P010",
+      "P012-W11",
+      "P012-W12",
+      "P021-W5",
+      "P021-W6",
+      "P026",
+      "P030-W2",
+      "P030-W3",
+      "P031",
+      "P022",
+      "P023",
+      "P024",
+      "P025",
+      "P027",
+      "P028",
+      "P029-W2",
+      "P029-W3",
+      "P032"
+    ]
+  },
+  "patches": [
+    {
+      "treatment_id": "P003",
+      "reader_slot": 3,
+      "base_generation_intent_id": "W15.2-P003-DRAFT-V1",
+      "base_title": "The Waiting Champion",
+      "base_exact_ordered_copy": [
+        "#1 His Majesty’s Blood · BYE",
+        "“They’re playing for the right to knock on my door.”"
+      ],
+      "replacement_exact_ordered_copy": [
+        "#1 His Majesty’s Blood · BYE",
+        "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+      ],
+      "replacement_composition": "Keep the established observation-room, belt, cloak, gold eyes, burgers, P011 key, six wooden pawns and miniature open pillory. Compose an original imperial spectator tableau, arrogant raised hand and thumb-down directed at the wooden models. Speech is a theatrical demand, not a lawful order; no person restrained, no literal line of sight or broadcast technology. No crown or character redesign.",
+      "base_branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "add_candidate_feature_handles": [],
+      "add_character_packet_ids": [],
+      "add_characters_present": [],
+      "add_owners_present": [],
+      "add_phase04_reference_requirements": [],
+      "add_phase05_reference_requirements": [],
+      "add_source_subshots": [],
+      "copy_words": 23,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    },
+    {
+      "treatment_id": "P010",
+      "reader_slot": 10,
+      "base_generation_intent_id": "W15.2-P010-DRAFT-V1",
+      "base_title": "The Last Yard",
+      "base_exact_ordered_copy": [
+        "Both reach the final marker. Neither yields."
+      ],
+      "replacement_exact_ordered_copy": [
+        "Both reach the final marker. Neither yields.",
+        "Seven Deadly Chins: “He takes himself way too seriously.”",
+        "Dr. Duckhook: “One of us has to take him down.”",
+        "Seven Deadly Chins: “Then earn it.”"
+      ],
+      "replacement_composition": "Preserve the fifth reciprocal fight, opposed guards, both final stones parked, composed Chins, focused Duck and suspended impartial marshal flag. During a brief mutual reset, exchange a knowing look, then resume genuinely competitive action. No collusion, surrender, or fixing the match. Existing scenic fascia/practice separation and matched paths remain; neither winner implied.",
+      "base_branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+        "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM"
+      ],
+      "add_candidate_feature_handles": [],
+      "add_character_packet_ids": [],
+      "add_characters_present": [],
+      "add_owners_present": [],
+      "add_phase04_reference_requirements": [],
+      "add_phase05_reference_requirements": [],
+      "add_source_subshots": [],
+      "copy_words": 32,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    },
+    {
+      "treatment_id": "P012-W11",
+      "reader_slot": 12,
+      "base_generation_intent_id": "W15.2-P012-W11-DRAFT-V1",
+      "base_title": "He Wanted Duck",
+      "base_exact_ordered_copy": [
+        "Seven Deadly Chins: “I told you. I’ve got all day.”",
+        "Dr. Duckhook: “Fair enough. See you on the practice green.”"
+      ],
+      "replacement_exact_ordered_copy": [
+        "Seven Deadly Chins: “I told you. I’ve got all day.”",
+        "Dr. Duckhook: “Fair enough. Now give the king something to worry about.”",
+        "Seven Deadly Chins: “That’s the plan.”"
+      ],
+      "replacement_composition": "Keep the public result court, hand lift for certified Chins, composed upright Duck, putter/hat tip, recovery and sourced result strip. Duck offers sporting respect and a common anti-champion purpose after the result. No actual future pairing or attack on HMB. Optional green memory inset omitted unless separately approved.",
+      "base_branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "11",
+        "actual_outcome": null,
+        "paired_treatment": "P011-W11",
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+        "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+        "CAND-POST-IRON-QUARRY::HISTORY_RECESS",
+        "CAND-POST-IRON-QUARRY::RECOVERY_BAY"
+      ],
+      "add_candidate_feature_handles": [],
+      "add_character_packet_ids": [],
+      "add_characters_present": [],
+      "add_owners_present": [],
+      "add_phase04_reference_requirements": [],
+      "add_phase05_reference_requirements": [],
+      "add_source_subshots": [],
+      "copy_words": 28,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    },
+    {
+      "treatment_id": "P012-W12",
+      "reader_slot": 12,
+      "base_generation_intent_id": "W15.2-P012-W12-DRAFT-V1",
+      "base_title": "The Short Ones Count",
+      "base_exact_ordered_copy": [
+        "Dr. Duckhook: “The short ones count the same.”"
+      ],
+      "replacement_exact_ordered_copy": [
+        "Dr. Duckhook: “The short ones count the same.”",
+        "Seven Deadly Chins: “Now give the king something to worry about.”",
+        "Dr. Duckhook: “Gladly.”"
+      ],
+      "replacement_composition": "Keep equivalent public result court victory framing: certified Duck hat tip/putter lift, upright Chins calm nod and mutual respect, source score strip and recovery. Common aim to dethrone HMB; no actual future pairing or physical involvement. Optional prior green inset only if separately approved.",
+      "base_branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "12",
+        "actual_outcome": null,
+        "paired_treatment": "P011-W12",
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+        "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+        "CAND-POST-IRON-QUARRY::HISTORY_RECESS",
+        "CAND-POST-IRON-QUARRY::RECOVERY_BAY"
+      ],
+      "add_candidate_feature_handles": [],
+      "add_character_packet_ids": [],
+      "add_characters_present": [],
+      "add_owners_present": [],
+      "add_phase04_reference_requirements": [],
+      "add_phase05_reference_requirements": [],
+      "add_source_subshots": [],
+      "copy_words": 22,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    },
+    {
+      "treatment_id": "P021-W5",
+      "reader_slot": 21,
+      "base_generation_intent_id": "W15.2-P021-W5-DRAFT-V1",
+      "base_title": "The Last Chapter",
+      "base_exact_ordered_copy": [
+        "Three Dreaded Snake: “Don't mistake a page for the last chapter.”",
+        "Both leave the ring standing."
+      ],
+      "replacement_exact_ordered_copy": [
+        "Three Dreaded Snake: “Don't mistake a page for the last chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "replacement_composition": "Keep source public loggia, D0nkey K0ng cape/axe/book and full four-hoof proof, Pitts exactly three heads on two-legged humanoid body retrieves trident/rock. Neutral narrator frames their nonlethal departure as refusal of imagined imperial authority, without attributing a pact or feedback to either owner. No HMB cameo added.",
+      "base_branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "5",
+        "actual_outcome": null,
+        "paired_treatment": "P020-W5",
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "CAND-POST-SALTWIND::RESULT_LOGGIA",
+        "CAND-POST-SALTWIND::RECOVERY_BAY"
+      ],
+      "add_candidate_feature_handles": [],
+      "add_character_packet_ids": [],
+      "add_characters_present": [],
+      "add_owners_present": [],
+      "add_phase04_reference_requirements": [],
+      "add_phase05_reference_requirements": [],
+      "add_source_subshots": [],
+      "copy_words": 22,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    },
+    {
+      "treatment_id": "P021-W6",
+      "reader_slot": 21,
+      "base_generation_intent_id": "W15.2-P021-W6-DRAFT-V1",
+      "base_title": "A New Chapter",
+      "base_exact_ordered_copy": [
+        "D0nkey K0ng: “I'll bring a new chapter.”",
+        "Both leave the ring standing."
+      ],
+      "replacement_exact_ordered_copy": [
+        "D0nkey K0ng: “I'll bring a new chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "replacement_composition": "Keep source public loggia, Wilson four hooves/book; Pitts three heads/two legs/trident/rock and postcert emblem only. Neutral narration mirrors W5; no new owner dialogue/pact or HMB cameo. Exact score strip and protected recovery.",
+      "base_branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "6",
+        "actual_outcome": null,
+        "paired_treatment": "P020-W6",
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "CAND-POST-SALTWIND::RESULT_LOGGIA",
+        "CAND-POST-SALTWIND::RECOVERY_BAY"
+      ],
+      "add_candidate_feature_handles": [],
+      "add_character_packet_ids": [],
+      "add_characters_present": [],
+      "add_owners_present": [],
+      "add_phase04_reference_requirements": [],
+      "add_phase05_reference_requirements": [],
+      "add_source_subshots": [],
+      "copy_words": 18,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    },
+    {
+      "treatment_id": "P026",
+      "reader_slot": 26,
+      "base_generation_intent_id": "W15.2-P026-DRAFT-V1",
+      "base_title": "Remember September?",
+      "base_exact_ordered_copy": [
+        "Red Leopards: “Remember September?”",
+        "Slob on my Dobb: “You remember the last week?”",
+        "Red Leopards: “I remember both.”",
+        "His Majesty’s Blood: “Give the pawn a water sentence.”",
+        "The wooden pawn, not a contender."
+      ],
+      "replacement_exact_ordered_copy": [
+        "Red Leopards: “Remember September?”",
+        "Slob on my Dobb: “You remember the last week?”",
+        "His Majesty’s Blood: “Thumbs down! I demand an execution!”",
+        "Slob on my Dobb: “He can stick that thumb.”"
+      ],
+      "replacement_composition": "Preserve third reciprocal dry baffle clash and safe reset. Distinct editorial suite inset: HMB gestures theatrically toward inanimate pawn, miniature pillory and symbolic blue ribbon over empty model only; never enact torture. In separate arena panel Slob spits disdainfully at the empty ground away from people before both turn their backs on the notion of royal command and resume competition. No direct suite sightline, communication mechanism, actual signal, physical restraint, contact in water or real command.",
+      "base_branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "CAND-POST-BREAKWATER::BAFFLE_PLATFORM",
+        "CAND-POST-BREAKWATER::DRY_COURT",
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "add_candidate_feature_handles": [],
+      "add_character_packet_ids": [],
+      "add_characters_present": [],
+      "add_owners_present": [],
+      "add_phase04_reference_requirements": [],
+      "add_phase05_reference_requirements": [],
+      "add_source_subshots": [],
+      "copy_words": 31,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    },
+    {
+      "treatment_id": "P030-W2",
+      "reader_slot": 30,
+      "base_generation_intent_id": "W15.2-P030-W2-DRAFT-V1",
+      "base_title": "Occupied",
+      "base_exact_ordered_copy": [
+        "Red Leopards: “Occupied.”",
+        "Slob on my Dobb: “You better leave the seat up.”",
+        "Slob on my Dobb: “Pack the bag. Leave the darts.”",
+        "Red Leopards: “Safe travels.”"
+      ],
+      "replacement_exact_ordered_copy": [
+        "Red Leopards: “Keep your thumb, Your Majesty. Occupied.”",
+        "Slob on my Dobb: “Pack the bag. Leave the darts.”",
+        "Red Leopards: “Safe travels.”"
+      ],
+      "replacement_composition": "After certified Red finish, separate editorial suite inset shows HMB giving an approving thumbs-up with smug imperial expression; Red ignores the bid for credit, claims gilded scenic bathroom and turns occupied sign. Public result hand raised by neutral official, Slob intact packs out with bag/towel and exaggerated brightly colored dart-shaped costume decorations on detachable rear Ole Miss patch (not skin, no firing at anyone). Maintain plunger on separate plaque. Remove patch before P032. No real signal, sightline, or literal body injury.",
+      "base_branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "2",
+        "actual_outcome": null,
+        "paired_treatment": "P029-W2",
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "CAND-POST-BREAKWATER::DRY_COURT",
+        "CAND-POST-BREAKWATER::RESULT_LOGGIA",
+        "CAND-POST-BREAKWATER::HISTORY_RECESS",
+        "CAND-POST-BREAKWATER::RECOVERY_BAY"
+      ],
+      "add_candidate_feature_handles": [
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "add_character_packet_ids": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "add_characters_present": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "add_owners_present": [
+        "Austin Byars"
+      ],
+      "add_phase04_reference_requirements": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "expected_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "expected_filename": "IMG_2179.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "NO_FRESH_MOUNT_PROOF"
+        }
+      ],
+      "add_phase05_reference_requirements": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "filename": "IMG_2179.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        }
+      ],
+      "add_source_subshots": [
+        "HMB-OBS-01",
+        "HMB-OBS-02"
+      ],
+      "copy_words": 22,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    },
+    {
+      "treatment_id": "P030-W3",
+      "reader_slot": 30,
+      "base_generation_intent_id": "W15.2-P030-W3-DRAFT-V1",
+      "base_title": "Championship Dreams: Flushed",
+      "base_exact_ordered_copy": [
+        "A theatrical ribbon swirl. The plunger pops free. Red Leopards walks out unharmed.",
+        "Slob on my Dobb: “Championship dreams: flushed.”",
+        "Red Leopards: “Next year we’re doing this on a bouncy castle.”"
+      ],
+      "replacement_exact_ordered_copy": [
+        "The plunger pops free. Red Leopards walks out unharmed.",
+        "Slob on my Dobb: “Keep your thumb. Championship dreams: flushed.”",
+        "Red Leopards: “Next year we’re doing this on a bouncy castle.”"
+      ],
+      "replacement_composition": "After certified Slob finish, separate suite thumbs-up editorial inset; Slob rejects HMB’s imagined blessing. Preserve disconnected cartoon mascot golden scenic throne gag, plunger disk and theatrical ribbon swirl. Actual Red walks upright intact out of open scenic set, no actual head impact, entrapment or plumbing. Slob takes neutral public victory recognition, score strip preserved. No real signal, sightline, or literal punishment.",
+      "base_branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "3",
+        "actual_outcome": null,
+        "paired_treatment": "P029-W3",
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "CAND-POST-BREAKWATER::DRY_COURT",
+        "CAND-POST-BREAKWATER::RESULT_LOGGIA",
+        "CAND-POST-BREAKWATER::HISTORY_RECESS",
+        "CAND-POST-BREAKWATER::RECOVERY_BAY"
+      ],
+      "add_candidate_feature_handles": [
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "add_character_packet_ids": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "add_characters_present": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "add_owners_present": [
+        "Austin Byars"
+      ],
+      "add_phase04_reference_requirements": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "expected_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "expected_filename": "IMG_2179.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "NO_FRESH_MOUNT_PROOF"
+        }
+      ],
+      "add_phase05_reference_requirements": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+          "filename": "IMG_2179.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        }
+      ],
+      "add_source_subshots": [
+        "HMB-OBS-01",
+        "HMB-OBS-02"
+      ],
+      "copy_words": 30,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    },
+    {
+      "treatment_id": "P031",
+      "reader_slot": 31,
+      "base_generation_intent_id": "W15.2-P031-DRAFT-V1",
+      "base_title": "The Beach Is Watching",
+      "base_exact_ordered_copy": [
+        "ObiWan Jacoby: “I remember thinking the drive there was the hard part.”",
+        "The LLC: “I’m not keeping a consolation ledger.”",
+        "Mud Dogs: “Five chairs. Anyone bring three more?”"
+      ],
+      "replacement_exact_ordered_copy": [
+        "ObiWan Jacoby: “I remember thinking the drive there was the hard part.”",
+        "The LLC: “He thinks he’s the referee now?”",
+        "Mud Dogs: “Five chairs. Anyone bring three more?”"
+      ],
+      "replacement_composition": "Keep five fixed residents only plus separate retriever, approved resort wardrobe/props and public paper herald/editorial cue; dry relaxed resort, no consolation scoreboard or live technology. A wry reaction to the imperial pageantry, not a report of actual HMB authority. No unresolved losers or outcome-dependent claims.",
+      "base_branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "base_candidate_feature_handles": [
+        "BEACH_PAVILIONS::COMMON_TAVERN",
+        "BEACH_PAVILIONS::COMMON_WATCH_ROOM",
+        "BEACH_PAVILIONS::DINING_TERRACE",
+        "BEACH_PAVILIONS::CABANA_ROW"
+      ],
+      "add_candidate_feature_handles": [],
+      "add_character_packet_ids": [],
+      "add_characters_present": [],
+      "add_owners_present": [],
+      "add_phase04_reference_requirements": [],
+      "add_phase05_reference_requirements": [],
+      "add_source_subshots": [],
+      "copy_words": 28,
+      "copy_word_limit": 65,
+      "status": "REOPENED_CANDIDATE_REQUIRES_RECOMPILE_AND_INDEPENDENT_PREFLIGHT",
+      "render_authorized": false,
+      "actual_mounts": [],
+      "actual_result": null
+    }
+  ],
+  "compilation_contract": [
+    "For affected treatments, replace Phase04 proposed_exact_copy and camera_and_composition.exact_editorial_brief. Update source words, cast/reference requirements and feature/subshot lists using explicit additions only. Never change branch guard, result strip, anatomy, challenge, location identity or outcome logic.",
+    "For Phase05 corresponding packet, rebuild text_policy source/visible strings, exact copy zones, composition, scene_specific_refinement, blocking/camera/story intent and draft_prompt from delta; propagate added HMB cast/source and candidate feature if specified, keeping reference arrays aligned, actual receipt null. Update creative DNA and scene-direction projections and regenerate text fit. Old packet must not be submitted or mistaken for the revised brief.",
+    "Rerun contract, text-layout, independent Umpire, source/mount and candidate Atlas/World-Tech gates. Preserve original Phase04/05 receipts; the 19 unaffected treatment drafts remain intact; all 38 are no-render until applicable gates cleared.",
+    "For all Jordan fixed IDs and P032 only if selected, refresh character registry semantic lock/temporal canon reference to latest overlay and all dependent Phase04/05 text, negative locks, costume and source projections; maintain existing original source hash but require approved current candidate, never treat historic beard as an acceptable appearance. Keep original phase evidence immutable."
+  ],
+  "truth_gate": {
+    "league": "ESPN:football:1417621",
+    "season": 2026,
+    "matchup_period": 15,
+    "round": "QF",
+    "certified_results": null,
+    "pairing_payload_sha256": "1525c26269fa6dd85dbef6581ecb53c8067bc8d4472410115fa269b1b9538935",
+    "fixture_teams": {
+      "86": [
+        "11",
+        "12"
+      ],
+      "87": [
+        "5",
+        "6"
+      ],
+      "88": [
+        "2",
+        "3"
+      ]
+    },
+    "rule": "Require independently trusted final provider evidence, pairing/league/date and unique one-of-two winner; choose both corresponding P11–12/P20–21/P29–30 treatments atomically, never mix. Nonfinal, conflicting, missing or outside fixture evidence holds. P32 only if all three valid, distinct losers; HMB team8 never selected. No alternative rendered in this phase.",
+    "truth_table": [
+      {
+        "certified_winners": [
+          "11",
+          "5",
+          "2"
+        ],
+        "eliminated_arrivals": [
+          "12",
+          "6",
+          "3"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "11",
+          "5",
+          "3"
+        ],
+        "eliminated_arrivals": [
+          "12",
+          "6",
+          "2"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "11",
+          "6",
+          "2"
+        ],
+        "eliminated_arrivals": [
+          "12",
+          "5",
+          "3"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "11",
+          "6",
+          "3"
+        ],
+        "eliminated_arrivals": [
+          "12",
+          "5",
+          "2"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "12",
+          "5",
+          "2"
+        ],
+        "eliminated_arrivals": [
+          "11",
+          "6",
+          "3"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "12",
+          "5",
+          "3"
+        ],
+        "eliminated_arrivals": [
+          "11",
+          "6",
+          "2"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "12",
+          "6",
+          "2"
+        ],
+        "eliminated_arrivals": [
+          "11",
+          "5",
+          "3"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "12",
+          "6",
+          "3"
+        ],
+        "eliminated_arrivals": [
+          "11",
+          "5",
+          "2"
+        ],
+        "resolve_to_one_integrated_P032": true
+      }
+    ]
+  },
+  "publication_guard": "HMB is the bye spectator, not a referee, entrant or executioner. Demands/gestures are nonbinding and fictional; no death, enacted torture, actual targeted darts, graphic injury, unsafe real-life choreography, invented live transmission or actual championship result. Any new owner feedback may reopen dependent folios only.",
+  "character_amendment": {
+    "owner": "Jordan Hollingshead",
+    "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+    "source_overlay": {
+      "path": "canon/characters/CHAR-JORDAN-HOLLINGSHEAD/PLAYOFF_ISLAND_2026.json",
+      "commit": "044e3a02bc56a3115732437d0a3b275728389b27",
+      "blob_sha": "7e145ed9285b20c93c5b0518ee878c996fa91a4b"
+    },
+    "change": "Clean-shaven cheeks/jaw/chin, prominent thick symmetrical curled handlebar mustache only. No other facial hair.",
+    "preserve": "Existing character anatomy, shaggy hair/head silhouette, face identity, ancient spiked armor, Ole Miss red/navy, shades/headband, jeweled Royal Golden Plunger, no UGA.",
+    "fixed_treatment_ids": [
+      "P022",
+      "P023",
+      "P024",
+      "P025",
+      "P026",
+      "P027",
+      "P028",
+      "P029-W2",
+      "P029-W3",
+      "P030-W2",
+      "P030-W3"
+    ],
+    "conditional_treatment_id": "P032",
+    "conditional_rule": "Only if certified loser selection includes Jordan; retain new mustache in beach costume and remove scenic dart patch.",
+    "prior_reference": "Existing older bearded registered JPEG remains historical identity anchor; do not rebind or submit legacy beard as final. Current visual candidate, exact identity/reference and actual mount review pending.",
+    "previously_accepted_week15_1": "Untouched; do not automatically rewrite previously accepted output."
+  }
+}
