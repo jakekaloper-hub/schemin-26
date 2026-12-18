@@ -57,10 +57,10 @@
       "owner": "the_librarian",
       "reviewer": "the_umpire",
       "priority": "P0",
-      "status": "WAITING_EXTERNAL",
+      "status": "COMPLETE",
       "created_at": "2026-12-18",
-      "started_at": null,
-      "completed_at": null,
+      "started_at": "2026-12-18",
+      "completed_at": "2026-12-18",
       "dependencies": [
         "MEMO-W15-101"
       ],
@@ -77,10 +77,16 @@
           "ref": "planning/postseason/opening-night/OPENING_PRODUCTION_RESET.md",
           "status": "PARTIAL",
           "note": "Exact Library PDF recovered; Mac receipt differs; no new corrected-edition acceptance or tracked folio binaries."
+        },
+        {
+          "type": "legacy_reader_custody",
+          "ref": "archive/publications/2026/week-15/LEGACY_READER_CUSTODY_2026-12-18.md",
+          "status": "PASS",
+          "note": "Founder authorized exact legacy reader archival. LFS upload and independent empty-cache readback 36,537,943 bytes SHA-256 match, cmp PASS. No native master, fresh corrected-edition release acceptance or ceremony draw implied."
         }
       ],
       "source_authority": "memo-os/week-15/_INDEX.md",
-      "next_action": "Confirm which recovered reader edition is authoritative and authorize publication/storage of exact bytes; no automatic native rebuild.",
+      "next_action": "Bounded legacy reader custody complete; do not regenerate or distribute without separate release gates. Native master recovery remains unresolved and separate.",
       "aliases": [
         "week 15.1 corrected reader",
         "opening edition custody"
@@ -426,10 +432,16 @@
           "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
           "status": "OBSERVED",
           "note": "Evidence and candidate scope present; all 38 held."
+        },
+        {
+          "type": "creative_continuation_amendment",
+          "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_BOARD_2026-12-18.md",
+          "status": "OBSERVED",
+          "note": "Reversible storyline source amendment 36/38 treatments; all 12 pairing-only; both branches preserved, no full recompile or role/approval signoff yet."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Resume here: prepare bounded approval decisions, leave both result alternatives and owner slots open; no actual rendering.",
+      "next_action": "Compile 36-treatment continuation overlay into versioned Phase06 candidate; compare base, run validators and independent Umpire review, prepare scoped source/Atlas/World-Tech decisions. Preserve both alternatives and owner slots; no rendering.",
       "aliases": [
         "week 15.2",
         "week 15 quarterfinals",
@@ -1894,6 +1906,30 @@
       "to": "WAITING_EXTERNAL",
       "source": "living-novel/migrations/TWELVE_PRINCIPAL_POV_MIGRATION_PROGRAM_V1.md",
       "note": "Previously referenced external blocker now has a durable unresolved task record; no acceptance."
+    },
+    {
+      "task_id": "MEMO-W15-207",
+      "at": "2026-12-18",
+      "event": "CONTINUATION_AMENDMENT_DRAFTED",
+      "to": "READY",
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_BOARD_2026-12-18.md",
+      "note": "Founder-authorized creative/schedule expansion; actual results, renderer and scoped approvals held."
+    },
+    {
+      "task_id": "MEMO-W15-102",
+      "at": "2026-12-18",
+      "event": "LEGACY_READER_STORAGE_AUTHORIZED",
+      "to": "WAITING_EXTERNAL",
+      "source": "memo-os/week-15/_INDEX.md",
+      "note": "Exact recovered Library reader GitHub archive authorized; byte transfer and independent remote evidence not yet complete."
+    },
+    {
+      "task_id": "MEMO-W15-102",
+      "at": "2026-12-18",
+      "event": "LEGACY_READER_CUSTODY_VERIFIED",
+      "to": "COMPLETE",
+      "source": "archive/publications/2026/week-15/LEGACY_READER_CUSTODY_2026-12-18.md",
+      "note": "Exact remote GitHub LFS object verified independently; archived as corrected legacy reader, not new native or publication acceptance."
     }
   ]
 }
