@@ -18,8 +18,12 @@ Week 15.2 exact audited candidate commit `aba5db94181778dcff08b812fcdace825fa209
 
 ## Branch handoff and protection
 - Main is default and diverged from the candidate branch (review baseline: 297 ahead/6 behind; 215 files); not a safe direct merge. Existing opening PR #355 open draft, unmerged, base `feat/postseason-island-historical-foundation-20261118`, head `production/playoff-island-opening-20261214` at `1d538e9cd5a62f5168f166ebe34d44b679543d20` (50 commits / 31 files). Historical-foundation PR #322 is separate.
-- Quarterfinal continuation `production/week-15-quarterfinals-phase01-20261218` at audited baseline `9dec05cd418b215e423d44a2e3bb0889931ed657` was 41 commits ahead / 0 behind opening head, 23 files. Maintain a stacked draft review relative to opening branch, not main. See current comparison [opening → quarterfinal](https://github.com/jakekaloper-hub/schemin-26/compare/production/playoff-island-opening-20261214...production/week-15-quarterfinals-phase01-20261218).
+- Quarterfinal continuation `production/week-15-quarterfinals-phase01-20261218` at audited baseline `9dec05cd418b215e423d44a2e3bb0889931ed657` was 41 commits ahead / 0 behind opening head, 23 files. Stacked [draft PR #356](https://github.com/jakekaloper-hub/schemin-26/pull/356) created against the opening branch, not main; do not merge until dependency and existing merge gates close. See current comparison [opening → quarterfinal](https://github.com/jakekaloper-hub/schemin-26/compare/production/playoff-island-opening-20261214...production/week-15-quarterfinals-phase01-20261218).
 - Final integration sequence: review baseline divergence and six main-side commits with Architect, resolve foundation independently, then opening source/artifact disposition, then bounded quarterfinal changes; run existing repo/OS merge gates and main readback. No automatic squash/force/merge, release promotion or changed default branch.
+
+## Verified backend reconciliation
+
+[Backend control reconciliation receipt](BACKEND_CONTROL_RECONCILIATION_2026-12-18.md): actual pinned Core full and Week 15 registry validation PASS, 9 legacy validation errors repaired, exact alias/next-task resolution and immutable phase status evidence.
 
 ## Resumption controls
 1. Use `MEMO-W15-207` exact task ID, not old Week 4/Week 10 aliases. Phase 01–06 are registered only as completed bounded preproduction documentation with evidence.
