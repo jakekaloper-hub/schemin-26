@@ -5,6 +5,8 @@ on:
       - "living-novel/os/**"
       - "living-novel/migrations/**"
       - "living-novel/whole-book/**"
+      - "living-novel/weekly-ledger/**"
+      - "living-novel/production/season-2026-catchup/**"
       - "living-novel/consultants/**"
       - "canon/SCHEMIN_26_MASTER_CHARACTER_CANON.md"
       - "chronicles/proof-of-concept/prologue/**"
@@ -14,6 +16,8 @@ on:
       - "living-novel/os/**"
       - "living-novel/migrations/**"
       - "living-novel/whole-book/**"
+      - "living-novel/weekly-ledger/**"
+      - "living-novel/production/season-2026-catchup/**"
       - "living-novel/consultants/**"
       - "canon/SCHEMIN_26_MASTER_CHARACTER_CANON.md"
       - "chronicles/proof-of-concept/prologue/**"
@@ -56,3 +60,5 @@ jobs:
         run: python -m unittest discover -s living-novel/migrations -p "test_*.py" -v
       - name: Validate whole-book convergence
         run: python living-novel/os/evaluations/test_whole_book_convergence.py
+      - name: Validate season evidence and Week 15.2 outcome firewall
+        run: python living-novel/os/evaluations/test_season_2026_reconciliation.py
