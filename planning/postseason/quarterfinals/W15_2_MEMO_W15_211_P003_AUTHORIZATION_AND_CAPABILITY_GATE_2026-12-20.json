@@ -1,0 +1,107 @@
+{
+  "schema": "schemin.w15.2.p003_authorization_capability_adjudication.v1",
+  "date": "2026-12-20",
+  "source_commit": "b9ada81e9797dd7d974f3664a5b04dc283b463c4",
+  "prior_preflight": "planning/postseason/quarterfinals/W15_2_MEMO_W15_211_SINGLE_NATIVE_PILOT_PREFLIGHT_2026-12-20.proposal.json",
+  "user_directive": "Both equipment designs are approved. Lock them in GitHub and /bullpen resume — proceed with the P003 pilot following our Memo OS, keeping both victory scenarios open.",
+  "scope": {
+    "selected_pilot_treatment_id": "P003",
+    "intent_id": "W15.2-P003-DRAFT-V4",
+    "explicit_commissioner_pilot_scope_approved": true,
+    "production_submission_authorized_now": false,
+    "render_count_max_after_all_applicable_gates": 1,
+    "physical_world_scope": "DETACHED_NONPHYSICAL_OBSERVATION_ROOM_ONLY",
+    "authority": "Existing Commissioner authorization for nonphysical editorial staging (MEMO-W15-209); current approval is specific to P003; no new active location, actual access or World/Tech approval."
+  },
+  "verified_preflight": {
+    "master_contracts_unchanged": true,
+    "exact_copy_preserved": [
+      "PRO SCHEMIN ’26 · WEEK 15.2",
+      "P003",
+      "The Waiting Champion",
+      "#1 His Majesty’s Blood · BYE",
+      "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+    ],
+    "reference": {
+      "source_commit": "5004e638d59e88514ca017237d4ee624e6d1a30d",
+      "registered_reference_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+      "repository_path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+      "git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+      "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+      "bytes": 238145,
+      "decoded_dimensions": [
+        858,
+        1606
+      ],
+      "format": "JPEG",
+      "fresh_repository_and_registered_library_exact_bytes_match": true,
+      "library_identity_attributes_verified": true,
+      "observed_visual_reference": "Legacy low-quality screenshot-like art, black hood and armored silhouette, prominent gold championship belt, existing sword, legacy red-orange eyes; captured interface bars/icons at edges. Do not reproduce those interface artifacts. The approved 2026 postseason layer explicitly takes precedence for trophy-gold eyes, scary cloak, belt and burger tray. This is an identity anchor, not a native folio or current exact costume master; no redesign and no source supersession. Preserve current sword prop appropriately within existing noncombat suite constraints.",
+      "source_visual_review": "ADVISORY_AND_BYTE_MATCH_ONLY; formal C1 review and actual subject-bound mount remain pending.",
+      "scout_recheck": {
+        "observed_window_et": "2026-12-20 11:11–11:15 ET",
+        "league": "ESPN:football:1417621",
+        "season_year": 2026,
+        "matchup_period": 15,
+        "team_id": 8,
+        "provider_name": "His Majesty's Blood",
+        "playoff_seed": 1,
+        "regular_season_record": "10–4",
+        "provider_matchup_bracket": "WINNERS_BRACKET",
+        "away": null,
+        "winner": "UNDECIDED",
+        "standings_season_phase": "regular_season",
+        "standings_season_complete": false,
+        "interpretation": "Seed and bye cross-checked as observations from current scoreboard and standings against original pairing; standings phase discrepancy noted. No round winner or finality. Formal scoped P003 FACT_LOCK and independent role-authorization gates remain pending."
+      },
+      "actual_source_mount": null,
+      "render_authorized": false,
+      "actual_artifact": null
+    },
+    "structural_review_checks_passed": 43,
+    "observed_scores": "11:26 Eastern fresh ESPN/Flaim summary: seven fixture rows all UNDECIDED including both byes; no changes in current team totals from prior checkpoint. HMB team 8 home-only winners-bracket bye; prior current playoffSeed=1 corroborated. No final-matchup lock."
+  },
+  "capability_gate": {
+    "source": "canon/characters/renderer_capabilities_v1.json",
+    "git_blob_sha": "de3a5659ea02890057550ceb12a4f7df7fc8d03c",
+    "supporting_ledger": "canon/characters/CCCP_TASK_LEDGER_V1.md",
+    "supporting_ledger_blob_sha": "4c42709d62af89178f1901c8ce51a47dce625e68",
+    "registered_route": "CURRENT_CHATGPT_IMAGE_RENDERER",
+    "route_state": "PROVIDER_CAPABILITY_BLOCKED",
+    "negotiation_state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+    "reason": "CAPABILITY_EVIDENCE_UNPROVEN",
+    "supports_reference_images": true,
+    "provider_capability_receipt": null,
+    "provider_attachment_receipt": null,
+    "provider_mounted_sha256": null,
+    "provider_subject_binding_receipt": null,
+    "actual_mount": null,
+    "actual_tool_invocation": null,
+    "renderer_native_dimension_selector": null,
+    "native_expected_png": [
+      1080,
+      1920
+    ],
+    "no_resize_or_crop": true,
+    "disposition": "No compliant registered route established. Hashing local exact reference and passing its path to the existing host does not prove which bytes were mounted or deterministic subject binding; the renderer also does not expose explicit native geometry parameters. Do not substitute imagined receipts or silently waive policy."
+  },
+  "pending": {
+    "formal_scoped_fact_lock": "PENDING_INDEPENDENT_AUTHORITY",
+    "formal_c1": "PENDING_ACTUAL_BINDING_AND_OUTPUT_QA",
+    "compliant_renderer_capability": "BLOCKED",
+    "experimental_nonproduction_exception": "REQUESTED_NOT_RECEIVED_AS_OF_CHECKPOINT",
+    "actual_render": "NOT_SUBMITTED",
+    "release": "NOT_AUTHORIZED"
+  },
+  "truth_gate": {
+    "certified_winners": null,
+    "certified_losers": null,
+    "all_six_alternatives_retained": true,
+    "all_eight_permutations_retained": true,
+    "P032": null,
+    "render_queue": [],
+    "actual_artifact": null,
+    "release_eligible": false
+  },
+  "next_resolution": "Commissioner chooses strict capability requirement (find independently verified provider route) or explicit isolated one-image nonproduction experiment. In either case no formal receipt or production acceptance is fabricated, no resize/crop to claim native, no further jobs or release. If exception later granted, scope and result separately recorded; current formal native pilot remains held until all governing receipts can be satisfied."
+}

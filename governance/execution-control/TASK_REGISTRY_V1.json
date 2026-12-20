@@ -717,10 +717,22 @@
           "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_EXACT_GEAR_APPEARANCE_APPROVAL_2026-12-20.json",
           "status": "OBSERVED",
           "note": "User authorized proceeding with one P003 pilot following Memo OS; approval of equipment design does not waive renderer capability or native mounted hash/subject binding, fact lock and formal C1/technical gates. No other folio authorized."
+        },
+        {
+          "type": "p003_scoped_preflight_independent_gate_adjudication",
+          "ref": "planning/postseason/quarterfinals/W15_2_P003_INDEPENDENT_PILOT_GATE_ADJUDICATION_2026-12-20.json",
+          "status": "OBSERVED",
+          "note": "Independent pinned reference, scope, copy, observed fact and capability negotiation checks; all actual mounting/final signed fact/character proof and generation remain unperformed."
+        },
+        {
+          "type": "p003_renderer_capability_blocker",
+          "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_211_P003_AUTHORIZATION_AND_CAPABILITY_GATE_2026-12-20.json",
+          "status": "OBSERVED",
+          "note": "Commissioner explicitly approves one P003 pilot scope; sole registered route lacks capability/attachment/mounted SHA/subject binding receipts, native geometry not explicitly settable. Actual governed generation blocked; experimental exception requested but not granted at checkpoint."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "P003 single native pilot user scope authorized; formal source/fact/role validation and actual compliant renderer capability/mounted hash/deterministic subject binding still required. Exact gear appearance approved separately; hidden geometry/physical use and per-intent QA remain held. No outcome fact lock or generation submission by gear approval.",
+      "next_action": "Commissioner approved scoped P003 pilot; resolve capability negotiation via independently proven receipt-capable renderer or separate explicit nonpublication experimental diagnostic decision. No production route override, no fabricated receipts. Complete formal scoped fact lock, C1/output and actual mounted-byte/subject-binding evidence and native 1080×1920 one-job verification before production progression. Gear approved appearance only; all branches open.",
       "aliases": [
         "week 15.2 native png pilot"
       ],
@@ -2167,6 +2179,14 @@
       "to": "WAITING_EXTERNAL",
       "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_EXACT_GEAR_APPEARANCE_APPROVAL_2026-12-20.json",
       "note": "One P003 pilot following Memo OS; all actual execution gates remain enforceable."
+    },
+    {
+      "task_id": "MEMO-W15-211",
+      "at": "2026-12-20",
+      "event": "P003_INDEPENDENT_CAPABILITY_GATE_HELD",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_211_P003_AUTHORIZATION_AND_CAPABILITY_GATE_2026-12-20.json",
+      "note": "Actual source-bound gate negotiation unproven; proposed exception separate, not inferred."
     }
   ]
 }
