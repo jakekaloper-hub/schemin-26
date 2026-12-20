@@ -729,10 +729,22 @@
           "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_211_P003_AUTHORIZATION_AND_CAPABILITY_GATE_2026-12-20.json",
           "status": "OBSERVED",
           "note": "Commissioner explicitly approves one P003 pilot scope; sole registered route lacks capability/attachment/mounted SHA/subject binding receipts, native geometry not explicitly settable. Actual governed generation blocked; experimental exception requested but not granted at checkpoint."
+        },
+        {
+          "type": "commissioner_authorized_nonproduction_experimental_single_render",
+          "ref": "planning/postseason/quarterfinals/experimental/P003/P003_EXPERIMENTAL_GENERATION_RECEIPT_2026-12-20.json",
+          "status": "OBSERVED",
+          "note": "One experimental referenced generation authorized and submitted; actual unmodified PNG 916×1717, not native 1080×1920. Independent QA 9 PASS / 4 FAIL / 3 NOT PROVEN; fails native dimensions, text margins, thumb-down and open miniature pillory. No provider mounted hash or deterministic subject receipts. Experimental evidence only; no rerender or production acceptance."
+        },
+        {
+          "type": "independent_experimental_raster_qa",
+          "ref": "planning/postseason/quarterfinals/experimental/P003/W15_2_P003_INDEPENDENT_EXPERIMENTAL_RASTER_QA_2026-12-20.json",
+          "status": "OBSERVED",
+          "note": "Actual dimensions and exact copy/phone/character/prop visual review; 9 pass, 4 fail, 3 not proven; no production eligibility."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Commissioner approved scoped P003 pilot; resolve capability negotiation via independently proven receipt-capable renderer or separate explicit nonpublication experimental diagnostic decision. No production route override, no fabricated receipts. Complete formal scoped fact lock, C1/output and actual mounted-byte/subject-binding evidence and native 1080×1920 one-job verification before production progression. Gear approved appearance only; all branches open.",
+      "next_action": "Experimental scope exhausted; exact raw output archived. Formal native pilot still WAITING_EXTERNAL. Resolve verified compliant renderer capability/mounted hash/subject binding and exact 1080×1920 native output capability; formal C1, scoped FACT_LOCK and QA gates. If further experiment desired, obtain new scoped authorization; do not resize/crop or render further folios. Correct safe margins, thumb-down and visibly open empty miniature pillory in any future authorized attempt.",
       "aliases": [
         "week 15.2 native png pilot"
       ],
@@ -2187,6 +2199,14 @@
       "to": "WAITING_EXTERNAL",
       "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_211_P003_AUTHORIZATION_AND_CAPABILITY_GATE_2026-12-20.json",
       "note": "Actual source-bound gate negotiation unproven; proposed exception separate, not inferred."
+    },
+    {
+      "task_id": "MEMO-W15-211",
+      "at": "2026-12-20",
+      "event": "P003_AUTHORIZED_EXPERIMENT_COMPLETED_NATIVE_FAIL",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/experimental/P003/P003_EXPERIMENTAL_GENERATION_RECEIPT_2026-12-20.json",
+      "note": "One experimental output archived unchanged; formal gate not passed, no actual production queue or further render authorization."
     }
   ]
 }

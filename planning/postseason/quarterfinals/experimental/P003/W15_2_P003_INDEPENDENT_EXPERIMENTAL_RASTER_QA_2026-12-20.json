@@ -1,0 +1,137 @@
+{
+  "schema": "schemin.w15.2.experimental_raster_independent_qa.v1",
+  "review_date": "2026-12-20",
+  "review_role": "Independent Umpire / production raster observation; no character authority promotion, no release.",
+  "source": "generated_images/exec-9fdd70e6-39b1-41b6-88d5-7727bf0e1b31.png",
+  "intent_id": "W15.2-P003-DRAFT-V4",
+  "user_scope": "One experimental diagnostic image, exact approved primary reference, both victory branches open.",
+  "raster": {
+    "sha256": "286109b41afd131489b31c95624d9bdc5ddf38c3b065e44257b87592ae085b2a",
+    "bytes": 2435567,
+    "format": "PNG",
+    "mode": "RGB",
+    "dimensions": [
+      916,
+      1717
+    ],
+    "ihdr_dimensions": [
+      916,
+      1717
+    ],
+    "required_dimensions": [
+      1080,
+      1920
+    ],
+    "native_acceptance": false
+  },
+  "source_reference": {
+    "path": "sunday-resume/private-source/IMG_2179.repo.jpeg",
+    "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "expected_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "provider_mount_receipt": null
+  },
+  "prompt_sha256": "a2e4ffdc632c4ffbbb846e6ad82cd566250edb0802298b500ebbc496b1e64c3c",
+  "intent_expected_visible_copy": [
+    "PRO SCHEMIN ’26 · WEEK 15.2",
+    "P003",
+    "The Waiting Champion",
+    "#1 His Majesty’s Blood · BYE",
+    "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+  ],
+  "checks": [
+    {
+      "criterion": "PNG signature / IHDR / decode",
+      "status": "PASS",
+      "finding": "Exact source file decoded as RGB PNG; valid IHDR, PIL verification; source unchanged."
+    },
+    {
+      "criterion": "Native 1080×1920 geometry",
+      "status": "FAIL",
+      "finding": "Actual IHDR 916×1717; not 1080×1920 and not exact 9:16. No crop/resize to claim native."
+    },
+    {
+      "criterion": "Integrated original artwork and exact copy readability",
+      "status": "PASS",
+      "finding": "Single composition, five ordered visible strings visually verified exactly, no apparent added copy. OCR was noisy on ornate header and joined “I demand”; visual comparison confirmed text including spacing and punctuation."
+    },
+    {
+      "criterion": "390-pixel phone-width readability",
+      "status": "PASS",
+      "finding": "Separate non-destructive 390×731 QA preview visually legible: header, P003, title, seed/bye and quote high contrast. Not a production output and source not resized."
+    },
+    {
+      "criterion": "72px safe text margins",
+      "status": "FAIL",
+      "finding": "At actual size header top approx 35px; title left approximately 49px and right approximately 43px. Even proportional scaling of required 72px border would be near 61px horizontally and 64px vertically; text is inside canvas but fails safe-border requirement."
+    },
+    {
+      "criterion": "HMB visual resemblance / 2026 overlay",
+      "status": "PASS",
+      "finding": "Single dark hooded armored Belt Keeper, rugged dark cloak, shadowed face, large gold belt and glowing gold rather than red-orange eyes; no crown, no screenshot UI artifacts. Visual likeness only, not formal C1."
+    },
+    {
+      "criterion": "Burgers, ceremonial key, sword",
+      "status": "PASS",
+      "finding": "Burger held casually, tray of burgers in foreground, ceremonial key on tabletop, straight sword rests at right beside seat, no weapon use or injury."
+    },
+    {
+      "criterion": "Six wooden tabletop pawns",
+      "status": "PASS",
+      "finding": "Exactly six separate brown wooden game-pawn silhouettes along table."
+    },
+    {
+      "criterion": "Empty miniature pillory",
+      "status": "PASS",
+      "finding": "Miniature wooden pillory on table, no restrained person."
+    },
+    {
+      "criterion": "Open miniature pillory",
+      "status": "FAIL",
+      "finding": "Three apertures are visibly enclosed by joined upper/lower wood: pillory looks closed, not open as specifically directed. Empty and symbolic, no injury or person."
+    },
+    {
+      "criterion": "Thumb-down gesture toward only model",
+      "status": "FAIL",
+      "finding": "Lowered hand points down at tabletop with an extended finger (apparently index), not recognizable literal thumb-down. Satirical direction remains non-contact/neutral, but exact pose fails."
+    },
+    {
+      "criterion": "Detached observation-room staging",
+      "status": "PASS",
+      "finding": "Seated monumental dark wood/stone suite; no other arena vista, physical travel, other characters, crowd, screen, live media, scoreboard, opponent, visible scores or actual authority claim."
+    },
+    {
+      "criterion": "Outcome neutrality",
+      "status": "PASS",
+      "finding": "Seed #1 bye only; no outcome/crowned quarterfinal winner, no trophy victory or future matchup. Fictional quote rendered, no execution or injury."
+    },
+    {
+      "criterion": "Formal scoped FACT_LOCK",
+      "status": "NOT PROVEN",
+      "finding": "Seed/bye corroborated earlier; approved copy retained. Independent signed formal scoped fact-lock receipt remains pending; no outcome facts locked."
+    },
+    {
+      "criterion": "Provider mount/hash/subject-binding receipts",
+      "status": "NOT PROVEN",
+      "finding": "Exact source bytes validated locally and referenced_image_paths supplied; actual host mount byte hash, deterministic per-subject binding and capability receipt not provided. One diagnostic exception does not establish production mount."
+    },
+    {
+      "criterion": "Formal C1, T15/T16/release acceptance",
+      "status": "NOT PROVEN",
+      "finding": "Visual likeness passes advisory check but native geometry failure and missing formal receipt prohibit acceptance. No production promotion."
+    }
+  ],
+  "mobile_qa": {
+    "preview": "p003-experiment/qa/390px-view-only.png",
+    "dimensions": [
+      390,
+      731
+    ],
+    "purpose": "Preview only; no transformed image accepted as folio."
+  },
+  "result": "HOLD_NOT_NATIVE_FOLIO; DIAGNOSTIC_ONLY",
+  "no_additional_generation": true,
+  "no_resize_or_crop_of_actual_artifact": true,
+  "all_outcome_branches_open": true,
+  "release_eligible": false,
+  "actual_production_generation_receipt": null
+}
