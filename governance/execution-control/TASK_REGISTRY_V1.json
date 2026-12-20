@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "authority": "PROJECT_CONTROL_REGISTRY.md + domain source authorities",
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-20",
   "tasks": [
     {
       "task_id": "MEMO-W15-101",
@@ -625,10 +625,16 @@
           "ref": "planning/postseason/quarterfinals/W15_2_PHASE_06_RECOMPILED_MEMO_PAGE_CONTRACTS.proposal.json",
           "status": "PENDING",
           "note": "8 possible combined outcomes; certified results null."
+        },
+        {
+          "type": "sunday_preliminary_snapshot",
+          "ref": "planning/postseason/quarterfinals/W15_2_SUNDAY_SPORTS_INTELLIGENCE_2026-12-20.json",
+          "status": "OBSERVED",
+          "note": "2026-12-20 10:55:47 ET Flaim/ESPN session; 12 teams, 120 starter slots, 84 historical fixtures, scores reconciled; all provider results UNDECIDED; no fact/outcome lock."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Wait for actual certified ESPN/Flaim final evidence; no inferred outcome.",
+      "next_action": "Compare future ESPN/Flaim refresh to Sunday snapshot, independently verify final fixture outcomes and exact scoped fact fields; no inferred outcome; select matching finish/aftermath atomically and P032 only after three certified unique losers.",
       "aliases": [
         "week 15.2 final results"
       ],
@@ -669,10 +675,16 @@
           "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_209_SCOPED_CLOSURE_2026-12-18.md",
           "status": "OBSERVED",
           "note": "Source-selection and editorial framing work complete within approved scope. Additive current-story overlay and evidence must be incorporated and independently validated before any pilot intent; no actual reference mount, no pilot authorization or native output."
+        },
+        {
+          "type": "sunday_editorial_preproduction_checkpoint",
+          "ref": "planning/postseason/quarterfinals/W15_2_SUNDAY_SUMMIT_BOARD_2026-12-20.md",
+          "status": "OBSERVED",
+          "note": "Reversible evidence-led reconciliation and 12 specialist domain review across all 38 treatments; no exact copy or canonical source replacement, no mount or pilot authority."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Before execution: resolve current exact gear-art choice if visible; consume role and creative/source reconciliation overlays with exact approved reference IDs, recompile/version selected pilot intent and independent QA, acquire explicit pilot-specific authorization and actual source/subject mount receipt; no conditional outcome data without final lock; never issue generation via source-selection validator.",
+      "next_action": "Consume Sunday evidence, Inklings and visual review sidecars together with 208/209 role/creative overlays; reconcile latest fact scope and exact gear art if visible; version/recompile chosen intent, independently validate and acquire explicit pilot authorization, actual source mount and C1/native technical receipt. No outcome data absent final lock.",
       "aliases": [
         "week 15.2 native png pilot"
       ],
@@ -2071,6 +2083,22 @@
       "to": "WAITING_EXTERNAL",
       "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_209_SCOPED_CLOSURE_2026-12-18.md",
       "note": "Preproduction scoped completions not render permission; current-story overlay, explicit pilot and actual source-binding/C1 gates."
+    },
+    {
+      "task_id": "MEMO-W15-210",
+      "at": "2026-12-20",
+      "event": "SUNDAY_RECONCILIATION_OBSERVED",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_SUNDAY_SUMMIT_BOARD_2026-12-20.md",
+      "note": "Sunday preliminary snapshot recorded; no winner or fact lock."
+    },
+    {
+      "task_id": "MEMO-W15-211",
+      "at": "2026-12-20",
+      "event": "SUNDAY_RECONCILIATION_OBSERVED",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_SUNDAY_SUMMIT_BOARD_2026-12-20.md",
+      "note": "Sunday additive editorial review recorded; actual pilot and render gates intact."
     }
   ]
 }
