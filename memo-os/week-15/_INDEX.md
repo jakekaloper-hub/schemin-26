@@ -48,3 +48,11 @@ Historical Phase06 audited baseline commit `aba5db94181778dcff08b812fcdace825fa2
 - [38-treatment / 12-specialist advisory review](../../planning/postseason/quarterfinals/W15_2_SUNDAY_PRODUCTION_ADVISORY_REVIEW_2026-12-20.proposal.json).
 - [Read-only checkpoint validator](../../planning/postseason/quarterfinals/verify_w15_2_sunday_checkpoint.py).
 - 14 direct narrative inflections; 17 visual pacing candidates, 21 unchanged. Both branch pairs per matchup and P032 remain conditional. MEMO-W15-210/211 remain WAITING_EXTERNAL; 212 NOT_STARTED. Apply evidence and both new sidecars with 208/209 overlays in the next authorized per-intent compile; no rendered pages, new world authority, result lock, release or merge. Existing exact copy remains locked.
+
+## Sunday pre-kickoff resumption — 2026-12-20
+- [Resumption checkpoint](../../planning/postseason/quarterfinals/W15_2_SUNDAY_RESUME_CHECKPOINT_2026-12-20.md) — actual gear/reference readback, candidate continuity and held P003 native pilot selection.
+- [Flaim pre-kickoff delta](../../planning/postseason/quarterfinals/W15_2_SUNDAY_PREKICKOFF_FLAIM_DELTA_2026-12-20.json).
+- [15-clash continuity and spectator reaction pass](../../planning/postseason/quarterfinals/W15_2_SUNDAY_COMBAT_CONTINUITY_AND_REACTION_PASS_2026-12-20.md).
+- [Exact equipment raster review](../../planning/postseason/quarterfinals/W15_2_SUNDAY_EXACT_GEAR_RASTER_REVIEW_2026-12-20.json).
+- [Single native pilot preflight proposal](../../planning/postseason/quarterfinals/W15_2_MEMO_W15_211_SINGLE_NATIVE_PILOT_PREFLIGHT_2026-12-20.proposal.json).
+- No result, rendering, actual mount, physical location, World/Tech, release or merge authority added. MEMO-W15-210/211 still WAITING_EXTERNAL; 212 remains NOT_STARTED.

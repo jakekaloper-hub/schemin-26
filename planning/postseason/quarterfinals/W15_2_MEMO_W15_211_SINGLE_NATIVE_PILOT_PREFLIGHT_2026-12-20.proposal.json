@@ -1,0 +1,540 @@
+{
+  "schema": "schemin26.memo.w15.2.single_native_pilot_candidate.v1",
+  "date": "2026-12-20",
+  "source_head": "5004e638d59e88514ca017237d4ee624e6d1a30d",
+  "status": "HELD_PROPOSED_PILOT_SELECTION_AND_VERSIONED_INTENT_NOT_AUTHORIZED",
+  "task_id": "MEMO-W15-211",
+  "selection_scope": "The existing Phase05/06 and 208/209 instructions prescribe one native pilot after all applicable gates; recovered records do not nominate a page. P003 proposed only: lowest-complexity one-character native reference-binding demonstration, no actual quarterfinal result or pending Saltwind gear needed. P001 and P002 reference-free and cannot prove source binding; do not bypass actual fact/role/source/render gates.",
+  "base_intent_id": "W15.2-P003-DRAFT-V3",
+  "candidate_intent_id": "W15.2-P003-DRAFT-V4",
+  "source_pins_git_blob_sha": {
+    "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_GENERATION_INTENT_PACKETS.proposal.json": "176e306debe6f598df7e779fb6124bb0084ca5ab",
+    "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_PAGE_CONTRACTS.proposal.json": "ad77a8f83e1ac73f76c7082240e9810c2dd9a084",
+    "planning/postseason/quarterfinals/W15_2_208_source_selection_reconciliation.proposal.json": "dca75d1bc6a92d62bcff4a1e8714a2ade798787b",
+    "planning/postseason/quarterfinals/W15_2_MEMO_W15_209_EDITORIAL_ROLE_STAGING_OVERLAY_2026-12-18.proposal.json": "31d0491de5c7f25294596ebeb994e36d0e3e3a2c",
+    "planning/postseason/quarterfinals/W15_2_SUNDAY_SPORTS_INTELLIGENCE_2026-12-20.json": "5a9472a176ca3df7d7dc25fc19896a12bc5f154b",
+    "planning/postseason/quarterfinals/W15_2_SUNDAY_PRODUCTION_ADVISORY_REVIEW_2026-12-20.proposal.json": "3f43c35abe732c5ddadeac26aa8abd6eb11d843c",
+    "planning/postseason/quarterfinals/W15_2_SUNDAY_MORNING_INKLINGS_RECONCILIATION_2026-12-20.md": "4bdc9c77059811428190da623e4d5b23864beb45",
+    "planning/postseason/quarterfinals/W15_2_SUNDAY_SUMMIT_BOARD_2026-12-20.md": "3f44f8b74abcee04c5ed9f784948e52e7a6ca634",
+    "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_209_SCOPED_CLOSURE_2026-12-18.md": "2705f0194b71d29854080723bfc33efead1c76f0",
+    "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md": "3e03bb5ce8046a29707dcada8fb154b74cbea14e",
+    "planning/postseason/quarterfinals/W15_2_PHASE_01_SOURCE_RECONCILIATION_2026-12-18.md": "7778862d75dc810347659d9d23c631b051a42542",
+    "planning/postseason/quarterfinals/W15_2_PHASE_02_LOCATION_BINDINGS.proposal.json": "be7aa5f5c8686040c31490f1f21b9240e4ba3968",
+    "canon/characters/CHAR-AUSTIN-BYARS/PACKAGE.md": "671d6b7d78e1ac144d23c5d70cae5854b4f125bc",
+    "canon/characters/CHAR-AUSTIN-BYARS/PLAYOFF_ISLAND_2026.json": "f257c9ce034d0c1620881d376d3710df8ed92c09",
+    "canon/characters/CHAR-AUSTIN-BYARS/REFERENCE_MANIFEST.yaml": "5f5a7311b68248b21b4a6eb7d4d1e30ae7cb3e10",
+    "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json": "6e0ab2385b015de2678b6d85c4b0535e9a2187ec",
+    "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json": "097b203e31ac7563a75cfe0c481fb35a04d880ed"
+  },
+  "overlay_application": {
+    "208_source_selection": "P003 explicitly among untouched semantic treatments; no Saltwind gear or Jordan appearance added.",
+    "209_role_staging": {
+      "treatment_id": "P003",
+      "venue": "BYE_HOUSE",
+      "source_feature_handles": [
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "authorized_source_matrix_editorial_components": [
+        {
+          "handle": "BYE_HOUSE::OBSERVATION_ROOM",
+          "role": "CONTENDER",
+          "source": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+          "source_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+          "layers": {
+            "physical": "Sheltered public-report viewing room.",
+            "civilization": "No private rival surveillance.",
+            "memory": "No premature result or unauthorized media."
+          },
+          "source_matrix_member_for_treatment": true,
+          "staging_permission": "AUTHORIZED_REVERSIBLE_EDITORIAL_FRAMING_ONLY",
+          "editorial_constraint": "Detached champion suite nonphysical reaction or public report, no direct sightline, technology, communication, authority or admission claim.",
+          "physical_access_authorized": false,
+          "render_authorized": false
+        }
+      ],
+      "guarded_additive_editorial_references": [],
+      "direction": "Use each feature solely in its source-role framing. Separate all mixed-role and different-venue inserts; no inference of physical access, body crossing, technology, geometry, or actual admission.",
+      "result_state": "OUTCOME_NEUTRAL",
+      "actual_active_location_id": null,
+      "actual_route_id": null,
+      "actual_access": false,
+      "actual_renderer_authorized": false,
+      "actual_artifact": null
+    },
+    "sunday_visual_direction": {
+      "treatment_id": "P003",
+      "fixture_id": "85",
+      "mode": "SHARED_OUTCOME_NEUTRAL",
+      "required_certified_winner_team_id": null,
+      "prior_status": "CANDIDATE_CONTRACT_FIELDS_POPULATED_NOT_READY",
+      "review_scope": "CANDIDATE_EMOTIONAL_AND_VISUAL_PACING_DELTA_ONLY",
+      "rationale": "HMB current points and two completed contributors",
+      "proposed_visual_direction": "HMB's bye is ceremonial; 49.28 current scoring with Purdy 31.78 and Jaxon Smith-Njigba 17.50 supports self-assurance, not another victory. Relaxed posture, slight satisfied burger pause; public report or abstract detached inset only. No visible score, screen, operational signal, direct arena sightline or sovereign command.",
+      "locked_copy": [
+        "#1 His Majesty’s Blood · BYE",
+        "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+      ],
+      "candidate_feature_handles": [
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "render_authorized": false,
+      "actual_outcome": null,
+      "release_eligible": false,
+      "role_overlay_source_feature_handles": [
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "guarded_additive_editorial_references": []
+    },
+    "sunday_inklings": "Evidence-led relaxed confidence, retain fictional exact locked copy; no current score/owner quote misrepresentation.",
+    "effective_direction_precedence": "Detached candidate room editorial frame supersedes any wording implying actual arena view/public admission. Current observed points account only for facial affect; never become image text or official result.",
+    "all_other_treatments": "No replacement; all 38 base records remain untouched, all 12 paired victory treatments and conditional P032 retain guards."
+  },
+  "scoped_fact_review": {
+    "source_fixture_id": "85",
+    "espn_team_id": 8,
+    "seed": 1,
+    "bye": true,
+    "phase01_status": "CANON VERIFIED pairing/bye as provider observations; not a formal issue fact lock.",
+    "sunday_recheck": "2026-12-20 10:55:47.193 EST (America/New_York)",
+    "sunday_observed_current_points": 49.28,
+    "provider_winner": "UNDECIDED",
+    "only_visible_deterministic_field": "#1 His Majesty’s Blood · BYE",
+    "fact_lock_status": "PENDING_INDEPENDENT_SCOPED_FACT_LOCK",
+    "actual_data_lock": null,
+    "results": null,
+    "no_live_numbers_in_art": true
+  },
+  "candidate_intent": {
+    "generation_intent_id": "W15.2-P003-DRAFT-V4",
+    "run_id": null,
+    "treatment_id": "P003",
+    "issue_id": "SCHEMIN-26-W15.2",
+    "page_id": "P003",
+    "scene_id": "W15.2-P003",
+    "artifact_type": "COMPLETE_INTEGRATED_NATIVE_ILLUSTRATED_MEMO_FOLIO_EXPLICITLY_REQUESTED",
+    "expected_medium": "PNG",
+    "story_beat": "BYE_SUITE",
+    "world_location_id": null,
+    "candidate_location_id": "BYE_HOUSE",
+    "candidate_feature_handles": [
+      "BYE_HOUSE::OBSERVATION_ROOM"
+    ],
+    "character_packet_ids": [
+      "CHAR-AUSTIN-BYARS"
+    ],
+    "reference_asset_ids": [
+      "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS"
+    ],
+    "reference_asset_hashes": [
+      "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+    ],
+    "reference_requirements": [
+      {
+        "character_id": "CHAR-AUSTIN-BYARS",
+        "expected_reference_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+        "filename": "IMG_2179.jpeg",
+        "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+        "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+        "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+        "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+        "actual_mount": null
+      }
+    ],
+    "dynamic_cast_selector": null,
+    "composition": "A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character.",
+    "scene_specific_refinement": "A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character. Preserve original exact text and native integrated editorial design.",
+    "camera": {
+      "position": "Single detached candidate-room tableau; no demonstrated exterior/arena line of sight or physical access route.",
+      "shot_scale": "HMB-OBS-01 / HMB-OBS-02",
+      "motivated_light": "warm restrained gold, charcoal cloak, deep wood/stone; warm side light off existing candidate suite opening, no Crown on HMB",
+      "decisive_instant": "Relaxed wait with burger and symbolic thumb gesture toward wooden pawns only.",
+      "focal_hierarchy": "Face, gold eyes, championship belt, symbolic pawns and exact authored title; separate generous quiet text zone."
+    },
+    "foreground": "Key, miniature wooden pawns and belt motif",
+    "midground": "A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character.",
+    "background": "Sheltered candidate-room motif only; dark wood/stone and unlettered abstract report if used, no identifiable exterior or other person.",
+    "lighting": "warm restrained gold, charcoal cloak, deep wood/stone; warm side light off existing candidate suite opening, no Crown on HMB",
+    "text_policy": {
+      "source_title": "The Waiting Champion",
+      "source_exact_ordered_copy": [
+        "#1 His Majesty’s Blood · BYE",
+        "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+      ],
+      "proposed_exact_furniture": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P003"
+      ],
+      "allowed_ordered_visible_strings": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P003",
+        "The Waiting Champion",
+        "#1 His Majesty’s Blood · BYE",
+        "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+      ],
+      "deterministic_data_fields": [
+        {
+          "type": "EXACT_TEAM_LABEL_AND_SEED_WHERE_PRINTED",
+          "source": "Phase01 pairings and provider capture; validate against locked pre-render facts",
+          "status": "FACT_LOCK_PENDING"
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "story_dialogue_not_owner_quotes": true,
+      "type_proof_scope": "Measured candidate nonraster, final human 390px proof pending",
+      "copy_zone_plan": {
+        "id": "P003",
+        "headline_wrapped": [
+          "The Waiting Champion"
+        ],
+        "body_wrapped": [
+          [
+            "#1 His Majesty’s Blood · BYE"
+          ],
+          [
+            "His Majesty’s Blood: “They’re playing",
+            "for the right to knock on my door. I",
+            "demand an execution.”"
+          ]
+        ],
+        "body_lines": 4,
+        "max_body_line_width_px": 895.36,
+        "headline_line_width_max_px": 805.02,
+        "text_height_plus_reserved_px": 492,
+        "new_copy_footprint_percent": 30,
+        "dynamic_field_layout_reserve_px": 0,
+        "fits_width": true,
+        "estimated_390px_main_text_px": 17.33,
+        "text_fit_pass": true,
+        "visual_readability_status": "ESTIMATE_ONLY_NO_RASTER",
+        "measurement_ref": "PHASE06_REMEASURED_CURRENT_COPY_48_76_PILLOW; independent exact check pending"
+      },
+      "P006_optional_copy_revision_not_applied": null
+    },
+    "expected_dimensions": {
+      "width": 1080,
+      "height": 1920,
+      "aspect": "9:16"
+    },
+    "prohibited_outputs": [
+      "generic illustration lacking integrated editorial copy",
+      "generic dashboard/UI/report-card",
+      "textless art plate with added cosmetic lettering",
+      "old memo typography, invented score, uncontrolled factual text",
+      "missing/incorrect cast or location, missing counterplay, graphic bodily harm",
+      "resize/crop of nonconforming master"
+    ],
+    "next_gate": "HOLD: independent per-intent candidate QA, scoped fact lock, source semantic C1 and actual renderer-specific native mount, legally applicable candidate-art workflow/Atlas/WorldTech clearance, explicit authorization; after these only one native pilot and independent post-raster acceptance.",
+    "draft_prompt": "HELD CANDIDATE BRIEF — DO NOT EXECUTE. One original integrated editorial PNG, native 1080 × 1920 portrait (9:16), complete illustrated folio rather than an art plate or dashboard. A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character. Camera: Single detached candidate-room tableau; no demonstrated exterior/arena line of sight or physical access route. Face, gold eyes, championship belt, symbolic pawns and exact authored title; separate generous quiet text zone. Lighting: warm restrained gold, charcoal cloak, deep wood/stone; warm side light off existing candidate suite opening, no Crown on HMB. Use broad quiet contrast zones, 72px safe margins, nominal 76px headline and 48px main text subject to actual 390px review. Exact approved visible strings only in order; measured wrapping may change line breaks, never characters. No added scoreboard, invented text or marks of current scoring. No unapproved full-body reference substitute, no old publication lettering. Actual source binding, temporal/semantic QA, fact lock and per-intent approval are prerequisites. SOURCE TEXT BEGINS\nPRO SCHEMIN ’26 · WEEK 15.2\nP003\nThe Waiting Champion\n#1 His Majesty’s Blood · BYE\nHis Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”\nSOURCE TEXT ENDS. Boundary markers are not printed. No text of this prompt besides the source copy is printed.",
+    "scene_direction_projection": {
+      "scene_id": "W15.2-P003",
+      "beat_id": "BYE_SUITE",
+      "narrative_objective": "He waits, he does not compete",
+      "intensity": "grounded",
+      "scene_type": "dialogue",
+      "character_intentions": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "intention": "A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character."
+        }
+      ],
+      "blocking": {
+        "positions": "A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character.",
+        "eyelines": "Keep equal role-appropriate face, action and reaction eyeline, no impossible arena/public/private viewpoint.",
+        "action_axis": "Single detached candidate-room tableau; no demonstrated exterior/arena line of sight or physical access route.",
+        "physical_contact": "No contact beyond depicted scene, symbolic props and separated roles.",
+        "silhouette": "Exact owner locks, full-body proof where visible; no anatomy may be occluded to hide mutation."
+      },
+      "camera": {
+        "position": "Single detached candidate-room tableau; no demonstrated exterior/arena line of sight or physical access route.",
+        "shot_scale": "HMB-OBS-01 / HMB-OBS-02",
+        "motivated_light": "warm restrained gold, charcoal cloak, deep wood/stone; warm side light off existing candidate suite opening, no Crown on HMB",
+        "decisive_instant": "Relaxed wait with burger and symbolic thumb gesture toward wooden pawns only.",
+        "focal_hierarchy": "Face, gold eyes, championship belt, symbolic pawns and exact authored title; separate generous quiet text zone."
+      },
+      "costume_state": {
+        "CHAR-AUSTIN-BYARS": "Belt Keeper, dark cloak, gold eyes, championship belt, cheeseburgers, no crown/vampire/king redesign; bye spectator; miniature pawn pageant only"
+      },
+      "environment": {
+        "atlas_location": "BYE_HOUSE",
+        "foreground": "Key, miniature wooden pawns and belt motif",
+        "midground": "A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character.",
+        "background": "Sheltered candidate-room motif only; dark wood/stone and unlettered abstract report if used, no identifiable exterior or other person.",
+        "visible_landmarks": "Existing candidate observation room, P011 key visual precedent"
+      },
+      "continuity": {
+        "entering_state": "Continue from P002; match same costumes, props, geography and unresolved sporting state.",
+        "exiting_state": "Hand off to P004; no result revealed in common action.",
+        "forbidden_mutations": [
+          "No invented final result or official draw; no false active location, real broadcast tech or equipment certification; no literal torture, actual injury, fatality, real crowd endangerment or real combat instructions; no current character mutation; do not use legacy nonnative pages as master.",
+          "HMB is spectator only; no crown on body, true pupil restraint, competitor command or direct arena sightline. Symbolic wooden pawn pageant only.",
+          "Detached conceptual suite inset/public report only; no literal screen, direct arena sightline, admission or command authority. Cloak silhouette, championship belt and gold eyes, no wearable crown. Six wooden pawns, miniature open pillory only, no actual punishment."
+        ]
+      },
+      "typography_safe": true,
+      "typography_safe_scope": "TEXT_ESTIMATE_ONLY_NO_RASTER",
+      "reference_receipts": [],
+      "director_route": {
+        "primary": "Architect",
+        "counterweight_plan": {
+          "primary": "Architect",
+          "activated": true,
+          "counterweights": [
+            "Setup Man",
+            "GM"
+          ]
+        },
+        "authority": {
+          "primary_preserved": true
+        }
+      },
+      "publication_candidate": false,
+      "story_first": {
+        "verified_week_event": "SOURCE EVIDENCE QUALIFICATION AND PAIRING ONLY; no final result receipt",
+        "causal_action": "Keep the established observation-room, belt, cloak, gold eyes, burgers, P011 key, six wooden pawns and miniature open pillory. Compose an original imperial spectator tableau, arrogant raised hand and thumb-down directed at the wooden models. Speech is a theatrical demand, not a lawful order; no person restrained, no literal line of sight or broadcast technology. No crown or character redesign. Suite wide: HMB above the island, protected public seating distant; a ceremonial belt, distinctive dark silhouetted cloak (no wearable crown), gold eyes and burger tray establish champion. Cut to his wooden pawn pieces, then a detached imperial thumb gesture. His demand is theatrical, neither official nor obeyed. No verified direct arena sightline, screens, actual execution or water punishment.",
+        "visible_consequence": "He waits, he does not compete",
+        "atlas_dependency": "Existing candidate observation room, P011 key visual precedent",
+        "independent_editorial_verdict": "PENDING_CONTINUATION_QA_AND_ACTUAL_GATES"
+      }
+    },
+    "creative_dna_projection": {
+      "page_id": "P003",
+      "creative_dna_patterns": [
+        "cinematic_sequence"
+      ],
+      "creative_dna": {
+        "cinematic_sequence": {
+          "sequence_beats": [
+            "Continue from P002; match same costumes, props, geography and unresolved sporting state.",
+            "A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character.",
+            "Hand off to P004; no result revealed in common action."
+          ],
+          "narrative_text": "#1 His Majesty’s Blood · BYE\nHis Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”",
+          "fantasy_causality_ref": "Phase01 verified qualification/pairings and candidate historical evidence; no actual current result",
+          "world_atlas_ref": "BYE_HOUSE",
+          "text_treatment": "integrated"
+        }
+      },
+      "image_tells": "A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character.",
+      "prose_tells": "#1 His Majesty’s Blood · BYE His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”",
+      "data_tells": "Only source-locked exact text fields present in Phase04; no live or imagined scores"
+    },
+    "unit_stills_review": {
+      "consultation_tier": 2,
+      "review_status": "NOT_RUN_ACTUAL_CINEMATOGRAPHY_RECEIPT_PENDING",
+      "advisory_only": true
+    },
+    "mount_receipt": {
+      "generation_intent_id": "W15.2-P003-DRAFT-V4",
+      "page_id": "P003",
+      "expected_reference_ids": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS"
+      ],
+      "expected_reference_hashes": [
+        "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+      ],
+      "mounted_reference_ids": [],
+      "mounted_reference_hashes": [],
+      "mount_status": "BLOCKED_NOT_MOUNTED",
+      "verified_at": null
+    },
+    "source_contract": {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_PAGE_CONTRACTS.proposal.json",
+      "blob_sha": "ad77a8f83e1ac73f76c7082240e9810c2dd9a084",
+      "source_commit": "f6354e24b94db63baf96816e1ea4616b6b4d6d24",
+      "treatment_id": "P003"
+    },
+    "branch_guard": {
+      "mode": "SHARED_OUTCOME_NEUTRAL",
+      "required_certified_winner_team_id": null,
+      "actual_outcome": null,
+      "paired_treatment": null,
+      "release_eligible": false
+    },
+    "owner_feedback_pending": [],
+    "blockers": [
+      "CANDIDATE_BYE_ROOM_ACCESS_AND_ELECTRONIC_TECH_EXCLUDED",
+      "FINAL_SCOPED_FACT_LOCK_PENDING",
+      "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+      "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+      "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+      "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+      "PHASE06_ACTUAL_CANDIDATE_ACCESS_SOURCE_MOUNT_AND_FACT_AUTHORIZATION_PENDING",
+      "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+      "HOLD_BYE_SUITE_ROLE_ADMISSION_AND_NO_DIRECT_LIVE_SIGHTLINE",
+      "P003_V4_ONLY_PROPOSED_NOT_APPROVED"
+    ],
+    "render_authorized": false,
+    "render_submitted": false,
+    "release_eligible": false,
+    "artifact_receipt": {
+      "asset_id": null,
+      "content_hash": null,
+      "storage_location": null,
+      "inspection_status": "NOT_RUN_NO_ASSET",
+      "release_eligible": false
+    },
+    "actual_current_result": null,
+    "staging_preflight": {
+      "status": "HOLD",
+      "can_render": false,
+      "structural_errors": [
+        "character reference receipts unavailable"
+      ],
+      "specialists": null,
+      "scope": "Read-only candidate structural reconciliation checked; all formal source, fact, role, mount, actual QA and render authorization gates remain held.",
+      "actual_preflight_receipt": null
+    },
+    "continuation_amendment": {
+      "source": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMBAT_BEACH_RESULTS_2026-12-18.proposal.json",
+      "source_blob": "55cad08a6c5beb2c4369e2fa51d82f1da957b127",
+      "visual_choreography": "A single detached editorial tableau of the Belt Keeper waiting, not a literal simultaneous view into any arena. Use the candidate BYE_HOUSE observation-room motif and a visibly self-assured, relaxed pause over a burger; the previous raised hand/thumb-down is theatrical gesture directed only toward six wooden pawns. The key, championship belt, dark cloak and trophy-gold eyes remain identifiable; miniature open pillory only. No wearable crown, vampire redesign, restrained person, live screen or direct arena sightline, surveillance, communication, command or physical arrival claim. A detached public-report motif is optional only if nonphysical, unlettered and separate; do not depict a public crowd or actual access. Show no current score, opponent names, final victory, operational electronics or additional character.",
+      "reciprocal_clash_rhythm": null,
+      "optional_dialogue_not_active_copy": [],
+      "guard_codes": [
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_BYE_SUITE_ROLE_ADMISSION_AND_NO_DIRECT_LIVE_SIGHTLINE"
+      ],
+      "guard_dossier": "planning/postseason/quarterfinals/W15_2_PHASE_06_SCOPED_AUTHORITY_DOSSIER_2026-12-18.proposal.json",
+      "candidate_access_placement_count": 1,
+      "actual_authorization": false
+    }
+  },
+  "active_generation_queue": [],
+  "actual_renderer_mounts": [],
+  "renderer_eligible": false,
+  "render_authorized": false,
+  "actual_artifact": null,
+  "release_eligible": false,
+  "physical_world_authority": false,
+  "ordered_gate_checklist": [
+    {
+      "gate": "Scout",
+      "requirement": "Independently certify exact P003 seed, team label and bye scope against Phase01 and refreshed provider; formal scoped FACT_LOCK receipt. No winner, scores or semifinal assignment required for candidate P003; no change to MEMO-W15-210 finals hold.",
+      "status": "PENDING",
+      "additional_observed_evidence": "Flaim standings and current matchup read cross-check seed #1/team8 and winners-bracket bye; formal scoped FACT_LOCK still pending."
+    },
+    {
+      "gate": "Librarian / Character Canon",
+      "requirement": "Re-materialize approved exact IMG_2179.jpeg; freshly verify SHA-256 and decode; current Belt Keeper package + playoff overlay; verify semantic continuity, compare visual source and bind exact approved reference to actual renderer invocation. Source/hash selection verified only; no materialization in this pass.",
+      "status": "PENDING",
+      "additional_observed_evidence": "Fresh exact repository and registered Library source independently rehashed, byte-identical and decoded. Source visual review identifies legacy screenshot artifacts and eye-color delta; current approved 2026 overlay governs. Actual mount/subject binding and formal C1 remain pending."
+    },
+    {
+      "gate": "Atlas/World-Tech",
+      "requirement": "Confirm applicable candidate-art workflow for detached OBSERVATION_ROOM CONTENDER framing; resolve actual render-role/location workflow authorization without promoting active LOC or physical admission; no live electronics/actual sightline.",
+      "status": "PENDING"
+    },
+    {
+      "gate": "Umpire / Inklings / Production",
+      "requirement": "Independent V4 per-intent QA, copy lock, temporal/C1 source and character continuity, one composition; actual method/approval receipt. No independent raster checks yet.",
+      "status": "PENDING"
+    },
+    {
+      "gate": "Commissioner/Architect",
+      "requirement": "Explicit one-job native pilot authorization only after all preceding gates and actual renderer-specific binding plan; match actual mounted IDs and hashes in tool receipt, then submit that one approved job, no queue.",
+      "status": "PENDING"
+    },
+    {
+      "gate": "Post-render QA",
+      "requirement": "Verify actual native PNG IHDR 1080×1920, no crop/resize; 390px reader proof; exact author copy/no other text; anatomy/current appearance C1/T15/T16; World/Atlas; separate TECHNICAL_ACCEPTANCE and PUBLICATION_FIDELITY; Umpire independent + Commissioner gate. Any failure holds or discards pilot, no bulk generation.",
+      "status": "NOT_RUN_NO_ART"
+    }
+  ],
+  "preflight_validation": {
+    "status": "PASS_READ_ONLY_STRUCTURAL_PROPOSAL_CHECKS_ONLY",
+    "checks": {
+      "base_id": true,
+      "treatment_id_same": true,
+      "p003_neutral": true,
+      "exact_copy_unchanged": true,
+      "prompt_copy_only": true,
+      "no_unresolved_outcome": true,
+      "no_reference_substitution": true,
+      "no_actual_mount": true,
+      "p003_208_untouched": true,
+      "one_character": true,
+      "role_matrix_handle": true,
+      "role_framing_only": true,
+      "Sunday_observed_no_result": true,
+      "all_branch_guards_inherited": true,
+      "geometry_preserved": true,
+      "unchanged_blockers": true,
+      "no_authorization": true,
+      "no_run_or_artifact": true,
+      "queue_empty": true,
+      "no_stats_in_prompt": true,
+      "no_recent_opponent_added": true,
+      "role_no_active_promote": true
+    },
+    "passed": 22,
+    "formal_independent_review": "PENDING",
+    "actual_raster_validation": "NOT_RUN"
+  },
+  "subsequent_librarian_and_scout_readback": {
+    "source_commit": "5004e638d59e88514ca017237d4ee624e6d1a30d",
+    "registered_reference_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+    "repository_path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+    "git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+    "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "bytes": 238145,
+    "decoded_dimensions": [
+      858,
+      1606
+    ],
+    "format": "JPEG",
+    "fresh_repository_and_registered_library_exact_bytes_match": true,
+    "library_identity_attributes_verified": true,
+    "observed_visual_reference": "Legacy low-quality screenshot-like art, black hood and armored silhouette, prominent gold championship belt, existing sword, legacy red-orange eyes; captured interface bars/icons at edges. Do not reproduce those interface artifacts. The approved 2026 postseason layer explicitly takes precedence for trophy-gold eyes, scary cloak, belt and burger tray. This is an identity anchor, not a native folio or current exact costume master; no redesign and no source supersession. Preserve current sword prop appropriately within existing noncombat suite constraints.",
+    "source_visual_review": "ADVISORY_AND_BYTE_MATCH_ONLY; formal C1 review and actual subject-bound mount remain pending.",
+    "scout_recheck": {
+      "observed_window_et": "2026-12-20 11:11–11:15 ET",
+      "league": "ESPN:football:1417621",
+      "season_year": 2026,
+      "matchup_period": 15,
+      "team_id": 8,
+      "provider_name": "His Majesty's Blood",
+      "playoff_seed": 1,
+      "regular_season_record": "10–4",
+      "provider_matchup_bracket": "WINNERS_BRACKET",
+      "away": null,
+      "winner": "UNDECIDED",
+      "standings_season_phase": "regular_season",
+      "standings_season_complete": false,
+      "interpretation": "Seed and bye cross-checked as observations from current scoreboard and standings against original pairing; standings phase discrepancy noted. No round winner or finality. Formal scoped P003 FACT_LOCK and independent role-authorization gates remain pending."
+    },
+    "actual_source_mount": null,
+    "render_authorized": false,
+    "actual_artifact": null
+  },
+  "independent_coordinator_structural_and_byte_review": {
+    "status": "PASS_READ_ONLY_ONLY",
+    "checks": {
+      "byte_match": true,
+      "hash_match": true,
+      "length_match": true,
+      "decoded_image_geometry": true,
+      "primary_hash_preserved": true,
+      "reference_ids_preserved": true,
+      "character_packet_same": true,
+      "exact_copy_same": true,
+      "exact_title_same": true,
+      "feature_scope_same": true,
+      "branch_guard_same": true,
+      "dimensions_same": true,
+      "queue_empty": true,
+      "no_mount": true,
+      "no_render": true,
+      "no_artifact": true,
+      "no_release": true,
+      "no_physical_authority": true,
+      "no_current_result": true,
+      "no_formal_fact_lock": true,
+      "all_38_unchanged": true
+    },
+    "passed": 21,
+    "formal_independent_C1_and_atlas_role_approval": "PENDING",
+    "actual_render_authority": false
+  }
+}

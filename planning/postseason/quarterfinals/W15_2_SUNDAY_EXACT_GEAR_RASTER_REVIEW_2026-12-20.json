@@ -1,0 +1,123 @@
+{
+  "schema": "schemin.week15.2.gear_candidate_exact_raster_review.v1",
+  "review_date": "2026-12-20",
+  "source_commit": "5004e638d59e88514ca017237d4ee624e6d1a30d",
+  "source_receipt": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_APPROVED_BODY_REFERENCES_AND_GEAR_2026-12-18.json",
+  "source_receipt_git_blob_sha": "03463b88c4232be9fb7a5f4e1740aeaafb322105",
+  "actual_readback": "GitHub returned four base64 PNG payloads from exact immutable commit; individually base64-decoded; SHA-256 independently recalculated over bytes, byte counts and PNG IHDR dimensions checked, Git blob SHA compared to receipt. Actual four images visually compared.",
+  "items": [
+    {
+      "character_id": "CHAR-WILSON-LOOK",
+      "approved_body": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+      "body": {
+        "path": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+        "bytes": 2414478,
+        "width": 1199,
+        "height": 1312,
+        "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "hash_matches": true,
+        "bytes_match": true,
+        "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331",
+        "blob_matches": true,
+        "signature": [
+          137,
+          80,
+          78,
+          71,
+          13,
+          10,
+          26,
+          10
+        ]
+      },
+      "gear_candidate": {
+        "path": "canon/characters/assets/CHAR-WILSON-LOOK/candidate/PLAYOFF_ISLAND_2026_W15_2_SHIELD_GEAR_REVIEW_V3.png",
+        "bytes": 2320579,
+        "width": 1199,
+        "height": 1312,
+        "sha256": "e65a4d314abbeafa02b3f5b001454f4b4e371644ecbc07688eabb6be27407b0f",
+        "hash_matches": true,
+        "bytes_match": true,
+        "git_blob_sha": "c5b7418efad6299d2c25d497042b11d3e834eb76",
+        "blob_matches": true,
+        "signature": [
+          137,
+          80,
+          78,
+          71,
+          13,
+          10,
+          26,
+          10
+        ]
+      },
+      "observed": "Crimson-and-gold shield with cannon/laurel face and brass rim; visible leather bands/buckles along near forearm and hand; four separate hooves, equine lower body and single tail, gorilla upper body, red/gold cape and trophy motif, chest harness buckle and two leather axe retention loops preserved. Approved V2 has both arms visible; candidate V3 shield obfuscates far arm and reverse-side shield retention.",
+      "review_verdict": "PASS_FOR_EXACT_GEAR_RASTER_REVIEW_ONLY",
+      "technical_limit": "No rear-face or strap-to-shield joint detail visible; do not certify reverse geometry or actual physical grip. Preserve approved V2 body morphology; weapon harness visible but shield reverse mechanics not established. Candidate does not evidence a physical fit or combat-use approval.",
+      "specific_request": "Commissioner may approve exact V3 raster for scoped shield appearance only; no historical identity supersession, mount, physical staging, formal C1, or rendering."
+    },
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "approved_body": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+      "body": {
+        "path": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+        "bytes": 2722074,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+        "hash_matches": true,
+        "bytes_match": true,
+        "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155",
+        "blob_matches": true,
+        "signature": [
+          137,
+          80,
+          78,
+          71,
+          13,
+          10,
+          26,
+          10
+        ]
+      },
+      "gear_candidate": {
+        "path": "canon/characters/assets/CHAR-PHILLIP-PITTS/candidate/PLAYOFF_ISLAND_2026_W15_2_DUAL_DAGGERS_GEAR_REVIEW_V2.png",
+        "bytes": 2474482,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "f83489bb46ebd742eceb707b9d3503bd1878a11fd10414e8ffddca8122bb5213",
+        "hash_matches": true,
+        "bytes_match": true,
+        "git_blob_sha": "2cc3468f042247fa1040101c616139847af978f2",
+        "blob_matches": true,
+        "signature": [
+          137,
+          80,
+          78,
+          71,
+          13,
+          10,
+          26,
+          10
+        ]
+      },
+      "observed": "Two separate elaborate gold-ornamented waist daggers, both entirely sheathed, green leather-looking sheaths and green wrapped grips, one green emerald-like faceted pommel and one ruby-like red pommel, separate belt loops/rivets. Three serpentine heads, single humanoid torso, two arms and two legs, dark gold-trim armor, trophy chain, trident and separate rock retained versus approved V1; no tail/coil.",
+      "review_verdict": "PASS_FOR_EXACT_GEAR_RASTER_REVIEW_ONLY",
+      "technical_limit": "Blades concealed; blade lengths/shapes, actual gemstone composition and material cannot be visually authenticated. Existing design receipt interpreted 'Elvis shaped' as elvish-fantasy ornament and jewel tips as handle pommels. Preserve this explicit interpretation unless Commissioner corrects it. Depict sheathed only; any visible blade design remains separate unapproved coverage.",
+      "specific_request": "Commissioner may approve exact V2 raster for scoped waist-sheathed dagger appearance only; no historical identity supersession, blade geometry approval, mount, staging, C1, or rendering."
+    }
+  ],
+  "application": "P016/P018 candidate detached non-scoring fantasy equipment intercuts only if scoped exact-raster approval and later applicable pilot gate(s) satisfied. Actual Saltwind scored trial continues to use neutral staves; no additional folios or outcome implications. Omit optional gear intercuts or omit new accessories until exact approval; retain baseline approved body and existing continuity.",
+  "authority": {
+    "body_reference_source_selection": "APPROVED_EXISTING_SCOPE_ONLY",
+    "gear_exact_raster_approval": null,
+    "body_source_supersession": false,
+    "renderer_mount": null,
+    "c1": null,
+    "render_authorized": false,
+    "physical_world_admission": false,
+    "active_world_id_promotion": false,
+    "actual_results": null
+  },
+  "disposition": "PASS_SOURCE_READBACK_AND_ADVISORY_VISUAL_REVIEW; AWAITING_EXPLICIT_COMMISSIONER_APPROVAL_OF_EXACT_GEAR_RASTERS. No user approval inferred from equipment requests. This is not new generation or an actual production review of a folio."
+}
