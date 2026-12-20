@@ -1,0 +1,149 @@
+{
+  "schema": "schemin.week15.2.exact_equipment_appearance_approval.v1",
+  "date": "2026-12-20",
+  "task": "MEMO-W15-208",
+  "source_commit": "2c04e41164d56ff689a09ba75491abd66853ffec",
+  "authority": "Founder/Commissioner explicit approval of the two previously reviewed exact equipment rasters; the separate P003 pilot authorization does not authorize equipment use or rendering any other folio.",
+  "commissioner_decision_verbatim": "Both equipment designs are approved. Lock them in GitHub and /bullpen resume — proceed with the P003 pilot following our Memo OS, keeping both victory scenarios open.",
+  "historical_evidence": {
+    "body_selection_receipt": {
+      "path": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_APPROVED_BODY_REFERENCES_AND_GEAR_2026-12-18.json",
+      "git_blob_sha": "03463b88c4232be9fb7a5f4e1740aeaafb322105"
+    },
+    "exact_raster_review": {
+      "path": "planning/postseason/quarterfinals/W15_2_SUNDAY_EXACT_GEAR_RASTER_REVIEW_2026-12-20.json",
+      "git_blob_sha": "2fa41ba92ff177f0366830bf09a468624ed2dabc",
+      "reviewed_source_commit": "5004e638d59e88514ca017237d4ee624e6d1a30d"
+    },
+    "continuity_check": {
+      "comparison": "5004e638d59e88514ca017237d4ee624e6d1a30d..2c04e41164d56ff689a09ba75491abd66853ffec",
+      "status": "GitHub compare returned exactly one descendant commit and seven added/modified textual planning/index/registry files; none of the four exact body or gear raster paths, prior receipt, or compiled source contracts changed. Reuse independent byte/hash/PNG dimension/visual review at the pinned prior commit."
+    }
+  },
+  "approved_equipment_appearance": [
+    {
+      "character_id": "CHAR-WILSON-LOOK",
+      "appearance_record_id": "PLAYOFF_GEAR:CHAR-WILSON-LOOK:W15.2-SHIELD-V3",
+      "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_EQUIPMENT_APPEARANCE_REFERENCE",
+      "approval_state": "APPROVED",
+      "approval_date": "2026-12-20",
+      "scope_key": "SCHEMIN_2026_POSTSEASON_W15_2_ONWARD",
+      "approved_scope": "EXACT_VISIBLE_EQUIPMENT_APPEARANCE_ONLY",
+      "scope": "W15.2 onward, 2026 playoffs; exact visible appearance only, no retroactive W15.1 or historical primary supersession; current treatment applicability restricted to P016/P018 detached non-scoring fantasy gear intercuts; later applicable intent-specific authorization required.",
+      "repository_path": "canon/characters/assets/CHAR-WILSON-LOOK/candidate/PLAYOFF_ISLAND_2026_W15_2_SHIELD_GEAR_REVIEW_V3.png",
+      "sha256": "e65a4d314abbeafa02b3f5b001454f4b4e371644ecbc07688eabb6be27407b0f",
+      "git_blob_sha": "c5b7418efad6299d2c25d497042b11d3e834eb76",
+      "bytes": 2320579,
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mime_type": "image/png",
+      "exact_raster_approval": "APPROVED_BY_FOUNDER_2026_12_20",
+      "source_path_disposition": "Original candidate review filename/path retained to preserve exact approved bytes and provenance. This approval ledger and linked scoped manifest fields, not the directory name, establish appearance-only approval.",
+      "visible_appearance": "Crimson-and-gold shield with cannon/laurel face and brass rim; visible leather bands/buckles along near forearm and hand; four separate hooves, equine lower body and single tail, gorilla upper body, red/gold cape and trophy motif, chest harness buckle and two leather axe retention loops preserved. Approved V2 has both arms visible; candidate V3 shield obfuscates far arm and reverse-side shield retention.",
+      "visual_scope_limit": "No rear-face or strap-to-shield joint detail visible; do not certify reverse geometry or actual physical grip. Preserve approved V2 body morphology; weapon harness visible but shield reverse mechanics not established. Candidate does not evidence a physical fit or combat-use approval.",
+      "approved_body_source_unchanged": {
+        "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "repository_path": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+        "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331",
+        "bytes": 2414478,
+        "dimensions": {
+          "width": 1199,
+          "height": 1312
+        },
+        "primary_identity_supersession": false
+      },
+      "actual_mount": null,
+      "renderer_reference_id": null,
+      "native_source_selection": false,
+      "render_authorized": false,
+      "renderer_eligible": false,
+      "formal_c1": null,
+      "physical_use_authorized": false,
+      "release_eligible": false,
+      "primary_source_supersession": false,
+      "current_treatments": [
+        "P016",
+        "P018"
+      ],
+      "actual_scored_saltwind_trial": "Neutral staves unchanged; the equipment images may only inform separate detached, non-scoring fantasy intercuts after versioned intent QA and actual applicable gates."
+    },
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "appearance_record_id": "PLAYOFF_GEAR:CHAR-PHILLIP-PITTS:W15.2-WAIST-DAGGERS-V2",
+      "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_EQUIPMENT_APPEARANCE_REFERENCE",
+      "approval_state": "APPROVED",
+      "approval_date": "2026-12-20",
+      "scope_key": "SCHEMIN_2026_POSTSEASON_W15_2_ONWARD",
+      "approved_scope": "EXACT_VISIBLE_EQUIPMENT_APPEARANCE_ONLY",
+      "scope": "W15.2 onward, 2026 playoffs; exact visible appearance only, no retroactive W15.1 or historical primary supersession; current treatment applicability restricted to P016/P018 detached non-scoring fantasy gear intercuts; later applicable intent-specific authorization required.",
+      "repository_path": "canon/characters/assets/CHAR-PHILLIP-PITTS/candidate/PLAYOFF_ISLAND_2026_W15_2_DUAL_DAGGERS_GEAR_REVIEW_V2.png",
+      "sha256": "f83489bb46ebd742eceb707b9d3503bd1878a11fd10414e8ffddca8122bb5213",
+      "git_blob_sha": "2cc3468f042247fa1040101c616139847af978f2",
+      "bytes": 2474482,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mime_type": "image/png",
+      "exact_raster_approval": "APPROVED_BY_FOUNDER_2026_12_20",
+      "source_path_disposition": "Original candidate review filename/path retained to preserve exact approved bytes and provenance. This approval ledger and linked scoped manifest fields, not the directory name, establish appearance-only approval.",
+      "visible_appearance": "Two separate elaborate gold-ornamented waist daggers, both entirely sheathed, green leather-looking sheaths and green wrapped grips, one green emerald-like faceted pommel and one ruby-like red pommel, separate belt loops/rivets. Three serpentine heads, single humanoid torso, two arms and two legs, dark gold-trim armor, trophy chain, trident and separate rock retained versus approved V1; no tail/coil.",
+      "visual_scope_limit": "Blades concealed; blade lengths/shapes, actual gemstone composition and material cannot be visually authenticated. Existing design receipt interpreted 'Elvis shaped' as elvish-fantasy ornament and jewel tips as handle pommels. Preserve this explicit interpretation unless Commissioner corrects it. Depict sheathed only; any visible blade design remains separate unapproved coverage.",
+      "approved_body_source_unchanged": {
+        "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+        "repository_path": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+        "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+        "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155",
+        "bytes": 2722074,
+        "dimensions": {
+          "width": 1024,
+          "height": 1536
+        },
+        "primary_identity_supersession": false
+      },
+      "actual_mount": null,
+      "renderer_reference_id": null,
+      "native_source_selection": false,
+      "render_authorized": false,
+      "renderer_eligible": false,
+      "formal_c1": null,
+      "physical_use_authorized": false,
+      "release_eligible": false,
+      "primary_source_supersession": false,
+      "current_treatments": [
+        "P016",
+        "P018"
+      ],
+      "actual_scored_saltwind_trial": "Neutral staves unchanged; the equipment images may only inform separate detached, non-scoring fantasy intercuts after versioned intent QA and actual applicable gates."
+    }
+  ],
+  "identity_and_binding_policy": "The two previously approved full-body reference IDs and selectors continue unchanged. Equipment records are supplemental visible-appearance evidence, not native renderer inputs, body overrides or physical authority. Both exact approved body sources and prior historical identity rules remain authoritative. Existing reviewed proposals remain historical and are superseded only as to exact appearance approval by this scoped ledger; leave all compiled contracts and NATIVE_RENDER_REFERENCE_BINDING_V1 unchanged pending versioned per-intent recompilation and independent QA.",
+  "assumption_retained": "Interpret previously requested 'Elvis shaped' as elvish-inspired fantasy ornament; jewel tips are depicted as handle pommels. No unsheathed blade appearance or concealed geometry approval is claimed.",
+  "truth_gate": {
+    "certified_results": null,
+    "actual_results": null,
+    "winner_branches_preserved": true,
+    "all_six_victory_scenarios_open": true,
+    "all_eight_combined_QF_outcome_combinations_preserved": true,
+    "no_alternative_rendered": true
+  },
+  "world_authority": {
+    "physical_access_authorized": false,
+    "actual_role_admission_authorized": false,
+    "active_world_id_promotion": false,
+    "actual_route_authorized": false,
+    "world_tech_authority_promoted": false
+  },
+  "production": {
+    "actual_renderer_mounts": [],
+    "formal_c1": null,
+    "renderer_eligible": false,
+    "equipment_render_authorized": false,
+    "release_eligible": false,
+    "actual_artifact": null,
+    "applicable_future_gate": "Separate bounded per-intent recompilation with exact source-vector, semantic, Atlas/World/Tech, actual reference mount/subject binding, C1, and independent native QA. P003 single-pilot authorization handled separately under MEMO-W15-211; neither Wilson nor Pitts is a P003 subject. No title/copy, challenge, location IDs, paired outcome guards, compiler bytes, or source selection authority changed."
+  }
+}

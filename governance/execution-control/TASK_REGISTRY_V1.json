@@ -515,10 +515,16 @@
           "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_APPROVED_BODY_REFERENCES_AND_GEAR_2026-12-18.json",
           "status": "PASS",
           "note": "Wilson V2 exact corrected Mac P009-based body/harness and Pitts exact V1 bipedal reference approved; independent visual QA, 18/18 runtime tests and two actual PNG scope-selection byte checks passed. Historical source authority and old Wilson bipedal block retained; no mount, C1 or rendering. Latest gear variants review-only."
+        },
+        {
+          "type": "commissioner_exact_visible_gear_approval",
+          "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_EXACT_GEAR_APPEARANCE_APPROVAL_2026-12-20.json",
+          "status": "PASS",
+          "note": "User approved Wilson V3 shield/harness visible equipment and Pitts V2 two holstered jeweled daggers, exact raster hashes pinned. Existing body references remain selected, gear is scoped appearance not active conditioning or hidden geometry approval; no actual mount/render or physical use."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Scoped body-source selection complete. Consume approved exact supplemental path in future authorized per-intent workflow; keep owner-feedback slots open, pending gear-only exact artwork review, actual job attachment/subject binding and independent final C1. Old bipedal image remains blocked.",
+      "next_action": "Scoped body and exact visible equipment appearance approved. Use only approved body source and appearance ledger in future authorized per-intent work; for P016/P018 detached non-scoring intercuts, separately review applicability, unseen geometry/physical use remains held; actual job attachment/subject binding and independent final C1 remain pending.",
       "aliases": [
         "week 15.2 Saltwind reference approval"
       ],
@@ -705,10 +711,16 @@
           "ref": "planning/postseason/quarterfinals/W15_2_SUNDAY_COMBAT_CONTINUITY_AND_REACTION_PASS_2026-12-20.md",
           "status": "OBSERVED",
           "note": "15 existing reciprocal clashes plus reaction composition refined as candidate-only; no locked copy or result changes."
+        },
+        {
+          "type": "commissioner_equipment_approval_and_p003_pilot_scope",
+          "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_EXACT_GEAR_APPEARANCE_APPROVAL_2026-12-20.json",
+          "status": "OBSERVED",
+          "note": "User authorized proceeding with one P003 pilot following Memo OS; approval of equipment design does not waive renderer capability or native mounted hash/subject binding, fact lock and formal C1/technical gates. No other folio authorized."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Review proposed P003 one-job native pilot selection and independent scoped FACT_LOCK/C1/Atlas role workflow approval; exact HMB source materialization verified, mount and actual renderer binding/authorization remain pending. For Saltwind gear, obtain explicit exact visible appearance approval, do not assume unseen blade or reverse grip; apply 208/209 + Sunday overlays with separate per-intent QA. No outcome facts without final lock.",
+      "next_action": "P003 single native pilot user scope authorized; formal source/fact/role validation and actual compliant renderer capability/mounted hash/deterministic subject binding still required. Exact gear appearance approved separately; hidden geometry/physical use and per-intent QA remain held. No outcome fact lock or generation submission by gear approval.",
       "aliases": [
         "week 15.2 native png pilot"
       ],
@@ -2139,6 +2151,22 @@
       "to": "WAITING_EXTERNAL",
       "source": "planning/postseason/quarterfinals/W15_2_SUNDAY_RESUME_CHECKPOINT_2026-12-20.md",
       "note": "Exact gear readback, candidate P003 V4 preflight, HMB primary and scoped bye evidence rechecked; no approval/mount/render."
+    },
+    {
+      "task_id": "MEMO-W15-208",
+      "at": "2026-12-20",
+      "event": "COMMISSIONER_EXACT_GEAR_APPEARANCE_APPROVED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_EXACT_GEAR_APPEARANCE_APPROVAL_2026-12-20.json",
+      "note": "Exact V3/V2 visible appearance only; no supersession, actual binding or physical/render authority."
+    },
+    {
+      "task_id": "MEMO-W15-211",
+      "at": "2026-12-20",
+      "event": "COMMISSIONER_APPROVED_P003_PILOT_SCOPE",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/W15_2_MEMO_W15_208_EXACT_GEAR_APPEARANCE_APPROVAL_2026-12-20.json",
+      "note": "One P003 pilot following Memo OS; all actual execution gates remain enforceable."
     }
   ]
 }
