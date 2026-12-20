@@ -450,6 +450,12 @@
           "ref": "planning/postseason/quarterfinals/W15_2_MEMO_W15_207_CLOSURE_AND_GATES_2026-12-18.md",
           "status": "PASS",
           "note": "Source and role/access review; Commissioner approved exact supplementary appearance only, requested separate future broadcast exception; no primary replacement or World/Tech release."
+        },
+        {
+          "type": "cinematic_storyboard_continuity_review",
+          "ref": "planning/postseason/quarterfinals/W15_2_MASTER_CINEMATIC_STORYBOARD_AND_SEQUENCE_BOARD_2026-12-20.md",
+          "status": "OBSERVED",
+          "note": "121 scoped previs beats across all 38 source treatments / 32 reader slots. Exact titles/manuscript/role handle/branch continuity checked. 15 original clashes and 6 victory options preserved, P032 conditional; no new pages or world/render authority."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
@@ -741,10 +747,28 @@
           "ref": "planning/postseason/quarterfinals/experimental/P003/W15_2_P003_INDEPENDENT_EXPERIMENTAL_RASTER_QA_2026-12-20.json",
           "status": "OBSERVED",
           "note": "Actual dimensions and exact copy/phone/character/prop visual review; 9 pass, 4 fail, 3 not proven; no production eligibility."
+        },
+        {
+          "type": "authorized_p003_single_experimental_reattempt",
+          "ref": "planning/postseason/quarterfinals/experimental/P003/P003_REATTEMPT_GENERATION_RECEIPT_2026-12-20.json",
+          "status": "OBSERVED",
+          "note": "One reattempt after user directive; three original failures fixed (proportional safe typography margins, thumb-down, open pillory); raw native 916×1717 again; enhanced 108px top margin target unmet. Independent 12 PASS/2 FAIL/3 NOT PROVEN. No compliant mount/fact/C1 receipt or production acceptance."
+        },
+        {
+          "type": "renderer_route_feasibility_review",
+          "ref": "planning/postseason/quarterfinals/W15_2_P003_RENDERER_ROUTE_PREFLIGHT_2026-12-20.md",
+          "status": "OBSERVED",
+          "note": "Potential exact size Runway route discovered but read-only whoami requires reauthentication; no Runway generation, uploads or charges. Current available route lacks exact geometry parameter and provider capability/binding receipts."
+        },
+        {
+          "type": "storyboard_per_intent_handoff",
+          "ref": "planning/postseason/quarterfinals/W15_2_MASTER_CINEMATIC_STORYBOARD_AND_SEQUENCE_BOARD_2026-12-20.md",
+          "status": "OBSERVED",
+          "note": "38/38 treatments, 121 previsualization beats; consume with earlier overlays in future per-intent compile. No source or render promotion."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Experimental scope exhausted; exact raw output archived. Formal native pilot still WAITING_EXTERNAL. Resolve verified compliant renderer capability/mounted hash/subject binding and exact 1080×1920 native output capability; formal C1, scoped FACT_LOCK and QA gates. If further experiment desired, obtain new scoped authorization; do not resize/crop or render further folios. Correct safe margins, thumb-down and visibly open empty miniature pillory in any future authorized attempt.",
+      "next_action": "One experimental reattempt quota exhausted; raw 916×1717 remains nonnative; visual three original defects corrected. Reauthenticate potential alternate exact-geometry renderer and verify specific model availability, approved reference access, actual provider attachment/mounted hash/deterministic subject binding capability; no charges or additional generation without authority. Finish scoped fact lock/C1/native acceptance; consume cinematic storyboard with existing overlays in per-intent QA; retain all result guards. Do not resize/crop.",
       "aliases": [
         "week 15.2 native png pilot"
       ],
@@ -2207,6 +2231,22 @@
       "to": "WAITING_EXTERNAL",
       "source": "planning/postseason/quarterfinals/experimental/P003/P003_EXPERIMENTAL_GENERATION_RECEIPT_2026-12-20.json",
       "note": "One experimental output archived unchanged; formal gate not passed, no actual production queue or further render authorization."
+    },
+    {
+      "task_id": "MEMO-W15-207",
+      "at": "2026-12-20",
+      "event": "CINEMATIC_STORYBOARD_CONTINUITY_ADDED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/W15_2_MASTER_CINEMATIC_STORYBOARD_AND_SEQUENCE_BOARD_2026-12-20.md",
+      "note": "Bounded candidate preproduction expansion, source 38 treatments and 32 reader slots unchanged; no new execution."
+    },
+    {
+      "task_id": "MEMO-W15-211",
+      "at": "2026-12-20",
+      "event": "P003_SINGLE_EXPERIMENTAL_REATTEMPT_NATIVE_FAIL",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/quarterfinals/experimental/P003/P003_REATTEMPT_GENERATION_RECEIPT_2026-12-20.json",
+      "note": "3 of 4 prior defects corrected; same native size failed; alternate exact-size connection unavailable. No additional generation authorized."
     }
   ]
 }
