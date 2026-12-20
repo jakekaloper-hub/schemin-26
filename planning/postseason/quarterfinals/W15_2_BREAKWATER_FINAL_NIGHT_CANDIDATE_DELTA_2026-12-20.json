@@ -1,0 +1,249 @@
+{
+  "schema": "schemin.week15.final_night_candidate_delta.v1",
+  "baseline_commit": "1adc7108055312e8ee45bf9f6eabc3ca02d1adaa",
+  "scope": "Commissioner final-night matchup correction, exact late-night candidate overlay. Applies only five alternatives in last three reader slots; no new cast or content or actual time. Earlier source packets remain immutable. For next selected per-intent compile, replace weather and entire draft_prompt with these exact replacements; all other source fields unchanged.",
+  "source_page_blob": "5b29d896be3fab92707ff9ef468b39b55b5e7d1b",
+  "source_intent_blob": "854ae0bf6861d94206793db7f880513d544d816c",
+  "qa": "Five candidates, three slots, both alternate weather instructions identical, exact visible allowlist tail and branch guards preserved; no native raster or authority.",
+  "treatments": [
+    {
+      "treatment_id": "P028",
+      "reader_slot": 28,
+      "branch_guard_unchanged": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "base_page_digest": "081275e9b865ff04a4687c3e463ab240befd4caad80c2dd1115530acee4a8567",
+      "base_intent_prompt_sha256": "24f9b192b692e2ba63d6efdf5a590a8473dee28140464fcadafad4b9e8a72e2e",
+      "replacement_weather_continuity": {
+        "treatment_id": "P028",
+        "reader_slot": 28,
+        "phase_id": "NIGHT_BREAKWATER",
+        "local_direction": "Deeper blue-black winter-night ambient with enough local oyster bounce to read equal markers and both faces; no new fixture, harsh shadows or ruling signal.",
+        "source_storyboard_beat_ids": [
+          "028A",
+          "028B",
+          "028C"
+        ],
+        "branch_guard": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "actual_results": null,
+        "actual_route_id": null,
+        "render_authorized": false,
+        "release_eligible": false,
+        "phase_look": {
+          "editorial_band": "winter night, final quarterfinal only",
+          "light": "deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures",
+          "air": "same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation",
+          "wind": "same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect"
+        }
+      },
+      "replacement_prompt": "Create one original, integrated cinematic editorial portrait PNG at native 1080 × 1920 pixels, exact 9:16. Use the supplied authorized character reference images faithfully after source verification. One dominant hero moment and only necessary editorial inserts. No pasted-on panels, ornament or generic gilded frames.\nVisual composition: Near-symmetric held standoff, final marker legible and separately isolated disputed scenic door; both upright.\nTextiles, material and palette: oyster white, deep cobalt, teal shadow, gilding localized to door\nCinematic color finishing: maintain readable shadow detail, controlled midtone contrast, neutral cool whites, soft highlight rolloff and gentle atmospheric depth. Preserve the approved character-specific colors and arena palette; retain subject separation through motivated light, no generic warm gold wash, crushed shadows, clipped highlights, artificial bloom, fog over lettering or aggressive texture/noise. Treat light as continuous time, not a filter applied in post.\nSingle cold maritime December day: deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect Deeper blue-black winter-night ambient with enough local oyster bounce to read equal markers and both faces; no new fixture, harsh shadows or ruling signal.\nNarrative and continuity: Final reciprocal exchange ends even; no lane advantage by lens, adjudication suspended.\nStoryboard action and reaction (all beats integrated into this composition, not separate images): An equally reachable static final marker and separate lanes; no advantage implied by camera placement. Slob advances frame; Red replies; both recover upright into separate lanes. No actual blow, water, danger or force. Flag marks neutral stop; balanced faces and undisputed gold door motif. End on uncertainty.\nProtect natural type space: Quiet broad sky gap above marker and away from door. broad sky above last marker: clear door, marker and both figures fully below Keep lettering 108 pixels inside each edge; use a restrained, readable editorial hierarchy. Art and typography coexist; never cover bodies, faces, props, or story-critical movement.\nSeparate any different venue, private/public role or metaphorical framing using an unmistakable editorial separation, never a literal physical route, access permission, live transmission or verified geometry. Weather affects texture and light only, never scores or approved challenge surface conditions. Keep the fictional sporting action nonfatal, symbolic and non-graphic; no real injuries, operational weapon technique or actual punishment.\nJordan Hollingshead retains approved clean-shaven face with handlebar moustache, Ole Miss identity rather than Georgia imagery, and the approved outfit/props. No generic armor or costume substitution.\nRender only the following exact audience text, in listed order; do not add any other letterforms, labels, numbering, ornamental lettering or filler. Pending data has no visible placeholder; it must be resolved and the prompt recompiled before a real job.\nThe last marker is within reach. Slob on my Dobb presses; Red Leopards answers. Both fight back into their own lane. The flag suspends the result.",
+      "replacement_prompt_sha256": "7aba677614c03f0fccd10315ceacb9bb45a2bd15845142f102d6fe727a56400b",
+      "effective_page_digest": "25b048b4c398702af20903029665c2a89096b1b8d5fdacf6bcd1281a89900b5a",
+      "actual_results": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P029-W2",
+      "reader_slot": 29,
+      "branch_guard_unchanged": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "2",
+        "actual_outcome": null,
+        "paired_treatment": "P030-W2",
+        "release_eligible": false
+      },
+      "base_page_digest": "cb65ce7f637f3a89e4784ad61195476c483851976f7b73b64c777d35f8b3d6ac",
+      "base_intent_prompt_sha256": "b7136ab436f40768e258e0f9f5ff5d5c69ba756fd3e8d6b391025ab3ed05a118",
+      "replacement_weather_continuity": {
+        "treatment_id": "P029-W2",
+        "reader_slot": 29,
+        "phase_id": "NIGHT_BREAKWATER",
+        "local_direction": "Maintain suspended winter-night verdict light/wind state through detached conditional symbolic finish; no dramatic weather change, damage or target trajectory; identical to alternate.",
+        "source_storyboard_beat_ids": [
+          "029A2",
+          "029B2",
+          "029C2"
+        ],
+        "branch_guard": {
+          "mode": "CONDITIONAL_VICTORY",
+          "required_certified_winner_team_id": "2",
+          "actual_outcome": null,
+          "paired_treatment": "P030-W2",
+          "release_eligible": false
+        },
+        "actual_results": null,
+        "actual_route_id": null,
+        "render_authorized": false,
+        "release_eligible": false,
+        "phase_look": {
+          "editorial_band": "winter night, final quarterfinal only",
+          "light": "deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures",
+          "air": "same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation",
+          "wind": "same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect"
+        }
+      },
+      "replacement_prompt": "Create one original, integrated cinematic editorial portrait PNG at native 1080 × 1920 pixels, exact 9:16. Use the supplied authorized character reference images faithfully after source verification. One dominant hero moment and only necessary editorial inserts. No pasted-on panels, ornament or generic gilded frames.\nVisual composition: Red focal composed pose and Jordan upright rueful reaction with separate target face/pennant motif.\nTextiles, material and palette: marine slate, chalk canvas, coral pennant and red rosette\nCinematic color finishing: maintain readable shadow detail, controlled midtone contrast, neutral cool whites, soft highlight rolloff and gentle atmospheric depth. Preserve the approved character-specific colors and arena palette; retain subject separation through motivated light, no generic warm gold wash, crushed shadows, clipped highlights, artificial bloom, fog over lettering or aggressive texture/noise. Treat light as continuous time, not a filter applied in post.\nSingle cold maritime December day: deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect Maintain suspended winter-night verdict light/wind state through detached conditional symbolic finish; no dramatic weather change, damage or target trajectory; identical to alternate.\nNarrative and continuity: Isolated symbolic bullseye and folded replica pennant after adjudication; no person-as-target, projectile method or damage.\nStoryboard action and reaction (all beats integrated into this composition, not separate images): Certified marker adjudication shown only after result lock; Red acknowledged by neutral official, Jordan upright. Symbolic dart finds bullseye on isolated prop; rival replica pennant folds/drops; no person in target shot, no physical projectile mechanism. Red confident yet relaxed, Jordan rueful, both intact.\nProtect natural type space: Blank dry plaster left/right of target; only post-lock text. dry blank plaster beside and below comedy stage: keep target, pennant, plunger, faces, mascot and fixture clear; both branches reserve same geometry Keep lettering 108 pixels inside each edge; use a restrained, readable editorial hierarchy. Art and typography coexist; never cover bodies, faces, props, or story-critical movement.\nSeparate any different venue, private/public role or metaphorical framing using an unmistakable editorial separation, never a literal physical route, access permission, live transmission or verified geometry. Weather affects texture and light only, never scores or approved challenge surface conditions. Keep the fictional sporting action nonfatal, symbolic and non-graphic; no real injuries, operational weapon technique or actual punishment.\nJordan Hollingshead retains approved clean-shaven face with handlebar moustache, Ole Miss identity rather than Georgia imagery, and the approved outfit/props. No generic armor or costume substitution.\nThis conditional depiction remains unavailable until certified result selection, fact lock and cast resolution; show no unverified score, winner name, arrival or result label.\nRender only the following exact audience text, in listed order; do not add any other letterforms, labels, numbering, ornamental lettering or filler. Pending data has no visible placeholder; it must be resolved and the prompt recompiled before a real job.\nPredator’s Bullseye\nRed Leopards reclaims the final marker. His symbolic dart finds the bullseye. The rival pennant drops.",
+      "replacement_prompt_sha256": "b6cf24a608be91f002563c4663bc016f13d8689be063c3898fc9bd9c35c08029",
+      "effective_page_digest": "26a7f27731bf698d9ba7b85d540ea301dd662c007fad571431c7c59571bb7638",
+      "actual_results": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P029-W3",
+      "reader_slot": 29,
+      "branch_guard_unchanged": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "3",
+        "actual_outcome": null,
+        "paired_treatment": "P030-W3",
+        "release_eligible": false
+      },
+      "base_page_digest": "4c2fa25a09545ac8a918c3b577ca6206bbb6ec74483dcbcbaa7f6d258b64f211",
+      "base_intent_prompt_sha256": "345564a4d92369f8fe772f74558e50496a93143192402bbfbb57a21dd6ed425d",
+      "replacement_weather_continuity": {
+        "treatment_id": "P029-W3",
+        "reader_slot": 29,
+        "phase_id": "NIGHT_BREAKWATER",
+        "local_direction": "Maintain suspended winter-night verdict light/wind state through detached conditional symbolic finish; no dramatic weather change, damage or target trajectory; identical to alternate.",
+        "source_storyboard_beat_ids": [
+          "029A3",
+          "029B3",
+          "029C3"
+        ],
+        "branch_guard": {
+          "mode": "CONDITIONAL_VICTORY",
+          "required_certified_winner_team_id": "3",
+          "actual_outcome": null,
+          "paired_treatment": "P030-W3",
+          "release_eligible": false
+        },
+        "actual_results": null,
+        "actual_route_id": null,
+        "render_authorized": false,
+        "release_eligible": false,
+        "phase_look": {
+          "editorial_band": "winter night, final quarterfinal only",
+          "light": "deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures",
+          "air": "same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation",
+          "wind": "same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect"
+        }
+      },
+      "replacement_prompt": "Create one original, integrated cinematic editorial portrait PNG at native 1080 × 1920 pixels, exact 9:16. Use the supplied authorized character reference images faithfully after source verification. One dominant hero moment and only necessary editorial inserts. No pasted-on panels, ornament or generic gilded frames.\nVisual composition: Jordan self-satisfied with plunger, actual Red upright and intact in separate visual field; disconnected cartoon mascot stuck as static toilet gag.\nTextiles, material and palette: sea-glass plaster, cobalt shadow; gold fixture only, muted leather\nCinematic color finishing: maintain readable shadow detail, controlled midtone contrast, neutral cool whites, soft highlight rolloff and gentle atmospheric depth. Preserve the approved character-specific colors and arena palette; retain subject separation through motivated light, no generic warm gold wash, crushed shadows, clipped highlights, artificial bloom, fog over lettering or aggressive texture/noise. Treat light as continuous time, not a filter applied in post.\nSingle cold maritime December day: deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect Maintain suspended winter-night verdict light/wind state through detached conditional symbolic finish; no dramatic weather change, damage or target trajectory; identical to alternate.\nNarrative and continuity: Certified marker precedes signature; mascot explicitly not actual Red; no plumbing/suction/entrapment; same scale and dignity as alternate.\nStoryboard action and reaction (all beats integrated into this composition, not separate images): Certified marker adjudication shown only after independent result lock. Slob acknowledged officially, Red intact upright. Disconnected cartoon feline-mascot shape appears stuck to static gilded scenic prop alongside plunger, not actual Red, not live suction/entrapment/plumbing or body force; scripted “I’m stuck” joke. Jordan self-satisfied, Red rueful but safe, both upright.\nProtect natural type space: Clear plaster area beside comedic prop, no overlay on mascot, faces, plunger or golden fixture. dry blank plaster beside and below comedy stage: keep target, pennant, plunger, faces, mascot and fixture clear; both branches reserve same geometry Keep lettering 108 pixels inside each edge; use a restrained, readable editorial hierarchy. Art and typography coexist; never cover bodies, faces, props, or story-critical movement.\nSeparate any different venue, private/public role or metaphorical framing using an unmistakable editorial separation, never a literal physical route, access permission, live transmission or verified geometry. Weather affects texture and light only, never scores or approved challenge surface conditions. Keep the fictional sporting action nonfatal, symbolic and non-graphic; no real injuries, operational weapon technique or actual punishment.\nJordan Hollingshead retains approved clean-shaven face with handlebar moustache, Ole Miss identity rather than Georgia imagery, and the approved outfit/props. No generic armor or costume substitution.\nThis conditional depiction remains unavailable until certified result selection, fact lock and cast resolution; show no unverified score, winner name, arrival or result label.\nRender only the following exact audience text, in listed order; do not add any other letterforms, labels, numbering, ornamental lettering or filler. Pending data has no visible placeholder; it must be resolved and the prompt recompiled before a real job.\nRoyal Flush\nSlob on my Dobb completes the final marker and wins the comic target contest.\nRed Leopards: “I’m stuck.”\nSlob on my Dobb: “That’s why I brought the good one.”",
+      "replacement_prompt_sha256": "55a05ae7e7cca836abce905de8767e95b5e90781c526e1a36e4722858b41249b",
+      "effective_page_digest": "3d371a795a0aae49c023181836464aa2d8a821c6aa900d1081155502331e26e7",
+      "actual_results": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P030-W2",
+      "reader_slot": 30,
+      "branch_guard_unchanged": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "2",
+        "actual_outcome": null,
+        "paired_treatment": "P029-W2",
+        "release_eligible": false
+      },
+      "base_page_digest": "ed8d9ff1df701d8260efc99cd2f2b556751db8789c26cb4a795e54c483d43399",
+      "base_intent_prompt_sha256": "06b1c42b7d2628d9cd29ab731dda11be286ae93ee19a347ad39597c1f1741853",
+      "replacement_weather_continuity": {
+        "treatment_id": "P030-W2",
+        "reader_slot": 30,
+        "phase_id": "NIGHT_BREAKWATER",
+        "local_direction": "Same calm winter-night marine blue; separate HMB suite motif has still dimmer cool edge over invariant warm-neutral side-light, same furniture and model count; identical to alternate.",
+        "source_storyboard_beat_ids": [
+          "030A2",
+          "030B2",
+          "030C2"
+        ],
+        "branch_guard": {
+          "mode": "CONDITIONAL_VICTORY",
+          "required_certified_winner_team_id": "2",
+          "actual_outcome": null,
+          "paired_treatment": "P029-W2",
+          "release_eligible": false
+        },
+        "actual_results": null,
+        "actual_route_id": null,
+        "render_authorized": false,
+        "release_eligible": false,
+        "phase_look": {
+          "editorial_band": "winter night, final quarterfinal only",
+          "light": "deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures",
+          "air": "same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation",
+          "wind": "same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect"
+        }
+      },
+      "replacement_prompt": "Create one original, integrated cinematic editorial portrait PNG at native 1080 × 1920 pixels, exact 9:16. Use the supplied authorized character reference images faithfully after source verification. One dominant hero moment and only necessary editorial inserts. No pasted-on panels, ornament or generic gilded frames.\nVisual composition: Detached neutral official-recognition still with Red focal; separate suite hand toward models, occupied sign and Jordan departure still.\nTextiles, material and palette: washed canvas towel, coral-rust and cobalt, limited fixture gilding\nCinematic color finishing: maintain readable shadow detail, controlled midtone contrast, neutral cool whites, soft highlight rolloff and gentle atmospheric depth. Preserve the approved character-specific colors and arena palette; retain subject separation through motivated light, no generic warm gold wash, crushed shadows, clipped highlights, artificial bloom, fog over lettering or aggressive texture/noise. Treat light as continuous time, not a filter applied in post.\nSingle cold maritime December day: deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect Same calm winter-night marine blue; separate His Majesty’s Blood suite motif has still dimmer cool edge over invariant warm-neutral side-light, same furniture and model count; identical to alternate.\nNarrative and continuity: His Majesty’s Blood powerless; costume-only dart decoration, actual Jordan skin intact and upright; no route or targeting claim.\nStoryboard action and reaction (all beats integrated into this composition, not separate images): Neutral official raises Red’s hand. Certified score strip only after independent final, protected spectator reaction. His Majesty’s Blood smug thumbs-up toward model, no role in decision or signal. Editorial Red rejects in exact locked line. Red scenic occupied sign turns; Jordan upright packs bag/towel beside detachable bright dart-shaped costume decoration, not skin. Plunger on plaque.\nProtect natural type space: Quiet plaster base for certified strip and exact refusal, distinct dark suite negative space if used. quiet plaster base beneath detached recognition, suite and departures: protected full character and prop silhouettes above; same reserve both branches Keep lettering 108 pixels inside each edge; use a restrained, readable editorial hierarchy. Art and typography coexist; never cover bodies, faces, props, or story-critical movement.\nSeparate any different venue, private/public role or metaphorical framing using an unmistakable editorial separation, never a literal physical route, access permission, live transmission or verified geometry. Weather affects texture and light only, never scores or approved challenge surface conditions. Keep the fictional sporting action nonfatal, symbolic and non-graphic; no real injuries, operational weapon technique or actual punishment.\nJordan Hollingshead retains approved clean-shaven face with handlebar moustache, Ole Miss identity rather than Georgia imagery, and the approved outfit/props. No generic armor or costume substitution.\nThis conditional depiction remains unavailable until certified result selection, fact lock and cast resolution; show no unverified score, winner name, arrival or result label.\nRender only the following exact audience text, in listed order; do not add any other letterforms, labels, numbering, ornamental lettering or filler. Pending data has no visible placeholder; it must be resolved and the prompt recompiled before a real job.\nRed Leopards: “Keep your thumb, Your Majesty. Occupied.”\nSlob on my Dobb: “Pack the bag. Leave the darts.”\nRed Leopards: “Safe travels.”",
+      "replacement_prompt_sha256": "148a89941676aabd40c0552906889f038a474fae44a08bae16fdbf7ef0c8afbb",
+      "effective_page_digest": "ee5008f434e3fc898f2e9bf5ec16407163a2d8d0287e6b152b79236eaab405e4",
+      "actual_results": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P030-W3",
+      "reader_slot": 30,
+      "branch_guard_unchanged": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "3",
+        "actual_outcome": null,
+        "paired_treatment": "P029-W3",
+        "release_eligible": false
+      },
+      "base_page_digest": "267d32f284442a791d595c4ff58d8bde00b47c72d5c7ed49e98ba04c70239aac",
+      "base_intent_prompt_sha256": "4c08c04373349ff3911f2aa3b1c701e67f9298dac3e0e9647fa85d5bbeb77609",
+      "replacement_weather_continuity": {
+        "treatment_id": "P030-W3",
+        "reader_slot": 30,
+        "phase_id": "NIGHT_BREAKWATER",
+        "local_direction": "Same calm winter-night marine blue; separate HMB suite motif has still dimmer cool edge over invariant warm-neutral side-light, same furniture and model count; identical to alternate.",
+        "source_storyboard_beat_ids": [
+          "030A3",
+          "030B3",
+          "030C3"
+        ],
+        "branch_guard": {
+          "mode": "CONDITIONAL_VICTORY",
+          "required_certified_winner_team_id": "3",
+          "actual_outcome": null,
+          "paired_treatment": "P029-W3",
+          "release_eligible": false
+        },
+        "actual_results": null,
+        "actual_route_id": null,
+        "render_authorized": false,
+        "release_eligible": false,
+        "phase_look": {
+          "editorial_band": "winter night, final quarterfinal only",
+          "light": "deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures",
+          "air": "same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation",
+          "wind": "same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect"
+        }
+      },
+      "replacement_prompt": "Create one original, integrated cinematic editorial portrait PNG at native 1080 × 1920 pixels, exact 9:16. Use the supplied authorized character reference images faithfully after source verification. One dominant hero moment and only necessary editorial inserts. No pasted-on panels, ornament or generic gilded frames.\nVisual composition: Jordan focal detached recognition and safe Red upright departure; separated suite mirror and static cartoon mascot/ribbon flourish.\nTextiles, material and palette: oyster plaster, teal wash and red accent; gold scenic gag remains localized\nCinematic color finishing: maintain readable shadow detail, controlled midtone contrast, neutral cool whites, soft highlight rolloff and gentle atmospheric depth. Preserve the approved character-specific colors and arena palette; retain subject separation through motivated light, no generic warm gold wash, crushed shadows, clipped highlights, artificial bloom, fog over lettering or aggressive texture/noise. Treat light as continuous time, not a filter applied in post.\nSingle cold maritime December day: deep marine-blue and blue-black ambient nightfall; soft restrained oyster surface bounce and existing sheltered neutral reflection only; silhouettes and faces remain distinct, no new light source or fixtures same distant cold maritime mist, subtle and dim behind clear dry action area; preserve lettering contrast, no new precipitation same quiet lateral drift through existing cloth, identical for alternate victory scenarios; no prop or score effect Same calm winter-night marine blue; separate His Majesty’s Blood suite motif has still dimmer cool edge over invariant warm-neutral side-light, same furniture and model count; identical to alternate.\nNarrative and continuity: His Majesty’s Blood thumbs-up to same six model pawns only; reject as editorial counterpoint, no literal body flush or hazard.\nStoryboard action and reaction (all beats integrated into this composition, not separate images): Neutral official raises Slob’s hand, certified score strip only after lock; protected spectators. Same static six pawns, His Majesty’s Blood thumbs-up toward models. No transmitted order or actual role; Slob’s scripted refusal read as editorial counterpoint. Static disconnected cartoon mascot and golden prop/ribbon flourish imply plunger pop free; actual Red walks upright and unharmed out of an open scenic set, no literal flush, restraint or force. Red dryly suggests next bouncy castle.\nProtect natural type space: Same reserved stone/plaster base as W2 with certified copy only post lock. quiet plaster base beneath detached recognition, suite and departures: protected full character and prop silhouettes above; same reserve both branches Keep lettering 108 pixels inside each edge; use a restrained, readable editorial hierarchy. Art and typography coexist; never cover bodies, faces, props, or story-critical movement.\nSeparate any different venue, private/public role or metaphorical framing using an unmistakable editorial separation, never a literal physical route, access permission, live transmission or verified geometry. Weather affects texture and light only, never scores or approved challenge surface conditions. Keep the fictional sporting action nonfatal, symbolic and non-graphic; no real injuries, operational weapon technique or actual punishment.\nJordan Hollingshead retains approved clean-shaven face with handlebar moustache, Ole Miss identity rather than Georgia imagery, and the approved outfit/props. No generic armor or costume substitution.\nThis conditional depiction remains unavailable until certified result selection, fact lock and cast resolution; show no unverified score, winner name, arrival or result label.\nRender only the following exact audience text, in listed order; do not add any other letterforms, labels, numbering, ornamental lettering or filler. Pending data has no visible placeholder; it must be resolved and the prompt recompiled before a real job.\nThe plunger pops free. Red Leopards walks out unharmed.\nSlob on my Dobb: “Keep your thumb. Championship dreams: flushed.”\nRed Leopards: “Next year we’re doing this on a bouncy castle.”",
+      "replacement_prompt_sha256": "2ab2842034567961f21f266cc878eb07dbc5a7c518f57f5fb01a2a48c5677f6b",
+      "effective_page_digest": "39b2209993f893865b7fa9bc5198e6b66852cdd491e876bffc8df6f4cd3c8456",
+      "actual_results": null,
+      "render_authorized": false,
+      "release_eligible": false
+    }
+  ],
+  "actual_results": null,
+  "active_generation_queue": [],
+  "render_authorized": false,
+  "release_eligible": false
+}
