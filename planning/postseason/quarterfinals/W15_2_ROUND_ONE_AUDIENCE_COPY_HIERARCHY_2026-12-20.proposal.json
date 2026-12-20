@@ -1,0 +1,3281 @@
+{
+  "schema": "schemin26.w15_round_one_audience_copy_hierarchy.v1",
+  "status": "CANDIDATE_PRESENTATION_OVERLAY_ONLY_NOT_RENDER_AUTHORITY",
+  "reviewed_pr": 356,
+  "reviewed_pr_head": "6e958a2948bdcd5035068b4d338f9f8ae9fb8acf",
+  "date": "2026-12-20",
+  "scope": "38 existing treatments / 32 internal reader slots; replace typographic furniture and selectively omit redundant source titles without rewriting facts, dialogue, plot, order, branch guards or evidence.",
+  "source_pins": [
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_PAGE_CONTRACTS.proposal.json",
+      "git_blob_sha": "ad77a8f83e1ac73f76c7082240e9810c2dd9a084",
+      "source_role": "exact compiled source"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_GENERATION_INTENT_PACKETS.proposal.json",
+      "git_blob_sha": "176e306debe6f598df7e779fb6124bb0084ca5ab",
+      "source_role": "exact compiled source"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_IRON_QUARRY_SALTWIND_CINEMATIC_STORYBOARD_CONTINUITY_2026-12-20.proposal.json",
+      "git_blob_sha": "b5aafe0bd8076544ce43c7b7c8f265d19c4a7871",
+      "source_role": "existing editorial storyboard local readback; exact locked title/copy/branch comparison performed"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_BREAKWATER_BEACH_HMB_CINEMATIC_STORYBOARD_2026-12-20.proposal.json",
+      "git_blob_sha": "4c27ae0fb0834d244d107c68a892a2dc6f1ebf4e",
+      "source_role": "existing editorial storyboard local readback; exact locked title/copy/branch comparison performed"
+    }
+  ],
+  "policy": {
+    "public_issue_label_cover_only": "PLAYOFF ISLAND · ROUND ONE",
+    "internal_issue_ids_preserved": true,
+    "internal_page_folio_and_treatment_ids_never_reader_visible": true,
+    "no_page_numbers_anywhere_in_artwork_or_margins": true,
+    "no_public_week_15_dot_2": true,
+    "all_repeated_running_mastheads_removed": true,
+    "no_nonlisted_decorative_text_or_type_glyphs": true,
+    "exact_seed_rank_historical_week_year_and_certified_scores_allowed_only_when_source_copy_or_dynamic_lock_requires": true,
+    "visible_text_allowlist": "Static strings only from each treatment’s allowed_ordered_visible_strings_static; line breaks may change, codepoint text and reading order may not. Exact pending data strings added only by source-derived deterministic lock after branch certification; do not invent labels, spellings, digits or values. No placeholders in reader artwork.",
+    "compiler_precedence": "This overlay is to override audience-visible source text_policy.allowed_ordered_visible_strings, proposed_exact_furniture, visible-title instructions and conflicting repeated masthead, issue label, title or page-number wording wherever present in compiled draft prompts and downstream scene briefs. Source contracts and exact original wording remain immutable provenance; render prompt shall provide only the effective allowlist, not removed text as positive prompt copy. New copy zone plans replace stale plans; this is not a renderer command or production approval.",
+    "integrated_visual_system": "Design one native 1080 x 1920 portrait composition whose scene itself allocates high-contrast text pockets; physical props or architecture may suggest texture but never imply uncertified technology or infrastructure. No paste-on panels, text across faces or armor/anatomy, pseudo-lettering, UI boxes, blanket gold ornament, stock template or repeated masthead. Art direction establishes distinct arena/resort material language without replacing approved character equipment; preserve golden toilet/signature gold objects as plot-specific only.",
+    "type_qa": "Keep at least existing minimum 42 native px for main text (15.17 px at 390 display); target measured candidate 48 px for body (17.33 px at 390) wherever possible. Prefer logical line wraps, speaker attribution, deliberate distinct negative space and limited hierarchy over title repetition, compression or shrinking. Minimum retained body contrast/readability must be inspected at 390px and native export. Existing source wraps and footprint estimates are not evidence of current layout fitness. No content loss or unsupported copy shortening to pass.",
+    "density_gate": "HIGH/CRITICAL need fresh geometry and reading-order check before any pilot request; CRITICAL P031/P032 require explicit visual/editorial review, not merely mathematical fit. If exact text cannot coexist with dominant hero art at minimum size, block that treatment for directed layout revision; do not silently delete/abbreviate factual or dialogue content, change page count, or use extra folios. P031 source baseline 59 words/11 body lines/55% estimated footprint; P032 47 words/11 body lines plus 206 px prior future-label reserve/65% prior footprint. P002 and P013 source baselines 60% and 55%, respectively; other highlighted aftermaths must preserve score space.",
+    "story_dialogue_not_real_owner_quotes": true,
+    "data_and_storyline_authority": "Existing source facts, author-written dialogue, owner feedback handling, approved challenge draw, branch pairing and storyboard remain authoritative; no new fact, official result, owner quote, challenge rule, world/tech, cast permission or physical access in this overlay.",
+    "generation_and_release": "No generation submission; no change to approval state; all release/generation gates remain held; candidate 38 only, no publication."
+  },
+  "exact_label_changes": [
+    {
+      "treatment_id": "P001",
+      "source_copy_index": 1,
+      "source_value": "WEEK 15.2 · PLAYOFF ISLAND",
+      "approved_reader_facing_relabel_candidate": "PLAYOFF ISLAND · ROUND ONE",
+      "authority": "Commissioner rejects public issue-subversion label; explicitly permits Week 15 or Playoff Round One; public title choice delegated here. No change in date, matchups or results."
+    }
+  ],
+  "treatments": [
+    {
+      "treatment_id": "P001",
+      "page_id_internal_only": "P001",
+      "reader_slot_internal_only": 1,
+      "chapter_beat": "COVER",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Quarterfinals",
+      "source_title_visible": true,
+      "source_exact_copy_unchanged_provenance": [
+        "PRO SCHEMIN ’26",
+        "WEEK 15.2 · PLAYOFF ISLAND",
+        "Three arenas. Six contenders. One waiting champion."
+      ],
+      "source_furniture_removed_from_render": [
+        "P001"
+      ],
+      "public_title": "The Quarterfinals",
+      "public_exact_ordered_body_copy": [
+        "PRO SCHEMIN ’26",
+        "PLAYOFF ISLAND · ROUND ONE",
+        "Three arenas. Six contenders. One waiting champion."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "The Quarterfinals",
+        "PRO SCHEMIN ’26",
+        "PLAYOFF ISLAND · ROUND ONE",
+        "Three arenas. Six contenders. One waiting champion."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "The Quarterfinals",
+          "source": "proposed_display_title",
+          "role": "PUBLICATION_TITLE"
+        },
+        {
+          "text": "PRO SCHEMIN ’26",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "PUBLICATION_MASTHEAD_COVER_ONLY"
+        },
+        {
+          "text": "PLAYOFF ISLAND · ROUND ONE",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "PUBLIC_ROUND_LABEL_COVER_ONLY"
+        },
+        {
+          "text": "Three arenas. Six contenders. One waiting champion.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ROUND_PREMISE"
+        }
+      ],
+      "presentation_rationale": "Only cover establishes publication and round. Primary title conveys stakes; the mandated public label replaces internal issue number.",
+      "composition_reserve_instruction": "One intentional atmospheric sky/negative-space title composition; publication, round and premise in descending hierarchy; landscape silhouette untouched.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 15,
+        "retained_copy_words_simple_count": 17,
+        "baseline_wrap_body_lines": 4,
+        "prior_measured_copy_footprint_percent_not_current": 35,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P002",
+      "page_id_internal_only": "P002",
+      "reader_slot_internal_only": 2,
+      "chapter_beat": "ISLAND_EVENT_OPENER",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Six Contenders. Three Arenas.",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "IRON QUARRY",
+        "#5 Seven Deadly Chins",
+        "#4 Dr. Duckhook",
+        "SALTWIND STEPS",
+        "#6 D0nkey K0ng",
+        "#3 Three Dreaded Snake",
+        "BREAKWATER GROUNDS",
+        "#7 Red Leopards",
+        "#2 Slob on my Dobb",
+        "#1 His Majesty’s Blood · BYE"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P002"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "IRON QUARRY",
+        "#5 Seven Deadly Chins",
+        "#4 Dr. Duckhook",
+        "SALTWIND STEPS",
+        "#6 D0nkey K0ng",
+        "#3 Three Dreaded Snake",
+        "BREAKWATER GROUNDS",
+        "#7 Red Leopards",
+        "#2 Slob on my Dobb",
+        "#1 His Majesty’s Blood · BYE"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "IRON QUARRY",
+        "#5 Seven Deadly Chins",
+        "#4 Dr. Duckhook",
+        "SALTWIND STEPS",
+        "#6 D0nkey K0ng",
+        "#3 Three Dreaded Snake",
+        "BREAKWATER GROUNDS",
+        "#7 Red Leopards",
+        "#2 Slob on my Dobb",
+        "#1 His Majesty’s Blood · BYE"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "IRON QUARRY",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "MATCHUP_VENUE_LABEL"
+        },
+        {
+          "text": "#5 Seven Deadly Chins",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "CERTIFIABLE_SEED_AND_TEAM_LABEL"
+        },
+        {
+          "text": "#4 Dr. Duckhook",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "CERTIFIABLE_SEED_AND_TEAM_LABEL"
+        },
+        {
+          "text": "SALTWIND STEPS",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "MATCHUP_VENUE_LABEL"
+        },
+        {
+          "text": "#6 D0nkey K0ng",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 4,
+          "role": "CERTIFIABLE_SEED_AND_TEAM_LABEL"
+        },
+        {
+          "text": "#3 Three Dreaded Snake",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 5,
+          "role": "CERTIFIABLE_SEED_AND_TEAM_LABEL"
+        },
+        {
+          "text": "BREAKWATER GROUNDS",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 6,
+          "role": "MATCHUP_VENUE_LABEL"
+        },
+        {
+          "text": "#7 Red Leopards",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 7,
+          "role": "CERTIFIABLE_SEED_AND_TEAM_LABEL"
+        },
+        {
+          "text": "#2 Slob on my Dobb",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 8,
+          "role": "CERTIFIABLE_SEED_AND_TEAM_LABEL"
+        },
+        {
+          "text": "#1 His Majesty’s Blood · BYE",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 9,
+          "role": "CERTIFIABLE_SEED_AND_TEAM_LABEL"
+        }
+      ],
+      "presentation_rationale": "Cover premise already introduced six contenders and three arenas; the authenticated pairings serve as this folio’s actual identification hierarchy.",
+      "composition_reserve_instruction": "Three separate typographic groups aligned with the corresponding candidate arena silhouettes; a distinct compact champion-bye line, never an extra contestant. No dashboard, decorative numbering or unverified routes.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "EXACT_TEAM_LABEL_AND_SEED_WHERE_PRINTED",
+          "source": "Phase01 pairings and provider capture; validate against locked pre-render facts",
+          "status": "FACT_LOCK_PENDING"
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "HIGH",
+      "density_basis": {
+        "baseline_body_words": 34,
+        "retained_copy_words_simple_count": 34,
+        "baseline_wrap_body_lines": 10,
+        "prior_measured_copy_footprint_percent_not_current": 60,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P003",
+      "page_id_internal_only": "P003",
+      "reader_slot_internal_only": 3,
+      "chapter_beat": "BYE_SUITE",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Waiting Champion",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "#1 His Majesty’s Blood · BYE",
+        "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P003"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "#1 His Majesty’s Blood · BYE",
+        "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "#1 His Majesty’s Blood · BYE",
+        "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "#1 His Majesty’s Blood · BYE",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "CERTIFIABLE_SEED_AND_BYE_LABEL"
+        },
+        {
+          "text": "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The character portrait, exact seed/bye identification and theatrical line establish the waiting champion; another heading would duplicate their function.",
+      "composition_reserve_instruction": "Reserve two separate intentional negative-space pockets: compact seed/bye identification, then larger readable fictional monologue; keep crown, face, silhouette, suite and props clear. No masthead or title.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "EXACT_TEAM_LABEL_AND_SEED_WHERE_PRINTED",
+          "source": "Phase01 pairings and provider capture; validate against locked pre-render facts",
+          "status": "FACT_LOCK_PENDING"
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 23,
+        "retained_copy_words_simple_count": 23,
+        "baseline_wrap_body_lines": 4,
+        "prior_measured_copy_footprint_percent_not_current": 30,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P004",
+      "page_id_internal_only": "P004",
+      "reader_slot_internal_only": 4,
+      "chapter_beat": "FACEOFF",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "One Point and a Half",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "WEEK 1: Dr. Duckhook 147.32 — Seven Deadly Chins 145.82",
+        "2025 QUARTERFINAL: Dr. Duckhook 171.80 — Seven Deadly Chins 112.90",
+        "Seven Deadly Chins: “Neither hurts as much as picking a different opponent would have.”",
+        "Dr. Duckhook: “Last year it was a walk. September it was a putt. Both went in.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P004"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "WEEK 1: Dr. Duckhook 147.32 — Seven Deadly Chins 145.82",
+        "2025 QUARTERFINAL: Dr. Duckhook 171.80 — Seven Deadly Chins 112.90",
+        "Seven Deadly Chins: “Neither hurts as much as picking a different opponent would have.”",
+        "Dr. Duckhook: “Last year it was a walk. September it was a putt. Both went in.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "WEEK 1: Dr. Duckhook 147.32 — Seven Deadly Chins 145.82",
+        "2025 QUARTERFINAL: Dr. Duckhook 171.80 — Seven Deadly Chins 112.90",
+        "Seven Deadly Chins: “Neither hurts as much as picking a different opponent would have.”",
+        "Dr. Duckhook: “Last year it was a walk. September it was a putt. Both went in.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "WEEK 1: Dr. Duckhook 147.32 — Seven Deadly Chins 145.82",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "SOURCE_HISTORICAL_SCORELINE"
+        },
+        {
+          "text": "2025 QUARTERFINAL: Dr. Duckhook 171.80 — Seven Deadly Chins 112.90",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "SOURCE_HISTORICAL_SCORELINE"
+        },
+        {
+          "text": "Seven Deadly Chins: “Neither hurts as much as picking a different opponent would have.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Dr. Duckhook: “Last year it was a walk. September it was a putt. Both went in.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The two historical results and opposing lines make the one-and-a-half-point grievance legible without another heading.",
+      "composition_reserve_instruction": "Two historical scorelines in a calm press-stage margin, then two opposing lines near corresponding subjects in established reading order. Preserve exact decimals and years; never place copy across faces.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "HISTORICAL_SCORELINES_EXACT",
+          "status": "PHASE01_SOURCE_EVIDENCE_NOT_ACTUAL_RENDER_FACT_LOCK",
+          "exact_proposed_lines": [
+            "WEEK 1: Dr. Duckhook 147.32 — Seven Deadly Chins 145.82",
+            "2025 QUARTERFINAL: Dr. Duckhook 171.80 — Seven Deadly Chins 112.90"
+          ]
+        },
+        {
+          "type": "EXACT_TEAM_LABEL_AND_SEED_WHERE_PRINTED",
+          "source": "Phase01 pairings and provider capture; validate against locked pre-render facts",
+          "status": "FACT_LOCK_PENDING"
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "HIGH",
+      "density_basis": {
+        "baseline_body_words": 50,
+        "retained_copy_words_simple_count": 50,
+        "baseline_wrap_body_lines": 10,
+        "prior_measured_copy_footprint_percent_not_current": 50,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P005",
+      "page_id_internal_only": "P005",
+      "reader_slot_internal_only": 5,
+      "chapter_beat": "PREP_START",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Flag Drops",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Stone Carry Circuit",
+        "Two gates. Two stones. One quarry.",
+        "Seven Deadly Chins: “Then don't bring the wrong club.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P005"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Stone Carry Circuit",
+        "Two gates. Two stones. One quarry.",
+        "Seven Deadly Chins: “Then don't bring the wrong club.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Stone Carry Circuit",
+        "Two gates. Two stones. One quarry.",
+        "Seven Deadly Chins: “Then don't bring the wrong club.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Stone Carry Circuit",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "CHALLENGE_NAME"
+        },
+        {
+          "text": "Two gates. Two stones. One quarry.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "EXACT_NARRATIVE_COPY"
+        },
+        {
+          "text": "Seven Deadly Chins: “Then don't bring the wrong club.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "Stone Carry Circuit already identifies the trial, while flag imagery shows the trigger.",
+      "composition_reserve_instruction": "Challenge name is the local lead; compact rule line and Chins’s response within open side space, clear of burden, flag, hands and gate.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 18,
+        "retained_copy_words_simple_count": 18,
+        "baseline_wrap_body_lines": 4,
+        "prior_measured_copy_footprint_percent_not_current": 35,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P006",
+      "page_id_internal_only": "P006",
+      "reader_slot_internal_only": 6,
+      "chapter_beat": "ACT 1 / reciprocal clash 1",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "A First Impression",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "First circuit complete. Both stones in their rests."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P006"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "First circuit complete. Both stones in their rests."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "First circuit complete. Both stones in their rests."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "First circuit complete. Both stones in their rests.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "The first completed circuit is conveyed entirely by the artwork and a single factual narrative line.",
+      "composition_reserve_instruction": "One short scene-caption pocket away from the stones and bodies; no headline.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 8,
+        "retained_copy_words_simple_count": 8,
+        "baseline_wrap_body_lines": 2,
+        "prior_measured_copy_footprint_percent_not_current": 25,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P007",
+      "page_id_internal_only": "P007",
+      "reader_slot_internal_only": 7,
+      "chapter_beat": "ACT 1 / reciprocal clash 2",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Wrong Club",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Dr. Duckhook: “That’s not an Odyssey.”",
+        "Seven Deadly Chins: “Didn’t ask.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P007"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Dr. Duckhook: “That’s not an Odyssey.”",
+        "Seven Deadly Chins: “Didn’t ask.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Dr. Duckhook: “That’s not an Odyssey.”",
+        "Seven Deadly Chins: “Didn’t ask.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Dr. Duckhook: “That’s not an Odyssey.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Seven Deadly Chins: “Didn’t ask.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The rival’s weapon remark and answer are the scene’s joke; a title would pre-empt it.",
+      "composition_reserve_instruction": "Two brief dialogue positions ordered with the action, clear of club silhouettes and contact.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 11,
+        "retained_copy_words_simple_count": 11,
+        "baseline_wrap_body_lines": 3,
+        "prior_measured_copy_footprint_percent_not_current": 30,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P008",
+      "page_id_internal_only": "P008",
+      "reader_slot_internal_only": 8,
+      "chapter_beat": "ACT 2 / reciprocal clash 3",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Long Round",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Seven Deadly Chins: “Last year doesn’t carry your stone for you.”",
+        "Dr. Duckhook: “Then quit carrying last year.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P008"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Seven Deadly Chins: “Last year doesn’t carry your stone for you.”",
+        "Dr. Duckhook: “Then quit carrying last year.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Seven Deadly Chins: “Last year doesn’t carry your stone for you.”",
+        "Dr. Duckhook: “Then quit carrying last year.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Seven Deadly Chins: “Last year doesn’t carry your stone for you.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Dr. Duckhook: “Then quit carrying last year.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The historical exchange is the dramatic beat; a chapter heading interrupts the reciprocal action.",
+      "composition_reserve_instruction": "Two opposing dialogue pockets in the previously reserved environmental quiet areas; protect both silhouettes and load/rest continuity.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 18,
+        "retained_copy_words_simple_count": 18,
+        "baseline_wrap_body_lines": 4,
+        "prior_measured_copy_footprint_percent_not_current": 30,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P009",
+      "page_id_internal_only": "P009",
+      "reader_slot_internal_only": 9,
+      "chapter_beat": "ACT 2 / reciprocal clash 4",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "It’s Not Augusta",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Dr. Duckhook: “You don’t rush the short ones.”",
+        "Seven Deadly Chins: “Take your time. I've got all day.”",
+        "Dr. Duckhook: “You just gave me another break to read.”",
+        "Seven Deadly Chins: “Then read it.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P009"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Dr. Duckhook: “You don’t rush the short ones.”",
+        "Seven Deadly Chins: “Take your time. I've got all day.”",
+        "Dr. Duckhook: “You just gave me another break to read.”",
+        "Seven Deadly Chins: “Then read it.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Dr. Duckhook: “You don’t rush the short ones.”",
+        "Seven Deadly Chins: “Take your time. I've got all day.”",
+        "Dr. Duckhook: “You just gave me another break to read.”",
+        "Seven Deadly Chins: “Then read it.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Dr. Duckhook: “You don’t rush the short ones.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Seven Deadly Chins: “Take your time. I've got all day.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Dr. Duckhook: “You just gave me another break to read.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Seven Deadly Chins: “Then read it.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The slow-putt comic rhythm is conveyed by the four alternating lines, not a second golf heading.",
+      "composition_reserve_instruction": "Four alternating lines in two ordered dialogue zones, not four floating badges; protect putter, green, character stance and terrain response.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "ELEVATED",
+      "density_basis": {
+        "baseline_body_words": 34,
+        "retained_copy_words_simple_count": 34,
+        "baseline_wrap_body_lines": 7,
+        "prior_measured_copy_footprint_percent_not_current": 40,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P010",
+      "page_id_internal_only": "P010",
+      "reader_slot_internal_only": 10,
+      "chapter_beat": "ACT 3 / reciprocal clash 5",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Last Yard",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Both reach the final marker. Neither yields.",
+        "Seven Deadly Chins: “He takes himself way too seriously.”",
+        "Dr. Duckhook: “One of us has to take him down.”",
+        "Seven Deadly Chins: “Then earn it.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P010"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Both reach the final marker. Neither yields.",
+        "Seven Deadly Chins: “He takes himself way too seriously.”",
+        "Dr. Duckhook: “One of us has to take him down.”",
+        "Seven Deadly Chins: “Then earn it.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Both reach the final marker. Neither yields.",
+        "Seven Deadly Chins: “He takes himself way too seriously.”",
+        "Dr. Duckhook: “One of us has to take him down.”",
+        "Seven Deadly Chins: “Then earn it.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Both reach the final marker. Neither yields.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        },
+        {
+          "text": "Seven Deadly Chins: “He takes himself way too seriously.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Dr. Duckhook: “One of us has to take him down.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Seven Deadly Chins: “Then earn it.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "Withheld judgment and shared resistance carry the climax; do not announce a decision in a heading.",
+      "composition_reserve_instruction": "Short neutral situation line first, then three ordered near-subject dialogue lines within quieter margins; final marker and both silhouettes remain dominant.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "ELEVATED",
+      "density_basis": {
+        "baseline_body_words": 32,
+        "retained_copy_words_simple_count": 32,
+        "baseline_wrap_body_lines": 7,
+        "prior_measured_copy_footprint_percent_not_current": 40,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P011-W11",
+      "page_id_internal_only": "P011",
+      "reader_slot_internal_only": 11,
+      "chapter_beat": "SIGNATURE",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "11",
+        "actual_outcome": null,
+        "paired_treatment": "P012-W11",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Line ’Em Up",
+      "source_title_visible": true,
+      "source_exact_copy_unchanged_provenance": [
+        "Seven Deadly Chins: “Put my number back on the board.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P011"
+      ],
+      "public_title": "Line ’Em Up",
+      "public_exact_ordered_body_copy": [
+        "Seven Deadly Chins: “Put my number back on the board.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Line ’Em Up",
+        "Seven Deadly Chins: “Put my number back on the board.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Line ’Em Up",
+          "source": "proposed_display_title",
+          "role": "SIGNATURE_MOVE_NAME"
+        },
+        {
+          "text": "Seven Deadly Chins: “Put my number back on the board.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The approved signature-move name distinguishes this conditional finish and holds narrative meaning.",
+      "composition_reserve_instruction": "Discrete signature phrase in architectural atmosphere plus one readable spoken line after the hero action; no externally generated victory score.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 10,
+        "retained_copy_words_simple_count": 13,
+        "baseline_wrap_body_lines": 2,
+        "prior_measured_copy_footprint_percent_not_current": 25,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P011-W12",
+      "page_id_internal_only": "P011",
+      "reader_slot_internal_only": 11,
+      "chapter_beat": "SIGNATURE",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "12",
+        "actual_outcome": null,
+        "paired_treatment": "P012-W12",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Endless Read",
+      "source_title_visible": true,
+      "source_exact_copy_unchanged_provenance": [
+        "Seven Deadly Chins: “I'm not rattled. I just have somewhere else to be.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P011"
+      ],
+      "public_title": "The Endless Read",
+      "public_exact_ordered_body_copy": [
+        "Seven Deadly Chins: “I'm not rattled. I just have somewhere else to be.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "The Endless Read",
+        "Seven Deadly Chins: “I'm not rattled. I just have somewhere else to be.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "The Endless Read",
+          "source": "proposed_display_title",
+          "role": "SIGNATURE_MOVE_NAME"
+        },
+        {
+          "text": "Seven Deadly Chins: “I'm not rattled. I just have somewhere else to be.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The approved signature-move name distinguishes this conditional finish and holds narrative meaning.",
+      "composition_reserve_instruction": "Discrete signature phrase near open putting-green atmosphere, followed by Chins’s exact reply; protect the decisive symbolic object/pose.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 13,
+        "retained_copy_words_simple_count": 16,
+        "baseline_wrap_body_lines": 2,
+        "prior_measured_copy_footprint_percent_not_current": 25,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P012-W11",
+      "page_id_internal_only": "P012",
+      "reader_slot_internal_only": 12,
+      "chapter_beat": "AFTERMATH",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "11",
+        "actual_outcome": null,
+        "paired_treatment": "P011-W11",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "He Wanted Duck",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Seven Deadly Chins: “I told you. I’ve got all day.”",
+        "Dr. Duckhook: “Fair enough. Now give the king something to worry about.”",
+        "Seven Deadly Chins: “That’s the plan.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P012"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Seven Deadly Chins: “I told you. I’ve got all day.”",
+        "Dr. Duckhook: “Fair enough. Now give the king something to worry about.”",
+        "Seven Deadly Chins: “That’s the plan.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Seven Deadly Chins: “I told you. I’ve got all day.”",
+        "Dr. Duckhook: “Fair enough. Now give the king something to worry about.”",
+        "Seven Deadly Chins: “That’s the plan.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Seven Deadly Chins: “I told you. I’ve got all day.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Dr. Duckhook: “Fair enough. Now give the king something to worry about.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Seven Deadly Chins: “That’s the plan.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "Dialogue, ceremonial recognition and the future certified result already carry the victory transition.",
+      "composition_reserve_instruction": "Reserve three ordered dialogue lines and separate compact, source-locked result typography only upon corresponding certified win; protect raised hands and faces.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "W15_FINAL_SCORE_STRIP",
+          "layout": "two full team names and certified final points, winner identity and advance label; reserve compact integrated typography band",
+          "fields": {
+            "provider_fixture_id": "86",
+            "away_team_id": "11",
+            "home_team_id": "12",
+            "away_points": null,
+            "home_points": null,
+            "certified_winner_id": null,
+            "status": "NOT_FETCHED_NOT_LOCKED"
+          },
+          "release_only_if": "verified winner 11",
+          "never_generate_numbers_from_model": true
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": true,
+      "density_risk": "HIGH",
+      "density_basis": {
+        "baseline_body_words": 28,
+        "retained_copy_words_simple_count": 28,
+        "baseline_wrap_body_lines": 6,
+        "prior_measured_copy_footprint_percent_not_current": 45,
+        "prior_dynamic_field_reserve_px_not_current": 144
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P012-W12",
+      "page_id_internal_only": "P012",
+      "reader_slot_internal_only": 12,
+      "chapter_beat": "AFTERMATH",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "12",
+        "actual_outcome": null,
+        "paired_treatment": "P011-W12",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Short Ones Count",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Dr. Duckhook: “The short ones count the same.”",
+        "Seven Deadly Chins: “Now give the king something to worry about.”",
+        "Dr. Duckhook: “Gladly.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P012"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Dr. Duckhook: “The short ones count the same.”",
+        "Seven Deadly Chins: “Now give the king something to worry about.”",
+        "Dr. Duckhook: “Gladly.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Dr. Duckhook: “The short ones count the same.”",
+        "Seven Deadly Chins: “Now give the king something to worry about.”",
+        "Dr. Duckhook: “Gladly.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Dr. Duckhook: “The short ones count the same.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Seven Deadly Chins: “Now give the king something to worry about.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Dr. Duckhook: “Gladly.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "Dialogue and the eventual certified result state the outcome without another title.",
+      "composition_reserve_instruction": "Reserve three ordered dialogue lines and separate compact, source-locked result typography only upon corresponding certified win; protect recognition moment.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "W15_FINAL_SCORE_STRIP",
+          "layout": "two full team names and certified final points, winner identity and advance label; reserve compact integrated typography band",
+          "fields": {
+            "provider_fixture_id": "86",
+            "away_team_id": "11",
+            "home_team_id": "12",
+            "away_points": null,
+            "home_points": null,
+            "certified_winner_id": null,
+            "status": "NOT_FETCHED_NOT_LOCKED"
+          },
+          "release_only_if": "verified winner 12",
+          "never_generate_numbers_from_model": true
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": true,
+      "density_risk": "HIGH",
+      "density_basis": {
+        "baseline_body_words": 22,
+        "retained_copy_words_simple_count": 22,
+        "baseline_wrap_body_lines": 5,
+        "prior_measured_copy_footprint_percent_not_current": 45,
+        "prior_dynamic_field_reserve_px_not_current": 144
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P013",
+      "page_id_internal_only": "P013",
+      "reader_slot_internal_only": 13,
+      "chapter_beat": "FACEOFF",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Rematch",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "SALTWIND STEPS · #6 D0nkey K0ng · #3 Three Dreaded Snake",
+        "WEEK 2: D0nkey K0ng 165.78 — Three Dreaded Snake 95.87",
+        "WEEK 13: Three Dreaded Snake 149.21 — D0nkey K0ng 89.72",
+        "D0nkey K0ng: “September and December are two pages. I brought the whole book.”",
+        "Three Dreaded Snake: “Then I hope you left room for an ending.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P013"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "SALTWIND STEPS · #6 D0nkey K0ng · #3 Three Dreaded Snake",
+        "WEEK 2: D0nkey K0ng 165.78 — Three Dreaded Snake 95.87",
+        "WEEK 13: Three Dreaded Snake 149.21 — D0nkey K0ng 89.72",
+        "D0nkey K0ng: “September and December are two pages. I brought the whole book.”",
+        "Three Dreaded Snake: “Then I hope you left room for an ending.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "SALTWIND STEPS · #6 D0nkey K0ng · #3 Three Dreaded Snake",
+        "WEEK 2: D0nkey K0ng 165.78 — Three Dreaded Snake 95.87",
+        "WEEK 13: Three Dreaded Snake 149.21 — D0nkey K0ng 89.72",
+        "D0nkey K0ng: “September and December are two pages. I brought the whole book.”",
+        "Three Dreaded Snake: “Then I hope you left room for an ending.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "SALTWIND STEPS · #6 D0nkey K0ng · #3 Three Dreaded Snake",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "CERTIFIABLE_VENUE_SEED_AND_TEAM_LABEL"
+        },
+        {
+          "text": "WEEK 2: D0nkey K0ng 165.78 — Three Dreaded Snake 95.87",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "SOURCE_HISTORICAL_SCORELINE"
+        },
+        {
+          "text": "WEEK 13: Three Dreaded Snake 149.21 — D0nkey K0ng 89.72",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "SOURCE_HISTORICAL_SCORELINE"
+        },
+        {
+          "text": "D0nkey K0ng: “September and December are two pages. I brought the whole book.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Three Dreaded Snake: “Then I hope you left room for an ending.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 4,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The existing arena/team identification, exact historical reversal and two spoken lines establish the rematch without a redundant banner.",
+      "composition_reserve_instruction": "Lead with small local venue/team line; reserve a calm aligned historical-score zone and distinct two-voice exchange zone; body/anatomy, harness and gear silhouettes remain unobstructed.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "HISTORICAL_SCORELINES_EXACT",
+          "status": "PHASE01_SOURCE_EVIDENCE_NOT_ACTUAL_RENDER_FACT_LOCK",
+          "exact_proposed_lines": [
+            "WEEK 2: D0nkey K0ng 165.78 — Three Dreaded Snake 95.87",
+            "WEEK 13: Three Dreaded Snake 149.21 — D0nkey K0ng 89.72"
+          ]
+        },
+        {
+          "type": "EXACT_TEAM_LABEL_AND_SEED_WHERE_PRINTED",
+          "source": "Phase01 pairings and provider capture; validate against locked pre-render facts",
+          "status": "FACT_LOCK_PENDING"
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "HIGH",
+      "density_basis": {
+        "baseline_body_words": 56,
+        "retained_copy_words_simple_count": 56,
+        "baseline_wrap_body_lines": 11,
+        "prior_measured_copy_footprint_percent_not_current": 55,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P014",
+      "page_id_internal_only": "P014",
+      "reader_slot_internal_only": 14,
+      "chapter_beat": "PREP_START",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Flag Goes Up",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Twin Staff Balance",
+        "Axe and trident are set aside. Both face the same neutral trial.",
+        "D0nkey K0ng: “I'm not the same contender you saw last December.”",
+        "Three Dreaded Snake: “Good. I don't like repeating myself.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P014"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Twin Staff Balance",
+        "Axe and trident are set aside. Both face the same neutral trial.",
+        "D0nkey K0ng: “I'm not the same contender you saw last December.”",
+        "Three Dreaded Snake: “Good. I don't like repeating myself.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Twin Staff Balance",
+        "Axe and trident are set aside. Both face the same neutral trial.",
+        "D0nkey K0ng: “I'm not the same contender you saw last December.”",
+        "Three Dreaded Snake: “Good. I don't like repeating myself.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Twin Staff Balance",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "CHALLENGE_NAME"
+        },
+        {
+          "text": "Axe and trident are set aside. Both face the same neutral trial.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "EXACT_NARRATIVE_COPY"
+        },
+        {
+          "text": "D0nkey K0ng: “I'm not the same contender you saw last December.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Three Dreaded Snake: “Good. I don't like repeating myself.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "Twin Staff Balance already introduces the neutral trial; a flag title merely repeats the image.",
+      "composition_reserve_instruction": "Challenge name as local lead; neutral-trial line and ordered pre-start dialogue in two quieter zones; keep staves, marshal and foot/hoof posture visible.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "ELEVATED",
+      "density_basis": {
+        "baseline_body_words": 35,
+        "retained_copy_words_simple_count": 35,
+        "baseline_wrap_body_lines": 7,
+        "prior_measured_copy_footprint_percent_not_current": 40,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P015",
+      "page_id_internal_only": "P015",
+      "reader_slot_internal_only": 15,
+      "chapter_beat": "ACT 1 / reciprocal clash 1",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The First Collision",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "September is gone. December is gone. The ring remembers neither."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P015"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "September is gone. December is gone. The ring remembers neither."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "September is gone. December is gone. The ring remembers neither."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "September is gone. December is gone. The ring remembers neither.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "One narrative sentence bridges historical context into physical encounter with no additional headline.",
+      "composition_reserve_instruction": "Single quiet scene-caption space apart from the reciprocal collision and four-hoof silhouette.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 10,
+        "retained_copy_words_simple_count": 10,
+        "baseline_wrap_body_lines": 2,
+        "prior_measured_copy_footprint_percent_not_current": 25,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P016",
+      "page_id_internal_only": "P016",
+      "reader_slot_internal_only": 16,
+      "chapter_beat": "ACT 1 / reciprocal clash 2",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Three Pairs of Eyes",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "D0nkey K0ng: “Which one of you's calling the shots?”",
+        "Three Dreaded Snake: “All of us.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P016"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "D0nkey K0ng: “Which one of you's calling the shots?”",
+        "Three Dreaded Snake: “All of us.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "D0nkey K0ng: “Which one of you's calling the shots?”",
+        "Three Dreaded Snake: “All of us.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "D0nkey K0ng: “Which one of you's calling the shots?”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Three Dreaded Snake: “All of us.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The precise two-voice exchange carries the multiple-head characterization.",
+      "composition_reserve_instruction": "Place the two exact lines in a coherent reading order near respective subjects; do not obscure three distinct heads or weapon continuity.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 15,
+        "retained_copy_words_simple_count": 15,
+        "baseline_wrap_body_lines": 3,
+        "prior_measured_copy_footprint_percent_not_current": 30,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P017",
+      "page_id_internal_only": "P017",
+      "reader_slot_internal_only": 17,
+      "chapter_beat": "ACT 2 / reciprocal clash 3",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Red Against Emerald",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "D0nkey K0ng: “You got December.”",
+        "Three Dreaded Snake: “And you still came back.”",
+        "D0nkey K0ng: “That's what you forgot.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P017"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "D0nkey K0ng: “You got December.”",
+        "Three Dreaded Snake: “And you still came back.”",
+        "D0nkey K0ng: “That's what you forgot.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "D0nkey K0ng: “You got December.”",
+        "Three Dreaded Snake: “And you still came back.”",
+        "D0nkey K0ng: “That's what you forgot.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "D0nkey K0ng: “You got December.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Three Dreaded Snake: “And you still came back.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "D0nkey K0ng: “That's what you forgot.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The three lines deepen history and refusal; the costume palette and staging express visual contrast.",
+      "composition_reserve_instruction": "Three ordered lines distributed into two dialogue pockets with clear speaker association; no text over emerald/red equipment or faces.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 19,
+        "retained_copy_words_simple_count": 19,
+        "baseline_wrap_body_lines": 5,
+        "prior_measured_copy_footprint_percent_not_current": 35,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P018",
+      "page_id_internal_only": "P018",
+      "reader_slot_internal_only": 18,
+      "chapter_beat": "ACT 2 / reciprocal clash 4",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Same Ground",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "They trade ground, not excuses. Neither will surrender the center."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P018"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "They trade ground, not excuses. Neither will surrender the center."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "They trade ground, not excuses. Neither will surrender the center."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "They trade ground, not excuses. Neither will surrender the center.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "The narrative sentence states sustained stalemate without need of a title.",
+      "composition_reserve_instruction": "Single calm caption pocket outside both subjects’ shared center and gesture lines.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 10,
+        "retained_copy_words_simple_count": 10,
+        "baseline_wrap_body_lines": 2,
+        "prior_measured_copy_footprint_percent_not_current": 25,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P019",
+      "page_id_internal_only": "P019",
+      "reader_slot_internal_only": 19,
+      "chapter_beat": "ACT 3 / reciprocal clash 5",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Both Still Standing",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "One final exchange. One last answer. Nothing has been decided."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P019"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "One final exchange. One last answer. Nothing has been decided."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "One final exchange. One last answer. Nothing has been decided."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "One final exchange. One last answer. Nothing has been decided.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "The withholding line makes clear the fight is unresolved; another title risks unwanted outcome emphasis.",
+      "composition_reserve_instruction": "One compact line in protected negative space; final marker and paired bodies remain the focal hierarchy.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 10,
+        "retained_copy_words_simple_count": 10,
+        "baseline_wrap_body_lines": 2,
+        "prior_measured_copy_footprint_percent_not_current": 25,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P020-W5",
+      "page_id_internal_only": "P020",
+      "reader_slot_internal_only": 20,
+      "chapter_beat": "SIGNATURE",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "5",
+        "actual_outcome": null,
+        "paired_treatment": "P021-W5",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Tear the Page",
+      "source_title_visible": true,
+      "source_exact_copy_unchanged_provenance": [
+        "The boundary is won. The banner is only a ceremonial copy.",
+        "D0nkey K0ng: “That's how you close a book.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P020"
+      ],
+      "public_title": "Tear the Page",
+      "public_exact_ordered_body_copy": [
+        "The boundary is won. The banner is only a ceremonial copy.",
+        "D0nkey K0ng: “That's how you close a book.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Tear the Page",
+        "The boundary is won. The banner is only a ceremonial copy.",
+        "D0nkey K0ng: “That's how you close a book.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Tear the Page",
+          "source": "proposed_display_title",
+          "role": "SIGNATURE_MOVE_NAME"
+        },
+        {
+          "text": "The boundary is won. The banner is only a ceremonial copy.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        },
+        {
+          "text": "D0nkey K0ng: “That's how you close a book.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The approved distinct signature name calls back to the literary rivalry and differentiates conditional film beats.",
+      "composition_reserve_instruction": "Signature phrase separate from the banner/model and boundary; exact narration then victor dialogue; no factual result claims until certified.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 19,
+        "retained_copy_words_simple_count": 22,
+        "baseline_wrap_body_lines": 4,
+        "prior_measured_copy_footprint_percent_not_current": 30,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P020-W6",
+      "page_id_internal_only": "P020",
+      "reader_slot_internal_only": 20,
+      "chapter_beat": "SIGNATURE",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "6",
+        "actual_outcome": null,
+        "paired_treatment": "P021-W6",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Triple Strike",
+      "source_title_visible": true,
+      "source_exact_copy_unchanged_provenance": [
+        "The boundary is won. Three heads turn as one.",
+        "Three Dreaded Snake: “Don't turn that rock over, or you will get bit.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P020"
+      ],
+      "public_title": "The Triple Strike",
+      "public_exact_ordered_body_copy": [
+        "The boundary is won. Three heads turn as one.",
+        "Three Dreaded Snake: “Don't turn that rock over, or you will get bit.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "The Triple Strike",
+        "The boundary is won. Three heads turn as one.",
+        "Three Dreaded Snake: “Don't turn that rock over, or you will get bit.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "The Triple Strike",
+          "source": "proposed_display_title",
+          "role": "SIGNATURE_MOVE_NAME"
+        },
+        {
+          "text": "The boundary is won. Three heads turn as one.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        },
+        {
+          "text": "Three Dreaded Snake: “Don't turn that rock over, or you will get bit.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The approved move name distinguishes this alternate finish and provides specific graphic hierarchy.",
+      "composition_reserve_instruction": "Signature phrase in an unobstructed atmospheric space; exact narration then spoken line, leaving all three heads and boundary visible.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 22,
+        "retained_copy_words_simple_count": 25,
+        "baseline_wrap_body_lines": 4,
+        "prior_measured_copy_footprint_percent_not_current": 30,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P021-W5",
+      "page_id_internal_only": "P021",
+      "reader_slot_internal_only": 21,
+      "chapter_beat": "AFTERMATH",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "5",
+        "actual_outcome": null,
+        "paired_treatment": "P020-W5",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Last Chapter",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Three Dreaded Snake: “Don't mistake a page for the last chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P021"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Three Dreaded Snake: “Don't mistake a page for the last chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Three Dreaded Snake: “Don't mistake a page for the last chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Three Dreaded Snake: “Don't mistake a page for the last chapter.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Both leave the ring standing. Neither waits for the champion’s permission.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "Aftermath dialogue and certification context already carry the chapter metaphor and resolution.",
+      "composition_reserve_instruction": "Keep two exact narrative/voice lines separate from a conditional sourced result pocket; retain both standing bodies and withdrawal gesture.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "W15_FINAL_SCORE_STRIP",
+          "layout": "two full team names and certified final points, winner identity and advance label; reserve compact integrated typography band",
+          "fields": {
+            "provider_fixture_id": "87",
+            "away_team_id": "5",
+            "home_team_id": "6",
+            "away_points": null,
+            "home_points": null,
+            "certified_winner_id": null,
+            "status": "NOT_FETCHED_NOT_LOCKED"
+          },
+          "release_only_if": "verified winner 5",
+          "never_generate_numbers_from_model": true
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": true,
+      "density_risk": "ELEVATED",
+      "density_basis": {
+        "baseline_body_words": 22,
+        "retained_copy_words_simple_count": 22,
+        "baseline_wrap_body_lines": 4,
+        "prior_measured_copy_footprint_percent_not_current": 40,
+        "prior_dynamic_field_reserve_px_not_current": 144
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P021-W6",
+      "page_id_internal_only": "P021",
+      "reader_slot_internal_only": 21,
+      "chapter_beat": "AFTERMATH",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "6",
+        "actual_outcome": null,
+        "paired_treatment": "P020-W6",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "A New Chapter",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "D0nkey K0ng: “I'll bring a new chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P021"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "D0nkey K0ng: “I'll bring a new chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "D0nkey K0ng: “I'll bring a new chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "D0nkey K0ng: “I'll bring a new chapter.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Both leave the ring standing. Neither waits for the champion’s permission.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "The quoted chapter metaphor itself gives the narrative closure.",
+      "composition_reserve_instruction": "Use two exact narrative/voice lines and separate conditional sourced result pocket; retain equal clear view of both subjects.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "W15_FINAL_SCORE_STRIP",
+          "layout": "two full team names and certified final points, winner identity and advance label; reserve compact integrated typography band",
+          "fields": {
+            "provider_fixture_id": "87",
+            "away_team_id": "5",
+            "home_team_id": "6",
+            "away_points": null,
+            "home_points": null,
+            "certified_winner_id": null,
+            "status": "NOT_FETCHED_NOT_LOCKED"
+          },
+          "release_only_if": "verified winner 6",
+          "never_generate_numbers_from_model": true
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": true,
+      "density_risk": "ELEVATED",
+      "density_basis": {
+        "baseline_body_words": 18,
+        "retained_copy_words_simple_count": 18,
+        "baseline_wrap_body_lines": 4,
+        "prior_measured_copy_footprint_percent_not_current": 40,
+        "prior_dynamic_field_reserve_px_not_current": 144
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P022",
+      "page_id_internal_only": "P022",
+      "reader_slot_internal_only": 22,
+      "chapter_beat": "FACEOFF",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Throne at Low Tide",
+      "source_title_visible": true,
+      "source_exact_copy_unchanged_provenance": [
+        "WEEK 3: Red Leopards 158.44 — Slob on my Dobb 141.86",
+        "WEEK 14: Slob on my Dobb 162.44 — Red Leopards 144.18",
+        "Host: “And are we talking about a championship or—”",
+        "Both: “Yes.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P022"
+      ],
+      "public_title": "The Throne at Low Tide",
+      "public_exact_ordered_body_copy": [
+        "WEEK 3: Red Leopards 158.44 — Slob on my Dobb 141.86",
+        "WEEK 14: Slob on my Dobb 162.44 — Red Leopards 144.18",
+        "Host: “And are we talking about a championship or—”",
+        "Both: “Yes.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "The Throne at Low Tide",
+        "WEEK 3: Red Leopards 158.44 — Slob on my Dobb 141.86",
+        "WEEK 14: Slob on my Dobb 162.44 — Red Leopards 144.18",
+        "Host: “And are we talking about a championship or—”",
+        "Both: “Yes.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "The Throne at Low Tide",
+          "source": "proposed_display_title",
+          "role": "LOCAL_CHAPTER_CUE"
+        },
+        {
+          "text": "WEEK 3: Red Leopards 158.44 — Slob on my Dobb 141.86",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "SOURCE_HISTORICAL_SCORELINE"
+        },
+        {
+          "text": "WEEK 14: Slob on my Dobb 162.44 — Red Leopards 144.18",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "SOURCE_HISTORICAL_SCORELINE"
+        },
+        {
+          "text": "Host: “And are we talking about a championship or—”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Both: “Yes.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The Throne at Low Tide provides a useful new chapter’s tonal orientation; the exact body begins straight with history and otherwise lacks a local scene identifier.",
+      "composition_reserve_instruction": "A modest local chapter cue, two sourced historical scorelines and one tight two-voice press exchange; preserve the rival reaction and comic objective.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "HISTORICAL_SCORELINES_EXACT",
+          "status": "PHASE01_SOURCE_EVIDENCE_NOT_ACTUAL_RENDER_FACT_LOCK",
+          "exact_proposed_lines": [
+            "WEEK 3: Red Leopards 158.44 — Slob on my Dobb 141.86",
+            "WEEK 14: Slob on my Dobb 162.44 — Red Leopards 144.18"
+          ]
+        },
+        {
+          "type": "EXACT_TEAM_LABEL_AND_SEED_WHERE_PRINTED",
+          "source": "Phase01 pairings and provider capture; validate against locked pre-render facts",
+          "status": "FACT_LOCK_PENDING"
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "ELEVATED",
+      "density_basis": {
+        "baseline_body_words": 33,
+        "retained_copy_words_simple_count": 38,
+        "baseline_wrap_body_lines": 7,
+        "prior_measured_copy_footprint_percent_not_current": 40,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P023",
+      "page_id_internal_only": "P023",
+      "reader_slot_internal_only": 23,
+      "chapter_beat": "PREP_START",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "The Flag Goes Up",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Tidal Marker Recovery",
+        "Separate rooms. Equal routes. The marshal checks both marker lanes. The civic flag and horn send them toward the same gilded door."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P023"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Tidal Marker Recovery",
+        "Separate rooms. Equal routes. The marshal checks both marker lanes. The civic flag and horn send them toward the same gilded door."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Tidal Marker Recovery",
+        "Separate rooms. Equal routes. The marshal checks both marker lanes. The civic flag and horn send them toward the same gilded door."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Tidal Marker Recovery",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "CHALLENGE_NAME"
+        },
+        {
+          "text": "Separate rooms. Equal routes. The marshal checks both marker lanes. The civic flag and horn send them toward the same gilded door.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "Tidal Marker Recovery already functions as the trial lead; flag and horn are visible.",
+      "composition_reserve_instruction": "Challenge name above or adjacent to the exact compact setup line; protect parallel prep and the intended door/flag visual relationship.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 25,
+        "retained_copy_words_simple_count": 25,
+        "baseline_wrap_body_lines": 5,
+        "prior_measured_copy_footprint_percent_not_current": 35,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P024",
+      "page_id_internal_only": "P024",
+      "reader_slot_internal_only": 24,
+      "chapter_beat": "ACT 1 / reciprocal clash 1",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "There’s a Line",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Red Leopards: “There’s a line.”",
+        "Slob on my Dobb: “You’re looking at the line.”",
+        "The flag separates them. The marker course comes first."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P024"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Red Leopards: “There’s a line.”",
+        "Slob on my Dobb: “You’re looking at the line.”",
+        "The flag separates them. The marker course comes first."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Red Leopards: “There’s a line.”",
+        "Slob on my Dobb: “You’re looking at the line.”",
+        "The flag separates them. The marker course comes first."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Red Leopards: “There’s a line.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Slob on my Dobb: “You’re looking at the line.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "The flag separates them. The marker course comes first.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "The first exact line already supplies the joke; do not repeat as ornament.",
+      "composition_reserve_instruction": "Two ordered exchanges and one short narration pocket with no overlap onto dribble/feet-first entry, identities or neutral signal.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 23,
+        "retained_copy_words_simple_count": 23,
+        "baseline_wrap_body_lines": 5,
+        "prior_measured_copy_footprint_percent_not_current": 35,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P025",
+      "page_id_internal_only": "P025",
+      "reader_slot_internal_only": 25,
+      "chapter_beat": "ACT 1 / reciprocal clash 2",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Race to the Marker",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Slob on my Dobb reaches the first checkpoint. Red Leopards answers at the next. Both recover on equal routes; the contest returns to dry ground."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P025"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Slob on my Dobb reaches the first checkpoint. Red Leopards answers at the next. Both recover on equal routes; the contest returns to dry ground."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Slob on my Dobb reaches the first checkpoint. Red Leopards answers at the next. Both recover on equal routes; the contest returns to dry ground."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Slob on my Dobb reaches the first checkpoint. Red Leopards answers at the next. Both recover on equal routes; the contest returns to dry ground.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "One exact narration line tells the alternating checkpoint sequence; the action needs no title.",
+      "composition_reserve_instruction": "Use one readable narrative pocket in negative space alongside, not across, reciprocal dry-ground marker action.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 25,
+        "retained_copy_words_simple_count": 25,
+        "baseline_wrap_body_lines": 5,
+        "prior_measured_copy_footprint_percent_not_current": 35,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P026",
+      "page_id_internal_only": "P026",
+      "reader_slot_internal_only": 26,
+      "chapter_beat": "ACT 2 / reciprocal clash 3",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Remember September?",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Red Leopards: “Remember September?”",
+        "Slob on my Dobb: “You remember the last week?”",
+        "His Majesty’s Blood: “Thumbs down! I demand an execution!”",
+        "Slob on my Dobb: “He can stick that thumb.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P026"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Red Leopards: “Remember September?”",
+        "Slob on my Dobb: “You remember the last week?”",
+        "His Majesty’s Blood: “Thumbs down! I demand an execution!”",
+        "Slob on my Dobb: “He can stick that thumb.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Red Leopards: “Remember September?”",
+        "Slob on my Dobb: “You remember the last week?”",
+        "His Majesty’s Blood: “Thumbs down! I demand an execution!”",
+        "Slob on my Dobb: “He can stick that thumb.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Red Leopards: “Remember September?”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Slob on my Dobb: “You remember the last week?”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "His Majesty’s Blood: “Thumbs down! I demand an execution!”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Slob on my Dobb: “He can stick that thumb.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The first spoken line already supplies the source title verbatim; preserve the key dialogue including detached imperial demand.",
+      "composition_reserve_instruction": "Two rivals’ dialogue pockets and one compact separated HMB editorial-reaction line in source reading order, with final retort; no live broadcast implication or text on bodies.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "ELEVATED",
+      "density_basis": {
+        "baseline_body_words": 31,
+        "retained_copy_words_simple_count": 31,
+        "baseline_wrap_body_lines": 8,
+        "prior_measured_copy_footprint_percent_not_current": 45,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P027",
+      "page_id_internal_only": "P027",
+      "reader_slot_internal_only": 27,
+      "chapter_beat": "ACT 2 / reciprocal clash 4",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "A Very Serious Sporting Event",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Red Leopards: “Why is there a castle?”",
+        "Slob on my Dobb: “Because apparently this is a very serious sporting event.”",
+        "Their target-board contest remains unresolved."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P027"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Red Leopards: “Why is there a castle?”",
+        "Slob on my Dobb: “Because apparently this is a very serious sporting event.”",
+        "Their target-board contest remains unresolved."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Red Leopards: “Why is there a castle?”",
+        "Slob on my Dobb: “Because apparently this is a very serious sporting event.”",
+        "Their target-board contest remains unresolved."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Red Leopards: “Why is there a castle?”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Slob on my Dobb: “Because apparently this is a very serious sporting event.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Their target-board contest remains unresolved.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "Exact spoken punchline already contains the entire heading.",
+      "composition_reserve_instruction": "Two short opposing dialogue lines, then exact unresolved-contest narration; leave bouncy castle and target-board scenic context visually legible.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "ELEVATED",
+      "density_basis": {
+        "baseline_body_words": 25,
+        "retained_copy_words_simple_count": 25,
+        "baseline_wrap_body_lines": 7,
+        "prior_measured_copy_footprint_percent_not_current": 45,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P028",
+      "page_id_internal_only": "P028",
+      "reader_slot_internal_only": 28,
+      "chapter_beat": "ACT 3 / reciprocal clash 5",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Bathroom Rights",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "The last marker is within reach. Slob on my Dobb presses; Red Leopards answers. Both fight back into their own lane. The flag suspends the result."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P028"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "The last marker is within reach. Slob on my Dobb presses; Red Leopards answers. Both fight back into their own lane. The flag suspends the result."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "The last marker is within reach. Slob on my Dobb presses; Red Leopards answers. Both fight back into their own lane. The flag suspends the result."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "The last marker is within reach. Slob on my Dobb presses; Red Leopards answers. Both fight back into their own lane. The flag suspends the result.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "The unresolved marker exchange and flag suspension state the pre-branch situation; no title to foreshadow a finish.",
+      "composition_reserve_instruction": "Single exact narration group in a reserved side or lower atmospheric zone, protecting marker and both equally active bodies.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 26,
+        "retained_copy_words_simple_count": 26,
+        "baseline_wrap_body_lines": 5,
+        "prior_measured_copy_footprint_percent_not_current": 35,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P029-W2",
+      "page_id_internal_only": "P029",
+      "reader_slot_internal_only": 29,
+      "chapter_beat": "SIGNATURE",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "2",
+        "actual_outcome": null,
+        "paired_treatment": "P030-W2",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Predator’s Bullseye",
+      "source_title_visible": true,
+      "source_exact_copy_unchanged_provenance": [
+        "Red Leopards reclaims the final marker. His symbolic dart finds the bullseye. The rival pennant drops."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P029"
+      ],
+      "public_title": "Predator’s Bullseye",
+      "public_exact_ordered_body_copy": [
+        "Red Leopards reclaims the final marker. His symbolic dart finds the bullseye. The rival pennant drops."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Predator’s Bullseye",
+        "Red Leopards reclaims the final marker. His symbolic dart finds the bullseye. The rival pennant drops."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Predator’s Bullseye",
+          "source": "proposed_display_title",
+          "role": "SIGNATURE_MOVE_NAME"
+        },
+        {
+          "text": "Red Leopards reclaims the final marker. His symbolic dart finds the bullseye. The rival pennant drops.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "The signature name distinguishes one certified-only alternative and signals its symbolic darts motif.",
+      "composition_reserve_instruction": "Modest signature phrase and single exact narration pocket, leaving symbolic board/pennant and competitor poses dominant.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "NORMAL",
+      "density_basis": {
+        "baseline_body_words": 16,
+        "retained_copy_words_simple_count": 18,
+        "baseline_wrap_body_lines": 3,
+        "prior_measured_copy_footprint_percent_not_current": 30,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P029-W3",
+      "page_id_internal_only": "P029",
+      "reader_slot_internal_only": 29,
+      "chapter_beat": "SIGNATURE",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "3",
+        "actual_outcome": null,
+        "paired_treatment": "P030-W3",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Royal Flush",
+      "source_title_visible": true,
+      "source_exact_copy_unchanged_provenance": [
+        "Slob on my Dobb completes the final marker and wins the comic target contest.",
+        "Red Leopards: “I’m stuck.”",
+        "Slob on my Dobb: “That’s why I brought the good one.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P029"
+      ],
+      "public_title": "Royal Flush",
+      "public_exact_ordered_body_copy": [
+        "Slob on my Dobb completes the final marker and wins the comic target contest.",
+        "Red Leopards: “I’m stuck.”",
+        "Slob on my Dobb: “That’s why I brought the good one.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Royal Flush",
+        "Slob on my Dobb completes the final marker and wins the comic target contest.",
+        "Red Leopards: “I’m stuck.”",
+        "Slob on my Dobb: “That’s why I brought the good one.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Royal Flush",
+          "source": "proposed_display_title",
+          "role": "SIGNATURE_MOVE_NAME"
+        },
+        {
+          "text": "Slob on my Dobb completes the final marker and wins the comic target contest.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        },
+        {
+          "text": "Red Leopards: “I’m stuck.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Slob on my Dobb: “That’s why I brought the good one.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The distinct comic signature name is the narrative payoff and useful branch identifier to the reader only after certification.",
+      "composition_reserve_instruction": "Signature phrase plus one narration and two ordered dialogue lines in composed negative space; preserve toilet, plunger and non-injury symbolic visual.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "ELEVATED",
+      "density_basis": {
+        "baseline_body_words": 29,
+        "retained_copy_words_simple_count": 31,
+        "baseline_wrap_body_lines": 6,
+        "prior_measured_copy_footprint_percent_not_current": 40,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P030-W2",
+      "page_id_internal_only": "P030",
+      "reader_slot_internal_only": 30,
+      "chapter_beat": "AFTERMATH",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "2",
+        "actual_outcome": null,
+        "paired_treatment": "P029-W2",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Occupied",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "Red Leopards: “Keep your thumb, Your Majesty. Occupied.”",
+        "Slob on my Dobb: “Pack the bag. Leave the darts.”",
+        "Red Leopards: “Safe travels.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P030"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "Red Leopards: “Keep your thumb, Your Majesty. Occupied.”",
+        "Slob on my Dobb: “Pack the bag. Leave the darts.”",
+        "Red Leopards: “Safe travels.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "Red Leopards: “Keep your thumb, Your Majesty. Occupied.”",
+        "Slob on my Dobb: “Pack the bag. Leave the darts.”",
+        "Red Leopards: “Safe travels.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "Red Leopards: “Keep your thumb, Your Majesty. Occupied.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Slob on my Dobb: “Pack the bag. Leave the darts.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Red Leopards: “Safe travels.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The retort contains the previous heading’s subject; the exact dialogue and certified-result strip suffice.",
+      "composition_reserve_instruction": "Three short dialogue lines and reserved certified-only result zone; preserve ceremonial exit and HMB defiance cues.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "W15_FINAL_SCORE_STRIP",
+          "layout": "two full team names and certified final points, winner identity and advance label; reserve compact integrated typography band",
+          "fields": {
+            "provider_fixture_id": "88",
+            "away_team_id": "2",
+            "home_team_id": "3",
+            "away_points": null,
+            "home_points": null,
+            "certified_winner_id": null,
+            "status": "NOT_FETCHED_NOT_LOCKED"
+          },
+          "release_only_if": "verified winner 2",
+          "never_generate_numbers_from_model": true
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": true,
+      "density_risk": "HIGH",
+      "density_basis": {
+        "baseline_body_words": 22,
+        "retained_copy_words_simple_count": 22,
+        "baseline_wrap_body_lines": 5,
+        "prior_measured_copy_footprint_percent_not_current": 45,
+        "prior_dynamic_field_reserve_px_not_current": 144
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P030-W3",
+      "page_id_internal_only": "P030",
+      "reader_slot_internal_only": 30,
+      "chapter_beat": "AFTERMATH",
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "3",
+        "actual_outcome": null,
+        "paired_treatment": "P029-W3",
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Championship Dreams: Flushed",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "The plunger pops free. Red Leopards walks out unharmed.",
+        "Slob on my Dobb: “Keep your thumb. Championship dreams: flushed.”",
+        "Red Leopards: “Next year we’re doing this on a bouncy castle.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P030"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "The plunger pops free. Red Leopards walks out unharmed.",
+        "Slob on my Dobb: “Keep your thumb. Championship dreams: flushed.”",
+        "Red Leopards: “Next year we’re doing this on a bouncy castle.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "The plunger pops free. Red Leopards walks out unharmed.",
+        "Slob on my Dobb: “Keep your thumb. Championship dreams: flushed.”",
+        "Red Leopards: “Next year we’re doing this on a bouncy castle.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "The plunger pops free. Red Leopards walks out unharmed.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        },
+        {
+          "text": "Slob on my Dobb: “Keep your thumb. Championship dreams: flushed.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Red Leopards: “Next year we’re doing this on a bouncy castle.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "The exact winner dialogue already includes the previous heading verbatim; repetition adds clutter and spoils wordplay.",
+      "composition_reserve_instruction": "One narration and two dialogue lines, with distinct conditional result reserve. No overlap on plunger, unharmed departure or expression.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "W15_FINAL_SCORE_STRIP",
+          "layout": "two full team names and certified final points, winner identity and advance label; reserve compact integrated typography band",
+          "fields": {
+            "provider_fixture_id": "88",
+            "away_team_id": "2",
+            "home_team_id": "3",
+            "away_points": null,
+            "home_points": null,
+            "certified_winner_id": null,
+            "status": "NOT_FETCHED_NOT_LOCKED"
+          },
+          "release_only_if": "verified winner 3",
+          "never_generate_numbers_from_model": true
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": true,
+      "density_risk": "HIGH",
+      "density_basis": {
+        "baseline_body_words": 30,
+        "retained_copy_words_simple_count": 30,
+        "baseline_wrap_body_lines": 6,
+        "prior_measured_copy_footprint_percent_not_current": 50,
+        "prior_dynamic_field_reserve_px_not_current": 144
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P031",
+      "page_id_internal_only": "P031",
+      "reader_slot_internal_only": 31,
+      "chapter_beat": "BEACH_WATCH",
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Poolside Play-by-Play",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "The Chili Cheesers: “Duck owes me a rematch. For now, you and me, El Niño.”",
+        "El Niño: “Let’s see if that wall ever cracks.”",
+        "ObiWan Jacoby: “I’ve got the week off. Snake still owes me a ride.”",
+        "Mud Dogs: “Beat Kong by a whisker. Your turn, LLC.”",
+        "The LLC: “Even the golden toilet gets better coverage than my season.”"
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P031"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "The Chili Cheesers: “Duck owes me a rematch. For now, you and me, El Niño.”",
+        "El Niño: “Let’s see if that wall ever cracks.”",
+        "ObiWan Jacoby: “I’ve got the week off. Snake still owes me a ride.”",
+        "Mud Dogs: “Beat Kong by a whisker. Your turn, LLC.”",
+        "The LLC: “Even the golden toilet gets better coverage than my season.”"
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "The Chili Cheesers: “Duck owes me a rematch. For now, you and me, El Niño.”",
+        "El Niño: “Let’s see if that wall ever cracks.”",
+        "ObiWan Jacoby: “I’ve got the week off. Snake still owes me a ride.”",
+        "Mud Dogs: “Beat Kong by a whisker. Your turn, LLC.”",
+        "The LLC: “Even the golden toilet gets better coverage than my season.”"
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "The Chili Cheesers: “Duck owes me a rematch. For now, you and me, El Niño.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "El Niño: “Let’s see if that wall ever cracks.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "ObiWan Jacoby: “I’ve got the week off. Snake still owes me a ride.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "Mud Dogs: “Beat Kong by a whisker. Your turn, LLC.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "The LLC: “Even the golden toilet gets better coverage than my season.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 4,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        }
+      ],
+      "presentation_rationale": "Five exact speakers make this a decompression scene rather than an on-air bulletin; removing the redundant title is essential but does not solve density alone.",
+      "composition_reserve_instruction": "Five ordered speaker lines distributed into deliberate quiet areas in one wide-feeling resort composition: Chili/El Niño exchange in one zone, ObiWan/Mud Dogs in the next, LLC last near safe poolside negative space. Three abstract editorial match motifs stay visually subordinate, not real screens. No reduction or occlusion of these five lines, faces or LLC.",
+      "deterministic_data_fields_preserved": [],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": false,
+      "density_risk": "CRITICAL",
+      "density_basis": {
+        "baseline_body_words": 59,
+        "retained_copy_words_simple_count": 59,
+        "baseline_wrap_body_lines": 11,
+        "prior_measured_copy_footprint_percent_not_current": 55,
+        "prior_dynamic_field_reserve_px_not_current": 0
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    },
+    {
+      "treatment_id": "P032",
+      "page_id_internal_only": "P032",
+      "reader_slot_internal_only": 32,
+      "chapter_beat": "BEACH_ARRIVALS",
+      "branch_guard": {
+        "mode": "ROUND_CERTIFIED_MODULAR_RESOLUTION",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "source_display_title_internal": "Three More Chairs",
+      "source_title_visible": false,
+      "source_exact_copy_unchanged_provenance": [
+        "The beach welcomes the quarterfinals’ three eliminated contenders.",
+        "Mud Dogs: “Room for three more.”",
+        "The LLC: “Try the pool. Nobody’s asking you for a score.”",
+        "ObiWan Jacoby: “Leave the arena at the gate.”",
+        "El Niño: “Five became eight. Pull up a chair.”",
+        "See you at the shore."
+      ],
+      "source_furniture_removed_from_render": [
+        "PRO SCHEMIN ’26 · WEEK 15.2",
+        "P032"
+      ],
+      "public_title": null,
+      "public_exact_ordered_body_copy": [
+        "The beach welcomes the quarterfinals’ three eliminated contenders.",
+        "Mud Dogs: “Room for three more.”",
+        "The LLC: “Try the pool. Nobody’s asking you for a score.”",
+        "ObiWan Jacoby: “Leave the arena at the gate.”",
+        "El Niño: “Five became eight. Pull up a chair.”",
+        "See you at the shore."
+      ],
+      "allowed_ordered_visible_strings_static": [
+        "The beach welcomes the quarterfinals’ three eliminated contenders.",
+        "Mud Dogs: “Room for three more.”",
+        "The LLC: “Try the pool. Nobody’s asking you for a score.”",
+        "ObiWan Jacoby: “Leave the arena at the gate.”",
+        "El Niño: “Five became eight. Pull up a chair.”",
+        "See you at the shore."
+      ],
+      "exact_copy_slots_ordered": [
+        {
+          "text": "The beach welcomes the quarterfinals’ three eliminated contenders.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 0,
+          "role": "EXACT_NARRATIVE_COPY"
+        },
+        {
+          "text": "Mud Dogs: “Room for three more.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 1,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "The LLC: “Try the pool. Nobody’s asking you for a score.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 2,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "ObiWan Jacoby: “Leave the arena at the gate.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 3,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "El Niño: “Five became eight. Pull up a chair.”",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 4,
+          "role": "ATTRIBUTED_FICTIONAL_DIALOGUE"
+        },
+        {
+          "text": "See you at the shore.",
+          "source": "proposed_exact_copy",
+          "source_copy_index": 5,
+          "role": "EXACT_NARRATIVE_COPY"
+        }
+      ],
+      "presentation_rationale": "The opening exact sentence, four speaker responses and closing line already tell the conditional welcome; a heading would consume space reserved for the three eventual identities.",
+      "composition_reserve_instruction": "Narrator lead, four voices and closing line in reading order across intentional negative-space pockets; distinct future certified three-name reserve, not visible until all three fixtures certified. Protect five existing residents and eventual three approved newcomers.",
+      "deterministic_data_fields_preserved": [
+        {
+          "type": "THREE_CERTIFIED_ELIMINATED_TEAM_NAME_LABELS",
+          "values": null,
+          "source": "all three certified results only",
+          "status": "HOLD_UNTIL_ALL_FINAL"
+        }
+      ],
+      "actual_data_lock": null,
+      "unresolved_dynamic_fields": true,
+      "density_risk": "CRITICAL",
+      "density_basis": {
+        "baseline_body_words": 47,
+        "retained_copy_words_simple_count": 47,
+        "baseline_wrap_body_lines": 11,
+        "prior_measured_copy_footprint_percent_not_current": 65,
+        "prior_dynamic_field_reserve_px_not_current": 206
+      },
+      "native_geometry": {
+        "width_px": 1080,
+        "height_px": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "qa": {
+        "prior_copy_zone_plan_invalidated": true,
+        "new_native_type_geometry_required": true,
+        "actual_raster_mobile_390px_qa": "NOT_PERFORMED",
+        "fact_lock": "SOURCE_ONLY_UNLESS_CERTIFIED_OR_REVIEWED",
+        "render_authorized": false,
+        "release_eligible": false
+      }
+    }
+  ],
+  "actual_generation_queue": 0,
+  "new_artifacts": 0,
+  "release_eligible": false
+}
