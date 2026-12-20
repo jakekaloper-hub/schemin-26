@@ -822,13 +822,20 @@
       "blocked_by": [],
       "blocks": [],
       "acceptance_criteria": [
-        "32 selected native final folios and actual artifact receipts",
+        "30 proposed selected native quarterfinal folios (36 candidate treatment variants; final post-result cutaway adjudication before render) and actual artifact receipts",
         "Final independent copy, character, mobile, technical and publication fidelity QA",
         "Commissioner acceptance and publication manifest"
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "type": "commissioner_reader_scope_correction",
+          "ref": "planning/postseason/quarterfinals/W15_2_ROUND_ONE_SCOPE_AND_PARALLEL_SPECTATORS_2026-12-20.json",
+          "status": "OBSERVED",
+          "note": "38 preproduction treatments retained; proposed 36 active candidates/30 slots, no standalone beach conclusion, no P032 arrivals before separate follow-on adjudication. No result/render promotion."
+        }
+      ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Only after pilot and certified outcomes: render selected branch folios and assemble, no release until all gates.",
+      "next_action": "After pilot and certified outcomes, convene Bullpen for short parallel spectator cutaway placements and finish selection; proposed 30 reader slots ending night Breakwater aftermath, no standalone Losers Beach finale or follow-on. Render/assemble only when authorized; separate week 16 planning.",
       "aliases": [
         "week 15.2 render and release"
       ],
@@ -2303,6 +2310,14 @@
       "to": "WAITING_EXTERNAL",
       "source": "planning/postseason/quarterfinals/W15_2_WEATHER_RECOMPILATION_BOARD_2026-12-20.md",
       "note": "No state promotion; source-pinned candidate packets replace stale presentation. All conditional results and actual render authority held."
+    },
+    {
+      "task_id": "MEMO-W15-212",
+      "at": "2026-12-20",
+      "event": "COMMISSIONER_QUARTERFINAL_READER_SCOPE_CORRECTED",
+      "to": "NOT_STARTED",
+      "source": "planning/postseason/quarterfinals/W15_2_ROUND_ONE_SCOPE_AND_PARALLEL_SPECTATORS_2026-12-20.json",
+      "note": "Parallel spectators and follow-on scope; preserve historical treatments and all truth/render holds."
     }
   ]
 }
