@@ -1,0 +1,150 @@
+{
+  "edition": "Schemin ’26 • Week 14",
+  "date": "2026-12-15",
+  "scope": "Week 14 creative reference decisions only",
+  "authority": "Commissioner requested Inklings location approval and delegated the Wilson Look anatomy reference decision to Bullpen.",
+  "review": "Inklings editorial and Atlas continuity AI reviews. The editorial chair accepted the empty-bin condition and the two camp callbacks. Bullpen Character reviewed the exact anatomy source independently.",
+  "permanent_atlas_change": false,
+  "primary_character_replacement": false,
+  "render_approval": false,
+  "release_approval": false,
+  "locations": [
+    {
+      "location_id": "LOC-SLOB-FOOTHILL-CAMP",
+      "view": "Slob Foothill Camp",
+      "decision": "APPROVED_FOR_WEEK_14_STAGING",
+      "pages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        9,
+        18,
+        28
+      ],
+      "source": {
+        "repository": "jakekaloper-hub/schemin-26",
+        "revision": "b992dce00e34eddf18391f1e698da4adb34244e1",
+        "path": "world/environment-references/candidates/week-14/LOC-SLOB-FOOTHILL-CAMP/CINEMATIC_CANDIDATE_V1.png",
+        "sha256": "e16dbce2b9cfdea337cfd5fab869f3891492107413d85dc3600fdee3640c9016"
+      },
+      "limits": "Gate, fenced lane and skyline. Hearthroad stays outside. Match the Week 13 slatted chair. Page 2 mentions camp in the narration only. On page 9 cut to Red’s hand at the flag after Chili bites. Page 18 returns to the radio. Match the seated angle on pages 6 and 28.",
+      "structural_reference": "world/environment-references/plates/LOC-SLOB-FOOTHILL-CAMP/STRUCTURAL_PLATE.svg",
+      "structural_sha256": "3f77ac19bc501153f60f02ce77624d1a33bc1a1d4a36f924857c93ec37ea491c",
+      "registry_cinematic_status": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "location_id": "LOC-CHILI-STABLE",
+      "view": "Chili Outlaw Stable",
+      "decision": "APPROVED_FOR_WEEK_14_STAGING",
+      "pages": [
+        2,
+        7,
+        8,
+        9
+      ],
+      "source": {
+        "repository": "jakekaloper-hub/schemin-26",
+        "revision": "b992dce00e34eddf18391f1e698da4adb34244e1",
+        "path": "world/environment-references/candidates/week-6/LOC-CHILI-STABLE/CINEMATIC_CANDIDATE_V1.png",
+        "sha256": "ef1c2a1063eed6ce2b8b4af38da4e2a5ebcabb051f0b4dbb0b22f181a2246365"
+      },
+      "limits": "Yard, rail, pens and open shelter. Keep Jacksonville left and Pittsburgh right. Counters, towels and supper tin are temporary. The boy at the stable and the boy at the Storm Bowl are different children.",
+      "structural_reference": "world/environment-references/plates/LOC-CHILI-STABLE/STRUCTURAL_PLATE.svg",
+      "structural_sha256": "78c12f377fcce3ea28a8fab1ee9c6551de144cd13ef1ec34ca17f0c4e36083ad",
+      "registry_cinematic_status": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "location_id": "LOC-TDS-WATERFALL-TEMPLE",
+      "view": "Podium Shadow Waterfall Temple",
+      "decision": "APPROVED_FOR_WEEK_14_STAGING",
+      "pages": [
+        10
+      ],
+      "source": {
+        "repository": "jakekaloper-hub/schemin-26",
+        "revision": "b992dce00e34eddf18391f1e698da4adb34244e1",
+        "path": "world/environment-references/candidates/week-6/LOC-TDS-WATERFALL-TEMPLE/CINEMATIC_CANDIDATE_V1.png",
+        "sha256": "e44ae1c8f036c5e93634ef7fb0c50671fed02de2e9cbb32e5e1ca22222857e42"
+      },
+      "limits": "Carved entrance, wet steps, waterfall and vegetation for the departure on foot. Cut in time to an unnamed mainland road before the wagon appears. No temple imagery or registered road on page 11.",
+      "structural_reference": "world/environment-references/plates/LOC-TDS-WATERFALL-TEMPLE/STRUCTURAL_PLATE.svg",
+      "structural_sha256": "e28e517f4568e94f522fa49832fcc95d097e8a976916b9a8adbf678e8e92fb0f",
+      "registry_cinematic_status": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "location_id": "LOC-MUD-DOGS-SWAMP",
+      "view": "Mud Dogs Swamp",
+      "decision": "APPROVED_FOR_WEEK_14_STAGING",
+      "pages": [
+        12,
+        13
+      ],
+      "source": {
+        "repository": "jakekaloper-hub/schemin-26",
+        "revision": "b992dce00e34eddf18391f1e698da4adb34244e1",
+        "path": "world/environment-references/candidates/week-6/LOC-MUD-DOGS-SWAMP/CINEMATIC_CANDIDATE_V1.png",
+        "sha256": "9dc76844e7c64725004cec79d6387b18943b3559471503e1fb7f05562c684114"
+      },
+      "limits": "Dawn channel, landing and raised bank. Establish both routes in the wide shot. The fork, long bank and gifts are specific to this encounter. Keep the four hooves visible before the footing gives way.",
+      "structural_reference": "world/environment-references/plates/LOC-MUD-DOGS-SWAMP/STRUCTURAL_PLATE.svg",
+      "structural_sha256": "bb4f660226bb7ff18041baa9a14923f89204c3becca4b8c4c5b5c70935a34fdf",
+      "registry_cinematic_status": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "location_id": "LOC-CHINS-ROAD-COMMONS",
+      "view": "Basin Refuse Yard • loading terrace only",
+      "decision": "APPROVED_FOR_WEEK_14_STAGING",
+      "pages": [
+        14,
+        15
+      ],
+      "source": {
+        "repository": "jakekaloper-hub/schemin-26",
+        "revision": "d63775228e7aa0dcab3b06d086dc410724e097d5",
+        "path": "memo-os/week-13/png-production/approved/W13-F20-The-Reckoning-at-the-Loading-Terrace.png",
+        "sha256": "216bfa72d9d3a6023a52f557da5392103b38ed502480546622229abc4dc76a86"
+      },
+      "limits": "Loading terrace only. Use the concrete edge, yellow safety rail and rusted open container below it. Exclude the Week 13 scrap, people, lettering, equipment and damage. Show the bin empty before the rescue. Keep the crew and saved haul beyond the barrier. No change to the wider Road Commons.",
+      "structural_reference": "world/environment-references/plates/LOC-CHINS-ROAD-COMMONS/STRUCTURAL_PLATE.svg",
+      "structural_sha256": "4739cb499c82903d9a1580915960b60ceae9ae57ea9a380dd84f8470abff0053",
+      "registry_cinematic_status": "HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "location_id": "LOC-STORM-BOWL",
+      "view": "Storm Bowl",
+      "decision": "APPROVED_FOR_WEEK_14_STAGING",
+      "pages": [
+        16,
+        17,
+        18
+      ],
+      "source": {
+        "repository": "jakekaloper-hub/schemin-26",
+        "revision": "b992dce00e34eddf18391f1e698da4adb34244e1",
+        "path": "world/environment-references/candidates/week-14/LOC-STORM-BOWL/CINEMATIC_CANDIDATE_V1.png",
+        "sha256": "f702e8d55d245ce9a02d17008d21381eced315e682a6a762cf1668e5829b4690"
+      },
+      "limits": "Sheltered counter, exposed wet steps, wooded road and sea. Preserve the warm practical under the eave. The floating terrace and shoe are temporary action. Cut to the camp on page 18.",
+      "structural_reference": "world/environment-references/plates/LOC-STORM-BOWL/STRUCTURAL_PLATE.svg",
+      "structural_sha256": "8b05c5586d6de09759db9cb9d1d5a9d250106d2f358f26c39c1cb491cae91c92",
+      "registry_cinematic_status": "HUMAN_REVIEW_REQUIRED"
+    }
+  ],
+  "anatomy": {
+    "character_id": "CHAR-WILSON-LOOK",
+    "team": "D0nkey K0ng",
+    "classification": "SUPPLEMENTARY_ANATOMY_ONLY",
+    "decision": "APPROVED_FOR_WEEK_14_STAGING",
+    "approved_by": "Bullpen Character under commissioner delegation",
+    "pages": [
+      12,
+      13,
+      20
+    ],
+    "sha256": "3ef177791d264a4b8fd02aed20f80f81559fd8cbb921236b2c8bb98dd4ad82c2",
+    "appearance_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+    "limits": "Use the four-hoof anatomy on pages 12–13 and visible shoulder and torso proportions on page 20. October 18 controls identity, face, costume and heraldry. Exclude the historical biped. No primary supersession, renderer receipt or generated-image acceptance."
+  }
+}
