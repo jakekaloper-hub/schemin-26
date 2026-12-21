@@ -16,7 +16,15 @@ class Phase4Tests(unittest.TestCase):
   self.assertEqual(len(self.load("world/data/physical_zones.json")["regions"]),7)
   self.assertEqual(len(self.load("world/data/locations.json")["locations"]),23)
   self.assertEqual(len(self.load("world/data/routes.json")["routes"]),18)
-  self.assertEqual(len(self.load("world/data/atlas_location_candidates.json")["candidates"]),48)
+  candidates=self.load("world/data/atlas_location_candidates.json")["candidates"]
+  ids=[row["id"] for row in candidates]
+  self.assertEqual(len(ids),len(set(ids)))
+  rhino="CAND-W13-TDS-RHINOS-HOLD"
+  self.assertEqual(len([cid for cid in ids if cid != rhino]),48)
+  if rhino in ids:
+   row=next(row for row in candidates if row["id"]==rhino)
+   self.assertEqual(row["lifecycle_status"],"FUTURE_UNLOCK_CANDIDATE")
+   self.assertIn("memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",row["source_provenance"])
  def test_output_deterministic(self):
   before=OUT.read_text() if OUT.exists() else ""
   m.main(); after=OUT.read_text()

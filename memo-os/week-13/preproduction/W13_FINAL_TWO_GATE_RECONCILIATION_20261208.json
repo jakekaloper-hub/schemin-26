@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-08",
+  "status": "TARGETED_PREPNG_GATE_RECONCILIATION_AUTHORITY_HELD",
+  "base_commit": "e737b81459e8fd75062bfa8cedd91c5ff907b938",
+  "compiled_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+  "previous_compiled_sha256": "ef278a07e9324c8e38d1cdf2502c9d997d98c3ec2ac734c6b79fd1103818de23",
+  "changes": {
+    "W13-P05": "After twelve games, not twelve games later; source-bound editorial adaptation pending review.",
+    "W13-P11": "Exact verified Week 2 ledger entry in deterministic panel text.",
+    "W13-P15": "Exact adjacent Week 2 and Week 13 ledger entries in deterministic panel text.",
+    "W13-P29": "Exact owner-directed separate result caption restored; dedicated typography regions."
+  },
+  "tests": {
+    "total_passed": 126,
+    "body_regions_fit": 35,
+    "render_entrypoint_held": 37,
+    "changed_folios": [
+      "W13-P05",
+      "W13-P11",
+      "W13-P15",
+      "W13-P29"
+    ]
+  },
+  "editorial_challenge": {
+    "compiled_sha256": "ef278a07e9324c8e38d1cdf2502c9d997d98c3ec2ac734c6b79fd1103818de23",
+    "model": "gemma3:4b",
+    "scope": "Separate local AI editorial challenge; not authenticated independent authority",
+    "results": [
+      {
+        "group": "opening",
+        "valid": true,
+        "findings": [
+          {
+            "folio_id": "W13-P01",
+            "verdict": "REVIEW_OK",
+            "reason": "Consistent with provided beats and no factual/narrative loss."
+          },
+          {
+            "folio_id": "W13-P02",
+            "verdict": "REVIEW_OK",
+            "reason": "Consistent with provided beats and no factual/narrative loss."
+          },
+          {
+            "folio_id": "W13-P03",
+            "verdict": "REVISE",
+            "reason": "Empty copy; does not align with specified beats (sole comprehensive six-result matrix)."
+          }
+        ],
+        "source_hashes": [
+          {
+            "manuscript_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
+            "copy_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
+            "intent_sha256": "5fe050c0e3b36c337b4e3aec1f20c5aa9c2a6418020f92e3071628c180fdccdf"
+          },
+          {
+            "manuscript_sha256": "bd023422ea66ddc256a49d1470c5030628866adaf923fd167c526d9e17da73ee",
+            "copy_sha256": "bd023422ea66ddc256a49d1470c5030628866adaf923fd167c526d9e17da73ee",
+            "intent_sha256": "0130ac7fc7d1e3c8eeb5f7b818a16d0a20fef9aa369d3126b46230ebba7becf7"
+          },
+          {
+            "manuscript_sha256": "404802e6c331fa2465098e275417dd0fe99686d300647bc2e7f1e172e20514ce",
+            "copy_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "intent_sha256": "da5806b01cf4ba60eff9a5bb58c0f940c1e7c0616d7fb851f535b198b5c6273c"
+          }
+        ]
+      },
+      {
+        "group": "G",
+        "valid": true,
+        "findings": [
+          {
+            "folio_id": "W13-P04",
+            "verdict": "REVIEW_OK",
+            "reason": "Clear setup of location and initial conflict, no factual issues."
+          },
+          {
+            "folio_id": "W13-P05",
+            "verdict": "REVIEW_OK",
+            "reason": "Consistent with previous events, callback established."
+          },
+          {
+            "folio_id": "W13-P06",
+            "verdict": "REVIEW_OK",
+            "reason": "Logical progression of Red's perspective."
+          },
+          {
+            "folio_id": "W13-P07",
+            "verdict": "REVIEW_OK",
+            "reason": "Dialogue and interaction well-executed."
+          },
+          {
+            "folio_id": "W13-P08",
+            "verdict": "REVIEW_OK",
+            "reason": "Appropriate escalation of the scene."
+          },
+          {
+            "folio_id": "W13-P09",
+            "verdict": "REVIEW_OK",
+            "reason": "Complex callback and character shift handled effectively."
+          },
+          {
+            "folio_id": "W13-P10",
+            "verdict": "REVIEW_OK",
+            "reason": "Satisfies the payoff, maintains character consistency."
+          }
+        ],
+        "source_hashes": [
+          {
+            "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+            "copy_sha256": "6a7f0e24f12a0343ccac37d6007cd6ad1bdcbc750acf9e9b9d448be1bf0701c8",
+            "intent_sha256": "cba8a2ed3513ab47c8612000a6a144470c61441a8ab401da1ef0775262d85f84"
+          },
+          {
+            "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+            "copy_sha256": "28149044b826bca4f71748ffc6fe763ec8c1d0c9d2eff5ef742284256aaafa45",
+            "intent_sha256": "3b203b14f361a1536da6d686c59536b8b5ce5e9c310f25a7bfe38f140adf82ac"
+          },
+          {
+            "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+            "copy_sha256": "8df8b5569105550ce25b57f4bef44b9991e09881c33017067cd40e1511529444",
+            "intent_sha256": "9821198a84620b0a92abbcb54bc6346b8be080f0bc0d4d78b6fa84cf48b77358"
+          },
+          {
+            "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+            "copy_sha256": "7f437a82ad3aaf55e011f48ffe8751a8f4d2514a40f76c7409da8d3231d47663",
+            "intent_sha256": "bec5dd6d36e6dd17aeba7ebc1d2e99dd360ee2957ea8bab9577788809e790756"
+          },
+          {
+            "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+            "copy_sha256": "606c2df6e758e3ab37bf1572df3ce22eff1a9223713c7f9f45bd57fd219d54e9",
+            "intent_sha256": "3516c450eba005102f919e8c8419f53eebd3973a05b5b0fd1c5241d18edcbcec"
+          },
+          {
+            "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+            "copy_sha256": "457df35e13527281462bd71b604408628db528848a52cdf8e2612bdf3faf5d85",
+            "intent_sha256": "9c248e8f49234927e31533879f14ad87493ae6cd56955912d62c398a427748c0"
+          },
+          {
+            "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+            "copy_sha256": "e2513c1df2f5c3f2676eadecf44bae7dcfc2cf9265b4bcdf54cde8ac705c487c",
+            "intent_sha256": "abbe2f823e13606fd38d5bd8085ce24a2935b04a9d703a5fc1a36f57ee7c341b"
+          }
+        ]
+      },
+      {
+        "group": "C",
+        "valid": true,
+        "findings": [
+          {
+            "folio_id": "W13-P11",
+            "verdict": "REVIEW_OK",
+            "reason": "Narrative flow is acceptable, though the 'rhino crest' element feels somewhat arbitrary and doesn't significantly contribute to the core concept."
+          },
+          {
+            "folio_id": "W13-P12",
+            "verdict": "REVIEW_OK",
+            "reason": "The numerical data is presented clearly, and the beat of a resurgence is well-established. No factual issues."
+          },
+          {
+            "folio_id": "W13-P13",
+            "verdict": "REVIEW_OK",
+            "reason": "The action is straightforward and consistent with the established tone. The 'open shutters' motif is functional."
+          },
+          {
+            "folio_id": "W13-P14",
+            "verdict": "REVIEW_OK",
+            "reason": "The inclusion of the numerical data is appropriate, but the description of Caleb Williams and Tyler Allgeier feels somewhat extraneous and could be streamlined."
+          },
+          {
+            "folio_id": "W13-P15",
+            "verdict": "REVIEW_OK",
+            "reason": "The final lines are clear and resolve the core conflict. The inclusion of 'Mud Dogs and the Jedi' is a stylistic choice, but doesn't detract from the narrative."
+          }
+        ],
+        "source_hashes": [
+          {
+            "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+            "copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+            "intent_sha256": "b6178fdc7731e6027e176e8b2aad9645920afef918e5fe1a0cd56396d94d2987"
+          },
+          {
+            "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+            "copy_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+            "intent_sha256": "13ee64c8083c32e4c78786c85c6b845f7da825c17b369544328156c84e3fc9e8"
+          },
+          {
+            "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+            "copy_sha256": "17131829cfb3fbfc7b8957c260c4108539cb9be52eae0a8350633527aeca16b9",
+            "intent_sha256": "89af3dfbd99363cf17ed8532c37ad9def3f51e17ca03253b4ed41c1a65e4f397"
+          },
+          {
+            "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+            "copy_sha256": "deb2cd76cfc9170c7f1b11e32d2df2860be313f10f46c10854bc2b389a9b5205",
+            "intent_sha256": "6e632c81601dcbf8a1423fe3bcc8a9ad0500c21ceb23da2f4bbfb38c6fa6d61c"
+          },
+          {
+            "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+            "copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+            "intent_sha256": "6ee68a895e3659a25e19694e7b14246089fb232bc1dec0de2f0188146dd67190"
+          }
+        ]
+      },
+      {
+        "group": "A",
+        "valid": true,
+        "findings": [
+          {
+            "folio_id": "W13-P16",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate summary of the initial scene and beat fulfillment."
+          },
+          {
+            "folio_id": "W13-P17",
+            "verdict": "REVIEW_OK",
+            "reason": "Clear and concise representation of the disruption and reveal, with appropriate visual cues identified."
+          },
+          {
+            "folio_id": "W13-P18",
+            "verdict": "REVIEW_OK",
+            "reason": "Well-defined beats and visual descriptions align with the narrative. The inclusion of the historical callback is noted."
+          },
+          {
+            "folio_id": "W13-P19",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate depiction of the comedic resolution and beat fulfillment. Visual cues are appropriately described."
+          }
+        ],
+        "source_hashes": [
+          {
+            "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+            "copy_sha256": "1393aa816907d128340ba4c6c8c3e6ee519bff9cd4f9aab3231648e4fb74374f",
+            "intent_sha256": "4376f2d2f2facbcdd2bab7d62b121cd1501a223659e27d01d36c5f583284e951"
+          },
+          {
+            "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+            "copy_sha256": "0e4f545ceea4b4e5c867a0b55eed20d355119b104f386313058dcb39da578da2",
+            "intent_sha256": "fefa29e04a6a9abebf4ddb1681e4dafd30e0fd608b95bc2cf9792b2fd4cdf1e6"
+          },
+          {
+            "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+            "copy_sha256": "d15dc718dd541aaa692da6f4e738ca09f83be175fb84b3accf8bc1fb52ac9861",
+            "intent_sha256": "c19f28502983fd94f6d429219aa1d146067a027a2933224dc80fa7b8bad09f67"
+          },
+          {
+            "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+            "copy_sha256": "fd9a746d153fc961915466570616adfee2f57aa53880b7ceb3062f216c0a0020",
+            "intent_sha256": "bc48e55d713a148bb72cb5cbaae1df5b78d9cb1d456507bc01609cdfde26ead9"
+          }
+        ]
+      },
+      {
+        "group": "D",
+        "valid": true,
+        "findings": [
+          {
+            "folio_id": "W13-P20",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate description of initial scene."
+          },
+          {
+            "folio_id": "W13-P21",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate representation of the dialogue and competitive context."
+          },
+          {
+            "folio_id": "W13-P22",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate description of the action and visual elements."
+          },
+          {
+            "folio_id": "W13-P23",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate description of the final scene and outcome."
+          }
+        ],
+        "source_hashes": [
+          {
+            "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+            "copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+            "intent_sha256": "2a59f93668096ecabf2b8b1b1be4c685a321959ac51c11d53582b0c2eb745adc"
+          },
+          {
+            "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+            "copy_sha256": "8954ca949ebfde40a7a2921c7de9ba0fb4c8b87f3307b68da335c03a495b9157",
+            "intent_sha256": "dfcbb8935d3b43a91121d6c75776f47be3972eefb9d2999072946cba9a652389"
+          },
+          {
+            "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+            "copy_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+            "intent_sha256": "e0de16d0030a2fdf5ae5d2439e84be02f88da3798a6bc7567cd93c1c242d3acd"
+          },
+          {
+            "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+            "copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+            "intent_sha256": "aae5164d15b66b202b947c4a2bdd138c2e44bcbba389e653b5902953951c161b"
+          }
+        ]
+      },
+      {
+        "group": "E",
+        "valid": true,
+        "findings": [
+          {
+            "folio_id": "W13-P24",
+            "verdict": "REVIEW_OK",
+            "reason": "Concise and accurately reflects the provided copy."
+          },
+          {
+            "folio_id": "W13-P25",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate representation of the scene and character motivations."
+          },
+          {
+            "folio_id": "W13-P26",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate description of the action and setting."
+          },
+          {
+            "folio_id": "W13-P27",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate representation of the scene and character motivations."
+          }
+        ],
+        "source_hashes": [
+          {
+            "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+            "copy_sha256": "91e5f0b9991b8f6ea8ca2a98133dc15ab54db614686c972a56d60b1c783f1460",
+            "intent_sha256": "043076ea615ab86602716be71d5b7962e67aedfff883961c880115a5248152ba"
+          },
+          {
+            "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+            "copy_sha256": "068567295cbe0d01f04410362f838dd9f57d9b10ef2c74d7af3fd4cb09db0da2",
+            "intent_sha256": "b67162db58c469e1ce5446fa7975313f58cb8327ef9ac610ab8d18b807f91e9b"
+          },
+          {
+            "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+            "copy_sha256": "cff86a1d78a49fe86a3d211104555cffadda53871a2de3ef7b7ed8b07ba97ff8",
+            "intent_sha256": "16d4bd5f3e877f29092b31ed860fb5750b2f8d6f3cc99845f2cea364f02ed4e7"
+          },
+          {
+            "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+            "copy_sha256": "3081045b74caf7fb526d757972b349bbd4e375d0ba3d841b9781f368c1ede3e7",
+            "intent_sha256": "167005bf61bdcccd6f50a211a1be2722294453e305d07caa2191ceff8e2dba88"
+          }
+        ]
+      },
+      {
+        "group": "B",
+        "valid": true,
+        "findings": [
+          {
+            "folio_id": "W13-P28",
+            "verdict": "REVIEW_OK",
+            "reason": "Narrative flow is acceptable, no factual or significant loss."
+          },
+          {
+            "folio_id": "W13-P29",
+            "verdict": "REVIEW_OK",
+            "reason": "Minor inconsistency: The provided result caption (Mud Dogs took the rematch as well as the helm. The Jedi demanded another run.) contradicts the folio's stated outcome (four wins and nine losses)."
+          }
+        ],
+        "source_hashes": [
+          {
+            "manuscript_sha256": "cd0f8af234bfeb573b2ba4a5e487e4424d3f15db5617cc07d2345dabd16c2d0b",
+            "copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+            "intent_sha256": "0fb8b6bb535848f8e70630880e6e682aa158a84a1e95f30ece4a02c562bed1da"
+          },
+          {
+            "manuscript_sha256": "cd0f8af234bfeb573b2ba4a5e487e4424d3f15db5617cc07d2345dabd16c2d0b",
+            "copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+            "intent_sha256": "641542d507929e59fa001e1d993d66cacba2a01a3c3ebb48b0c431cc6a4eb10d"
+          }
+        ]
+      },
+      {
+        "group": "sports_rank",
+        "valid": true,
+        "findings": [
+          {
+            "folio_id": "W13-P30",
+            "verdict": "REVISE",
+            "reason": "Narrative loss: Claims Jefferson led 'every starter' are inaccurate based on provided data. Also, the statement about Trey Smack's contribution is unsubstantiated."
+          },
+          {
+            "folio_id": "W13-P31",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate summary of the week's top performers and the core beat."
+          },
+          {
+            "folio_id": "W13-P32",
+            "verdict": "REVISE",
+            "reason": "Narrative loss: The statement about 'The final week decides playoff places, not this editorial ranking' is a misinterpretation of the data and a redundant assertion. Also, the claim about Red Leopards rising two places is not supported by the provided numbers."
+          }
+        ],
+        "source_hashes": [
+          {
+            "manuscript_sha256": "5a56911852c825ace6efd0c0e8dc50f26110f2e9dc4b811485869a246c8a534a",
+            "copy_sha256": "5a56911852c825ace6efd0c0e8dc50f26110f2e9dc4b811485869a246c8a534a",
+            "intent_sha256": "03b1f409edf83bdd5df1910c9d298d2c246ac62f05ba798048795abadd4aba07"
+          },
+          {
+            "manuscript_sha256": "3fb5192f381381846cae9e37a4a298c0bd568bae860c3278b16c257bb67ec596",
+            "copy_sha256": "3fb5192f381381846cae9e37a4a298c0bd568bae860c3278b16c257bb67ec596",
+            "intent_sha256": "c28e1f971efa3e3763448f1e463058a58b8ac6c95db3f25edb4452c55f4f3aa8"
+          },
+          {
+            "manuscript_sha256": "a961c8cc6ec23923528e42784d992d11b57bbb7bf4d42346a08428293409ea7c",
+            "copy_sha256": "a961c8cc6ec23923528e42784d992d11b57bbb7bf4d42346a08428293409ea7c",
+            "intent_sha256": "c28e1f971efa3e3763448f1e463058a58b8ac6c95db3f25edb4452c55f4f3aa8"
+          }
+        ]
+      },
+      {
+        "group": "book_state_final",
+        "valid": true,
+        "findings": [
+          {
+            "folio_id": "W13-P33",
+            "verdict": "REVISE",
+            "reason": "Inaccurate house loss figure; stated -$78.41, not -$53.90."
+          },
+          {
+            "folio_id": "W13-P34",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate summary of book closure."
+          },
+          {
+            "folio_id": "W13-P35",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate summary of team standings."
+          },
+          {
+            "folio_id": "W13-P36",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate summary of the Red vs. Slob game."
+          },
+          {
+            "folio_id": "W13-P37",
+            "verdict": "REVIEW_OK",
+            "reason": "Accurate summary of the closing scene."
+          }
+        ],
+        "source_hashes": [
+          {
+            "manuscript_sha256": "6c8d4c5592783bc818958def80c0252bffe8a1da585fbb2f8e34bed296c88c9c",
+            "copy_sha256": "6c8d4c5592783bc818958def80c0252bffe8a1da585fbb2f8e34bed296c88c9c",
+            "intent_sha256": "77c23436a0d38fd472f748c670ff0215f91430e94202f61192c81b135cf07aa6"
+          },
+          {
+            "manuscript_sha256": "18f837318841357e65bf9e504c56c94a92774e565b78dc8c3921ad1401df8e5f",
+            "copy_sha256": "18f837318841357e65bf9e504c56c94a92774e565b78dc8c3921ad1401df8e5f",
+            "intent_sha256": "77c23436a0d38fd472f748c670ff0215f91430e94202f61192c81b135cf07aa6"
+          },
+          {
+            "manuscript_sha256": "0a087c01a846f11e137b898891a73a992ebdcaba865cfef2af3ebc4b1f471b66",
+            "copy_sha256": "0a087c01a846f11e137b898891a73a992ebdcaba865cfef2af3ebc4b1f471b66",
+            "intent_sha256": "7e8ab28dc0ff99c345372e50008af3481dc11fb939a70545bb325234ff38890d"
+          },
+          {
+            "manuscript_sha256": "41c50ff985dc3ab29a6a2964ff4ded24a4760477f27de511d40e0bf12df49727",
+            "copy_sha256": "41c50ff985dc3ab29a6a2964ff4ded24a4760477f27de511d40e0bf12df49727",
+            "intent_sha256": "895ff4fe2e1bfe09b07d441ecbaa25a414a7729cb2e25fb16b3c9fb1e11bfc2c"
+          },
+          {
+            "manuscript_sha256": "8bf54da9e841319b055cbe96ae33e95c505f7e1a5626c8ef24b986afcf26ffdf",
+            "copy_sha256": "8bf54da9e841319b055cbe96ae33e95c505f7e1a5626c8ef24b986afcf26ffdf",
+            "intent_sha256": "a67f54f6eb128c14adb4c6707716d467ecbdff1eb39dcbbf1d7708c4071a26f5"
+          }
+        ]
+      }
+    ]
+  },
+  "review_dispositions": {
+    "P03": "Reject request for narrative on deliberate six-result scoreboard.",
+    "P30": "Reject unsupported challenge to verified high starter and Trey Smack points; existing source facts govern.",
+    "P32": "Retain two-rank move from 9 to 7 and separate editorial ranking vs seed.",
+    "P33": "Distinguish -53.90 weekly house from -78.41 season balance.",
+    "P29": "Reject claim of conflicting records; both 4-9 is consistent with Mud Dogs winning. Restore exact caption.",
+    "P11": "Rhino crest is established franchise-history motif; retain.",
+    "scope": "Separate AI challenge output was valid structurally but several findings erroneous or generic; no authenticated independent approval. Four corrected folios require exact revised input acceptance."
+  },
+  "director_consults": [
+    {
+      "slug": "the_librarian",
+      "response": "The W12 P09 depiction remains as an anatomical reference point. Authorization exists solely for comparison against subsequent iterations. No definitive approval granted. The Scout (Chief Data Officer) should investigate the provenance and lifecycle of the October18 and October12 assets for potential duplication or inconsistencies."
+    },
+    {
+      "slug": "the_umpire",
+      "response": "Folio review complete. 37 source-bound folios verified, 126 unit tests passed, 35 body boxes assessed. Deterministic ledger rows established for P05, P11, and P15. Original owner caption confirmed for P29. Six final results validated across 78 game replays. No independent acceptance. Requesting next proof."
+    },
+    {
+      "slug": "the_closer",
+      "response": "Week 13 pre-PNG gates closed. 37 folios, 6 stories, 90 shot specs – no new imagery. DK canon confirmed. Missing source approval & subject binding. No new research. Reverting to prior W12 P09 comparative anatomy. Recommend bounded next action: Initiate formal assessment of missing approvals."
+    }
+  ],
+  "director_dispositions": "Retain Librarian and Umpire holds; reject Closer claim that gates closed and Umpire misassignment of ledger to P05.",
+  "dk": {
+    "character_id": "CHAR-WILSON-LOOK",
+    "commissioner_direction": "Arsenal Centaur reaffirmed in current conversation; no new image version expressly approved.",
+    "hard_locks": [
+      "One continuous black-furred gorilla upper torso and equine lower body",
+      "Exactly four equine legs",
+      "Arsenal red/gold armor and cannon heraldry",
+      "No bipedal gorilla, rider, separate mount, or generic human centaur"
+    ],
+    "old_primary": "INCOMPATIBLE_BIPEDAL_SOURCE_REMAINS_BLOCKED",
+    "approved_Oct18_presentation": "Current appearance authority; crop does not expose four hooves, not primary supersession",
+    "Oct12_candidate_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+    "Oct12_disposition": "Rear view integrated body, not unobstructed four-hoof proof",
+    "W12_P09_comparative": {
+      "filename": "W12-P09-The-Clearing-Remembers.png",
+      "sha256": "4cc378efdb1c4cb8e4a8ca4c2e8e130cde336bb71c645a6d5e88d0ece65101cd",
+      "observation": "One gorilla upper body fused to equine trunk, four visible hooves and red/gold Arsenal cannon armor. Existing prior folio, local copy staged; not new primary or renderer mount."
+    },
+    "affected_folios": [
+      "W13-P12",
+      "W13-P14",
+      "W13-P15",
+      "W13-P31"
+    ],
+    "reference_promotion": "Requires specific authorized source selection, independent C1 and actual provider subject binding; retain prior blocked source history."
+  },
+  "fact_lock": "Existing six final results, 78 replayed games, 12 reconciled records/PF/PA and starter totals; authorized Steward acceptance still missing.",
+  "remaining": [
+    "Independent editorial/Fact Lock and issue authority registration",
+    "Exact current character source approval, reference availability and actual provider subject mount, including Arsenal Centaur; Atlas/technology acceptance"
+  ],
+  "no_new_pngs": true
+}

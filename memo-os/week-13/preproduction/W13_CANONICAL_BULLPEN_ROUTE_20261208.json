@@ -1,0 +1,46 @@
+{
+  "primary": "the_umpire",
+  "participants": [
+    "the_umpire",
+    "the_warden",
+    "the_architect",
+    "the_closer"
+  ],
+  "counterweight_plan": {
+    "primary": "the_umpire",
+    "activated": true,
+    "edge": "evidence-bound governance",
+    "failure_mode": "rigid governance and compliance theater",
+    "counterweights": [
+      "the_architect",
+      "the_closer"
+    ],
+    "trigger_reasons": [
+      "material_trigger:execute"
+    ],
+    "challenge_questions": [
+      "Which material failure does this control prevent or detect?",
+      "Can this be machine-enforced instead of documented?",
+      "Is this the minimum effective governance?"
+    ],
+    "preflight": [
+      "classify severity, blast radius, likelihood, and enforceability"
+    ],
+    "during": [
+      "prefer machine constraint, automated test, mandatory review, then documentation"
+    ],
+    "postflight": [
+      "retire or revise controls that neither prevent nor detect material failure"
+    ],
+    "tension": {
+      "id": "speed_certainty",
+      "name": "Decision Confidence Protocol",
+      "principle": "State urgency, reversibility, evidence confidence, and remaining uncertainty."
+    }
+  },
+  "authority": {
+    "primary_preserved": true
+  },
+  "command": "execute",
+  "source": "Canonical runtime createExecutionPlan; route only, no approval"
+}

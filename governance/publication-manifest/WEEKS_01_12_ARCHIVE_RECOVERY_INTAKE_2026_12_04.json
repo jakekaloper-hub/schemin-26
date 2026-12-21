@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "observed": "2026-12-04",
+  "scope": "Recovery evidence only; not a second release registry or benchmark authority",
+  "source": "Authorized Mac season Weeks archive; PDFKit page counts and searchable text; SHA-256 recomputed from original bytes",
+  "resolution": "Look up week and exact SHA-256; use publication manifest and release evidence to select released artifact. Week 11 multiple candidates: no silent selection. Do not substitute or regenerate missing exact bytes.",
+  "coverage": {
+    "weeks": 12,
+    "pdf_files": 15,
+    "distinct_sha256": 14,
+    "prior_hash_matches": 13
+  },
+  "files": [
+    {
+      "week": 1,
+      "filename": "Week 1 memo.pdf",
+      "archive_relative_path": "official/Week 1 memo.pdf",
+      "bytes": 61825859,
+      "sha256": "6a268c33c7a09a439c1d929a18db7cd092eb1379d5220b6dc57315496e8ac5a4",
+      "pages": 14,
+      "searchable_text_pages": 14,
+      "prior_hash_match": true,
+      "classification": "LOCAL_ARCHIVE_CANDIDATE"
+    },
+    {
+      "week": 2,
+      "filename": "Week 2 memo.pdf",
+      "archive_relative_path": "official/Week 2 memo.pdf",
+      "bytes": 68380271,
+      "sha256": "b03f9090a1d203789ab49e7fb8046ad6e721eec3a2adade66331796df30fb6c4",
+      "pages": 14,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "CANONICAL_HISTORICAL_GOLD_STANDARD"
+    },
+    {
+      "week": 3,
+      "filename": "Week 3 Memo.pdf",
+      "archive_relative_path": "official/Week 3 Memo.pdf",
+      "bytes": 103917769,
+      "sha256": "9f3978dcb5e8c11b658a8d5a29e011b614d4170e57cd14461f440ac360700fcb",
+      "pages": 21,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "LOCAL_CANDIDATE_FOR_REGISTERED_CURRENT_BENCHMARK"
+    },
+    {
+      "week": 4,
+      "filename": "Pro_Schemin_26_Week_4_Official_Memo.pdf",
+      "archive_relative_path": "official/Pro_Schemin_26_Week_4_Official_Memo.pdf",
+      "bytes": 121338910,
+      "sha256": "1fc322a3eb0e8b43499ee4556c715ba4c00a8c388e7a92a904954a35f0482124",
+      "pages": 33,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "LOCAL_ARCHIVE_CANDIDATE"
+    },
+    {
+      "week": 5,
+      "filename": "Schemin26_Week5_Artwork_Review_19_Pages.pdf",
+      "archive_relative_path": "official/Schemin26_Week5_Artwork_Review_19_Pages.pdf",
+      "bytes": 70385795,
+      "sha256": "cec56bd490f3e34b958b650ea6a512a0c867e70d1074948c4f21a844d64734cb",
+      "pages": 19,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "LOCAL_ARCHIVE_CANDIDATE"
+    },
+    {
+      "week": 6,
+      "filename": "Schemin_26_Week_6_Memo.pdf",
+      "archive_relative_path": "official/Schemin_26_Week_6_Memo.pdf",
+      "bytes": 18105809,
+      "sha256": "1d9b1b6915bf4b757a927c33719ab1cbd9f8f8eb93523e8103d3d8e2bd1a61c8",
+      "pages": 23,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "LOCAL_ARCHIVE_CANDIDATE"
+    },
+    {
+      "week": 7,
+      "filename": "Schemin_26_Official_Week_7_Memo.pdf",
+      "archive_relative_path": "official/Schemin_26_Official_Week_7_Memo.pdf",
+      "bytes": 25066466,
+      "sha256": "48a8e874deaf73ef16b49ffbd77ccb1fcd4a8dca2435244217a35c7d52b53b25",
+      "pages": 31,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "LOCAL_ARCHIVE_CANDIDATE"
+    },
+    {
+      "week": 8,
+      "filename": "Schemin_26_Official_Week_8_Memo.pdf",
+      "archive_relative_path": "official/Schemin_26_Official_Week_8_Memo.pdf",
+      "bytes": 25005941,
+      "sha256": "973ed75c366a14ba2ec243b4c661b8e307ecb104b77a1434ac571eef599b042e",
+      "pages": 20,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "LOCAL_ARCHIVE_CANDIDATE"
+    },
+    {
+      "week": 9,
+      "filename": "Schemin_26_Week_9_Memo_Shareable_v2.pdf",
+      "archive_relative_path": "official/Schemin_26_Week_9_Memo_Shareable_v2.pdf",
+      "bytes": 11737590,
+      "sha256": "6af7cfd3e69310fed6508e678ed0def9baf84b41d1db83776b0b0cd3b7ccef7d",
+      "pages": 34,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "LOCAL_ARCHIVE_CANDIDATE"
+    },
+    {
+      "week": 10,
+      "filename": "Schemin-26-Week-10-Memo.pdf",
+      "archive_relative_path": "official/Schemin-26-Week-10-Memo.pdf",
+      "bytes": 106403159,
+      "sha256": "520fa19c5881623c74c5052d36ba09fefbc793592917e523ec9f4114cf84f2b2",
+      "pages": 35,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "LOCAL_ARCHIVE_CANDIDATE"
+    },
+    {
+      "week": 11,
+      "filename": "Schemin-26 Wk11.pdf",
+      "archive_relative_path": "wk11/Schemin-26 Wk11.pdf",
+      "bytes": 94922231,
+      "sha256": "b401dcedef7988d93d361eea8403a824406085f56ac9e9e11cfa6aa0e2f28bdf",
+      "pages": 29,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "VARIANT_REQUIRES_TRANSMISSION_RECONCILIATION"
+    },
+    {
+      "week": 11,
+      "filename": "Schemin-26_W11_TheCrossingNarrows.pdf",
+      "archive_relative_path": "wk11/Schemin-26_W11_TheCrossingNarrows.pdf",
+      "bytes": 118760828,
+      "sha256": "96fd9edd0dbe42c03a91212015573d2c59da45a6d4a42360b8f2075f57d2f0f8",
+      "pages": 29,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "VARIANT_REQUIRES_TRANSMISSION_RECONCILIATION"
+    },
+    {
+      "week": 11,
+      "filename": "Schemin-26_W11_iMessage.pdf",
+      "archive_relative_path": "wk11/Schemin-26_W11_iMessage.pdf",
+      "bytes": 94922231,
+      "sha256": "b401dcedef7988d93d361eea8403a824406085f56ac9e9e11cfa6aa0e2f28bdf",
+      "pages": 29,
+      "searchable_text_pages": 0,
+      "prior_hash_match": null,
+      "classification": "VARIANT_REQUIRES_TRANSMISSION_RECONCILIATION"
+    },
+    {
+      "week": 11,
+      "filename": "Schemin-26_Week-11_The-Crossing-Narrows.pdf",
+      "archive_relative_path": "wk11/Schemin-26_Week-11_The-Crossing-Narrows.pdf",
+      "bytes": 118756661,
+      "sha256": "1631b9aa01ba33ac5debe3a851e14c096586637a7b3839dec25bc74ecfb59ba0",
+      "pages": 29,
+      "searchable_text_pages": 0,
+      "prior_hash_match": true,
+      "classification": "VARIANT_REQUIRES_TRANSMISSION_RECONCILIATION"
+    },
+    {
+      "week": 12,
+      "filename": "Schemin26-W12-The-Reckoning.pdf",
+      "archive_relative_path": "wk12/Schemin26-W12-The-Reckoning.pdf",
+      "bytes": 32547876,
+      "sha256": "7135f5d7543e36e4250838ff05228a9df011208d2cbaa7c95bb51ec6d05027d4",
+      "pages": 34,
+      "searchable_text_pages": 0,
+      "prior_hash_match": null,
+      "classification": "ASSEMBLED_PDF_VERIFIED_DISTRIBUTION_UNVERIFIED"
+    }
+  ]
+}

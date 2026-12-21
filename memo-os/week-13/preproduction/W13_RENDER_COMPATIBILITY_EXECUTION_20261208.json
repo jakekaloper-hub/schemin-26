@@ -1,0 +1,1991 @@
+{
+  "status": "ACTUAL_GOVERNED_ADAPTER_EXECUTION_BOUNDARY_VERIFIED_PROVIDER_CAPABILITY_UNRESOLVED",
+  "date": "2026-12-08",
+  "commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+  "source_commit": "a6b38fcfa2989a9e0849a090c32d296d128a429e",
+  "private_original_source_portability": [
+    {
+      "character_id": "CHAR-MANNING-WELTY",
+      "owner_scoped_path": "canon/characters/assets/CHAR-MANNING-WELTY/primary/2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+      "sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+      "byte_size": 520546,
+      "private_vault_verified": true,
+      "public_git_bytes_committed": false
+    },
+    {
+      "character_id": "CHAR-BRANDON-PRYOR",
+      "owner_scoped_path": "canon/characters/assets/CHAR-BRANDON-PRYOR/primary/76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+      "sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+      "byte_size": 767855,
+      "private_vault_verified": true,
+      "public_git_bytes_committed": false
+    },
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "owner_scoped_path": "canon/characters/assets/CHAR-PHILLIP-PITTS/primary/IMG_2178.jpeg",
+      "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+      "byte_size": 200005,
+      "private_vault_verified": true,
+      "public_git_bytes_committed": false
+    },
+    {
+      "character_id": "CHAR-AUSTIN-BYARS",
+      "owner_scoped_path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+      "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+      "byte_size": 238145,
+      "private_vault_verified": true,
+      "public_git_bytes_committed": false
+    }
+  ],
+  "source_integrity": {
+    "state": "SOURCE_BYTES_REQUIRED",
+    "pass": 4,
+    "missing": 8,
+    "scope": "Separate owner-scoped private vault; no primary changes or public image upload"
+  },
+  "selected_counts": {
+    "PROVIDER_CAPABILITY_HOLD": 60,
+    "NO_CHARACTER_GENERATION_AT_THIS_SLOT": 13,
+    "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET": 12
+  },
+  "all_counts": {
+    "PROVIDER_CAPABILITY_HOLD": 74,
+    "NO_CHARACTER_GENERATION_AT_THIS_SLOT": 21,
+    "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET": 12
+  },
+  "actual_adapter_checks": [
+    {
+      "asset_id": "W13-P01-ART",
+      "folio_id": "W13-P01",
+      "mode": "NEW_COMMISSION_AFTER_AUTHORITY",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "W13-P02-MOTIFS",
+      "folio_id": "W13-P02",
+      "mode": "ACCEPTED_PANEL_COMPOSITE_OR_APPROVED_ART",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-G-01",
+      "folio_id": "W13-P04",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-02",
+      "folio_id": "W13-P04",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-03",
+      "folio_id": "W13-P05",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-04",
+      "folio_id": "W13-P06",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-05",
+      "folio_id": "W13-P06",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-06",
+      "folio_id": "W13-P07",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-07",
+      "folio_id": "W13-P07",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-08",
+      "folio_id": "W13-P08",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-09",
+      "folio_id": "W13-P09",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR",
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-10",
+      "folio_id": "W13-P09",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-G-11",
+      "folio_id": "W13-P09",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-12",
+      "folio_id": "W13-P10",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-C-01",
+      "folio_id": "W13-P11",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-C-02",
+      "folio_id": "W13-P11",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-C-03",
+      "folio_id": "W13-P11",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-C-05",
+      "folio_id": "W13-P12",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-C-06",
+      "folio_id": "W13-P12",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-C-07",
+      "folio_id": "W13-P12",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-C-04",
+      "folio_id": "W13-P13",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-C-08",
+      "folio_id": "W13-P13",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-C-09",
+      "folio_id": "W13-P14",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS",
+        "CHAR-WILSON-LOOK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-C-10",
+      "folio_id": "W13-P14",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-C-11",
+      "folio_id": "W13-P15",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-C-12",
+      "folio_id": "W13-P15",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS",
+        "CHAR-WILSON-LOOK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-C-14",
+      "folio_id": "W13-P15",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-A-01",
+      "folio_id": "W13-P16",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-02",
+      "folio_id": "W13-P16",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-03",
+      "folio_id": "W13-P17",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-A-04",
+      "folio_id": "W13-P17",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-05",
+      "folio_id": "W13-P17",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-06",
+      "folio_id": "W13-P18",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-07",
+      "folio_id": "W13-P18",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-09",
+      "folio_id": "W13-P18",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-MANNING-WELTY",
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-10",
+      "folio_id": "W13-P18",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-A-11",
+      "folio_id": "W13-P19",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-12",
+      "folio_id": "W13-P19",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-MANNING-WELTY",
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-13",
+      "folio_id": "W13-P19",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-D-01",
+      "folio_id": "W13-P20",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-02",
+      "folio_id": "W13-P20",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-D-03",
+      "folio_id": "W13-P20",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-05",
+      "folio_id": "W13-P21",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-06",
+      "folio_id": "W13-P21",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-07",
+      "folio_id": "W13-P22",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-08",
+      "folio_id": "W13-P22",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-09",
+      "folio_id": "W13-P22",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-10",
+      "folio_id": "W13-P23",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-11",
+      "folio_id": "W13-P23",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-12",
+      "folio_id": "W13-P23",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-01",
+      "folio_id": "W13-P24",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-02",
+      "folio_id": "W13-P24",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-03",
+      "folio_id": "W13-P24",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-04",
+      "folio_id": "W13-P25",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-05",
+      "folio_id": "W13-P25",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-06",
+      "folio_id": "W13-P25",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-07",
+      "folio_id": "W13-P26",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-08",
+      "folio_id": "W13-P26",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-09",
+      "folio_id": "W13-P26",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-11",
+      "folio_id": "W13-P27",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-12",
+      "folio_id": "W13-P27",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE",
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-14",
+      "folio_id": "W13-P27",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-01",
+      "folio_id": "W13-P28",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-03",
+      "folio_id": "W13-P28",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-04",
+      "folio_id": "W13-P28",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-JAKE-KALOPER"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-05",
+      "folio_id": "W13-P28",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-06",
+      "folio_id": "W13-P29",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-10",
+      "folio_id": "W13-P29",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-11",
+      "folio_id": "W13-P29",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-B-12",
+      "folio_id": "W13-P29",
+      "mode": "SELECTED_NARRATIVE_ASSET",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "W13-P31-PORTRAIT-1",
+      "folio_id": "W13-P31",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P31-PORTRAIT-2",
+      "folio_id": "W13-P31",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P31-PORTRAIT-3",
+      "folio_id": "W13-P31",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P31-PORTRAIT-4",
+      "folio_id": "W13-P31",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-BEN-WHIPPLE"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P31-PORTRAIT-5",
+      "folio_id": "W13-P31",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P31-PORTRAIT-6",
+      "folio_id": "W13-P31",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P32-PORTRAIT-1",
+      "folio_id": "W13-P32",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P32-PORTRAIT-2",
+      "folio_id": "W13-P32",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P32-PORTRAIT-3",
+      "folio_id": "W13-P32",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P32-PORTRAIT-4",
+      "folio_id": "W13-P32",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P32-PORTRAIT-5",
+      "folio_id": "W13-P32",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P32-PORTRAIT-6",
+      "folio_id": "W13-P32",
+      "mode": "REUSE_ACCEPTED_CHARACTER_PORTRAIT_ONLY",
+      "subjects": [
+        "CHAR-JAKE-KALOPER"
+      ],
+      "disposition": "REUSE_DEPENDS_ON_ACCEPTED_SOURCE_ASSET"
+    },
+    {
+      "asset_id": "W13-P34-BOOK-CLOSURE",
+      "folio_id": "W13-P34",
+      "mode": "OWNER_APPROVED_BOOK_ASSET_OR_NEW_COMMISSION_AFTER_AUTHORITY",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "W13-P36-PREVIEW",
+      "folio_id": "W13-P36",
+      "mode": "NEW_COMMISSION_AFTER_AUTHORITY",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK",
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "W13-P37-CLOSING-MOTIFS",
+      "folio_id": "W13-P37",
+      "mode": "ACCEPTED_PANEL_COMPOSITE_OR_APPROVED_ART",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-G-13",
+      "folio_id": "W13-P10",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-KEVIN-ZEEK"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-14",
+      "folio_id": "W13-P10",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-BRANDON-PRYOR"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-G-15",
+      "folio_id": "W13-P10",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-C-15",
+      "folio_id": "W13-P11",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-C-13",
+      "folio_id": "W13-P15",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-08",
+      "folio_id": "W13-P18",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-A-14",
+      "folio_id": "W13-P19",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-MANNING-WELTY"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-A-15",
+      "folio_id": "W13-P19",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-AUSTIN-BYARS"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-04",
+      "folio_id": "W13-P20",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-13",
+      "folio_id": "W13-P23",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-14",
+      "folio_id": "W13-P23",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-JORDAN-HOLLINGSHEAD",
+        "CHAR-ZACH-WILSON"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-D-15",
+      "folio_id": "W13-P23",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-E-10",
+      "folio_id": "W13-P27",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-13",
+      "folio_id": "W13-P27",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-DAVID-BABB"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-E-15",
+      "folio_id": "W13-P27",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-B-02",
+      "folio_id": "W13-P28",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-B-07",
+      "folio_id": "W13-P29",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-08",
+      "folio_id": "W13-P29",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-JAKE-KALOPER"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-09",
+      "folio_id": "W13-P29",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-13",
+      "folio_id": "W13-P29",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [
+        "CHAR-BOBBY-MITCHELL",
+        "CHAR-JAKE-KALOPER"
+      ],
+      "disposition": "PROVIDER_CAPABILITY_HOLD",
+      "capability": {
+        "state": "GENERATION_ROUTE_SUBJECT_BINDING_UNPROVEN",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "eligibility": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "CAPABILITY_EVIDENCE_UNPROVEN"
+      },
+      "execution": {
+        "state": "GENERATION_BLOCKED",
+        "reason": "INVALID_GENERATION_ELIGIBILITY",
+        "renderer_invoked": false
+      }
+    },
+    {
+      "asset_id": "SHOT-W13-B-14",
+      "folio_id": "W13-P29",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    },
+    {
+      "asset_id": "SHOT-W13-B-15",
+      "folio_id": "W13-P29",
+      "mode": "UNSELECTED_ALTERNATE",
+      "subjects": [],
+      "disposition": "NO_CHARACTER_GENERATION_AT_THIS_SLOT"
+    }
+  ],
+  "renderer_invocations": 0,
+  "provider_admission": "No alternate registered route or installed local image model found. Native capability registry explicitly lacks attachment/hash/subject evidence. No paid route, installation, external upload or gate mutation attempted.",
+  "scope": "Actual existing issue_eligibility and governed_generate called with real commission asset IDs and failed real capability result. Sentinel renderer proves no invocation; not a simulated success or proof of provider binding.",
+  "next_dependency": "A genuinely capable, approved zero-cost route that returns provider-origin attachment and subject-binding receipts; separate source version approval and current-issue authority still required.",
+  "director_consultations": [
+    {
+      "slug": "the_setup_man",
+      "response": "Character generation slot activity confirmed. 60 selections, 14 blocked, and 25 slots classified. Historical file copies to private vault successful with integrity checks. Recommend prioritizing native route improvements focusing on attachment receipt generation."
+    },
+    {
+      "slug": "the_architect",
+      "response": "Character generation executed successfully with 60 selections and 14 blocks. Historical files copied to the vault with integrity confirmed. Recommend focusing on establishing a testable interface for attachment receipts within the native route."
+    },
+    {
+      "slug": "the_closer",
+      "response": "Character generation execution complete: 60 selected, 14 blocked. Historical files secured with integrity check. Native route lacks key receipts; no renderer utilized. Recommend focusing on documenting the existing validated process."
+    }
+  ],
+  "director_disposition": "Setup Man and Architect identify missing native receipt interface. Reject wording implying successful character generation or only 14 blocked: actual calls show 60 selected and 14 alternate blocked; zero renderer invocations. Closer cannot close capability on documentation alone. No further repetitive audits without material new evidence.",
+  "decision_boundary": "Existing transport requirements cannot be satisfied by current native route. Preserve existing quality and authority gates; any change to provider-evidence policy requires explicit governed decision rather than fabricated receipts. Existing no-render mode only."
+}

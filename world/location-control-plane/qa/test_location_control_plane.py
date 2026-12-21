@@ -80,8 +80,25 @@ class LocationControlPlaneTests(unittest.TestCase):
         self.assertFalse(any(x["location_id"].startswith("CAND-") for x in reg["cards"]))
 
     def test_phase2_does_not_mutate_candidate_count(self):
-        c=self.load("world/data/atlas_location_candidates.json")
-        self.assertEqual(len(c["candidates"]),48)
+        path=ROOT/"world/data/atlas_location_candidates.json"
+        before=path.read_bytes()
+        candidates=json.loads(before)["candidates"]
+        ids=[row["id"] for row in candidates]
+        self.assertEqual(len(ids),len(set(ids)))
+        # Retain the original Phase 2 baseline and the separately documented
+        # Week 13 Commissioner-directed candidate; neither is active geography.
+        rhino="CAND-W13-TDS-RHINOS-HOLD"
+        self.assertEqual(len([cid for cid in ids if cid != rhino]),48)
+        if rhino in ids:
+            row=next(row for row in candidates if row["id"]==rhino)
+            self.assertEqual(row["lifecycle_status"],"FUTURE_UNLOCK_CANDIDATE")
+            self.assertIn("memo-os/week-13/preproduction/W13_C_SCENE_REVISION_RHINOS_HOLD_20261205.md",row["source_provenance"])
+        for cid in ids:
+            with self.subTest(candidate=cid):
+                result=resolve_location(cid)
+                self.assertEqual(result["status"],"HUMAN_REVIEW_REQUIRED")
+                self.assertEqual(result["reason"],"CANDIDATE_NOT_ACTIVE")
+        self.assertEqual(path.read_bytes(),before)
 
     def test_reference_registry_explicit(self):
         r=self.load("world/location-control-plane/registries/LOCATION_REFERENCE_REGISTRY.json")

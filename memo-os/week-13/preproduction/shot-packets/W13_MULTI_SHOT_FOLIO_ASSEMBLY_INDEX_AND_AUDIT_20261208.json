@@ -1,0 +1,594 @@
+{
+  "status": "SOURCE_BOUND_MULTISHOT_PREPRODUCTION_VERIFIED_NOT_RENDER_AUTHORITY",
+  "source_commit": "bb37ddde19ede6b6d1fec3fcf5ec4490ce09fb40",
+  "date": "2026-12-08",
+  "totals": {
+    "shot_assets": 90,
+    "panel_placements": 68,
+    "alternates": 22,
+    "matchup_folios": 26,
+    "multishot_folios": 23,
+    "single_shot_folios": 3,
+    "full_issue_folios": 37,
+    "specialist_test_bindings": 623,
+    "new_pngs": 0
+  },
+  "errors": [],
+  "packets": [
+    {
+      "feature": "G",
+      "title": "The Last Seat in the West",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_G_MULTI_SHOT_FOLIO_ASSEMBLY_20261208.json",
+      "blob": "20442bcaa31602e9ce838063c9707fa8cdbbf9c5",
+      "totals": {
+        "folios": 7,
+        "individual_shot_specs": 15,
+        "proposed_panel_assets": 12,
+        "alternates": 3,
+        "multipanel_folios": 4,
+        "individual_specialist_test_bindings": 95
+      },
+      "folio_hashes": [
+        {
+          "folio_id": "W13-P04",
+          "copy_sha256": "6a7f0e24f12a0343ccac37d6007cd6ad1bdcbc750acf9e9b9d448be1bf0701c8",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "expected_beats_sha256": "cba8a2ed3513ab47c8612000a6a144470c61441a8ab401da1ef0775262d85f84",
+          "panel_ids": [
+            "W13-P04-V01",
+            "W13-P04-V02"
+          ],
+          "shot_ids": [
+            "SHOT-W13-G-01",
+            "SHOT-W13-G-02"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P05",
+          "copy_sha256": "28149044b826bca4f71748ffc6fe763ec8c1d0c9d2eff5ef742284256aaafa45",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "expected_beats_sha256": "3b203b14f361a1536da6d686c59536b8b5ce5e9c310f25a7bfe38f140adf82ac",
+          "panel_ids": [
+            "W13-P05-V01"
+          ],
+          "shot_ids": [
+            "SHOT-W13-G-03"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P06",
+          "copy_sha256": "8df8b5569105550ce25b57f4bef44b9991e09881c33017067cd40e1511529444",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "expected_beats_sha256": "9821198a84620b0a92abbcb54bc6346b8be080f0bc0d4d78b6fa84cf48b77358",
+          "panel_ids": [
+            "W13-P06-V01",
+            "W13-P06-V02"
+          ],
+          "shot_ids": [
+            "SHOT-W13-G-04",
+            "SHOT-W13-G-05"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P07",
+          "copy_sha256": "7f437a82ad3aaf55e011f48ffe8751a8f4d2514a40f76c7409da8d3231d47663",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "expected_beats_sha256": "bec5dd6d36e6dd17aeba7ebc1d2e99dd360ee2957ea8bab9577788809e790756",
+          "panel_ids": [
+            "W13-P07-V01",
+            "W13-P07-V02"
+          ],
+          "shot_ids": [
+            "SHOT-W13-G-06",
+            "SHOT-W13-G-07"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P08",
+          "copy_sha256": "606c2df6e758e3ab37bf1572df3ce22eff1a9223713c7f9f45bd57fd219d54e9",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "expected_beats_sha256": "3516c450eba005102f919e8c8419f53eebd3973a05b5b0fd1c5241d18edcbcec",
+          "panel_ids": [
+            "W13-P08-V01"
+          ],
+          "shot_ids": [
+            "SHOT-W13-G-08"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P09",
+          "copy_sha256": "457df35e13527281462bd71b604408628db528848a52cdf8e2612bdf3faf5d85",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "expected_beats_sha256": "9c248e8f49234927e31533879f14ad87493ae6cd56955912d62c398a427748c0",
+          "panel_ids": [
+            "W13-P09-V01",
+            "W13-P09-V02",
+            "W13-P09-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-G-09",
+            "SHOT-W13-G-10",
+            "SHOT-W13-G-11"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P10",
+          "copy_sha256": "e2513c1df2f5c3f2676eadecf44bae7dcfc2cf9265b4bcdf54cde8ac705c487c",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "expected_beats_sha256": "abbe2f823e13606fd38d5bd8085ce24a2935b04a9d703a5fc1a36f57ee7c341b",
+          "panel_ids": [
+            "W13-P10-V01"
+          ],
+          "shot_ids": [
+            "SHOT-W13-G-12"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        }
+      ]
+    },
+    {
+      "feature": "C",
+      "title": "The Siege of Rhino’s Hold",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_C_MULTI_SHOT_FOLIO_ASSEMBLY_20261208.json",
+      "blob": "09a199850fdd3b883359be3552b6596acfcd367c",
+      "totals": {
+        "folios": 5,
+        "individual_shot_specs": 15,
+        "proposed_panel_assets": 13,
+        "alternates": 2,
+        "multipanel_folios": 5,
+        "individual_specialist_test_bindings": 105
+      },
+      "folio_hashes": [
+        {
+          "folio_id": "W13-P11",
+          "copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "expected_beats_sha256": "b6178fdc7731e6027e176e8b2aad9645920afef918e5fe1a0cd56396d94d2987",
+          "panel_ids": [
+            "W13-P11-V01",
+            "W13-P11-V02",
+            "W13-P11-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-C-01",
+            "SHOT-W13-C-02",
+            "SHOT-W13-C-03"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P12",
+          "copy_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "expected_beats_sha256": "13ee64c8083c32e4c78786c85c6b845f7da825c17b369544328156c84e3fc9e8",
+          "panel_ids": [
+            "W13-P12-V01",
+            "W13-P12-V02",
+            "W13-P12-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-C-05",
+            "SHOT-W13-C-06",
+            "SHOT-W13-C-07"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P13",
+          "copy_sha256": "17131829cfb3fbfc7b8957c260c4108539cb9be52eae0a8350633527aeca16b9",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "expected_beats_sha256": "89af3dfbd99363cf17ed8532c37ad9def3f51e17ca03253b4ed41c1a65e4f397",
+          "panel_ids": [
+            "W13-P13-V01",
+            "W13-P13-V02"
+          ],
+          "shot_ids": [
+            "SHOT-W13-C-04",
+            "SHOT-W13-C-08"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P14",
+          "copy_sha256": "deb2cd76cfc9170c7f1b11e32d2df2860be313f10f46c10854bc2b389a9b5205",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "expected_beats_sha256": "6e632c81601dcbf8a1423fe3bcc8a9ad0500c21ceb23da2f4bbfb38c6fa6d61c",
+          "panel_ids": [
+            "W13-P14-V01",
+            "W13-P14-V02"
+          ],
+          "shot_ids": [
+            "SHOT-W13-C-09",
+            "SHOT-W13-C-10"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P15",
+          "copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "expected_beats_sha256": "6ee68a895e3659a25e19694e7b14246089fb232bc1dec0de2f0188146dd67190",
+          "panel_ids": [
+            "W13-P15-V01",
+            "W13-P15-V02",
+            "W13-P15-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-C-11",
+            "SHOT-W13-C-12",
+            "SHOT-W13-C-14"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        }
+      ]
+    },
+    {
+      "feature": "A",
+      "title": "Christmas Interrupted",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_A_MULTI_SHOT_FOLIO_ASSEMBLY_20261208.json",
+      "blob": "a84b7845271bb68b841cc8c714aa0d64057e78b4",
+      "totals": {
+        "folios": 4,
+        "individual_shot_specs": 15,
+        "proposed_panel_assets": 12,
+        "alternates": 3,
+        "multipanel_folios": 4,
+        "individual_specialist_test_bindings": 110
+      },
+      "folio_hashes": [
+        {
+          "folio_id": "W13-P16",
+          "copy_sha256": "1393aa816907d128340ba4c6c8c3e6ee519bff9cd4f9aab3231648e4fb74374f",
+          "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+          "expected_beats_sha256": "4376f2d2f2facbcdd2bab7d62b121cd1501a223659e27d01d36c5f583284e951",
+          "panel_ids": [
+            "W13-P16-V01",
+            "W13-P16-V02"
+          ],
+          "shot_ids": [
+            "SHOT-W13-A-01",
+            "SHOT-W13-A-02"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P17",
+          "copy_sha256": "0e4f545ceea4b4e5c867a0b55eed20d355119b104f386313058dcb39da578da2",
+          "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+          "expected_beats_sha256": "fefa29e04a6a9abebf4ddb1681e4dafd30e0fd608b95bc2cf9792b2fd4cdf1e6",
+          "panel_ids": [
+            "W13-P17-V01",
+            "W13-P17-V02",
+            "W13-P17-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-A-03",
+            "SHOT-W13-A-04",
+            "SHOT-W13-A-05"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P18",
+          "copy_sha256": "d15dc718dd541aaa692da6f4e738ca09f83be175fb84b3accf8bc1fb52ac9861",
+          "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+          "expected_beats_sha256": "c19f28502983fd94f6d429219aa1d146067a027a2933224dc80fa7b8bad09f67",
+          "panel_ids": [
+            "W13-P18-V01",
+            "W13-P18-V02",
+            "W13-P18-V03",
+            "W13-P18-V04"
+          ],
+          "shot_ids": [
+            "SHOT-W13-A-06",
+            "SHOT-W13-A-07",
+            "SHOT-W13-A-09",
+            "SHOT-W13-A-10"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P19",
+          "copy_sha256": "fd9a746d153fc961915466570616adfee2f57aa53880b7ceb3062f216c0a0020",
+          "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+          "expected_beats_sha256": "bc48e55d713a148bb72cb5cbaae1df5b78d9cb1d456507bc01609cdfde26ead9",
+          "panel_ids": [
+            "W13-P19-V01",
+            "W13-P19-V02",
+            "W13-P19-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-A-11",
+            "SHOT-W13-A-12",
+            "SHOT-W13-A-13"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        }
+      ]
+    },
+    {
+      "feature": "D",
+      "title": "Collision of Contenders",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_D_MULTI_SHOT_FOLIO_ASSEMBLY_20261208.json",
+      "blob": "8d21b43126865d6ecc196ba08ac2d5a001b6bcd6",
+      "totals": {
+        "folios": 4,
+        "individual_shot_specs": 15,
+        "proposed_panel_assets": 11,
+        "alternates": 4,
+        "multipanel_folios": 4,
+        "individual_specialist_test_bindings": 112
+      },
+      "folio_hashes": [
+        {
+          "folio_id": "W13-P20",
+          "copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+          "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+          "expected_beats_sha256": "2a59f93668096ecabf2b8b1b1be4c685a321959ac51c11d53582b0c2eb745adc",
+          "panel_ids": [
+            "W13-P20-V01",
+            "W13-P20-V02",
+            "W13-P20-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-D-01",
+            "SHOT-W13-D-02",
+            "SHOT-W13-D-03"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P21",
+          "copy_sha256": "8954ca949ebfde40a7a2921c7de9ba0fb4c8b87f3307b68da335c03a495b9157",
+          "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+          "expected_beats_sha256": "dfcbb8935d3b43a91121d6c75776f47be3972eefb9d2999072946cba9a652389",
+          "panel_ids": [
+            "W13-P21-V01",
+            "W13-P21-V02"
+          ],
+          "shot_ids": [
+            "SHOT-W13-D-05",
+            "SHOT-W13-D-06"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P22",
+          "copy_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+          "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+          "expected_beats_sha256": "e0de16d0030a2fdf5ae5d2439e84be02f88da3798a6bc7567cd93c1c242d3acd",
+          "panel_ids": [
+            "W13-P22-V01",
+            "W13-P22-V02",
+            "W13-P22-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-D-07",
+            "SHOT-W13-D-08",
+            "SHOT-W13-D-09"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P23",
+          "copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+          "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+          "expected_beats_sha256": "aae5164d15b66b202b947c4a2bdd138c2e44bcbba389e653b5902953951c161b",
+          "panel_ids": [
+            "W13-P23-V01",
+            "W13-P23-V02",
+            "W13-P23-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-D-10",
+            "SHOT-W13-D-11",
+            "SHOT-W13-D-12"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        }
+      ]
+    },
+    {
+      "feature": "E",
+      "title": "Landfill Reckoning",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_E_MULTI_SHOT_FOLIO_ASSEMBLY_20261208.json",
+      "blob": "70343d3acd16f92ad045190fa89bb4fa8a909d9e",
+      "totals": {
+        "folios": 4,
+        "individual_shot_specs": 15,
+        "proposed_panel_assets": 12,
+        "alternates": 3,
+        "multipanel_folios": 4,
+        "individual_specialist_test_bindings": 122
+      },
+      "folio_hashes": [
+        {
+          "folio_id": "W13-P24",
+          "copy_sha256": "91e5f0b9991b8f6ea8ca2a98133dc15ab54db614686c972a56d60b1c783f1460",
+          "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+          "expected_beats_sha256": "043076ea615ab86602716be71d5b7962e67aedfff883961c880115a5248152ba",
+          "panel_ids": [
+            "W13-P24-V01",
+            "W13-P24-V02",
+            "W13-P24-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-E-01",
+            "SHOT-W13-E-02",
+            "SHOT-W13-E-03"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P25",
+          "copy_sha256": "068567295cbe0d01f04410362f838dd9f57d9b10ef2c74d7af3fd4cb09db0da2",
+          "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+          "expected_beats_sha256": "b67162db58c469e1ce5446fa7975313f58cb8327ef9ac610ab8d18b807f91e9b",
+          "panel_ids": [
+            "W13-P25-V01",
+            "W13-P25-V02",
+            "W13-P25-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-E-04",
+            "SHOT-W13-E-05",
+            "SHOT-W13-E-06"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P26",
+          "copy_sha256": "cff86a1d78a49fe86a3d211104555cffadda53871a2de3ef7b7ed8b07ba97ff8",
+          "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+          "expected_beats_sha256": "16d4bd5f3e877f29092b31ed860fb5750b2f8d6f3cc99845f2cea364f02ed4e7",
+          "panel_ids": [
+            "W13-P26-V01",
+            "W13-P26-V02",
+            "W13-P26-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-E-07",
+            "SHOT-W13-E-08",
+            "SHOT-W13-E-09"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P27",
+          "copy_sha256": "3081045b74caf7fb526d757972b349bbd4e375d0ba3d841b9781f368c1ede3e7",
+          "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+          "expected_beats_sha256": "167005bf61bdcccd6f50a211a1be2722294453e305d07caa2191ceff8e2dba88",
+          "panel_ids": [
+            "W13-P27-V01",
+            "W13-P27-V02",
+            "W13-P27-V03"
+          ],
+          "shot_ids": [
+            "SHOT-W13-E-11",
+            "SHOT-W13-E-12",
+            "SHOT-W13-E-14"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        }
+      ]
+    },
+    {
+      "feature": "B",
+      "title": "One Last Slawski",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_B_MULTI_SHOT_FOLIO_ASSEMBLY_20261208.json",
+      "blob": "bba8a5110cabde658fcad618654f624c8ac82f01",
+      "totals": {
+        "folios": 2,
+        "individual_shot_specs": 15,
+        "proposed_panel_assets": 8,
+        "alternates": 7,
+        "multipanel_folios": 2,
+        "individual_specialist_test_bindings": 79
+      },
+      "folio_hashes": [
+        {
+          "folio_id": "W13-P28",
+          "copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+          "manuscript_sha256": "cd0f8af234bfeb573b2ba4a5e487e4424d3f15db5617cc07d2345dabd16c2d0b",
+          "expected_beats_sha256": "0fb8b6bb535848f8e70630880e6e682aa158a84a1e95f30ece4a02c562bed1da",
+          "panel_ids": [
+            "W13-P28-V01",
+            "W13-P28-V02",
+            "W13-P28-V03",
+            "W13-P28-V04"
+          ],
+          "shot_ids": [
+            "SHOT-W13-B-01",
+            "SHOT-W13-B-03",
+            "SHOT-W13-B-04",
+            "SHOT-W13-B-05"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        },
+        {
+          "folio_id": "W13-P29",
+          "copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+          "manuscript_sha256": "cd0f8af234bfeb573b2ba4a5e487e4424d3f15db5617cc07d2345dabd16c2d0b",
+          "expected_beats_sha256": "641542d507929e59fa001e1d993d66cacba2a01a3c3ebb48b0c431cc6a4eb10d",
+          "panel_ids": [
+            "W13-P29-V01",
+            "W13-P29-V02",
+            "W13-P29-V03",
+            "W13-P29-V04"
+          ],
+          "shot_ids": [
+            "SHOT-W13-B-06",
+            "SHOT-W13-B-10",
+            "SHOT-W13-B-11",
+            "SHOT-W13-B-12"
+          ],
+          "review_receipt": null,
+          "render_authorized": false
+        }
+      ]
+    }
+  ],
+  "limitations": "Producer structural preflight only. Hashes are prepared editorial review inputs, not independent manuscript or raster acceptance. No rendering occurred.",
+  "director_consultations": {
+    "execution": "Actual local canonical ConsultEngine: four named Director calls; AI advisory, not independent editorial or release acceptance.",
+    "responses": [
+      {
+        "slug": "the_closer",
+        "response": "Directives:\n\nPrioritize panel layout based on Week 13’s coverage. Implement a minimum of three panels per page, mirroring the desired cinematic bands. Integrate prose strategically and retain the sports sidebar. Avoid single-panel layouts. Confirm this approach aligns with The Setup Man’s workflow for runtime architecture."
+      },
+      {
+        "slug": "the_beat_writer",
+        "response": "Directive: Prioritize narrative momentum and structural clarity. Enforce a page count distribution aligning with established beat lengths (G7, C5, A4, B2) to eliminate superfluous material. Focus on core causal beats, assigning primary panels strategically—no deviation exceeding established ratios without The Scout’s explicit approval."
+      },
+      {
+        "slug": "the_architect",
+        "response": "Directive: Initiate a dependency health scan focusing on the 90 individual shot contracts. Prioritize identifying potential coupling between lens configurations (12 per scene) and the required page assembly specifications. Enforce a binding: **consistent data sources across all shots are paramount.** Return a detailed report specifying identified anomalies and recommended structural interventions."
+      },
+      {
+        "slug": "the_umpire",
+        "response": "Confirm folio spec alignment with Week12 3-band reference and selected shot coverage. Verify source copy hash and expected beat hash. Assess raster proof against pre-render specification; exclude redundant montage. Request executable evidence confirming these criteria. Block if discrepancies exist."
+      }
+    ],
+    "dispositions": [
+      "Closer: accept panel sequencing and separate football data; reject compulsory three-panel minimum because source Creative DNA and actual W12 P12 permit a single establishing frame.",
+      "Beat Writer: preserve existing folio sequence, exact manuscript copy and distinct causal beats; use multi-panel only where it earns reader value.",
+      "Architect: bind every visual asset and folio to exact source blobs and verify dependencies.",
+      "Umpire: source copy and expected-beat SHA-256 prepared and audited; no actual selected raster or independent manuscript receipt yet."
+    ]
+  },
+  "staff_execution_boundary": "NarrativeAssemblyStaff and CompletionAuditStaff registry definitions inspected. Their actual host-specific runtime dependencies are not established for this project in this session, so no separate staff-agent execution is claimed. The deterministic source, geometry and evidence audit was run by the producer on the authorized Mac.",
+  "supersession": "This index is the operative assembly handoff for P04–P29. It adds multi-shot placement and individual visual asset specifications to the existing numbered folio register and shot packets, not a new OS. Preserve exact referenced source blobs. The earlier single-frame selections survive as dominant frames, not the only visual assets. Previous off-brief environment render and two malformed board images are excluded from approved/selected production; this stage generated zero PNGs.",
+  "production_instruction": "Do not start image generation in this stage. Consume each matchup's assembly packet in folio order, including supporting panels and alternate rules, exact editorial intent, source refs and deterministic typography. Only after the existing review and authority gates are satisfied may individual assets and complete folio PNGs be produced."
+}

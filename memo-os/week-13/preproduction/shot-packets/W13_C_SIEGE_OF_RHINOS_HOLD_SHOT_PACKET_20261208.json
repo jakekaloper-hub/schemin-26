@@ -1,0 +1,1737 @@
+{
+  "status": "MATCHUP_REVIEW_PACKET_SOURCE_BOUND_NOT_RENDER_AUTHORITY",
+  "date": "2026-12-08",
+  "feature": "C",
+  "title": "The Siege of Rhino’s Hold",
+  "source_blobs": {
+    "W13_90_SHOT_PRODUCTION_REGISTER_20261208.json": "5d600b92fefd4737e15469f13382fb24d40d1aa2",
+    "W13_NUMBERED_FOLIO_REVIEW_REGISTER_20261208.json": "99ffd8845348b47b865ea0a990ce42aba3dfe03d",
+    "W13_SIX_RESULT_CONDITIONED_EXPANDED_MANUSCRIPTS_20261208.json": "b20549b70fa767200af5b68cc172080ef2836f18",
+    "W13_REFERENCE_SOURCE_RECOVERY_20261208.json": "a85b08e51e4ce2ec9827e3932bab2cc773a3f576",
+    "W13_CINEMATIC_PAGE_CANDIDATE_PACKETS_V1.json": "c2d0a6390cb52b57f4e54baa18691505df607a10",
+    "W13_ENVIRONMENT_ARCHITECTURE_PACKETS_V1.json": "62c28194e97f4f88e065634b3777eb8686fc8f58"
+  },
+  "location": "CAND-W13-TDS-RHINOS-HOLD",
+  "existing_parent": null,
+  "location_status": "CANDIDATE_NOT_PROMOTED",
+  "football_result": [
+    "Three Dreaded Snake",
+    149.21,
+    "D0nkey K0ng",
+    89.72
+  ],
+  "football_context": "Caleb Williams 31.46 and Tyler Allgeier 25.70 combined for 57.16; KC Concepcion 19.40 and Ladd McConkey 18.20 added depth. Bijan Robinson 16.70 led DK, whose 89.72 was the week's lowest team score. No unsupported chronological swing.",
+  "manuscript_handoff": {
+    "turn": "The clerk kept the old entry open. Above the grounds, the red silhouette had announced the visitor's confidence; below, the Snake refused to let September announce the result. The contest acquired a different balance, the kind that comes not from a single miraculous answer but from enough answers in succession. The estate and the records it housed remained intact.",
+    "aftermath": "The Centaur had not lost his franchise or his place in the race. He had lost this afternoon. Seven wins apiece meant another week of business for both contenders. The Snake's separate decision to close Pittsy's Book did not close the archive or his championship campaign.",
+    "implication": "Both 7–6; DK seed 3, TDS seed 6. Win or tie guarantees berth under conservative record model; a loss can survive but is not guaranteed. DK at Mud, ObiWan at TDS. Book retirement separate."
+  },
+  "published_page_order": [
+    {
+      "folio_id": "W13-P11",
+      "source_job": "W13-C-01",
+      "exact_copy": "The clerk laid the morning's packet beside the ledger. A rhino crest hung behind the desk, beside three golden heads. Names had changed with the seasons; September's defeat was still there. The archive kept both kinds of history.",
+      "copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+      "primary": "SHOT-W13-C-01",
+      "alternates": [
+        "SHOT-W13-C-02",
+        "SHOT-W13-C-03",
+        "SHOT-W13-C-15"
+      ],
+      "score_overlay": null,
+      "football_strip": null
+    },
+    {
+      "folio_id": "W13-P12",
+      "source_job": "W13-C-02",
+      "exact_copy": "“Is that Arsenal red?” The Snake remembered September: 165.78–95.87. Two consecutive victories had brought him back into the race. The Centaur returned to a rival who was no longer merely the memory of that afternoon.",
+      "copy_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+      "primary": "SHOT-W13-C-06",
+      "alternates": [
+        "SHOT-W13-C-05",
+        "SHOT-W13-C-07"
+      ],
+      "score_overlay": null,
+      "football_strip": null
+    },
+    {
+      "folio_id": "W13-P13",
+      "source_job": "W13-C-03",
+      "exact_copy": "The clerk reached for the shutters. “Leave them open,” said the Snake. He stepped into the light. This entry would be written where everyone could see it.",
+      "copy_sha256": "17131829cfb3fbfc7b8957c260c4108539cb9be52eae0a8350633527aeca16b9",
+      "primary": "SHOT-W13-C-08",
+      "alternates": [
+        "SHOT-W13-C-04"
+      ],
+      "score_overlay": null,
+      "football_strip": null
+    },
+    {
+      "folio_id": "W13-P14",
+      "source_job": "W13-C-04",
+      "exact_copy": "From the red triplane, the Centaur saw the estate below. September had been his procession. This time the ground belonged to a rival who would not disappear. The next line in the ledger was blank.",
+      "copy_sha256": "deb2cd76cfc9170c7f1b11e32d2df2860be313f10f46c10854bc2b389a9b5205",
+      "primary": "SHOT-W13-C-09",
+      "alternates": [
+        "SHOT-W13-C-10"
+      ],
+      "score_overlay": null,
+      "football_strip": "Caleb Williams 31.46 + Tyler Allgeier 25.70 = 57.16."
+    },
+    {
+      "folio_id": "W13-P15",
+      "source_job": "W13-C-06T",
+      "exact_copy": "The clerk pointed at September's entry. “Shall I cross it out?” “No. Put this one beside it.” The red silhouette receded beyond the stonework. Seven wins apiece. Mud Dogs and the Jedi awaited.",
+      "copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+      "primary": "SHOT-W13-C-12",
+      "alternates": [
+        "SHOT-W13-C-11",
+        "SHOT-W13-C-13",
+        "SHOT-W13-C-14"
+      ],
+      "score_overlay": [
+        "Three Dreaded Snake",
+        149.21,
+        "D0nkey K0ng",
+        89.72
+      ],
+      "football_strip": null
+    }
+  ],
+  "coverage_order_rule": "Stable shot IDs identify coverage, not a mandated timeline. Publish only primary page candidates in folio order; alternatives/reserves are reviewed before use. Any extra cast requires explicit folio variation.",
+  "specialist_enforcement": [
+    {
+      "specialist": "Doug Chiang",
+      "domain": "production_design",
+      "shot_ids": [
+        "SHOT-W13-C-01",
+        "SHOT-W13-C-02",
+        "SHOT-W13-C-04",
+        "SHOT-W13-C-05",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-10",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-14",
+        "SHOT-W13-C-15"
+      ],
+      "criterion": "Ledger, old crest wall, shutters and courtyard are one private archive design; preserve September entry.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Dylan Cole",
+      "domain": "environment_design",
+      "shot_ids": [
+        "SHOT-W13-C-01",
+        "SHOT-W13-C-04",
+        "SHOT-W13-C-05",
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-11",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-13"
+      ],
+      "criterion": "Keep open-shutter sightline, courtyard and river horizon consistent; no invented mapped location or route.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Joe Letteri",
+      "domain": "character_vfx",
+      "shot_ids": [
+        "SHOT-W13-C-01",
+        "SHOT-W13-C-03",
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-07",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-11",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-13"
+      ],
+      "criterion": "Exactly three heads on one Snake body and one integrated gorilla-centaur with four legs; no biped/rider substitute.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Ngila Dickson",
+      "domain": "costume",
+      "shot_ids": [
+        "SHOT-W13-C-01",
+        "SHOT-W13-C-03",
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-07",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-13",
+        "SHOT-W13-C-15"
+      ],
+      "criterion": "Imperial green/gold and Arsenal red remain distinct; no restored dreads or substituted helmet/headgear.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Andy Serkis",
+      "domain": "performance",
+      "shot_ids": [
+        "SHOT-W13-C-03",
+        "SHOT-W13-C-04",
+        "SHOT-W13-C-07",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-11",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-13"
+      ],
+      "criterion": "Host chooses open shutters and honest record; visitor retains dignity, no crash or humiliating invented defeat.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Rob Alonzo",
+      "domain": "stunt_blocking",
+      "shot_ids": [
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-07",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-11"
+      ],
+      "criterion": "Purely illustrative aerial/ground spectacle; no aircraft engineering, attack sequence, damage or unsafe staging.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "James Baxter",
+      "domain": "pose_silhouette",
+      "shot_ids": [
+        "SHOT-W13-C-03",
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-07",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-13"
+      ],
+      "criterion": "Make Snake's three heads legible and integrated Centaur anatomy verifiable; distant silhouette cannot certify four legs.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Frank Masi",
+      "domain": "unit_stills",
+      "shot_ids": [
+        "SHOT-W13-C-01",
+        "SHOT-W13-C-02",
+        "SHOT-W13-C-05",
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-10",
+        "SHOT-W13-C-11",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-14",
+        "SHOT-W13-C-15"
+      ],
+      "criterion": "Five distinct primary instants; final archive-dominant frame tells result through both entries and departing aircraft.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "John Knoll",
+      "domain": "vfx_pipeline",
+      "shot_ids": [
+        "SHOT-W13-C-02",
+        "SHOT-W13-C-05",
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-07",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-10",
+        "SHOT-W13-C-11",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-14"
+      ],
+      "criterion": "Exact ledger scores are deterministic overlay. Aircraft and character mount feasibility plus scoped technology approval held.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Jill Bogdanowicz",
+      "domain": "color_finishing",
+      "shot_ids": [
+        "SHOT-W13-C-01",
+        "SHOT-W13-C-05",
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-11",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-13"
+      ],
+      "criterion": "Green/gold stone, mist and red aircraft maintain same dawn direction and separation.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Thelma Schoonmaker",
+      "domain": "editing",
+      "shot_ids": [
+        "SHOT-W13-C-01",
+        "SHOT-W13-C-02",
+        "SHOT-W13-C-04",
+        "SHOT-W13-C-05",
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-10",
+        "SHOT-W13-C-11",
+        "SHOT-W13-C-12",
+        "SHOT-W13-C-13",
+        "SHOT-W13-C-14",
+        "SHOT-W13-C-15"
+      ],
+      "criterion": "Publish by folio P11–P15, not shot number. C-04 belongs to P13 despite numerical order; C-15 is P11 reserve. No extra dispatch.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    },
+    {
+      "specialist": "Randy Thom",
+      "domain": "sound_motion",
+      "shot_ids": [
+        "SHOT-W13-C-01",
+        "SHOT-W13-C-02",
+        "SHOT-W13-C-04",
+        "SHOT-W13-C-06",
+        "SHOT-W13-C-08",
+        "SHOT-W13-C-09",
+        "SHOT-W13-C-10",
+        "SHOT-W13-C-11",
+        "SHOT-W13-C-12"
+      ],
+      "criterion": "Imply quiet pages, shutter movement, distant aircraft and recession; no sound asset or operational aircraft guidance.",
+      "rejection": "Fail if source evidence or visible composition contradicts this criterion. Missing evidence stays HOLD.",
+      "review": "PLANNED_NOT_RASTER_TESTED"
+    }
+  ],
+  "inklings_protected_choices": [
+    "Retain private historical archive distinct from public Pittsy's Book and Waterfall Temple; the estate and its route remain proposals.",
+    "Both competitors leave intact. September defeat remains in ledger; new victory goes beside it. Seven wins apiece.",
+    "Do not revive optional C-07 Book dispatch or portray Book retirement as an effect of the encounter; aircraft concept is approved creatively but Atlas/technology and morphology remain held."
+  ],
+  "reference_gates": {
+    "characters": [
+      {
+        "id": "CHAR-WILSON-LOOK",
+        "source_name": "IMG_7866(1).jpeg",
+        "expected_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+        "provider_mount": false,
+        "state": "HOLD_STALE_PRIMARY"
+      },
+      {
+        "id": "CHAR-PHILLIP-PITTS",
+        "source_name": "IMG_2178.jpeg",
+        "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "provider_mount": false,
+        "state": "EXACT_BYTES_STAGED_NOT_PROVIDER_MOUNTED",
+        "observed_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "origin_kind": "GIT",
+        "byte_count": 200005
+      }
+    ],
+    "atlas": "ATLAS_ZONE_ROUTE_TECHNOLOGY_CHARACTER_MOUNT_REVIEW_PENDING",
+    "scope": "Aircraft concept does not authorize route, technology, pilot feasibility or primary supersession."
+  },
+  "shot_contracts": [
+    {
+      "shot_id": "SHOT-W13-C-01",
+      "sequence_order": 1,
+      "folio_id": "W13-P11",
+      "existing_candidate_id": "W13-C-01",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "interior wide",
+        "virtual_lens_mm_equivalent": 28,
+        "position_and_axis": "From archive doorway toward desk and crest wall",
+        "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+      },
+      "decisive_instant": "Snake works in archive as morning packet waits",
+      "composition": {
+        "foreground": "Desk and ledger",
+        "midground": "three-headed Snake",
+        "background": "crest wall and shutters",
+        "focal_hierarchy": "Establish franchise memory",
+        "text_safe_region": "upper wall and lower band"
+      },
+      "continuity": {
+        "state_in_out": "Old entry intact; packet present",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Establish franchise memory",
+      "implied_motion": "Quiet page movement",
+      "cast": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "registered_primary_filename": "IMG_2178.jpeg",
+          "primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Private archive desk, old rhino crest, newer crests and ledger; no duplicate public Book or new military facility."
+        },
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Archive-to-courtyard and river horizon fixed; Central Basin and access still proposed, never approved by artwork."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Archive and sky reveal each have one decisive frame; ledger payoff is winner shot without triumphalist damage."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Frank Masi",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-02",
+      "sequence_order": 2,
+      "folio_id": "W13-P11",
+      "existing_candidate_id": "W13-C-01",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "insert",
+        "virtual_lens_mm_equivalent": 85,
+        "position_and_axis": "Desk height looking across open ledger",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "September entry remains beside space for next line",
+      "composition": {
+        "foreground": "Paper",
+        "midground": "old entry space",
+        "background": "pen and desk",
+        "focal_hierarchy": "Historical memory motif",
+        "text_safe_region": "blank ledger area"
+      },
+      "continuity": {
+        "state_in_out": "Exact date and score supplied by typography only",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Historical memory motif",
+      "implied_motion": "Page edge lifts slightly",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Doug Chiang",
+        "John Knoll",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Private archive desk, old rhino crest, newer crests and ledger; no duplicate public Book or new military facility."
+        },
+        {
+          "specialist": "John Knoll",
+          "criterion": "Lock estate plate and red aircraft silhouette; exact entries as separate text; actual mounts and technology receipt required."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Five existing folios; no optional C-07 dispatch after Book closure; reserve inserts cannot introduce another scene."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Frank Masi",
+        "John Knoll",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-03",
+      "sequence_order": 3,
+      "folio_id": "W13-P11",
+      "existing_candidate_id": "W13-C-01",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Three-quarter desk side, with crest behind",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Snake regards record without shame",
+      "composition": {
+        "foreground": "Ledger edge",
+        "midground": "one three-headed body",
+        "background": "old crest",
+        "focal_hierarchy": "Independent host intention",
+        "text_safe_region": "lower strip"
+      },
+      "continuity": {
+        "state_in_out": "Three heads on one body; no dreads",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Independent host intention",
+      "implied_motion": "One synchronized body posture",
+      "cast": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "registered_primary_filename": "IMG_2178.jpeg",
+          "primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Joe Letteri",
+        "Andy Serkis",
+        "James Baxter"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Joe Letteri",
+          "criterion": "Snake exactly three heads on one torso; Centaur integrated gorilla/equine four-legged body, no rider or bipedal substitution."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Snake confronts old defeat honestly; Centaur retains dignity; bookmaker retirement is a separate scene."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Three heads readable; integrated four-leg architecture not obscured by a misleading close crop; actual pilot accommodation held."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-04",
+      "sequence_order": 4,
+      "folio_id": "W13-P13",
+      "existing_candidate_id": "W13-C-03",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium detail",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Inside beside open shutters looking toward courtyard",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Clerk pauses beside shutter frame",
+      "composition": {
+        "foreground": "Shutter edge",
+        "midground": "anonymous clerk",
+        "background": "courtyard mist",
+        "focal_hierarchy": "Visual evidence of commitment",
+        "text_safe_region": "upper corner"
+      },
+      "continuity": {
+        "state_in_out": "Shutters remain open after choice",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Visual evidence of commitment",
+      "implied_motion": "Shutter movement implied",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Andy Serkis"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Private archive desk, old rhino crest, newer crests and ledger; no duplicate public Book or new military facility."
+        },
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Archive-to-courtyard and river horizon fixed; Central Basin and access still proposed, never approved by artwork."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Snake confronts old defeat honestly; Centaur retains dignity; bookmaker retirement is a separate scene."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "17131829cfb3fbfc7b8957c260c4108539cb9be52eae0a8350633527aeca16b9",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Andy Serkis",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-05",
+      "sequence_order": 5,
+      "folio_id": "W13-P12",
+      "existing_candidate_id": "W13-C-02",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "exterior wide",
+        "virtual_lens_mm_equivalent": 24,
+        "position_and_axis": "Courtyard-facing estate view toward river",
+        "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+      },
+      "decisive_instant": "Estate stands intact before visitor becomes dominant",
+      "composition": {
+        "foreground": "Stone courtyard",
+        "midground": "river facade",
+        "background": "mist and sky",
+        "focal_hierarchy": "Establish aerial/ground relation",
+        "text_safe_region": "upper sky"
+      },
+      "continuity": {
+        "state_in_out": "No new route or mapped geography",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Establish aerial/ground relation",
+      "implied_motion": "Morning mist",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Jill Bogdanowicz"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Private archive desk, old rhino crest, newer crests and ledger; no duplicate public Book or new military facility."
+        },
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Archive-to-courtyard and river horizon fixed; Central Basin and access still proposed, never approved by artwork."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "criterion": "Muted dawn green/gold, consistent river haze, red remains distinct without color bleed onto characters."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-06",
+      "sequence_order": 6,
+      "folio_id": "W13-P12",
+      "existing_candidate_id": "W13-C-02",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "wide reveal",
+        "virtual_lens_mm_equivalent": 35,
+        "position_and_axis": "From archive or courtyard toward same sky axis",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Arsenal-red triplane first becomes recognizable above estate",
+      "composition": {
+        "foreground": "Open stone arch",
+        "midground": "red aircraft silhouette",
+        "background": "river and sky",
+        "focal_hierarchy": "Visitor announcement, no attack sequence",
+        "text_safe_region": "lower parchment band"
+      },
+      "continuity": {
+        "state_in_out": "Aircraft encounter-local proposal; actual mounts held",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Visitor announcement, no attack sequence",
+      "implied_motion": "Distant movement across sky",
+      "cast": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "registered_primary_filename": "IMG_7866(1).jpeg",
+          "primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "provider_mount": false,
+          "render_gate": "BLOCKED_OLD_PRIMARY_MORPHOLOGY_CONFLICT"
+        }
+      ],
+      "priority_specialists": [
+        "Dylan Cole",
+        "Frank Masi",
+        "John Knoll"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Archive-to-courtyard and river horizon fixed; Central Basin and access still proposed, never approved by artwork."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Archive and sky reveal each have one decisive frame; ledger payoff is winner shot without triumphalist damage."
+        },
+        {
+          "specialist": "John Knoll",
+          "criterion": "Lock estate plate and red aircraft silhouette; exact entries as separate text; actual mounts and technology receipt required."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Rob Alonzo",
+        "James Baxter",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-07",
+      "sequence_order": 7,
+      "folio_id": "W13-P12",
+      "existing_candidate_id": "W13-C-02",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium long",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "Observational silhouette angle, no cockpit schematic",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Centaur identity reads with red aircraft presence",
+      "composition": {
+        "foreground": "Aircraft edge",
+        "midground": "integrated gorilla-centaur silhouette",
+        "background": "dawn sky",
+        "focal_hierarchy": "Character continuity alternate, not authorization",
+        "text_safe_region": "upper sky"
+      },
+      "continuity": {
+        "state_in_out": "Four-leg anatomy required; feasibility hold if obscured",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Character continuity alternate, not authorization",
+      "implied_motion": "Passing red silhouette",
+      "cast": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "registered_primary_filename": "IMG_7866(1).jpeg",
+          "primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "provider_mount": false,
+          "render_gate": "BLOCKED_OLD_PRIMARY_MORPHOLOGY_CONFLICT"
+        }
+      ],
+      "priority_specialists": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "James Baxter"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Joe Letteri",
+          "criterion": "Snake exactly three heads on one torso; Centaur integrated gorilla/equine four-legged body, no rider or bipedal substitution."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "criterion": "Imperial green/gold Snake with no restored dreads; Arsenal-red Centaur identity retained."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Three heads readable; integrated four-leg architecture not obscured by a misleading close crop; actual pilot accommodation held."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "Rob Alonzo",
+        "James Baxter",
+        "John Knoll"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-08",
+      "sequence_order": 8,
+      "folio_id": "W13-P13",
+      "existing_candidate_id": "W13-C-03",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium wide",
+        "virtual_lens_mm_equivalent": 35,
+        "position_and_axis": "Archive doorway toward open shutters",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Snake chooses open light rather than hiding",
+      "composition": {
+        "foreground": "Desk edge",
+        "midground": "three-headed Snake",
+        "background": "open shutters and courtyard",
+        "focal_hierarchy": "Host makes consequential choice",
+        "text_safe_region": "lower text band"
+      },
+      "continuity": {
+        "state_in_out": "Shutters stay open; same ledger",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Host makes consequential choice",
+      "implied_motion": "Light and fabric movement",
+      "cast": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "registered_primary_filename": "IMG_2178.jpeg",
+          "primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Joe Letteri",
+        "Andy Serkis",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Joe Letteri",
+          "criterion": "Snake exactly three heads on one torso; Centaur integrated gorilla/equine four-legged body, no rider or bipedal substitution."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Snake confronts old defeat honestly; Centaur retains dignity; bookmaker retirement is a separate scene."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Archive and sky reveal each have one decisive frame; ledger payoff is winner shot without triumphalist damage."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "17131829cfb3fbfc7b8957c260c4108539cb9be52eae0a8350633527aeca16b9",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter",
+        "Frank Masi",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-09",
+      "sequence_order": 9,
+      "folio_id": "W13-P14",
+      "existing_candidate_id": "W13-C-04",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "layered wide",
+        "virtual_lens_mm_equivalent": 24,
+        "position_and_axis": "Courtyard viewpoint including river-facing facade and sky",
+        "lens_rationale": "Include geographic context and readable depth without cropping away landmarks."
+      },
+      "decisive_instant": "Opposing aerial and grounded silhouettes remain legible",
+      "composition": {
+        "foreground": "Stone threshold",
+        "midground": "Snake",
+        "background": "red aircraft and mist",
+        "focal_hierarchy": "Distributed scoring dominance metaphor",
+        "text_safe_region": "open sky/lower band"
+      },
+      "continuity": {
+        "state_in_out": "No damage; no future outcome shown before payoff",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Distributed scoring dominance metaphor",
+      "implied_motion": "Distant aircraft and haze",
+      "cast": [
+        "CHAR-PHILLIP-PITTS",
+        "CHAR-WILSON-LOOK"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "registered_primary_filename": "IMG_2178.jpeg",
+          "primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "registered_primary_filename": "IMG_7866(1).jpeg",
+          "primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "provider_mount": false,
+          "render_gate": "BLOCKED_OLD_PRIMARY_MORPHOLOGY_CONFLICT"
+        }
+      ],
+      "priority_specialists": [
+        "Dylan Cole",
+        "Rob Alonzo",
+        "John Knoll"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Archive-to-courtyard and river horizon fixed; Central Basin and access still proposed, never approved by artwork."
+        },
+        {
+          "specialist": "Rob Alonzo",
+          "criterion": "Non-graphic aerial spectacle, no tactical choreography; never invent real aircraft engineering or destruction."
+        },
+        {
+          "specialist": "John Knoll",
+          "criterion": "Lock estate plate and red aircraft silhouette; exact entries as separate text; actual mounts and technology receipt required."
+        }
+      ],
+      "football_evidence_strip": "Caleb Williams 31.46 + Tyler Allgeier 25.70 = 57.16.",
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "deb2cd76cfc9170c7f1b11e32d2df2860be313f10f46c10854bc2b389a9b5205",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "Rob Alonzo",
+        "James Baxter",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-10",
+      "sequence_order": 10,
+      "folio_id": "W13-P14",
+      "existing_candidate_id": "W13-C-04",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "insert",
+        "virtual_lens_mm_equivalent": 85,
+        "position_and_axis": "Back inside at ledger desk",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Blank new line beside old September result",
+      "composition": {
+        "foreground": "Paper",
+        "midground": "blank line",
+        "background": "open shutter light",
+        "focal_hierarchy": "Moment of uncertainty",
+        "text_safe_region": "blank lower paper"
+      },
+      "continuity": {
+        "state_in_out": "Ledger not yet updated in narrative",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Moment of uncertainty",
+      "implied_motion": "Still page",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Frank Masi",
+        "John Knoll",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Archive and sky reveal each have one decisive frame; ledger payoff is winner shot without triumphalist damage."
+        },
+        {
+          "specialist": "John Knoll",
+          "criterion": "Lock estate plate and red aircraft silhouette; exact entries as separate text; actual mounts and technology receipt required."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Five existing folios; no optional C-07 dispatch after Book closure; reserve inserts cannot introduce another scene."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "deb2cd76cfc9170c7f1b11e32d2df2860be313f10f46c10854bc2b389a9b5205",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Frank Masi",
+        "John Knoll",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-11",
+      "sequence_order": 11,
+      "folio_id": "W13-P15",
+      "existing_candidate_id": "W13-C-06T",
+      "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "long wide",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "Through open shutter toward river sky",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Red aircraft recedes, intact estate remains",
+      "composition": {
+        "foreground": "Shutter",
+        "midground": "receding red shape",
+        "background": "river horizon",
+        "focal_hierarchy": "Visitor defeat without humiliation",
+        "text_safe_region": "lower band"
+      },
+      "continuity": {
+        "state_in_out": "Selected Snake win; no plane crash",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Visitor defeat without humiliation",
+      "implied_motion": "Receding silhouette",
+      "cast": [
+        "CHAR-WILSON-LOOK"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "registered_primary_filename": "IMG_7866(1).jpeg",
+          "primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "provider_mount": false,
+          "render_gate": "BLOCKED_OLD_PRIMARY_MORPHOLOGY_CONFLICT"
+        }
+      ],
+      "priority_specialists": [
+        "Dylan Cole",
+        "Andy Serkis",
+        "Jill Bogdanowicz"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Dylan Cole",
+          "criterion": "Archive-to-courtyard and river horizon fixed; Central Basin and access still proposed, never approved by artwork."
+        },
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Snake confronts old defeat honestly; Centaur retains dignity; bookmaker retirement is a separate scene."
+        },
+        {
+          "specialist": "Jill Bogdanowicz",
+          "criterion": "Muted dawn green/gold, consistent river haze, red remains distinct without color bleed onto characters."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Joe Letteri",
+        "Andy Serkis",
+        "Rob Alonzo",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-12",
+      "sequence_order": 12,
+      "folio_id": "W13-P15",
+      "existing_candidate_id": "W13-C-06T",
+      "coverage_role": "PRIMARY_PAGE_CANDIDATE",
+      "core": true,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium wide",
+        "virtual_lens_mm_equivalent": 35,
+        "position_and_axis": "Archive desk looking diagonally through open shutters",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Snake retains both entries as aircraft recedes",
+      "composition": {
+        "foreground": "Ledger and clerk's gesture",
+        "midground": "Snake",
+        "background": "distant red shape",
+        "focal_hierarchy": "Winner payoff and memory preserved",
+        "text_safe_region": "ledger and lower score band"
+      },
+      "continuity": {
+        "state_in_out": "September entry plus current result; seven wins each",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Winner payoff and memory preserved",
+      "implied_motion": "Quiet page and distant motion",
+      "cast": [
+        "CHAR-PHILLIP-PITTS",
+        "CHAR-WILSON-LOOK"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "registered_primary_filename": "IMG_2178.jpeg",
+          "primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        },
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-WILSON-LOOK.png",
+          "presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+          "registered_primary_filename": "IMG_7866(1).jpeg",
+          "primary_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+          "provider_mount": false,
+          "render_gate": "BLOCKED_OLD_PRIMARY_MORPHOLOGY_CONFLICT"
+        }
+      ],
+      "priority_specialists": [
+        "Andy Serkis",
+        "Frank Masi",
+        "John Knoll"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Andy Serkis",
+          "criterion": "Snake confronts old defeat honestly; Centaur retains dignity; bookmaker retirement is a separate scene."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Archive and sky reveal each have one decisive frame; ledger payoff is winner shot without triumphalist damage."
+        },
+        {
+          "specialist": "John Knoll",
+          "criterion": "Lock estate plate and red aircraft silhouette; exact entries as separate text; actual mounts and technology receipt required."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": [
+        "Three Dreaded Snake",
+        149.21,
+        "D0nkey K0ng",
+        89.72
+      ],
+      "source_page_copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter",
+        "Frank Masi",
+        "John Knoll",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker",
+        "Randy Thom"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-13",
+      "sequence_order": 13,
+      "folio_id": "W13-P15",
+      "existing_candidate_id": "W13-C-06T",
+      "coverage_role": "RESERVE_ONLY",
+      "core": false,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "medium",
+        "virtual_lens_mm_equivalent": 50,
+        "position_and_axis": "Courtyard edge looking back at archive",
+        "lens_rationale": "Preserve readable relational perspective and character separation."
+      },
+      "decisive_instant": "Snake stands beneath open shutters after result",
+      "composition": {
+        "foreground": "Stone threshold",
+        "midground": "Snake",
+        "background": "crest visible inside",
+        "focal_hierarchy": "Reserve victory still, not replacement for ledger",
+        "text_safe_region": "upper wall"
+      },
+      "continuity": {
+        "state_in_out": "Estate intact, no permanent change",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Reserve victory still, not replacement for ledger",
+      "implied_motion": "Calm robe folds",
+      "cast": [
+        "CHAR-PHILLIP-PITTS"
+      ],
+      "character_references": [
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "approved_presentation_path": "canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png",
+          "presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+          "registered_primary_filename": "IMG_2178.jpeg",
+          "primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "provider_mount": false,
+          "render_gate": "HOLD_ACTUAL_PROVIDER_MOUNT_AND_SUBJECT_BINDING"
+        }
+      ],
+      "priority_specialists": [
+        "Joe Letteri",
+        "James Baxter",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Joe Letteri",
+          "criterion": "Snake exactly three heads on one torso; Centaur integrated gorilla/equine four-legged body, no rider or bipedal substitution."
+        },
+        {
+          "specialist": "James Baxter",
+          "criterion": "Three heads readable; integrated four-leg architecture not obscured by a misleading close crop; actual pilot accommodation held."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Archive and sky reveal each have one decisive frame; ledger payoff is winner shot without triumphalist damage."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Dylan Cole",
+        "Joe Letteri",
+        "Ngila Dickson",
+        "Andy Serkis",
+        "James Baxter",
+        "Jill Bogdanowicz",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-14",
+      "sequence_order": 14,
+      "folio_id": "W13-P15",
+      "existing_candidate_id": "W13-C-06T",
+      "coverage_role": "RESERVE_ONLY",
+      "core": false,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "insert",
+        "virtual_lens_mm_equivalent": 85,
+        "position_and_axis": "Desk overhead angle, no unreadable generated typography",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Two adjacent ledger entry spaces",
+      "composition": {
+        "foreground": "Paper texture",
+        "midground": "adjacent rows",
+        "background": "desk grain",
+        "focal_hierarchy": "Reserve numerical detail inset",
+        "text_safe_region": "open page"
+      },
+      "continuity": {
+        "state_in_out": "Use deterministic verified W2/W13 scores",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Reserve numerical detail inset",
+      "implied_motion": "Static",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Doug Chiang",
+        "John Knoll",
+        "Thelma Schoonmaker"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Private archive desk, old rhino crest, newer crests and ledger; no duplicate public Book or new military facility."
+        },
+        {
+          "specialist": "John Knoll",
+          "criterion": "Lock estate plate and red aircraft silhouette; exact entries as separate text; actual mounts and technology receipt required."
+        },
+        {
+          "specialist": "Thelma Schoonmaker",
+          "criterion": "Five existing folios; no optional C-07 dispatch after Book closure; reserve inserts cannot introduce another scene."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Frank Masi",
+        "John Knoll",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    },
+    {
+      "shot_id": "SHOT-W13-C-15",
+      "sequence_order": 15,
+      "folio_id": "W13-P11",
+      "existing_candidate_id": "W13-C-01",
+      "coverage_role": "RESERVE_ONLY",
+      "core": false,
+      "requires_explicit_folio_variation": false,
+      "camera": {
+        "shot_scale": "insert",
+        "virtual_lens_mm_equivalent": 70,
+        "position_and_axis": "Wall-side near crest display",
+        "lens_rationale": "Isolate an expressive or material detail without changing scene geography."
+      },
+      "decisive_instant": "Old rhino emblem beside three-head emblem",
+      "composition": {
+        "foreground": "Crest texture",
+        "midground": "display objects",
+        "background": "archive wall",
+        "focal_hierarchy": "Reserve historical insert",
+        "text_safe_region": "lower edge"
+      },
+      "continuity": {
+        "state_in_out": "Objects are fictional proposals, team lineage fact separate",
+        "sequence_axis": "Fixed archive desk and crest wall, open shutters facing estate courtyard and river exterior; spatial relationship only, no approved route, exact coordinates or aviation network.",
+        "prop_lock": "Ledger retains September entry, morning packet and blank next line; shutters open before/through payoff; estate intact. Recognizable red triplane held pending technology and morphology approval; no technical aircraft design or attack details.",
+        "light_lock": "Dawn river mist; green/gold stone and archive warmth contrast Arsenal red; same window-light direction."
+      },
+      "reader_job": "Reserve historical insert",
+      "implied_motion": "Still archive",
+      "cast": [],
+      "character_references": [],
+      "priority_specialists": [
+        "Doug Chiang",
+        "Ngila Dickson",
+        "Frank Masi"
+      ],
+      "required_lens_contract": "LENS-W13-C",
+      "priority_lens_checks": [
+        {
+          "specialist": "Doug Chiang",
+          "criterion": "Private archive desk, old rhino crest, newer crests and ledger; no duplicate public Book or new military facility."
+        },
+        {
+          "specialist": "Ngila Dickson",
+          "criterion": "Imperial green/gold Snake with no restored dreads; Arsenal-red Centaur identity retained."
+        },
+        {
+          "specialist": "Frank Masi",
+          "criterion": "Archive and sky reveal each have one decisive frame; ledger payoff is winner shot without triumphalist damage."
+        }
+      ],
+      "football_evidence_strip": null,
+      "deterministic_score_overlay": null,
+      "source_page_copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+      "geometry": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "asset_state": "PREVIS_CONTRACT_ONLY_NO_RASTER",
+      "render_eligible": false,
+      "page_lock": false,
+      "review_status": "PENDING_INDEPENDENT_REVIEW_AND_MOUNTS",
+      "reject_if": [
+        "wrong owner anatomy, costume, identity or reference",
+        "contradicts selected result or established sequence state",
+        "unapproved location, permanent prop/world change or unsafe fictional staging",
+        "unreadable text-safe region or identity at mobile scale",
+        "claims actual generated image or approval absent evidence"
+      ],
+      "specialist_test_targets": [
+        "Doug Chiang",
+        "Ngila Dickson",
+        "Frank Masi",
+        "Thelma Schoonmaker"
+      ],
+      "all_twelve_scene_checks_still_required": true
+    }
+  ],
+  "checks": {
+    "result_matches": true,
+    "shots15": true,
+    "core12": true,
+    "all_primary_pages": true,
+    "all_12_lens_tests": true,
+    "all_target_shots_exist": true,
+    "all_shots_targeted": true,
+    "exact_score": true,
+    "all_render_held": true
+  },
+  "remaining": "Independent editorial/Fact Lock, actual renderer mounts, relevant Atlas/technology acceptance, final registry authority and raster/mobile review remain pending."
+}

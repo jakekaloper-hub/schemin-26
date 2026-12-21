@@ -1,0 +1,87 @@
+{
+  "status": "SIX_MATCHUP_SHOT_PACKETS_STRUCTURALLY_VERIFIED_NOT_RENDER_AUTHORITY",
+  "date": "2026-12-08",
+  "master_register_blob": "5d600b92fefd4737e15469f13382fb24d40d1aa2",
+  "folio_register_blob": "99ffd8845348b47b865ea0a990ce42aba3dfe03d",
+  "expanded_manuscripts_blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+  "packets": [
+    {
+      "feature": "G",
+      "title": "The Last Seat in the West",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_G_15_SHOT_REVIEW_PACKET_20261208.json",
+      "blob": "47a516e42d590325c604018265d6e4c6d24daad5",
+      "commit": "09ef78046c0b7610fe9d6803d51774e2eb848cf9",
+      "shots": 15,
+      "primary": 7,
+      "checks": 10,
+      "all_pass": true
+    },
+    {
+      "feature": "C",
+      "title": "The Siege of Rhino’s Hold",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_C_15_SHOT_REVIEW_PACKET_20261208.json",
+      "blob": "965f5f7271cd2a6154e51b53ddeb113d4427cb1a",
+      "commit": "eeaeae69e5bbc6f5028a822f5c734b55181df53c",
+      "shots": 15,
+      "primary": 5,
+      "checks": 10,
+      "all_pass": true
+    },
+    {
+      "feature": "A",
+      "title": "Christmas Interrupted",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_A_15_SHOT_REVIEW_PACKET_20261208.json",
+      "blob": "372460946b0e85438bc35a9244b45021ba9641ea",
+      "commit": "e4624edda749f8f4278ba178c19cedd6b7e7d23b",
+      "shots": 15,
+      "primary": 4,
+      "checks": 10,
+      "all_pass": true
+    },
+    {
+      "feature": "D",
+      "title": "Collision of Contenders",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_D_15_SHOT_REVIEW_PACKET_20261208.json",
+      "blob": "45063f849a84f633f4110e2022a1805981874dbb",
+      "commit": "0560ab05ba5500975a0c4f11fc7675841887b63f",
+      "shots": 15,
+      "primary": 4,
+      "checks": 10,
+      "all_pass": true
+    },
+    {
+      "feature": "E",
+      "title": "Landfill Reckoning",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_E_15_SHOT_REVIEW_PACKET_20261208.json",
+      "blob": "a4124b1407a4308b241e97380c58d24e5e4b6708",
+      "commit": "e28646563da27e623129c5d327f88681bb086895",
+      "shots": 15,
+      "primary": 4,
+      "checks": 10,
+      "all_pass": true
+    },
+    {
+      "feature": "B",
+      "title": "One Last Slawski",
+      "path": "memo-os/week-13/preproduction/shot-packets/W13_B_15_SHOT_REVIEW_PACKET_20261208.json",
+      "blob": "2c7211938afb8467a747de716b1b76a36d83b149",
+      "commit": "220813702f55070b3ecf04ecbb9a8dcf20cc502e",
+      "shots": 15,
+      "primary": 2,
+      "checks": 10,
+      "all_pass": true
+    }
+  ],
+  "totals": {
+    "matchups": 6,
+    "shots": 90,
+    "primary": 26,
+    "checks": 60,
+    "final_rendered": 0
+  },
+  "advisory_execution": {
+    "previous_individual_retry": "15 structurally valid local AI requests: twelve production specialist and three Inklings lenses, not real human participation. Substantive conflicts rejected against canon.",
+    "current_cross_scene": "Twelve local individual cross-scene requests executed; ten structurally valid and two invalid. Responses were predominantly generic, mislabeled or empty; no new authoritative recommendation adopted. Existing source-bound 72 scene lens criteria expanded into explicit producer-authored rejection conditions. No claim of independent specialist approval."
+  },
+  "next": "Use six matchup packets independently for selected-frame production once required source mounts, current issue authority and Atlas/technology acceptance are available. Actual selected raster QA remains open."
+}

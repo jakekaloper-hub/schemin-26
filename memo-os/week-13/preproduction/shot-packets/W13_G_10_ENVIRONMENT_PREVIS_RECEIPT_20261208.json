@@ -1,0 +1,106 @@
+{
+  "status": "ACTUAL_ENVIRONMENT_PREVIS_RENDERED_PRODUCER_REVIEW_ONLY",
+  "date": "2026-12-08",
+  "feature": "G",
+  "shot_id": "SHOT-W13-G-10",
+  "folio_id": "W13-P09",
+  "coverage_role": "CORE_COVERAGE_ALTERNATE_OR_INSERT",
+  "source": {
+    "shot_packet_blob": "04e0b06ca7d637b0031228f03c90dcb3d487cf0d",
+    "environment_packet_blob": "62c28194e97f4f88e065634b3777eb8686fc8f58",
+    "folio_register_blob": "99ffd8845348b47b865ea0a990ce42aba3dfe03d"
+  },
+  "generation": {
+    "provider": "ChatGPT image generation",
+    "generation_id": "3f1e2566-7261-4688-8058-a05b9e5a3b14",
+    "original": {
+      "file_id": "file_0000000073ec81f5b4269ee79a3aeb28",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "sha256": "b8d83b4b625722ae70c134f830c00009c1dcbaf6ff34cb9ffd74b329bba121b5"
+    },
+    "normalized_review_derivative": {
+      "file_id": "file_00000000b4fc81f5aff946a4a99b265b",
+      "filename": "W13-G-10-Western-Village-Environment-Previs.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "4badcc4615a035ae406009f75307fca4fe9eb401aa291469846df213c0205731",
+      "operation": "Lanczos resize only; no content edit"
+    },
+    "binary_repository_archive": "NOT_COMMITTED; image available in generating conversation"
+  },
+  "producer_lens_review": [
+    [
+      "Doug Chiang",
+      "PASS_PREVIS",
+      "Left counter, fallen sign, trough, wagon and far barn are distinct; no permanent damage claim."
+    ],
+    [
+      "Dylan Cole",
+      "PASS_PREVIS",
+      "Street axis and rocky ridge visible, open grassland. Exact Atlas approval pending."
+    ],
+    [
+      "Joe Letteri",
+      "NOT_APPLICABLE",
+      "Character-free plate; no subject reference or morphology verified."
+    ],
+    [
+      "Ngila Dickson",
+      "NOT_APPLICABLE",
+      "No character wardrobe depicted."
+    ],
+    [
+      "Andy Serkis",
+      "PASS_PREVIS",
+      "Empty street conveys aftermath without real-owner psychology."
+    ],
+    [
+      "Rob Alonzo",
+      "PASS_PREVIS",
+      "No visible people, animals or action choreography; actual horse shelter not independently established."
+    ],
+    [
+      "James Baxter",
+      "NOT_APPLICABLE",
+      "No character silhouette in this plate."
+    ],
+    [
+      "Frank Masi",
+      "PASS_PREVIS",
+      "Single readable environmental instant with foreground-to-background hierarchy; not mandatory P09 character frame."
+    ],
+    [
+      "John Knoll",
+      "REVISE_BEFORE_REUSE",
+      "Use as candidate environment reference, not proof that subsequent plates share identical geometry. No generated score text."
+    ],
+    [
+      "Jill Bogdanowicz",
+      "PASS_PREVIS",
+      "Consistent warm late-afternoon light with readable earth tones and shadows."
+    ],
+    [
+      "Thelma Schoonmaker",
+      "PASS_PREVIS",
+      "Alternate coverage only, no added folio or changed primary selection."
+    ],
+    [
+      "Randy Thom",
+      "PASS_PREVIS",
+      "Steam, dust and stillness suggest atmosphere, no audio claim."
+    ]
+  ],
+  "reference_retry": {
+    "red_primary": "Project raw-byte materialization denied; exact original remains unavailable.",
+    "chili_primary": "Exact bytes previously staged on authorized Mac; provider mount not established."
+  },
+  "next": "Use G-10 as candidate visual reference for Western street continuity. Keep P04–P10 primary shot requirements unchanged. Actual character binding and final authorization remain pending.",
+  "render_eligible": false,
+  "page_lock": false,
+  "independent_review": false
+}

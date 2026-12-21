@@ -1,0 +1,280 @@
+{
+  "status": "PRODUCER_NARRATIVE_AND_FOLIO_RECONCILIATION_PASS_PENDING_INDEPENDENT_ACCEPTANCE",
+  "date": "2026-12-08",
+  "source_commit": "ee54ead643642399ae7be7e6a0687fc5310c31a9",
+  "expansion_blob": "b20549b70fa767200af5b68cc172080ef2836f18",
+  "prior_register_blob": "751d277b07b1986f42df623030d7761d1f79a57b",
+  "current_register_blob": "99ffd8845348b47b865ea0a990ce42aba3dfe03d",
+  "current_selected_packet_blob": "cf576133f89df49acd8a958e7d7a244b3b943878",
+  "checks": {
+    "six_expanded_manuscripts": true,
+    "all_26_matchup_pages_updated": true,
+    "seven_support_pages_updated": true,
+    "37_unique_folios": true,
+    "35_jobs_preserved": true,
+    "all_copy_within_budgets": true,
+    "all_selected_feature_copy_mirrors": true,
+    "six_score_overlays_unchanged": true,
+    "exact_two_swamp_pages": true,
+    "p36_copy_and_cast_preserved": true,
+    "scoreboard_unchanged": true,
+    "book_financial_data_unchanged": true,
+    "no_render_claim": true,
+    "all_source_copy_hashes_recomputed": true,
+    "all_order_links": true,
+    "fresh_flaim_12_starter_totals_and_27_named_player_lines_match": true
+  },
+  "revisions": {
+    "W13-P04": {
+      "kind": "matchup",
+      "prior_copy_sha256": "fd46d50fc7ba50102b9eb3a4c301027fe7b27bf2b5d04a20f37d2ba69f6ec547",
+      "new_copy_sha256": "6a7f0e24f12a0343ccac37d6007cd6ad1bdcbc750acf9e9b9d448be1bf0701c8",
+      "words": 38,
+      "budget": 55
+    },
+    "W13-P05": {
+      "kind": "matchup",
+      "prior_copy_sha256": "cfc3a51095a2911e98956e7009a7c618e302f14ed5bd2a2fd74a458cc0ae678b",
+      "new_copy_sha256": "28149044b826bca4f71748ffc6fe763ec8c1d0c9d2eff5ef742284256aaafa45",
+      "words": 33,
+      "budget": 65
+    },
+    "W13-P06": {
+      "kind": "matchup",
+      "prior_copy_sha256": "1441f825a94e93256e0fa49fe6fbb880ae8ad1da8b5fa6f179e322cd2aa6862e",
+      "new_copy_sha256": "8df8b5569105550ce25b57f4bef44b9991e09881c33017067cd40e1511529444",
+      "words": 36,
+      "budget": 52
+    },
+    "W13-P07": {
+      "kind": "matchup",
+      "prior_copy_sha256": "221595a49b0deb23ed36b0e1252278f8640d83daa5f92811b3b815c5defdf451",
+      "new_copy_sha256": "7f437a82ad3aaf55e011f48ffe8751a8f4d2514a40f76c7409da8d3231d47663",
+      "words": 38,
+      "budget": 58
+    },
+    "W13-P08": {
+      "kind": "matchup",
+      "prior_copy_sha256": "0eef56cc7e9cea0c1ec3bb828eefcce337bc230e00c9990c2547acf40ee59737",
+      "new_copy_sha256": "606c2df6e758e3ab37bf1572df3ce22eff1a9223713c7f9f45bd57fd219d54e9",
+      "words": 27,
+      "budget": 35
+    },
+    "W13-P09": {
+      "kind": "matchup",
+      "prior_copy_sha256": "ebc685a745785e8594859854a52f7c59398e84ef5d60afed06c6a6ea6a70458b",
+      "new_copy_sha256": "457df35e13527281462bd71b604408628db528848a52cdf8e2612bdf3faf5d85",
+      "words": 37,
+      "budget": 52
+    },
+    "W13-P10": {
+      "kind": "matchup",
+      "prior_copy_sha256": "d873fee34873424c09a06ef6af6b914951ca805a7afbe6500fad33a440467c8c",
+      "new_copy_sha256": "e2513c1df2f5c3f2676eadecf44bae7dcfc2cf9265b4bcdf54cde8ac705c487c",
+      "words": 37,
+      "budget": 40
+    },
+    "W13-P11": {
+      "kind": "matchup",
+      "prior_copy_sha256": "507645a50f09819b993216e77ae76f0e49a0e08b5be33002720f2726a7bbf181",
+      "new_copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+      "words": 38,
+      "budget": 42
+    },
+    "W13-P12": {
+      "kind": "matchup",
+      "prior_copy_sha256": "8da8150dfb74f7e5f768010339ad2a40e5caf67644f0bcfd79a1011a3995e455",
+      "new_copy_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+      "words": 35,
+      "budget": 54
+    },
+    "W13-P13": {
+      "kind": "matchup",
+      "prior_copy_sha256": "1caf108c89868da16de3826b1ac1acb08745c4f97a44e4984d3d0ea9b246cf75",
+      "new_copy_sha256": "17131829cfb3fbfc7b8957c260c4108539cb9be52eae0a8350633527aeca16b9",
+      "words": 27,
+      "budget": 27
+    },
+    "W13-P14": {
+      "kind": "matchup",
+      "prior_copy_sha256": "933c05e83d60187c308e0dbb1a55ee76a070504759dd0e7886cc45637b19dae0",
+      "new_copy_sha256": "deb2cd76cfc9170c7f1b11e32d2df2860be313f10f46c10854bc2b389a9b5205",
+      "words": 35,
+      "budget": 44
+    },
+    "W13-P15": {
+      "kind": "matchup",
+      "prior_copy_sha256": "c148f5c8933583131144daa32d68adf857f3a1e411fb55fbd5b07109f512f682",
+      "new_copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+      "words": 33,
+      "budget": 42
+    },
+    "W13-P16": {
+      "kind": "matchup",
+      "prior_copy_sha256": "d903466a49587efcb98fc00dc46a7a609e447cb15c30432c6394b63a1c793c74",
+      "new_copy_sha256": "1393aa816907d128340ba4c6c8c3e6ee519bff9cd4f9aab3231648e4fb74374f",
+      "words": 44,
+      "budget": 54
+    },
+    "W13-P17": {
+      "kind": "matchup",
+      "prior_copy_sha256": "fbc1ab53029cf370b6e634f5f101897d21660d607b37f3dce2d99860f58903c3",
+      "new_copy_sha256": "0e4f545ceea4b4e5c867a0b55eed20d355119b104f386313058dcb39da578da2",
+      "words": 27,
+      "budget": 35
+    },
+    "W13-P18": {
+      "kind": "matchup",
+      "prior_copy_sha256": "e511f1fe1f54a072678b595e244770c6349a891259d01293f292ecfd67edfe0b",
+      "new_copy_sha256": "d15dc718dd541aaa692da6f4e738ca09f83be175fb84b3accf8bc1fb52ac9861",
+      "words": 37,
+      "budget": 52
+    },
+    "W13-P19": {
+      "kind": "matchup",
+      "prior_copy_sha256": "4a5c32c414befabfe4742e8a2767f5734b0e5054a573d3fd5de000e9ea3d1719",
+      "new_copy_sha256": "fd9a746d153fc961915466570616adfee2f57aa53880b7ceb3062f216c0a0020",
+      "words": 38,
+      "budget": 44
+    },
+    "W13-P20": {
+      "kind": "matchup",
+      "prior_copy_sha256": "c77d337087c24d703a0f34e01d01ec6498bf5486c3a17c20bf00d8fdd57ab2c0",
+      "new_copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+      "words": 38,
+      "budget": 40
+    },
+    "W13-P21": {
+      "kind": "matchup",
+      "prior_copy_sha256": "65ef5ee50854cb120c3f7ca52cb572e14ecaa7a20eef15be1cde431f26d304e5",
+      "new_copy_sha256": "8954ca949ebfde40a7a2921c7de9ba0fb4c8b87f3307b68da335c03a495b9157",
+      "words": 39,
+      "budget": 55
+    },
+    "W13-P22": {
+      "kind": "matchup",
+      "prior_copy_sha256": "b0e53b7a28d4b63c9be38449489ea4ce1e7b1ba3b161b733a4d4d0e3ede35ce7",
+      "new_copy_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+      "words": 21,
+      "budget": 24
+    },
+    "W13-P23": {
+      "kind": "matchup",
+      "prior_copy_sha256": "fc4f077784d9acabdbb543ccb772c66cfb3efa16f82c93357542ec2675a28f77",
+      "new_copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+      "words": 35,
+      "budget": 43
+    },
+    "W13-P24": {
+      "kind": "matchup",
+      "prior_copy_sha256": "7f0ec6a54718986532db0053a26f6d6c216df7e4d8e325dbab22b9be7ad40e0b",
+      "new_copy_sha256": "91e5f0b9991b8f6ea8ca2a98133dc15ab54db614686c972a56d60b1c783f1460",
+      "words": 33,
+      "budget": 40
+    },
+    "W13-P25": {
+      "kind": "matchup",
+      "prior_copy_sha256": "bcc0ba2362c41497d040beeefde6c68c6192bb9e693fb8f31aadb55c6d8f74b7",
+      "new_copy_sha256": "068567295cbe0d01f04410362f838dd9f57d9b10ef2c74d7af3fd4cb09db0da2",
+      "words": 28,
+      "budget": 43
+    },
+    "W13-P26": {
+      "kind": "matchup",
+      "prior_copy_sha256": "247c353e58b83b582370cbd9f21ee2a9170eb361e84696451850c9abd99fac6b",
+      "new_copy_sha256": "cff86a1d78a49fe86a3d211104555cffadda53871a2de3ef7b7ed8b07ba97ff8",
+      "words": 19,
+      "budget": 25
+    },
+    "W13-P27": {
+      "kind": "matchup",
+      "prior_copy_sha256": "9fd6f6325ffb3cba949f05cd81a0da372fd9fefb37c0b12575a048089ce8050b",
+      "new_copy_sha256": "3081045b74caf7fb526d757972b349bbd4e375d0ba3d841b9781f368c1ede3e7",
+      "words": 34,
+      "budget": 44
+    },
+    "W13-P28": {
+      "kind": "matchup",
+      "prior_copy_sha256": "57fc225645d6dbef02853ab0cd2c3d4fc2bf8ad352690304a9c376bac14ffbfa",
+      "new_copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+      "words": 33,
+      "budget": 35
+    },
+    "W13-P29": {
+      "kind": "matchup",
+      "prior_copy_sha256": "f0b1c029521b4021b5ce27c93c5477b1edaa13dd534c3a1888a884c7c4252e83",
+      "new_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+      "words": 29,
+      "budget": 34
+    },
+    "W13-P02": {
+      "kind": "support",
+      "prior_copy_sha256": "c2e26dc5515df9acb5845d8bc6ea98ee3fbeda8c7b2185ea7d31cbd655a402d2",
+      "new_copy_sha256": "bd023422ea66ddc256a49d1470c5030628866adaf923fd167c526d9e17da73ee",
+      "words": 65,
+      "budget": 90
+    },
+    "W13-P30": {
+      "kind": "support",
+      "prior_copy_sha256": "82e1cc9f267f4fb14b477867a82cb07b6b865d8b14d7d44c4536ac3572ace6fa",
+      "new_copy_sha256": "5a56911852c825ace6efd0c0e8dc50f26110f2e9dc4b811485869a246c8a534a",
+      "words": 55,
+      "budget": 90
+    },
+    "W13-P31": {
+      "kind": "support",
+      "prior_copy_sha256": "f3faa64a135766f461e865ded8d8f4dc1a14ec19e32a20a01d835b1ae83e324e",
+      "new_copy_sha256": "3fb5192f381381846cae9e37a4a298c0bd568bae860c3278b16c257bb67ec596",
+      "words": 47,
+      "budget": 120
+    },
+    "W13-P32": {
+      "kind": "support",
+      "prior_copy_sha256": "4b9277dd42c569537327feb9c9f6ab9e9c510676560f52f45211a1d607e48107",
+      "new_copy_sha256": "a961c8cc6ec23923528e42784d992d11b57bbb7bf4d42346a08428293409ea7c",
+      "words": 42,
+      "budget": 120
+    },
+    "W13-P34": {
+      "kind": "support",
+      "prior_copy_sha256": "026815a8325b68c44073b9bbc00e8654b296aee6e4da87825adf56904f178ae6",
+      "new_copy_sha256": "18f837318841357e65bf9e504c56c94a92774e565b78dc8c3921ad1401df8e5f",
+      "words": 40,
+      "budget": 90
+    },
+    "W13-P35": {
+      "kind": "support",
+      "prior_copy_sha256": "6384edb731d9eec82f795bcd2fb73c8edee24ce0b794cde7bbe716ca2a0ad7f3",
+      "new_copy_sha256": "0a087c01a846f11e137b898891a73a992ebdcaba865cfef2af3ebc4b1f471b66",
+      "words": 60,
+      "budget": 90
+    },
+    "W13-P37": {
+      "kind": "support",
+      "prior_copy_sha256": "f59e086b3eaf517cccfdb335c65420cf01a2f6cd3607be717b2da98304ac6c71",
+      "new_copy_sha256": "8bf54da9e841319b055cbe96ae33e95c505f7e1a5626c8ef24b986afcf26ffdf",
+      "words": 64,
+      "budget": 90
+    }
+  },
+  "consultations": {
+    "actual_local_creative_director_requests": 9,
+    "actual_local_production_lens_requests": 6,
+    "valid_structured_visual_responses": 6,
+    "model": "Gemma3:4b, Ollama on authorized Mac",
+    "creative_dispositions": "Retain family restoration, street geography and ripple motif. Reject invented ten-foot slip, fake tool receipt, football player as archive character, hand-up as plea, refuse-filled briefcase, boat near-miss, Slob horse identity, unsupported dismissal of verified Monday swing and owner Book closure, incorrect fixture suggestions. Closer response truncated.",
+    "visual_dispositions": "Retain fixed counter/street geography, integrated centaur anatomy, tree restoration, chair/hand staging, briefcase placement, one exact vessel. Reject all claims of actual observed camera stability, seamless frame rate, actor performance or raster inspection; these were previsualization only.",
+    "no_external_human_consultation_or_independent_approval": true
+  },
+  "remaining": [
+    "authorized independent Steward/Fact Lock",
+    "independent literary acceptance",
+    "original primary reference recovery and actual provider mounts",
+    "Atlas and technology authorization",
+    "final registered render authority",
+    "actual native cinematic PNGs and raster/mobile QA"
+  ],
+  "fresh_player_recheck": {
+    "source": "Authenticated Flaim ESPN six Week 13 player-detail reads on Dec 8; all 12 starter totals match; 27 named player lines and starter/bench status checked against expanded copy. All ten Slob starters verified >=10.00. No scoring-time claim except retained dated Monday Red evidence."
+  }
+}

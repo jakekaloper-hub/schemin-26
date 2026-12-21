@@ -1,0 +1,2396 @@
+{
+  "status": "PROVISIONAL_NORMALIZED_FLAIM_EVIDENCE_NOT_FACT_LOCK",
+  "source": "Authenticated Flaim ESPN 1417621 / season 2026 / current session December 2 2026",
+  "scope": "Weeks 1–14; results 1–12; current lineup projections 13–14; no raw ESPN payload or steward signoff",
+  "assumptions": "7 playoff spots; three division winners take top 3, then best win record; ties in final win record treated as any order, including division winners. Exactly 4096 binary game outcome combinations; no actual tied future games modeled. Conservative rank envelope, NOT probabilities or FFHub output. Arbitrary tied-rank permutations overapproximate ESPN head-to-head rules; possible does not prove legal qualification. User's recorded league format, prior verified league schedule H2H_RECORD; no independent final tiebreak validation.",
+  "divisions": [
+    [
+      1,
+      5,
+      6,
+      10
+    ],
+    [
+      2,
+      3,
+      7,
+      12
+    ],
+    [
+      4,
+      8,
+      9,
+      11
+    ]
+  ],
+  "checks": [
+    {
+      "name": "72 finals; 12 future fixtures",
+      "pass": true
+    },
+    {
+      "name": "Every team appears once per week",
+      "pass": true
+    },
+    {
+      "name": "All records and PF/PA reconcile",
+      "pass": true
+    },
+    {
+      "name": "W13 repeats W2; W14 repeats W3",
+      "pass": true
+    },
+    {
+      "name": "Each win/loss conditional partition sums to 2048",
+      "pass": true
+    }
+  ],
+  "standings": [
+    {
+      "team_id": 8,
+      "team_name": "His Majesty's Blood",
+      "seed": 1,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1843.29,
+      "points_against": 1611.5
+    },
+    {
+      "team_id": 3,
+      "team_name": "Slob on my Dobb",
+      "seed": 2,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1894.09,
+      "points_against": 1670.59
+    },
+    {
+      "team_id": 5,
+      "team_name": "D0nkey K0ng",
+      "seed": 3,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1658.61,
+      "points_against": 1599.11
+    },
+    {
+      "team_id": 12,
+      "team_name": "Dr. Duckhook",
+      "seed": 4,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1833.6,
+      "points_against": 1788.55
+    },
+    {
+      "team_id": 11,
+      "team_name": "Seven Deadly Chins",
+      "seed": 5,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1618.54,
+      "points_against": 1510.42
+    },
+    {
+      "team_id": 6,
+      "team_name": "Three Dreaded Snake",
+      "seed": 6,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "points_for": 1573.95,
+      "points_against": 1615.6
+    },
+    {
+      "team_id": 7,
+      "team_name": "The Chili Cheesers",
+      "seed": 7,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "points_for": 1649.38,
+      "points_against": 1695.3
+    },
+    {
+      "team_id": 9,
+      "team_name": "El Niño",
+      "seed": 8,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "points_for": 1715.17,
+      "points_against": 1638.75
+    },
+    {
+      "team_id": 2,
+      "team_name": "Red Leopards",
+      "seed": 9,
+      "wins": 5,
+      "losses": 7,
+      "ties": 0,
+      "points_for": 1666.43,
+      "points_against": 1680.9
+    },
+    {
+      "team_id": 4,
+      "team_name": "The LLC",
+      "seed": 10,
+      "wins": 4,
+      "losses": 8,
+      "ties": 0,
+      "points_for": 1711.99,
+      "points_against": 1903.57
+    },
+    {
+      "team_id": 1,
+      "team_name": "ObiWan Jacoby",
+      "seed": 11,
+      "wins": 4,
+      "losses": 8,
+      "ties": 0,
+      "points_for": 1567.42,
+      "points_against": 1672.45
+    },
+    {
+      "team_id": 10,
+      "team_name": "Mud Dogs",
+      "seed": 12,
+      "wins": 3,
+      "losses": 9,
+      "ties": 0,
+      "points_for": 1451.23,
+      "points_against": 1796.96
+    }
+  ],
+  "matchups": [
+    {
+      "week": 1,
+      "away": 2,
+      "home": 10,
+      "away_score": 120.86,
+      "home_score": 125.36,
+      "winner": "HOME"
+    },
+    {
+      "week": 1,
+      "away": 11,
+      "home": 12,
+      "away_score": 145.82,
+      "home_score": 147.32,
+      "winner": "HOME"
+    },
+    {
+      "week": 1,
+      "away": 3,
+      "home": 5,
+      "away_score": 134.96,
+      "home_score": 142.7,
+      "winner": "HOME"
+    },
+    {
+      "week": 1,
+      "away": 1,
+      "home": 8,
+      "away_score": 141.7,
+      "home_score": 131.26,
+      "winner": "AWAY"
+    },
+    {
+      "week": 1,
+      "away": 4,
+      "home": 7,
+      "away_score": 122.01,
+      "home_score": 198,
+      "winner": "HOME"
+    },
+    {
+      "week": 1,
+      "away": 6,
+      "home": 9,
+      "away_score": 175.56,
+      "home_score": 144.42,
+      "winner": "AWAY"
+    },
+    {
+      "week": 2,
+      "away": 1,
+      "home": 10,
+      "away_score": 122.91,
+      "home_score": 130.84,
+      "winner": "HOME"
+    },
+    {
+      "week": 2,
+      "away": 5,
+      "home": 6,
+      "away_score": 165.78,
+      "home_score": 95.87,
+      "winner": "AWAY"
+    },
+    {
+      "week": 2,
+      "away": 12,
+      "home": 3,
+      "away_score": 122.97,
+      "home_score": 194.92,
+      "winner": "HOME"
+    },
+    {
+      "week": 2,
+      "away": 2,
+      "home": 7,
+      "away_score": 191.9,
+      "home_score": 100.9,
+      "winner": "AWAY"
+    },
+    {
+      "week": 2,
+      "away": 8,
+      "home": 9,
+      "away_score": 113.52,
+      "home_score": 131.06,
+      "winner": "HOME"
+    },
+    {
+      "week": 2,
+      "away": 4,
+      "home": 11,
+      "away_score": 125.88,
+      "home_score": 135.38,
+      "winner": "HOME"
+    },
+    {
+      "week": 3,
+      "away": 1,
+      "home": 6,
+      "away_score": 136.73,
+      "home_score": 114.5,
+      "winner": "AWAY"
+    },
+    {
+      "week": 3,
+      "away": 5,
+      "home": 10,
+      "away_score": 172.48,
+      "home_score": 126.86,
+      "winner": "AWAY"
+    },
+    {
+      "week": 3,
+      "away": 12,
+      "home": 7,
+      "away_score": 126.16,
+      "home_score": 132.19,
+      "winner": "HOME"
+    },
+    {
+      "week": 3,
+      "away": 2,
+      "home": 3,
+      "away_score": 158.44,
+      "home_score": 141.86,
+      "winner": "AWAY"
+    },
+    {
+      "week": 3,
+      "away": 8,
+      "home": 11,
+      "away_score": 136,
+      "home_score": 125.54,
+      "winner": "AWAY"
+    },
+    {
+      "week": 3,
+      "away": 4,
+      "home": 9,
+      "away_score": 147.43,
+      "home_score": 114.62,
+      "winner": "AWAY"
+    },
+    {
+      "week": 4,
+      "away": 1,
+      "home": 5,
+      "away_score": 157.33,
+      "home_score": 139.67,
+      "winner": "AWAY"
+    },
+    {
+      "week": 4,
+      "away": 6,
+      "home": 10,
+      "away_score": 149.84,
+      "home_score": 126.98,
+      "winner": "AWAY"
+    },
+    {
+      "week": 4,
+      "away": 12,
+      "home": 2,
+      "away_score": 128.36,
+      "home_score": 164.08,
+      "winner": "HOME"
+    },
+    {
+      "week": 4,
+      "away": 7,
+      "home": 3,
+      "away_score": 139.96,
+      "home_score": 190.72,
+      "winner": "HOME"
+    },
+    {
+      "week": 4,
+      "away": 8,
+      "home": 4,
+      "away_score": 177.32,
+      "home_score": 138.87,
+      "winner": "AWAY"
+    },
+    {
+      "week": 4,
+      "away": 11,
+      "home": 9,
+      "away_score": 106.2,
+      "home_score": 170.62,
+      "winner": "HOME"
+    },
+    {
+      "week": 5,
+      "away": 5,
+      "home": 12,
+      "away_score": 141.44,
+      "home_score": 184.91,
+      "winner": "HOME"
+    },
+    {
+      "week": 5,
+      "away": 9,
+      "home": 7,
+      "away_score": 156.7,
+      "home_score": 183.53,
+      "winner": "HOME"
+    },
+    {
+      "week": 5,
+      "away": 1,
+      "home": 2,
+      "away_score": 154.42,
+      "home_score": 110.42,
+      "winner": "AWAY"
+    },
+    {
+      "week": 5,
+      "away": 11,
+      "home": 3,
+      "away_score": 170.46,
+      "home_score": 134.7,
+      "winner": "AWAY"
+    },
+    {
+      "week": 5,
+      "away": 8,
+      "home": 6,
+      "away_score": 113.45,
+      "home_score": 85.34,
+      "winner": "AWAY"
+    },
+    {
+      "week": 5,
+      "away": 4,
+      "home": 10,
+      "away_score": 193.73,
+      "home_score": 127.09,
+      "winner": "AWAY"
+    },
+    {
+      "week": 6,
+      "away": 5,
+      "home": 2,
+      "away_score": 118.96,
+      "home_score": 108.08,
+      "winner": "AWAY"
+    },
+    {
+      "week": 6,
+      "away": 9,
+      "home": 12,
+      "away_score": 119.86,
+      "home_score": 132.4,
+      "winner": "HOME"
+    },
+    {
+      "week": 6,
+      "away": 1,
+      "home": 3,
+      "away_score": 123.38,
+      "home_score": 143.7,
+      "winner": "HOME"
+    },
+    {
+      "week": 6,
+      "away": 11,
+      "home": 7,
+      "away_score": 131.78,
+      "home_score": 125.24,
+      "winner": "AWAY"
+    },
+    {
+      "week": 6,
+      "away": 8,
+      "home": 10,
+      "away_score": 136.92,
+      "home_score": 136.8,
+      "winner": "AWAY"
+    },
+    {
+      "week": 6,
+      "away": 4,
+      "home": 6,
+      "away_score": 137.69,
+      "home_score": 138.06,
+      "winner": "HOME"
+    },
+    {
+      "week": 7,
+      "away": 12,
+      "home": 6,
+      "away_score": 141.74,
+      "home_score": 141.42,
+      "winner": "AWAY"
+    },
+    {
+      "week": 7,
+      "away": 9,
+      "home": 5,
+      "away_score": 133.75,
+      "home_score": 122.67,
+      "winner": "AWAY"
+    },
+    {
+      "week": 7,
+      "away": 11,
+      "home": 1,
+      "away_score": 116.6,
+      "home_score": 94.75,
+      "winner": "AWAY"
+    },
+    {
+      "week": 7,
+      "away": 7,
+      "home": 10,
+      "away_score": 134.92,
+      "home_score": 108.72,
+      "winner": "AWAY"
+    },
+    {
+      "week": 7,
+      "away": 8,
+      "home": 2,
+      "away_score": 137.02,
+      "home_score": 148.53,
+      "winner": "HOME"
+    },
+    {
+      "week": 7,
+      "away": 4,
+      "home": 3,
+      "away_score": 111.21,
+      "home_score": 155.92,
+      "winner": "HOME"
+    },
+    {
+      "week": 8,
+      "away": 12,
+      "home": 10,
+      "away_score": 174.06,
+      "home_score": 100.88,
+      "winner": "AWAY"
+    },
+    {
+      "week": 8,
+      "away": 9,
+      "home": 1,
+      "away_score": 164.38,
+      "home_score": 142.3,
+      "winner": "AWAY"
+    },
+    {
+      "week": 8,
+      "away": 11,
+      "home": 5,
+      "away_score": 166.44,
+      "home_score": 92.75,
+      "winner": "AWAY"
+    },
+    {
+      "week": 8,
+      "away": 7,
+      "home": 6,
+      "away_score": 123.51,
+      "home_score": 136.53,
+      "winner": "HOME"
+    },
+    {
+      "week": 8,
+      "away": 8,
+      "home": 3,
+      "away_score": 162.62,
+      "home_score": 158.26,
+      "winner": "AWAY"
+    },
+    {
+      "week": 8,
+      "away": 4,
+      "home": 2,
+      "away_score": 138.58,
+      "home_score": 135.8,
+      "winner": "AWAY"
+    },
+    {
+      "week": 9,
+      "away": 9,
+      "home": 10,
+      "away_score": 125.54,
+      "home_score": 84.2,
+      "winner": "AWAY"
+    },
+    {
+      "week": 9,
+      "away": 1,
+      "home": 12,
+      "away_score": 144.46,
+      "home_score": 166.56,
+      "winner": "HOME"
+    },
+    {
+      "week": 9,
+      "away": 11,
+      "home": 2,
+      "away_score": 112.18,
+      "home_score": 118.58,
+      "winner": "HOME"
+    },
+    {
+      "week": 9,
+      "away": 8,
+      "home": 7,
+      "away_score": 135.08,
+      "home_score": 152.84,
+      "winner": "HOME"
+    },
+    {
+      "week": 9,
+      "away": 4,
+      "home": 5,
+      "away_score": 129.89,
+      "home_score": 158.7,
+      "winner": "HOME"
+    },
+    {
+      "week": 9,
+      "away": 6,
+      "home": 3,
+      "away_score": 159.56,
+      "home_score": 165.66,
+      "winner": "HOME"
+    },
+    {
+      "week": 10,
+      "away": 5,
+      "home": 7,
+      "away_score": 156.67,
+      "home_score": 93.7,
+      "winner": "AWAY"
+    },
+    {
+      "week": 10,
+      "away": 9,
+      "home": 2,
+      "away_score": 189.08,
+      "home_score": 147.82,
+      "winner": "AWAY"
+    },
+    {
+      "week": 10,
+      "away": 11,
+      "home": 6,
+      "away_score": 146.22,
+      "home_score": 82.78,
+      "winner": "AWAY"
+    },
+    {
+      "week": 10,
+      "away": 3,
+      "home": 10,
+      "away_score": 179.29,
+      "home_score": 113.62,
+      "winner": "AWAY"
+    },
+    {
+      "week": 10,
+      "away": 8,
+      "home": 12,
+      "away_score": 208.76,
+      "home_score": 127.67,
+      "winner": "AWAY"
+    },
+    {
+      "week": 10,
+      "away": 4,
+      "home": 1,
+      "away_score": 203.96,
+      "home_score": 166.53,
+      "winner": "AWAY"
+    },
+    {
+      "week": 11,
+      "away": 9,
+      "home": 3,
+      "away_score": 134.6,
+      "home_score": 138.86,
+      "winner": "HOME"
+    },
+    {
+      "week": 11,
+      "away": 2,
+      "home": 6,
+      "away_score": 94.8,
+      "home_score": 125.74,
+      "winner": "HOME"
+    },
+    {
+      "week": 11,
+      "away": 11,
+      "home": 10,
+      "away_score": 117.66,
+      "home_score": 151.26,
+      "winner": "HOME"
+    },
+    {
+      "week": 11,
+      "away": 7,
+      "home": 1,
+      "away_score": 133.52,
+      "home_score": 83.79,
+      "winner": "AWAY"
+    },
+    {
+      "week": 11,
+      "away": 8,
+      "home": 5,
+      "away_score": 168.2,
+      "home_score": 129.75,
+      "winner": "AWAY"
+    },
+    {
+      "week": 11,
+      "away": 4,
+      "home": 12,
+      "away_score": 127.6,
+      "home_score": 173.01,
+      "winner": "HOME"
+    },
+    {
+      "week": 12,
+      "away": 1,
+      "home": 5,
+      "away_score": 99.12,
+      "home_score": 117.04,
+      "winner": "HOME"
+    },
+    {
+      "week": 12,
+      "away": 6,
+      "home": 10,
+      "away_score": 168.75,
+      "home_score": 118.62,
+      "winner": "AWAY"
+    },
+    {
+      "week": 12,
+      "away": 12,
+      "home": 2,
+      "away_score": 208.44,
+      "home_score": 167.12,
+      "winner": "AWAY"
+    },
+    {
+      "week": 12,
+      "away": 7,
+      "home": 3,
+      "away_score": 131.07,
+      "home_score": 155.24,
+      "winner": "HOME"
+    },
+    {
+      "week": 12,
+      "away": 8,
+      "home": 4,
+      "away_score": 223.14,
+      "home_score": 135.14,
+      "winner": "AWAY"
+    },
+    {
+      "week": 12,
+      "away": 11,
+      "home": 9,
+      "away_score": 144.26,
+      "home_score": 130.54,
+      "winner": "AWAY"
+    },
+    {
+      "week": 13,
+      "away": 1,
+      "home": 10,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 107.9220226,
+      "home_projection": 93.59042551
+    },
+    {
+      "week": 13,
+      "away": 5,
+      "home": 6,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 122.15135495,
+      "home_projection": 125.59875644
+    },
+    {
+      "week": 13,
+      "away": 12,
+      "home": 3,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 159.62505334,
+      "home_projection": 159.06424515
+    },
+    {
+      "week": 13,
+      "away": 2,
+      "home": 7,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 144.11131373,
+      "home_projection": 132.57584051
+    },
+    {
+      "week": 13,
+      "away": 8,
+      "home": 9,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 151.23971535,
+      "home_projection": 132.00660194
+    },
+    {
+      "week": 13,
+      "away": 4,
+      "home": 11,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 109.7932839,
+      "home_projection": 133.57926326
+    },
+    {
+      "week": 14,
+      "away": 1,
+      "home": 6,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 106.75793862,
+      "home_projection": 95.84852645
+    },
+    {
+      "week": 14,
+      "away": 5,
+      "home": 10,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 73.21310565,
+      "home_projection": 131.54796862
+    },
+    {
+      "week": 14,
+      "away": 12,
+      "home": 7,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 166.81862104,
+      "home_projection": 130.96614674
+    },
+    {
+      "week": 14,
+      "away": 2,
+      "home": 3,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 141.82268308,
+      "home_projection": 123.79077565
+    },
+    {
+      "week": 14,
+      "away": 8,
+      "home": 11,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 146.82378699,
+      "home_projection": 138.22014051
+    },
+    {
+      "week": 14,
+      "away": 4,
+      "home": 9,
+      "away_score": 0,
+      "home_score": 0,
+      "winner": "UNDECIDED",
+      "away_projection": 143.19600739,
+      "home_projection": 112.84884367
+    }
+  ],
+  "teams": [
+    {
+      "team_id": 8,
+      "team_name": "His Majesty's Blood",
+      "seed": 1,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1843.29,
+      "points_against": 1611.5,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 1,
+          "score": 131.26,
+          "against": 141.7,
+          "result": "L"
+        },
+        {
+          "week": 2,
+          "opponent": 9,
+          "score": 113.52,
+          "against": 131.06,
+          "result": "L"
+        },
+        {
+          "week": 3,
+          "opponent": 11,
+          "score": 136,
+          "against": 125.54,
+          "result": "W"
+        },
+        {
+          "week": 4,
+          "opponent": 4,
+          "score": 177.32,
+          "against": 138.87,
+          "result": "W"
+        },
+        {
+          "week": 5,
+          "opponent": 6,
+          "score": 113.45,
+          "against": 85.34,
+          "result": "W"
+        },
+        {
+          "week": 6,
+          "opponent": 10,
+          "score": 136.92,
+          "against": 136.8,
+          "result": "W"
+        },
+        {
+          "week": 7,
+          "opponent": 2,
+          "score": 137.02,
+          "against": 148.53,
+          "result": "L"
+        },
+        {
+          "week": 8,
+          "opponent": 3,
+          "score": 162.62,
+          "against": 158.26,
+          "result": "W"
+        },
+        {
+          "week": 9,
+          "opponent": 7,
+          "score": 135.08,
+          "against": 152.84,
+          "result": "L"
+        },
+        {
+          "week": 10,
+          "opponent": 12,
+          "score": 208.76,
+          "against": 127.67,
+          "result": "W"
+        },
+        {
+          "week": 11,
+          "opponent": 5,
+          "score": 168.2,
+          "against": 129.75,
+          "result": "W"
+        },
+        {
+          "week": 12,
+          "opponent": 4,
+          "score": 223.14,
+          "against": 135.14,
+          "result": "W"
+        }
+      ],
+      "form": "LLWWWWLWLWWW",
+      "last_four": "LWWW",
+      "season_high": {
+        "week": 12,
+        "opponent": 4,
+        "score": 223.14,
+        "against": 135.14,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 5,
+        "opponent": 6,
+        "score": 113.45,
+        "against": 85.34,
+        "result": "W"
+      },
+      "last_four_average": 183.79
+    },
+    {
+      "team_id": 3,
+      "team_name": "Slob on my Dobb",
+      "seed": 2,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1894.09,
+      "points_against": 1670.59,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 5,
+          "score": 134.96,
+          "against": 142.7,
+          "result": "L"
+        },
+        {
+          "week": 2,
+          "opponent": 12,
+          "score": 194.92,
+          "against": 122.97,
+          "result": "W"
+        },
+        {
+          "week": 3,
+          "opponent": 2,
+          "score": 141.86,
+          "against": 158.44,
+          "result": "L"
+        },
+        {
+          "week": 4,
+          "opponent": 7,
+          "score": 190.72,
+          "against": 139.96,
+          "result": "W"
+        },
+        {
+          "week": 5,
+          "opponent": 11,
+          "score": 134.7,
+          "against": 170.46,
+          "result": "L"
+        },
+        {
+          "week": 6,
+          "opponent": 1,
+          "score": 143.7,
+          "against": 123.38,
+          "result": "W"
+        },
+        {
+          "week": 7,
+          "opponent": 4,
+          "score": 155.92,
+          "against": 111.21,
+          "result": "W"
+        },
+        {
+          "week": 8,
+          "opponent": 8,
+          "score": 158.26,
+          "against": 162.62,
+          "result": "L"
+        },
+        {
+          "week": 9,
+          "opponent": 6,
+          "score": 165.66,
+          "against": 159.56,
+          "result": "W"
+        },
+        {
+          "week": 10,
+          "opponent": 10,
+          "score": 179.29,
+          "against": 113.62,
+          "result": "W"
+        },
+        {
+          "week": 11,
+          "opponent": 9,
+          "score": 138.86,
+          "against": 134.6,
+          "result": "W"
+        },
+        {
+          "week": 12,
+          "opponent": 7,
+          "score": 155.24,
+          "against": 131.07,
+          "result": "W"
+        }
+      ],
+      "form": "LWLWLWWLWWWW",
+      "last_four": "WWWW",
+      "season_high": {
+        "week": 2,
+        "opponent": 12,
+        "score": 194.92,
+        "against": 122.97,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 5,
+        "opponent": 11,
+        "score": 134.7,
+        "against": 170.46,
+        "result": "L"
+      },
+      "last_four_average": 159.76
+    },
+    {
+      "team_id": 5,
+      "team_name": "D0nkey K0ng",
+      "seed": 3,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1658.61,
+      "points_against": 1599.11,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 3,
+          "score": 142.7,
+          "against": 134.96,
+          "result": "W"
+        },
+        {
+          "week": 2,
+          "opponent": 6,
+          "score": 165.78,
+          "against": 95.87,
+          "result": "W"
+        },
+        {
+          "week": 3,
+          "opponent": 10,
+          "score": 172.48,
+          "against": 126.86,
+          "result": "W"
+        },
+        {
+          "week": 4,
+          "opponent": 1,
+          "score": 139.67,
+          "against": 157.33,
+          "result": "L"
+        },
+        {
+          "week": 5,
+          "opponent": 12,
+          "score": 141.44,
+          "against": 184.91,
+          "result": "L"
+        },
+        {
+          "week": 6,
+          "opponent": 2,
+          "score": 118.96,
+          "against": 108.08,
+          "result": "W"
+        },
+        {
+          "week": 7,
+          "opponent": 9,
+          "score": 122.67,
+          "against": 133.75,
+          "result": "L"
+        },
+        {
+          "week": 8,
+          "opponent": 11,
+          "score": 92.75,
+          "against": 166.44,
+          "result": "L"
+        },
+        {
+          "week": 9,
+          "opponent": 4,
+          "score": 158.7,
+          "against": 129.89,
+          "result": "W"
+        },
+        {
+          "week": 10,
+          "opponent": 7,
+          "score": 156.67,
+          "against": 93.7,
+          "result": "W"
+        },
+        {
+          "week": 11,
+          "opponent": 8,
+          "score": 129.75,
+          "against": 168.2,
+          "result": "L"
+        },
+        {
+          "week": 12,
+          "opponent": 1,
+          "score": 117.04,
+          "against": 99.12,
+          "result": "W"
+        }
+      ],
+      "form": "WWWLLWLLWWLW",
+      "last_four": "WWLW",
+      "season_high": {
+        "week": 3,
+        "opponent": 10,
+        "score": 172.48,
+        "against": 126.86,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 8,
+        "opponent": 11,
+        "score": 92.75,
+        "against": 166.44,
+        "result": "L"
+      },
+      "last_four_average": 140.54
+    },
+    {
+      "team_id": 12,
+      "team_name": "Dr. Duckhook",
+      "seed": 4,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1833.6,
+      "points_against": 1788.55,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 11,
+          "score": 147.32,
+          "against": 145.82,
+          "result": "W"
+        },
+        {
+          "week": 2,
+          "opponent": 3,
+          "score": 122.97,
+          "against": 194.92,
+          "result": "L"
+        },
+        {
+          "week": 3,
+          "opponent": 7,
+          "score": 126.16,
+          "against": 132.19,
+          "result": "L"
+        },
+        {
+          "week": 4,
+          "opponent": 2,
+          "score": 128.36,
+          "against": 164.08,
+          "result": "L"
+        },
+        {
+          "week": 5,
+          "opponent": 5,
+          "score": 184.91,
+          "against": 141.44,
+          "result": "W"
+        },
+        {
+          "week": 6,
+          "opponent": 9,
+          "score": 132.4,
+          "against": 119.86,
+          "result": "W"
+        },
+        {
+          "week": 7,
+          "opponent": 6,
+          "score": 141.74,
+          "against": 141.42,
+          "result": "W"
+        },
+        {
+          "week": 8,
+          "opponent": 10,
+          "score": 174.06,
+          "against": 100.88,
+          "result": "W"
+        },
+        {
+          "week": 9,
+          "opponent": 1,
+          "score": 166.56,
+          "against": 144.46,
+          "result": "W"
+        },
+        {
+          "week": 10,
+          "opponent": 8,
+          "score": 127.67,
+          "against": 208.76,
+          "result": "L"
+        },
+        {
+          "week": 11,
+          "opponent": 4,
+          "score": 173.01,
+          "against": 127.6,
+          "result": "W"
+        },
+        {
+          "week": 12,
+          "opponent": 2,
+          "score": 208.44,
+          "against": 167.12,
+          "result": "W"
+        }
+      ],
+      "form": "WLLLWWWWWLWW",
+      "last_four": "WLWW",
+      "season_high": {
+        "week": 12,
+        "opponent": 2,
+        "score": 208.44,
+        "against": 167.12,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 2,
+        "opponent": 3,
+        "score": 122.97,
+        "against": 194.92,
+        "result": "L"
+      },
+      "last_four_average": 168.92
+    },
+    {
+      "team_id": 11,
+      "team_name": "Seven Deadly Chins",
+      "seed": 5,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1618.54,
+      "points_against": 1510.42,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 12,
+          "score": 145.82,
+          "against": 147.32,
+          "result": "L"
+        },
+        {
+          "week": 2,
+          "opponent": 4,
+          "score": 135.38,
+          "against": 125.88,
+          "result": "W"
+        },
+        {
+          "week": 3,
+          "opponent": 8,
+          "score": 125.54,
+          "against": 136,
+          "result": "L"
+        },
+        {
+          "week": 4,
+          "opponent": 9,
+          "score": 106.2,
+          "against": 170.62,
+          "result": "L"
+        },
+        {
+          "week": 5,
+          "opponent": 3,
+          "score": 170.46,
+          "against": 134.7,
+          "result": "W"
+        },
+        {
+          "week": 6,
+          "opponent": 7,
+          "score": 131.78,
+          "against": 125.24,
+          "result": "W"
+        },
+        {
+          "week": 7,
+          "opponent": 1,
+          "score": 116.6,
+          "against": 94.75,
+          "result": "W"
+        },
+        {
+          "week": 8,
+          "opponent": 5,
+          "score": 166.44,
+          "against": 92.75,
+          "result": "W"
+        },
+        {
+          "week": 9,
+          "opponent": 2,
+          "score": 112.18,
+          "against": 118.58,
+          "result": "L"
+        },
+        {
+          "week": 10,
+          "opponent": 6,
+          "score": 146.22,
+          "against": 82.78,
+          "result": "W"
+        },
+        {
+          "week": 11,
+          "opponent": 10,
+          "score": 117.66,
+          "against": 151.26,
+          "result": "L"
+        },
+        {
+          "week": 12,
+          "opponent": 9,
+          "score": 144.26,
+          "against": 130.54,
+          "result": "W"
+        }
+      ],
+      "form": "LWLLWWWWLWLW",
+      "last_four": "LWLW",
+      "season_high": {
+        "week": 5,
+        "opponent": 3,
+        "score": 170.46,
+        "against": 134.7,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 4,
+        "opponent": 9,
+        "score": 106.2,
+        "against": 170.62,
+        "result": "L"
+      },
+      "last_four_average": 130.08
+    },
+    {
+      "team_id": 6,
+      "team_name": "Three Dreaded Snake",
+      "seed": 6,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "points_for": 1573.95,
+      "points_against": 1615.6,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 9,
+          "score": 175.56,
+          "against": 144.42,
+          "result": "W"
+        },
+        {
+          "week": 2,
+          "opponent": 5,
+          "score": 95.87,
+          "against": 165.78,
+          "result": "L"
+        },
+        {
+          "week": 3,
+          "opponent": 1,
+          "score": 114.5,
+          "against": 136.73,
+          "result": "L"
+        },
+        {
+          "week": 4,
+          "opponent": 10,
+          "score": 149.84,
+          "against": 126.98,
+          "result": "W"
+        },
+        {
+          "week": 5,
+          "opponent": 8,
+          "score": 85.34,
+          "against": 113.45,
+          "result": "L"
+        },
+        {
+          "week": 6,
+          "opponent": 4,
+          "score": 138.06,
+          "against": 137.69,
+          "result": "W"
+        },
+        {
+          "week": 7,
+          "opponent": 12,
+          "score": 141.42,
+          "against": 141.74,
+          "result": "L"
+        },
+        {
+          "week": 8,
+          "opponent": 7,
+          "score": 136.53,
+          "against": 123.51,
+          "result": "W"
+        },
+        {
+          "week": 9,
+          "opponent": 3,
+          "score": 159.56,
+          "against": 165.66,
+          "result": "L"
+        },
+        {
+          "week": 10,
+          "opponent": 11,
+          "score": 82.78,
+          "against": 146.22,
+          "result": "L"
+        },
+        {
+          "week": 11,
+          "opponent": 2,
+          "score": 125.74,
+          "against": 94.8,
+          "result": "W"
+        },
+        {
+          "week": 12,
+          "opponent": 10,
+          "score": 168.75,
+          "against": 118.62,
+          "result": "W"
+        }
+      ],
+      "form": "WLLWLWLWLLWW",
+      "last_four": "LLWW",
+      "season_high": {
+        "week": 1,
+        "opponent": 9,
+        "score": 175.56,
+        "against": 144.42,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 10,
+        "opponent": 11,
+        "score": 82.78,
+        "against": 146.22,
+        "result": "L"
+      },
+      "last_four_average": 134.21
+    },
+    {
+      "team_id": 7,
+      "team_name": "The Chili Cheesers",
+      "seed": 7,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "points_for": 1649.38,
+      "points_against": 1695.3,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 4,
+          "score": 198,
+          "against": 122.01,
+          "result": "W"
+        },
+        {
+          "week": 2,
+          "opponent": 2,
+          "score": 100.9,
+          "against": 191.9,
+          "result": "L"
+        },
+        {
+          "week": 3,
+          "opponent": 12,
+          "score": 132.19,
+          "against": 126.16,
+          "result": "W"
+        },
+        {
+          "week": 4,
+          "opponent": 3,
+          "score": 139.96,
+          "against": 190.72,
+          "result": "L"
+        },
+        {
+          "week": 5,
+          "opponent": 9,
+          "score": 183.53,
+          "against": 156.7,
+          "result": "W"
+        },
+        {
+          "week": 6,
+          "opponent": 11,
+          "score": 125.24,
+          "against": 131.78,
+          "result": "L"
+        },
+        {
+          "week": 7,
+          "opponent": 10,
+          "score": 134.92,
+          "against": 108.72,
+          "result": "W"
+        },
+        {
+          "week": 8,
+          "opponent": 6,
+          "score": 123.51,
+          "against": 136.53,
+          "result": "L"
+        },
+        {
+          "week": 9,
+          "opponent": 8,
+          "score": 152.84,
+          "against": 135.08,
+          "result": "W"
+        },
+        {
+          "week": 10,
+          "opponent": 5,
+          "score": 93.7,
+          "against": 156.67,
+          "result": "L"
+        },
+        {
+          "week": 11,
+          "opponent": 1,
+          "score": 133.52,
+          "against": 83.79,
+          "result": "W"
+        },
+        {
+          "week": 12,
+          "opponent": 3,
+          "score": 131.07,
+          "against": 155.24,
+          "result": "L"
+        }
+      ],
+      "form": "WLWLWLWLWLWL",
+      "last_four": "WLWL",
+      "season_high": {
+        "week": 1,
+        "opponent": 4,
+        "score": 198,
+        "against": 122.01,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 10,
+        "opponent": 5,
+        "score": 93.7,
+        "against": 156.67,
+        "result": "L"
+      },
+      "last_four_average": 127.78
+    },
+    {
+      "team_id": 9,
+      "team_name": "El Niño",
+      "seed": 8,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "points_for": 1715.17,
+      "points_against": 1638.75,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 6,
+          "score": 144.42,
+          "against": 175.56,
+          "result": "L"
+        },
+        {
+          "week": 2,
+          "opponent": 8,
+          "score": 131.06,
+          "against": 113.52,
+          "result": "W"
+        },
+        {
+          "week": 3,
+          "opponent": 4,
+          "score": 114.62,
+          "against": 147.43,
+          "result": "L"
+        },
+        {
+          "week": 4,
+          "opponent": 11,
+          "score": 170.62,
+          "against": 106.2,
+          "result": "W"
+        },
+        {
+          "week": 5,
+          "opponent": 7,
+          "score": 156.7,
+          "against": 183.53,
+          "result": "L"
+        },
+        {
+          "week": 6,
+          "opponent": 12,
+          "score": 119.86,
+          "against": 132.4,
+          "result": "L"
+        },
+        {
+          "week": 7,
+          "opponent": 5,
+          "score": 133.75,
+          "against": 122.67,
+          "result": "W"
+        },
+        {
+          "week": 8,
+          "opponent": 1,
+          "score": 164.38,
+          "against": 142.3,
+          "result": "W"
+        },
+        {
+          "week": 9,
+          "opponent": 10,
+          "score": 125.54,
+          "against": 84.2,
+          "result": "W"
+        },
+        {
+          "week": 10,
+          "opponent": 2,
+          "score": 189.08,
+          "against": 147.82,
+          "result": "W"
+        },
+        {
+          "week": 11,
+          "opponent": 3,
+          "score": 134.6,
+          "against": 138.86,
+          "result": "L"
+        },
+        {
+          "week": 12,
+          "opponent": 11,
+          "score": 130.54,
+          "against": 144.26,
+          "result": "L"
+        }
+      ],
+      "form": "LWLWLLWWWWLL",
+      "last_four": "WWLL",
+      "season_high": {
+        "week": 10,
+        "opponent": 2,
+        "score": 189.08,
+        "against": 147.82,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 3,
+        "opponent": 4,
+        "score": 114.62,
+        "against": 147.43,
+        "result": "L"
+      },
+      "last_four_average": 144.94
+    },
+    {
+      "team_id": 2,
+      "team_name": "Red Leopards",
+      "seed": 9,
+      "wins": 5,
+      "losses": 7,
+      "ties": 0,
+      "points_for": 1666.43,
+      "points_against": 1680.9,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 10,
+          "score": 120.86,
+          "against": 125.36,
+          "result": "L"
+        },
+        {
+          "week": 2,
+          "opponent": 7,
+          "score": 191.9,
+          "against": 100.9,
+          "result": "W"
+        },
+        {
+          "week": 3,
+          "opponent": 3,
+          "score": 158.44,
+          "against": 141.86,
+          "result": "W"
+        },
+        {
+          "week": 4,
+          "opponent": 12,
+          "score": 164.08,
+          "against": 128.36,
+          "result": "W"
+        },
+        {
+          "week": 5,
+          "opponent": 1,
+          "score": 110.42,
+          "against": 154.42,
+          "result": "L"
+        },
+        {
+          "week": 6,
+          "opponent": 5,
+          "score": 108.08,
+          "against": 118.96,
+          "result": "L"
+        },
+        {
+          "week": 7,
+          "opponent": 8,
+          "score": 148.53,
+          "against": 137.02,
+          "result": "W"
+        },
+        {
+          "week": 8,
+          "opponent": 4,
+          "score": 135.8,
+          "against": 138.58,
+          "result": "L"
+        },
+        {
+          "week": 9,
+          "opponent": 11,
+          "score": 118.58,
+          "against": 112.18,
+          "result": "W"
+        },
+        {
+          "week": 10,
+          "opponent": 9,
+          "score": 147.82,
+          "against": 189.08,
+          "result": "L"
+        },
+        {
+          "week": 11,
+          "opponent": 6,
+          "score": 94.8,
+          "against": 125.74,
+          "result": "L"
+        },
+        {
+          "week": 12,
+          "opponent": 12,
+          "score": 167.12,
+          "against": 208.44,
+          "result": "L"
+        }
+      ],
+      "form": "LWWWLLWLWLLL",
+      "last_four": "WLLL",
+      "season_high": {
+        "week": 2,
+        "opponent": 7,
+        "score": 191.9,
+        "against": 100.9,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 11,
+        "opponent": 6,
+        "score": 94.8,
+        "against": 125.74,
+        "result": "L"
+      },
+      "last_four_average": 132.08
+    },
+    {
+      "team_id": 4,
+      "team_name": "The LLC",
+      "seed": 10,
+      "wins": 4,
+      "losses": 8,
+      "ties": 0,
+      "points_for": 1711.99,
+      "points_against": 1903.57,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 7,
+          "score": 122.01,
+          "against": 198,
+          "result": "L"
+        },
+        {
+          "week": 2,
+          "opponent": 11,
+          "score": 125.88,
+          "against": 135.38,
+          "result": "L"
+        },
+        {
+          "week": 3,
+          "opponent": 9,
+          "score": 147.43,
+          "against": 114.62,
+          "result": "W"
+        },
+        {
+          "week": 4,
+          "opponent": 8,
+          "score": 138.87,
+          "against": 177.32,
+          "result": "L"
+        },
+        {
+          "week": 5,
+          "opponent": 10,
+          "score": 193.73,
+          "against": 127.09,
+          "result": "W"
+        },
+        {
+          "week": 6,
+          "opponent": 6,
+          "score": 137.69,
+          "against": 138.06,
+          "result": "L"
+        },
+        {
+          "week": 7,
+          "opponent": 3,
+          "score": 111.21,
+          "against": 155.92,
+          "result": "L"
+        },
+        {
+          "week": 8,
+          "opponent": 2,
+          "score": 138.58,
+          "against": 135.8,
+          "result": "W"
+        },
+        {
+          "week": 9,
+          "opponent": 5,
+          "score": 129.89,
+          "against": 158.7,
+          "result": "L"
+        },
+        {
+          "week": 10,
+          "opponent": 1,
+          "score": 203.96,
+          "against": 166.53,
+          "result": "W"
+        },
+        {
+          "week": 11,
+          "opponent": 12,
+          "score": 127.6,
+          "against": 173.01,
+          "result": "L"
+        },
+        {
+          "week": 12,
+          "opponent": 8,
+          "score": 135.14,
+          "against": 223.14,
+          "result": "L"
+        }
+      ],
+      "form": "LLWLWLLWLWLL",
+      "last_four": "LWLL",
+      "season_high": {
+        "week": 10,
+        "opponent": 1,
+        "score": 203.96,
+        "against": 166.53,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 7,
+        "opponent": 3,
+        "score": 111.21,
+        "against": 155.92,
+        "result": "L"
+      },
+      "last_four_average": 149.15
+    },
+    {
+      "team_id": 1,
+      "team_name": "ObiWan Jacoby",
+      "seed": 11,
+      "wins": 4,
+      "losses": 8,
+      "ties": 0,
+      "points_for": 1567.42,
+      "points_against": 1672.45,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 8,
+          "score": 141.7,
+          "against": 131.26,
+          "result": "W"
+        },
+        {
+          "week": 2,
+          "opponent": 10,
+          "score": 122.91,
+          "against": 130.84,
+          "result": "L"
+        },
+        {
+          "week": 3,
+          "opponent": 6,
+          "score": 136.73,
+          "against": 114.5,
+          "result": "W"
+        },
+        {
+          "week": 4,
+          "opponent": 5,
+          "score": 157.33,
+          "against": 139.67,
+          "result": "W"
+        },
+        {
+          "week": 5,
+          "opponent": 2,
+          "score": 154.42,
+          "against": 110.42,
+          "result": "W"
+        },
+        {
+          "week": 6,
+          "opponent": 3,
+          "score": 123.38,
+          "against": 143.7,
+          "result": "L"
+        },
+        {
+          "week": 7,
+          "opponent": 11,
+          "score": 94.75,
+          "against": 116.6,
+          "result": "L"
+        },
+        {
+          "week": 8,
+          "opponent": 9,
+          "score": 142.3,
+          "against": 164.38,
+          "result": "L"
+        },
+        {
+          "week": 9,
+          "opponent": 12,
+          "score": 144.46,
+          "against": 166.56,
+          "result": "L"
+        },
+        {
+          "week": 10,
+          "opponent": 4,
+          "score": 166.53,
+          "against": 203.96,
+          "result": "L"
+        },
+        {
+          "week": 11,
+          "opponent": 7,
+          "score": 83.79,
+          "against": 133.52,
+          "result": "L"
+        },
+        {
+          "week": 12,
+          "opponent": 5,
+          "score": 99.12,
+          "against": 117.04,
+          "result": "L"
+        }
+      ],
+      "form": "WLWWWLLLLLLL",
+      "last_four": "LLLL",
+      "season_high": {
+        "week": 10,
+        "opponent": 4,
+        "score": 166.53,
+        "against": 203.96,
+        "result": "L"
+      },
+      "season_low": {
+        "week": 11,
+        "opponent": 7,
+        "score": 83.79,
+        "against": 133.52,
+        "result": "L"
+      },
+      "last_four_average": 123.48
+    },
+    {
+      "team_id": 10,
+      "team_name": "Mud Dogs",
+      "seed": 12,
+      "wins": 3,
+      "losses": 9,
+      "ties": 0,
+      "points_for": 1451.23,
+      "points_against": 1796.96,
+      "games": [
+        {
+          "week": 1,
+          "opponent": 2,
+          "score": 125.36,
+          "against": 120.86,
+          "result": "W"
+        },
+        {
+          "week": 2,
+          "opponent": 1,
+          "score": 130.84,
+          "against": 122.91,
+          "result": "W"
+        },
+        {
+          "week": 3,
+          "opponent": 5,
+          "score": 126.86,
+          "against": 172.48,
+          "result": "L"
+        },
+        {
+          "week": 4,
+          "opponent": 6,
+          "score": 126.98,
+          "against": 149.84,
+          "result": "L"
+        },
+        {
+          "week": 5,
+          "opponent": 4,
+          "score": 127.09,
+          "against": 193.73,
+          "result": "L"
+        },
+        {
+          "week": 6,
+          "opponent": 8,
+          "score": 136.8,
+          "against": 136.92,
+          "result": "L"
+        },
+        {
+          "week": 7,
+          "opponent": 7,
+          "score": 108.72,
+          "against": 134.92,
+          "result": "L"
+        },
+        {
+          "week": 8,
+          "opponent": 12,
+          "score": 100.88,
+          "against": 174.06,
+          "result": "L"
+        },
+        {
+          "week": 9,
+          "opponent": 9,
+          "score": 84.2,
+          "against": 125.54,
+          "result": "L"
+        },
+        {
+          "week": 10,
+          "opponent": 3,
+          "score": 113.62,
+          "against": 179.29,
+          "result": "L"
+        },
+        {
+          "week": 11,
+          "opponent": 11,
+          "score": 151.26,
+          "against": 117.66,
+          "result": "W"
+        },
+        {
+          "week": 12,
+          "opponent": 6,
+          "score": 118.62,
+          "against": 168.75,
+          "result": "L"
+        }
+      ],
+      "form": "WWLLLLLLLLWL",
+      "last_four": "LLWL",
+      "season_high": {
+        "week": 11,
+        "opponent": 11,
+        "score": 151.26,
+        "against": 117.66,
+        "result": "W"
+      },
+      "season_low": {
+        "week": 9,
+        "opponent": 9,
+        "score": 84.2,
+        "against": 125.54,
+        "result": "L"
+      },
+      "last_four_average": 116.92
+    }
+  ],
+  "conditional_record_envelopes": {
+    "1": {
+      "win": {
+        "in": 0,
+        "out": 1872,
+        "tie_dependent": 176
+      },
+      "loss": {
+        "in": 0,
+        "out": 2048,
+        "tie_dependent": 0
+      },
+      "rank_min": 6,
+      "rank_max": 12
+    },
+    "2": {
+      "win": {
+        "in": 256,
+        "out": 792,
+        "tie_dependent": 1000
+      },
+      "loss": {
+        "in": 0,
+        "out": 1984,
+        "tie_dependent": 64
+      },
+      "rank_min": 5,
+      "rank_max": 12
+    },
+    "3": {
+      "win": {
+        "in": 2048,
+        "out": 0,
+        "tie_dependent": 0
+      },
+      "loss": {
+        "in": 2042,
+        "out": 0,
+        "tie_dependent": 6
+      },
+      "rank_min": 1,
+      "rank_max": 8
+    },
+    "4": {
+      "win": {
+        "in": 0,
+        "out": 1872,
+        "tie_dependent": 176
+      },
+      "loss": {
+        "in": 0,
+        "out": 2048,
+        "tie_dependent": 0
+      },
+      "rank_min": 6,
+      "rank_max": 12
+    },
+    "5": {
+      "win": {
+        "in": 2048,
+        "out": 0,
+        "tie_dependent": 0
+      },
+      "loss": {
+        "in": 1320,
+        "out": 24,
+        "tie_dependent": 704
+      },
+      "rank_min": 1,
+      "rank_max": 9
+    },
+    "6": {
+      "win": {
+        "in": 1320,
+        "out": 24,
+        "tie_dependent": 704
+      },
+      "loss": {
+        "in": 320,
+        "out": 752,
+        "tie_dependent": 976
+      },
+      "rank_min": 2,
+      "rank_max": 11
+    },
+    "7": {
+      "win": {
+        "in": 1448,
+        "out": 24,
+        "tie_dependent": 576
+      },
+      "loss": {
+        "in": 256,
+        "out": 792,
+        "tie_dependent": 1000
+      },
+      "rank_min": 4,
+      "rank_max": 11
+    },
+    "8": {
+      "win": {
+        "in": 2048,
+        "out": 0,
+        "tie_dependent": 0
+      },
+      "loss": {
+        "in": 2032,
+        "out": 0,
+        "tie_dependent": 16
+      },
+      "rank_min": 1,
+      "rank_max": 8
+    },
+    "9": {
+      "win": {
+        "in": 1320,
+        "out": 24,
+        "tie_dependent": 704
+      },
+      "loss": {
+        "in": 320,
+        "out": 728,
+        "tie_dependent": 1000
+      },
+      "rank_min": 2,
+      "rank_max": 11
+    },
+    "10": {
+      "win": {
+        "in": 0,
+        "out": 2048,
+        "tie_dependent": 0
+      },
+      "loss": {
+        "in": 0,
+        "out": 2048,
+        "tie_dependent": 0
+      },
+      "rank_min": 9,
+      "rank_max": 12
+    },
+    "11": {
+      "win": {
+        "in": 2040,
+        "out": 0,
+        "tie_dependent": 8
+      },
+      "loss": {
+        "in": 1488,
+        "out": 8,
+        "tie_dependent": 552
+      },
+      "rank_min": 1,
+      "rank_max": 9
+    },
+    "12": {
+      "win": {
+        "in": 2048,
+        "out": 0,
+        "tie_dependent": 0
+      },
+      "loss": {
+        "in": 2036,
+        "out": 0,
+        "tie_dependent": 12
+      },
+      "rank_min": 1,
+      "rank_max": 8
+    }
+  }
+}

@@ -1,0 +1,2286 @@
+{
+  "status": "INTERNAL_EDITORIAL_REVIEW_ACCEPTED_37_OF_37__CHARACTER_PRIMARY_AUTHORITY_HELD",
+  "date": "2026-12-08",
+  "commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+  "scope": "Separate Bullpen AI desk review and actual existing structural editorial validators; no authenticated independent release authority, source supersession, or final raster signoff.",
+  "editorial": {
+    "direct_model_passes": 27,
+    "umpire_adjudications_accepted": 10,
+    "structural_review_receipts_passed": 37,
+    "raw_separate_review": {
+      "commission_sha256": "c6465fbba017a6ba355e9b34e3bf5e583a3195c05521a7b7bed5fe7bbc2ceb63",
+      "reviewer": "Bullpen delegated separate local Gemma3:4b editorial model",
+      "scope": "Pre-render independent AI review, not authenticated Umpire or release authority",
+      "groups": [
+        {
+          "group": "Opening",
+          "valid": true,
+          "reviews": [
+            {
+              "folio_id": "W13-P01",
+              "verdict": "REVISE",
+              "specificity": "Missing context; needs introductory Western rivalry setup.",
+              "voice": "Critical",
+              "pacing": "Slow",
+              "fact_preservation": "N/A",
+              "protected_beat_assessment": "Weak"
+            },
+            {
+              "folio_id": "W13-P02",
+              "verdict": "PASS",
+              "specificity": "Strong setup of remaining stakes and competitive landscape.",
+              "voice": "Neutral",
+              "pacing": "Good",
+              "fact_preservation": "N/A",
+              "protected_beat_assessment": "Solid"
+            },
+            {
+              "folio_id": "W13-P03",
+              "verdict": "REVISE",
+              "specificity": "Empty folio; requires six-result matrix completion and data.",
+              "voice": "Critical",
+              "pacing": "N/A",
+              "fact_preservation": "N/A",
+              "protected_beat_assessment": "Missing"
+            }
+          ],
+          "hashes": {
+            "W13-P01": {
+              "manuscript_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
+              "copy_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
+              "intent_sha256": "5fe050c0e3b36c337b4e3aec1f20c5aa9c2a6418020f92e3071628c180fdccdf",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P02": {
+              "manuscript_sha256": "bd023422ea66ddc256a49d1470c5030628866adaf923fd167c526d9e17da73ee",
+              "copy_sha256": "bd023422ea66ddc256a49d1470c5030628866adaf923fd167c526d9e17da73ee",
+              "intent_sha256": "0130ac7fc7d1e3c8eeb5f7b818a16d0a20fef9aa369d3126b46230ebba7becf7",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P03": {
+              "manuscript_sha256": "404802e6c331fa2465098e275417dd0fe99686d300647bc2e7f1e172e20514ce",
+              "copy_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "intent_sha256": "da5806b01cf4ba60eff9a5bb58c0f940c1e7c0616d7fb851f535b198b5c6273c",
+              "data_sha256": "5884b2fca01293a615c5e1e62c9b55a49595e28d897040a0fea78ad9d804d609"
+            }
+          }
+        },
+        {
+          "group": "Western",
+          "valid": true,
+          "reviews": [
+            {
+              "folio_id": "W13-P04",
+              "verdict": "PASS",
+              "specificity": "Establishes setting, food motif, and initial conflict. Clear, evocative language.",
+              "voice": "Editorial",
+              "pacing": "Good, slow build.",
+              "fact_preservation": "None - purely narrative.",
+              "protected_beat_assessment": "Strong - establishes core conflict."
+            },
+            {
+              "folio_id": "W13-P05",
+              "verdict": "PASS",
+              "specificity": "Introduces Red's perspective, 91-point loss, and motivation. Good characterization.",
+              "voice": "Editorial",
+              "pacing": "Effective - contrasting viewpoints.",
+              "fact_preservation": "None - narrative device.",
+              "protected_beat_assessment": "Solid - establishes Red's history."
+            },
+            {
+              "folio_id": "W13-P06",
+              "verdict": "PASS",
+              "specificity": "Red's focus on reputation vs. result; strong visual description.",
+              "voice": "Editorial",
+              "pacing": "Well-paced - builds tension.",
+              "fact_preservation": "None - character-driven.",
+              "protected_beat_assessment": "Good - reinforces Red's strategic thinking."
+            },
+            {
+              "folio_id": "W13-P07",
+              "verdict": "PASS",
+              "specificity": "Banter exchange, establishing rivalry and shared geography.  Good dialogue.",
+              "voice": "Editorial",
+              "pacing": "Natural - realistic interaction.",
+              "fact_preservation": "None - character interaction.",
+              "protected_beat_assessment": "Excellent - key scene for character development."
+            },
+            {
+              "folio_id": "W13-P08",
+              "verdict": "PASS",
+              "specificity": "Escalation of conflict - crockery breaking, sign falling.  Visual impact.",
+              "voice": "Editorial",
+              "pacing": "Dynamic - builds suspense.",
+              "fact_preservation": "None - dramatic device.",
+              "protected_beat_assessment": "Strong - heightened stakes."
+            },
+            {
+              "folio_id": "W13-P09",
+              "verdict": "PASS",
+              "specificity": "Chili's shift in intention, Red's recognition.  Strong thematic resonance.",
+              "voice": "Editorial",
+              "pacing": "Well-structured - thematic payoff.",
+              "fact_preservation": "None - thematic development.",
+              "protected_beat_assessment": "Excellent - core thematic resolution."
+            },
+            {
+              "folio_id": "W13-P10",
+              "verdict": "PASS",
+              "specificity": "Defeated-POV payoff, Red's restraint, final exchange. Satisfying conclusion.",
+              "voice": "Editorial",
+              "pacing": "Controlled - clear resolution.",
+              "fact_preservation": "None - narrative closure.",
+              "protected_beat_assessment": "Solid - completes the narrative arc."
+            }
+          ],
+          "hashes": {
+            "W13-P04": {
+              "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+              "copy_sha256": "6a7f0e24f12a0343ccac37d6007cd6ad1bdcbc750acf9e9b9d448be1bf0701c8",
+              "intent_sha256": "cba8a2ed3513ab47c8612000a6a144470c61441a8ab401da1ef0775262d85f84",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P05": {
+              "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+              "copy_sha256": "5a2c5651f2f28069e6c31a8fbbeb214f40125167b68bd615a07dc8f01ccf91c1",
+              "intent_sha256": "3b203b14f361a1536da6d686c59536b8b5ce5e9c310f25a7bfe38f140adf82ac",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P06": {
+              "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+              "copy_sha256": "8df8b5569105550ce25b57f4bef44b9991e09881c33017067cd40e1511529444",
+              "intent_sha256": "9821198a84620b0a92abbcb54bc6346b8be080f0bc0d4d78b6fa84cf48b77358",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P07": {
+              "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+              "copy_sha256": "7f437a82ad3aaf55e011f48ffe8751a8f4d2514a40f76c7409da8d3231d47663",
+              "intent_sha256": "bec5dd6d36e6dd17aeba7ebc1d2e99dd360ee2957ea8bab9577788809e790756",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P08": {
+              "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+              "copy_sha256": "606c2df6e758e3ab37bf1572df3ce22eff1a9223713c7f9f45bd57fd219d54e9",
+              "intent_sha256": "3516c450eba005102f919e8c8419f53eebd3973a05b5b0fd1c5241d18edcbcec",
+              "data_sha256": "d06f4871abb84dba53a264ab73b07bc89687f9b33d144e8568c26d899f48bfe0"
+            },
+            "W13-P09": {
+              "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+              "copy_sha256": "457df35e13527281462bd71b604408628db528848a52cdf8e2612bdf3faf5d85",
+              "intent_sha256": "9c248e8f49234927e31533879f14ad87493ae6cd56955912d62c398a427748c0",
+              "data_sha256": "64989f3f05ebc4d5c3508fa91f393a8ade51f50d8c3745274f6dde596b880612"
+            },
+            "W13-P10": {
+              "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+              "copy_sha256": "e2513c1df2f5c3f2676eadecf44bae7dcfc2cf9265b4bcdf54cde8ac705c487c",
+              "intent_sha256": "abbe2f823e13606fd38d5bd8085ce24a2935b04a9d703a5fc1a36f57ee7c341b",
+              "data_sha256": "97a078af70689813b12a5e005fb461bd79d724c2ff9b74f4f4db5cd68b0f32ac"
+            }
+          }
+        },
+        {
+          "group": "Rhino",
+          "valid": true,
+          "reviews": [
+            {
+              "folio_id": "W13-P11",
+              "verdict": "REVISE",
+              "specificity": "Detailed archive description, maintains historical context, clear reader job.",
+              "voice": "Neutral, descriptive",
+              "pacing": "Steady, establishing setting and conflict",
+              "fact_preservation": "High, adheres to provided text",
+              "protected_beat_assessment": "Strong, reinforces core narrative"
+            },
+            {
+              "folio_id": "W13-P12",
+              "verdict": "PASS",
+              "specificity": "Captures aerial arrival, resurgence, and rival’s renewed confidence effectively",
+              "voice": "Dramatic, building suspense",
+              "pacing": "Accelerated, heightening the encounter",
+              "fact_preservation": "High, relies on established score",
+              "protected_beat_assessment": "Strong, key plot point established"
+            },
+            {
+              "folio_id": "W13-P13",
+              "verdict": "PASS",
+              "specificity": "Clerk’s action – deliberate choice, reinforces Snake’s control",
+              "voice": "Measured, conveying Snake’s resolve",
+              "pacing": "Controlled, emphasizes key decision",
+              "fact_preservation": "Low, action-focused, minimal data",
+              "protected_beat_assessment": "Moderate, supports thematic element"
+            },
+            {
+              "folio_id": "W13-P14",
+              "verdict": "PASS",
+              "specificity": "Centaur’s perspective – contrasting dominance and unresolved outcome",
+              "voice": "Observant, highlighting strategic shift",
+              "pacing": "Balanced, establishes new dynamic",
+              "fact_preservation": "Medium, score overlay included",
+              "protected_beat_assessment": "Strong, visual metaphor established"
+            },
+            {
+              "folio_id": "W13-P15",
+              "verdict": "REVISE",
+              "specificity": "Ledger entries – conditional win, retains both records accurately",
+              "voice": "Authoritative, final resolution",
+              "pacing": "Concluding, solidifies narrative",
+              "fact_preservation": "High, precise score details",
+              "protected_beat_assessment": "Strong, thematic closure achieved"
+            }
+          ],
+          "hashes": {
+            "W13-P11": {
+              "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+              "copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+              "intent_sha256": "38ae876bbcbef4b362037d10fadd9500e46e61d449b7d09fdba59d7d1f226302",
+              "data_sha256": "c8c310912191b5227b71819bc0154ced8a4b83a2ee2777786e46ff9b7d4c414c"
+            },
+            "W13-P12": {
+              "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+              "copy_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+              "intent_sha256": "13ee64c8083c32e4c78786c85c6b845f7da825c17b369544328156c84e3fc9e8",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P13": {
+              "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+              "copy_sha256": "17131829cfb3fbfc7b8957c260c4108539cb9be52eae0a8350633527aeca16b9",
+              "intent_sha256": "89af3dfbd99363cf17ed8532c37ad9def3f51e17ca03253b4ed41c1a65e4f397",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P14": {
+              "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+              "copy_sha256": "deb2cd76cfc9170c7f1b11e32d2df2860be313f10f46c10854bc2b389a9b5205",
+              "intent_sha256": "6e632c81601dcbf8a1423fe3bcc8a9ad0500c21ceb23da2f4bbfb38c6fa6d61c",
+              "data_sha256": "8b6152c496b712457fe2ff820c1427b1efca8e2683332d75615bf1ec3c982a10"
+            },
+            "W13-P15": {
+              "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+              "copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+              "intent_sha256": "7f305645b83457342860a9bdd095e8c9c6939beae8e98961cb035e974d660820",
+              "data_sha256": "79ebc7fbc2bdea496b7e016415fc2ad5201c2723f9d8310e5f772d9fc2903ad3"
+            }
+          }
+        },
+        {
+          "group": "Christmas",
+          "valid": true,
+          "reviews": [
+            {
+              "folio_id": "W13-P16",
+              "verdict": "PASS",
+              "specificity": "Establishes warm domestic setting, introduces competitive tension effectively.",
+              "voice": "Warm, inviting, sets up conflict.",
+              "pacing": "Good, builds anticipation for disruption.",
+              "fact_preservation": "None – purely narrative.",
+              "protected_beat_assessment": "Strong – establishes core conflict and character dynamics."
+            },
+            {
+              "folio_id": "W13-P17",
+              "verdict": "PASS",
+              "specificity": "Introduces the Belt Keeper, visually striking and immediately antagonistic.",
+              "voice": "Dramatic, slightly menacing, establishes the antagonist’s presence.",
+              "pacing": "Rapid, impactful reveal of the key antagonist.",
+              "fact_preservation": "None – character introduction only.",
+              "protected_beat_assessment": "Excellent – clear antagonist reveal and initial exchange."
+            },
+            {
+              "folio_id": "W13-P18",
+              "verdict": "PASS",
+              "specificity": "Highlights protective action, family safety, and escalating confrontation.",
+              "voice": "Tense, suspenseful, emphasizes the stakes of the conflict.",
+              "pacing": "Controlled escalation, builds tension effectively.",
+              "fact_preservation": "None – focuses on narrative action.",
+              "protected_beat_assessment": "Solid – reinforces protective choice and family safety."
+            },
+            {
+              "folio_id": "W13-P19",
+              "verdict": "PASS",
+              "specificity": "Provides comedic resolution, restores order, and concludes the scene.",
+              "voice": "Lighthearted, slightly absurd, satisfying conclusion.",
+              "pacing": "Smooth, wraps up the scene effectively.",
+              "fact_preservation": "Data included – football stats, reinforces competitive context.",
+              "protected_beat_assessment": "Good – delivers comedic payoff and reinforces thematic elements."
+            }
+          ],
+          "hashes": {
+            "W13-P16": {
+              "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+              "copy_sha256": "1393aa816907d128340ba4c6c8c3e6ee519bff9cd4f9aab3231648e4fb74374f",
+              "intent_sha256": "4376f2d2f2facbcdd2bab7d62b121cd1501a223659e27d01d36c5f583284e951",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P17": {
+              "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+              "copy_sha256": "0e4f545ceea4b4e5c867a0b55eed20d355119b104f386313058dcb39da578da2",
+              "intent_sha256": "fefa29e04a6a9abebf4ddb1681e4dafd30e0fd608b95bc2cf9792b2fd4cdf1e6",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P18": {
+              "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+              "copy_sha256": "d15dc718dd541aaa692da6f4e738ca09f83be175fb84b3accf8bc1fb52ac9861",
+              "intent_sha256": "c19f28502983fd94f6d429219aa1d146067a027a2933224dc80fa7b8bad09f67",
+              "data_sha256": "0f252512709cd455fee50067e34208f052103e5915cc7fe9ae14904600b20ac7"
+            },
+            "W13-P19": {
+              "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+              "copy_sha256": "fd9a746d153fc961915466570616adfee2f57aa53880b7ceb3062f216c0a0020",
+              "intent_sha256": "bc48e55d713a148bb72cb5cbaae1df5b78d9cb1d456507bc01609cdfde26ead9",
+              "data_sha256": "90679d76896a0bd59c3e9fa076e7f8f5ae745c569ed2aae46c91ddd56d2e0666"
+            }
+          }
+        },
+        {
+          "group": "Foothills",
+          "valid": true,
+          "reviews": [
+            {
+              "folio_id": "W13-P20",
+              "verdict": "REVISE",
+              "specificity": "Strong reader job focus; expand visual beats for clarity.",
+              "voice": "Clear, concise, and focused on narrative beats.",
+              "pacing": "Good, but could benefit from more visual detail.",
+              "fact_preservation": "Accurate representation of text content.",
+              "protected_beat_assessment": "All beats present and well-defined."
+            },
+            {
+              "folio_id": "W13-P21",
+              "verdict": "PASS",
+              "specificity": "Excellent beat mapping; historical callback well-integrated.",
+              "voice": "Precise and detailed, reflecting the competitive tone.",
+              "pacing": "Well-paced, balancing banter and score context.",
+              "fact_preservation": "Accurate reflection of the provided data.",
+              "protected_beat_assessment": "All beats present and well-defined."
+            },
+            {
+              "folio_id": "W13-P22",
+              "verdict": "REVISE",
+              "specificity": "Expand action description; strengthen visual beat connection.",
+              "voice": "Descriptive, but needs more vivid action portrayal.",
+              "pacing": "Slightly rushed; needs more visual emphasis.",
+              "fact_preservation": "Accurate, but could benefit from stronger imagery.",
+              "protected_beat_assessment": "Action beat needs refinement."
+            },
+            {
+              "folio_id": "W13-P23",
+              "verdict": "PASS",
+              "specificity": "Solid conclusion; motif closure effectively executed.",
+              "voice": "Clear and satisfying resolution of the scene.",
+              "pacing": "Well-paced, concluding the sequence effectively.",
+              "fact_preservation": "Accurate representation of the final outcome.",
+              "protected_beat_assessment": "All beats present and well-defined."
+            }
+          ],
+          "hashes": {
+            "W13-P20": {
+              "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+              "copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+              "intent_sha256": "2a59f93668096ecabf2b8b1b1be4c685a321959ac51c11d53582b0c2eb745adc",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P21": {
+              "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+              "copy_sha256": "8954ca949ebfde40a7a2921c7de9ba0fb4c8b87f3307b68da335c03a495b9157",
+              "intent_sha256": "dfcbb8935d3b43a91121d6c75776f47be3972eefb9d2999072946cba9a652389",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P22": {
+              "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+              "copy_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+              "intent_sha256": "e0de16d0030a2fdf5ae5d2439e84be02f88da3798a6bc7567cd93c1c242d3acd",
+              "data_sha256": "861332dd82ccf5e6942dea9e9590516b723b9c55da7ecce9dfc5d3e00fe9ebcf"
+            },
+            "W13-P23": {
+              "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+              "copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+              "intent_sha256": "aae5164d15b66b202b947c4a2bdd138c2e44bcbba389e653b5902953951c161b",
+              "data_sha256": "9a5495cdae090d4d39bba5d4fc37e86f4a2fc28469ee15b55d72c0f0796f623b"
+            }
+          }
+        },
+        {
+          "group": "Refuse",
+          "valid": true,
+          "reviews": [
+            {
+              "folio_id": "W13-P24",
+              "verdict": "REVISE",
+              "specificity": "Strong visual setup; clarifies season context & initial conflict.",
+              "voice": "Neutral",
+              "pacing": "Good",
+              "fact_preservation": "N/A",
+              "protected_beat_assessment": "Excellent"
+            },
+            {
+              "folio_id": "W13-P25",
+              "verdict": "REVISE",
+              "specificity": "Character introductions solid; establishes conflicting motivations clearly.",
+              "voice": "Neutral",
+              "pacing": "Good",
+              "fact_preservation": "N/A",
+              "protected_beat_assessment": "Good"
+            },
+            {
+              "folio_id": "W13-P26",
+              "verdict": "REVISE",
+              "specificity": "Environmental detail effective; builds suspense for the payoff.",
+              "voice": "Neutral",
+              "pacing": "Good",
+              "fact_preservation": "N/A",
+              "protected_beat_assessment": "Good"
+            },
+            {
+              "folio_id": "W13-P27",
+              "verdict": "PASS",
+              "specificity": "Satisfies all beats; clear resolution and thematic closure.",
+              "voice": "Neutral",
+              "pacing": "Good",
+              "fact_preservation": "N/A",
+              "protected_beat_assessment": "Excellent"
+            }
+          ],
+          "hashes": {
+            "W13-P24": {
+              "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+              "copy_sha256": "91e5f0b9991b8f6ea8ca2a98133dc15ab54db614686c972a56d60b1c783f1460",
+              "intent_sha256": "043076ea615ab86602716be71d5b7962e67aedfff883961c880115a5248152ba",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P25": {
+              "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+              "copy_sha256": "068567295cbe0d01f04410362f838dd9f57d9b10ef2c74d7af3fd4cb09db0da2",
+              "intent_sha256": "b67162db58c469e1ce5446fa7975313f58cb8327ef9ac610ab8d18b807f91e9b",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P26": {
+              "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+              "copy_sha256": "cff86a1d78a49fe86a3d211104555cffadda53871a2de3ef7b7ed8b07ba97ff8",
+              "intent_sha256": "16d4bd5f3e877f29092b31ed860fb5750b2f8d6f3cc99845f2cea364f02ed4e7",
+              "data_sha256": "8f920f788aa9db0ab8c0ca4425bf1dab4d1f697b1f5eba51ed1b4e9685cc35d5"
+            },
+            "W13-P27": {
+              "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+              "copy_sha256": "3081045b74caf7fb526d757972b349bbd4e375d0ba3d841b9781f368c1ede3e7",
+              "intent_sha256": "167005bf61bdcccd6f50a211a1be2722294453e305d07caa2191ceff8e2dba88",
+              "data_sha256": "0901ace711371d812c21461a1157a53536acf9aef7004893877aa8dc87ab67cc"
+            }
+          }
+        },
+        {
+          "group": "Swamp",
+          "valid": true,
+          "reviews": [
+            {
+              "folio_id": "W13-P28",
+              "verdict": "REVISE",
+              "specificity": "Redundant phrasing; clarifies invitation, strengthens visual cues.",
+              "voice": "Concise, evocative, consistent tone.",
+              "pacing": "Slightly slow; could benefit from tighter prose.",
+              "fact_preservation": "Accurate representation of text.",
+              "protected_beat_assessment": "Meets expectations for establishing setting and character dynamic."
+            },
+            {
+              "folio_id": "W13-P29",
+              "verdict": "PASS",
+              "specificity": "Strong visual description; maintains momentum, clear result caption.",
+              "voice": "Confident, descriptive, consistent tone.",
+              "pacing": "Well-paced; effectively builds the scene's resolution.",
+              "fact_preservation": "Accurate representation of text.",
+              "protected_beat_assessment": "Meets expectations for concluding the scene effectively."
+            }
+          ],
+          "hashes": {
+            "W13-P28": {
+              "manuscript_sha256": "cd0f8af234bfeb573b2ba4a5e487e4424d3f15db5617cc07d2345dabd16c2d0b",
+              "copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+              "intent_sha256": "0fb8b6bb535848f8e70630880e6e682aa158a84a1e95f30ece4a02c562bed1da",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P29": {
+              "manuscript_sha256": "cd0f8af234bfeb573b2ba4a5e487e4424d3f15db5617cc07d2345dabd16c2d0b",
+              "copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+              "intent_sha256": "ea1b5b3d0bb64479556705ee8f0bfdd2ad7be1ae9774ca49bb2a8b54da787aea",
+              "data_sha256": "39b48e00d2de69d6205475f200abffe0214896991970020cfbfb52d3bee04d1a"
+            }
+          }
+        },
+        {
+          "group": "Sports and rankings",
+          "valid": true,
+          "reviews": [
+            {
+              "folio_id": "W13-P30",
+              "verdict": "PASS",
+              "specificity": "Accurate player performance, clear scoring explanations, good flow.",
+              "voice": "Informative, slightly conversational.",
+              "pacing": "Appropriate for a weekly recap.",
+              "fact_preservation": "All data accurately represented.",
+              "protected_beat_assessment": "Successfully captures the core editorial message."
+            },
+            {
+              "folio_id": "W13-P31",
+              "verdict": "PASS",
+              "specificity": "Editorial rankings clearly presented, concise team summaries, good hierarchy.",
+              "voice": "Analytical, authoritative.",
+              "pacing": "Well-structured for a ranked update.",
+              "fact_preservation": "Correctly reflects the editorial ranking changes.",
+              "protected_beat_assessment": "Effectively communicates the editorial's ranking priorities."
+            },
+            {
+              "folio_id": "W13-P32",
+              "verdict": "PASS",
+              "specificity": "Lineup movement explained, divisional context provided, clear playoff implications.",
+              "voice": "Narrative, focused on competitive storylines.",
+              "pacing": "Suitable for a recap of shifting standings.",
+              "fact_preservation": "Accurate reflection of the editorial's ranking adjustments.",
+              "protected_beat_assessment": "Successfully integrates the editorial's narrative with the data."
+            }
+          ],
+          "hashes": {
+            "W13-P30": {
+              "manuscript_sha256": "5a56911852c825ace6efd0c0e8dc50f26110f2e9dc4b811485869a246c8a534a",
+              "copy_sha256": "5a56911852c825ace6efd0c0e8dc50f26110f2e9dc4b811485869a246c8a534a",
+              "intent_sha256": "03b1f409edf83bdd5df1910c9d298d2c246ac62f05ba798048795abadd4aba07",
+              "data_sha256": "24a3d6d978fdcaa926c8db716659d9bc582223d14a10c70a3b7d7d724ad98d03"
+            },
+            "W13-P31": {
+              "manuscript_sha256": "3fb5192f381381846cae9e37a4a298c0bd568bae860c3278b16c257bb67ec596",
+              "copy_sha256": "3fb5192f381381846cae9e37a4a298c0bd568bae860c3278b16c257bb67ec596",
+              "intent_sha256": "c28e1f971efa3e3763448f1e463058a58b8ac6c95db3f25edb4452c55f4f3aa8",
+              "data_sha256": "4b610ecb983165f51e2fe7a57d31e3787dc72193d1427e46e622c63a5ff7b72b"
+            },
+            "W13-P32": {
+              "manuscript_sha256": "a961c8cc6ec23923528e42784d992d11b57bbb7bf4d42346a08428293409ea7c",
+              "copy_sha256": "a961c8cc6ec23923528e42784d992d11b57bbb7bf4d42346a08428293409ea7c",
+              "intent_sha256": "c28e1f971efa3e3763448f1e463058a58b8ac6c95db3f25edb4452c55f4f3aa8",
+              "data_sha256": "d66e1c71b01c8c309b812d6554f94a8c29a068e0e8ba1cfdf46792bbe88f7bfb"
+            }
+          }
+        },
+        {
+          "group": "Book and outlook",
+          "valid": true,
+          "reviews": [
+            {
+              "folio_id": "W13-P33",
+              "verdict": "PASS",
+              "specificity": "Accurate summary of standings, losses, and Zeek's lead; solid betting line.",
+              "voice": "Neutral, factual reporting",
+              "pacing": "Efficient, concise, direct",
+              "fact_preservation": "Verified financial data, standings, and names",
+              "protected_beat_assessment": "Matches original betting line and settlement"
+            },
+            {
+              "folio_id": "W13-P34",
+              "verdict": "PASS",
+              "specificity": "Clear statement of book closure and playoff implications; succinct narrative.",
+              "voice": "Authoritative, declarative",
+              "pacing": "Deliberate, emphasizing finality",
+              "fact_preservation": "Verified playoff status and book closure",
+              "protected_beat_assessment": "Matches original settlement and closure announcement"
+            },
+            {
+              "folio_id": "W13-P35",
+              "verdict": "PASS",
+              "specificity": "Accurate seed/division hierarchy and playoff scenarios; detailed FFHub estimates.",
+              "voice": "Analytical, probabilistic",
+              "pacing": "Detailed, comprehensive, data-driven",
+              "fact_preservation": "Verified seed placements, playoff counts, and FFHub estimates",
+              "protected_beat_assessment": "Matches official ESPN seeds and FFHub projections"
+            },
+            {
+              "folio_id": "W13-P36",
+              "verdict": "PASS",
+              "specificity": "Highlights Red vs. Slob matchup; accurate fixture details and odds.",
+              "voice": "Descriptive, competitive",
+              "pacing": "Focused, narrative-driven, competitive",
+              "fact_preservation": "Verified fixture details and odds from vendor estimates",
+              "protected_beat_assessment": "Matches preview of Red at Slob with highlighted fixture"
+            },
+            {
+              "folio_id": "W13-P37",
+              "verdict": "PASS",
+              "specificity": "Literary closing; evocative imagery and thematic resonance; no factual claims.",
+              "voice": "Poetic, reflective",
+              "pacing": "Slow, deliberate, atmospheric",
+              "fact_preservation": "None",
+              "protected_beat_assessment": "Matches literary closing movement and thematic elements"
+            }
+          ],
+          "hashes": {
+            "W13-P33": {
+              "manuscript_sha256": "6c8d4c5592783bc818958def80c0252bffe8a1da585fbb2f8e34bed296c88c9c",
+              "copy_sha256": "6c8d4c5592783bc818958def80c0252bffe8a1da585fbb2f8e34bed296c88c9c",
+              "intent_sha256": "77c23436a0d38fd472f748c670ff0215f91430e94202f61192c81b135cf07aa6",
+              "data_sha256": "f39059a9f6eb9788eff0b84f0b3cc9942c631cf0efad90a0057e0d61b595fc27"
+            },
+            "W13-P34": {
+              "manuscript_sha256": "18f837318841357e65bf9e504c56c94a92774e565b78dc8c3921ad1401df8e5f",
+              "copy_sha256": "18f837318841357e65bf9e504c56c94a92774e565b78dc8c3921ad1401df8e5f",
+              "intent_sha256": "77c23436a0d38fd472f748c670ff0215f91430e94202f61192c81b135cf07aa6",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            },
+            "W13-P35": {
+              "manuscript_sha256": "0a087c01a846f11e137b898891a73a992ebdcaba865cfef2af3ebc4b1f471b66",
+              "copy_sha256": "0a087c01a846f11e137b898891a73a992ebdcaba865cfef2af3ebc4b1f471b66",
+              "intent_sha256": "7e8ab28dc0ff99c345372e50008af3481dc11fb939a70545bb325234ff38890d",
+              "data_sha256": "062faa22a53fbd20ad8fe92b83535ed7be9084fe0022070d87775992a0d7da92"
+            },
+            "W13-P36": {
+              "manuscript_sha256": "41c50ff985dc3ab29a6a2964ff4ded24a4760477f27de511d40e0bf12df49727",
+              "copy_sha256": "41c50ff985dc3ab29a6a2964ff4ded24a4760477f27de511d40e0bf12df49727",
+              "intent_sha256": "895ff4fe2e1bfe09b07d441ecbaa25a414a7729cb2e25fb16b3c9fb1e11bfc2c",
+              "data_sha256": "0cf7976af6cff9e1bf87a53ea494871a9c9d90a25f59f4d1689fffbd63223941"
+            },
+            "W13-P37": {
+              "manuscript_sha256": "8bf54da9e841319b055cbe96ae33e95c505f7e1a5626c8ef24b986afcf26ffdf",
+              "copy_sha256": "8bf54da9e841319b055cbe96ae33e95c505f7e1a5626c8ef24b986afcf26ffdf",
+              "intent_sha256": "a67f54f6eb128c14adb4c6707716d467ecbdff1eb39dcbbf1d7708c4071a26f5",
+              "data_sha256": "d5a0edbc1425790140431b907dd3f1fe9c48fd9d2a1708b0a270e74e5b94cb20"
+            }
+          }
+        }
+      ]
+    },
+    "raw_umpire_adjudication": {
+      "slug": "the_umpire",
+      "response": "```json\n{\n  \"W13-P01\": \"ACCEPT_EXISTING\",\n  \"W13-P03\": \"HOLD\",\n  \"reason\": \"Missing six-result matrix data. Requires completion of specified data fields as declared in the constraints. Block path to full completion.\",\n  \"W13-P11\": \"ACCEPT_EXISTING\",\n  \"W13-P15\": \"ACCEPT_EXISTING\",\n  \"W13-P20\": \"ACCEPT_EXISTING\",\n  \"W13-P22\": \"ACCEPT_EXISTING\",\n  \"W13-P24\": \"ACCEPT_EXISTING\",\n  \"W13-P25\": \"ACCEPT_EXISTING\",\n  \"W13-P26\": \"ACCEPT_EXISTING\",\n  \"W13-P28\": \"ACCEPT_EXISTING\"\n}\n```",
+      "inputs": [
+        {
+          "id": "W13-P01",
+          "copy": "The Last Seat in the West",
+          "beats": {
+            "reader_job": "One issue promise; Western rivalry before the postseason divide"
+          },
+          "data": {
+            "football_strip": null,
+            "score_overlay": null,
+            "module_data": null
+          },
+          "criticism": "Missing context; needs introductory Western rivalry setup.",
+          "beat_review": "Weak",
+          "panels": []
+        },
+        {
+          "id": "W13-P03",
+          "copy": "",
+          "beats": {
+            "reader_job": "Sole comprehensive six-result matrix"
+          },
+          "data": {
+            "football_strip": null,
+            "score_overlay": null,
+            "module_data": [
+              [
+                "Mud Dogs",
+                150.52,
+                "ObiWan Jacoby",
+                98.26
+              ],
+              [
+                "Three Dreaded Snake",
+                149.21,
+                "D0nkey K0ng",
+                89.72
+              ],
+              [
+                "Slob on my Dobb",
+                205.18,
+                "Dr. Duckhook",
+                150.76
+              ],
+              [
+                "Red Leopards",
+                144.72,
+                "The Chili Cheesers",
+                125.7
+              ],
+              [
+                "His Majesty's Blood",
+                135.32,
+                "El Niño",
+                91.13
+              ],
+              [
+                "Seven Deadly Chins",
+                144.6,
+                "The LLC",
+                94.34
+              ]
+            ]
+          },
+          "criticism": "Empty folio; requires six-result matrix completion and data.",
+          "beat_review": "Missing",
+          "panels": []
+        },
+        {
+          "id": "W13-P11",
+          "copy": "The clerk laid the morning's packet beside the ledger. A rhino crest hung behind the desk, beside three golden heads. Names had changed with the seasons; September's defeat was still there. The archive kept both kinds of history.",
+          "beats": {
+            "reader_job": "Ordinary archive work and verified franchise lineage; old records retained",
+            "protected_motif": "ledger retains history; no erased result",
+            "expanded_reader_job": "Ordinary work and historical wound.",
+            "visual_1": "Snake works in archive as morning packet waits — Establish franchise memory",
+            "visual_2": "September entry remains beside space for next line — Historical memory motif",
+            "visual_3": "Snake regards record without shame — Independent host intention",
+            "ledger_text": "Preserve verified September result"
+          },
+          "data": {
+            "football_strip": null,
+            "score_overlay": null,
+            "module_data": null,
+            "deterministic_panel_text": {
+              "panel_id": "W13-P11-V02",
+              "rect": [
+                84,
+                800,
+                912,
+                241
+              ],
+              "rows": [
+                {
+                  "week": 2,
+                  "winner": "D0nkey K0ng",
+                  "winning_score": 165.78,
+                  "opponent": "Three Dreaded Snake",
+                  "opponent_score": 95.87
+                }
+              ],
+              "type_target_px": 34,
+              "rule": "Unlettered ledger art; typeset exact score entries separately; retain September entry; no new invented text."
+            }
+          },
+          "criticism": "Detailed archive description, maintains historical context, clear reader job.",
+          "beat_review": "Strong, reinforces core narrative",
+          "panels": [
+            "Snake works in archive as morning packet waits",
+            "September entry remains beside space for next line",
+            "Snake regards record without shame"
+          ]
+        },
+        {
+          "id": "W13-P15",
+          "copy": "The clerk pointed at September's entry. “Shall I cross it out?” “No. Put this one beside it.” The red silhouette receded beyond the stonework. Seven wins apiece. Mud Dogs and the Jedi awaited.",
+          "beats": {
+            "reader_job": "Conditional TDS win; refuses to erase earlier defeat; both 7–6",
+            "protected_motif": "ledger retains history; no erased result",
+            "expanded_reader_job": "Restoration without revisionism.",
+            "visual_1": "Red aircraft recedes, intact estate remains — Visitor defeat without humiliation",
+            "visual_2": "Snake retains both entries as aircraft recedes — Winner payoff and memory preserved",
+            "visual_3": "Two adjacent ledger entry spaces — Reserve numerical detail inset",
+            "ledger_text": "Preserve verified September result beside confirmed Week 13 result"
+          },
+          "data": {
+            "football_strip": null,
+            "score_overlay": [
+              "Three Dreaded Snake",
+              149.21,
+              "D0nkey K0ng",
+              89.72
+            ],
+            "module_data": null,
+            "deterministic_panel_text": {
+              "panel_id": "W13-P15-V03",
+              "rect": [
+                84,
+                1039,
+                912,
+                211
+              ],
+              "rows": [
+                {
+                  "week": 2,
+                  "winner": "D0nkey K0ng",
+                  "winning_score": 165.78,
+                  "opponent": "Three Dreaded Snake",
+                  "opponent_score": 95.87
+                },
+                {
+                  "week": 13,
+                  "winner": "Three Dreaded Snake",
+                  "winning_score": 149.21,
+                  "opponent": "D0nkey K0ng",
+                  "opponent_score": 89.72
+                }
+              ],
+              "type_target_px": 34,
+              "rule": "Unlettered ledger art; typeset exact score entries separately; retain September entry; no new invented text."
+            }
+          },
+          "criticism": "Ledger entries – conditional win, retains both records accurately",
+          "beat_review": "Strong, thematic closure achieved",
+          "panels": [
+            "Red aircraft recedes, intact estate remains",
+            "Snake retains both entries as aircraft recedes",
+            "Two adjacent ledger entry spaces"
+          ]
+        },
+        {
+          "id": "W13-P20",
+          "copy": "The first thing Dr. Duckhook saw at the foothill camp was a chair set out for him. The second was Slob on my Dobb standing beside it. A courtesy visit had never required quite so much open ground.",
+          "beats": {
+            "reader_job": "foothill yard and hospitality",
+            "expanded_reader_job": "Host sets terms.",
+            "visual_1": "Duckhook arrives to chair and Slob waiting — Host welcomes visitor into contest",
+            "visual_2": "Ordinary chair waits in center of yard — Plant recurring prop",
+            "visual_3": "Duckhook enters with measured expression — Visitor's credibility"
+          },
+          "data": {
+            "football_strip": null,
+            "score_overlay": null,
+            "module_data": null
+          },
+          "criticism": "Strong reader job focus; expand visual beats for clarity.",
+          "beat_review": "All beats present and well-defined.",
+          "panels": [
+            "Duckhook arrives to chair and Slob waiting",
+            "Ordinary chair waits in center of yard",
+            "Duckhook enters with measured expression"
+          ]
+        },
+        {
+          "id": "W13-P22",
+          "copy": "The chair slid across the yard. Duckhook answered with precision; Slob answered again. The visitor was good. The host was relentless.",
+          "beats": {
+            "reader_job": "broad non-graphic action tableau, displaced object",
+            "expanded_reader_job": "Breadth of scoring defeats strong opposition.",
+            "visual_1": "Contest intensifies with chair in view — Environmental coverage alternative",
+            "visual_2": "Chair skids out of its original position — Prop transition",
+            "visual_3": "Duckhook remains credible while Slob's pressure accumulates — Football breadth translated into visible pressure"
+          },
+          "data": {
+            "football_strip": "All ten Slob starters reached double figures. Golden 26.60 + Gibbs 25.20 = 51.80 in defeat.",
+            "score_overlay": null,
+            "module_data": null
+          },
+          "criticism": "Expand action description; strengthen visual beat connection.",
+          "beat_review": "Action beat needs refinement.",
+          "panels": [
+            "Contest intensifies with chair in view",
+            "Chair skids out of its original position",
+            "Duckhook remains credible while Slob's pressure accumulates"
+          ]
+        },
+        {
+          "id": "W13-P24",
+          "copy": "The LLC arrived as though it had purchased the afternoon. Four wins, eight losses, and a two-hundred-point Sunday on its books. The armor shone; the refuse yard had no reason to be impressed.",
+          "beats": {
+            "reader_job": "refuse-yard geography and corporate contrast",
+            "expanded_reader_job": "Presentation versus difficult season.",
+            "visual_1": "Armored Babb arrives; Whipple waits by shelter — Establish location and visual punchline",
+            "visual_2": "Executive arrives overdressed for refuse yard — Visitor's presentation",
+            "visual_3": "Tailored suit and red tie still visible under temporary plates — Costume continuity"
+          },
+          "data": {
+            "football_strip": null,
+            "score_overlay": null,
+            "module_data": null
+          },
+          "criticism": "Strong visual setup; clarifies season context & initial conflict.",
+          "beat_review": "Excellent",
+          "panels": [
+            "Armored Babb arrives; Whipple waits by shelter",
+            "Executive arrives overdressed for refuse yard",
+            "Tailored suit and red tie still visible under temporary plates"
+          ]
+        },
+        {
+          "id": "W13-P25",
+          "copy": "“Nice armor. You taking it back with you?” Babb placed his briefcase in the shelter. September had belonged to Chins. This time the corporate raider was the visitor.",
+          "beats": {
+            "reader_job": "identities and conflicting motivations",
+            "historical_callback": "W2 P12 Hostile Takeover: corporate-office fictional humiliation; not real-world conduct",
+            "expanded_reader_job": "Rematch and competing authority.",
+            "visual_1": "Whipple regards visitor without being impressed — Host voice before challenge",
+            "visual_2": "Babb places briefcase safely aside — Establish continuity object",
+            "visual_3": "Whipple questions the armor; Babb reacts — Verbal challenge"
+          },
+          "data": {
+            "football_strip": null,
+            "score_overlay": null,
+            "module_data": null
+          },
+          "criticism": "Character introductions solid; establishes conflicting motivations clearly.",
+          "beat_review": "Good",
+          "panels": [
+            "Whipple regards visitor without being impressed",
+            "Babb places briefcase safely aside",
+            "Whipple questions the armor; Babb reacts"
+          ]
+        },
+        {
+          "id": "W13-P26",
+          "copy": "“This ain't a boardroom.” The container waited below the terrace. Babb had not written the terms of this one.",
+          "beats": {
+            "reader_job": "non-graphic action/environmental change",
+            "expanded_reader_job": "Scoring imbalance drives payoff.",
+            "visual_1": "Container visible below before result — Spatial setup for payoff",
+            "visual_2": "Chins takes visual command during non-graphic encounter — Football disparity becomes visual imbalance",
+            "visual_3": "Whipple's calm confidence contrasts Babb's disordered plates — Alternate momentum frame"
+          },
+          "data": {
+            "football_strip": "Justin Jefferson 44.90 • Seahawks D/ST 18.00",
+            "score_overlay": null,
+            "module_data": null
+          },
+          "criticism": "Environmental detail effective; builds suspense for the payoff.",
+          "beat_review": "Good",
+          "panels": [
+            "Container visible below before result",
+            "Chins takes visual command during non-graphic encounter",
+            "Whipple's calm confidence contrasts Babb's disordered plates"
+          ]
+        },
+        {
+          "id": "W13-P28",
+          "copy": "The trees grew twice in the dawn light. Mud Dogs waited at the helm. “Ready?” The Jedi pulled his hood into place. “Better than I've looked on Sundays.” The ride was an invitation.",
+          "beats": {
+            "reader_job": "peaceful wetland establishing beat",
+            "historical_callback": "W2 P08 Taken for a Ride; W11 P19–P20 misdirection contrasted with W13 voluntary invitation",
+            "expanded_reader_job": "Friendship, home-ground competence.",
+            "visual_1": "Mud waits at helm while hooded Jedi prepares for invited ride — Establish place and invitation",
+            "visual_2": "Mud's recognizable quadruped head and forebody at helm — Host identity and home competence",
+            "visual_3": "Jedi pulls hood into place before invitation — Guest's understated voice",
+            "visual_4": "Mud and Jedi exchange readiness joke — Alternate invitation moment"
+          },
+          "data": {
+            "football_strip": null,
+            "score_overlay": null,
+            "module_data": null
+          },
+          "criticism": "Redundant phrasing; clarifies invitation, strengthens visual cues.",
+          "beat_review": "Meets expectations for establishing setting and character dynamic.",
+          "panels": [
+            "Mud waits at helm while hooded Jedi prepares for invited ride",
+            "Mud's recognizable quadruped head and forebody at helm",
+            "Jedi pulls hood into place before invitation",
+            "Mud and Jedi exchange readiness joke"
+          ]
+        }
+      ]
+    },
+    "raw_scoreboard_reconsideration": {
+      "slug": "the_umpire",
+      "response": "ACCEPT_EXISTING\n",
+      "data": [
+        [
+          "Mud Dogs",
+          150.52,
+          "ObiWan Jacoby",
+          98.26
+        ],
+        [
+          "Three Dreaded Snake",
+          149.21,
+          "D0nkey K0ng",
+          89.72
+        ],
+        [
+          "Slob on my Dobb",
+          205.18,
+          "Dr. Duckhook",
+          150.76
+        ],
+        [
+          "Red Leopards",
+          144.72,
+          "The Chili Cheesers",
+          125.7
+        ],
+        [
+          "His Majesty's Blood",
+          135.32,
+          "El Niño",
+          91.13
+        ],
+        [
+          "Seven Deadly Chins",
+          144.6,
+          "The LLC",
+          94.34
+        ]
+      ]
+    },
+    "receipts": [
+      {
+        "folio_id": "W13-P01",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
+          "folio_copy_sha256": "5b73d51ac48c617b162b337c64e9286ab903544a274ec4c87f052fe4be7f46f1",
+          "intent_sha256": "5fe050c0e3b36c337b4e3aec1f20c5aa9c2a6418020f92e3071628c180fdccdf",
+          "specificity": "Art-led cover; Western rivalry setup belongs to P04–P10.",
+          "voice": "Critical",
+          "pacing": "Slow",
+          "fact_preservation": "N/A",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P01",
+            "verdict": "REVISE",
+            "specificity": "Missing context; needs introductory Western rivalry setup.",
+            "voice": "Critical",
+            "pacing": "Slow",
+            "fact_preservation": "N/A",
+            "protected_beat_assessment": "Weak"
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Art-led cover; Western rivalry setup belongs to P04–P10.",
+          "commission_binding_sha256": "b2e7cca91f79e2a706583b51e79f23377547a372338adce4838e5deb4d021a89"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P02",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "bd023422ea66ddc256a49d1470c5030628866adaf923fd167c526d9e17da73ee",
+          "folio_copy_sha256": "bd023422ea66ddc256a49d1470c5030628866adaf923fd167c526d9e17da73ee",
+          "intent_sha256": "0130ac7fc7d1e3c8eeb5f7b818a16d0a20fef9aa369d3126b46230ebba7becf7",
+          "specificity": "Strong setup of remaining stakes and competitive landscape.",
+          "voice": "Neutral",
+          "pacing": "Good",
+          "fact_preservation": "N/A",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P02",
+            "verdict": "PASS",
+            "specificity": "Strong setup of remaining stakes and competitive landscape.",
+            "voice": "Neutral",
+            "pacing": "Good",
+            "fact_preservation": "N/A",
+            "protected_beat_assessment": "Solid"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "959b07f43cde89410b44f97089f02060715e3960a9f3f0505c859f625de5c57a"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P03",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "404802e6c331fa2465098e275417dd0fe99686d300647bc2e7f1e172e20514ce",
+          "folio_copy_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "intent_sha256": "da5806b01cf4ba60eff9a5bb58c0f940c1e7c0616d7fb851f535b198b5c6273c",
+          "specificity": "Intentional empty prose with six exact final result rows.",
+          "voice": "Critical",
+          "pacing": "N/A",
+          "fact_preservation": "N/A",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P03",
+            "verdict": "REVISE",
+            "specificity": "Empty folio; requires six-result matrix completion and data.",
+            "voice": "Critical",
+            "pacing": "N/A",
+            "fact_preservation": "N/A",
+            "protected_beat_assessment": "Missing"
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Intentional empty prose with six exact final result rows.",
+          "commission_binding_sha256": "b65dfe0c19a3e17f572a87c0da74acf994b09156ec8d93e6d5391b125e89d05e"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P04",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "folio_copy_sha256": "6a7f0e24f12a0343ccac37d6007cd6ad1bdcbc750acf9e9b9d448be1bf0701c8",
+          "intent_sha256": "cba8a2ed3513ab47c8612000a6a144470c61441a8ab401da1ef0775262d85f84",
+          "specificity": "Establishes setting, food motif, and initial conflict. Clear, evocative language.",
+          "voice": "Editorial",
+          "pacing": "Good, slow build.",
+          "fact_preservation": "None - purely narrative.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P04",
+            "verdict": "PASS",
+            "specificity": "Establishes setting, food motif, and initial conflict. Clear, evocative language.",
+            "voice": "Editorial",
+            "pacing": "Good, slow build.",
+            "fact_preservation": "None - purely narrative.",
+            "protected_beat_assessment": "Strong - establishes core conflict."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "c39517122add0364df77a8153f5981c0f87ceb7f4989a60b02428f2ca9776c54"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P05",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "folio_copy_sha256": "5a2c5651f2f28069e6c31a8fbbeb214f40125167b68bd615a07dc8f01ccf91c1",
+          "intent_sha256": "3b203b14f361a1536da6d686c59536b8b5ce5e9c310f25a7bfe38f140adf82ac",
+          "specificity": "Introduces Red's perspective, 91-point loss, and motivation. Good characterization.",
+          "voice": "Editorial",
+          "pacing": "Effective - contrasting viewpoints.",
+          "fact_preservation": "None - narrative device.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P05",
+            "verdict": "PASS",
+            "specificity": "Introduces Red's perspective, 91-point loss, and motivation. Good characterization.",
+            "voice": "Editorial",
+            "pacing": "Effective - contrasting viewpoints.",
+            "fact_preservation": "None - narrative device.",
+            "protected_beat_assessment": "Solid - establishes Red's history."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "46ab8bbcce13136450bcc4a3f1d3d026d800fc1f4812286493dd2cb0031af2aa"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P06",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "folio_copy_sha256": "8df8b5569105550ce25b57f4bef44b9991e09881c33017067cd40e1511529444",
+          "intent_sha256": "9821198a84620b0a92abbcb54bc6346b8be080f0bc0d4d78b6fa84cf48b77358",
+          "specificity": "Red's focus on reputation vs. result; strong visual description.",
+          "voice": "Editorial",
+          "pacing": "Well-paced - builds tension.",
+          "fact_preservation": "None - character-driven.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P06",
+            "verdict": "PASS",
+            "specificity": "Red's focus on reputation vs. result; strong visual description.",
+            "voice": "Editorial",
+            "pacing": "Well-paced - builds tension.",
+            "fact_preservation": "None - character-driven.",
+            "protected_beat_assessment": "Good - reinforces Red's strategic thinking."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "ab470fd888a4146280ab2387f9ea295782afe33a9e6362f173edd76159225e75"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P07",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "folio_copy_sha256": "7f437a82ad3aaf55e011f48ffe8751a8f4d2514a40f76c7409da8d3231d47663",
+          "intent_sha256": "bec5dd6d36e6dd17aeba7ebc1d2e99dd360ee2957ea8bab9577788809e790756",
+          "specificity": "Banter exchange, establishing rivalry and shared geography.  Good dialogue.",
+          "voice": "Editorial",
+          "pacing": "Natural - realistic interaction.",
+          "fact_preservation": "None - character interaction.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P07",
+            "verdict": "PASS",
+            "specificity": "Banter exchange, establishing rivalry and shared geography.  Good dialogue.",
+            "voice": "Editorial",
+            "pacing": "Natural - realistic interaction.",
+            "fact_preservation": "None - character interaction.",
+            "protected_beat_assessment": "Excellent - key scene for character development."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "312c893156b1a1217256ea5a30a3f5e59b17c2fa337f55ea49146a0336a8cebb"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P08",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "folio_copy_sha256": "606c2df6e758e3ab37bf1572df3ce22eff1a9223713c7f9f45bd57fd219d54e9",
+          "intent_sha256": "3516c450eba005102f919e8c8419f53eebd3973a05b5b0fd1c5241d18edcbcec",
+          "specificity": "Escalation of conflict - crockery breaking, sign falling.  Visual impact.",
+          "voice": "Editorial",
+          "pacing": "Dynamic - builds suspense.",
+          "fact_preservation": "None - dramatic device.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P08",
+            "verdict": "PASS",
+            "specificity": "Escalation of conflict - crockery breaking, sign falling.  Visual impact.",
+            "voice": "Editorial",
+            "pacing": "Dynamic - builds suspense.",
+            "fact_preservation": "None - dramatic device.",
+            "protected_beat_assessment": "Strong - heightened stakes."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "f192989faa89ba9d6afdabaab847c927a0c751d372bad1fe8c1659a0287e23f7"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P09",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "folio_copy_sha256": "457df35e13527281462bd71b604408628db528848a52cdf8e2612bdf3faf5d85",
+          "intent_sha256": "9c248e8f49234927e31533879f14ad87493ae6cd56955912d62c398a427748c0",
+          "specificity": "Chili's shift in intention, Red's recognition.  Strong thematic resonance.",
+          "voice": "Editorial",
+          "pacing": "Well-structured - thematic payoff.",
+          "fact_preservation": "None - thematic development.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P09",
+            "verdict": "PASS",
+            "specificity": "Chili's shift in intention, Red's recognition.  Strong thematic resonance.",
+            "voice": "Editorial",
+            "pacing": "Well-structured - thematic payoff.",
+            "fact_preservation": "None - thematic development.",
+            "protected_beat_assessment": "Excellent - core thematic resolution."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "c86e7bd8d4f1f20cd12cbad3cce06966a1cf21edd603c1a6703517aa005d0733"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P10",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "d94be1362f8397dcc728f0d763f312d4b1e1c9e69d7e321a5b5af78781aa073d",
+          "folio_copy_sha256": "e2513c1df2f5c3f2676eadecf44bae7dcfc2cf9265b4bcdf54cde8ac705c487c",
+          "intent_sha256": "abbe2f823e13606fd38d5bd8085ce24a2935b04a9d703a5fc1a36f57ee7c341b",
+          "specificity": "Defeated-POV payoff, Red's restraint, final exchange. Satisfying conclusion.",
+          "voice": "Editorial",
+          "pacing": "Controlled - clear resolution.",
+          "fact_preservation": "None - narrative closure.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P10",
+            "verdict": "PASS",
+            "specificity": "Defeated-POV payoff, Red's restraint, final exchange. Satisfying conclusion.",
+            "voice": "Editorial",
+            "pacing": "Controlled - clear resolution.",
+            "fact_preservation": "None - narrative closure.",
+            "protected_beat_assessment": "Solid - completes the narrative arc."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "7f3134982a342c73e83eca05ac852aa96b1bfc22fb11e1cd915e5529cf6d2544"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P11",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "folio_copy_sha256": "68e0f8e3d1830cb62359952a33e7fd446403fdfa4c32de6c040b4552973176ad",
+          "intent_sha256": "38ae876bbcbef4b362037d10fadd9500e46e61d449b7d09fdba59d7d1f226302",
+          "specificity": "Archive establishment and deterministic September ledger entry.",
+          "voice": "Neutral, descriptive",
+          "pacing": "Steady, establishing setting and conflict",
+          "fact_preservation": "High, adheres to provided text",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P11",
+            "verdict": "REVISE",
+            "specificity": "Detailed archive description, maintains historical context, clear reader job.",
+            "voice": "Neutral, descriptive",
+            "pacing": "Steady, establishing setting and conflict",
+            "fact_preservation": "High, adheres to provided text",
+            "protected_beat_assessment": "Strong, reinforces core narrative"
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Archive establishment and deterministic September ledger entry.",
+          "commission_binding_sha256": "443e190c158f2938c6cf10b0f54fa8a0cd2c31b680e6d18e411abc0ef47942bb"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P12",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "folio_copy_sha256": "cda8068318c88693da2106dc7d28e0672fdc0f96b84da015d22373018793d4ce",
+          "intent_sha256": "13ee64c8083c32e4c78786c85c6b845f7da825c17b369544328156c84e3fc9e8",
+          "specificity": "Captures aerial arrival, resurgence, and rival’s renewed confidence effectively",
+          "voice": "Dramatic, building suspense",
+          "pacing": "Accelerated, heightening the encounter",
+          "fact_preservation": "High, relies on established score",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P12",
+            "verdict": "PASS",
+            "specificity": "Captures aerial arrival, resurgence, and rival’s renewed confidence effectively",
+            "voice": "Dramatic, building suspense",
+            "pacing": "Accelerated, heightening the encounter",
+            "fact_preservation": "High, relies on established score",
+            "protected_beat_assessment": "Strong, key plot point established"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "935504d8afa6b569c5ff599903dcf6da6c67d5e64c2aa2d1f22bbd69f00def31"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P13",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "folio_copy_sha256": "17131829cfb3fbfc7b8957c260c4108539cb9be52eae0a8350633527aeca16b9",
+          "intent_sha256": "89af3dfbd99363cf17ed8532c37ad9def3f51e17ca03253b4ed41c1a65e4f397",
+          "specificity": "Clerk’s action – deliberate choice, reinforces Snake’s control",
+          "voice": "Measured, conveying Snake’s resolve",
+          "pacing": "Controlled, emphasizes key decision",
+          "fact_preservation": "Low, action-focused, minimal data",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P13",
+            "verdict": "PASS",
+            "specificity": "Clerk’s action – deliberate choice, reinforces Snake’s control",
+            "voice": "Measured, conveying Snake’s resolve",
+            "pacing": "Controlled, emphasizes key decision",
+            "fact_preservation": "Low, action-focused, minimal data",
+            "protected_beat_assessment": "Moderate, supports thematic element"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "fa33b357ff145c87bc23d28e511003878cd2788221c7477e57280de4eba02f37"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P14",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "folio_copy_sha256": "deb2cd76cfc9170c7f1b11e32d2df2860be313f10f46c10854bc2b389a9b5205",
+          "intent_sha256": "6e632c81601dcbf8a1423fe3bcc8a9ad0500c21ceb23da2f4bbfb38c6fa6d61c",
+          "specificity": "Centaur’s perspective – contrasting dominance and unresolved outcome",
+          "voice": "Observant, highlighting strategic shift",
+          "pacing": "Balanced, establishes new dynamic",
+          "fact_preservation": "Medium, score overlay included",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P14",
+            "verdict": "PASS",
+            "specificity": "Centaur’s perspective – contrasting dominance and unresolved outcome",
+            "voice": "Observant, highlighting strategic shift",
+            "pacing": "Balanced, establishes new dynamic",
+            "fact_preservation": "Medium, score overlay included",
+            "protected_beat_assessment": "Strong, visual metaphor established"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "b16daaed5f4e270378ce482749af2a7038efc38bf4ff704a8cc281c427726766"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P15",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "f1be3964babe294ff745eb7cf045862b018916bd96af70f68daa2704787f61b9",
+          "folio_copy_sha256": "ac6c413bbc32bddb8cf7fb934794eaf240bd488db5f450fd416d16ef55d26f6a",
+          "intent_sha256": "7f305645b83457342860a9bdd095e8c9c6939beae8e98961cb035e974d660820",
+          "specificity": "Adjacent historical and current ledger entries; exact score overlay.",
+          "voice": "Authoritative, final resolution",
+          "pacing": "Concluding, solidifies narrative",
+          "fact_preservation": "High, precise score details",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P15",
+            "verdict": "REVISE",
+            "specificity": "Ledger entries – conditional win, retains both records accurately",
+            "voice": "Authoritative, final resolution",
+            "pacing": "Concluding, solidifies narrative",
+            "fact_preservation": "High, precise score details",
+            "protected_beat_assessment": "Strong, thematic closure achieved"
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Adjacent historical and current ledger entries; exact score overlay.",
+          "commission_binding_sha256": "a70ae85f54e0d93db12e1380e9a0b9ed5434d4810c97e50fa0020cfa651aa273"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P16",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+          "folio_copy_sha256": "1393aa816907d128340ba4c6c8c3e6ee519bff9cd4f9aab3231648e4fb74374f",
+          "intent_sha256": "4376f2d2f2facbcdd2bab7d62b121cd1501a223659e27d01d36c5f583284e951",
+          "specificity": "Establishes warm domestic setting, introduces competitive tension effectively.",
+          "voice": "Warm, inviting, sets up conflict.",
+          "pacing": "Good, builds anticipation for disruption.",
+          "fact_preservation": "None – purely narrative.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P16",
+            "verdict": "PASS",
+            "specificity": "Establishes warm domestic setting, introduces competitive tension effectively.",
+            "voice": "Warm, inviting, sets up conflict.",
+            "pacing": "Good, builds anticipation for disruption.",
+            "fact_preservation": "None – purely narrative.",
+            "protected_beat_assessment": "Strong – establishes core conflict and character dynamics."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "b435b8d4e6dfa91d9155c628c090db750bf32cfdfa61b360ca4f0908e4b93725"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P17",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+          "folio_copy_sha256": "0e4f545ceea4b4e5c867a0b55eed20d355119b104f386313058dcb39da578da2",
+          "intent_sha256": "fefa29e04a6a9abebf4ddb1681e4dafd30e0fd608b95bc2cf9792b2fd4cdf1e6",
+          "specificity": "Introduces the Belt Keeper, visually striking and immediately antagonistic.",
+          "voice": "Dramatic, slightly menacing, establishes the antagonist’s presence.",
+          "pacing": "Rapid, impactful reveal of the key antagonist.",
+          "fact_preservation": "None – character introduction only.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P17",
+            "verdict": "PASS",
+            "specificity": "Introduces the Belt Keeper, visually striking and immediately antagonistic.",
+            "voice": "Dramatic, slightly menacing, establishes the antagonist’s presence.",
+            "pacing": "Rapid, impactful reveal of the key antagonist.",
+            "fact_preservation": "None – character introduction only.",
+            "protected_beat_assessment": "Excellent – clear antagonist reveal and initial exchange."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "b64ff8a7bae613fb03db23d0c88ad05b85590a050912efc48330d745c20efdf7"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P18",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+          "folio_copy_sha256": "d15dc718dd541aaa692da6f4e738ca09f83be175fb84b3accf8bc1fb52ac9861",
+          "intent_sha256": "c19f28502983fd94f6d429219aa1d146067a027a2933224dc80fa7b8bad09f67",
+          "specificity": "Highlights protective action, family safety, and escalating confrontation.",
+          "voice": "Tense, suspenseful, emphasizes the stakes of the conflict.",
+          "pacing": "Controlled escalation, builds tension effectively.",
+          "fact_preservation": "None – focuses on narrative action.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P18",
+            "verdict": "PASS",
+            "specificity": "Highlights protective action, family safety, and escalating confrontation.",
+            "voice": "Tense, suspenseful, emphasizes the stakes of the conflict.",
+            "pacing": "Controlled escalation, builds tension effectively.",
+            "fact_preservation": "None – focuses on narrative action.",
+            "protected_beat_assessment": "Solid – reinforces protective choice and family safety."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "2ce1d2b2d7b0872e8ad86d3960f9677e29eb3c8d332e2cdb57c9c5d7519d55da"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P19",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "a983a7ace0fd9ba51c855429e8bc38c8e232223b424b89e3e1ba2d20732c6819",
+          "folio_copy_sha256": "fd9a746d153fc961915466570616adfee2f57aa53880b7ceb3062f216c0a0020",
+          "intent_sha256": "bc48e55d713a148bb72cb5cbaae1df5b78d9cb1d456507bc01609cdfde26ead9",
+          "specificity": "Provides comedic resolution, restores order, and concludes the scene.",
+          "voice": "Lighthearted, slightly absurd, satisfying conclusion.",
+          "pacing": "Smooth, wraps up the scene effectively.",
+          "fact_preservation": "Data included – football stats, reinforces competitive context.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P19",
+            "verdict": "PASS",
+            "specificity": "Provides comedic resolution, restores order, and concludes the scene.",
+            "voice": "Lighthearted, slightly absurd, satisfying conclusion.",
+            "pacing": "Smooth, wraps up the scene effectively.",
+            "fact_preservation": "Data included – football stats, reinforces competitive context.",
+            "protected_beat_assessment": "Good – delivers comedic payoff and reinforces thematic elements."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "ceebe5f1270b553ce4670fc39761c6354554cdb436a2be9b92468f4100c337ea"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P20",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+          "folio_copy_sha256": "c94eb170bb7ad13d2893d475fec6a159a2e80882bf20ed2e61e192e2d911f5bf",
+          "intent_sha256": "2a59f93668096ecabf2b8b1b1be4c685a321959ac51c11d53582b0c2eb745adc",
+          "specificity": "Three planned panels establish yard, chair and visitor.",
+          "voice": "Clear, concise, and focused on narrative beats.",
+          "pacing": "Good, but could benefit from more visual detail.",
+          "fact_preservation": "Accurate representation of text content.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P20",
+            "verdict": "REVISE",
+            "specificity": "Strong reader job focus; expand visual beats for clarity.",
+            "voice": "Clear, concise, and focused on narrative beats.",
+            "pacing": "Good, but could benefit from more visual detail.",
+            "fact_preservation": "Accurate representation of text content.",
+            "protected_beat_assessment": "All beats present and well-defined."
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Three planned panels establish yard, chair and visitor.",
+          "commission_binding_sha256": "28d516d060239bb95c020a950a85295816f463fd22d652dd9a07c1b8e71f4691"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P21",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+          "folio_copy_sha256": "8954ca949ebfde40a7a2921c7de9ba0fb4c8b87f3307b68da335c03a495b9157",
+          "intent_sha256": "dfcbb8935d3b43a91121d6c75776f47be3972eefb9d2999072946cba9a652389",
+          "specificity": "Excellent beat mapping; historical callback well-integrated.",
+          "voice": "Precise and detailed, reflecting the competitive tone.",
+          "pacing": "Well-paced, balancing banter and score context.",
+          "fact_preservation": "Accurate reflection of the provided data.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P21",
+            "verdict": "PASS",
+            "specificity": "Excellent beat mapping; historical callback well-integrated.",
+            "voice": "Precise and detailed, reflecting the competitive tone.",
+            "pacing": "Well-paced, balancing banter and score context.",
+            "fact_preservation": "Accurate reflection of the provided data.",
+            "protected_beat_assessment": "All beats present and well-defined."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "2b32e47aa3e925ac173599584365079621ff082b66c2ab075bfd04de30c41399"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P22",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+          "folio_copy_sha256": "1518e5215a0133c63a7ee897f3516e1192cbccb311aea8ac242e5da51b2f5838",
+          "intent_sha256": "e0de16d0030a2fdf5ae5d2439e84be02f88da3798a6bc7567cd93c1c242d3acd",
+          "specificity": "Three planned panels carry action, chair displacement and pressure.",
+          "voice": "Descriptive, but needs more vivid action portrayal.",
+          "pacing": "Slightly rushed; needs more visual emphasis.",
+          "fact_preservation": "Accurate, but could benefit from stronger imagery.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P22",
+            "verdict": "REVISE",
+            "specificity": "Expand action description; strengthen visual beat connection.",
+            "voice": "Descriptive, but needs more vivid action portrayal.",
+            "pacing": "Slightly rushed; needs more visual emphasis.",
+            "fact_preservation": "Accurate, but could benefit from stronger imagery.",
+            "protected_beat_assessment": "Action beat needs refinement."
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Three planned panels carry action, chair displacement and pressure.",
+          "commission_binding_sha256": "d04eeeedcb8613829493f72d08ed353f16c5dc452855f2007181806ec47b12c2"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P23",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "7e2eb8dfdafc0c2918fc8aadedbc6174c5a2141a4ef71f98e58907d780f53a73",
+          "folio_copy_sha256": "1c27b34c807ee3f2016566d80f99a88e1e382de48e4ee860ec1140b9b455249c",
+          "intent_sha256": "aae5164d15b66b202b947c4a2bdd138c2e44bcbba389e653b5902953951c161b",
+          "specificity": "Solid conclusion; motif closure effectively executed.",
+          "voice": "Clear and satisfying resolution of the scene.",
+          "pacing": "Well-paced, concluding the sequence effectively.",
+          "fact_preservation": "Accurate representation of the final outcome.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P23",
+            "verdict": "PASS",
+            "specificity": "Solid conclusion; motif closure effectively executed.",
+            "voice": "Clear and satisfying resolution of the scene.",
+            "pacing": "Well-paced, concluding the sequence effectively.",
+            "fact_preservation": "Accurate representation of the final outcome.",
+            "protected_beat_assessment": "All beats present and well-defined."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "6feff00ba21f96c9e58b45422b2bedec26660055dca0af623201fec4c7722dd4"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P24",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+          "folio_copy_sha256": "91e5f0b9991b8f6ea8ca2a98133dc15ab54db614686c972a56d60b1c783f1460",
+          "intent_sha256": "043076ea615ab86602716be71d5b7962e67aedfff883961c880115a5248152ba",
+          "specificity": "Three planned panels establish yard, arrival and armor.",
+          "voice": "Neutral",
+          "pacing": "Good",
+          "fact_preservation": "N/A",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P24",
+            "verdict": "REVISE",
+            "specificity": "Strong visual setup; clarifies season context & initial conflict.",
+            "voice": "Neutral",
+            "pacing": "Good",
+            "fact_preservation": "N/A",
+            "protected_beat_assessment": "Excellent"
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Three planned panels establish yard, arrival and armor.",
+          "commission_binding_sha256": "95d679ad1766bb812a58bbc6947db36d816ff9885828e5455061afe835314d5f"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P25",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+          "folio_copy_sha256": "068567295cbe0d01f04410362f838dd9f57d9b10ef2c74d7af3fd4cb09db0da2",
+          "intent_sha256": "b67162db58c469e1ce5446fa7975313f58cb8327ef9ac610ab8d18b807f91e9b",
+          "specificity": "Three planned panels establish host, briefcase and dialogue.",
+          "voice": "Neutral",
+          "pacing": "Good",
+          "fact_preservation": "N/A",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P25",
+            "verdict": "REVISE",
+            "specificity": "Character introductions solid; establishes conflicting motivations clearly.",
+            "voice": "Neutral",
+            "pacing": "Good",
+            "fact_preservation": "N/A",
+            "protected_beat_assessment": "Good"
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Three planned panels establish host, briefcase and dialogue.",
+          "commission_binding_sha256": "4b20b48f12090fcd40754466e6b910219c88734a4533111715614f9ae82881da"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P26",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+          "folio_copy_sha256": "cff86a1d78a49fe86a3d211104555cffadda53871a2de3ef7b7ed8b07ba97ff8",
+          "intent_sha256": "16d4bd5f3e877f29092b31ed860fb5750b2f8d6f3cc99845f2cea364f02ed4e7",
+          "specificity": "Three planned panels carry spatial setup, imbalance and reaction.",
+          "voice": "Neutral",
+          "pacing": "Good",
+          "fact_preservation": "N/A",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P26",
+            "verdict": "REVISE",
+            "specificity": "Environmental detail effective; builds suspense for the payoff.",
+            "voice": "Neutral",
+            "pacing": "Good",
+            "fact_preservation": "N/A",
+            "protected_beat_assessment": "Good"
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Three planned panels carry spatial setup, imbalance and reaction.",
+          "commission_binding_sha256": "61cf57e46ee52978a1c27d86fcac51ea2928aec6e769403956f87abfeed07459"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P27",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "b04837a4e7e5974dc6d9b48db9cd0bad43cede510c505f4c9d3da780ba56cbe3",
+          "folio_copy_sha256": "3081045b74caf7fb526d757972b349bbd4e375d0ba3d841b9781f368c1ede3e7",
+          "intent_sha256": "167005bf61bdcccd6f50a211a1be2722294453e305d07caa2191ceff8e2dba88",
+          "specificity": "Satisfies all beats; clear resolution and thematic closure.",
+          "voice": "Neutral",
+          "pacing": "Good",
+          "fact_preservation": "N/A",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P27",
+            "verdict": "PASS",
+            "specificity": "Satisfies all beats; clear resolution and thematic closure.",
+            "voice": "Neutral",
+            "pacing": "Good",
+            "fact_preservation": "N/A",
+            "protected_beat_assessment": "Excellent"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "163c7f5920d19ed3398e470512ffa4faf1e7856794af456feee5eae1cf2c8f6d"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P28",
+        "receipt": {
+          "reviewer": "Bullpen Umpire local Gemma3:4b adjudication",
+          "verdict": "PASS",
+          "manuscript_sha256": "cd0f8af234bfeb573b2ba4a5e487e4424d3f15db5617cc07d2345dabd16c2d0b",
+          "folio_copy_sha256": "200bd47153afc2f1bcec758b64f49eb8e1eda8b3f4036628980efe92a57c2711",
+          "intent_sha256": "0fb8b6bb535848f8e70630880e6e682aa158a84a1e95f30ece4a02c562bed1da",
+          "specificity": "Four planned panels preserve quiet invitation; no extra page.",
+          "voice": "Concise, evocative, consistent tone.",
+          "pacing": "Slightly slow; could benefit from tighter prose.",
+          "fact_preservation": "Accurate representation of text.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P28",
+            "verdict": "REVISE",
+            "specificity": "Redundant phrasing; clarifies invitation, strengthens visual cues.",
+            "voice": "Concise, evocative, consistent tone.",
+            "pacing": "Slightly slow; could benefit from tighter prose.",
+            "fact_preservation": "Accurate representation of text.",
+            "protected_beat_assessment": "Meets expectations for establishing setting and character dynamic."
+          },
+          "umpire_disposition": "ACCEPT_EXISTING",
+          "adjudication_note": "Four planned panels preserve quiet invitation; no extra page.",
+          "commission_binding_sha256": "60def12064bcebed3f48c5b0f2dc04345df5aa0b8bede2b56582bfd026252901"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P29",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "cd0f8af234bfeb573b2ba4a5e487e4424d3f15db5617cc07d2345dabd16c2d0b",
+          "folio_copy_sha256": "a77daddc41f677319446401c7ec4fc0c6b63578b43c3edb731ab3d2ec7ecebaa",
+          "intent_sha256": "ea1b5b3d0bb64479556705ee8f0bfdd2ad7be1ae9774ca49bb2a8b54da787aea",
+          "specificity": "Strong visual description; maintains momentum, clear result caption.",
+          "voice": "Confident, descriptive, consistent tone.",
+          "pacing": "Well-paced; effectively builds the scene's resolution.",
+          "fact_preservation": "Accurate representation of text.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P29",
+            "verdict": "PASS",
+            "specificity": "Strong visual description; maintains momentum, clear result caption.",
+            "voice": "Confident, descriptive, consistent tone.",
+            "pacing": "Well-paced; effectively builds the scene's resolution.",
+            "fact_preservation": "Accurate representation of text.",
+            "protected_beat_assessment": "Meets expectations for concluding the scene effectively."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "9c6d8ce98fd06b7390a9fadd84b2df0d6f00636c2f6d9a1348b9939acd707ed3"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P30",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "5a56911852c825ace6efd0c0e8dc50f26110f2e9dc4b811485869a246c8a534a",
+          "folio_copy_sha256": "5a56911852c825ace6efd0c0e8dc50f26110f2e9dc4b811485869a246c8a534a",
+          "intent_sha256": "03b1f409edf83bdd5df1910c9d298d2c246ac62f05ba798048795abadd4aba07",
+          "specificity": "Accurate player performance, clear scoring explanations, good flow.",
+          "voice": "Informative, slightly conversational.",
+          "pacing": "Appropriate for a weekly recap.",
+          "fact_preservation": "All data accurately represented.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P30",
+            "verdict": "PASS",
+            "specificity": "Accurate player performance, clear scoring explanations, good flow.",
+            "voice": "Informative, slightly conversational.",
+            "pacing": "Appropriate for a weekly recap.",
+            "fact_preservation": "All data accurately represented.",
+            "protected_beat_assessment": "Successfully captures the core editorial message."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "a0f11551b7b7b2124e10c27559fac6508619f2fe6e5f4aa3569d0df28555ee13"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P31",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "3fb5192f381381846cae9e37a4a298c0bd568bae860c3278b16c257bb67ec596",
+          "folio_copy_sha256": "3fb5192f381381846cae9e37a4a298c0bd568bae860c3278b16c257bb67ec596",
+          "intent_sha256": "c28e1f971efa3e3763448f1e463058a58b8ac6c95db3f25edb4452c55f4f3aa8",
+          "specificity": "Editorial rankings clearly presented, concise team summaries, good hierarchy.",
+          "voice": "Analytical, authoritative.",
+          "pacing": "Well-structured for a ranked update.",
+          "fact_preservation": "Correctly reflects the editorial ranking changes.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P31",
+            "verdict": "PASS",
+            "specificity": "Editorial rankings clearly presented, concise team summaries, good hierarchy.",
+            "voice": "Analytical, authoritative.",
+            "pacing": "Well-structured for a ranked update.",
+            "fact_preservation": "Correctly reflects the editorial ranking changes.",
+            "protected_beat_assessment": "Effectively communicates the editorial's ranking priorities."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "a9ea90229924b583c9f6a43a61744ad7ef984f3d80526b5234f5b96d4436b63a"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P32",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "a961c8cc6ec23923528e42784d992d11b57bbb7bf4d42346a08428293409ea7c",
+          "folio_copy_sha256": "a961c8cc6ec23923528e42784d992d11b57bbb7bf4d42346a08428293409ea7c",
+          "intent_sha256": "c28e1f971efa3e3763448f1e463058a58b8ac6c95db3f25edb4452c55f4f3aa8",
+          "specificity": "Lineup movement explained, divisional context provided, clear playoff implications.",
+          "voice": "Narrative, focused on competitive storylines.",
+          "pacing": "Suitable for a recap of shifting standings.",
+          "fact_preservation": "Accurate reflection of the editorial's ranking adjustments.",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P32",
+            "verdict": "PASS",
+            "specificity": "Lineup movement explained, divisional context provided, clear playoff implications.",
+            "voice": "Narrative, focused on competitive storylines.",
+            "pacing": "Suitable for a recap of shifting standings.",
+            "fact_preservation": "Accurate reflection of the editorial's ranking adjustments.",
+            "protected_beat_assessment": "Successfully integrates the editorial's narrative with the data."
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "70cf8a891a7fcb6d851180246e018710683bdf874a4f92594f4c5b53bcdb2456"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P33",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "6c8d4c5592783bc818958def80c0252bffe8a1da585fbb2f8e34bed296c88c9c",
+          "folio_copy_sha256": "6c8d4c5592783bc818958def80c0252bffe8a1da585fbb2f8e34bed296c88c9c",
+          "intent_sha256": "77c23436a0d38fd472f748c670ff0215f91430e94202f61192c81b135cf07aa6",
+          "specificity": "Accurate summary of standings, losses, and Zeek's lead; solid betting line.",
+          "voice": "Neutral, factual reporting",
+          "pacing": "Efficient, concise, direct",
+          "fact_preservation": "Verified financial data, standings, and names",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P33",
+            "verdict": "PASS",
+            "specificity": "Accurate summary of standings, losses, and Zeek's lead; solid betting line.",
+            "voice": "Neutral, factual reporting",
+            "pacing": "Efficient, concise, direct",
+            "fact_preservation": "Verified financial data, standings, and names",
+            "protected_beat_assessment": "Matches original betting line and settlement"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "9cd6d3d4e0ec9a3bc938c2172e58e9e0debc45d0719666ca52126e0a57b10981"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P34",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "18f837318841357e65bf9e504c56c94a92774e565b78dc8c3921ad1401df8e5f",
+          "folio_copy_sha256": "18f837318841357e65bf9e504c56c94a92774e565b78dc8c3921ad1401df8e5f",
+          "intent_sha256": "77c23436a0d38fd472f748c670ff0215f91430e94202f61192c81b135cf07aa6",
+          "specificity": "Clear statement of book closure and playoff implications; succinct narrative.",
+          "voice": "Authoritative, declarative",
+          "pacing": "Deliberate, emphasizing finality",
+          "fact_preservation": "Verified playoff status and book closure",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P34",
+            "verdict": "PASS",
+            "specificity": "Clear statement of book closure and playoff implications; succinct narrative.",
+            "voice": "Authoritative, declarative",
+            "pacing": "Deliberate, emphasizing finality",
+            "fact_preservation": "Verified playoff status and book closure",
+            "protected_beat_assessment": "Matches original settlement and closure announcement"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "030de38f327b6ec24e46b8e780c83b5ddb089a22ae88f509eb50222394bf102a"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P35",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "0a087c01a846f11e137b898891a73a992ebdcaba865cfef2af3ebc4b1f471b66",
+          "folio_copy_sha256": "0a087c01a846f11e137b898891a73a992ebdcaba865cfef2af3ebc4b1f471b66",
+          "intent_sha256": "7e8ab28dc0ff99c345372e50008af3481dc11fb939a70545bb325234ff38890d",
+          "specificity": "Accurate seed/division hierarchy and playoff scenarios; detailed FFHub estimates.",
+          "voice": "Analytical, probabilistic",
+          "pacing": "Detailed, comprehensive, data-driven",
+          "fact_preservation": "Verified seed placements, playoff counts, and FFHub estimates",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P35",
+            "verdict": "PASS",
+            "specificity": "Accurate seed/division hierarchy and playoff scenarios; detailed FFHub estimates.",
+            "voice": "Analytical, probabilistic",
+            "pacing": "Detailed, comprehensive, data-driven",
+            "fact_preservation": "Verified seed placements, playoff counts, and FFHub estimates",
+            "protected_beat_assessment": "Matches official ESPN seeds and FFHub projections"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "875e6c79822784d8a309fb3b85b1f1af65c6ee57bf774b5e85eb6c483a36ec36"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P36",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "41c50ff985dc3ab29a6a2964ff4ded24a4760477f27de511d40e0bf12df49727",
+          "folio_copy_sha256": "41c50ff985dc3ab29a6a2964ff4ded24a4760477f27de511d40e0bf12df49727",
+          "intent_sha256": "895ff4fe2e1bfe09b07d441ecbaa25a414a7729cb2e25fb16b3c9fb1e11bfc2c",
+          "specificity": "Highlights Red vs. Slob matchup; accurate fixture details and odds.",
+          "voice": "Descriptive, competitive",
+          "pacing": "Focused, narrative-driven, competitive",
+          "fact_preservation": "Verified fixture details and odds from vendor estimates",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P36",
+            "verdict": "PASS",
+            "specificity": "Highlights Red vs. Slob matchup; accurate fixture details and odds.",
+            "voice": "Descriptive, competitive",
+            "pacing": "Focused, narrative-driven, competitive",
+            "fact_preservation": "Verified fixture details and odds from vendor estimates",
+            "protected_beat_assessment": "Matches preview of Red at Slob with highlighted fixture"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "1a721cecf8bbb22bd6e9b48ee8b7ac027abd9291f17ec4145200680544b40772"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      },
+      {
+        "folio_id": "W13-P37",
+        "receipt": {
+          "reviewer": "Bullpen local Gemma3:4b editorial review",
+          "verdict": "PASS",
+          "manuscript_sha256": "8bf54da9e841319b055cbe96ae33e95c505f7e1a5626c8ef24b986afcf26ffdf",
+          "folio_copy_sha256": "8bf54da9e841319b055cbe96ae33e95c505f7e1a5626c8ef24b986afcf26ffdf",
+          "intent_sha256": "a67f54f6eb128c14adb4c6707716d467ecbdff1eb39dcbbf1d7708c4071a26f5",
+          "specificity": "Literary closing; evocative imagery and thematic resonance; no factual claims.",
+          "voice": "Poetic, reflective",
+          "pacing": "Slow, deliberate, atmospheric",
+          "fact_preservation": "None",
+          "scope": "Internal pre-render independent AI editorial disposition only; no authenticated release authority or raster inspection.",
+          "original_review": {
+            "folio_id": "W13-P37",
+            "verdict": "PASS",
+            "specificity": "Literary closing; evocative imagery and thematic resonance; no factual claims.",
+            "voice": "Poetic, reflective",
+            "pacing": "Slow, deliberate, atmospheric",
+            "fact_preservation": "None",
+            "protected_beat_assessment": "Matches literary closing movement and thematic elements"
+          },
+          "umpire_disposition": null,
+          "adjudication_note": null,
+          "commission_binding_sha256": "ab480bad0064f370a1243a406e42b64e232271991085c330fcd0d4f2002f6535"
+        },
+        "structural_editorial_validator": "PASS",
+        "authority_promotion": false
+      }
+    ]
+  },
+  "characters": {
+    "source_review_rows": [
+      {
+        "character_id": "CHAR-JAKE-KALOPER",
+        "presentation_sha256": "fe8ce76e267c4c0d8985b2f108b7384d928d3515704d93a20808480c438777e8",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": false,
+        "source_candidate_review": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN"
+      },
+      {
+        "character_id": "CHAR-WILSON-LOOK",
+        "presentation_sha256": "3404ccc361a218c42bb0f7ee65ebe90d2b4076c1240125300e93ca05df2a772f",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": false,
+        "source_candidate_review": "OCT12_CANDIDATE_WITH_OCT18_AND_W12_COMPARISON_PENDING_INDEPENDENT_APPROVAL",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN",
+        "continuity_evidence": {
+          "October12_candidate_sha256": "c4ef045845641e6e2067d1ed82be20b9a0fd154c41aff0bfec4c2e36d26d319d",
+          "Week12_P09_sha256": "4cc378efdb1c4cb8e4a8ca4c2e8e130cde336bb71c645a6d5e88d0ece65101cd",
+          "observation": "One Arsenal gorilla-centaur; four hooves visible in prior folio. October12 rear view alone is incomplete. Old bipedal primary excluded."
+        }
+      },
+      {
+        "character_id": "CHAR-PHILLIP-PITTS",
+        "presentation_sha256": "0c6d6ee2cdd1c1f77c58cda2e5e25c0b482943279e433b16e14aa1277e201a65",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": true,
+        "source_candidate_review": "HISTORICAL_ORIGINAL_RETAINED_NO_SUPERSESSION",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN",
+        "continuity_evidence": {
+          "prior_folios": [
+            {
+              "file": "W12-P12-The-Last-Six-Feet.png",
+              "sha256": "544b173b2591133eb30add34349e25d3308918b6dec2c893b9d0913a389f925c"
+            },
+            {
+              "file": "W12-P13-The-Bank-Knows-Its-Own.png",
+              "sha256": "e0ff30f0764ab842e9353c4e65cfd5a920cf3603b129cc4fd38a20c8f16ff044"
+            }
+          ],
+          "observation": "Historical original shows retired dreadlocks. Week12 three distinct serpent heads, single armored body, no restored dreads. Current scene locks control."
+        }
+      },
+      {
+        "character_id": "CHAR-AUSTIN-BYARS",
+        "presentation_sha256": "e5600122b9a4c85684f968b17b27edafa0b75e9e161ad02ead8329e97794bce3",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": true,
+        "source_candidate_review": "HISTORICAL_ORIGINAL_RETAINED_NO_SUPERSESSION",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN"
+      },
+      {
+        "character_id": "CHAR-BRANDON-PRYOR",
+        "presentation_sha256": "f12df5e269823726ffa99833d6207d5747f8ab2cfdeaa5c171fa5e8acf82093e",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": true,
+        "source_candidate_review": "HISTORICAL_ORIGINAL_RETAINED_NO_SUPERSESSION",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN"
+      },
+      {
+        "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+        "presentation_sha256": "5b3ad2add4a73e224a666379920a53cd9d217afd11b39d9babad99ee17c1e515",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": false,
+        "source_candidate_review": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN"
+      },
+      {
+        "character_id": "CHAR-ZACH-WILSON",
+        "presentation_sha256": "c0ac1b3314c32b8e85c82045268c21a0d9c52525c2fd8ad869aaff449b4cf36a",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": false,
+        "source_candidate_review": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN"
+      },
+      {
+        "character_id": "CHAR-KEVIN-ZEEK",
+        "presentation_sha256": "53bcf61c8514173a35caf7fc3d8b65f4c04a28ac7f0d2e182cc1cce014621e3b",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": false,
+        "source_candidate_review": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN"
+      },
+      {
+        "character_id": "CHAR-BOBBY-MITCHELL",
+        "presentation_sha256": "d88f6ffdde967d0dee2ec350f0d9314f2e8b4da4dd9b8d8d1890bc28d6fae736",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": false,
+        "source_candidate_review": "PRESENTATION_CANDIDATE_WITH_MORPHOLOGY_REVIEW_HOLD",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN",
+        "continuity_evidence": {
+          "prior_folios": [
+            {
+              "file": "W12-P12-The-Last-Six-Feet.png",
+              "sha256": "544b173b2591133eb30add34349e25d3308918b6dec2c893b9d0913a389f925c"
+            },
+            {
+              "file": "W12-P13-The-Bank-Knows-Its-Own.png",
+              "sha256": "e0ff30f0764ab842e9353c4e65cfd5a920cf3603b129cc4fd38a20c8f16ff044"
+            }
+          ],
+          "observation": "Chained canine hound at swamp bank and dock; not the serpent on boat. Comparative morphology supports current appearance; not a new primary or boat reference."
+        }
+      },
+      {
+        "character_id": "CHAR-BEN-WHIPPLE",
+        "presentation_sha256": "0cb352849ff671488948b2d5eea60f49f1e3aa6ee974369e34bc85afcb3abc2f",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": false,
+        "source_candidate_review": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN"
+      },
+      {
+        "character_id": "CHAR-DAVID-BABB",
+        "presentation_sha256": "f7fa692603289275c819dec2e5e1e09ea69bf33309c1bea1da0151a026b8f340",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": false,
+        "source_candidate_review": "PRESENTATION_CANDIDATE_RECOMMENDED_FOR_INDEPENDENT_REVIEW",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN"
+      },
+      {
+        "character_id": "CHAR-MANNING-WELTY",
+        "presentation_sha256": "d9b7cf1c1ea18e8f4b615cb71471909dbede1cd8ebd4518e71e9437af7b05f04",
+        "presentation_integrity": "PASS",
+        "original_integrity_verified": true,
+        "source_candidate_review": "HISTORICAL_ORIGINAL_RETAINED_NO_SUPERSESSION",
+        "independent_primary_approval": "HOLD",
+        "provider_mount": false,
+        "final_raster_C1": "NOT_RUN"
+      }
+    ],
+    "followup_visual_attempts": [
+      {
+        "character_id": "CHAR-WILSON-LOOK",
+        "valid": false,
+        "error": "Unterminated string starting at: line 5 column 3 (char 1026)"
+      },
+      {
+        "character_id": "CHAR-PHILLIP-PITTS",
+        "valid": false,
+        "error": "Unterminated string starting at: line 4 column 18 (char 503)"
+      },
+      {
+        "character_id": "CHAR-AUSTIN-BYARS",
+        "valid": false,
+        "error": "Unterminated string starting at: line 5 column 26 (char 1010)"
+      },
+      {
+        "character_id": "CHAR-BRANDON-PRYOR",
+        "valid": false,
+        "error": "Unterminated string starting at: line 5 column 3 (char 1039)"
+      },
+      {
+        "character_id": "CHAR-BOBBY-MITCHELL",
+        "valid": false,
+        "error": "Unterminated string starting at: line 5 column 3 (char 1022)"
+      },
+      {
+        "character_id": "CHAR-MANNING-WELTY",
+        "valid": false,
+        "error": "Unterminated string starting at: line 5 column 26 (char 901)"
+      }
+    ],
+    "valid_followup_outputs": 0,
+    "director_dispositions": [
+      {
+        "slug": "the_librarian",
+        "response": "Evaluation of Candidate Source Packages – Initial Assessment\n\nThe current state reflects several divergent representations of the core character assets. A tiered evaluation is warranted, prioritizing clarity of source lineage and adherence to established canonical representations.\n\n**Qualified Disposition – DK (Character-Kyle) – Requires Immediate Stabilization**\n\n*   **Provenance:** The October 12th rear-angle candidate (“CHAR-WILSON-LOOK”) presents a significant anomaly. The fused gorilla/equine body, coupled with the Arsenal-themed armor, is demonstrably inconsistent with documented primary sources. The documented W12 P09 depiction—a single-bodied four-hooved creature—overrides the October 12th depiction.\n*   **Evidence:** The claim of a gorilla/equine integration is unsupported by the provided photographic evidence alone, particularly given the obscured limbs. I require the Scout to immediately engage with the source data to determine the exact origins of this depiction, assess the potential for malicious tampering, and, if"
+      },
+      {
+        "slug": "the_umpire",
+        "response": "Hash verification of presentation crops is complete. Eight candidates have been assessed.\n\nI require clarification: Is the “independent character approval” currently in HOLD_PRIMARY_APPROVAL status? Please provide the specific outcome of that approval process."
+      }
+    ],
+    "disposition": "Follow-up image model emitted invalid JSON; excluded. Librarian conflated DK identity and suggested unsupported tampering; excluded. Umpire did not grant primary source approval. Preserve eight previous candidate evaluations, comparative references, and 12 verified hashes. No false PASS for primary or C1."
+  },
+  "remaining": [
+    "Independent release authority registration / Steward acceptance",
+    "Independent exact character version approval and provider receipt",
+    "Atlas/technology acceptance",
+    "Actual selected PNG QA after authorized generation"
+  ],
+  "no_new_pngs": true,
+  "commission_unchanged": true
+}

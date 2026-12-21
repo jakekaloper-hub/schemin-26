@@ -1,0 +1,153 @@
+{
+  "status": "EDITORIAL_CANDIDATE_BASELINE_VERIFIED_APPROVAL_PENDING",
+  "date": "2026-12-08",
+  "method": "Editorial strength judgement, using season scoring, records, Week 13 scores and head-to-head outcomes; not ESPN seed order, no claim of fixed quantitative formula.",
+  "baseline": {
+    "week": 12,
+    "source": "Original local 34-page assembled Week 12 PDF and corresponding native P05 and P06; visually read both ranking folios. Distribution not independently verified.",
+    "pdf_sha256": "7135f5d7543e36e4250838ff05228a9df011208d2cbaa7c95bb51ec6d05027d4",
+    "p05_sha256": "a2aea2951c44d9357fe2d9cdaf6ef41964b335e017a887ed1c72142133941fce",
+    "p06_sha256": "45029995389158ccb36b712c32dfafa0c0b72be4b0d6aacd10f5c6c1c0afd292"
+  },
+  "rows": [
+    {
+      "team": "Slob on my Dobb",
+      "rank": 1,
+      "prior_rank": 3,
+      "movement": 2,
+      "wins": 9,
+      "losses": 4,
+      "points_for": 2099.27,
+      "week_13_points": 205.18,
+      "reason": "Week-high score and season scoring leader."
+    },
+    {
+      "team": "His Majesty's Blood",
+      "rank": 2,
+      "prior_rank": 1,
+      "movement": -1,
+      "wins": 9,
+      "losses": 4,
+      "points_for": 1978.61,
+      "week_13_points": 135.32,
+      "reason": "Top ESPN seed, nine wins; won Christmas matchup."
+    },
+    {
+      "team": "Dr. Duckhook",
+      "rank": 3,
+      "prior_rank": 2,
+      "movement": -1,
+      "wins": 8,
+      "losses": 5,
+      "points_for": 1984.36,
+      "week_13_points": 150.76,
+      "reason": "Second in season points despite defeat."
+    },
+    {
+      "team": "Seven Deadly Chins",
+      "rank": 4,
+      "prior_rank": 5,
+      "movement": 1,
+      "wins": 8,
+      "losses": 5,
+      "points_for": 1763.14,
+      "week_13_points": 144.6,
+      "reason": "Eighth win and Justin Jefferson's 44.90."
+    },
+    {
+      "team": "Three Dreaded Snake",
+      "rank": 5,
+      "prior_rank": 6,
+      "movement": 1,
+      "wins": 7,
+      "losses": 6,
+      "points_for": 1723.16,
+      "week_13_points": 149.21,
+      "reason": "Defeated D0nkey K0ng by 59.49; both seven wins."
+    },
+    {
+      "team": "D0nkey K0ng",
+      "rank": 6,
+      "prior_rank": 4,
+      "movement": -2,
+      "wins": 7,
+      "losses": 6,
+      "points_for": 1748.33,
+      "week_13_points": 89.72,
+      "reason": "Still division leader on ESPN, but lowest Week 13 score."
+    },
+    {
+      "team": "Red Leopards",
+      "rank": 7,
+      "prior_rank": 9,
+      "movement": 2,
+      "wins": 6,
+      "losses": 7,
+      "points_for": 1811.15,
+      "week_13_points": 144.72,
+      "reason": "Won head-to-head cutline duel with Monday comeback."
+    },
+    {
+      "team": "El Niño",
+      "rank": 8,
+      "prior_rank": 7,
+      "movement": -1,
+      "wins": 6,
+      "losses": 7,
+      "points_for": 1806.3,
+      "week_13_points": 91.13,
+      "reason": "Six wins and stronger season scoring than Chili, despite loss."
+    },
+    {
+      "team": "The Chili Cheesers",
+      "rank": 9,
+      "prior_rank": 8,
+      "movement": -1,
+      "wins": 6,
+      "losses": 7,
+      "points_for": 1775.08,
+      "week_13_points": 125.7,
+      "reason": "Lost cutline duel despite Cam Ward's 32.70."
+    },
+    {
+      "team": "The LLC",
+      "rank": 10,
+      "prior_rank": 10,
+      "movement": 0,
+      "wins": 4,
+      "losses": 9,
+      "points_for": 1806.33,
+      "week_13_points": 94.34,
+      "reason": "Four wins despite strong cumulative points."
+    },
+    {
+      "team": "Mud Dogs",
+      "rank": 11,
+      "prior_rank": 12,
+      "movement": 1,
+      "wins": 4,
+      "losses": 9,
+      "points_for": 1601.75,
+      "week_13_points": 150.52,
+      "reason": "Won head-to-head against ObiWan Jacoby by 52.26."
+    },
+    {
+      "team": "ObiWan Jacoby",
+      "rank": 12,
+      "prior_rank": 11,
+      "movement": -1,
+      "wins": 4,
+      "losses": 9,
+      "points_for": 1665.68,
+      "week_13_points": 98.26,
+      "reason": "Four wins; lost to Mud Dogs."
+    }
+  ],
+  "checks": {
+    "unique_teams": true,
+    "unique_prior_ranks": true,
+    "movement_sum": 0,
+    "all_movements_computed": true
+  },
+  "render_authorized": false
+}
