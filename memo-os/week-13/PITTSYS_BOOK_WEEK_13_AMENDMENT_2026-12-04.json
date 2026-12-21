@@ -1,0 +1,62 @@
+{
+  "event_id": "SCHEMIN-2026-W13-PB-20261204-1200-ET",
+  "week": 13,
+  "season": 2026,
+  "league_id": 1417621,
+  "source": "Commissioner-relayed Three Dreaded Snake / Pittsy’s Book special ruling",
+  "received_at_local": "2026-12-04T12:00:00-05:00",
+  "time_precision": "approximate",
+  "status": "SOURCE_CAPTURED_NOT_SETTLED",
+  "original_source": "PITTSYS_BOOK_WEEK_13_SOURCE_2026-12-02.json",
+  "scope": "Existing Chili Cheesers +11.5 straight wagers only; no reopening or change to other markets",
+  "reason": "Significant injury developments affecting Chili's roster, per Book; specific injuries unverified",
+  "original": {
+    "team": "The Chili Cheesers",
+    "spread": 11.5,
+    "price": -130
+  },
+  "amended": {
+    "team": "The Chili Cheesers",
+    "spread": 13.5,
+    "price": -130,
+    "additional_cost": 0
+  },
+  "buyout": {
+    "eligible": true,
+    "paid_fraction": 0.25,
+    "liability_eliminated_fraction": 0.75,
+    "closes_ticket": true,
+    "owner_details": "Restricted to private project evidence; no decisions confirmed"
+  },
+  "deadline": {
+    "date": "2026-12-06",
+    "event": "Sunday first kickoff",
+    "default": "Chili +13.5 for eligible existing straight wagers"
+  },
+  "unchanged": [
+    "Existing Red Leopards -11.5 wagers",
+    "All existing parlays",
+    "Other Week 13 market terms"
+  ],
+  "future_lock": {
+    "event": "Thursday Night Football kickoff",
+    "prohibited_after": [
+      "new wagers",
+      "cancellations",
+      "adjustments"
+    ],
+    "injuries_and_roster_changes_do_not_override": true,
+    "week_13_one_time_exception": true
+  },
+  "editorial_handoff": {
+    "memo": "Publish as dated amendment alongside original board; do not depict +13.5 as original or newly available market. No implied wager decisions, settlements, injury names or final scores.",
+    "artwork": "Original candidates remain historical; a dated amendment treatment is required before publication.",
+    "integrated_preproduction_pr": 353
+  },
+  "validation": {
+    "original_line_reconciled": true,
+    "owner_decisions_confirmed": false,
+    "final_settlement_confirmed": false,
+    "independent_bullpen_runtime_ack": false
+  }
+}
