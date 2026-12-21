@@ -1,0 +1,74 @@
+{
+  "schema": "schemin.postseason.visual_preproduction.execution_receipt.v1",
+  "date": "2026-12-03",
+  "mission": "planning/postseason/BULLPEN_PLAYOFF_ISLAND_CONTINUATION_MISSION_2026-12-02.md",
+  "tested_commit": "ab5854ee4d3078ac4aa510cdbf73d17660315755",
+  "status": "MATCHUP_NEUTRAL_PREVIS_IMPLEMENTED_AND_LOCALLY_VALIDATED",
+  "artifacts": [
+    "planning/postseason/visual/POSTSEASON_ENVIRONMENT_PREVIS.proposal.json",
+    "planning/postseason/visual/POSTSEASON_2026_MEMO_PREVIS.proposal.json",
+    "planning/postseason/visual/POSTSEASON_ISSUE_PREVIS_REVIEW.md",
+    "planning/postseason/compile_postseason_visual_previs.py",
+    "planning/postseason/test_postseason_visual_previs.py",
+    "world/location-control-plane/adapters/memo_adapter.py"
+  ],
+  "counts": {
+    "issues": 3,
+    "folios": 44,
+    "week15": 18,
+    "week16": 14,
+    "week17": 12,
+    "matchup_folios": 18,
+    "arena_boards": 6,
+    "arena_camera_briefs": 30,
+    "support_boards": 17,
+    "subordinate_boards": 3,
+    "heritage_exterior_briefs": 9,
+    "source_git_blob_pins": 19,
+    "actual_raster_assets": 0,
+    "approved_reference_bytes": 0
+  },
+  "validation": {
+    "new_previs_regression_tests": 12,
+    "shared_location_regression_tests": 27,
+    "all_folios_hydrated": 44,
+    "existing_postseason_pipeline_check": "PASS",
+    "failures": 0,
+    "exit_code": 0,
+    "method": "Isolated git archive of exact implementation commit on connected Mac. Executed Python unit tests, all-folio hydration CLI, existing location regression suite and Node pipeline --check."
+  },
+  "remote_ci_at_check": [
+    {
+      "name": "Championship Island preproduction validation",
+      "run_id": 47197589563,
+      "status": "in_progress"
+    },
+    {
+      "name": "Bullpen Runtime CI",
+      "run_id": 47197589361,
+      "status": "in_progress"
+    }
+  ],
+  "bullpen": {
+    "actual_consult": "The Beat Writer via local Bullpen ConsultEngine, qwen2.5-coder:7b",
+    "events": 1,
+    "traces": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 14.81,
+    "adjudication": "Use distinct environment identity, three-stage causal progression, clear principal agency, visual rhythm and concise deterministic overlays. Consultation output truncated and generic in places; project-local authorship provides detailed folio and reference briefs, not independent specialist approval.",
+    "production_lenses": 12,
+    "inklings_lenses": 8,
+    "method_specific_citations": "Pending in existing specialist reference registry",
+    "independent_specialist_execution": false,
+    "independent_umpire": false
+  },
+  "recovery": "Initial attempted batch exceeded tool-call ceiling before writing; branch verified unchanged; split source registry and runtime operations, then validated final commit.",
+  "holds": [
+    "No approved environment or character reference bytes mounted for these pages; no generated or approved raster.",
+    "Candidate Atlas geography, service access, World/Tech exception and independent release approval remain unresolved.",
+    "No official Week 14 qualification lock or actual fixtures, draw selections, character bindings, scores, winner or cover lock asserted.",
+    "Complete-issue templates are provisional editorial layouts, not finalized manuscripts, final page counts or page masters.",
+    "Existing pipeline export remains its prior historical preproduction schema; new Memo adapter consumes the dedicated candidate visual registry; live event hydration is a separate assignment."
+  ],
+  "next_action": "Creator-separated review and release-gate adjudication; prepare verified pairing/draw/result hydration into these folios, then bind approved character/environment evidence and inspect actual rasters when authorized."
+}

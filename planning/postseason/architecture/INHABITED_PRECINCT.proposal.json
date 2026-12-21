@@ -1,0 +1,3127 @@
+{
+  "schema": "schemin.postseason.inhabited_precinct.proposal.v1",
+  "date": "2026-12-03",
+  "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+  "sources": [
+    "PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json",
+    "ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+    "FOUNDER_INTERVIEW_II_DECISION_REGISTER_2026_11_19.md",
+    "POSTSEASON_2026_ISLAND_EVENT_CONTRACT.proposal.json",
+    "architecture/ARENA_ARCHITECTURE_INDEX.proposal.json"
+  ],
+  "counts": {
+    "support_nodes": 17,
+    "arena_nodes": 6,
+    "heritage": 9,
+    "children": 3,
+    "support_features": 85,
+    "child_features": 9,
+    "heritage_reference_features": 9,
+    "internal_links": 68,
+    "edge_interfaces": 91,
+    "unique_existing_edges": 45
+  },
+  "support_nodes": [
+    {
+      "node_id": "MAINLAND_PUBLIC_LITTORAL",
+      "name": "Mainland public landing",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Neutral coastal arrival, road-to-shore transition; sea horizon and queue approaches; exact anchor unresolved.",
+        "civilization_inhabitants": "League-managed arrival, carriers and spectators; no owner-controlled toll or admission privilege.",
+        "historical_memory_evolving_state": "Annual departures and returns carry accumulated tournament memories; do not invent earlier anchorage."
+      },
+      "scene_identity": "Neutral shore terrace: departure from the Commonwealth, not an owner-controlled border.",
+      "operating_cycle": {
+        "event_cycle": "Inspect crossing notices; direct travelers and freight to separate gates; close counters after last authorized departure.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "ARRIVAL_PLAZA",
+          "handle": "MAINLAND_PUBLIC_LITTORAL::ARRIVAL_PLAZA",
+          "name": "arrival plaza",
+          "access": "public",
+          "physical": "Stone road-to-shore plaza and covered queue.",
+          "civilization": "Neutral clerks and porters direct travelers.",
+          "memory": "Annual departure traditions; exact historical anchorage unknown.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "FAREWELL_ARCADE",
+          "handle": "MAINLAND_PUBLIC_LITTORAL::FAREWELL_ARCADE",
+          "name": "farewell arcade",
+          "access": "public",
+          "physical": "Covered sea-facing threshold with benches.",
+          "civilization": "Families and visitors may part from travelers.",
+          "memory": "No named attendance or family event inferred.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "FREIGHT_APRON",
+          "handle": "MAINLAND_PUBLIC_LITTORAL::FREIGHT_APRON",
+          "name": "freight apron",
+          "access": "service",
+          "physical": "Separated loading court behind public terrace.",
+          "civilization": "Carriers inspect and register supplies.",
+          "memory": "Only approved freight manifests.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RELIEF_MUSTER",
+          "handle": "MAINLAND_PUBLIC_LITTORAL::RELIEF_MUSTER",
+          "name": "relief muster",
+          "access": "emergency",
+          "physical": "Protected assembly recess off freight path.",
+          "civilization": "Authorized relief personnel; no normal guest access.",
+          "memory": "No invented evacuation.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "ARRIVAL_PLAZA",
+          "to": "FAREWELL_ARCADE",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "FREIGHT_APRON",
+          "to": "RELIEF_MUSTER",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-001",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "CAUSEWAY_OUTER_GATE",
+          "feature_handle": "MAINLAND_PUBLIC_LITTORAL::ARRIVAL_PLAZA",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-001",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "CAUSEWAY_OUTER_GATE",
+          "feature_handle": "MAINLAND_PUBLIC_LITTORAL::FREIGHT_APRON",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-001",
+          "mode": "emergency",
+          "direction": "OUT",
+          "other_node": "CAUSEWAY_OUTER_GATE",
+          "feature_handle": "MAINLAND_PUBLIC_LITTORAL::RELIEF_MUSTER",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "11-season departure/return history; historical landing anchor not verified.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Week 14 departure, Week 15 arrival; opening spread.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "CAUSEWAY_OUTER_GATE",
+      "name": "Mainland causeway gatehouse",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Fortified mainland gatehouse, separate public and service entry; visible tidal exposure beyond.",
+        "civilization_inhabitants": "Neutral credentials and gatekeepers; no team ownership.",
+        "historical_memory_evolving_state": "Record seasonal closure, repairs and verified arrival batches."
+      },
+      "scene_identity": "Neutral stone gatehouse: weather notices and separate queues.",
+      "operating_cycle": {
+        "event_cycle": "Inspect crossing; check public and service permissions; close when authority withdraws clearance.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "PUBLIC_GATE",
+          "handle": "CAUSEWAY_OUTER_GATE::PUBLIC_GATE",
+          "name": "public gate",
+          "access": "public",
+          "physical": "Covered admission counter.",
+          "civilization": "Gatekeepers check credentials without private toll.",
+          "memory": "No specific historical arrivals assumed.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SERVICE_GATE",
+          "handle": "CAUSEWAY_OUTER_GATE::SERVICE_GATE",
+          "name": "service gate",
+          "access": "service",
+          "physical": "Separate freight inspection threshold.",
+          "civilization": "Neutral supply inspectors.",
+          "memory": "Actual manifests only.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "WEATHER_POST",
+          "handle": "CAUSEWAY_OUTER_GATE::WEATHER_POST",
+          "name": "weather post",
+          "access": "official",
+          "physical": "Protected signal position over crossing.",
+          "civilization": "Officials communicate weather and closure status.",
+          "memory": "Approved weather records only.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "EMERGENCY_LANE",
+          "handle": "CAUSEWAY_OUTER_GATE::EMERGENCY_LANE",
+          "name": "emergency lane",
+          "access": "emergency",
+          "physical": "Restricted approach away from queues.",
+          "civilization": "Relief staff under authority.",
+          "memory": "No invented incident.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "PUBLIC_GATE",
+          "to": "WEATHER_POST",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SERVICE_GATE",
+          "to": "EMERGENCY_LANE",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-001",
+          "mode": "public",
+          "direction": "IN",
+          "other_node": "MAINLAND_PUBLIC_LITTORAL",
+          "feature_handle": "CAUSEWAY_OUTER_GATE::PUBLIC_GATE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-001",
+          "mode": "service",
+          "direction": "IN",
+          "other_node": "MAINLAND_PUBLIC_LITTORAL",
+          "feature_handle": "CAUSEWAY_OUTER_GATE::SERVICE_GATE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-001",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "MAINLAND_PUBLIC_LITTORAL",
+          "feature_handle": "CAUSEWAY_OUTER_GATE::EMERGENCY_LANE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-002",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "CAUSEWAY_RIDGE",
+          "feature_handle": "CAUSEWAY_OUTER_GATE::PUBLIC_GATE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-002",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "CAUSEWAY_RIDGE",
+          "feature_handle": "CAUSEWAY_OUTER_GATE::SERVICE_GATE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-002",
+          "mode": "emergency",
+          "direction": "OUT",
+          "other_node": "CAUSEWAY_RIDGE",
+          "feature_handle": "CAUSEWAY_OUTER_GATE::EMERGENCY_LANE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Qualification gates change each year, not personal ownership.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Qualification reveal; first exclusion or entry.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "CAUSEWAY_RIDGE",
+      "name": "Monumental causeway spine",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Monumental spine across sea, exposed parapets and storm shutters; schematic span only.",
+        "civilization_inhabitants": "Processions and separated spectator, service and emergency flows; no contest on active crossing.",
+        "historical_memory_evolving_state": "Record seasonal resurfacing and storm repairs only with approved events."
+      },
+      "scene_identity": "Monumental exposed crossing toward the island skyline; not the abandoned trial.",
+      "operating_cycle": {
+        "event_cycle": "Inspect weather and surface; maintain separated circulation; close if unsafe.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "PUBLIC_PROCESSION",
+          "handle": "CAUSEWAY_RIDGE::PUBLIC_PROCESSION",
+          "name": "public procession",
+          "access": "public",
+          "physical": "Raised crossing with proposed sheltered observation recesses.",
+          "civilization": "Authorized travelers and spectators; no combat.",
+          "memory": "Crossing history is candidate; no measured span.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SERVICE_PASSAGE",
+          "handle": "CAUSEWAY_RIDGE::SERVICE_PASSAGE",
+          "name": "service passage",
+          "access": "service",
+          "physical": "Separated supply corridor concept.",
+          "civilization": "Freight and custodial transit.",
+          "memory": "Approved maintenance only.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "STORM_SIGNAL",
+          "handle": "CAUSEWAY_RIDGE::STORM_SIGNAL",
+          "name": "storm signal",
+          "access": "official",
+          "physical": "Protected weather announcement recess.",
+          "civilization": "Neutral crossing authority.",
+          "memory": "No fabricated storm history.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RELIEF_PASSAGE",
+          "handle": "CAUSEWAY_RIDGE::RELIEF_PASSAGE",
+          "name": "relief passage",
+          "access": "emergency",
+          "physical": "Restricted emergency circulation concept.",
+          "civilization": "Authorized contingency only.",
+          "memory": "No asserted capacity or real evacuation proof.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "PUBLIC_PROCESSION",
+          "to": "STORM_SIGNAL",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SERVICE_PASSAGE",
+          "to": "RELIEF_PASSAGE",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-002",
+          "mode": "public",
+          "direction": "IN",
+          "other_node": "CAUSEWAY_OUTER_GATE",
+          "feature_handle": "CAUSEWAY_RIDGE::PUBLIC_PROCESSION",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-002",
+          "mode": "service",
+          "direction": "IN",
+          "other_node": "CAUSEWAY_OUTER_GATE",
+          "feature_handle": "CAUSEWAY_RIDGE::SERVICE_PASSAGE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-002",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "CAUSEWAY_OUTER_GATE",
+          "feature_handle": "CAUSEWAY_RIDGE::RELIEF_PASSAGE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-003",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "CAUSEWAY_RIDGE::PUBLIC_PROCESSION",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-003",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "CAUSEWAY_RIDGE::SERVICE_PASSAGE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-003",
+          "mode": "emergency",
+          "direction": "OUT",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "CAUSEWAY_RIDGE::RELIEF_PASSAGE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Causeway Trial is separate closed heritage ruin; do not conflate.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Wide establishing shot; transition from mainland to postseason.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "ISLAND_ENTRY_CHECK",
+      "name": "Island entry screening and rescue interchange",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Island-side checkpoint and rescue interchange, covered queues, branching corridors.",
+        "civilization_inhabitants": "Officials separate qualified contenders, guests, media and beach residents according to authorized status.",
+        "historical_memory_evolving_state": "Admission logs follow certified eligibility, not predictions."
+      },
+      "scene_identity": "First island interchange: eligibility changes which corridor is available.",
+      "operating_cycle": {
+        "event_cycle": "Open approved crossing; verify credentials and status; reconcile departures from the interchange.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "ARRIVAL_HALL",
+          "handle": "ISLAND_ENTRY_CHECK::ARRIVAL_HALL",
+          "name": "arrival hall",
+          "access": "public",
+          "physical": "Covered hall with public wayfinding.",
+          "civilization": "Guests proceed toward commons.",
+          "memory": "Admission eligibility is not attendance.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "QUALIFIER_DESK",
+          "handle": "ISLAND_ENTRY_CHECK::QUALIFIER_DESK",
+          "name": "qualifier desk",
+          "access": "contender",
+          "physical": "Restricted side counter and secured corridor.",
+          "civilization": "Only verified qualifiers receive residence admission.",
+          "memory": "Official bracket lock required.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "MEDIA_DESK",
+          "handle": "ISLAND_ENTRY_CHECK::MEDIA_DESK",
+          "name": "media desk",
+          "access": "media",
+          "physical": "Separate reporting credentials booth.",
+          "civilization": "Authorized reporters only.",
+          "memory": "No private preparation access.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SERVICE_CHECK",
+          "handle": "ISLAND_ENTRY_CHECK::SERVICE_CHECK",
+          "name": "service check",
+          "access": "service",
+          "physical": "Separated freight inspection threshold.",
+          "civilization": "Neutral supply staff.",
+          "memory": "Actual approved manifests.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RESCUE_INTERCHANGE",
+          "handle": "ISLAND_ENTRY_CHECK::RESCUE_INTERCHANGE",
+          "name": "rescue interchange",
+          "access": "emergency",
+          "physical": "Protected contingency transfer point.",
+          "civilization": "Authorized relief crews.",
+          "memory": "No routine shortcut.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SECURITY_CONTROL",
+          "handle": "ISLAND_ENTRY_CHECK::SECURITY_CONTROL",
+          "name": "security control",
+          "access": "security",
+          "physical": "Neutral controlled checkpoint.",
+          "civilization": "Officials separate credentials; no team privilege.",
+          "memory": "No owner-controlled admission.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "ARRIVAL_HALL",
+          "to": "QUALIFIER_DESK",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "QUALIFIER_DESK",
+          "to": "SECURITY_CONTROL",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SERVICE_CHECK",
+          "to": "RESCUE_INTERCHANGE",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-003",
+          "mode": "public",
+          "direction": "IN",
+          "other_node": "CAUSEWAY_RIDGE",
+          "feature_handle": "ISLAND_ENTRY_CHECK::ARRIVAL_HALL",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-003",
+          "mode": "service",
+          "direction": "IN",
+          "other_node": "CAUSEWAY_RIDGE",
+          "feature_handle": "ISLAND_ENTRY_CHECK::SERVICE_CHECK",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-003",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "CAUSEWAY_RIDGE",
+          "feature_handle": "ISLAND_ENTRY_CHECK::RESCUE_INTERCHANGE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-004",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "HARBOR_RELIEF",
+          "feature_handle": "ISLAND_ENTRY_CHECK::SERVICE_CHECK",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-004",
+          "mode": "emergency",
+          "direction": "OUT",
+          "other_node": "HARBOR_RELIEF",
+          "feature_handle": "ISLAND_ENTRY_CHECK::RESCUE_INTERCHANGE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-005",
+          "mode": "media",
+          "direction": "OUT",
+          "other_node": "BROADCAST_HQ",
+          "feature_handle": "ISLAND_ENTRY_CHECK::MEDIA_DESK",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-005",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "BROADCAST_HQ",
+          "feature_handle": "ISLAND_ENTRY_CHECK::SERVICE_CHECK",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-006",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "TAILGATE_COMMONS",
+          "feature_handle": "ISLAND_ENTRY_CHECK::ARRIVAL_HALL",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-026",
+          "mode": "contender",
+          "direction": "OUT",
+          "other_node": "CONTENDER_FORTRESS",
+          "feature_handle": "ISLAND_ENTRY_CHECK::QUALIFIER_DESK",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-026",
+          "mode": "security",
+          "direction": "OUT",
+          "other_node": "CONTENDER_FORTRESS",
+          "feature_handle": "ISLAND_ENTRY_CHECK::SECURITY_CONTROL",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Use annual qualification census to label status, never infer actual attendance.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Arrival montage and bracket check.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "HARBOR_RELIEF",
+      "name": "Emergency harbor and ferry dock",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Sheltered north dock, seawall, rescue berths and freight apron.",
+        "civilization_inhabitants": "Marine crew supports evacuation and freight; public crossing remains primary causeway.",
+        "historical_memory_evolving_state": "Record actual closure and repair states; no speculative disasters."
+      },
+      "scene_identity": "Sheltered northern working dock, distinct from beach and arena basin.",
+      "operating_cycle": {
+        "event_cycle": "Inspect conditions; handle permitted freight or relief; log actual use.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "FREIGHT_BERTH",
+          "handle": "HARBOR_RELIEF::FREIGHT_BERTH",
+          "name": "freight berth",
+          "access": "service",
+          "physical": "Sheltered quay separate from public crossing.",
+          "civilization": "Marine crew and porters.",
+          "memory": "No assumed shipment history.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RELIEF_BERTH",
+          "handle": "HARBOR_RELIEF::RELIEF_BERTH",
+          "name": "relief berth",
+          "access": "emergency",
+          "physical": "Protected contingency landing.",
+          "civilization": "Authorized relief operations only.",
+          "memory": "No invented rescue.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "DOCK_STORE",
+          "handle": "HARBOR_RELIEF::DOCK_STORE",
+          "name": "dock store",
+          "access": "service",
+          "physical": "Dry stores behind seawall.",
+          "civilization": "Inspect supplies and repair inventory.",
+          "memory": "Historic inventory unknown.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "HARBOR_CONTROL",
+          "handle": "HARBOR_RELIEF::HARBOR_CONTROL",
+          "name": "harbor control",
+          "access": "official",
+          "physical": "Covered docking oversight.",
+          "civilization": "Neutral custodians monitor conditions.",
+          "memory": "Actual closures only.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "FREIGHT_BERTH",
+          "to": "DOCK_STORE",
+          "mode": "service",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "FREIGHT_BERTH",
+          "to": "HARBOR_CONTROL",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "RELIEF_BERTH",
+          "to": "HARBOR_CONTROL",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-004",
+          "mode": "service",
+          "direction": "IN",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "HARBOR_RELIEF::FREIGHT_BERTH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-004",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "HARBOR_RELIEF::RELIEF_BERTH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-035",
+          "mode": "emergency",
+          "direction": "OUT",
+          "other_node": "EMERGENCY_PIER",
+          "feature_handle": "HARBOR_RELIEF::RELIEF_BERTH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Only source-backed events may establish closures or damage.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Storm contingency and service establishing plate.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "BROADCAST_HQ",
+      "name": "Broadcast control and commentary headquarters",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "North control building with acoustically isolated booths and protected links; electronic infrastructure conditional.",
+        "civilization_inhabitants": "Commentators, field reporters and score registrar; no access to private preparation.",
+        "historical_memory_evolving_state": "Era-appropriate archive of broadcasts; no invented 2015 electronics."
+      },
+      "scene_identity": "Neutral reporting and score-registration building; modern technology remains conditional.",
+      "operating_cycle": {
+        "event_cycle": "Verify fixtures and equipment; distinguish provisional and certified reporting; archive sources after event.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "FIELD_DISPATCH",
+          "handle": "BROADCAST_HQ::FIELD_DISPATCH",
+          "name": "field dispatch",
+          "access": "media",
+          "physical": "Credentialed staging toward existing arena media routes.",
+          "civilization": "Field crews and heralds; no private chambers.",
+          "memory": "Only approved coverage.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "COMMENTARY_DESK",
+          "handle": "BROADCAST_HQ::COMMENTARY_DESK",
+          "name": "commentary desk",
+          "access": "media",
+          "physical": "Sheltered desk facing briefing boards.",
+          "civilization": "Commentators interpret verified results; herald fallback.",
+          "memory": "No invented early footage.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SCORE_REGISTRY",
+          "handle": "BROADCAST_HQ::SCORE_REGISTRY",
+          "name": "score registry",
+          "access": "official",
+          "physical": "Restricted desk with distinct provisional and certified records.",
+          "civilization": "Registrar checks source evidence.",
+          "memory": "56 historic results subject to time cutoff.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "EQUIPMENT_STORE",
+          "handle": "BROADCAST_HQ::EQUIPMENT_STORE",
+          "name": "equipment store",
+          "access": "service",
+          "physical": "Isolated support store.",
+          "civilization": "Neutral technicians; equipment needs World/Tech approval.",
+          "memory": "No invented apparatus dates.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "ARCHIVE_DESK",
+          "handle": "BROADCAST_HQ::ARCHIVE_DESK",
+          "name": "archive desk",
+          "access": "media",
+          "physical": "Source-labeled retrieval room.",
+          "civilization": "Editors retrieve approved historic records.",
+          "memory": "Separate verified results from fictional scenes.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "FIELD_DISPATCH",
+          "to": "COMMENTARY_DESK",
+          "mode": "media",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "COMMENTARY_DESK",
+          "to": "ARCHIVE_DESK",
+          "mode": "media",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "COMMENTARY_DESK",
+          "to": "SCORE_REGISTRY",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "EQUIPMENT_STORE",
+          "to": "FIELD_DISPATCH",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-005",
+          "mode": "media",
+          "direction": "IN",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "BROADCAST_HQ::FIELD_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-005",
+          "mode": "service",
+          "direction": "IN",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "BROADCAST_HQ::EQUIPMENT_STORE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-027",
+          "mode": "service",
+          "direction": "IN",
+          "other_node": "UTILITY_PLANT",
+          "feature_handle": "BROADCAST_HQ::EQUIPMENT_STORE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-027",
+          "mode": "media",
+          "direction": "IN",
+          "other_node": "UTILITY_PLANT",
+          "feature_handle": "BROADCAST_HQ::FIELD_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-036",
+          "mode": "media",
+          "direction": "OUT",
+          "other_node": "LAST_FIELD",
+          "feature_handle": "BROADCAST_HQ::FIELD_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-037",
+          "mode": "media",
+          "direction": "OUT",
+          "other_node": "CROWN_STAIR",
+          "feature_handle": "BROADCAST_HQ::FIELD_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-038",
+          "mode": "media",
+          "direction": "OUT",
+          "other_node": "GROVE_STANDARDS",
+          "feature_handle": "BROADCAST_HQ::FIELD_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-039",
+          "mode": "media",
+          "direction": "OUT",
+          "other_node": "IRON_QUARRY",
+          "feature_handle": "BROADCAST_HQ::FIELD_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-040",
+          "mode": "media",
+          "direction": "OUT",
+          "other_node": "SALTWIND_STEPS",
+          "feature_handle": "BROADCAST_HQ::FIELD_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-041",
+          "mode": "media",
+          "direction": "OUT",
+          "other_node": "BREAKWATER_GROUNDS",
+          "feature_handle": "BROADCAST_HQ::FIELD_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Use 56 historical result records as archival inserts; no fake early footage.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Opening desk, replay, live bracket; out-of-world graphics fallback.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "TAILGATE_COMMONS",
+      "name": "Outer spectator tailgate grounds",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Western outer grounds with open gathering areas and visible stadium approaches.",
+        "civilization_inhabitants": "Fans, traders, food and public bracket displays; gates preserve controlled routes.",
+        "historical_memory_evolving_state": "Season banners and documented repairs change yearly; neutral public space."
+      },
+      "scene_identity": "Public festival court: market, gathering and stadium wayfinding; not an arena.",
+      "operating_cycle": {
+        "event_cycle": "Set stalls and wayfinding; support public gatherings and result announcements; clear routes at close.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "MARKET_COURT",
+          "handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "name": "market court",
+          "access": "public",
+          "physical": "Open stone and earth commons with seasonal stalls.",
+          "civilization": "Neutral vendors and fans.",
+          "memory": "No invented contracts or vendor tenure.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "FAMILY_TERRACE",
+          "handle": "TAILGATE_COMMONS::FAMILY_TERRACE",
+          "name": "family terrace",
+          "access": "public",
+          "physical": "Sheltered common seating beside market.",
+          "civilization": "Spectators gather and watch approved announcements.",
+          "memory": "No named family presence inferred.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "STADIUM_WAYFINDING",
+          "handle": "TAILGATE_COMMONS::STADIUM_WAYFINDING",
+          "name": "stadium wayfinding",
+          "access": "public",
+          "physical": "Signs to existing round arenas and heritage approach.",
+          "civilization": "Stewards direct authorized spectators.",
+          "memory": "Round and event restrictions apply.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "BRACKET_APPROACH",
+          "handle": "TAILGATE_COMMONS::BRACKET_APPROACH",
+          "name": "bracket approach",
+          "access": "public",
+          "physical": "Covered audience threshold to subordinate bracket court.",
+          "civilization": "Read certified progression.",
+          "memory": "No unofficial prediction as result.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RELIEF_MUSTER",
+          "handle": "TAILGATE_COMMONS::RELIEF_MUSTER",
+          "name": "relief muster",
+          "access": "emergency",
+          "physical": "Protected assembly away from stalls.",
+          "civilization": "Relief staff only.",
+          "memory": "No measured capacity.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "MARKET_COURT",
+          "to": "FAMILY_TERRACE",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "MARKET_COURT",
+          "to": "STADIUM_WAYFINDING",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "MARKET_COURT",
+          "to": "BRACKET_APPROACH",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "MARKET_COURT",
+          "to": "RELIEF_MUSTER",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-006",
+          "mode": "public",
+          "direction": "IN",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-007",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "LOSERS_BEACH",
+          "feature_handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-009",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "IRON_QUARRY",
+          "feature_handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-010",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "SALTWIND_STEPS",
+          "feature_handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-011",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "BREAKWATER_GROUNDS",
+          "feature_handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-012",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "CROWN_STAIR",
+          "feature_handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-013",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "GROVE_STANDARDS",
+          "feature_handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-014",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "CHAMPIONS_WALK",
+          "feature_handle": "TAILGATE_COMMONS::MARKET_COURT",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-044",
+          "mode": "emergency",
+          "direction": "OUT",
+          "other_node": "EMERGENCY_PIER",
+          "feature_handle": "TAILGATE_COMMONS::RELIEF_MUSTER",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Annual capacity grows with four/six/seven qualifiers; separate records from actual attendance.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Crowd reaction, Pittsy's Book editorial desk only if canon permits.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "LOSERS_BEACH",
+      "name": "Losers' Beach settlement",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Western shore, modest village and dune-backed terraces; distant stadium sightlines.",
+        "civilization_inhabitants": "Five nonqualifiers at lock, then eliminated contenders as certified; dignity, nightlife, rivalry and beach commentary without influence over matches.",
+        "historical_memory_evolving_state": "Maintain arrival ledger and personal return memories; scars and decorations only from approved events."
+      },
+      "scene_identity": "Bittersweet modest western shore, one shared seasonal resort with distant stadium views.",
+      "operating_cycle": {
+        "event_cycle": "Open eligible lodging after lock; support waterfront reflection and approved viewing; receive eliminated contenders only after certification.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "SHORE_PROMENADE",
+          "handle": "LOSERS_BEACH::SHORE_PROMENADE",
+          "name": "shore promenade",
+          "access": "public",
+          "physical": "Dune-backed dry path and distant stadium outlook.",
+          "civilization": "Seasonal residents and permitted visitors.",
+          "memory": "Eligibility is not actual attendance.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SHOREWARD_RECEPTION",
+          "handle": "LOSERS_BEACH::SHOREWARD_RECEPTION",
+          "name": "shoreward reception",
+          "access": "post_elimination",
+          "physical": "Quiet neutral arrival terrace off existing escorted route.",
+          "civilization": "Receive certified eliminated contenders with dignity.",
+          "memory": "No predicted arrivals or humiliation mandate.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "LODGE_CHECK_IN",
+          "handle": "LOSERS_BEACH::LODGE_CHECK_IN",
+          "name": "lodge check in",
+          "access": "guest",
+          "physical": "Reception for the one shared modest hotel.",
+          "civilization": "Temporary room allocation only.",
+          "memory": "No specific bookings or ownership.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "DUNE_VIEW",
+          "handle": "LOSERS_BEACH::DUNE_VIEW",
+          "name": "dune view",
+          "access": "public",
+          "physical": "Low sheltered outlook toward upland.",
+          "civilization": "Reflection and public commentary; no contest influence.",
+          "memory": "Sightline candidate, not measured.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "BEACH_SECURITY",
+          "handle": "LOSERS_BEACH::BEACH_SECURITY",
+          "name": "beach security",
+          "access": "security",
+          "physical": "Discreet controlled handoff checkpoint.",
+          "civilization": "Neutral officials maintain privacy.",
+          "memory": "No owner policing.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RELIEF_MUSTER",
+          "handle": "LOSERS_BEACH::RELIEF_MUSTER",
+          "name": "relief muster",
+          "access": "emergency",
+          "physical": "Dry contingency assembly off public path.",
+          "civilization": "Authorized relief staff.",
+          "memory": "No fabricated rescue.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "SHORE_PROMENADE",
+          "to": "DUNE_VIEW",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SHORE_PROMENADE",
+          "to": "LODGE_CHECK_IN",
+          "mode": "guest_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SHOREWARD_RECEPTION",
+          "to": "BEACH_SECURITY",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SHOREWARD_RECEPTION",
+          "to": "LODGE_CHECK_IN",
+          "mode": "guest_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SHORE_PROMENADE",
+          "to": "RELIEF_MUSTER",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-007",
+          "mode": "public",
+          "direction": "IN",
+          "other_node": "TAILGATE_COMMONS",
+          "feature_handle": "LOSERS_BEACH::SHORE_PROMENADE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-008",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "BEACH_PAVILIONS",
+          "feature_handle": "LOSERS_BEACH::SHORE_PROMENADE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-008",
+          "mode": "emergency",
+          "direction": "OUT",
+          "other_node": "BEACH_PAVILIONS",
+          "feature_handle": "LOSERS_BEACH::RELIEF_MUSTER",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-042",
+          "mode": "post_elimination",
+          "direction": "IN",
+          "other_node": "CONTENDER_FORTRESS",
+          "feature_handle": "LOSERS_BEACH::SHOREWARD_RECEPTION",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-042",
+          "mode": "security",
+          "direction": "IN",
+          "other_node": "CONTENDER_FORTRESS",
+          "feature_handle": "LOSERS_BEACH::BEACH_SECURITY",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-043",
+          "mode": "emergency",
+          "direction": "OUT",
+          "other_node": "EMERGENCY_PIER",
+          "feature_handle": "LOSERS_BEACH::RELIEF_MUSTER",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Initial and postround occupancy state from annual brackets; 2026 identities unresolved; no permanent beach estates.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Recurring beach dispatches, elimination arrival, after-dark interviews.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "BEACH_PAVILIONS",
+      "name": "Veteran beach pavilions and tavern streets",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Low coastal shelters and tavern streets above tidal limit.",
+        "civilization_inhabitants": "Veterans may have familiar social spots; no permanent ownership or competitive advantage.",
+        "historical_memory_evolving_state": "Reused fixtures and seasonal traditions; no invented owner tenure."
+      },
+      "scene_identity": "Single resort social cluster: shared tavern, dining, temporary cabanas and quiet hotel wing.",
+      "operating_cycle": {
+        "event_cycle": "Prepare shared tables; offer relaxation and authorized viewing; close seasonal spaces with privacy respected.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "COMMON_TAVERN",
+          "handle": "BEACH_PAVILIONS::COMMON_TAVERN",
+          "name": "common tavern",
+          "access": "public",
+          "physical": "Low sheltered stone and timber room with shared tables.",
+          "civilization": "Neutral host and patrons; conversation without invented personal memory.",
+          "memory": "Existing handle; veteran anecdotes need evidence.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "DINING_TERRACE",
+          "handle": "BEACH_PAVILIONS::DINING_TERRACE",
+          "name": "dining terrace",
+          "access": "public",
+          "physical": "Covered dining recess facing shore.",
+          "civilization": "Shared hospitality, never competitive advantage.",
+          "memory": "No invented regular bartender.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "CABANA_ROW",
+          "handle": "BEACH_PAVILIONS::CABANA_ROW",
+          "name": "cabana row",
+          "access": "guest",
+          "physical": "Modest temporary shelters without estates.",
+          "civilization": "Neutral booking rules.",
+          "memory": "No assigned cabana or tenure.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "LODGE_ROOMS",
+          "handle": "BEACH_PAVILIONS::LODGE_ROOMS",
+          "name": "lodge rooms",
+          "access": "guest",
+          "physical": "Quiet wing of the single beach hotel.",
+          "civilization": "Temporary occupants with privacy.",
+          "memory": "No booking history inferred.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "COMMON_WATCH_ROOM",
+          "handle": "BEACH_PAVILIONS::COMMON_WATCH_ROOM",
+          "name": "common watch room",
+          "access": "public",
+          "physical": "Shared record board or permitted media room.",
+          "civilization": "Residents follow approved outcomes.",
+          "memory": "No future result display.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RELIEF_EXIT",
+          "handle": "BEACH_PAVILIONS::RELIEF_EXIT",
+          "name": "relief exit",
+          "access": "emergency",
+          "physical": "Protected contingency exit.",
+          "civilization": "Authorized evacuation only.",
+          "memory": "No capacity claim.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "COMMON_TAVERN",
+          "to": "DINING_TERRACE",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "COMMON_TAVERN",
+          "to": "COMMON_WATCH_ROOM",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "DINING_TERRACE",
+          "to": "CABANA_ROW",
+          "mode": "guest_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "CABANA_ROW",
+          "to": "LODGE_ROOMS",
+          "mode": "guest",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "DINING_TERRACE",
+          "to": "RELIEF_EXIT",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-008",
+          "mode": "public",
+          "direction": "IN",
+          "other_node": "LOSERS_BEACH",
+          "feature_handle": "BEACH_PAVILIONS::COMMON_TAVERN",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-008",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "LOSERS_BEACH",
+          "feature_handle": "BEACH_PAVILIONS::RELIEF_EXIT",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Recurring eligible years and archival tales shape décor; beach culture always secondary to contention.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Beach ensemble and off-bracket perspective; no second competition complex.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "CONTENDER_FORTRESS",
+      "name": "Fortress contenders' residence",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Central secured residence, individual rooms and restricted corridors, separate public gates.",
+        "civilization_inhabitants": "Qualified contenders only, neutral preparation and service; no privileged private arena.",
+        "historical_memory_evolving_state": "Occupancy changes by official progression; room closure after elimination recorded."
+      },
+      "scene_identity": "Restrained neutral residence: shared record corridor, equal temporary chambers and escorted exits.",
+      "operating_cycle": {
+        "event_cycle": "Allocate only after qualification; support equal rest and preparation; revoke access after certified elimination.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "QUALIFIER_CORRIDOR",
+          "handle": "CONTENDER_FORTRESS::QUALIFIER_CORRIDOR",
+          "name": "qualifier corridor",
+          "access": "contender",
+          "physical": "Secured internal spine with public-history alcoves.",
+          "civilization": "Verified qualifiers only.",
+          "memory": "67 qualifying records do not prove room assignments.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "TEMPORARY_ROOM_WING",
+          "handle": "CONTENDER_FORTRESS::TEMPORARY_ROOM_WING",
+          "name": "temporary room wing",
+          "access": "contender",
+          "physical": "Equivalent quiet temporary chambers.",
+          "civilization": "No ancestral suite or special ownership.",
+          "memory": "Actual room allocations unknown.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SHARED_PREP_ROOM",
+          "handle": "CONTENDER_FORTRESS::SHARED_PREP_ROOM",
+          "name": "shared prep room",
+          "access": "contender",
+          "physical": "Neutral level common space; no private arena.",
+          "civilization": "Equal rest and preparation; no substitute performer.",
+          "memory": "No invented training history.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "MESS_HALL",
+          "handle": "CONTENDER_FORTRESS::MESS_HALL",
+          "name": "mess hall",
+          "access": "contender",
+          "physical": "Shared dining room off corridor.",
+          "civilization": "Neutral hosts and authorized residents.",
+          "memory": "No personal preferences inferred.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "BYE_CONNECTOR",
+          "handle": "CONTENDER_FORTRESS::BYE_CONNECTOR",
+          "name": "bye connector",
+          "access": "contender",
+          "physical": "Restricted annex approach.",
+          "civilization": "Only actual bye recipient(s).",
+          "memory": "Historic bye rules and season cutoff apply.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "DEPARTURE_HALL",
+          "handle": "CONTENDER_FORTRESS::DEPARTURE_HALL",
+          "name": "departure hall",
+          "access": "contender",
+          "physical": "Secured exit to existing arena routes.",
+          "civilization": "Authorized matchup contenders only.",
+          "memory": "No early final entry.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SHOREWARD_RELEASE",
+          "handle": "CONTENDER_FORTRESS::SHOREWARD_RELEASE",
+          "name": "shoreward release",
+          "access": "post_elimination",
+          "physical": "Neutral escorted release vestibule.",
+          "civilization": "Certified elimination only.",
+          "memory": "No current identities before lock.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SECURITY_POST",
+          "handle": "CONTENDER_FORTRESS::SECURITY_POST",
+          "name": "security post",
+          "access": "security",
+          "physical": "Controlled handoff desk.",
+          "civilization": "Neutral officials revoke permissions after elimination.",
+          "memory": "No owner privilege.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RECOVERY_APPROACH",
+          "handle": "CONTENDER_FORTRESS::RECOVERY_APPROACH",
+          "name": "recovery approach",
+          "access": "contender",
+          "physical": "Quiet approach to subordinate recovery hall.",
+          "civilization": "Supervised care; no direct new service route.",
+          "memory": "Fictional condition only.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "QUALIFIER_CORRIDOR",
+          "to": "TEMPORARY_ROOM_WING",
+          "mode": "contender",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "QUALIFIER_CORRIDOR",
+          "to": "SHARED_PREP_ROOM",
+          "mode": "contender",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "QUALIFIER_CORRIDOR",
+          "to": "MESS_HALL",
+          "mode": "contender",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "QUALIFIER_CORRIDOR",
+          "to": "BYE_CONNECTOR",
+          "mode": "contender",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "QUALIFIER_CORRIDOR",
+          "to": "DEPARTURE_HALL",
+          "mode": "contender",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "QUALIFIER_CORRIDOR",
+          "to": "RECOVERY_APPROACH",
+          "mode": "contender",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "QUALIFIER_CORRIDOR",
+          "to": "SECURITY_POST",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SECURITY_POST",
+          "to": "SHOREWARD_RELEASE",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-019",
+          "mode": "contender",
+          "direction": "OUT",
+          "other_node": "BYE_HOUSE",
+          "feature_handle": "CONTENDER_FORTRESS::BYE_CONNECTOR",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-020",
+          "mode": "contender",
+          "direction": "OUT",
+          "other_node": "IRON_QUARRY",
+          "feature_handle": "CONTENDER_FORTRESS::DEPARTURE_HALL",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-021",
+          "mode": "contender",
+          "direction": "OUT",
+          "other_node": "SALTWIND_STEPS",
+          "feature_handle": "CONTENDER_FORTRESS::DEPARTURE_HALL",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-022",
+          "mode": "contender",
+          "direction": "OUT",
+          "other_node": "BREAKWATER_GROUNDS",
+          "feature_handle": "CONTENDER_FORTRESS::DEPARTURE_HALL",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-023",
+          "mode": "contender",
+          "direction": "OUT",
+          "other_node": "CROWN_STAIR",
+          "feature_handle": "CONTENDER_FORTRESS::DEPARTURE_HALL",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-024",
+          "mode": "contender",
+          "direction": "OUT",
+          "other_node": "GROVE_STANDARDS",
+          "feature_handle": "CONTENDER_FORTRESS::DEPARTURE_HALL",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-025",
+          "mode": "contender",
+          "direction": "OUT",
+          "other_node": "LAST_FIELD",
+          "feature_handle": "CONTENDER_FORTRESS::DEPARTURE_HALL",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-026",
+          "mode": "contender",
+          "direction": "IN",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "CONTENDER_FORTRESS::QUALIFIER_CORRIDOR",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-026",
+          "mode": "security",
+          "direction": "IN",
+          "other_node": "ISLAND_ENTRY_CHECK",
+          "feature_handle": "CONTENDER_FORTRESS::SECURITY_POST",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-042",
+          "mode": "post_elimination",
+          "direction": "OUT",
+          "other_node": "LOSERS_BEACH",
+          "feature_handle": "CONTENDER_FORTRESS::SHOREWARD_RELEASE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-042",
+          "mode": "security",
+          "direction": "OUT",
+          "other_node": "LOSERS_BEACH",
+          "feature_handle": "CONTENDER_FORTRESS::SECURITY_POST",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "67 annual qualification records link room admission; exact room IDs/individual tenancy remain unverified.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Two-POV preparation and post-bout returns; no unauthorized private cameras.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "BYE_HOUSE",
+      "name": "Protected bye residence",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Protected residential annex within secured quarter; visible but private.",
+        "civilization_inhabitants": "Seed one alone on verified bye; no invented first-round contest or extra mechanical advantage.",
+        "historical_memory_evolving_state": "Annual bye occupancy tied to exact verified seed and year."
+      },
+      "scene_identity": "Quiet protected annex for the earned bye, a place to wait rather than claim a victory.",
+      "operating_cycle": {
+        "event_cycle": "Confirm bye entitlement; provide equal rest and approved public observation; release toward fortress when semifinal permission permits.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "BYE_ENTRY",
+          "handle": "BYE_HOUSE::BYE_ENTRY",
+          "name": "bye entry",
+          "access": "contender",
+          "physical": "Controlled annex threshold.",
+          "civilization": "Only verified bye recipient(s).",
+          "memory": "Historic two-bye era, 2026 one conditional bye.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "QUIET_ROOM",
+          "handle": "BYE_HOUSE::QUIET_ROOM",
+          "name": "quiet room",
+          "access": "contender",
+          "physical": "Equivalent temporary rest chamber.",
+          "civilization": "Rest and reflection without extra privilege.",
+          "memory": "No booking inferred.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "OBSERVATION_ROOM",
+          "handle": "BYE_HOUSE::OBSERVATION_ROOM",
+          "name": "observation room",
+          "access": "contender",
+          "physical": "Sheltered public-report viewing room.",
+          "civilization": "No private rival surveillance.",
+          "memory": "No premature result or unauthorized media.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "DEPARTURE_RECESS",
+          "handle": "BYE_HOUSE::DEPARTURE_RECESS",
+          "name": "departure recess",
+          "access": "contender",
+          "physical": "Return threshold toward fortress.",
+          "civilization": "Semifinal preparation after authorization.",
+          "memory": "No direct new arena route.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "BYE_ENTRY",
+          "to": "QUIET_ROOM",
+          "mode": "contender",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "BYE_ENTRY",
+          "to": "OBSERVATION_ROOM",
+          "mode": "contender",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "BYE_ENTRY",
+          "to": "DEPARTURE_RECESS",
+          "mode": "contender",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-019",
+          "mode": "contender",
+          "direction": "IN",
+          "other_node": "CONTENDER_FORTRESS",
+          "feature_handle": "BYE_HOUSE::BYE_ENTRY",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Annual bye slots from ledger; no permanent privilege.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Week 15 waiting perspective; Week 16 departure.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "CHAMPIONS_WALK",
+      "name": "Champions' Walk memorial axis",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Central processional path linking public history and final complex.",
+        "civilization_inhabitants": "Visitors follow permitted heritage route; champions recognized after source lock only.",
+        "historical_memory_evolving_state": "Year-specific documented inscriptions and material traces, not speculative champions."
+      },
+      "scene_identity": "Chronological succession axis with eleven past victories; the 2026 record remains empty.",
+      "operating_cycle": {
+        "event_cycle": "Open permitted history; maintain season-specific labels; restrict final approach until reveal.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "SUCCESSION_CORRIDOR",
+          "handle": "CHAMPIONS_WALK::SUCCESSION_CORRIDOR",
+          "name": "succession corridor",
+          "access": "public",
+          "physical": "Processional gallery with year-indexed inscription positions.",
+          "civilization": "Visitors read historic team names, opponents and scores.",
+          "memory": "Existing handle; certified final cutoff.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "FOUNDING_INSCRIPTION_BAY",
+          "handle": "CHAMPIONS_WALK::FOUNDING_INSCRIPTION_BAY",
+          "name": "founding inscription bay",
+          "access": "public",
+          "physical": "Earlier record positions in weathered stone.",
+          "civilization": "Curators interpret founding era.",
+          "memory": "2015–2016 records; no trophy naming date.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "LATER_INSCRIPTION_BAY",
+          "handle": "CHAMPIONS_WALK::LATER_INSCRIPTION_BAY",
+          "name": "later inscription bay",
+          "access": "public",
+          "physical": "Chronological continuation, distinct later surrounds.",
+          "civilization": "Public recognition of season-specific champions.",
+          "memory": "2017–2025, no personal dynasty inference.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "MUSEUM_THRESHOLD",
+          "handle": "CHAMPIONS_WALK::MUSEUM_THRESHOLD",
+          "name": "museum threshold",
+          "access": "public",
+          "physical": "Public approach to existing trophy hall.",
+          "civilization": "Authorized visitors only.",
+          "memory": "Separate museum function.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "FINAL_APPROACH",
+          "handle": "CHAMPIONS_WALK::FINAL_APPROACH",
+          "name": "final approach",
+          "access": "public",
+          "physical": "Controlled end toward Last Field.",
+          "civilization": "Championship reveal required.",
+          "memory": "No early 2026 final access.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "SUCCESSION_CORRIDOR",
+          "to": "FOUNDING_INSCRIPTION_BAY",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SUCCESSION_CORRIDOR",
+          "to": "LATER_INSCRIPTION_BAY",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SUCCESSION_CORRIDOR",
+          "to": "MUSEUM_THRESHOLD",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SUCCESSION_CORRIDOR",
+          "to": "FINAL_APPROACH",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-014",
+          "mode": "public",
+          "direction": "IN",
+          "other_node": "TAILGATE_COMMONS",
+          "feature_handle": "CHAMPIONS_WALK::SUCCESSION_CORRIDOR",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-015",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "MUSEUM_TROPHY_HALL",
+          "feature_handle": "CHAMPIONS_WALK::MUSEUM_THRESHOLD",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-017",
+          "mode": "public",
+          "direction": "OUT",
+          "other_node": "LAST_FIELD",
+          "feature_handle": "CHAMPIONS_WALK::FINAL_APPROACH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "11 verified champions with fixture/score/trace references; 2026 blank until certified.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Historical interlude, finalists' procession under reveal gate.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "FARRELL_SANCTUARY",
+      "name": "Protected Michael Farrell memorial precinct",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Protected memorial precinct with quiet approach separate from service and entertainment.",
+        "civilization_inhabitants": "Remembrance, stewardship and respectful visitation; no combat or humor staging.",
+        "historical_memory_evolving_state": "Preserve name and verified chronology; no invented biography, speech or supernatural appearance."
+      },
+      "scene_identity": "Quiet protected remembrance, physically and editorially distinct from spectacle.",
+      "operating_cycle": {
+        "event_cycle": "Prepare respectful visitation; maintain quiet; preserve fabric and close when required.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "QUIET_APPROACH",
+          "handle": "FARRELL_SANCTUARY::QUIET_APPROACH",
+          "name": "quiet approach",
+          "access": "memorial_public",
+          "physical": "Controlled sheltered entry away from contest routes.",
+          "civilization": "Respectful authorized visitors.",
+          "memory": "Existing handle; no invented founding chronology.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "REMEMBRANCE_COURT",
+          "handle": "FARRELL_SANCTUARY::REMEMBRANCE_COURT",
+          "name": "remembrance court",
+          "access": "memorial_public",
+          "physical": "Simple protected contemplative court.",
+          "civilization": "Remembrance and stewardship only.",
+          "memory": "No invented biography, quotation or supernatural claim.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "CUSTODIAN_RECESS",
+          "handle": "FARRELL_SANCTUARY::CUSTODIAN_RECESS",
+          "name": "custodian recess",
+          "access": "restricted",
+          "physical": "Quiet maintenance recess.",
+          "civilization": "Authorized custodians only.",
+          "memory": "No unsupported personal material.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "QUIET_APPROACH",
+          "to": "REMEMBRANCE_COURT",
+          "mode": "memorial_public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "QUIET_APPROACH",
+          "to": "CUSTODIAN_RECESS",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-016",
+          "mode": "memorial_public",
+          "direction": "IN",
+          "other_node": "MUSEUM_TROPHY_HALL",
+          "feature_handle": "FARRELL_SANCTUARY::QUIET_APPROACH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Trophy naming date and personal biography unresolved; do not invent either.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Dignified memorial plate, title ceremony context; never an obstacle.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "MUSEUM_TROPHY_HALL",
+      "name": "Championship museum and trophy gallery",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Central gallery and archive with controlled display and restoration areas.",
+        "civilization_inhabitants": "Curators steward championship evidence and contextualize fictional reenactments separately.",
+        "historical_memory_evolving_state": "2015–2025 verified sports records alongside explicitly fictional place reconstruction; do not backdate trophy naming."
+      },
+      "scene_identity": "Curated Contest history distinguishing certified sports records, reconstructed artifacts, remembrance and the Belt.",
+      "operating_cycle": {
+        "event_cycle": "Verify accession and year labels; open public galleries; safeguard originals and quiet memorial transition.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "TITLE_GALLERY",
+          "handle": "MUSEUM_TROPHY_HALL::TITLE_GALLERY",
+          "name": "title gallery",
+          "access": "public",
+          "physical": "Chronological public record gallery.",
+          "civilization": "Curators contextualize past champions.",
+          "memory": "11 title records, time cutoff; no assumed original trophy.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "MATERIAL_ARCHIVE",
+          "handle": "MUSEUM_TROPHY_HALL::MATERIAL_ARCHIVE",
+          "name": "material archive",
+          "access": "public",
+          "physical": "Public-facing source-labeled reference gallery.",
+          "civilization": "Visitors inspect approved exhibit records.",
+          "memory": "Existing handle; 56 trace references, not 56 transferred artifacts.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "ARCHIVE_STORE",
+          "handle": "MUSEUM_TROPHY_HALL::ARCHIVE_STORE",
+          "name": "archive store",
+          "access": "restricted",
+          "physical": "Protected storage behind gallery.",
+          "civilization": "Curators manage verified transfers only.",
+          "memory": "No original relic without disposition evidence.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RECONSTRUCTION_ROOM",
+          "handle": "MUSEUM_TROPHY_HALL::RECONSTRUCTION_ROOM",
+          "name": "reconstruction room",
+          "access": "public",
+          "physical": "Interpretive diagrams and labeled fictional studies.",
+          "civilization": "Distinguish ESPN facts from proposals.",
+          "memory": "56 encounters and 67 qualification records under cutoff.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "MEMORIAL_THRESHOLD",
+          "handle": "MUSEUM_TROPHY_HALL::MEMORIAL_THRESHOLD",
+          "name": "memorial threshold",
+          "access": "memorial_public",
+          "physical": "Quiet controlled transition to Farrell Sanctuary.",
+          "civilization": "Respectful visitation only.",
+          "memory": "No combat or commerce.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "TITLE_GALLERY",
+          "to": "MATERIAL_ARCHIVE",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "TITLE_GALLERY",
+          "to": "RECONSTRUCTION_ROOM",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "MATERIAL_ARCHIVE",
+          "to": "ARCHIVE_STORE",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "TITLE_GALLERY",
+          "to": "MEMORIAL_THRESHOLD",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-015",
+          "mode": "public",
+          "direction": "IN",
+          "other_node": "CHAMPIONS_WALK",
+          "feature_handle": "MUSEUM_TROPHY_HALL::TITLE_GALLERY",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-016",
+          "mode": "memorial_public",
+          "direction": "OUT",
+          "other_node": "FARRELL_SANCTUARY",
+          "feature_handle": "MUSEUM_TROPHY_HALL::MEMORIAL_THRESHOLD",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "56 trace references, 11 titles, all 67 qualifier records as archive indexes; specific artifact transfer only when ledger confirms.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "History pages, trophy inserts, championship retrospectives.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "LAST_FIELD_SUITES",
+      "name": "Championship private suites and press balconies",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Upland hospitality arcades and press balconies, physically subordinate to original oval.",
+        "civilization_inhabitants": "Credentialed media and invited spectators, no access to contest or result control.",
+        "historical_memory_evolving_state": "Later-era hospitality additions, not retrojected into founding year."
+      },
+      "scene_identity": "Later-era neutral hospitality overlooking final oval; never a private estate or residence.",
+      "operating_cycle": {
+        "event_cycle": "Keep closed until reveal; admit credentialed guests/media; close after final.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "GUEST_RECEPTION",
+          "handle": "LAST_FIELD_SUITES::GUEST_RECEPTION",
+          "name": "guest reception",
+          "access": "private_guest",
+          "physical": "Restricted hospitality threshold from existing final complex.",
+          "civilization": "Neutral host checks permissions after reveal.",
+          "memory": "No permanent ownership or bookings.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "NEUTRAL_SUITE_ROW",
+          "handle": "LAST_FIELD_SUITES::NEUTRAL_SUITE_ROW",
+          "name": "neutral suite row",
+          "access": "private_guest",
+          "physical": "Temporary guest viewing rooms above perimeter.",
+          "civilization": "No opponent preparation access.",
+          "memory": "Construction dates unknown.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "PRESS_BALCONY",
+          "handle": "LAST_FIELD_SUITES::PRESS_BALCONY",
+          "name": "press balcony",
+          "access": "media",
+          "physical": "Separated approved field vantage.",
+          "civilization": "Credentialed press; tech restrictions.",
+          "memory": "Existing handle; no early release.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "VIEWING_LOUNGE",
+          "handle": "LAST_FIELD_SUITES::VIEWING_LOUNGE",
+          "name": "viewing lounge",
+          "access": "private_guest",
+          "physical": "Shared sheltered guest lounge.",
+          "civilization": "Watch only approved event.",
+          "memory": "No assumed attendance.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "GUEST_RECEPTION",
+          "to": "NEUTRAL_SUITE_ROW",
+          "mode": "private_guest",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "GUEST_RECEPTION",
+          "to": "VIEWING_LOUNGE",
+          "mode": "private_guest",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-018",
+          "mode": "private_guest",
+          "direction": "IN",
+          "other_node": "LAST_FIELD",
+          "feature_handle": "LAST_FIELD_SUITES::GUEST_RECEPTION",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-018",
+          "mode": "media",
+          "direction": "IN",
+          "other_node": "LAST_FIELD",
+          "feature_handle": "LAST_FIELD_SUITES::PRESS_BALCONY",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Booking familiarity requires owner evidence; historical champions may be honored without ownership or privilege.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Champion-viewpoint crowd coverage after event gate.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "UTILITY_PLANT",
+      "name": "Water, energy, waste, maintenance and standby generation",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "Southern separated maintenance, water, waste and standby supply precinct; technology conditional.",
+        "civilization_inhabitants": "Neutral technicians, separate life-safety and production support; no unauthorized modernity export.",
+        "historical_memory_evolving_state": "Record year-specific equipment additions and repair receipts; no unverified power system."
+      },
+      "scene_identity": "Secluded southern service precinct for water, waste, maintenance and conditional energy.",
+      "operating_cycle": {
+        "event_cycle": "Inspect readiness; dispatch along approved routes; separate life safety and conditional production systems.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "SERVICE_DISPATCH",
+          "handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+          "name": "service dispatch",
+          "access": "service",
+          "physical": "Controlled supply court.",
+          "civilization": "Neutral technicians support existing venues.",
+          "memory": "Actual maintenance records only.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "WATER_SERVICE",
+          "handle": "UTILITY_PLANT::WATER_SERVICE",
+          "name": "water service",
+          "access": "service",
+          "physical": "Protected storage and inspection concept.",
+          "civilization": "Neutral water maintenance.",
+          "memory": "No measured supply or source claim.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "WASTE_SERVICE",
+          "handle": "UTILITY_PLANT::WASTE_SERVICE",
+          "name": "waste service",
+          "access": "service",
+          "physical": "Segregated protected transfer concept.",
+          "civilization": "Neutral crews; no public route.",
+          "memory": "No invented discharge history.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RIG_WORKS_APPROACH",
+          "handle": "UTILITY_PLANT::RIG_WORKS_APPROACH",
+          "name": "rig works approach",
+          "access": "service",
+          "physical": "Secured workshop threshold to subordinate candidate.",
+          "civilization": "Approved removable apparatus.",
+          "memory": "Trace repair provenance required.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "POWER_CONTROL",
+          "handle": "UTILITY_PLANT::POWER_CONTROL",
+          "name": "power control",
+          "access": "service",
+          "physical": "Conditional protected plant space.",
+          "civilization": "Authorized technicians under World/Tech.",
+          "memory": "No unratified energy system.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "MEDIA_SERVICE",
+          "handle": "UTILITY_PLANT::MEDIA_SERVICE",
+          "name": "media service",
+          "access": "media",
+          "physical": "Separated broadcast support interface.",
+          "civilization": "Credentialed support only.",
+          "memory": "Era and technology hold.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "RELIEF_DISPATCH",
+          "handle": "UTILITY_PLANT::RELIEF_DISPATCH",
+          "name": "relief dispatch",
+          "access": "emergency",
+          "physical": "Protected contingency coordination point.",
+          "civilization": "Authorized relief personnel.",
+          "memory": "No invented capacity.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "SERVICE_DISPATCH",
+          "to": "WATER_SERVICE",
+          "mode": "service",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SERVICE_DISPATCH",
+          "to": "WASTE_SERVICE",
+          "mode": "service",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SERVICE_DISPATCH",
+          "to": "RIG_WORKS_APPROACH",
+          "mode": "service",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SERVICE_DISPATCH",
+          "to": "POWER_CONTROL",
+          "mode": "service",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "POWER_CONTROL",
+          "to": "MEDIA_SERVICE",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SERVICE_DISPATCH",
+          "to": "RELIEF_DISPATCH",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-027",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "BROADCAST_HQ",
+          "feature_handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-027",
+          "mode": "media",
+          "direction": "OUT",
+          "other_node": "BROADCAST_HQ",
+          "feature_handle": "UTILITY_PLANT::MEDIA_SERVICE",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-028",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "LAST_FIELD",
+          "feature_handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-029",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "IRON_QUARRY",
+          "feature_handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-030",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "SALTWIND_STEPS",
+          "feature_handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-031",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "BREAKWATER_GROUNDS",
+          "feature_handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-032",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "CROWN_STAIR",
+          "feature_handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-033",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "GROVE_STANDARDS",
+          "feature_handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-034",
+          "mode": "service",
+          "direction": "OUT",
+          "other_node": "EMERGENCY_PIER",
+          "feature_handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-034",
+          "mode": "emergency",
+          "direction": "OUT",
+          "other_node": "EMERGENCY_PIER",
+          "feature_handle": "UTILITY_PLANT::RELIEF_DISPATCH",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Year-scoped maintenance and approved repair logs; no unverified power source.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Environmental continuity, degraded broadcast fallback, closure preparations.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "node_id": "EMERGENCY_PIER",
+      "name": "South coast emergency evacuation pier",
+      "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+      "active_location_id": null,
+      "existing_three_layers": {
+        "physical_arrival_environment": "South coast secondary evacuation dock, segregated from public beach and utilities.",
+        "civilization_inhabitants": "Service and emergency personnel, no routine contender arrival shortcut.",
+        "historical_memory_evolving_state": "Closure and rescue records only on approved events."
+      },
+      "scene_identity": "Secondary southern relief landing, not a normal travel shortcut.",
+      "operating_cycle": {
+        "event_cycle": "Inspect authorized readiness; hold for emergency instructions; log actual use.",
+        "offseason": "Public closed; only authorized stewardship and maintenance."
+      },
+      "features": [
+        {
+          "key": "RELIEF_LANDING",
+          "handle": "EMERGENCY_PIER::RELIEF_LANDING",
+          "name": "relief landing",
+          "access": "emergency",
+          "physical": "Protected dock threshold; geometry unverified.",
+          "civilization": "Authorized emergency crews and evacuees.",
+          "memory": "No invented rescue.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "MUSTER_SHELTER",
+          "handle": "EMERGENCY_PIER::MUSTER_SHELTER",
+          "name": "muster shelter",
+          "access": "emergency",
+          "physical": "Covered controlled assembly.",
+          "civilization": "Supervised waiting under relief authority.",
+          "memory": "No measured capacity.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "SERVICE_APRON",
+          "handle": "EMERGENCY_PIER::SERVICE_APRON",
+          "name": "service apron",
+          "access": "service",
+          "physical": "Separate maintenance loading area.",
+          "civilization": "Neutral service crew.",
+          "memory": "Approved inspection only.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        },
+        {
+          "key": "CONTROL_RECESS",
+          "handle": "EMERGENCY_PIER::CONTROL_RECESS",
+          "name": "control recess",
+          "access": "official",
+          "physical": "Restricted weather and relief coordination position.",
+          "civilization": "Neutral coordinator.",
+          "memory": "No routine public access.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "era": "2026_CANDIDATE_LAYOUT_ONLY",
+          "active_location_id": null
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "RELIEF_LANDING",
+          "to": "MUSTER_SHELTER",
+          "mode": "emergency",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "RELIEF_LANDING",
+          "to": "CONTROL_RECESS",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "SERVICE_APRON",
+          "to": "CONTROL_RECESS",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-034",
+          "mode": "service",
+          "direction": "IN",
+          "other_node": "UTILITY_PLANT",
+          "feature_handle": "EMERGENCY_PIER::SERVICE_APRON",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-034",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "UTILITY_PLANT",
+          "feature_handle": "EMERGENCY_PIER::RELIEF_LANDING",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-035",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "HARBOR_RELIEF",
+          "feature_handle": "EMERGENCY_PIER::RELIEF_LANDING",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-043",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "LOSERS_BEACH",
+          "feature_handle": "EMERGENCY_PIER::RELIEF_LANDING",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-044",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "TAILGATE_COMMONS",
+          "feature_handle": "EMERGENCY_PIER::RELIEF_LANDING",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-045",
+          "mode": "emergency",
+          "direction": "IN",
+          "other_node": "LAST_FIELD",
+          "feature_handle": "EMERGENCY_PIER::RELIEF_LANDING",
+          "status": "CANDIDATE_INTERFACE_NO_NEW_ROUTE"
+        }
+      ],
+      "history_policy": "Record approved use only; no invented accidents.",
+      "era_policy": "2026 layout candidate; earlier construction dates unverified; no retrojection.",
+      "memo_scene_use": "Contingency interlude; never fabricated incident.",
+      "render_eligible": false,
+      "publication_eligible": false
+    }
+  ],
+  "heritage": [
+    {
+      "heritage_id": "HERITAGE-OLD-RING",
+      "existing_candidate_alias": "CAND-POST-OLD-RING",
+      "name": "The Old Ring",
+      "status": "STAFF_CLOSED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Old stone circle, exterior viewing only.",
+        "civilization_inhabitants": "Conservators and visitors on authorized paths.",
+        "historical_memory_evolving_state": "No official bracket appearances under Founder round law; repair record only."
+      },
+      "memo_scene_use": "Historical exterior plate.",
+      "bracket_eligible": false,
+      "feature": {
+        "handle": "HERITAGE-OLD-RING::EXTERIOR_REFERENCE",
+        "name": "Restricted exterior reference",
+        "access": "restricted",
+        "status": "PROPOSED_REFERENCE_NOT_ACCESS",
+        "physical": "Old stone circle, exterior viewing only.",
+        "civilization": "Conservators and visitors on authorized paths.",
+        "memory": "No official bracket appearances under Founder round law; repair record only."
+      },
+      "route_ids": [],
+      "parent_node": null,
+      "era_policy": "No verified construction/closure date or mapped approach; exterior reference only.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-VETERANS-YARD",
+      "existing_candidate_alias": "CAND-POST-VETERANS-YARD",
+      "name": "Veterans' Yard",
+      "status": "STAFF_CLOSED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Worn practice court and low banks.",
+        "civilization_inhabitants": "Custodians; no active training or bracket substitution.",
+        "historical_memory_evolving_state": "Retired practice fabric, no asserted official fixtures."
+      },
+      "memo_scene_use": "Veteran reflection.",
+      "bracket_eligible": false,
+      "feature": {
+        "handle": "HERITAGE-VETERANS-YARD::EXTERIOR_REFERENCE",
+        "name": "Restricted exterior reference",
+        "access": "restricted",
+        "status": "PROPOSED_REFERENCE_NOT_ACCESS",
+        "physical": "Worn practice court and low banks.",
+        "civilization": "Custodians; no active training or bracket substitution.",
+        "memory": "Retired practice fabric, no asserted official fixtures."
+      },
+      "route_ids": [],
+      "parent_node": null,
+      "era_policy": "No verified construction/closure date or mapped approach; exterior reference only.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-CAUSEWAY-TRIAL",
+      "existing_candidate_alias": "CAND-POST-CAUSEWAY",
+      "name": "Abandoned Tide Causeway Trial",
+      "status": "BARRIER_LOCKED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Isolated tidal piers apart from main causeway.",
+        "civilization_inhabitants": "Restricted by maintenance barrier; never public route.",
+        "historical_memory_evolving_state": "Retired obstacle, no asserted verified playoff use."
+      },
+      "memo_scene_use": "Distant ruin from approved approach.",
+      "bracket_eligible": false,
+      "feature": {
+        "handle": "HERITAGE-CAUSEWAY-TRIAL::EXTERIOR_REFERENCE",
+        "name": "Restricted exterior reference",
+        "access": "restricted",
+        "status": "PROPOSED_REFERENCE_NOT_ACCESS",
+        "physical": "Isolated tidal piers apart from main causeway.",
+        "civilization": "Restricted by maintenance barrier; never public route.",
+        "memory": "Retired obstacle, no asserted verified playoff use."
+      },
+      "route_ids": [],
+      "parent_node": null,
+      "era_policy": "No verified construction/closure date or mapped approach; exterior reference only.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-POWDER-BERM",
+      "existing_candidate_alias": null,
+      "name": "The Powder Berm",
+      "status": "PERMIT_REQUIRED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Closed scarred tactical berm.",
+        "civilization_inhabitants": "Permit-controlled maintenance only.",
+        "historical_memory_evolving_state": "No exact blast history without approved event."
+      },
+      "memo_scene_use": "Background texture only.",
+      "bracket_eligible": false,
+      "feature": {
+        "handle": "HERITAGE-POWDER-BERM::EXTERIOR_REFERENCE",
+        "name": "Restricted exterior reference",
+        "access": "restricted",
+        "status": "PROPOSED_REFERENCE_NOT_ACCESS",
+        "physical": "Closed scarred tactical berm.",
+        "civilization": "Permit-controlled maintenance only.",
+        "memory": "No exact blast history without approved event."
+      },
+      "route_ids": [],
+      "parent_node": null,
+      "era_policy": "No verified construction/closure date or mapped approach; exterior reference only.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-FLOODED-MAZE",
+      "existing_candidate_alias": null,
+      "name": "The Sunken Course",
+      "status": "ACCESS_PROHIBITED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Low flooded masonry and brackish water.",
+        "civilization_inhabitants": "No entry; perimeter custodians.",
+        "historical_memory_evolving_state": "Weather and vegetation reclaim retired route; dates unverified."
+      },
+      "memo_scene_use": "Distant exterior.",
+      "bracket_eligible": false,
+      "feature": {
+        "handle": "HERITAGE-FLOODED-MAZE::EXTERIOR_REFERENCE",
+        "name": "Restricted exterior reference",
+        "access": "restricted",
+        "status": "PROPOSED_REFERENCE_NOT_ACCESS",
+        "physical": "Low flooded masonry and brackish water.",
+        "civilization": "No entry; perimeter custodians.",
+        "memory": "Weather and vegetation reclaim retired route; dates unverified."
+      },
+      "route_ids": [],
+      "parent_node": null,
+      "era_policy": "No verified construction/closure date or mapped approach; exterior reference only.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-FALLEN-GALLERY",
+      "existing_candidate_alias": null,
+      "name": "The Fallen Gallery",
+      "status": "MASONRY_SURVEY_HOLD",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Closed ledge with old roof timber and masonry.",
+        "civilization_inhabitants": "Conservators, no spectator passage.",
+        "historical_memory_evolving_state": "Survey hold and documented repair history only."
+      },
+      "memo_scene_use": "Perimeter view.",
+      "bracket_eligible": false,
+      "feature": {
+        "handle": "HERITAGE-FALLEN-GALLERY::EXTERIOR_REFERENCE",
+        "name": "Restricted exterior reference",
+        "access": "restricted",
+        "status": "PROPOSED_REFERENCE_NOT_ACCESS",
+        "physical": "Closed ledge with old roof timber and masonry.",
+        "civilization": "Conservators, no spectator passage.",
+        "memory": "Survey hold and documented repair history only."
+      },
+      "route_ids": [],
+      "parent_node": null,
+      "era_policy": "No verified construction/closure date or mapped approach; exterior reference only.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-RUSTED-OVAL",
+      "existing_candidate_alias": null,
+      "name": "Rusted Oval",
+      "status": "CLOSED_TEST_RING",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Closed gravel circuit with weathered barriers.",
+        "civilization_inhabitants": "Maintenance only.",
+        "historical_memory_evolving_state": "Do not backdate vehicle technology or assign unverified races."
+      },
+      "memo_scene_use": "Evolution montage.",
+      "bracket_eligible": false,
+      "feature": {
+        "handle": "HERITAGE-RUSTED-OVAL::EXTERIOR_REFERENCE",
+        "name": "Restricted exterior reference",
+        "access": "restricted",
+        "status": "PROPOSED_REFERENCE_NOT_ACCESS",
+        "physical": "Closed gravel circuit with weathered barriers.",
+        "civilization": "Maintenance only.",
+        "memory": "Do not backdate vehicle technology or assign unverified races."
+      },
+      "route_ids": [],
+      "parent_node": null,
+      "era_policy": "No verified construction/closure date or mapped approach; exterior reference only.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-ARCHERY-CRESCENT",
+      "existing_candidate_alias": null,
+      "name": "The Silent Crescent",
+      "status": "RANGE_CLOSED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Locked shuttered target range.",
+        "civilization_inhabitants": "Restricted maintenance, no public range use.",
+        "historical_memory_evolving_state": "Retired mounts; date not confirmed."
+      },
+      "memo_scene_use": "Exterior historical vignette.",
+      "bracket_eligible": false,
+      "feature": {
+        "handle": "HERITAGE-ARCHERY-CRESCENT::EXTERIOR_REFERENCE",
+        "name": "Restricted exterior reference",
+        "access": "restricted",
+        "status": "PROPOSED_REFERENCE_NOT_ACCESS",
+        "physical": "Locked shuttered target range.",
+        "civilization": "Restricted maintenance, no public range use.",
+        "memory": "Retired mounts; date not confirmed."
+      },
+      "route_ids": [],
+      "parent_node": null,
+      "era_policy": "No verified construction/closure date or mapped approach; exterior reference only.",
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-PAINTBALL-FORT",
+      "existing_candidate_alias": null,
+      "name": "The Empty Fort",
+      "status": "CLOSED_UNTIL_REFURBISHED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Closed mock-fort walls and abandoned panels.",
+        "civilization_inhabitants": "Inspection crews only.",
+        "historical_memory_evolving_state": "No unratified modern equipment or fabricated dates."
+      },
+      "memo_scene_use": "Perimeter history; no active combat.",
+      "bracket_eligible": false,
+      "feature": {
+        "handle": "HERITAGE-PAINTBALL-FORT::EXTERIOR_REFERENCE",
+        "name": "Restricted exterior reference",
+        "access": "restricted",
+        "status": "PROPOSED_REFERENCE_NOT_ACCESS",
+        "physical": "Closed mock-fort walls and abandoned panels.",
+        "civilization": "Inspection crews only.",
+        "memory": "No unratified modern equipment or fabricated dates."
+      },
+      "route_ids": [],
+      "parent_node": null,
+      "era_policy": "No verified construction/closure date or mapped approach; exterior reference only.",
+      "render_eligible": false,
+      "publication_eligible": false
+    }
+  ],
+  "children": [
+    {
+      "candidate_id": "CAND-POST-BRACKET-COURT",
+      "parent_node": "TAILGATE_COMMONS",
+      "purpose": "Public certification and progression display, distinct function; prefer child scene anchor until independent site need is proven.",
+      "layers": {
+        "physical_arrival_environment": "Covered central public display and announcement platform, linked to existing public circulation.",
+        "civilization_inhabitants": "Neutral registrar posts certified bracket; spectators and beach correspondents may observe.",
+        "historical_memory_evolving_state": "Version every bracket change from certified fixture; no speculative seed or score."
+      },
+      "memo_scene_use": "Week 15–17 central bracket transitions, announcement and beach reactions.",
+      "status": "NEW_CANDIDATE_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "route_ids": [],
+      "entry_feature_handle": "TAILGATE_COMMONS::BRACKET_APPROACH",
+      "features": [
+        {
+          "key": "CERTIFIED_DISPLAY",
+          "handle": "CAND-POST-BRACKET-COURT::CERTIFIED_DISPLAY",
+          "name": "certified display",
+          "access": "public",
+          "physical": "Covered record board and neutral audience sightline.",
+          "civilization": "Registrar posts only source-certified progression.",
+          "memory": "No 2026 names or future results before lock.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "active_location_id": null,
+          "era": "2026_CANDIDATE_LAYOUT_ONLY"
+        },
+        {
+          "key": "REGISTRAR_DESK",
+          "handle": "CAND-POST-BRACKET-COURT::REGISTRAR_DESK",
+          "name": "registrar desk",
+          "access": "official",
+          "physical": "Restricted desk behind display.",
+          "civilization": "Checks source snapshot and fixture evidence.",
+          "memory": "Version certified changes.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "active_location_id": null,
+          "era": "2026_CANDIDATE_LAYOUT_ONLY"
+        },
+        {
+          "key": "AUDIENCE_ARCADE",
+          "handle": "CAND-POST-BRACKET-COURT::AUDIENCE_ARCADE",
+          "name": "audience arcade",
+          "access": "public",
+          "physical": "Sheltered audience recess.",
+          "civilization": "Spectators and correspondents observe only.",
+          "memory": "No unofficial prediction as result.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "active_location_id": null,
+          "era": "2026_CANDIDATE_LAYOUT_ONLY"
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "AUDIENCE_ARCADE",
+          "to": "CERTIFIED_DISPLAY",
+          "mode": "public",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "CERTIFIED_DISPLAY",
+          "to": "REGISTRAR_DESK",
+          "mode": "official_control",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "candidate_id": "CAND-POST-RECOVERY-HALL",
+      "parent_node": "CONTENDER_FORTRESS",
+      "purpose": "Neutral recovery and medical coda; prefer child scene anchor pending topology review.",
+      "layers": {
+        "physical_arrival_environment": "Separate quiet recovery space with secured service access; exact siting not asserted.",
+        "civilization_inhabitants": "Neutral attendants; no team advantage or unauthorized patient imagery.",
+        "historical_memory_evolving_state": "Only approved fictional injury and recovery states; no invented real injuries."
+      },
+      "memo_scene_use": "Post-match consequence and dignified transfer to beach.",
+      "status": "NEW_CANDIDATE_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "route_ids": [],
+      "entry_feature_handle": "CONTENDER_FORTRESS::RECOVERY_APPROACH",
+      "features": [
+        {
+          "key": "RECEPTION",
+          "handle": "CAND-POST-RECOVERY-HALL::RECEPTION",
+          "name": "reception",
+          "access": "contender",
+          "physical": "Quiet controlled threshold.",
+          "civilization": "Only authorized supervised care.",
+          "memory": "No real health assertion.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "active_location_id": null,
+          "era": "2026_CANDIDATE_LAYOUT_ONLY"
+        },
+        {
+          "key": "CARE_CHAMBER",
+          "handle": "CAND-POST-RECOVERY-HALL::CARE_CHAMBER",
+          "name": "care chamber",
+          "access": "restricted",
+          "physical": "Private quiet chamber; equipment unasserted.",
+          "civilization": "Neutral attendants and authorized fictional patient.",
+          "memory": "Approved fictional consequences only.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "active_location_id": null,
+          "era": "2026_CANDIDATE_LAYOUT_ONLY"
+        },
+        {
+          "key": "DISCHARGE_RECESS",
+          "handle": "CAND-POST-RECOVERY-HALL::DISCHARGE_RECESS",
+          "name": "discharge recess",
+          "access": "restricted",
+          "physical": "Protected supervised release space.",
+          "civilization": "No unauthorized press or new service route.",
+          "memory": "Certified status governs transfer.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "active_location_id": null,
+          "era": "2026_CANDIDATE_LAYOUT_ONLY"
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "RECEPTION",
+          "to": "CARE_CHAMBER",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "CARE_CHAMBER",
+          "to": "DISCHARGE_RECESS",
+          "mode": "controlled_transfer",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "candidate_id": "CAND-POST-RIG-WORKS",
+      "parent_node": "UTILITY_PLANT",
+      "purpose": "Inspected modular stage storage and repair; prefer child scene anchor pending topology review.",
+      "layers": {
+        "physical_arrival_environment": "Protected workshop and storage at service precinct; actual loads and route unverified.",
+        "civilization_inhabitants": "Neutral rig technicians and inspectors; no participant access.",
+        "historical_memory_evolving_state": "Inventory and approved repair traces persist across seasons; technology remains era-gated."
+      },
+      "memo_scene_use": "Pre-round preparation and visible post-contest restoration.",
+      "status": "NEW_CANDIDATE_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "route_ids": [],
+      "entry_feature_handle": "UTILITY_PLANT::RIG_WORKS_APPROACH",
+      "features": [
+        {
+          "key": "INSPECTION_BENCH",
+          "handle": "CAND-POST-RIG-WORKS::INSPECTION_BENCH",
+          "name": "inspection bench",
+          "access": "service",
+          "physical": "Protected workshop for removable apparatus.",
+          "civilization": "Technicians inspect approved modules.",
+          "memory": "No structural certification by fiction.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "active_location_id": null,
+          "era": "2026_CANDIDATE_LAYOUT_ONLY"
+        },
+        {
+          "key": "MODULE_STORE",
+          "handle": "CAND-POST-RIG-WORKS::MODULE_STORE",
+          "name": "module store",
+          "access": "service",
+          "physical": "Separated neutral inventory store.",
+          "civilization": "Approved equipment only; no contender access.",
+          "memory": "Technology and era holds.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "active_location_id": null,
+          "era": "2026_CANDIDATE_LAYOUT_ONLY"
+        },
+        {
+          "key": "TRACE_REPAIR_DESK",
+          "handle": "CAND-POST-RIG-WORKS::TRACE_REPAIR_DESK",
+          "name": "trace repair desk",
+          "access": "service",
+          "physical": "Repair and provenance register.",
+          "civilization": "Record approved restoration or verified transfer.",
+          "memory": "56 trace references are not original artifacts.",
+          "status": "PROPOSED_CHILD_FEATURE_NOT_LOC",
+          "active_location_id": null,
+          "era": "2026_CANDIDATE_LAYOUT_ONLY"
+        }
+      ],
+      "internal_links": [
+        {
+          "from": "INSPECTION_BENCH",
+          "to": "MODULE_STORE",
+          "mode": "service",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        },
+        {
+          "from": "INSPECTION_BENCH",
+          "to": "TRACE_REPAIR_DESK",
+          "mode": "service",
+          "status": "PROPOSED_INTERNAL_CONNECTION"
+        }
+      ],
+      "render_eligible": false,
+      "publication_eligible": false
+    }
+  ],
+  "arena_nodes": [
+    "IRON_QUARRY",
+    "SALTWIND_STEPS",
+    "BREAKWATER_GROUNDS",
+    "CROWN_STAIR",
+    "GROVE_STANDARDS",
+    "LAST_FIELD"
+  ],
+  "occupancy": {
+    "conditional_noncontenders": [
+      {
+        "stage": "AFTER_QUALIFICATION",
+        "count": 5
+      },
+      {
+        "stage": "AFTER_QF",
+        "count": 8
+      },
+      {
+        "stage": "AFTER_SF",
+        "count": 10
+      },
+      {
+        "stage": "AFTER_FINAL_NONCHAMPIONS",
+        "count": 11
+      }
+    ],
+    "note": "Conditional eligibility, not physical attendance or lodging. Final closure separate from beach arrival.",
+    "qualifiers_2026": null,
+    "room_assignments_2026": null,
+    "actual_attendance": null
+  },
+  "history": {
+    "champion_index_count": 11,
+    "fixture_count": 56,
+    "qualification_count": 67,
+    "personal_memory_requires_verified_lineage": true,
+    "artifact_accession_requires_evidence": true
+  },
+  "route_holds": [
+    "Existing causeway edges 001–003 have public/service/emergency but no contender/media mode; resolve credential transfer, never assume new role route.",
+    "Fortress lacks explicit external service route; recovery/supply access requires Atlas reconciliation.",
+    "Heritage parent geography unresolved; no route inferred.",
+    "Last Field suite access and final approach inherit reveal hold.",
+    "Conceptual internal circulation is not surveyed geometry, accessibility or safety certification."
+  ],
+  "release": "HOLD_ATLAS_WORLD_TECH_INDEPENDENT_QA_VISUAL_AND_EVENT_SOURCE_LOCK"
+}

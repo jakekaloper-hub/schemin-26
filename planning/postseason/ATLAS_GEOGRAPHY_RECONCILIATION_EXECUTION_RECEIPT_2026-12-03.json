@@ -1,0 +1,82 @@
+{
+  "schema": "schemin.postseason.atlas_reconciliation_execution_receipt.v2",
+  "date": "2026-12-03",
+  "tested_commit": "62fb127207a22eb7d6f6965a755bf869edd48e1f",
+  "prior_head": "f89deb9c6037078d32e5f59ecdd976443a368abc",
+  "status": "CANDIDATE_RECONCILIATION_IMPLEMENTED_LOCAL_PASS",
+  "founder_corrections": [
+    {
+      "year": 2015,
+      "team": "Discount Belichick",
+      "owner": "Robert Gordon",
+      "retired": true
+    },
+    {
+      "year": 2021,
+      "team": "Dewars White Label",
+      "owner": "Johnny Dewar",
+      "retired": true
+    }
+  ],
+  "identity_boundary": "Preserve 2015 and 2021 titles under retired owner identities, not successor characters; direct account group 2021–2023 distinct from current slot-5 owner; 2017–2020 name group cross-era linkage remains unresolved.",
+  "artifact": "planning/postseason/ATLAS_GEOGRAPHY_RECONCILIATION_V2.proposal.json",
+  "counts": {
+    "candidate_nodes": 23,
+    "existing_edges_preserved": 45,
+    "heritage_contexts": 9,
+    "subordinate_bindings": 3,
+    "conditional_itineraries": 7,
+    "proposed_new_fortress_service_link": 1,
+    "active_locations_unchanged": 23,
+    "active_routes_unchanged": 18
+  },
+  "validation": {
+    "circulation_checks": 12,
+    "architecture_checks": 38,
+    "python_regression_tests": 27,
+    "actual_memo_novel_parity_checks": 6,
+    "total_executed_checks": 83,
+    "failures": 0,
+    "exit_code": 0,
+    "world_data_and_canon_diff": "EMPTY for implementation commit",
+    "method": "isolated git archive on connected Mac; source and access-graph checks, not physical engineering validation or independent quality certification"
+  },
+  "remote_ci": [
+    {
+      "name": "Championship Island preproduction validation",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 47195258561
+    },
+    {
+      "name": "Bullpen Runtime CI",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 47195258664
+    },
+    {
+      "name": "Schemin World Engine CI",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 47195258532
+    }
+  ],
+  "bullpen": {
+    "director": "The Architect",
+    "consult": "Actual local ConsultEngine invocation on connected Mac, qwen2.5-coder:7b",
+    "events": 1,
+    "traces": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 13.44,
+    "adjudication": "Applied controlled mode-transfer, contextual heritage districts and source-preserving supersession. Generic/truncated advisory reply is not approval of service link or promotion. Independent Umpire review not executed."
+  },
+  "holds": [
+    "Neutral mainland corridor, exact coastline/hydrology and real physical feasibility unresolved.",
+    "Fortress service link and threshold proposed only; no graph or active route mutation.",
+    "Nine contextual ruins remain unsited and closed; no public route inferred.",
+    "Old Last Field Central Basin candidate retained; proposed island revision not activated.",
+    "World/Tech exception not ratified; premodern in-world fallback; final reveal remains held.",
+    "2015–2020 direct member-ID continuity unresolved; no actual personal beach attendance, suite tenure or fictional memory asserted."
+  ],
+  "next_action": "Prepare source-bound Week 15–17 matchup-neutral visual preproduction and independent review package; pursue required Atlas/World/Tech release decisions without falsely promoting candidates."
+}

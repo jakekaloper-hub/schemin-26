@@ -1,0 +1,978 @@
+{
+  "schema": "schemin.postseason.atlas_memo_location_depth.proposal.v1",
+  "date": "2026-12-02",
+  "status": "DRAFT_PREPRODUCTION_NOT_ACTIVE_WORLD_CANON",
+  "authority_refs": [
+    "FOUNDER_CHAMPIONSHIP_ISLAND_DECISIONS_2026-11-18.md",
+    "FOUNDER_INTERVIEW_II_DECISION_REGISTER_2026_11_19.md",
+    "ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+    "ISLAND_SITE_EVOLUTION_2015_2025.founder_v2.json",
+    "ISLAND_MATERIAL_MEMORY_2015_2025_V1.json",
+    "POSTSEASON_2026_ISLAND_EVENT_CONTRACT.proposal.json",
+    "arena_physical_affordances.mjs",
+    "ATLAS_LAST_FIELD_SUPERSESSION_PACKET_V1.json"
+  ],
+  "locations": [
+    {
+      "node_id": "MAINLAND_PUBLIC_LITTORAL",
+      "name": "Mainland public landing",
+      "zone": "mainland",
+      "use": "public",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-001"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Neutral coastal arrival, road-to-shore transition; sea horizon and queue approaches; exact anchor unresolved.",
+        "civilization_inhabitants": "League-managed arrival, carriers and spectators; no owner-controlled toll or admission privilege.",
+        "historical_memory_evolving_state": "Annual departures and returns carry accumulated tournament memories; do not invent earlier anchorage."
+      },
+      "memo_scene_use": "Week 14 departure, Week 15 arrival; opening spread."
+    },
+    {
+      "node_id": "CAUSEWAY_OUTER_GATE",
+      "name": "Mainland causeway gatehouse",
+      "zone": "causeway",
+      "use": "security",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-001",
+        "CAND-ISL-EDGE-002"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Fortified mainland gatehouse, separate public and service entry; visible tidal exposure beyond.",
+        "civilization_inhabitants": "Neutral credentials and gatekeepers; no team ownership.",
+        "historical_memory_evolving_state": "Record seasonal closure, repairs and verified arrival batches."
+      },
+      "memo_scene_use": "Qualification reveal; first exclusion or entry."
+    },
+    {
+      "node_id": "CAUSEWAY_RIDGE",
+      "name": "Monumental causeway spine",
+      "zone": "causeway",
+      "use": "shared",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-002",
+        "CAND-ISL-EDGE-003"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Monumental spine across sea, exposed parapets and storm shutters; schematic span only.",
+        "civilization_inhabitants": "Processions and separated spectator, service and emergency flows; no contest on active crossing.",
+        "historical_memory_evolving_state": "Record seasonal resurfacing and storm repairs only with approved events."
+      },
+      "memo_scene_use": "Wide establishing shot; transition from mainland to postseason."
+    },
+    {
+      "node_id": "ISLAND_ENTRY_CHECK",
+      "name": "Island entry screening and rescue interchange",
+      "zone": "island_north",
+      "use": "security",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-003",
+        "CAND-ISL-EDGE-004",
+        "CAND-ISL-EDGE-005",
+        "CAND-ISL-EDGE-006",
+        "CAND-ISL-EDGE-026"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Island-side checkpoint and rescue interchange, covered queues, branching corridors.",
+        "civilization_inhabitants": "Officials separate qualified contenders, guests, media and beach residents according to authorized status.",
+        "historical_memory_evolving_state": "Admission logs follow certified eligibility, not predictions."
+      },
+      "memo_scene_use": "Arrival montage and bracket check."
+    },
+    {
+      "node_id": "HARBOR_RELIEF",
+      "name": "Emergency harbor and ferry dock",
+      "zone": "island_north",
+      "use": "service",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-004",
+        "CAND-ISL-EDGE-035"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Sheltered north dock, seawall, rescue berths and freight apron.",
+        "civilization_inhabitants": "Marine crew supports evacuation and freight; public crossing remains primary causeway.",
+        "historical_memory_evolving_state": "Record actual closure and repair states; no speculative disasters."
+      },
+      "memo_scene_use": "Storm contingency and service establishing plate."
+    },
+    {
+      "node_id": "BROADCAST_HQ",
+      "name": "Broadcast control and commentary headquarters",
+      "zone": "island_north",
+      "use": "media",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-005",
+        "CAND-ISL-EDGE-027",
+        "CAND-ISL-EDGE-036",
+        "CAND-ISL-EDGE-037",
+        "CAND-ISL-EDGE-038",
+        "CAND-ISL-EDGE-039",
+        "CAND-ISL-EDGE-040",
+        "CAND-ISL-EDGE-041"
+      ],
+      "layers": {
+        "physical_arrival_environment": "North control building with acoustically isolated booths and protected links; electronic infrastructure conditional.",
+        "civilization_inhabitants": "Commentators, field reporters and score registrar; no access to private preparation.",
+        "historical_memory_evolving_state": "Era-appropriate archive of broadcasts; no invented 2015 electronics."
+      },
+      "memo_scene_use": "Opening desk, replay, live bracket; out-of-world graphics fallback."
+    },
+    {
+      "node_id": "TAILGATE_COMMONS",
+      "name": "Outer spectator tailgate grounds",
+      "zone": "island_west",
+      "use": "spectator",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-006",
+        "CAND-ISL-EDGE-007",
+        "CAND-ISL-EDGE-009",
+        "CAND-ISL-EDGE-010",
+        "CAND-ISL-EDGE-011",
+        "CAND-ISL-EDGE-012",
+        "CAND-ISL-EDGE-013",
+        "CAND-ISL-EDGE-014",
+        "CAND-ISL-EDGE-044"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Western outer grounds with open gathering areas and visible stadium approaches.",
+        "civilization_inhabitants": "Fans, traders, food and public bracket displays; gates preserve controlled routes.",
+        "historical_memory_evolving_state": "Season banners and documented repairs change yearly; neutral public space."
+      },
+      "memo_scene_use": "Crowd reaction, Pittsy's Book editorial desk only if canon permits."
+    },
+    {
+      "node_id": "LOSERS_BEACH",
+      "name": "Losers' Beach settlement",
+      "zone": "island_west",
+      "use": "seasonal_lodging",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-007",
+        "CAND-ISL-EDGE-008",
+        "CAND-ISL-EDGE-042",
+        "CAND-ISL-EDGE-043"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Western shore, modest village and dune-backed terraces; distant stadium sightlines.",
+        "civilization_inhabitants": "Five nonqualifiers at lock, then eliminated contenders as certified; dignity, nightlife, rivalry and beach commentary without influence over matches.",
+        "historical_memory_evolving_state": "Maintain arrival ledger and personal return memories; scars and decorations only from approved events."
+      },
+      "memo_scene_use": "Recurring beach dispatches, elimination arrival, after-dark interviews."
+    },
+    {
+      "node_id": "BEACH_PAVILIONS",
+      "name": "Veteran beach pavilions and tavern streets",
+      "zone": "island_west",
+      "use": "seasonal_lodging",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-008"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Low coastal shelters and tavern streets above tidal limit.",
+        "civilization_inhabitants": "Veterans may have familiar social spots; no permanent ownership or competitive advantage.",
+        "historical_memory_evolving_state": "Reused fixtures and seasonal traditions; no invented owner tenure."
+      },
+      "memo_scene_use": "Beach ensemble and off-bracket perspective; no second competition complex."
+    },
+    {
+      "node_id": "IRON_QUARRY",
+      "name": "Iron Quarry QF stadium",
+      "zone": "island_west",
+      "use": "quarterfinal",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-009",
+        "CAND-ISL-EDGE-020",
+        "CAND-ISL-EDGE-029",
+        "CAND-ISL-EDGE-039"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Stepped stone bowl, gravel floor, west/east opposing gates, layered cut walls; rain runoff drains.",
+        "civilization_inhabitants": "Quarterfinal arbiters and repair crews; spectators above protected contest area.",
+        "historical_memory_evolving_state": "2017 onward fictional staging; consult recorded fixture traces before selecting visible repaired scars."
+      },
+      "memo_scene_use": "Rock, weight and leverage: opening contest, counterplay, decisive confrontation.",
+      "arena": {
+        "venue_id": "CAND-POST-IRON-QUARRY",
+        "identity": "Pressure, mass and endurance",
+        "stages": [
+          "Rivals contest opposing routes through quarry terraces.",
+          "Each personally changes route or strategy against the other's progress in a marked obstacle or melee zone.",
+          "Both confront one another on the protected stone floor; result-dependent finish withheld."
+        ],
+        "camera": "High bowl-wide, opposing gate reverse, low stone-floor impact; preserve gate axis.",
+        "hazard": "Rockfall and runoff gate; use only compatible drawn rigs.",
+        "memory": "Anchor a new trace to approved replaceable stone/rig; never invent prior damage.",
+        "round": "QUARTERFINAL_ONLY",
+        "history_fixture_ids": [
+          "HIST-POST-2017-QF-1",
+          "HIST-POST-2018-QF-1",
+          "HIST-POST-2019-QF-1",
+          "HIST-POST-2020-QF-1",
+          "HIST-POST-2021-QF-1",
+          "HIST-POST-2022-QF-1",
+          "HIST-POST-2023-QF-1",
+          "HIST-POST-2024-QF-1",
+          "HIST-POST-2025-QF-1"
+        ],
+        "stage_status": "ILLUSTRATIVE_FAMILY_NOT_DRAW_RESULT",
+        "draw_gate": "F12_POST_WEEK_14_LOCK_AND_COMPATIBILITY"
+      }
+    },
+    {
+      "node_id": "SALTWIND_STEPS",
+      "name": "Saltwind Steps QF stadium",
+      "zone": "island_east",
+      "use": "quarterfinal",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-010",
+        "CAND-ISL-EDGE-021",
+        "CAND-ISL-EDGE-030",
+        "CAND-ISL-EDGE-040"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Windward limestone terraces, cliff-facing stairs, controlled course and stair lanes.",
+        "civilization_inhabitants": "Quarterfinal officials suspend exposed challenges in severe winds; crowd behind protected barriers.",
+        "historical_memory_evolving_state": "2017 onward fictional staging; retain inspected repairs and recorded trace anchors."
+      },
+      "memo_scene_use": "Exposure and balance: contested ascent, shifting weather, final terrace confrontation.",
+      "arena": {
+        "venue_id": "CAND-POST-SALTWIND",
+        "identity": "Exposure, equilibrium and will",
+        "stages": [
+          "Opponents compete for control of exposed but protected stair lanes.",
+          "Both react to the other across the wind lane or alternate marked course.",
+          "They meet on a protected terrace for the decisive confrontation; winner unknown."
+        ],
+        "camera": "Seaward wide, stair profile, opposing close-ups with consistent wind.",
+        "hazard": "Severe wind or storm closes exposed challenge; no unprotected cliff fall.",
+        "memory": "Preserve mapped stair repair or sacrificial rig trace.",
+        "round": "QUARTERFINAL_ONLY",
+        "history_fixture_ids": [
+          "HIST-POST-2017-QF-2",
+          "HIST-POST-2018-QF-2",
+          "HIST-POST-2019-QF-2",
+          "HIST-POST-2020-QF-2",
+          "HIST-POST-2021-QF-2",
+          "HIST-POST-2022-QF-2",
+          "HIST-POST-2023-QF-2",
+          "HIST-POST-2024-QF-2",
+          "HIST-POST-2025-QF-2"
+        ],
+        "stage_status": "ILLUSTRATIVE_FAMILY_NOT_DRAW_RESULT",
+        "draw_gate": "F12_POST_WEEK_14_LOCK_AND_COMPATIBILITY"
+      }
+    },
+    {
+      "node_id": "BREAKWATER_GROUNDS",
+      "name": "Breakwater Grounds QF stadium",
+      "zone": "island_south",
+      "use": "quarterfinal",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-011",
+        "CAND-ISL-EDGE-022",
+        "CAND-ISL-EDGE-031",
+        "CAND-ISL-EDGE-041"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Southern seawall court with water baffles, protected platforms and tide-controlled course.",
+        "civilization_inhabitants": "Quarterfinal water-rescue and officials; no unsafe tide operation.",
+        "historical_memory_evolving_state": "2021 onward fictional staging; display approved waterline and repair traces."
+      },
+      "memo_scene_use": "Water pressure and footing: opposed crossing, counterplay over channels, decisive dry or controlled-water contest.",
+      "arena": {
+        "venue_id": "CAND-POST-BREAKWATER",
+        "identity": "Tide, timing and adaptation",
+        "stages": [
+          "Both enter opposite protected courses and contest access to the central court.",
+          "Both adapt to tide-compatible water-course or obstacle transitions.",
+          "Both actively contest the final court; certified ESPN result governs ending."
+        ],
+        "camera": "Seawall establishing view, waterline tracking, dry-court or controlled-water reverse.",
+        "hazard": "Unsafe tide or surge closes water challenge; rescue crew and safe alternate within same venue.",
+        "memory": "Record approved baffle, platform or resurfacing trace.",
+        "round": "QUARTERFINAL_ONLY",
+        "history_fixture_ids": [
+          "HIST-POST-2021-QF-3",
+          "HIST-POST-2022-QF-3",
+          "HIST-POST-2023-QF-3",
+          "HIST-POST-2024-QF-3",
+          "HIST-POST-2025-QF-3"
+        ],
+        "stage_status": "ILLUSTRATIVE_FAMILY_NOT_DRAW_RESULT",
+        "draw_gate": "F12_POST_WEEK_14_LOCK_AND_COMPATIBILITY"
+      }
+    },
+    {
+      "node_id": "CONTENDER_FORTRESS",
+      "name": "Fortress contenders' residence",
+      "zone": "island_central",
+      "use": "contestant",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-019",
+        "CAND-ISL-EDGE-020",
+        "CAND-ISL-EDGE-021",
+        "CAND-ISL-EDGE-022",
+        "CAND-ISL-EDGE-023",
+        "CAND-ISL-EDGE-024",
+        "CAND-ISL-EDGE-025",
+        "CAND-ISL-EDGE-026",
+        "CAND-ISL-EDGE-042"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Central secured residence, individual rooms and restricted corridors, separate public gates.",
+        "civilization_inhabitants": "Qualified contenders only, neutral preparation and service; no privileged private arena.",
+        "historical_memory_evolving_state": "Occupancy changes by official progression; room closure after elimination recorded."
+      },
+      "memo_scene_use": "Two-POV preparation and post-bout returns; no unauthorized private cameras."
+    },
+    {
+      "node_id": "BYE_HOUSE",
+      "name": "Protected bye residence",
+      "zone": "island_central",
+      "use": "contestant",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-019"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Protected residential annex within secured quarter; visible but private.",
+        "civilization_inhabitants": "Seed one alone on verified bye; no invented first-round contest or extra mechanical advantage.",
+        "historical_memory_evolving_state": "Annual bye occupancy tied to exact verified seed and year."
+      },
+      "memo_scene_use": "Week 15 waiting perspective; Week 16 departure."
+    },
+    {
+      "node_id": "CROWN_STAIR",
+      "name": "Crown Stair semifinal stadium",
+      "zone": "island_north",
+      "use": "semifinal",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-012",
+        "CAND-ISL-EDGE-023",
+        "CAND-ISL-EDGE-032",
+        "CAND-ISL-EDGE-037"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Northern monumental stone staircase, processional court, high stands and protected temporary gates.",
+        "civilization_inhabitants": "Semifinal only, neutral arbiters; participants personally contest all stages.",
+        "historical_memory_evolving_state": "2015 onward fictional semifinal use; carry original approach axes and approved repairs."
+      },
+      "memo_scene_use": "Ascent and command of space: dueling for position, reversals, confrontation at upper court.",
+      "arena": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "identity": "Ascent, endurance and positional control",
+        "stages": [
+          "Both climb independent marked approaches.",
+          "Both counter one another in an arena-compatible gate or stair contest.",
+          "Upper processional court confrontation certifies only the official survivor."
+        ],
+        "camera": "Long axial staircase, lateral elevation, upper-court reverse.",
+        "hazard": "Fall protections and temporary rig inspection; preserve spectator separation.",
+        "memory": "Record repaired temporary gate or stair trace with provenance.",
+        "round": "SEMIFINAL_ONLY",
+        "history_fixture_ids": [
+          "HIST-POST-2015-SF-1",
+          "HIST-POST-2016-SF-1",
+          "HIST-POST-2017-SF-1",
+          "HIST-POST-2018-SF-1",
+          "HIST-POST-2019-SF-1",
+          "HIST-POST-2020-SF-1",
+          "HIST-POST-2021-SF-1",
+          "HIST-POST-2022-SF-1",
+          "HIST-POST-2023-SF-1",
+          "HIST-POST-2024-SF-1",
+          "HIST-POST-2025-SF-1"
+        ],
+        "stage_status": "ILLUSTRATIVE_FAMILY_NOT_DRAW_RESULT",
+        "draw_gate": "F12_POST_WEEK_14_LOCK_AND_COMPATIBILITY"
+      }
+    },
+    {
+      "node_id": "GROVE_STANDARDS",
+      "name": "Grove of Standards semifinal stadium",
+      "zone": "island_central",
+      "use": "semifinal",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-013",
+        "CAND-ISL-EDGE-024",
+        "CAND-ISL-EDGE-033",
+        "CAND-ISL-EDGE-038"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Central sheltered wooded amphitheater, standards, forest lanes and protected roots.",
+        "civilization_inhabitants": "Semifinal only; officials protect living grove, spectators and controlled visibility.",
+        "historical_memory_evolving_state": "2015 onward fictional staging; memorialized fixtures and non-destructive repair history."
+      },
+      "memo_scene_use": "Navigation and perception: separated but opposed movement, contest of access, decisive clearing duel.",
+      "arena": {
+        "venue_id": "CAND-POST-GROVE",
+        "identity": "Perception, restraint and adaptability",
+        "stages": [
+          "Both navigate forest lanes toward a shared objective.",
+          "Both anticipate and counter each other's progress through approved non-destructive obstacles.",
+          "They converge at the clearing for an active head-to-head confrontation."
+        ],
+        "camera": "Canopy establishing view, separated equal-POV path shots, clearing two-shot.",
+        "hazard": "High fire risk excludes hazardous scenarios; no damage to living trees or uncontrolled smoke.",
+        "memory": "Record approved removable standard or protected-ground trace, not destroyed grove.",
+        "round": "SEMIFINAL_ONLY",
+        "history_fixture_ids": [
+          "HIST-POST-2015-SF-2",
+          "HIST-POST-2016-SF-2",
+          "HIST-POST-2017-SF-2",
+          "HIST-POST-2018-SF-2",
+          "HIST-POST-2019-SF-2",
+          "HIST-POST-2020-SF-2",
+          "HIST-POST-2021-SF-2",
+          "HIST-POST-2022-SF-2",
+          "HIST-POST-2023-SF-2",
+          "HIST-POST-2024-SF-2",
+          "HIST-POST-2025-SF-2"
+        ],
+        "stage_status": "ILLUSTRATIVE_FAMILY_NOT_DRAW_RESULT",
+        "draw_gate": "F12_POST_WEEK_14_LOCK_AND_COMPATIBILITY"
+      }
+    },
+    {
+      "node_id": "CHAMPIONS_WALK",
+      "name": "Champions' Walk memorial axis",
+      "zone": "island_central",
+      "use": "public_history",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-014",
+        "CAND-ISL-EDGE-015",
+        "CAND-ISL-EDGE-017"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Central processional path linking public history and final complex.",
+        "civilization_inhabitants": "Visitors follow permitted heritage route; champions recognized after source lock only.",
+        "historical_memory_evolving_state": "Year-specific documented inscriptions and material traces, not speculative champions."
+      },
+      "memo_scene_use": "Historical interlude, finalists' procession under reveal gate."
+    },
+    {
+      "node_id": "FARRELL_SANCTUARY",
+      "name": "Protected Michael Farrell memorial precinct",
+      "zone": "island_central",
+      "use": "memorial",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-016"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Protected memorial precinct with quiet approach separate from service and entertainment.",
+        "civilization_inhabitants": "Remembrance, stewardship and respectful visitation; no combat or humor staging.",
+        "historical_memory_evolving_state": "Preserve name and verified chronology; no invented biography, speech or supernatural appearance."
+      },
+      "memo_scene_use": "Dignified memorial plate, title ceremony context; never an obstacle."
+    },
+    {
+      "node_id": "MUSEUM_TROPHY_HALL",
+      "name": "Championship museum and trophy gallery",
+      "zone": "island_central",
+      "use": "public_history",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-015",
+        "CAND-ISL-EDGE-016"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Central gallery and archive with controlled display and restoration areas.",
+        "civilization_inhabitants": "Curators steward championship evidence and contextualize fictional reenactments separately.",
+        "historical_memory_evolving_state": "2015–2025 verified sports records alongside explicitly fictional place reconstruction; do not backdate trophy naming."
+      },
+      "memo_scene_use": "History pages, trophy inserts, championship retrospectives."
+    },
+    {
+      "node_id": "LAST_FIELD",
+      "name": "Last Field championship stadium",
+      "zone": "island_upland",
+      "use": "final",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-017",
+        "CAND-ISL-EDGE-018",
+        "CAND-ISL-EDGE-025",
+        "CAND-ISL-EDGE-028",
+        "CAND-ISL-EDGE-036",
+        "CAND-ISL-EDGE-045"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Ancient fixed stone oval on central upland, twin gates and maintained turf; protected founding geometry.",
+        "civilization_inhabitants": "Championship only, two verified finalists; arbiter and presentation crew; neutral venue.",
+        "historical_memory_evolving_state": "2015–2025 fictional final history; material traces must survive without compromising orientation, foundations or memorial."
+      },
+      "memo_scene_use": "Championship-only establishing and final confrontation after finalist verification; no early reveal.",
+      "arena": {
+        "venue_id": "CAND-POST-LAST-FIELD",
+        "identity": "Total mastery and championship pressure",
+        "stages": [
+          "Two certified finalists enter through immutable opposing gates and face a drawn compatible opening trial.",
+          "Both demonstrate adaptive response in the second approved challenge.",
+          "Both personally contest the decisive passage; verified champion alone receives title."
+        ],
+        "camera": "Twin gate symmetry, wide oval, shared confrontation, presentation shot after result lock.",
+        "hazard": "Protect permanent stone and turf foundations; no heritage or memorial damage.",
+        "memory": "Use documented repaired insert, scuff or archived panel; no foundation change.",
+        "round": "FINAL_ONLY",
+        "history_fixture_ids": [
+          "HIST-POST-2015-FINAL-1",
+          "HIST-POST-2016-FINAL-1",
+          "HIST-POST-2017-FINAL-1",
+          "HIST-POST-2018-FINAL-1",
+          "HIST-POST-2019-FINAL-1",
+          "HIST-POST-2020-FINAL-1",
+          "HIST-POST-2021-FINAL-1",
+          "HIST-POST-2022-FINAL-1",
+          "HIST-POST-2023-FINAL-1",
+          "HIST-POST-2024-FINAL-1",
+          "HIST-POST-2025-FINAL-1"
+        ],
+        "stage_status": "ILLUSTRATIVE_FAMILY_NOT_DRAW_RESULT",
+        "draw_gate": "F12_POST_WEEK_14_LOCK_AND_COMPATIBILITY"
+      }
+    },
+    {
+      "node_id": "LAST_FIELD_SUITES",
+      "name": "Championship private suites and press balconies",
+      "zone": "island_upland",
+      "use": "hospitality",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-018"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Upland hospitality arcades and press balconies, physically subordinate to original oval.",
+        "civilization_inhabitants": "Credentialed media and invited spectators, no access to contest or result control.",
+        "historical_memory_evolving_state": "Later-era hospitality additions, not retrojected into founding year."
+      },
+      "memo_scene_use": "Champion-viewpoint crowd coverage after event gate."
+    },
+    {
+      "node_id": "UTILITY_PLANT",
+      "name": "Water, energy, waste, maintenance and standby generation",
+      "zone": "island_south",
+      "use": "service",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-027",
+        "CAND-ISL-EDGE-028",
+        "CAND-ISL-EDGE-029",
+        "CAND-ISL-EDGE-030",
+        "CAND-ISL-EDGE-031",
+        "CAND-ISL-EDGE-032",
+        "CAND-ISL-EDGE-033",
+        "CAND-ISL-EDGE-034"
+      ],
+      "layers": {
+        "physical_arrival_environment": "Southern separated maintenance, water, waste and standby supply precinct; technology conditional.",
+        "civilization_inhabitants": "Neutral technicians, separate life-safety and production support; no unauthorized modernity export.",
+        "historical_memory_evolving_state": "Record year-specific equipment additions and repair receipts; no unverified power system."
+      },
+      "memo_scene_use": "Environmental continuity, degraded broadcast fallback, closure preparations."
+    },
+    {
+      "node_id": "EMERGENCY_PIER",
+      "name": "South coast emergency evacuation pier",
+      "zone": "island_south",
+      "use": "service",
+      "location_status": "PROPOSED_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "source_route_ids": [
+        "CAND-ISL-EDGE-034",
+        "CAND-ISL-EDGE-035",
+        "CAND-ISL-EDGE-043",
+        "CAND-ISL-EDGE-044",
+        "CAND-ISL-EDGE-045"
+      ],
+      "layers": {
+        "physical_arrival_environment": "South coast secondary evacuation dock, segregated from public beach and utilities.",
+        "civilization_inhabitants": "Service and emergency personnel, no routine contender arrival shortcut.",
+        "historical_memory_evolving_state": "Closure and rescue records only on approved events."
+      },
+      "memo_scene_use": "Contingency interlude; never fabricated incident."
+    }
+  ],
+  "heritage_sites": [
+    {
+      "heritage_id": "HERITAGE-OLD-RING",
+      "existing_candidate_alias": "CAND-POST-OLD-RING",
+      "name": "The Old Ring",
+      "status": "STAFF_CLOSED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Old stone circle, exterior viewing only.",
+        "civilization_inhabitants": "Conservators and visitors on authorized paths.",
+        "historical_memory_evolving_state": "No official bracket appearances under Founder round law; repair record only."
+      },
+      "memo_scene_use": "Historical exterior plate.",
+      "bracket_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-VETERANS-YARD",
+      "existing_candidate_alias": "CAND-POST-VETERANS-YARD",
+      "name": "Veterans' Yard",
+      "status": "STAFF_CLOSED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Worn practice court and low banks.",
+        "civilization_inhabitants": "Custodians; no active training or bracket substitution.",
+        "historical_memory_evolving_state": "Retired practice fabric, no asserted official fixtures."
+      },
+      "memo_scene_use": "Veteran reflection.",
+      "bracket_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-CAUSEWAY-TRIAL",
+      "existing_candidate_alias": "CAND-POST-CAUSEWAY",
+      "name": "Abandoned Tide Causeway Trial",
+      "status": "BARRIER_LOCKED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Isolated tidal piers apart from main causeway.",
+        "civilization_inhabitants": "Restricted by maintenance barrier; never public route.",
+        "historical_memory_evolving_state": "Retired obstacle, no asserted verified playoff use."
+      },
+      "memo_scene_use": "Distant ruin from approved approach.",
+      "bracket_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-POWDER-BERM",
+      "existing_candidate_alias": null,
+      "name": "The Powder Berm",
+      "status": "PERMIT_REQUIRED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Closed scarred tactical berm.",
+        "civilization_inhabitants": "Permit-controlled maintenance only.",
+        "historical_memory_evolving_state": "No exact blast history without approved event."
+      },
+      "memo_scene_use": "Background texture only.",
+      "bracket_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-FLOODED-MAZE",
+      "existing_candidate_alias": null,
+      "name": "The Sunken Course",
+      "status": "ACCESS_PROHIBITED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Low flooded masonry and brackish water.",
+        "civilization_inhabitants": "No entry; perimeter custodians.",
+        "historical_memory_evolving_state": "Weather and vegetation reclaim retired route; dates unverified."
+      },
+      "memo_scene_use": "Distant exterior.",
+      "bracket_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-FALLEN-GALLERY",
+      "existing_candidate_alias": null,
+      "name": "The Fallen Gallery",
+      "status": "MASONRY_SURVEY_HOLD",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Closed ledge with old roof timber and masonry.",
+        "civilization_inhabitants": "Conservators, no spectator passage.",
+        "historical_memory_evolving_state": "Survey hold and documented repair history only."
+      },
+      "memo_scene_use": "Perimeter view.",
+      "bracket_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-RUSTED-OVAL",
+      "existing_candidate_alias": null,
+      "name": "Rusted Oval",
+      "status": "CLOSED_TEST_RING",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Closed gravel circuit with weathered barriers.",
+        "civilization_inhabitants": "Maintenance only.",
+        "historical_memory_evolving_state": "Do not backdate vehicle technology or assign unverified races."
+      },
+      "memo_scene_use": "Evolution montage.",
+      "bracket_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-ARCHERY-CRESCENT",
+      "existing_candidate_alias": null,
+      "name": "The Silent Crescent",
+      "status": "RANGE_CLOSED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Locked shuttered target range.",
+        "civilization_inhabitants": "Restricted maintenance, no public range use.",
+        "historical_memory_evolving_state": "Retired mounts; date not confirmed."
+      },
+      "memo_scene_use": "Exterior historical vignette.",
+      "bracket_eligible": false
+    },
+    {
+      "heritage_id": "HERITAGE-PAINTBALL-FORT",
+      "existing_candidate_alias": null,
+      "name": "The Empty Fort",
+      "status": "CLOSED_UNTIL_REFURBISHED",
+      "active_location_id": null,
+      "coordinates": null,
+      "layers": {
+        "physical_arrival_environment": "Closed mock-fort walls and abandoned panels.",
+        "civilization_inhabitants": "Inspection crews only.",
+        "historical_memory_evolving_state": "No unratified modern equipment or fabricated dates."
+      },
+      "memo_scene_use": "Perimeter history; no active combat.",
+      "bracket_eligible": false
+    }
+  ],
+  "new_candidate_children": [
+    {
+      "candidate_id": "CAND-POST-BRACKET-COURT",
+      "parent_node": "TAILGATE_COMMONS",
+      "purpose": "Public certification and progression display, distinct function; prefer child scene anchor until independent site need is proven.",
+      "layers": {
+        "physical_arrival_environment": "Covered central public display and announcement platform, linked to existing public circulation.",
+        "civilization_inhabitants": "Neutral registrar posts certified bracket; spectators and beach correspondents may observe.",
+        "historical_memory_evolving_state": "Version every bracket change from certified fixture; no speculative seed or score."
+      },
+      "memo_scene_use": "Week 15–17 central bracket transitions, announcement and beach reactions.",
+      "status": "NEW_CANDIDATE_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "route_ids": []
+    },
+    {
+      "candidate_id": "CAND-POST-RECOVERY-HALL",
+      "parent_node": "CONTENDER_FORTRESS",
+      "purpose": "Neutral recovery and medical coda; prefer child scene anchor pending topology review.",
+      "layers": {
+        "physical_arrival_environment": "Separate quiet recovery space with secured service access; exact siting not asserted.",
+        "civilization_inhabitants": "Neutral attendants; no team advantage or unauthorized patient imagery.",
+        "historical_memory_evolving_state": "Only approved fictional injury and recovery states; no invented real injuries."
+      },
+      "memo_scene_use": "Post-match consequence and dignified transfer to beach.",
+      "status": "NEW_CANDIDATE_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "route_ids": []
+    },
+    {
+      "candidate_id": "CAND-POST-RIG-WORKS",
+      "parent_node": "UTILITY_PLANT",
+      "purpose": "Inspected modular stage storage and repair; prefer child scene anchor pending topology review.",
+      "layers": {
+        "physical_arrival_environment": "Protected workshop and storage at service precinct; actual loads and route unverified.",
+        "civilization_inhabitants": "Neutral rig technicians and inspectors; no participant access.",
+        "historical_memory_evolving_state": "Inventory and approved repair traces persist across seasons; technology remains era-gated."
+      },
+      "memo_scene_use": "Pre-round preparation and visible post-contest restoration.",
+      "status": "NEW_CANDIDATE_ONLY",
+      "active_location_id": null,
+      "coordinates": null,
+      "route_ids": []
+    }
+  ],
+  "rounds": [
+    {
+      "key": "QUARTERFINAL",
+      "week": 15,
+      "fixture_count": 3,
+      "bye_count": 1
+    },
+    {
+      "key": "SEMIFINAL",
+      "week": 16,
+      "fixture_count": 2,
+      "bye_count": 0
+    },
+    {
+      "key": "CHAMPIONSHIP",
+      "week": 17,
+      "fixture_count": 1,
+      "bye_count": 0
+    }
+  ],
+  "occupancy": {
+    "after_week14": {
+      "fortress_including_bye": 7,
+      "beach": 5
+    },
+    "after_week15": {
+      "contenders": 4,
+      "beach": 8
+    },
+    "after_week16": {
+      "contenders": 2,
+      "beach": 10
+    },
+    "after_week17": {
+      "champion": 1,
+      "beach_or_postfinal_release": 11
+    },
+    "note": "Conditional format counts, not identities; actual final release and runner-up beach visit follow event contract."
+  },
+  "memo_binding": {
+    "required": [
+      "season",
+      "week",
+      "round",
+      "fixture_id",
+      "source_snapshot_id",
+      "result_status",
+      "node_id",
+      "candidate_venue_id",
+      "approved_location_id",
+      "location_revision",
+      "scene_id",
+      "character_reference_ids",
+      "draw_manifest_id",
+      "stage_id",
+      "camera_axis",
+      "weather_state",
+      "memory_trace_in",
+      "memory_trace_out",
+      "occupancy_state_in",
+      "occupancy_state_out",
+      "render_release_gate"
+    ],
+    "prelock": "Empty venue plates, scenario pools, support location interludes, no actual entrant or winner assigned.",
+    "postlock": "Official bracket binding, neutral compatible draw and two active owner-character POVs; use existing draw and interlock engines.",
+    "postresult": "Official score -> decisive action -> bracket certification -> injury and terrain trace -> residence/shore transfer -> next round; no automatic canon mutation.",
+    "release": "HOLD until source, geography/LOC promotion, character, draw, safety, technology and independent quality gates pass."
+  },
+  "advisory_work": {
+    "status": "ORCHESTRATOR_APPLIED_REGISTERED_DOMAIN_LENSES_NOT_INDEPENDENT_WORKER_RECEIPTS",
+    "bullpen": {
+      "primary": "The Architect",
+      "creative": "The Beat Writer",
+      "counterweights": [
+        "The Scout",
+        "The Librarian",
+        "The Umpire"
+      ],
+      "synthesis": "The Closer",
+      "operations": "The Groundskeeper",
+      "staff_assignments": [
+        "CodeQualityStaff: structural checks",
+        "VisualLibraryStaff: existing reference lineage",
+        "NarrativeAssemblyStaff: scene inputs only",
+        "CompletionAuditStaff: independent evidence review required"
+      ]
+    },
+    "production_specialists": {
+      "Doug Chiang": "Different architectural silhouette and readable function per stadium.",
+      "Dylan Cole": "Terrain gradients and fixed landmark continuity.",
+      "Joe Letteri": "Environmental interaction and consistent character scale.",
+      "Ngila Dickson": "Wear, costume and status progression with canonical references.",
+      "Andy Serkis": "Readable personal effort and fatigue.",
+      "Rob Alonzo": "Clear two-sided fictional blocking within bounded stages.",
+      "James Baxter": "Distinct silhouettes and readable poses.",
+      "Frank Masi": "Stable establishing and editorial still coverage.",
+      "John Knoll": "Reuse environment assets and fixed geometry.",
+      "Jill Bogdanowicz": "Distinct venue palette within shared issue grade.",
+      "Thelma Schoonmaker": "Escalating three-stage cuts, causal geography.",
+      "Randy Thom": "Distinct environmental sound motifs without unsupported media tech."
+    },
+    "inklings": {
+      "J.R.R. Tolkien": "Historical material layering and rooted place names.",
+      "C. S. Lewis": "Temptation, humility and consequence without moral caricature.",
+      "George R.R. Martin": "Contrasting owner POV and ensemble beach reactions.",
+      "J.K. Rowling": "Arena-specific trial anticipation and later payoff, original designs only.",
+      "John Grisham": "Forward momentum and bounded chapter beats.",
+      "Ursula K. Le Guin": "Inhabitants and credible institutions; deliberate POV distance.",
+      "Brandon Sanderson": "Clear trial limitations, draw fairness and causal escalation.",
+      "Joe Abercrombie": "Personal action, fatigue and consequences without permanent principal death."
+    },
+    "note": "Registered professional and author domains used as project-local advisory categories, not attributed quotations, verified method claims or live participation."
+  },
+  "holds": [
+    "No active LOC or route writeback; neutral causeway anchor and exact geography unresolved.",
+    "Explicit supersession of CAND-CHAMP-LAST-FIELD Central Basin reservation.",
+    "World/Tech exception and island broadcast infrastructure unratified.",
+    "Week 14 qualification lock, fixture-specific draw, official results, approved character references.",
+    "Independent Umpire review, rendering and publication evidence absent."
+  ],
+  "next_execution": [
+    "Validate source-linked candidate packet and resolve aliases with Atlas.",
+    "Bind existing topology to approved geography and neutral route; obtain promotion evidence.",
+    "Produce six original empty arena visual plates plus supporting precinct references; do not render Last Field publicly before eligible reveal.",
+    "Connect memo scene binding to existing event contract and draw/interlock runtime; run fixture, occupancy, memory and technology negative tests.",
+    "Complete independent QA and release receipts."
+  ],
+  "validation": {
+    "executed": "In-call source ID, unique coverage, heritage count, six arena round/history/stage checks",
+    "topology_nodes": 23,
+    "existing_routes_referenced": 45,
+    "heritage_sites": 9,
+    "arena_count": 6,
+    "new_child_candidates": 3,
+    "all_location_layer_fields_present": true,
+    "independent_qa": "NOT_RUN",
+    "runtime_ci": "NOT_RUN"
+  }
+}

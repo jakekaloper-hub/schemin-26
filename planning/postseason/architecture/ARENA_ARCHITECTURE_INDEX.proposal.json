@@ -1,0 +1,81 @@
+{
+  "schema": "schemin.postseason.arena_architecture_index.v1",
+  "status": "CANDIDATE_NOT_PROMOTED",
+  "date": "2026-12-03",
+  "venues": [
+    {
+      "node": "IRON_QUARRY",
+      "features": 20,
+      "links": 17,
+      "traces": 9,
+      "shots": 5
+    },
+    {
+      "node": "SALTWIND_STEPS",
+      "features": 20,
+      "links": 17,
+      "traces": 9,
+      "shots": 5
+    },
+    {
+      "node": "BREAKWATER_GROUNDS",
+      "id": "CAND-POST-BREAKWATER",
+      "features": 21,
+      "links": 19,
+      "traces": 5,
+      "shots": 5,
+      "public": "PUBLIC_PROMENADE",
+      "finish": "DRY_COURT",
+      "restricted": [
+        "OUTER_SEAWALL"
+      ]
+    },
+    {
+      "node": "CROWN_STAIR",
+      "id": "CAND-POST-CROWN-STAIR",
+      "features": 22,
+      "links": 19,
+      "traces": 11,
+      "shots": 5,
+      "public": "PUBLIC_ARCADE",
+      "finish": "CREST_COURT",
+      "restricted": [
+        "FOUNDING_MASONRY"
+      ]
+    },
+    {
+      "node": "GROVE_STANDARDS",
+      "id": "CAND-POST-GROVE",
+      "features": 21,
+      "links": 17,
+      "traces": 11,
+      "shots": 5,
+      "public": "PUBLIC_PATH",
+      "finish": "STANDARD_CLEARING",
+      "restricted": [
+        "ROOT_EXCLUSION_EDGE",
+        "FOREST_EDGE_BOUNDARY"
+      ]
+    },
+    {
+      "node": "LAST_FIELD",
+      "id": "CAND-POST-LAST-FIELD",
+      "features": 22,
+      "links": 16,
+      "traces": 11,
+      "shots": 5,
+      "public": "PUBLIC_CONCOURSE",
+      "finish": "DECISIVE_COURT",
+      "restricted": [
+        "SEALED_STAGE_RIG_FOUNDATION",
+        "NORTHERN_PERIMETER_STONE",
+        "FOUNDING_OVAL",
+        "REMEMBRANCE_THRESHOLD"
+      ]
+    }
+  ],
+  "runtime": "world/location-control-plane/adapters/postseason_candidate_adapter.py",
+  "all_tests": "planning/postseason/test_all_arena_architecture.mjs",
+  "source": "PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json",
+  "release": "HOLD_ATLAS_TECH_INDEPENDENT_QA_SOURCE_LOCK"
+}

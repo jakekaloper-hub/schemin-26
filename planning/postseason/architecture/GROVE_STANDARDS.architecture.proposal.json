@@ -1,0 +1,1229 @@
+{
+  "schema": "schemin.postseason.arena_architecture.proposal.v1",
+  "status": "CANDIDATE_DESIGN_NOT_CANON_OR_RENDER_RELEASE",
+  "date": "2026-12-03",
+  "venue_id": "CAND-POST-GROVE",
+  "node_id": "GROVE_STANDARDS",
+  "round": "SEMIFINAL_ONLY",
+  "first_proposed_appearance": 2015,
+  "active_location_id": null,
+  "source_references": [
+    "BULLPEN_PLAYOFF_ISLAND_CONTINUATION_MISSION_2026-12-02.md",
+    "PLAYOFF_ISLAND_HISTORICAL_CIVILIZATION_TERRAIN_2026-12-02.proposal.json",
+    "ISLAND_SPATIAL_STAGE_ENGINE_V1.proposal.json",
+    "ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+    "ISLAND_PERMANENT_IMPACT_LEDGER_2015_2025.proposal.json",
+    "arena_physical_affordances.mjs",
+    "OBSTACLE_LEXICON_120_V1.json"
+  ],
+  "identity": {
+    "architecture": "A living amphitheater organized around an old-growth canopy: narrow screened forest passages open into a quiet central standards clearing. Outer stone paths and removable barriers protect mature trees and roots; the forest is an environment, not a supernatural obstacle.",
+    "environment": "Sheltered central grove influenced by wet maritime weather; canopy shades the ground, root runoff and soft footing govern access. No tree species, age or area measured.",
+    "contrast": "Organic asymmetrical canopy and dappled light with low stone paths, not engineered vertical cliff or imperial oval."
+  },
+  "geometry": {
+    "units": "NONMETRIC_CANDIDATE_STAGE_COORDINATES",
+    "axis": {
+      "longitudinal": "south_to_north_schematic",
+      "opposing_gates": [
+        "west_side",
+        "east_side"
+      ]
+    },
+    "stage_footprint": {
+      "x": [
+        -1,
+        1
+      ],
+      "y": [
+        -1,
+        1
+      ]
+    },
+    "stage_positions": [
+      {
+        "name": "opening",
+        "A": [
+          -0.68,
+          -0.52
+        ],
+        "B": [
+          0.68,
+          -0.52
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "counterpressure",
+        "A": [
+          -0.43,
+          0.06
+        ],
+        "B": [
+          0.43,
+          0.06
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      },
+      {
+        "name": "decisive",
+        "A": [
+          -0.13,
+          0.59
+        ],
+        "B": [
+          0.13,
+          0.59
+        ],
+        "barrier_radius": 0.08,
+        "contest_ring": 0.87
+      }
+    ],
+    "section_levels": [
+      {
+        "level": 0,
+        "description": "Protected root and drainage zone, inaccessible"
+      },
+      {
+        "level": 1,
+        "description": "Reinforced paths and clearing"
+      },
+      {
+        "level": 2,
+        "description": "Outer marker terrace and spectator paths"
+      },
+      {
+        "level": 3,
+        "description": "Discrete canopy-framed viewing positions"
+      }
+    ],
+    "section_rule": "Illustrative levels, not engineering data; off-stage support spaces may extend beyond stage coordinates.",
+    "floor_outline": [
+      [
+        -0.76,
+        -0.55
+      ],
+      [
+        -0.44,
+        -0.82
+      ],
+      [
+        0.44,
+        -0.82
+      ],
+      [
+        0.78,
+        -0.42
+      ],
+      [
+        0.75,
+        0.35
+      ],
+      [
+        0.35,
+        0.79
+      ],
+      [
+        -0.43,
+        0.77
+      ],
+      [
+        -0.8,
+        0.25
+      ]
+    ],
+    "perimeter_rule": "Retain permanent source geometry; no unapproved change to protected fabric or new live routes."
+  },
+  "features": [
+    {
+      "handle": "CAND-POST-GROVE::CANOPY_RING",
+      "key": "CANOPY_RING",
+      "name": "Protected canopy ring",
+      "access": "PUBLIC",
+      "position": [
+        -0.88,
+        0.2,
+        3
+      ],
+      "physical": "Outer viewing ring with canopy retained overhead and route outside root zones.",
+      "civilization": "Spectators hear and glimpse action without entering forest lanes.",
+      "memory": "Source feature; tree ages unverified.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::STANDARD_CLEARING",
+      "key": "STANDARD_CLEARING",
+      "name": "Standards clearing",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.59,
+        1
+      ],
+      "physical": "Open reinforced neutral ground framed by standards and protected old trees.",
+      "civilization": "Both personally converge for decisive protected confrontation.",
+      "memory": "Source feature.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::ROOT_EXCLUSION_EDGE",
+      "key": "ROOT_EXCLUSION_EDGE",
+      "name": "Root exclusion edge",
+      "access": "RESTRICTED",
+      "position": [
+        0.82,
+        0.37,
+        0
+      ],
+      "physical": "Low protected boundary around roots, never load-bearing for rigs.",
+      "civilization": "Custodians monitor roots and runoff; no audience or competitor shortcuts.",
+      "memory": "Source feature; no measured ecology.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::OUTER_FOREST_LANES",
+      "key": "OUTER_FOREST_LANES",
+      "name": "Outer forest lanes",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.03,
+        1
+      ],
+      "physical": "Equivalent reinforced winding paths through bounded removable partitions, avoiding root zones.",
+      "civilization": "Sightline and navigation counterplay without hidden advantages.",
+      "memory": "Source feature.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+      "key": "FOREST_EDGE_BOUNDARY",
+      "name": "Forest-edge boundary",
+      "access": "RESTRICTED",
+      "position": [
+        0.71,
+        -0.16,
+        0
+      ],
+      "physical": "Protected perimeter of old grove, not an arena entrance.",
+      "civilization": "Approved trace inspection and preservation outside active movement.",
+      "memory": "2015/2017/2020/2022 source anchor.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::OUTER_STANDARD_COURT",
+      "key": "OUTER_STANDARD_COURT",
+      "name": "Outer standard court",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        -0.34,
+        1
+      ],
+      "physical": "Prepared opening court with neutral removable standards.",
+      "civilization": "Equal opening tasks; 2016 historical trace reference.",
+      "memory": "Source anchor; original soot disposition unresolved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::STONE_SPECTATOR_PATH",
+      "key": "STONE_SPECTATOR_PATH",
+      "name": "Stone spectator path",
+      "access": "PUBLIC",
+      "position": [
+        -1.02,
+        0.36,
+        2
+      ],
+      "physical": "Stable external path separated from competition and roots.",
+      "civilization": "Public history labels and crowd approach; no obstacle crossing.",
+      "memory": "2018/2023/2024 source anchor; museum board original not assumed onsite.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE",
+      "key": "SHELTERED_MARKER_TERRACE",
+      "name": "Sheltered marker terrace",
+      "access": "CONTESTANT",
+      "position": [
+        0,
+        0.31,
+        2
+      ],
+      "physical": "Protected marker station on established prepared ground, not tree roots.",
+      "civilization": "Both can reach matched marker tasks.",
+      "memory": "2019/2021/2025 source anchor.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::WEST_GATE",
+      "key": "WEST_GATE",
+      "name": "Western woodland gate",
+      "access": "CONTESTANT",
+      "position": [
+        -0.92,
+        -0.52,
+        1
+      ],
+      "physical": "Low stone entrance, aligned to source axis.",
+      "civilization": "Independent neutral entry.",
+      "memory": "Source axis preserved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::EAST_GATE",
+      "key": "EAST_GATE",
+      "name": "Eastern woodland gate",
+      "access": "CONTESTANT",
+      "position": [
+        0.92,
+        -0.52,
+        1
+      ],
+      "physical": "Equivalent eastern entrance beyond root boundary.",
+      "civilization": "Independent entry and equipment checks.",
+      "memory": "Source axis preserved.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::WEST_READY_ROOM",
+      "key": "WEST_READY_ROOM",
+      "name": "Western woodland chamber",
+      "access": "CONTESTANT",
+      "position": [
+        -1.18,
+        -0.52,
+        1
+      ],
+      "physical": "Small sheltered room at outer path outside tree-root protection.",
+      "civilization": "Private preparation without spectator access.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::EAST_READY_ROOM",
+      "key": "EAST_READY_ROOM",
+      "name": "Eastern woodland chamber",
+      "access": "CONTESTANT",
+      "position": [
+        1.18,
+        -0.52,
+        1
+      ],
+      "physical": "Equivalent chamber outside protected grove.",
+      "civilization": "Private preparation.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::PUBLIC_PATH",
+      "key": "PUBLIC_PATH",
+      "name": "Outer public arrival path",
+      "access": "PUBLIC",
+      "position": [
+        -1.16,
+        -0.06,
+        2
+      ],
+      "physical": "Landward public approach, permeable surface candidate and protected route.",
+      "civilization": "Spectator admission and neutral announcements.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::RESULT_GLADE",
+      "key": "RESULT_GLADE",
+      "name": "Public result glade",
+      "access": "PUBLIC",
+      "position": [
+        -1.12,
+        0.85,
+        2
+      ],
+      "physical": "Open public gathering court outside the active clearing.",
+      "civilization": "Certified semifinal result and onward transition; not a second stadium.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::VIEWING_LODGE",
+      "key": "VIEWING_LODGE",
+      "name": "Canopy viewing lodge",
+      "access": "HOSPITALITY",
+      "position": [
+        -1.14,
+        0.56,
+        3
+      ],
+      "physical": "Low neutral viewing structure outside root exclusion.",
+      "civilization": "Guests see clearing through canopy openings; no privileged stage access.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::MEDIA_GALLERY",
+      "key": "MEDIA_GALLERY",
+      "name": "Outer media blind",
+      "access": "MEDIA",
+      "position": [
+        0.95,
+        0.83,
+        3
+      ],
+      "physical": "Screened position outside active forest lanes; no tree-mounted apparatus.",
+      "civilization": "Observation or herald coverage; modern equipment conditional.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::SERVICE_YARD",
+      "key": "SERVICE_YARD",
+      "name": "Outer service yard",
+      "access": "SERVICE",
+      "position": [
+        1.2,
+        -0.85,
+        1
+      ],
+      "physical": "Neutral storage and rig assembly outside protected trees.",
+      "civilization": "Temporary modules and fire-risk inspection.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::RECOVERY_BAY",
+      "key": "RECOVERY_BAY",
+      "name": "Quiet recovery shelter",
+      "access": "SERVICE",
+      "position": [
+        1.13,
+        0.08,
+        1
+      ],
+      "physical": "Low shelter separated from public and roots.",
+      "civilization": "Fictional recovery and escorted release.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::RUNOFF_CHANNEL",
+      "key": "RUNOFF_CHANNEL",
+      "name": "Root-safe runoff channel",
+      "access": "SERVICE",
+      "position": [
+        0.95,
+        -0.24,
+        0
+      ],
+      "physical": "Protected existing-ground runoff concept, no excavation through roots.",
+      "civilization": "Inspect saturated surfaces before operation.",
+      "memory": "2026 candidate; actual drainage unverified.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::MARSHAL_STATION",
+      "key": "MARSHAL_STATION",
+      "name": "Neutral marshal station",
+      "access": "OFFICIAL",
+      "position": [
+        0.6,
+        0.51,
+        2
+      ],
+      "physical": "Protected vantage on outer prepared ground, no root loading.",
+      "civilization": "Equal clue and boundary supervision.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    },
+    {
+      "handle": "CAND-POST-GROVE::HISTORY_RECESS",
+      "key": "HISTORY_RECESS",
+      "name": "Grove history recess",
+      "access": "PUBLIC",
+      "position": [
+        -1.08,
+        0.15,
+        2
+      ],
+      "physical": "Quiet public record wall outside roots.",
+      "civilization": "Read prior fixtures and traces without attributing personal memory.",
+      "memory": "2026 candidate.",
+      "status": "PROPOSED_CHILD_FEATURE_NOT_LOC"
+    }
+  ],
+  "internal_links": [
+    {
+      "from": "PUBLIC_PATH",
+      "to": "STONE_SPECTATOR_PATH",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "STONE_SPECTATOR_PATH",
+      "to": "CANOPY_RING",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "STONE_SPECTATOR_PATH",
+      "to": "RESULT_GLADE",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "PUBLIC_PATH",
+      "to": "HISTORY_RECESS",
+      "mode": "PUBLIC",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "STONE_SPECTATOR_PATH",
+      "to": "VIEWING_LODGE",
+      "mode": "HOSPITALITY",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_READY_ROOM",
+      "to": "WEST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_READY_ROOM",
+      "to": "EAST_GATE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "WEST_GATE",
+      "to": "OUTER_STANDARD_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "EAST_GATE",
+      "to": "OUTER_STANDARD_COURT",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "OUTER_STANDARD_COURT",
+      "to": "OUTER_FOREST_LANES",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "OUTER_FOREST_LANES",
+      "to": "SHELTERED_MARKER_TERRACE",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SHELTERED_MARKER_TERRACE",
+      "to": "STANDARD_CLEARING",
+      "mode": "CONTESTANT",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "RUNOFF_CHANNEL",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "RECOVERY_BAY",
+      "mode": "SERVICE",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "SERVICE_YARD",
+      "to": "MARSHAL_STATION",
+      "mode": "OFFICIAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "WEST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    },
+    {
+      "from": "RECOVERY_BAY",
+      "to": "EAST_READY_ROOM",
+      "mode": "ESCORTED_MEDICAL",
+      "status": "PROPOSED_INTERNAL_CONNECTION"
+    }
+  ],
+  "external_interfaces": [
+    {
+      "edge_id": "CAND-ISL-EDGE-013",
+      "entry": "PUBLIC_PATH",
+      "mode": "PUBLIC",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-024",
+      "entry": "WEST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-024",
+      "entry": "EAST_READY_ROOM",
+      "mode": "CONTESTANT",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-033",
+      "entry": "SERVICE_YARD",
+      "mode": "SERVICE",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    },
+    {
+      "edge_id": "CAND-ISL-EDGE-038",
+      "entry": "MEDIA_GALLERY",
+      "mode": "MEDIA",
+      "status": "EXISTING_CANDIDATE_EDGE_INTERNAL_INTERFACE_PROPOSED"
+    }
+  ],
+  "environmental_states": [
+    {
+      "condition": "DRY_CANOPY",
+      "observable": "Dappled shadows, muffled footsteps and visible standards.",
+      "action": "Inspect roots and surface; neutral sightlines and clue parity."
+    },
+    {
+      "condition": "SATURATED_GROUND",
+      "observable": "Dark soil, damp turf and pooling at boundary.",
+      "action": "HOLD affected routes until inspected; no rut creation or root trench."
+    },
+    {
+      "condition": "HIGH_FIRE_OR_TREE_RISK",
+      "observable": "Closed lanes, quiet inspection and no hazardous effect.",
+      "action": "HOLD impacted challenges; no smoke, fire or projectiles under unsafe conditions."
+    }
+  ],
+  "seasonal_operations": {
+    "offseason": "Public closed; neutral custodians inspect old tree canopy and protected roots, runoff, removable fixtures and recorded traces.",
+    "opening": "Verify equivalent admission and route conditions; inspect approved apparatus after actual bracket and draw lock.",
+    "live": "Separate public, contender, service and media roles; neutral officials certify only provider results.",
+    "post_match": "Certified result, supervised recovery, public record update and authorized onward island movement; preserve approved trace or archive it."
+  },
+  "material_palette": {
+    "permanent": [
+      "old tree canopy and protected roots",
+      "reinforced earth and low weathered stone",
+      "muted cloth standards"
+    ],
+    "replaceable": [
+      "removable neutral barriers"
+    ],
+    "conditional": [
+      "Modern broadcast and stage apparatus only under ratified World/Tech and era approval."
+    ],
+    "forbidden": [
+      "Unapproved destruction or geographic relocation",
+      "Real structural specifications or fabricated historical chronology",
+      "Unapproved tech or irreversible injury/death"
+    ]
+  },
+  "era_states": [
+    {
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "state": "HISTORICAL_ROUND_USE_PROPOSED",
+      "note": "Source historical fixture/trace chronology retained; room construction dates unknown and 2026 architectural layout not retrojected."
+    },
+    {
+      "years": [
+        2026
+      ],
+      "state": "CANDIDATE_MATURE_LAYOUT",
+      "note": "New features only proposed; no entrants or outcomes."
+    }
+  ],
+  "historical_traces": [
+    {
+      "fixture_id": "HIST-POST-2015-SF-2",
+      "year": 2015,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "Austin's Hyena's",
+          "points": 182.5
+        },
+        "loser": {
+          "team_slot": 2,
+          "name": "Hook, Line, and Zeeker",
+          "points": 163
+        }
+      },
+      "draw": {
+        "id": "OBST-05-06",
+        "name": "Signal Tower Contest",
+        "ticket": "f7189fdbaccc94cabd1c5e117700e8ed8d114df20071f9934577a1e281b41943"
+      },
+      "trace_id": "TRACE-HIST-POST-2015-SF-2",
+      "source_anchor": "forest-edge boundary",
+      "feature_handle": "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+      "kind": "dismantled stage-breach segment",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2016-SF-2",
+      "year": 2016,
+      "verified_result": {
+        "winner": {
+          "team_slot": 7,
+          "name": "The Gunslingers",
+          "points": 214.02
+        },
+        "loser": {
+          "team_slot": 1,
+          "name": "Scruffy Looking Nerf Herders",
+          "points": 204.84
+        }
+      },
+      "draw": {
+        "id": "OBST-05-06",
+        "name": "Signal Tower Contest",
+        "ticket": "dcc07d4f1c722df6847e42bfa9ce12a3e05a477c3053dba68a872e38ab266bfa"
+      },
+      "trace_id": "TRACE-HIST-POST-2016-SF-2",
+      "source_anchor": "outer standard court",
+      "feature_handle": "CAND-POST-GROVE::OUTER_STANDARD_COURT",
+      "kind": "controlled pyrotechnic soot",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2017-SF-2",
+      "year": 2017,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "The Fournecators",
+          "points": 127.94
+        },
+        "loser": {
+          "team_slot": 9,
+          "name": "All ACL Squad",
+          "points": 115.68
+        }
+      },
+      "draw": {
+        "id": "OBST-01-04",
+        "name": "Twin Staff Balance",
+        "ticket": "ad0c0326c9e712d91c6d9d3f7da53a96e54a7955559e9261419f093b5fa006a3"
+      },
+      "trace_id": "TRACE-HIST-POST-2017-SF-2",
+      "source_anchor": "forest-edge boundary",
+      "feature_handle": "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+      "kind": "restored protective wall chipped during controlled contact",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2018-SF-2",
+      "year": 2018,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "Christopher Columbus",
+          "points": 171.12
+        },
+        "loser": {
+          "team_slot": 4,
+          "name": "$20 Grahams",
+          "points": 107.91
+        }
+      },
+      "draw": {
+        "id": "OBST-12-05",
+        "name": "Stone and Strategy",
+        "ticket": "a31ad7565e91e0318cdd3199095bb643ef472be93fa02e78872d4be22f43f627"
+      },
+      "trace_id": "TRACE-HIST-POST-2018-SF-2",
+      "source_anchor": "stone spectator path",
+      "feature_handle": "CAND-POST-GROVE::STONE_SPECTATOR_PATH",
+      "kind": "mixed apparatus foundation line",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2019-SF-2",
+      "year": 2019,
+      "verified_result": {
+        "winner": {
+          "team_slot": 3,
+          "name": "Please, Please, Please, please",
+          "points": 208.97
+        },
+        "loser": {
+          "team_slot": 4,
+          "name": "Mr. Kenyan Drake Killed Me",
+          "points": 172.84
+        }
+      },
+      "draw": {
+        "id": "OBST-08-05",
+        "name": "Stone Maze Ascent",
+        "ticket": "2ae34514d172bfe6c2d55fbcb1d392981a7cd56ba0db4428a3485bb278f872e9"
+      },
+      "trace_id": "TRACE-HIST-POST-2019-SF-2",
+      "source_anchor": "sheltered marker terrace",
+      "feature_handle": "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE",
+      "kind": "replacement rope anchor plate",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2020-SF-2",
+      "year": 2020,
+      "verified_result": {
+        "winner": {
+          "team_slot": 10,
+          "name": "Where Mahomies at?",
+          "points": 170.21
+        },
+        "loser": {
+          "team_slot": 1,
+          "name": "Obi-Wan Jacoby",
+          "points": 149.46
+        }
+      },
+      "draw": {
+        "id": "OBST-04-10",
+        "name": "Banner Rugby",
+        "ticket": "2f0a6b4254bcc6ee0fe40225dbeb36d4d668ab7402d9addff55cdd7a61ee28d0"
+      },
+      "trace_id": "TRACE-HIST-POST-2020-SF-2",
+      "source_anchor": "forest-edge boundary",
+      "feature_handle": "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+      "kind": "court boundary indentation",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2021-SF-2",
+      "year": 2021,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "The Third Coming",
+          "points": 173.04
+        },
+        "loser": {
+          "team_slot": 4,
+          "name": "B.A.B.B. LLC",
+          "points": 146.84
+        }
+      },
+      "draw": {
+        "id": "OBST-12-06",
+        "name": "Three Trials of Crown",
+        "ticket": "a6a0c6324c22a3f89797d7002c619c7f0e8e4970d695089f183b8fb3baf4cf7b"
+      },
+      "trace_id": "TRACE-HIST-POST-2021-SF-2",
+      "source_anchor": "sheltered marker terrace",
+      "feature_handle": "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE",
+      "kind": "replaced multi-sport marker",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2022-SF-2",
+      "year": 2022,
+      "verified_result": {
+        "winner": {
+          "team_slot": 10,
+          "name": "Where Mahomies at?",
+          "points": 120.08
+        },
+        "loser": {
+          "team_slot": 3,
+          "name": "Small Dak Energy",
+          "points": 116.55
+        }
+      },
+      "draw": {
+        "id": "OBST-07-02",
+        "name": "Bridge Over Void",
+        "ticket": "e5ec9ed53e108be00631215904a9455d8a95872fbbdf48875328f46d0987d475"
+      },
+      "trace_id": "TRACE-HIST-POST-2022-SF-2",
+      "source_anchor": "forest-edge boundary",
+      "feature_handle": "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+      "kind": "restored load-test slot",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2023-SF-2",
+      "year": 2023,
+      "verified_result": {
+        "winner": {
+          "team_slot": 12,
+          "name": "Eggs Benedict",
+          "points": 214.52
+        },
+        "loser": {
+          "team_slot": 2,
+          "name": "Red Leopards",
+          "points": 149.84
+        }
+      },
+      "draw": {
+        "id": "OBST-05-06",
+        "name": "Signal Tower Contest",
+        "ticket": "e555b9ee9b30a13cea218ee576658635f0fba5b383179b47331f8dd8f649ee25"
+      },
+      "trace_id": "TRACE-HIST-POST-2023-SF-2",
+      "source_anchor": "stone spectator path",
+      "feature_handle": "CAND-POST-GROVE::STONE_SPECTATOR_PATH",
+      "kind": "painted impact board retained in museum",
+      "disposition": "ARCHIVED_PER_TRACE_KIND; DO NOT DEPICT ORIGINAL ONSITE",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2024-SF-2",
+      "year": 2024,
+      "verified_result": {
+        "winner": {
+          "team_slot": 1,
+          "name": "ObiWan Jacoby",
+          "points": 185.54
+        },
+        "loser": {
+          "team_slot": 2,
+          "name": "Red Leopards",
+          "points": 177.78
+        }
+      },
+      "draw": {
+        "id": "OBST-10-03",
+        "name": "Warship Tug",
+        "ticket": "58f0b57ab4d7b0bb89fc4da3e46781685f6e892ccc1d179014ff590c84064366"
+      },
+      "trace_id": "TRACE-HIST-POST-2024-SF-2",
+      "source_anchor": "stone spectator path",
+      "feature_handle": "CAND-POST-GROVE::STONE_SPECTATOR_PATH",
+      "kind": "repaired stone-lifting edge",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    },
+    {
+      "fixture_id": "HIST-POST-2025-SF-2",
+      "year": 2025,
+      "verified_result": {
+        "winner": {
+          "team_slot": 8,
+          "name": "The Immortal",
+          "points": 152.2
+        },
+        "loser": {
+          "team_slot": 12,
+          "name": "Dr. Duckhook",
+          "points": 151.8
+        }
+      },
+      "draw": {
+        "id": "OBST-12-09",
+        "name": "Paintball Puzzle",
+        "ticket": "499674c702cf987d067182130fcd52f7190267f2f5361ad4c1164120450bb41e"
+      },
+      "trace_id": "TRACE-HIST-POST-2025-SF-2",
+      "source_anchor": "sheltered marker terrace",
+      "feature_handle": "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE",
+      "kind": "replaced multi-sport marker",
+      "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+      "visible_after": "CERTIFIED_HISTORICAL_FIXTURE_AND_APPROVED_WORLD_MEMORY",
+      "fiction_status": "UNPROMOTED"
+    }
+  ],
+  "challenge_shortlist": [
+    {
+      "obstacle_id": "OBST-11-07",
+      "name": "Hidden Standards",
+      "existing_capabilities": [
+        "board_stage"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "COGNITIVE",
+      "terrain_adaptation": "Matching clue routes use obstructed sightlines and visible standards; converge at common clearing.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "OUTER_STANDARD_COURT",
+        "OUTER_FOREST_LANES",
+        "STANDARD_CLEARING"
+      ],
+      "stages": [
+        "Both receive equal clue sets at neutral opening court.",
+        "Both personally navigate matching bounded sightline lanes and adapt to opponent progress.",
+        "Both resolve final shared marker objective in clearing; certified outcome only."
+      ],
+      "interlocks": [
+        "Equal information and route parity; protected roots."
+      ],
+      "source_capability_set": [
+        "board_stage"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-05-04",
+      "name": "Midnight Flag Heist",
+      "existing_capabilities": [
+        "arena_field"
+      ],
+      "earliest_year": 2021,
+      "risk_class": "TACTICAL",
+      "terrain_adaptation": "Paired bounded routes through temporary partitions; no unauthorized electronic lighting or actual theft.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "OUTER_FOREST_LANES",
+        "SHELTERED_MARKER_TERRACE",
+        "STANDARD_CLEARING"
+      ],
+      "stages": [
+        "Both inspect approved low-visibility route rules and equivalent flags.",
+        "Both personally contest bounded routes using temporary partitions, no actual theft.",
+        "Both converge on clearing for witnessed resolution."
+      ],
+      "interlocks": [
+        "No unratified night lighting or hazardous effects; fire risk gate."
+      ],
+      "source_capability_set": [
+        "arena_field"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-08-06",
+      "name": "Logwalk Exchange",
+      "existing_capabilities": [
+        "obstacle_rig"
+      ],
+      "earliest_year": 2015,
+      "risk_class": "FALL",
+      "terrain_adaptation": "Purpose-built replaceable balance structures outside root zones; controlled opposed movement.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "OUTER_FOREST_LANES",
+        "SHELTERED_MARKER_TERRACE",
+        "STANDARD_CLEARING"
+      ],
+      "stages": [
+        "Both inspect equal temporary protected balance platforms.",
+        "Both personally traverse the approved supports and respond to opposition.",
+        "Both complete level clearing objective; no falls into roots."
+      ],
+      "interlocks": [
+        "Rated supports, fall protection, no live-tree attachments."
+      ],
+      "source_capability_set": [
+        "obstacle_rig"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    },
+    {
+      "obstacle_id": "OBST-12-09",
+      "name": "Paintball Puzzle",
+      "existing_capabilities": [
+        "arena_field"
+      ],
+      "earliest_year": 2021,
+      "risk_class": "MIXED",
+      "terrain_adaptation": "Existing 2025 proposed historical draw; modern marking equipment only if technology ratified; no root damage.",
+      "status": "ADVISORY_SHORTLIST_NOT_DRAW_OR_COMPATIBILITY_APPROVAL",
+      "features": [
+        "OUTER_STANDARD_COURT",
+        "SHELTERED_MARKER_TERRACE",
+        "STANDARD_CLEARING"
+      ],
+      "stages": [
+        "Both inspect identical clue and approved marking equipment.",
+        "Both personally alternate protected marking and deduction phases with clear transitions.",
+        "Both resolve opposed clue sequence and clearing objective; no future winner."
+      ],
+      "interlocks": [
+        "World/Tech ratification required for modern marking; no hazardous projectile or fire effects."
+      ],
+      "source_capability_set": [
+        "arena_field"
+      ],
+      "draw_selected": false,
+      "fixture_id": null,
+      "winner": null
+    }
+  ],
+  "camera_packets": [
+    {
+      "key": "GS-ESTABLISH-01",
+      "position": [
+        -1.16,
+        0.05,
+        3
+      ],
+      "target": [
+        0,
+        0.59,
+        1
+      ],
+      "purpose": "Empty canopy-framed arena and standards clearing; roots protected.",
+      "fixed": [
+        "CANOPY_RING",
+        "STANDARD_CLEARING",
+        "ROOT_EXCLUSION_EDGE"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "GS-INTERIOR-02",
+      "position": [
+        -1.18,
+        -0.52,
+        1
+      ],
+      "target": [
+        -0.92,
+        -0.52,
+        1
+      ],
+      "purpose": "Low quiet preparation room and woodland gate.",
+      "fixed": [
+        "WEST_READY_ROOM",
+        "WEST_GATE"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "GS-HISTORY-03",
+      "position": [
+        -1.23,
+        0.15,
+        2
+      ],
+      "target": [
+        -1.08,
+        0.15,
+        2
+      ],
+      "purpose": "Public record recess and damp stone; no invented artifact.",
+      "fixed": [
+        "HISTORY_RECESS",
+        "STONE_SPECTATOR_PATH"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "GS-TRIAL-04",
+      "position": [
+        -0.88,
+        0.2,
+        3
+      ],
+      "target": [
+        0,
+        0.03,
+        1
+      ],
+      "purpose": "Opposing forest lanes framed by removable partitions; no hidden camera in private space.",
+      "fixed": [
+        "OUTER_FOREST_LANES",
+        "SHELTERED_MARKER_TERRACE"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    },
+    {
+      "key": "GS-FINISH-05",
+      "position": [
+        0.95,
+        0.83,
+        3
+      ],
+      "target": [
+        0,
+        0.59,
+        1
+      ],
+      "purpose": "Wide protected clearing with canopy, matched to preceding light.",
+      "fixed": [
+        "STANDARD_CLEARING",
+        "FOREST_EDGE_BOUNDARY"
+      ],
+      "grade": "Consistent venue material palette, current approved weather and era; no final release."
+    }
+  ],
+  "memo_novel_binding": {
+    "candidate_handle": "CAND-POST-GROVE",
+    "feature_keys": [
+      "CAND-POST-GROVE::CANOPY_RING",
+      "CAND-POST-GROVE::STANDARD_CLEARING",
+      "CAND-POST-GROVE::ROOT_EXCLUSION_EDGE",
+      "CAND-POST-GROVE::OUTER_FOREST_LANES",
+      "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+      "CAND-POST-GROVE::OUTER_STANDARD_COURT",
+      "CAND-POST-GROVE::STONE_SPECTATOR_PATH",
+      "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE",
+      "CAND-POST-GROVE::WEST_GATE",
+      "CAND-POST-GROVE::EAST_GATE",
+      "CAND-POST-GROVE::WEST_READY_ROOM",
+      "CAND-POST-GROVE::EAST_READY_ROOM",
+      "CAND-POST-GROVE::PUBLIC_PATH",
+      "CAND-POST-GROVE::RESULT_GLADE",
+      "CAND-POST-GROVE::VIEWING_LODGE",
+      "CAND-POST-GROVE::MEDIA_GALLERY",
+      "CAND-POST-GROVE::SERVICE_YARD",
+      "CAND-POST-GROVE::RECOVERY_BAY",
+      "CAND-POST-GROVE::RUNOFF_CHANNEL",
+      "CAND-POST-GROVE::MARSHAL_STATION",
+      "CAND-POST-GROVE::HISTORY_RECESS"
+    ],
+    "history_policy": "Story-time cutoff; source facts distinct from fictional traces; no personal memory by slot.",
+    "memo": "Empty establishing, private preparation, approved stage, certified result and authorized aftermath. Final reveal held where applicable.",
+    "novel": "Canonical owner POV, causal movement, historical public records only where permitted.",
+    "render_eligible": false,
+    "publication_eligible": false
+  },
+  "authority": {
+    "primary": "The Architect",
+    "creative": "The Beat Writer / Inklings",
+    "advisory": "Orchestrator-applied design lenses; not independently executed specialist signoff",
+    "qa": "PENDING_INDEPENDENT_UMPIRE"
+  },
+  "holds": [
+    "Atlas siting/geometry, actual physical and access review, visual reference approval, World/Tech, independent QA and source locks."
+  ]
+}

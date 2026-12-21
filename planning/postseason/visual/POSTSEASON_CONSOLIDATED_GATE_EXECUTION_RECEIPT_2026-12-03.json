@@ -1,0 +1,77 @@
+{
+  "schema": "schemin.postseason.consolidated_gate_execution.v1",
+  "date": "2026-12-03",
+  "tested_commit": "55fe93067b771d4e5f56bea35bb5fe67d1afd854",
+  "status": "CANDIDATE_ENGINEERING_VALIDATED_RELEASE_HELD",
+  "gate_disposition": "planning/postseason/visual/POSTSEASON_CONSOLIDATED_RELEASE_GATE_DISPOSITION_2026-12-03.md",
+  "source_observation": {
+    "provider": "DIRECT_ESPN_VIA_EXISTING_DATA_GATEWAY",
+    "captured_at": "2026-12-03T20:50:59.632Z",
+    "current_matchup_period": 13,
+    "regular_weeks": 14,
+    "playoff_teams": 7,
+    "reseed": false,
+    "schedule_rows": 84,
+    "team_count": 12,
+    "qualification": null,
+    "actual_pairing_count": 0,
+    "actual_result_count": 0,
+    "hold": "WEEK_14_NOT_COMPLETE",
+    "canonical_payload_json_sha256": "fb503e4d6ab5691f6a88723791418f27161ea6232b4f41aad14ba4f9908577f5",
+    "signed": false
+  },
+  "assets": {
+    "approved_character_presentation_subjects_verified": 12,
+    "native_renderer_subject_binding_proven": false,
+    "aerial_bytes": 7078987,
+    "aerial_sha256_match": true,
+    "aerial_git_blob_match": true,
+    "aerial_status": "ARCHIVED_CANDIDATE_NOT_CINEMATIC_APPROVAL",
+    "new_rasters": 0
+  },
+  "validation": {
+    "capture_python_tests": 9,
+    "trust_suite_reported_checks": 9,
+    "evidence_candidate_suite_reported_checks": 8,
+    "event_folio_cases": 25,
+    "previs_tests": 12,
+    "location_tests": 27,
+    "existing_pipeline_check": 1,
+    "total_reported_checks": 91,
+    "corrected_live_source_smoke": "PASS",
+    "remote_ci": [
+      {
+        "name": "Championship Island preproduction validation",
+        "id": 47200132468,
+        "conclusion": "success"
+      },
+      {
+        "name": "Bullpen Runtime CI",
+        "id": 47200132392,
+        "conclusion": "success"
+      }
+    ],
+    "recovery": "Initial stdin smoke invocation encountered pre-existing draw module fs.realpathSync('-') guard; reran through a real temporary .mjs script, passed. No existing pinned draw source changed."
+  },
+  "bullpen": {
+    "director": "the_umpire",
+    "runtime": "actual local ConsultEngine qwen2.5-coder:7b",
+    "artifact_revision": "55fe93067b771d4e5f56bea35bb5fe67d1afd854",
+    "events": 1,
+    "traces": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 15.06,
+    "scope": "review of actual trust-verifier source excerpt and committed gate states; advisory not independent certification",
+    "adjudication": "Operator trust enrollment and approval hold accepted. Claim of missing pre-lock check applies only to excerpt; separate live gateway and nine capture tests establish it. No ESPN-issued signatures asserted. First longer consultation did not return a review receipt before closeout; no signoff inferred."
+  },
+  "unclosed_gates": [
+    "Official Week14 lock and later certified events",
+    "Externally controlled production public-key enrollment and signed capture-to-record/immutable precontest attestations",
+    "Atlas approval and versioned supersession; neutral crossing, Fortress service and coastline/access decisions",
+    "World/Tech ratification and approved challenge pools",
+    "Approved cinematic environment reference bytes, native subject mount and actual raster inspection",
+    "Independent acceptance and publication authority"
+  ],
+  "release": false,
+  "world_writeback": false
+}

@@ -1,0 +1,1712 @@
+{
+  "schema": "schemin.postseason.atlas_reconciliation.proposal.v2",
+  "date": "2026-12-03",
+  "status": "CANDIDATE_RECONCILIATION_NOT_PROMOTED",
+  "source_refs": [
+    "ATLAS_NEUTRAL_CAUSEWAY_SITING_HYPOTHESIS_V1.proposal.json",
+    "ATLAS_LAST_FIELD_SUPERSESSION_PACKET_V1.json",
+    "ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+    "architecture/INHABITED_PRECINCT.proposal.json",
+    "architecture/ARENA_ARCHITECTURE_INDEX.proposal.json",
+    "world/data/physical_zones.json",
+    "world/data/locations.json",
+    "world/data/routes.json",
+    "world/data/atlas_location_candidates.json"
+  ],
+  "region": {
+    "id": "REG-INNER-SEA-LITTORAL",
+    "abstract_bounds": [
+      55,
+      0,
+      100,
+      25
+    ],
+    "terrain": [
+      "warm ports",
+      "islands",
+      "sheltered bays",
+      "coastal terraces"
+    ],
+    "climate": [
+      "maritime",
+      "warm",
+      "storm spillover"
+    ],
+    "coordinate_system": "schemin-local-v1, abstract nonmetric",
+    "coastline_status": "HOLD_UNVERIFIED_COASTLINE_AND_HYDROLOGY",
+    "siting": "Preserve original landmark points; interpolated support points are schematic only. Outer envelope is an illustrative sketch, not proof all points occupy land."
+  },
+  "baseline": {
+    "active_locations": 23,
+    "active_routes": 18,
+    "topology_nodes": 23,
+    "topology_edges": 45,
+    "active_mutation": false
+  },
+  "mainland_connection": {
+    "existing_neutral_anchor": "LOC-LEAGUE-CHAMBER",
+    "anchor_status": "ACTIVE_NEUTRAL_INSTITUTION",
+    "existing_nearby_owner_domain": "LOC-LLC-STORM-CITY",
+    "owner_domain_use": "ORIENTATION_ONLY_NO_ADMISSION_OR_TOLL_RIGHTS",
+    "proposed_regional_link": {
+      "id": "CAND-ROUTE-LEAGUE-TO-NEUTRAL-PORT-APPROACH",
+      "from": "LOC-LEAGUE-CHAMBER",
+      "to": "CAND-POST-NEUTRAL-PUBLIC-LITTORAL-GATE",
+      "status": "PROPOSED_REGIONAL_PUBLIC_LINK_NEEDS_SOURCED_ROAD_CORRIDOR"
+    },
+    "link_status": "HOLD_NO_APPROVED_MAINLAND_CORRIDOR",
+    "candidate_mainland_landing": "MAINLAND_PUBLIC_LITTORAL",
+    "gate_alias": "CAND-POST-NEUTRAL-PUBLIC-LITTORAL-GATE",
+    "causeway_alias": "CAND-POST-MONUMENTAL-CAUSEWAY",
+    "proof": "No active route ends at new landing. Existing port-basin route is not proof of neutral causeway access."
+  },
+  "nodes": [
+    {
+      "node_id": "MAINLAND_PUBLIC_LITTORAL",
+      "name": "Mainland public landing",
+      "district": "mainland",
+      "use": "public",
+      "abstract_position": [
+        67.95,
+        13.65
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-MAINLAND-PUBLIC-LITTORAL",
+      "parent_precinct": null,
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-001"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "CAUSEWAY_OUTER_GATE",
+      "name": "Mainland causeway gatehouse",
+      "district": "causeway",
+      "use": "security",
+      "abstract_position": [
+        68.5,
+        13.5
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-CAUSEWAY-OUTER-GATE",
+      "parent_precinct": null,
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-001",
+        "CAND-ISL-EDGE-002"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "CAUSEWAY_RIDGE",
+      "name": "Monumental causeway spine",
+      "district": "causeway",
+      "use": "shared",
+      "abstract_position": [
+        70.6,
+        12
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-CAUSEWAY-RIDGE",
+      "parent_precinct": null,
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-002",
+        "CAND-ISL-EDGE-003"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "ISLAND_ENTRY_CHECK",
+      "name": "Island entry screening and rescue interchange",
+      "district": "island_north",
+      "use": "security",
+      "abstract_position": [
+        71.9,
+        11.5
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-ISLAND-ENTRY-CHECK",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-003",
+        "CAND-ISL-EDGE-004",
+        "CAND-ISL-EDGE-005",
+        "CAND-ISL-EDGE-006",
+        "CAND-ISL-EDGE-026"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "HARBOR_RELIEF",
+      "name": "Emergency harbor and ferry dock",
+      "district": "island_north",
+      "use": "service",
+      "abstract_position": [
+        72.65,
+        11.65
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-HARBOR-RELIEF",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-004",
+        "CAND-ISL-EDGE-035"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "BROADCAST_HQ",
+      "name": "Broadcast control and commentary headquarters",
+      "district": "island_north",
+      "use": "media",
+      "abstract_position": [
+        73,
+        11.8
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-BROADCAST-HQ",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-005",
+        "CAND-ISL-EDGE-027",
+        "CAND-ISL-EDGE-036",
+        "CAND-ISL-EDGE-037",
+        "CAND-ISL-EDGE-038",
+        "CAND-ISL-EDGE-039",
+        "CAND-ISL-EDGE-040",
+        "CAND-ISL-EDGE-041"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "TAILGATE_COMMONS",
+      "name": "Outer spectator tailgate grounds",
+      "district": "island_west",
+      "use": "spectator",
+      "abstract_position": [
+        72.5,
+        10.9
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-TAILGATE-COMMONS",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-006",
+        "CAND-ISL-EDGE-007",
+        "CAND-ISL-EDGE-009",
+        "CAND-ISL-EDGE-010",
+        "CAND-ISL-EDGE-011",
+        "CAND-ISL-EDGE-012",
+        "CAND-ISL-EDGE-013",
+        "CAND-ISL-EDGE-014",
+        "CAND-ISL-EDGE-044"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "LOSERS_BEACH",
+      "name": "Losers' Beach settlement",
+      "district": "island_west",
+      "use": "seasonal_lodging",
+      "abstract_position": [
+        72.2,
+        9.3
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-LOSERS-BEACH",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-007",
+        "CAND-ISL-EDGE-008",
+        "CAND-ISL-EDGE-042",
+        "CAND-ISL-EDGE-043"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "BEACH_PAVILIONS",
+      "name": "Veteran beach pavilions and tavern streets",
+      "district": "island_west",
+      "use": "seasonal_lodging",
+      "abstract_position": [
+        72.75,
+        9.42
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-BEACH-PAVILIONS",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-008"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "IRON_QUARRY",
+      "name": "Iron Quarry QF stadium",
+      "district": "island_west",
+      "use": "quarterfinal",
+      "abstract_position": [
+        72.5,
+        10.2
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-IRON-QUARRY",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-009",
+        "CAND-ISL-EDGE-020",
+        "CAND-ISL-EDGE-029",
+        "CAND-ISL-EDGE-039"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "SALTWIND_STEPS",
+      "name": "Saltwind Steps QF stadium",
+      "district": "island_east",
+      "use": "quarterfinal",
+      "abstract_position": [
+        75.6,
+        11.1
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-SALTWIND-STEPS",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-010",
+        "CAND-ISL-EDGE-021",
+        "CAND-ISL-EDGE-030",
+        "CAND-ISL-EDGE-040"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "BREAKWATER_GROUNDS",
+      "name": "Breakwater Grounds QF stadium",
+      "district": "island_south",
+      "use": "quarterfinal",
+      "abstract_position": [
+        74.8,
+        8.9
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-BREAKWATER-GROUNDS",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-011",
+        "CAND-ISL-EDGE-022",
+        "CAND-ISL-EDGE-031",
+        "CAND-ISL-EDGE-041"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "CONTENDER_FORTRESS",
+      "name": "Fortress contenders' residence",
+      "district": "island_central",
+      "use": "contestant",
+      "abstract_position": [
+        73.9,
+        11
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-CONTENDER-FORTRESS",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-019",
+        "CAND-ISL-EDGE-020",
+        "CAND-ISL-EDGE-021",
+        "CAND-ISL-EDGE-022",
+        "CAND-ISL-EDGE-023",
+        "CAND-ISL-EDGE-024",
+        "CAND-ISL-EDGE-025",
+        "CAND-ISL-EDGE-026",
+        "CAND-ISL-EDGE-042"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "BYE_HOUSE",
+      "name": "Protected bye residence",
+      "district": "island_central",
+      "use": "contestant",
+      "abstract_position": [
+        73.82,
+        11.38
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-BYE-HOUSE",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-019"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "CROWN_STAIR",
+      "name": "Crown Stair semifinal stadium",
+      "district": "island_north",
+      "use": "semifinal",
+      "abstract_position": [
+        73.6,
+        12.1
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-CROWN-STAIR",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-012",
+        "CAND-ISL-EDGE-023",
+        "CAND-ISL-EDGE-032",
+        "CAND-ISL-EDGE-037"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "GROVE_STANDARDS",
+      "name": "Grove of Standards semifinal stadium",
+      "district": "island_central",
+      "use": "semifinal",
+      "abstract_position": [
+        74.2,
+        10.5
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-GROVE-STANDARDS",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-013",
+        "CAND-ISL-EDGE-024",
+        "CAND-ISL-EDGE-033",
+        "CAND-ISL-EDGE-038"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "CHAMPIONS_WALK",
+      "name": "Champions' Walk memorial axis",
+      "district": "island_central",
+      "use": "public_history",
+      "abstract_position": [
+        74.34,
+        11.38
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-CHAMPIONS-WALK",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-014",
+        "CAND-ISL-EDGE-015",
+        "CAND-ISL-EDGE-017"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "FARRELL_SANCTUARY",
+      "name": "Protected Michael Farrell memorial precinct",
+      "district": "island_central",
+      "use": "memorial",
+      "abstract_position": [
+        74.2,
+        11.82
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-FARRELL-SANCTUARY",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-016"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "MUSEUM_TROPHY_HALL",
+      "name": "Championship museum and trophy gallery",
+      "district": "island_central",
+      "use": "public_history",
+      "abstract_position": [
+        74.05,
+        11.65
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-MUSEUM-TROPHY-HALL",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-015",
+        "CAND-ISL-EDGE-016"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "LAST_FIELD",
+      "name": "Last Field championship stadium",
+      "district": "island_upland",
+      "use": "final",
+      "abstract_position": [
+        74.9,
+        11.2
+      ],
+      "position_source": "INHERITED_SITING_HYPOTHESIS",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-LAST-FIELD",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-017",
+        "CAND-ISL-EDGE-018",
+        "CAND-ISL-EDGE-025",
+        "CAND-ISL-EDGE-028",
+        "CAND-ISL-EDGE-036",
+        "CAND-ISL-EDGE-045"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "LAST_FIELD_SUITES",
+      "name": "Championship private suites and press balconies",
+      "district": "island_upland",
+      "use": "hospitality",
+      "abstract_position": [
+        75.18,
+        11.4
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-LAST-FIELD-SUITES",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-018"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "UTILITY_PLANT",
+      "name": "Water, energy, waste, maintenance and standby generation",
+      "district": "island_south",
+      "use": "service",
+      "abstract_position": [
+        74.02,
+        9.08
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-UTILITY-PLANT",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-027",
+        "CAND-ISL-EDGE-028",
+        "CAND-ISL-EDGE-029",
+        "CAND-ISL-EDGE-030",
+        "CAND-ISL-EDGE-031",
+        "CAND-ISL-EDGE-032",
+        "CAND-ISL-EDGE-033",
+        "CAND-ISL-EDGE-034"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    },
+    {
+      "node_id": "EMERGENCY_PIER",
+      "name": "South coast emergency evacuation pier",
+      "district": "island_south",
+      "use": "service",
+      "abstract_position": [
+        73.45,
+        8.6
+      ],
+      "position_source": "NEW_SCHEMATIC_INTERPOLATION",
+      "active_location_id": null,
+      "proposed_location_id": "LOC-POST-EMERGENCY-PIER",
+      "parent_precinct": "CAND-POST-CHAMPIONSHIP-ISLAND",
+      "owner_character_id": null,
+      "division_id": null,
+      "status": "UNPROMOTED_SCHEMATIC",
+      "route_ids": [
+        "CAND-ISL-EDGE-034",
+        "CAND-ISL-EDGE-035",
+        "CAND-ISL-EDGE-043",
+        "CAND-ISL-EDGE-044",
+        "CAND-ISL-EDGE-045"
+      ],
+      "coordinate_warning": "Abstract point only; island coastline, terrain, capacity and actual route alignment not confirmed."
+    }
+  ],
+  "existing_edges": [
+    {
+      "id": "CAND-ISL-EDGE-001",
+      "from": "MAINLAND_PUBLIC_LITTORAL",
+      "to": "CAUSEWAY_OUTER_GATE",
+      "modes": [
+        "public",
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-002",
+      "from": "CAUSEWAY_OUTER_GATE",
+      "to": "CAUSEWAY_RIDGE",
+      "modes": [
+        "public",
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-003",
+      "from": "CAUSEWAY_RIDGE",
+      "to": "ISLAND_ENTRY_CHECK",
+      "modes": [
+        "public",
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-004",
+      "from": "ISLAND_ENTRY_CHECK",
+      "to": "HARBOR_RELIEF",
+      "modes": [
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-005",
+      "from": "ISLAND_ENTRY_CHECK",
+      "to": "BROADCAST_HQ",
+      "modes": [
+        "media",
+        "service"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-006",
+      "from": "ISLAND_ENTRY_CHECK",
+      "to": "TAILGATE_COMMONS",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-007",
+      "from": "TAILGATE_COMMONS",
+      "to": "LOSERS_BEACH",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-008",
+      "from": "LOSERS_BEACH",
+      "to": "BEACH_PAVILIONS",
+      "modes": [
+        "public",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-009",
+      "from": "TAILGATE_COMMONS",
+      "to": "IRON_QUARRY",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-010",
+      "from": "TAILGATE_COMMONS",
+      "to": "SALTWIND_STEPS",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-011",
+      "from": "TAILGATE_COMMONS",
+      "to": "BREAKWATER_GROUNDS",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-012",
+      "from": "TAILGATE_COMMONS",
+      "to": "CROWN_STAIR",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-013",
+      "from": "TAILGATE_COMMONS",
+      "to": "GROVE_STANDARDS",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-014",
+      "from": "TAILGATE_COMMONS",
+      "to": "CHAMPIONS_WALK",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-015",
+      "from": "CHAMPIONS_WALK",
+      "to": "MUSEUM_TROPHY_HALL",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-016",
+      "from": "MUSEUM_TROPHY_HALL",
+      "to": "FARRELL_SANCTUARY",
+      "modes": [
+        "memorial_public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-017",
+      "from": "CHAMPIONS_WALK",
+      "to": "LAST_FIELD",
+      "modes": [
+        "public"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-018",
+      "from": "LAST_FIELD",
+      "to": "LAST_FIELD_SUITES",
+      "modes": [
+        "private_guest",
+        "media"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-019",
+      "from": "CONTENDER_FORTRESS",
+      "to": "BYE_HOUSE",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-020",
+      "from": "CONTENDER_FORTRESS",
+      "to": "IRON_QUARRY",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-021",
+      "from": "CONTENDER_FORTRESS",
+      "to": "SALTWIND_STEPS",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-022",
+      "from": "CONTENDER_FORTRESS",
+      "to": "BREAKWATER_GROUNDS",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-023",
+      "from": "CONTENDER_FORTRESS",
+      "to": "CROWN_STAIR",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-024",
+      "from": "CONTENDER_FORTRESS",
+      "to": "GROVE_STANDARDS",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-025",
+      "from": "CONTENDER_FORTRESS",
+      "to": "LAST_FIELD",
+      "modes": [
+        "contender"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-026",
+      "from": "ISLAND_ENTRY_CHECK",
+      "to": "CONTENDER_FORTRESS",
+      "modes": [
+        "contender",
+        "security"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-027",
+      "from": "UTILITY_PLANT",
+      "to": "BROADCAST_HQ",
+      "modes": [
+        "service",
+        "media"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-028",
+      "from": "UTILITY_PLANT",
+      "to": "LAST_FIELD",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-029",
+      "from": "UTILITY_PLANT",
+      "to": "IRON_QUARRY",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-030",
+      "from": "UTILITY_PLANT",
+      "to": "SALTWIND_STEPS",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-031",
+      "from": "UTILITY_PLANT",
+      "to": "BREAKWATER_GROUNDS",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-032",
+      "from": "UTILITY_PLANT",
+      "to": "CROWN_STAIR",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-033",
+      "from": "UTILITY_PLANT",
+      "to": "GROVE_STANDARDS",
+      "modes": [
+        "service"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-034",
+      "from": "UTILITY_PLANT",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "service",
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-035",
+      "from": "HARBOR_RELIEF",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-036",
+      "from": "BROADCAST_HQ",
+      "to": "LAST_FIELD",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-037",
+      "from": "BROADCAST_HQ",
+      "to": "CROWN_STAIR",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-038",
+      "from": "BROADCAST_HQ",
+      "to": "GROVE_STANDARDS",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-039",
+      "from": "BROADCAST_HQ",
+      "to": "IRON_QUARRY",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-040",
+      "from": "BROADCAST_HQ",
+      "to": "SALTWIND_STEPS",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-041",
+      "from": "BROADCAST_HQ",
+      "to": "BREAKWATER_GROUNDS",
+      "modes": [
+        "media"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-042",
+      "from": "CONTENDER_FORTRESS",
+      "to": "LOSERS_BEACH",
+      "modes": [
+        "post_elimination",
+        "security"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-043",
+      "from": "LOSERS_BEACH",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-044",
+      "from": "TAILGATE_COMMONS",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    },
+    {
+      "id": "CAND-ISL-EDGE-045",
+      "from": "LAST_FIELD",
+      "to": "EMERGENCY_PIER",
+      "modes": [
+        "emergency"
+      ],
+      "status": "PLANNING_ONLY",
+      "active_route_id": null,
+      "access_status": "HOLD_ATLAS_AND_EVENT_AUTHORIZATION"
+    }
+  ],
+  "heritage_contexts": [
+    {
+      "heritage_id": "HERITAGE-OLD-RING",
+      "existing_candidate_alias": "CAND-POST-OLD-RING",
+      "context_district": "island_west",
+      "context_node": "IRON_QUARRY",
+      "reason": "Weathered lower stone circle suits inland quarry-adjacent historical district; not inside active stadium.",
+      "parent_location_id": null,
+      "abstract_position": null,
+      "route_ids": [],
+      "source_status": "STAFF_CLOSED",
+      "bracket_eligible": false,
+      "access_status": "HOLD_HERITAGE_RESTRICTIONS",
+      "status": "CONTEXTUAL_DISTRICT_PROPOSAL_NOT_SITED_OR_ACCESSIBLE"
+    },
+    {
+      "heritage_id": "HERITAGE-VETERANS-YARD",
+      "existing_candidate_alias": "CAND-POST-VETERANS-YARD",
+      "context_district": "island_central",
+      "context_node": "CONTENDER_FORTRESS",
+      "reason": "Retired practice court contextualized near residence district; no access from active contender rooms.",
+      "parent_location_id": null,
+      "abstract_position": null,
+      "route_ids": [],
+      "source_status": "STAFF_CLOSED",
+      "bracket_eligible": false,
+      "access_status": "HOLD_HERITAGE_RESTRICTIONS",
+      "status": "CONTEXTUAL_DISTRICT_PROPOSAL_NOT_SITED_OR_ACCESSIBLE"
+    },
+    {
+      "heritage_id": "HERITAGE-CAUSEWAY-TRIAL",
+      "existing_candidate_alias": "CAND-POST-CAUSEWAY",
+      "context_district": "causeway",
+      "context_node": "CAUSEWAY_RIDGE",
+      "reason": "Isolated abandoned tidal piers separate from working crossing; no bridge connection.",
+      "parent_location_id": null,
+      "abstract_position": null,
+      "route_ids": [],
+      "source_status": "BARRIER_LOCKED",
+      "bracket_eligible": false,
+      "access_status": "HOLD_HERITAGE_RESTRICTIONS",
+      "status": "CONTEXTUAL_DISTRICT_PROPOSAL_NOT_SITED_OR_ACCESSIBLE"
+    },
+    {
+      "heritage_id": "HERITAGE-POWDER-BERM",
+      "existing_candidate_alias": null,
+      "context_district": "island_west",
+      "context_node": "IRON_QUARRY",
+      "reason": "Closed scraped tactical berm in separate rock-cut district; not stage or supply access.",
+      "parent_location_id": null,
+      "abstract_position": null,
+      "route_ids": [],
+      "source_status": "PERMIT_REQUIRED",
+      "bracket_eligible": false,
+      "access_status": "HOLD_HERITAGE_RESTRICTIONS",
+      "status": "CONTEXTUAL_DISTRICT_PROPOSAL_NOT_SITED_OR_ACCESSIBLE"
+    },
+    {
+      "heritage_id": "HERITAGE-FLOODED-MAZE",
+      "existing_candidate_alias": null,
+      "context_district": "island_south",
+      "context_node": "BREAKWATER_GROUNDS",
+      "reason": "Brackish low coastal remnant, outside controlled current basin.",
+      "parent_location_id": null,
+      "abstract_position": null,
+      "route_ids": [],
+      "source_status": "ACCESS_PROHIBITED",
+      "bracket_eligible": false,
+      "access_status": "HOLD_HERITAGE_RESTRICTIONS",
+      "status": "CONTEXTUAL_DISTRICT_PROPOSAL_NOT_SITED_OR_ACCESSIBLE"
+    },
+    {
+      "heritage_id": "HERITAGE-FALLEN-GALLERY",
+      "existing_candidate_alias": null,
+      "context_district": "island_east",
+      "context_node": "SALTWIND_STEPS",
+      "reason": "Weathered ledge and spectator ruin contextualized in coastal terrace district; no visitor path.",
+      "parent_location_id": null,
+      "abstract_position": null,
+      "route_ids": [],
+      "source_status": "MASONRY_SURVEY_HOLD",
+      "bracket_eligible": false,
+      "access_status": "HOLD_HERITAGE_RESTRICTIONS",
+      "status": "CONTEXTUAL_DISTRICT_PROPOSAL_NOT_SITED_OR_ACCESSIBLE"
+    },
+    {
+      "heritage_id": "HERITAGE-RUSTED-OVAL",
+      "existing_candidate_alias": null,
+      "context_district": "island_south",
+      "context_node": "UTILITY_PLANT",
+      "reason": "Retired gravel circuit context near service/old equipment district; no active racing.",
+      "parent_location_id": null,
+      "abstract_position": null,
+      "route_ids": [],
+      "source_status": "CLOSED_TEST_RING",
+      "bracket_eligible": false,
+      "access_status": "HOLD_HERITAGE_RESTRICTIONS",
+      "status": "CONTEXTUAL_DISTRICT_PROPOSAL_NOT_SITED_OR_ACCESSIBLE"
+    },
+    {
+      "heritage_id": "HERITAGE-ARCHERY-CRESCENT",
+      "existing_candidate_alias": null,
+      "context_district": "island_central",
+      "context_node": "GROVE_STANDARDS",
+      "reason": "Retired shuttered range context away from current protected grove and active lanes.",
+      "parent_location_id": null,
+      "abstract_position": null,
+      "route_ids": [],
+      "source_status": "RANGE_CLOSED",
+      "bracket_eligible": false,
+      "access_status": "HOLD_HERITAGE_RESTRICTIONS",
+      "status": "CONTEXTUAL_DISTRICT_PROPOSAL_NOT_SITED_OR_ACCESSIBLE"
+    },
+    {
+      "heritage_id": "HERITAGE-PAINTBALL-FORT",
+      "existing_candidate_alias": null,
+      "context_district": "island_west",
+      "context_node": "TAILGATE_COMMONS",
+      "reason": "Closed tactical-set context beyond public grounds, not public access or modern-tech approval.",
+      "parent_location_id": null,
+      "abstract_position": null,
+      "route_ids": [],
+      "source_status": "CLOSED_UNTIL_REFURBISHED",
+      "bracket_eligible": false,
+      "access_status": "HOLD_HERITAGE_RESTRICTIONS",
+      "status": "CONTEXTUAL_DISTRICT_PROPOSAL_NOT_SITED_OR_ACCESSIBLE"
+    }
+  ],
+  "subordinate_bindings": [
+    {
+      "candidate_id": "CAND-POST-BRACKET-COURT",
+      "parent_node": "TAILGATE_COMMONS",
+      "entry_feature_handle": "TAILGATE_COMMONS::BRACKET_APPROACH",
+      "independent_location_id": null,
+      "route_ids": [],
+      "status": "CHILD_FEATURE_NOT_NEW_ROUTE_OR_LOC"
+    },
+    {
+      "candidate_id": "CAND-POST-RECOVERY-HALL",
+      "parent_node": "CONTENDER_FORTRESS",
+      "entry_feature_handle": "CONTENDER_FORTRESS::RECOVERY_APPROACH",
+      "independent_location_id": null,
+      "route_ids": [],
+      "status": "CHILD_FEATURE_NOT_NEW_ROUTE_OR_LOC"
+    },
+    {
+      "candidate_id": "CAND-POST-RIG-WORKS",
+      "parent_node": "UTILITY_PLANT",
+      "entry_feature_handle": "UTILITY_PLANT::RIG_WORKS_APPROACH",
+      "independent_location_id": null,
+      "route_ids": [],
+      "status": "CHILD_FEATURE_NOT_NEW_ROUTE_OR_LOC"
+    }
+  ],
+  "credential_policy": {
+    "crossing": "Public movement is a transport mode, not a grant of access to the fortress or media facilities. Contender/media roles switch only at approved island entry control.",
+    "itineraries": [
+      {
+        "key": "PUBLIC_COMMONS",
+        "steps": [
+          {
+            "edge_id": "CAND-ISL-EDGE-001",
+            "mode": "public",
+            "from": "MAINLAND_PUBLIC_LITTORAL",
+            "to": "CAUSEWAY_OUTER_GATE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-002",
+            "mode": "public",
+            "from": "CAUSEWAY_OUTER_GATE",
+            "to": "CAUSEWAY_RIDGE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-003",
+            "mode": "public",
+            "from": "CAUSEWAY_RIDGE",
+            "to": "ISLAND_ENTRY_CHECK"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-006",
+            "mode": "public",
+            "from": "ISLAND_ENTRY_CHECK",
+            "to": "TAILGATE_COMMONS"
+          }
+        ],
+        "credential_transfers": [],
+        "required_gates": [
+          "ATLAS_GEOGRAPHY_PROMOTION",
+          "CROSSING_CONDITIONS_APPROVED",
+          "NEUTRAL_ADMISSION_APPROVED"
+        ],
+        "status": "CANDIDATE_ITINERARY_HELD",
+        "travel_authorized": false
+      },
+      {
+        "key": "QUALIFIED_CONTENDER_ARRIVAL",
+        "steps": [
+          {
+            "edge_id": "CAND-ISL-EDGE-001",
+            "mode": "public",
+            "from": "MAINLAND_PUBLIC_LITTORAL",
+            "to": "CAUSEWAY_OUTER_GATE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-002",
+            "mode": "public",
+            "from": "CAUSEWAY_OUTER_GATE",
+            "to": "CAUSEWAY_RIDGE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-003",
+            "mode": "public",
+            "from": "CAUSEWAY_RIDGE",
+            "to": "ISLAND_ENTRY_CHECK"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-026",
+            "mode": "contender",
+            "from": "ISLAND_ENTRY_CHECK",
+            "to": "CONTENDER_FORTRESS"
+          }
+        ],
+        "credential_transfers": [
+          {
+            "node": "ISLAND_ENTRY_CHECK",
+            "from_mode": "public",
+            "to_mode": "contender",
+            "from_feature": "ISLAND_ENTRY_CHECK::ARRIVAL_HALL",
+            "to_feature": "ISLAND_ENTRY_CHECK::QUALIFIER_DESK",
+            "status": "PROPOSED_CONTROLLED_TRANSFER_NOT_GRANTED"
+          }
+        ],
+        "required_gates": [
+          "ATLAS_GEOGRAPHY_PROMOTION",
+          "CROSSING_CONDITIONS_APPROVED",
+          "NEUTRAL_ADMISSION_APPROVED",
+          "OFFICIAL_WEEK14_QUALIFICATION_LOCK",
+          "CONTENDER_CREDENTIAL_VERIFIED"
+        ],
+        "status": "CANDIDATE_ITINERARY_HELD",
+        "travel_authorized": false
+      },
+      {
+        "key": "MEDIA_ARRIVAL",
+        "steps": [
+          {
+            "edge_id": "CAND-ISL-EDGE-001",
+            "mode": "public",
+            "from": "MAINLAND_PUBLIC_LITTORAL",
+            "to": "CAUSEWAY_OUTER_GATE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-002",
+            "mode": "public",
+            "from": "CAUSEWAY_OUTER_GATE",
+            "to": "CAUSEWAY_RIDGE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-003",
+            "mode": "public",
+            "from": "CAUSEWAY_RIDGE",
+            "to": "ISLAND_ENTRY_CHECK"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-005",
+            "mode": "media",
+            "from": "ISLAND_ENTRY_CHECK",
+            "to": "BROADCAST_HQ"
+          }
+        ],
+        "credential_transfers": [
+          {
+            "node": "ISLAND_ENTRY_CHECK",
+            "from_mode": "public",
+            "to_mode": "media",
+            "from_feature": "ISLAND_ENTRY_CHECK::ARRIVAL_HALL",
+            "to_feature": "ISLAND_ENTRY_CHECK::MEDIA_DESK",
+            "status": "PROPOSED_CONTROLLED_TRANSFER_NOT_GRANTED"
+          }
+        ],
+        "required_gates": [
+          "ATLAS_GEOGRAPHY_PROMOTION",
+          "CROSSING_CONDITIONS_APPROVED",
+          "NEUTRAL_ADMISSION_APPROVED",
+          "MEDIA_CREDENTIAL_VERIFIED"
+        ],
+        "status": "CANDIDATE_ITINERARY_HELD",
+        "travel_authorized": false
+      },
+      {
+        "key": "CERTIFIED_ELIMINATION",
+        "steps": [
+          {
+            "edge_id": "CAND-ISL-EDGE-042",
+            "mode": "post_elimination",
+            "from": "CONTENDER_FORTRESS",
+            "to": "LOSERS_BEACH"
+          }
+        ],
+        "credential_transfers": [],
+        "required_gates": [
+          "ATLAS_GEOGRAPHY_PROMOTION",
+          "ESPN_ELIMINATION_CERTIFIED",
+          "ESCORT_AUTHORIZED"
+        ],
+        "status": "CANDIDATE_ITINERARY_HELD",
+        "travel_authorized": false
+      },
+      {
+        "key": "MEMORIAL_VISIT",
+        "steps": [
+          {
+            "edge_id": "CAND-ISL-EDGE-001",
+            "mode": "public",
+            "from": "MAINLAND_PUBLIC_LITTORAL",
+            "to": "CAUSEWAY_OUTER_GATE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-002",
+            "mode": "public",
+            "from": "CAUSEWAY_OUTER_GATE",
+            "to": "CAUSEWAY_RIDGE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-003",
+            "mode": "public",
+            "from": "CAUSEWAY_RIDGE",
+            "to": "ISLAND_ENTRY_CHECK"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-006",
+            "mode": "public",
+            "from": "ISLAND_ENTRY_CHECK",
+            "to": "TAILGATE_COMMONS"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-014",
+            "mode": "public",
+            "from": "TAILGATE_COMMONS",
+            "to": "CHAMPIONS_WALK"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-015",
+            "mode": "public",
+            "from": "CHAMPIONS_WALK",
+            "to": "MUSEUM_TROPHY_HALL"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-016",
+            "mode": "memorial_public",
+            "from": "MUSEUM_TROPHY_HALL",
+            "to": "FARRELL_SANCTUARY"
+          }
+        ],
+        "credential_transfers": [
+          {
+            "node": "MUSEUM_TROPHY_HALL",
+            "from_mode": "public",
+            "to_mode": "memorial_public",
+            "from_feature": "MUSEUM_TROPHY_HALL::TITLE_GALLERY",
+            "to_feature": "MUSEUM_TROPHY_HALL::MEMORIAL_THRESHOLD",
+            "status": "PROPOSED_CONTROLLED_TRANSFER_NOT_GRANTED"
+          }
+        ],
+        "required_gates": [
+          "ATLAS_GEOGRAPHY_PROMOTION",
+          "CROSSING_CONDITIONS_APPROVED",
+          "NEUTRAL_ADMISSION_APPROVED",
+          "RESPECTFUL_MEMORIAL_ACCESS_APPROVED"
+        ],
+        "status": "CANDIDATE_ITINERARY_HELD",
+        "travel_authorized": false
+      },
+      {
+        "key": "FINAL_PUBLIC_APPROACH",
+        "steps": [
+          {
+            "edge_id": "CAND-ISL-EDGE-001",
+            "mode": "public",
+            "from": "MAINLAND_PUBLIC_LITTORAL",
+            "to": "CAUSEWAY_OUTER_GATE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-002",
+            "mode": "public",
+            "from": "CAUSEWAY_OUTER_GATE",
+            "to": "CAUSEWAY_RIDGE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-003",
+            "mode": "public",
+            "from": "CAUSEWAY_RIDGE",
+            "to": "ISLAND_ENTRY_CHECK"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-006",
+            "mode": "public",
+            "from": "ISLAND_ENTRY_CHECK",
+            "to": "TAILGATE_COMMONS"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-014",
+            "mode": "public",
+            "from": "TAILGATE_COMMONS",
+            "to": "CHAMPIONS_WALK"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-017",
+            "mode": "public",
+            "from": "CHAMPIONS_WALK",
+            "to": "LAST_FIELD"
+          }
+        ],
+        "credential_transfers": [],
+        "required_gates": [
+          "ATLAS_GEOGRAPHY_PROMOTION",
+          "CROSSING_CONDITIONS_APPROVED",
+          "NEUTRAL_ADMISSION_APPROVED",
+          "CHAMPIONSHIP_FINALISTS_VERIFIED",
+          "CHAMPIONSHIP_REVEAL_APPROVED"
+        ],
+        "status": "CANDIDATE_ITINERARY_HELD",
+        "travel_authorized": false
+      },
+      {
+        "key": "BEACH_EMERGENCY_RELIEF",
+        "steps": [
+          {
+            "edge_id": "CAND-ISL-EDGE-043",
+            "mode": "emergency",
+            "from": "LOSERS_BEACH",
+            "to": "EMERGENCY_PIER"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-035",
+            "mode": "emergency",
+            "from": "EMERGENCY_PIER",
+            "to": "HARBOR_RELIEF"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-004",
+            "mode": "emergency",
+            "from": "HARBOR_RELIEF",
+            "to": "ISLAND_ENTRY_CHECK"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-003",
+            "mode": "emergency",
+            "from": "ISLAND_ENTRY_CHECK",
+            "to": "CAUSEWAY_RIDGE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-002",
+            "mode": "emergency",
+            "from": "CAUSEWAY_RIDGE",
+            "to": "CAUSEWAY_OUTER_GATE"
+          },
+          {
+            "edge_id": "CAND-ISL-EDGE-001",
+            "mode": "emergency",
+            "from": "CAUSEWAY_OUTER_GATE",
+            "to": "MAINLAND_PUBLIC_LITTORAL"
+          }
+        ],
+        "credential_transfers": [],
+        "required_gates": [
+          "ATLAS_GEOGRAPHY_PROMOTION",
+          "EMERGENCY_AUTHORITY",
+          "CROSSING_AND_RELIEF_CONDITIONS_APPROVED"
+        ],
+        "status": "CANDIDATE_ITINERARY_HELD",
+        "travel_authorized": false
+      }
+    ],
+    "disallowed": [
+      "Direct public-only travel into Fortress or Bye House",
+      "Media access to private contender rooms",
+      "Ordinary guest travel on emergency routes",
+      "Memorial route as sporting or service entrance",
+      "Final or suite entry before verified finalists and reveal authorization",
+      "Travel via abandoned Tide Causeway Trial"
+    ]
+  },
+  "fortress_service_resolution": {
+    "id": "CAND-POST-ROUTE-FORTRESS-SERVICE",
+    "from": "UTILITY_PLANT",
+    "to": "CONTENDER_FORTRESS",
+    "mode": "service",
+    "source_feature": "UTILITY_PLANT::SERVICE_DISPATCH",
+    "proposed_destination_feature": "CONTENDER_FORTRESS::SERVICE_RECEPTION",
+    "status": "PROPOSED_NEW_LINK_NOT_IN_EXISTING_GRAPH",
+    "destination_feature_status": "PROPOSED_SEPARATE_SERVICE_THRESHOLD_NOT_REGISTERED",
+    "purpose": "Neutral supplies and supervised recovery support without using contender quarters as throughway.",
+    "approval_required": [
+      "Atlas service corridor and geometry",
+      "Neutral separation of service and private residence",
+      "Emergency/medical access review",
+      "Umpire and World authority"
+    ],
+    "live_route_id": null
+  },
+  "last_field_supersession": {
+    "old_candidate_snapshot": {
+      "id": "CAND-CHAMP-LAST-FIELD",
+      "working_name": "The Last Field",
+      "lifecycle_status": "FUTURE_UNLOCK_CANDIDATE",
+      "location_class": "CHAMPIONSHIP_ONLY",
+      "likely_physical_zone_ids": [
+        "REG-CENTRAL-BASIN"
+      ],
+      "division_affinity_ids": [],
+      "event_eligibility": [
+        "CHAMPIONSHIP"
+      ],
+      "activation_trigger": "Actual championship encounter exists and finalists are verified",
+      "story_functions": [
+        "championship ceremony",
+        "season culmination",
+        "neutral spectacle"
+      ],
+      "technology_translation": "NATIVE_PREMODERN",
+      "championship_only": true,
+      "rare_use": true,
+      "related_active_location_ids": [],
+      "prerequisites": [
+        "neutral route access for both finalists",
+        "no participant-specific decoration before finalists known"
+      ],
+      "inspiration": null,
+      "canon_notes": [
+        "Do not publish as a matchup venue before the championship."
+      ],
+      "rejection_reason": null,
+      "source_provenance": [
+        "Commissioner Atlas Phase 1 directive 2026-09-30",
+        "world/atlas/phase-1/MODERNITY_LAYER_CANDIDATE_REGISTRY_V1.md"
+      ]
+    },
+    "source_packet_schema": "schemin.postseason.last_field_atlas_supersession_packet.v1",
+    "proposed_candidate_revision": {
+      "candidate_id": "CAND-CHAMP-LAST-FIELD",
+      "venue_alias": "CAND-POST-LAST-FIELD",
+      "topology_node": "LAST_FIELD",
+      "physical_zone_id": "REG-INNER-SEA-LITTORAL",
+      "proposed_location_id": "LOC-POST-LAST-FIELD",
+      "active_location_id": null,
+      "championship_only": true,
+      "original_foundations_fixed": true,
+      "activation_trigger": "Actual championship encounter exists and finalists verified; Atlas and reveal approval required",
+      "technology": "NATIVE_PREMODERN_UNTIL_ISLAND_EXCEPTION_RATIFIED"
+    },
+    "operation": "PROPOSED_VERSIONED_SUPERSESSION_NO_REGISTRY_WRITE",
+    "old_source_retained": true,
+    "required_approvals": [
+      "Choose specific existing neutral mainland route or propose governed publicly neutral new location",
+      "Resolve island location coordinates/topology in abstract map bounds without treating abstract coordinates as real meters",
+      "Confirm storm surge, causeway structural loads, utility corridors and emergency access",
+      "Version and supersede old Central Basin candidate explicitly; do not delete audit provenance",
+      "Confirm island camera/screen modern-tech exception independently of global world technology",
+      "Preserve 2026 championship-only reveal restriction and protected Michael Farrell memorial"
+    ]
+  },
+  "technology_policy": {
+    "source": "ISLAND_WORLD_TECH_EXCEPTION_RATIFICATION_V1.md",
+    "status": "HOLD_WORLD_TECH_RATIFICATION",
+    "baseline": "NATIVE_PREMODERN",
+    "default_scene_fallback": [
+      "Heralds",
+      "Physical boards",
+      "Written ledgers",
+      "Out-of-world modern Memo graphics"
+    ],
+    "modern_diegetic_allowed": false,
+    "mainland_export_allowed": false,
+    "preferred_proposal": "Narrow league-neutral island enclave only after World/Tech and independent approval"
+  },
+  "holds": [
+    "Actual neutral mainland corridor, coastline and hydrology not established.",
+    "Fortress service proposal not registered as a route; access remains held.",
+    "Nine heritage contexts are editorial district associations, no measured site or access.",
+    "Last Field old candidate remains unchanged until authorized versioned supersession.",
+    "World/Tech, independent Umpire, visual references, event locks and Atlas release approval outstanding."
+  ],
+  "world_writes": [],
+  "live_site_updates": [],
+  "canon_promotion": false
+}

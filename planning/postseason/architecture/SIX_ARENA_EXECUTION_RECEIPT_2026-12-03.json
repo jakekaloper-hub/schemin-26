@@ -1,0 +1,135 @@
+{
+  "schema": "schemin.postseason.six_arena_architecture_execution_receipt.v1",
+  "date": "2026-12-03",
+  "mission": "planning/postseason/BULLPEN_PLAYOFF_ISLAND_CONTINUATION_MISSION_2026-12-02.md",
+  "tested_commit": "78d3409cf25980a5fdd60b4a00cacdf623c15180",
+  "prior_receipt": "planning/postseason/architecture/ARENA_ARCHITECTURE_EXECUTION_RECEIPT_2026-12-02.json",
+  "status": "SIX_CANDIDATE_ARCHITECTURES_IMPLEMENTED_LOCAL_AND_REMOTE_CI_PASS",
+  "venues": [
+    {
+      "node": "IRON_QUARRY",
+      "features": 20,
+      "links": 17,
+      "traces": 9,
+      "shots": 5,
+      "trial_adaptations": 4,
+      "packet": "architecture/IRON_QUARRY.architecture.proposal.json",
+      "diagram": "architecture/IRON_QUARRY_PLAN_SECTION.proposal.svg"
+    },
+    {
+      "node": "SALTWIND_STEPS",
+      "features": 20,
+      "links": 17,
+      "traces": 9,
+      "shots": 5,
+      "trial_adaptations": 4,
+      "packet": "architecture/SALTWIND_STEPS.architecture.proposal.json",
+      "diagram": "architecture/SALTWIND_STEPS_PLAN_SECTION.proposal.svg"
+    },
+    {
+      "node": "BREAKWATER_GROUNDS",
+      "features": 21,
+      "links": 19,
+      "traces": 5,
+      "shots": 5,
+      "trial_adaptations": 4,
+      "packet": "architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+      "diagram": "architecture/BREAKWATER_GROUNDS_PLAN_SECTION.proposal.svg"
+    },
+    {
+      "node": "CROWN_STAIR",
+      "features": 22,
+      "links": 19,
+      "traces": 11,
+      "shots": 5,
+      "trial_adaptations": 4,
+      "packet": "architecture/CROWN_STAIR.architecture.proposal.json",
+      "diagram": "architecture/CROWN_STAIR_PLAN_SECTION.proposal.svg"
+    },
+    {
+      "node": "GROVE_STANDARDS",
+      "features": 21,
+      "links": 17,
+      "traces": 11,
+      "shots": 5,
+      "trial_adaptations": 4,
+      "packet": "architecture/GROVE_STANDARDS.architecture.proposal.json",
+      "diagram": "architecture/GROVE_STANDARDS_PLAN_SECTION.proposal.svg"
+    },
+    {
+      "node": "LAST_FIELD",
+      "features": 22,
+      "links": 16,
+      "traces": 11,
+      "shots": 5,
+      "trial_adaptations": 4,
+      "packet": "architecture/LAST_FIELD.architecture.proposal.json",
+      "diagram": "architecture/LAST_FIELD_PLAN_SECTION.proposal.svg"
+    }
+  ],
+  "totals": {
+    "venues": 6,
+    "features": 126,
+    "internal_links": 105,
+    "trace_anchors": 56,
+    "camera_packets": 30,
+    "trial_adaptations": 24,
+    "local_checks": 79,
+    "failed": 0
+  },
+  "local_execution": {
+    "method": "isolated git archive of committed files on connected Mac",
+    "iron_checks": 10,
+    "saltwind_checks": 8,
+    "all_venue_checks": 38,
+    "python_regression_tests": 17,
+    "actual_memo_novel_wrapper_parity_checks": 6,
+    "exit_code": 0,
+    "scope": "Overlapping regression groups counted as executed checks, not distinct independent quality evaluations."
+  },
+  "remote_ci": {
+    "tested_commit": "78d3409cf25980a5fdd60b4a00cacdf623c15180",
+    "runs": [
+      {
+        "name": "Championship Island preproduction validation",
+        "id": 47190818781,
+        "conclusion": "success"
+      },
+      {
+        "name": "Bullpen Runtime CI",
+        "id": 47190818885,
+        "conclusion": "success"
+      },
+      {
+        "name": "Schemin World Engine CI",
+        "id": 47190818992,
+        "conclusion": "success"
+      }
+    ]
+  },
+  "bullpen": {
+    "director": "The Architect",
+    "actual_consult": "ConsultEngine on connected Mac, qwen2.5-coder:7b",
+    "events": 1,
+    "traces": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 18.37,
+    "adjudication": "Retain physical segregation and tidal/terrain closure review. Reject generic network/module metaphors and suggestions to loosen protected boundaries. Actual tide or structural simulation not performed. Local critique is advisory, truncated, not independent signoff.",
+    "creative": "Orchestrator-authored differentiated candidate designs applying existing Beat Writer/Inklings/production lenses; no separately executed specialist workers.",
+    "independent_umpire": "NOT_EXECUTED"
+  },
+  "fixes": [
+    "All six candidate architecture packets explicitly registered in existing shared location adapter.",
+    "Duplicate feature and venue/round identity validation added.",
+    "Championship-only reveal gate dominates all child-feature access restrictions.",
+    "All 56 historical fixture, draw and trace references preserved; no future result asserted."
+  ],
+  "holds": [
+    "Candidate-only nonmetric schematics, not approved visual reference plates or physical engineering certification.",
+    "World/Atlas promotion, exact terrain and neutral causeway, Last Field supersession and World/Tech exception unresolved.",
+    "Independent quality review and production visual approvals remain outstanding.",
+    "Existing stair sprint/sled drag risk classifications require review; no unilateral change to source registry.",
+    "No actual 2026 qualifier assignment, challenge draw or winner; retain source gates."
+  ],
+  "next_action": "Expand inhabited island precinct and hospitality/history location packets across the existing 23 topology nodes, nine heritage sites and three subordinate candidates; use the existing architecture contract, no duplicate geography."
+}

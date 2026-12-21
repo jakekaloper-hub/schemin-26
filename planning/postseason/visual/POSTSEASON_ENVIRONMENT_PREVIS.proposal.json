@@ -1,0 +1,2458 @@
+{
+  "schema": "schemin.postseason.environment_previs.v1",
+  "date": "2026-12-03",
+  "status": "INTERNAL_SOURCE_BOUND_DESIGN_ONLY",
+  "source_revision": "4a845820937e317411d233e26de01caf24ec90e4",
+  "arena_boards": [
+    {
+      "reference_id": "POST-ENV-IQ",
+      "name": "Iron Quarry",
+      "week": 15,
+      "node_id": "IRON_QUARRY",
+      "venue_id": "CAND-POST-IRON-QUARRY",
+      "source_path": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+      "source_git_blob": "1e0aa416e6b880717e73a398a3813a6beb18a34f",
+      "status": "INTERNAL_PREVIS_NO_APPROVED_REFERENCE_BYTES",
+      "architecture": {
+        "architecture": "A stadium excavated rather than erected: exposed pale rock in descending benches, darker repaired masonry and removable competition equipment distinguish the ancient extraction landscape from nine postseason years.",
+        "environment": "Sheltered quarry bowl; maritime moisture, storm runoff and local rock geometry govern conditions. No surveyed rock composition or structural loads asserted.",
+        "contrast": "Not a cliff arena, maritime basin, monumental stair palace, forest grove or final oval."
+      },
+      "axis": {
+        "longitudinal": "south_to_north_schematic",
+        "opposing_gates": [
+          "west_side",
+          "east_side"
+        ]
+      },
+      "stage_positions": [
+        {
+          "name": "opening",
+          "A": [
+            -0.68,
+            -0.52
+          ],
+          "B": [
+            0.68,
+            -0.52
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "counterpressure",
+          "A": [
+            -0.43,
+            0.06
+          ],
+          "B": [
+            0.43,
+            0.06
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "decisive",
+          "A": [
+            -0.13,
+            0.59
+          ],
+          "B": [
+            0.13,
+            0.59
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        }
+      ],
+      "materials": {
+        "permanent": [
+          "pale weathered cut limestone as proposed",
+          "darker repaired stone",
+          "worn quarry terraces"
+        ],
+        "replaceable": [
+          "neutral timber or approved metal stage panels",
+          "marked inserts",
+          "protected railings"
+        ],
+        "conditional": [
+          "electronic media equipment only after World/Tech ratification"
+        ],
+        "forbidden": [
+          "unapproved ancient collapse",
+          "invented real-world structural specifications",
+          "modern equipment in early scenes without era evidence"
+        ]
+      },
+      "environmental_states": [
+        {
+          "condition": "DRY_INSPECTED",
+          "observable": "Pale dust, dry stone, crisp acoustic reflections",
+          "action": "Candidate planning only until inspected and approved."
+        },
+        {
+          "condition": "RECENT_RAIN",
+          "observable": "Darkened stone, runoff audible under covered channel, damp ledges",
+          "action": "Check footing, drain function and protected slopes before any contest; no unsafe surface."
+        },
+        {
+          "condition": "ROCKFALL_OR_DRAINAGE_FAILURE",
+          "observable": "Closed gates, neutral crew inspection, empty course",
+          "action": "HOLD; never resolve failure as a combat device or move to different-round stadium."
+        }
+      ],
+      "visual_signature": "Pale limestone and cool recessed shadows; restrained maritime light.",
+      "ambient_sound": "Stone echoes and footsteps; runoff only if approved wet state.",
+      "stage_visuals": {
+        "opening": "Low threshold opens into cut bowl; western and eastern gates remain opposed.",
+        "counterpressure": "Lateral counterplay on lower shelf, with both equivalent ramp approaches visible.",
+        "decisive": "Protected floor reverse preserves cut face and gate axis; consequences limited to approved removable apparatus."
+      },
+      "negative_rules": "No unstable rockfall, cliff edge contest, open damage or original 2018 marker on-site.",
+      "landmark_handles": [
+        "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+        "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+        "CAND-POST-IRON-QUARRY::DRAINAGE_CUT",
+        "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+        "CAND-POST-IRON-QUARRY::WEST_GATE",
+        "CAND-POST-IRON-QUARRY::EAST_GATE",
+        "CAND-POST-IRON-QUARRY::WEST_READY_ROOM",
+        "CAND-POST-IRON-QUARRY::EAST_READY_ROOM",
+        "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+        "CAND-POST-IRON-QUARRY::EASTERN_QUARRY_RAMP",
+        "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM",
+        "CAND-POST-IRON-QUARRY::PROTECTED_IMPACT_WALL",
+        "CAND-POST-IRON-QUARRY::PUBLIC_CONCOURSE",
+        "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+        "CAND-POST-IRON-QUARRY::NEUTRAL_VIEWING_LODGE",
+        "CAND-POST-IRON-QUARRY::MEDIA_GALLERY",
+        "CAND-POST-IRON-QUARRY::SERVICE_YARD",
+        "CAND-POST-IRON-QUARRY::RECOVERY_BAY",
+        "CAND-POST-IRON-QUARRY::FOUNDING_CUT_FACE",
+        "CAND-POST-IRON-QUARRY::HISTORY_RECESS"
+      ],
+      "history_bindings": [
+        {
+          "fixture_id": "HIST-POST-2017-QF-1",
+          "year": 2017,
+          "trace_id": "TRACE-HIST-POST-2017-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2018-QF-1",
+          "year": 2018,
+          "trace_id": "TRACE-HIST-POST-2018-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "disposition": "ARCHIVED_ORIGINAL_PER_SCREENPLAY; IN_SITU_MARKER_MOUNT_PROPOSED",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2019-QF-1",
+          "year": 2019,
+          "trace_id": "TRACE-HIST-POST-2019-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2020-QF-1",
+          "year": 2020,
+          "trace_id": "TRACE-HIST-POST-2020-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2021-QF-1",
+          "year": 2021,
+          "trace_id": "TRACE-HIST-POST-2021-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2022-QF-1",
+          "year": 2022,
+          "trace_id": "TRACE-HIST-POST-2022-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2023-QF-1",
+          "year": 2023,
+          "trace_id": "TRACE-HIST-POST-2023-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::PROTECTED_IMPACT_WALL",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2024-QF-1",
+          "year": 2024,
+          "trace_id": "TRACE-HIST-POST-2024-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2025-QF-1",
+          "year": 2025,
+          "trace_id": "TRACE-HIST-POST-2025-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT_ORIGINAL_WITHOUT_APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        }
+      ],
+      "camera_boards": [
+        {
+          "shot_id": "IQ-ESTABLISH-01",
+          "position": [
+            -1.08,
+            0.42,
+            3
+          ],
+          "target": [
+            0,
+            0.1,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-IRON-QUARRY::FOUNDING_CUT_FACE",
+            "CAND-POST-IRON-QUARRY::WEST_GATE",
+            "CAND-POST-IRON-QUARRY::EAST_GATE",
+            "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF"
+          ],
+          "source_purpose": "Empty venue wide from western upper bench; show terrace silhouette, both opposing gates and lower shelf. No teams or scores.",
+          "empty_reference_prompt": "Internal empty concept plate only. A stadium excavated rather than erected: exposed pale rock in descending benches, darker repaired masonry and removable competition equipment distinguish the ancient extraction landscape from nine postseason years. Empty venue wide from western upper bench; show terrace silhouette, both opposing gates and lower shelf. No teams or scores. Pale limestone and cool recessed shadows; restrained maritime light. No unstable rockfall, cliff edge contest, open damage or original 2018 marker on-site. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "IQ-INTERIOR-02",
+          "position": [
+            -1.15,
+            -0.52,
+            1
+          ],
+          "target": [
+            -0.92,
+            -0.52,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-IRON-QUARRY::WEST_READY_ROOM",
+            "CAND-POST-IRON-QUARRY::WEST_GATE"
+          ],
+          "source_purpose": "Private west entry chamber looking toward gate; match east reverse with equal design; no unauthorized occupant.",
+          "empty_reference_prompt": "Internal empty concept plate only. A stadium excavated rather than erected: exposed pale rock in descending benches, darker repaired masonry and removable competition equipment distinguish the ancient extraction landscape from nine postseason years. Private west entry chamber looking toward gate; match east reverse with equal design; no unauthorized occupant. Pale limestone and cool recessed shadows; restrained maritime light. No unstable rockfall, cliff edge contest, open damage or original 2018 marker on-site. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "IQ-HISTORY-03",
+          "position": [
+            -1.19,
+            0.5,
+            3
+          ],
+          "target": [
+            -1.05,
+            0.5,
+            3
+          ],
+          "fixed_handles": [
+            "CAND-POST-IRON-QUARRY::HISTORY_RECESS"
+          ],
+          "source_purpose": "Public history recess with source-labelled 2018 record; never depict original marker here without archive transfer. No invented portraits.",
+          "empty_reference_prompt": "Internal empty concept plate only. A stadium excavated rather than erected: exposed pale rock in descending benches, darker repaired masonry and removable competition equipment distinguish the ancient extraction landscape from nine postseason years. Public history recess with source-labelled 2018 record; never depict original marker here without archive transfer. No invented portraits. Pale limestone and cool recessed shadows; restrained maritime light. No unstable rockfall, cliff edge contest, open damage or original 2018 marker on-site. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "IQ-TRIAL-04",
+          "position": [
+            -0.7,
+            0.05,
+            2
+          ],
+          "target": [
+            0,
+            0.06,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+            "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+            "CAND-POST-IRON-QUARRY::EASTERN_QUARRY_RAMP"
+          ],
+          "source_purpose": "Stage counterplay across lower shelf; both actors visible if matchup authorized; no draw or outcome before lock.",
+          "empty_reference_prompt": "Internal empty concept plate only. A stadium excavated rather than erected: exposed pale rock in descending benches, darker repaired masonry and removable competition equipment distinguish the ancient extraction landscape from nine postseason years. Stage counterplay across lower shelf; both actors visible if matchup authorized; no draw or outcome before lock. Pale limestone and cool recessed shadows; restrained maritime light. No unstable rockfall, cliff edge contest, open damage or original 2018 marker on-site. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "IQ-FINISH-05",
+          "position": [
+            0.7,
+            0.76,
+            2
+          ],
+          "target": [
+            0,
+            0.59,
+            0
+          ],
+          "fixed_handles": [
+            "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+            "CAND-POST-IRON-QUARRY::FOUNDING_CUT_FACE"
+          ],
+          "source_purpose": "Decisive court reverse; preserve gate axis and cliff backdrop; winner withheld until source lock.",
+          "empty_reference_prompt": "Internal empty concept plate only. A stadium excavated rather than erected: exposed pale rock in descending benches, darker repaired masonry and removable competition equipment distinguish the ancient extraction landscape from nine postseason years. Decisive court reverse; preserve gate axis and cliff backdrop; winner withheld until source lock. Pale limestone and cool recessed shadows; restrained maritime light. No unstable rockfall, cliff edge contest, open damage or original 2018 marker on-site. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        }
+      ],
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "WORLD_TECH_POLICY",
+        "INDEPENDENT_VISUAL_QA"
+      ],
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-SS",
+      "name": "Saltwind Steps",
+      "week": 15,
+      "node_id": "SALTWIND_STEPS",
+      "venue_id": "CAND-POST-SALTWIND",
+      "source_path": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+      "source_git_blob": "726844df0b25f995f24c8955b919e6fe9bcf2c60",
+      "status": "INTERNAL_PREVIS_NO_APPROVED_REFERENCE_BYTES",
+      "architecture": {
+        "architecture": "A long windward escarpment of coastal limestone steps, sheltered arcade and exposed terraces; the sea horizon and vertical ascent are permanent visual signatures, not an interchangeable bowl.",
+        "environment": "Inner Sea Littoral maritime air with Eastern Storm Coast spillover; salt, wet stone and crosswind govern closure. No exact cliff height or wind threshold asserted.",
+        "contrast": "Unlike Iron Quarry, the architecture works laterally along coast and elevation, with a protected inland court and long sea-facing horizon."
+      },
+      "axis": {
+        "longitudinal": "south_to_north_schematic",
+        "opposing_gates": [
+          "west_side",
+          "east_side"
+        ]
+      },
+      "stage_positions": [
+        {
+          "name": "opening",
+          "A": [
+            -0.68,
+            -0.52
+          ],
+          "B": [
+            0.68,
+            -0.52
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "counterpressure",
+          "A": [
+            -0.43,
+            0.06
+          ],
+          "B": [
+            0.43,
+            0.06
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "decisive",
+          "A": [
+            -0.13,
+            0.59
+          ],
+          "B": [
+            0.13,
+            0.59
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        }
+      ],
+      "materials": {
+        "permanent": [
+          "salt-whitened coastal limestone",
+          "dark rain-stained joints",
+          "windward barrier and sheltered arcade"
+        ],
+        "replaceable": [
+          "wind screens and course markers",
+          "approved challenge inserts"
+        ],
+        "conditional": [
+          "modern broadcast equipment after World/Tech ratification"
+        ],
+        "forbidden": [
+          "unprotected cliff combat",
+          "real structural or weather threshold claims",
+          "invented historical modern equipment"
+        ]
+      },
+      "environmental_states": [
+        {
+          "condition": "DRY_MODERATE_WIND",
+          "observable": "Flags, sea mist and bright salt crust; sheltered arcade remains calm",
+          "action": "Candidate trial only after fit, inspection and approved weather."
+        },
+        {
+          "condition": "RECENT_RAIN",
+          "observable": "Dark wet limestone, slick surface risk, damp clothing and sea spray",
+          "action": "Hold until surface, rig and barriers are inspected; use only approved same-venue options."
+        },
+        {
+          "condition": "STORM_OR_SEVERE_WIND",
+          "observable": "Closed exposed terrace, empty lanes, audible surf and guarded doors",
+          "action": "HOLD exposed trials; do not arbitrarily replace ceremonial draw or venue."
+        }
+      ],
+      "visual_signature": "Salt-white stone, blue-grey marine haze and shaded arcade; wind direction consistent.",
+      "ambient_sound": "Distant surf and wind; interior voices sheltered.",
+      "stage_visuals": {
+        "opening": "Inland arcade to elongated sea-facing terrace and paired stairs.",
+        "counterpressure": "Side-on protected ascent with equal footing; approved cloth movement shows wind.",
+        "decisive": "Level finish terrace, intact parapet and unchanged sea horizon."
+      },
+      "negative_rules": "No unprotected cliff edge, invented wind measurements or arbitrary challenge replacement.",
+      "landmark_handles": [
+        "CAND-POST-SALTWIND::WINDWARD_TERRACE",
+        "CAND-POST-SALTWIND::LEE_COURT",
+        "CAND-POST-SALTWIND::WIND_MARKERS",
+        "CAND-POST-SALTWIND::STAIR_LANES",
+        "CAND-POST-SALTWIND::WEST_GATE",
+        "CAND-POST-SALTWIND::EAST_GATE",
+        "CAND-POST-SALTWIND::WEST_READY_ROOM",
+        "CAND-POST-SALTWIND::EAST_READY_ROOM",
+        "CAND-POST-SALTWIND::UPPER_COURSE_TURNOUT",
+        "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+        "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+        "CAND-POST-SALTWIND::WINDWARD_PARAPET",
+        "CAND-POST-SALTWIND::PUBLIC_CONCOURSE",
+        "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND",
+        "CAND-POST-SALTWIND::RESULT_LOGGIA",
+        "CAND-POST-SALTWIND::NEUTRAL_VIEWING_LODGE",
+        "CAND-POST-SALTWIND::MEDIA_GALLERY",
+        "CAND-POST-SALTWIND::SERVICE_YARD",
+        "CAND-POST-SALTWIND::RECOVERY_BAY",
+        "CAND-POST-SALTWIND::SEA_FACE"
+      ],
+      "history_bindings": [
+        {
+          "fixture_id": "HIST-POST-2017-QF-2",
+          "year": 2017,
+          "trace_id": "TRACE-HIST-POST-2017-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::UPPER_COURSE_TURNOUT",
+          "disposition": "ARCHIVED_BOARD_PER_TRACE_KIND; NO ORIGINAL ON SITE WITHOUT TRANSFER",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2018-QF-2",
+          "year": 2018,
+          "trace_id": "TRACE-HIST-POST-2018-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2019-QF-2",
+          "year": 2019,
+          "trace_id": "TRACE-HIST-POST-2019-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2020-QF-2",
+          "year": 2020,
+          "trace_id": "TRACE-HIST-POST-2020-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2021-QF-2",
+          "year": 2021,
+          "trace_id": "TRACE-HIST-POST-2021-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2022-QF-2",
+          "year": 2022,
+          "trace_id": "TRACE-HIST-POST-2022-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2023-QF-2",
+          "year": 2023,
+          "trace_id": "TRACE-HIST-POST-2023-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2024-QF-2",
+          "year": 2024,
+          "trace_id": "TRACE-HIST-POST-2024-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::WINDWARD_PARAPET",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2025-QF-2",
+          "year": 2025,
+          "trace_id": "TRACE-HIST-POST-2025-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO_NOT_DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        }
+      ],
+      "camera_boards": [
+        {
+          "shot_id": "SS-ESTABLISH-01",
+          "position": [
+            -1.1,
+            0.05,
+            3
+          ],
+          "target": [
+            0.6,
+            0.15,
+            2
+          ],
+          "fixed_handles": [
+            "CAND-POST-SALTWIND::WINDWARD_TERRACE",
+            "CAND-POST-SALTWIND::SEA_FACE",
+            "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND"
+          ],
+          "source_purpose": "Long coastal terrace panorama, sea horizon and sheltered public arcade, empty arena.",
+          "empty_reference_prompt": "Internal empty concept plate only. A long windward escarpment of coastal limestone steps, sheltered arcade and exposed terraces; the sea horizon and vertical ascent are permanent visual signatures, not an interchangeable bowl. Long coastal terrace panorama, sea horizon and sheltered public arcade, empty arena. Salt-white stone, blue-grey marine haze and shaded arcade; wind direction consistent. No unprotected cliff edge, invented wind measurements or arbitrary challenge replacement. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "SS-INTERIOR-02",
+          "position": [
+            -1.16,
+            -0.52,
+            0
+          ],
+          "target": [
+            -0.92,
+            -0.52,
+            0
+          ],
+          "fixed_handles": [
+            "CAND-POST-SALTWIND::WEST_READY_ROOM",
+            "CAND-POST-SALTWIND::WEST_GATE"
+          ],
+          "source_purpose": "Leeward private chamber and entry gate; mirror opposite side without visual privilege.",
+          "empty_reference_prompt": "Internal empty concept plate only. A long windward escarpment of coastal limestone steps, sheltered arcade and exposed terraces; the sea horizon and vertical ascent are permanent visual signatures, not an interchangeable bowl. Leeward private chamber and entry gate; mirror opposite side without visual privilege. Salt-white stone, blue-grey marine haze and shaded arcade; wind direction consistent. No unprotected cliff edge, invented wind measurements or arbitrary challenge replacement. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "SS-HISTORY-03",
+          "position": [
+            -1.14,
+            0.7,
+            2
+          ],
+          "target": [
+            -1.13,
+            0.91,
+            2
+          ],
+          "fixed_handles": [
+            "CAND-POST-SALTWIND::RESULT_LOGGIA"
+          ],
+          "source_purpose": "Public loggia historical labels; no archive artifact shown without provenance.",
+          "empty_reference_prompt": "Internal empty concept plate only. A long windward escarpment of coastal limestone steps, sheltered arcade and exposed terraces; the sea horizon and vertical ascent are permanent visual signatures, not an interchangeable bowl. Public loggia historical labels; no archive artifact shown without provenance. Salt-white stone, blue-grey marine haze and shaded arcade; wind direction consistent. No unprotected cliff edge, invented wind measurements or arbitrary challenge replacement. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "SS-TRIAL-04",
+          "position": [
+            -0.85,
+            0.68,
+            3
+          ],
+          "target": [
+            0,
+            0.05,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-SALTWIND::STAIR_LANES",
+            "CAND-POST-SALTWIND::UPPER_COURSE_TURNOUT"
+          ],
+          "source_purpose": "Profile of paired ascent lanes and upper turnout; keep barrier and both actors visible after eligibility.",
+          "empty_reference_prompt": "Internal empty concept plate only. A long windward escarpment of coastal limestone steps, sheltered arcade and exposed terraces; the sea horizon and vertical ascent are permanent visual signatures, not an interchangeable bowl. Profile of paired ascent lanes and upper turnout; keep barrier and both actors visible after eligibility. Salt-white stone, blue-grey marine haze and shaded arcade; wind direction consistent. No unprotected cliff edge, invented wind measurements or arbitrary challenge replacement. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "SS-FINISH-05",
+          "position": [
+            0.91,
+            0.84,
+            3
+          ],
+          "target": [
+            0,
+            0.59,
+            2
+          ],
+          "fixed_handles": [
+            "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+            "CAND-POST-SALTWIND::WINDWARD_PARAPET"
+          ],
+          "source_purpose": "Protected finish court with consistent coastal horizon; no outcome pre-lock.",
+          "empty_reference_prompt": "Internal empty concept plate only. A long windward escarpment of coastal limestone steps, sheltered arcade and exposed terraces; the sea horizon and vertical ascent are permanent visual signatures, not an interchangeable bowl. Protected finish court with consistent coastal horizon; no outcome pre-lock. Salt-white stone, blue-grey marine haze and shaded arcade; wind direction consistent. No unprotected cliff edge, invented wind measurements or arbitrary challenge replacement. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        }
+      ],
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "WORLD_TECH_POLICY",
+        "INDEPENDENT_VISUAL_QA"
+      ],
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-BW",
+      "name": "Breakwater Grounds",
+      "week": 15,
+      "node_id": "BREAKWATER_GROUNDS",
+      "venue_id": "CAND-POST-BREAKWATER",
+      "source_path": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+      "source_git_blob": "394f1d7411d4512d68619adb4e776f87d6ba8dd2",
+      "status": "INTERNAL_PREVIS_NO_APPROVED_REFERENCE_BYTES",
+      "architecture": {
+        "architecture": "A harbor carved into a fortified maritime arena: two raised stone quays enclose a controlled basin, with a dry convergence court at the inland end. The horizon is low and horizontal; water moves while the masonry remains fixed.",
+        "environment": "Southern Inner Sea Littoral, maritime wind and delta sediment. Sea level and surge determine whether the isolated competition basin is usable; it is never an open-sea fighting course.",
+        "contrast": "Waterline reflections, massive seawall and low broad silhouette, unlike the vertical quarry or cliff stairs."
+      },
+      "axis": {
+        "longitudinal": "south_to_north_schematic",
+        "opposing_gates": [
+          "west_side",
+          "east_side"
+        ]
+      },
+      "stage_positions": [
+        {
+          "name": "opening",
+          "A": [
+            -0.68,
+            -0.52
+          ],
+          "B": [
+            0.68,
+            -0.52
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "counterpressure",
+          "A": [
+            -0.43,
+            0.06
+          ],
+          "B": [
+            0.43,
+            0.06
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "decisive",
+          "A": [
+            -0.13,
+            0.59
+          ],
+          "B": [
+            0.13,
+            0.59
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        }
+      ],
+      "materials": {
+        "permanent": [
+          "salt-dark tideproof stone",
+          "weathered pale quay coping",
+          "water-reflected light"
+        ],
+        "replaceable": [
+          "repairable baffles and neutral markers"
+        ],
+        "conditional": [
+          "Modern broadcast and stage apparatus only under ratified World/Tech and era approval."
+        ],
+        "forbidden": [
+          "Unapproved destruction or geographic relocation",
+          "Real structural specifications or fabricated historical chronology",
+          "Unapproved tech or irreversible injury/death"
+        ]
+      },
+      "environmental_states": [
+        {
+          "condition": "CONTROLLED_TIDAL_WINDOW",
+          "observable": "Calm basin, reflected light, visible water level and dry quays.",
+          "action": "Inspect actual conditions and equal lanes before eligible use."
+        },
+        {
+          "condition": "RECENT_RAIN",
+          "observable": "Wet stone, drainage discharge and damp rig surfaces.",
+          "action": "HOLD until footing and water-rescue review; no automatic draw substitution."
+        },
+        {
+          "condition": "UNSAFE_TIDE_OR_SURGE",
+          "observable": "Closed basin, guards at gates, waves outside seawall.",
+          "action": "HOLD entire water challenge; no open-sea contest or unauthorized relocation."
+        }
+      ],
+      "visual_signature": "Tide-dark masonry, pale quay coping and reflected water.",
+      "ambient_sound": "Contained water movement and distant surf.",
+      "stage_visuals": {
+        "opening": "Raised promenade shows contained basin, paired quays and inland dry court.",
+        "counterpressure": "Matched water-to-dry transitions only if actual approved draw requires water; otherwise approved dry configuration.",
+        "decisive": "Dry convergence court and north harbor steps; rescue route remains isolated."
+      },
+      "negative_rules": "No open sea trial, actual harbor-gate manipulation, unsafe tide or use of rescue path as shortcut.",
+      "landmark_handles": [
+        "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+        "CAND-POST-BREAKWATER::RAISED_QUAY",
+        "CAND-POST-BREAKWATER::BAFFLE_PLATFORM",
+        "CAND-POST-BREAKWATER::DRY_COURT",
+        "CAND-POST-BREAKWATER::SEAWALL_INNER_LANE",
+        "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS",
+        "CAND-POST-BREAKWATER::DRY_RESCUE_ACCESS",
+        "CAND-POST-BREAKWATER::WEST_GATE",
+        "CAND-POST-BREAKWATER::EAST_GATE",
+        "CAND-POST-BREAKWATER::WEST_READY_ROOM",
+        "CAND-POST-BREAKWATER::EAST_READY_ROOM",
+        "CAND-POST-BREAKWATER::PUBLIC_PROMENADE",
+        "CAND-POST-BREAKWATER::SPECTATOR_GALLERY",
+        "CAND-POST-BREAKWATER::RESULT_LOGGIA",
+        "CAND-POST-BREAKWATER::HOSPITALITY_LODGE",
+        "CAND-POST-BREAKWATER::MEDIA_GALLERY",
+        "CAND-POST-BREAKWATER::SERVICE_YARD",
+        "CAND-POST-BREAKWATER::RECOVERY_BAY",
+        "CAND-POST-BREAKWATER::TIDE_CONTROL_STATION",
+        "CAND-POST-BREAKWATER::OUTER_SEAWALL",
+        "CAND-POST-BREAKWATER::HISTORY_RECESS"
+      ],
+      "history_bindings": [
+        {
+          "fixture_id": "HIST-POST-2021-QF-3",
+          "year": 2021,
+          "trace_id": "TRACE-HIST-POST-2021-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::SEAWALL_INNER_LANE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2022-QF-3",
+          "year": 2022,
+          "trace_id": "TRACE-HIST-POST-2022-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2023-QF-3",
+          "year": 2023,
+          "trace_id": "TRACE-HIST-POST-2023-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::DRY_RESCUE_ACCESS",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2024-QF-3",
+          "year": 2024,
+          "trace_id": "TRACE-HIST-POST-2024-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::SEAWALL_INNER_LANE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2025-QF-3",
+          "year": 2025,
+          "trace_id": "TRACE-HIST-POST-2025-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        }
+      ],
+      "camera_boards": [
+        {
+          "shot_id": "BW-ESTABLISH-01",
+          "position": [
+            -1.11,
+            0.1,
+            3
+          ],
+          "target": [
+            0,
+            -0.25,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+            "CAND-POST-BREAKWATER::RAISED_QUAY",
+            "CAND-POST-BREAKWATER::DRY_COURT"
+          ],
+          "source_purpose": "Empty broad maritime basin and dry court from raised promenade.",
+          "empty_reference_prompt": "Internal empty concept plate only. A harbor carved into a fortified maritime arena: two raised stone quays enclose a controlled basin, with a dry convergence court at the inland end. The horizon is low and horizontal; water moves while the masonry remains fixed. Empty broad maritime basin and dry court from raised promenade. Tide-dark masonry, pale quay coping and reflected water. No open sea trial, actual harbor-gate manipulation, unsafe tide or use of rescue path as shortcut. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "BW-INTERIOR-02",
+          "position": [
+            -1.18,
+            -0.52,
+            2
+          ],
+          "target": [
+            -0.92,
+            -0.52,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-BREAKWATER::WEST_READY_ROOM",
+            "CAND-POST-BREAKWATER::WEST_GATE"
+          ],
+          "source_purpose": "Dry preparation chamber toward quay gate; equal reverse.",
+          "empty_reference_prompt": "Internal empty concept plate only. A harbor carved into a fortified maritime arena: two raised stone quays enclose a controlled basin, with a dry convergence court at the inland end. The horizon is low and horizontal; water moves while the masonry remains fixed. Dry preparation chamber toward quay gate; equal reverse. Tide-dark masonry, pale quay coping and reflected water. No open sea trial, actual harbor-gate manipulation, unsafe tide or use of rescue path as shortcut. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "BW-HISTORY-03",
+          "position": [
+            -1.25,
+            0.27,
+            3
+          ],
+          "target": [
+            -1.13,
+            0.27,
+            3
+          ],
+          "fixed_handles": [
+            "CAND-POST-BREAKWATER::HISTORY_RECESS"
+          ],
+          "source_purpose": "Public label recess; no unauthorized artifact.",
+          "empty_reference_prompt": "Internal empty concept plate only. A harbor carved into a fortified maritime arena: two raised stone quays enclose a controlled basin, with a dry convergence court at the inland end. The horizon is low and horizontal; water moves while the masonry remains fixed. Public label recess; no unauthorized artifact. Tide-dark masonry, pale quay coping and reflected water. No open sea trial, actual harbor-gate manipulation, unsafe tide or use of rescue path as shortcut. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "BW-TRIAL-04",
+          "position": [
+            -0.91,
+            0.62,
+            3
+          ],
+          "target": [
+            0,
+            0.06,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-BREAKWATER::RAISED_QUAY",
+            "CAND-POST-BREAKWATER::TIDE_GATED_BASIN"
+          ],
+          "source_purpose": "Both lanes and water transition in wide frame.",
+          "empty_reference_prompt": "Internal empty concept plate only. A harbor carved into a fortified maritime arena: two raised stone quays enclose a controlled basin, with a dry convergence court at the inland end. The horizon is low and horizontal; water moves while the masonry remains fixed. Both lanes and water transition in wide frame. Tide-dark masonry, pale quay coping and reflected water. No open sea trial, actual harbor-gate manipulation, unsafe tide or use of rescue path as shortcut. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "BW-FINISH-05",
+          "position": [
+            0.93,
+            0.85,
+            3
+          ],
+          "target": [
+            0,
+            0.62,
+            2
+          ],
+          "fixed_handles": [
+            "CAND-POST-BREAKWATER::DRY_COURT",
+            "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS"
+          ],
+          "source_purpose": "Dry court and sea horizon; no winner prelock.",
+          "empty_reference_prompt": "Internal empty concept plate only. A harbor carved into a fortified maritime arena: two raised stone quays enclose a controlled basin, with a dry convergence court at the inland end. The horizon is low and horizontal; water moves while the masonry remains fixed. Dry court and sea horizon; no winner prelock. Tide-dark masonry, pale quay coping and reflected water. No open sea trial, actual harbor-gate manipulation, unsafe tide or use of rescue path as shortcut. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        }
+      ],
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "WORLD_TECH_POLICY",
+        "INDEPENDENT_VISUAL_QA"
+      ],
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-CS",
+      "name": "Crown Stair",
+      "week": 16,
+      "node_id": "CROWN_STAIR",
+      "venue_id": "CAND-POST-CROWN-STAIR",
+      "source_path": "planning/postseason/architecture/CROWN_STAIR.architecture.proposal.json",
+      "source_git_blob": "904a652bd33c176c7db985e8819119fca16991f1",
+      "status": "INTERNAL_PREVIS_NO_APPROVED_REFERENCE_BYTES",
+      "architecture": {
+        "architecture": "A ceremonial ascent built into the northern protected ridge: a monumental axis, repeated landings, flanking covered galleries and a high crown court. The ascent is public spectacle but actual contact belongs on level protected platforms.",
+        "environment": "Protected northern upland stone with managed drainage, grade, echoes and wind exposure increasing near crest; no surveyed elevation or stair capacity.",
+        "contrast": "Long ascending processional silhouette with ancient arch and upper gate, not quarry terraces or cliff coast."
+      },
+      "axis": {
+        "longitudinal": "south_to_north_schematic",
+        "opposing_gates": [
+          "west_side",
+          "east_side"
+        ]
+      },
+      "stage_positions": [
+        {
+          "name": "opening",
+          "A": [
+            -0.68,
+            -0.52
+          ],
+          "B": [
+            0.68,
+            -0.52
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "counterpressure",
+          "A": [
+            -0.43,
+            0.06
+          ],
+          "B": [
+            0.43,
+            0.06
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "decisive",
+          "A": [
+            -0.13,
+            0.59
+          ],
+          "B": [
+            0.13,
+            0.59
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        }
+      ],
+      "materials": {
+        "permanent": [
+          "historic warm stone and worn stair nosings",
+          "dark replacement joints",
+          "ceremonial fabric"
+        ],
+        "replaceable": [
+          "removable neutral gate rig"
+        ],
+        "conditional": [
+          "Modern broadcast and stage apparatus only under ratified World/Tech and era approval."
+        ],
+        "forbidden": [
+          "Unapproved destruction or geographic relocation",
+          "Real structural specifications or fabricated historical chronology",
+          "Unapproved tech or irreversible injury/death"
+        ]
+      },
+      "environmental_states": [
+        {
+          "condition": "DRY_INSPECTED",
+          "observable": "Light catches stair risers, flags rise above crest, stone echoes.",
+          "action": "Inspect levels and both routes before use."
+        },
+        {
+          "condition": "RECENT_RAIN",
+          "observable": "Wet risers, runoff at protected channel, darker arch stone.",
+          "action": "HOLD until footing and drainage approved; no contact on slopes."
+        },
+        {
+          "condition": "STAIR_OR_RIG_FAILURE",
+          "observable": "Closed ascent and empty upper court.",
+          "action": "HOLD; level fallback only after approval under same fixed venue/draw rules."
+        }
+      ],
+      "visual_signature": "Warm historic stone, dark joints and restrained ceremonial cloth.",
+      "ambient_sound": "Footsteps echo along stone axis.",
+      "stage_visuals": {
+        "opening": "Lower processional court toward crest; retain gates and flanking galleries.",
+        "counterpressure": "Side-on paired ascent; contact only on protected level stations.",
+        "decisive": "High protected crest court beyond neutral gate; original masonry intact."
+      },
+      "negative_rules": "No wrestling on stairs, load on historic arch or invented royal privilege.",
+      "landmark_handles": [
+        "CAND-POST-CROWN-STAIR::LOWER_PROCESSIONAL_COURT",
+        "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+        "CAND-POST-CROWN-STAIR::PARALLEL_STAIR_LANES",
+        "CAND-POST-CROWN-STAIR::CROWN_GATE",
+        "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+        "CAND-POST-CROWN-STAIR::CEREMONIAL_EASTERN_ARCH",
+        "CAND-POST-CROWN-STAIR::WEST_GATE",
+        "CAND-POST-CROWN-STAIR::EAST_GATE",
+        "CAND-POST-CROWN-STAIR::WEST_READY_ROOM",
+        "CAND-POST-CROWN-STAIR::EAST_READY_ROOM",
+        "CAND-POST-CROWN-STAIR::MID_LEVEL_COURT",
+        "CAND-POST-CROWN-STAIR::CREST_COURT",
+        "CAND-POST-CROWN-STAIR::PUBLIC_ARCADE",
+        "CAND-POST-CROWN-STAIR::FLANK_GALLERY",
+        "CAND-POST-CROWN-STAIR::RESULT_COURT",
+        "CAND-POST-CROWN-STAIR::VIEWING_LODGE",
+        "CAND-POST-CROWN-STAIR::MEDIA_GALLERY",
+        "CAND-POST-CROWN-STAIR::SERVICE_YARD",
+        "CAND-POST-CROWN-STAIR::RECOVERY_BAY",
+        "CAND-POST-CROWN-STAIR::DRAINAGE_CHANNEL",
+        "CAND-POST-CROWN-STAIR::HISTORY_RECESS",
+        "CAND-POST-CROWN-STAIR::FOUNDING_MASONRY"
+      ],
+      "history_bindings": [
+        {
+          "fixture_id": "HIST-POST-2015-SF-1",
+          "year": 2015,
+          "trace_id": "TRACE-HIST-POST-2015-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2016-SF-1",
+          "year": 2016,
+          "trace_id": "TRACE-HIST-POST-2016-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2017-SF-1",
+          "year": 2017,
+          "trace_id": "TRACE-HIST-POST-2017-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2018-SF-1",
+          "year": 2018,
+          "trace_id": "TRACE-HIST-POST-2018-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2019-SF-1",
+          "year": 2019,
+          "trace_id": "TRACE-HIST-POST-2019-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2020-SF-1",
+          "year": 2020,
+          "trace_id": "TRACE-HIST-POST-2020-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::CEREMONIAL_EASTERN_ARCH",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2021-SF-1",
+          "year": 2021,
+          "trace_id": "TRACE-HIST-POST-2021-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::PROTECTED_JUDGE_PLATFORM",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2022-SF-1",
+          "year": 2022,
+          "trace_id": "TRACE-HIST-POST-2022-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2023-SF-1",
+          "year": 2023,
+          "trace_id": "TRACE-HIST-POST-2023-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2024-SF-1",
+          "year": 2024,
+          "trace_id": "TRACE-HIST-POST-2024-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2025-SF-1",
+          "year": 2025,
+          "trace_id": "TRACE-HIST-POST-2025-SF-1",
+          "feature_handle": "CAND-POST-CROWN-STAIR::UPPER_SCORING_LANDING",
+          "disposition": "ARCHIVED_PER_TRACE_KIND; DO NOT DEPICT ORIGINAL ONSITE",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        }
+      ],
+      "camera_boards": [
+        {
+          "shot_id": "CS-ESTABLISH-01",
+          "position": [
+            -1.1,
+            -0.6,
+            3
+          ],
+          "target": [
+            0,
+            0.62,
+            3
+          ],
+          "fixed_handles": [
+            "CAND-POST-CROWN-STAIR::LOWER_PROCESSIONAL_COURT",
+            "CAND-POST-CROWN-STAIR::CROWN_GATE",
+            "CAND-POST-CROWN-STAIR::CREST_COURT"
+          ],
+          "source_purpose": "Wide ascending axis with both gates and crest; no entrants.",
+          "empty_reference_prompt": "Internal empty concept plate only. A ceremonial ascent built into the northern protected ridge: a monumental axis, repeated landings, flanking covered galleries and a high crown court. The ascent is public spectacle but actual contact belongs on level protected platforms. Wide ascending axis with both gates and crest; no entrants. Warm historic stone, dark joints and restrained ceremonial cloth. No wrestling on stairs, load on historic arch or invented royal privilege. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "CS-INTERIOR-02",
+          "position": [
+            -1.18,
+            -0.52,
+            0
+          ],
+          "target": [
+            -0.92,
+            -0.52,
+            0
+          ],
+          "fixed_handles": [
+            "CAND-POST-CROWN-STAIR::WEST_READY_ROOM",
+            "CAND-POST-CROWN-STAIR::WEST_GATE"
+          ],
+          "source_purpose": "West robing chamber and threshold, equal east reverse.",
+          "empty_reference_prompt": "Internal empty concept plate only. A ceremonial ascent built into the northern protected ridge: a monumental axis, repeated landings, flanking covered galleries and a high crown court. The ascent is public spectacle but actual contact belongs on level protected platforms. West robing chamber and threshold, equal east reverse. Warm historic stone, dark joints and restrained ceremonial cloth. No wrestling on stairs, load on historic arch or invented royal privilege. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "CS-HISTORY-03",
+          "position": [
+            -1.22,
+            0.17,
+            2
+          ],
+          "target": [
+            -1.1,
+            0.17,
+            2
+          ],
+          "fixed_handles": [
+            "CAND-POST-CROWN-STAIR::HISTORY_RECESS"
+          ],
+          "source_purpose": "Public chronological semifinal record recess.",
+          "empty_reference_prompt": "Internal empty concept plate only. A ceremonial ascent built into the northern protected ridge: a monumental axis, repeated landings, flanking covered galleries and a high crown court. The ascent is public spectacle but actual contact belongs on level protected platforms. Public chronological semifinal record recess. Warm historic stone, dark joints and restrained ceremonial cloth. No wrestling on stairs, load on historic arch or invented royal privilege. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "CS-TRIAL-04",
+          "position": [
+            -0.9,
+            0.42,
+            3
+          ],
+          "target": [
+            0,
+            0.15,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-CROWN-STAIR::PARALLEL_STAIR_LANES",
+            "CAND-POST-CROWN-STAIR::MID_LEVEL_COURT"
+          ],
+          "source_purpose": "Lateral vertical progress and level counterplay, no staircase combat.",
+          "empty_reference_prompt": "Internal empty concept plate only. A ceremonial ascent built into the northern protected ridge: a monumental axis, repeated landings, flanking covered galleries and a high crown court. The ascent is public spectacle but actual contact belongs on level protected platforms. Lateral vertical progress and level counterplay, no staircase combat. Warm historic stone, dark joints and restrained ceremonial cloth. No wrestling on stairs, load on historic arch or invented royal privilege. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "CS-FINISH-05",
+          "position": [
+            0.98,
+            0.78,
+            3
+          ],
+          "target": [
+            0,
+            0.81,
+            3
+          ],
+          "fixed_handles": [
+            "CAND-POST-CROWN-STAIR::CROWN_GATE",
+            "CAND-POST-CROWN-STAIR::CREST_COURT"
+          ],
+          "source_purpose": "High protected court looking across neutral gate; result withheld.",
+          "empty_reference_prompt": "Internal empty concept plate only. A ceremonial ascent built into the northern protected ridge: a monumental axis, repeated landings, flanking covered galleries and a high crown court. The ascent is public spectacle but actual contact belongs on level protected platforms. High protected court looking across neutral gate; result withheld. Warm historic stone, dark joints and restrained ceremonial cloth. No wrestling on stairs, load on historic arch or invented royal privilege. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        }
+      ],
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "WORLD_TECH_POLICY",
+        "INDEPENDENT_VISUAL_QA"
+      ],
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-GS",
+      "name": "Grove of Standards",
+      "week": 16,
+      "node_id": "GROVE_STANDARDS",
+      "venue_id": "CAND-POST-GROVE",
+      "source_path": "planning/postseason/architecture/GROVE_STANDARDS.architecture.proposal.json",
+      "source_git_blob": "4e473a5a26c78dd39afe5b03531e5433198f24c3",
+      "status": "INTERNAL_PREVIS_NO_APPROVED_REFERENCE_BYTES",
+      "architecture": {
+        "architecture": "A living amphitheater organized around an old-growth canopy: narrow screened forest passages open into a quiet central standards clearing. Outer stone paths and removable barriers protect mature trees and roots; the forest is an environment, not a supernatural obstacle.",
+        "environment": "Sheltered central grove influenced by wet maritime weather; canopy shades the ground, root runoff and soft footing govern access. No tree species, age or area measured.",
+        "contrast": "Organic asymmetrical canopy and dappled light with low stone paths, not engineered vertical cliff or imperial oval."
+      },
+      "axis": {
+        "longitudinal": "south_to_north_schematic",
+        "opposing_gates": [
+          "west_side",
+          "east_side"
+        ]
+      },
+      "stage_positions": [
+        {
+          "name": "opening",
+          "A": [
+            -0.68,
+            -0.52
+          ],
+          "B": [
+            0.68,
+            -0.52
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "counterpressure",
+          "A": [
+            -0.43,
+            0.06
+          ],
+          "B": [
+            0.43,
+            0.06
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "decisive",
+          "A": [
+            -0.13,
+            0.59
+          ],
+          "B": [
+            0.13,
+            0.59
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        }
+      ],
+      "materials": {
+        "permanent": [
+          "old tree canopy and protected roots",
+          "reinforced earth and low weathered stone",
+          "muted cloth standards"
+        ],
+        "replaceable": [
+          "removable neutral barriers"
+        ],
+        "conditional": [
+          "Modern broadcast and stage apparatus only under ratified World/Tech and era approval."
+        ],
+        "forbidden": [
+          "Unapproved destruction or geographic relocation",
+          "Real structural specifications or fabricated historical chronology",
+          "Unapproved tech or irreversible injury/death"
+        ]
+      },
+      "environmental_states": [
+        {
+          "condition": "DRY_CANOPY",
+          "observable": "Dappled shadows, muffled footsteps and visible standards.",
+          "action": "Inspect roots and surface; neutral sightlines and clue parity."
+        },
+        {
+          "condition": "SATURATED_GROUND",
+          "observable": "Dark soil, damp turf and pooling at boundary.",
+          "action": "HOLD affected routes until inspected; no rut creation or root trench."
+        },
+        {
+          "condition": "HIGH_FIRE_OR_TREE_RISK",
+          "observable": "Closed lanes, quiet inspection and no hazardous effect.",
+          "action": "HOLD impacted challenges; no smoke, fire or projectiles under unsafe conditions."
+        }
+      ],
+      "visual_signature": "Muted greens, reinforced earth, old canopy and dappled light.",
+      "ambient_sound": "Leaves, soft footsteps and quiet crowd.",
+      "stage_visuals": {
+        "opening": "Canopy-framed clearing and low stone paths; paired entrances.",
+        "counterpressure": "Eye-level matched sightlines through removable partitions; protected roots unchanged.",
+        "decisive": "Open standards clearing, both protagonists acting personally."
+      },
+      "negative_rules": "No tree-mounted rigs, root damage, unapproved markers, hazardous smoke or fire.",
+      "landmark_handles": [
+        "CAND-POST-GROVE::CANOPY_RING",
+        "CAND-POST-GROVE::STANDARD_CLEARING",
+        "CAND-POST-GROVE::ROOT_EXCLUSION_EDGE",
+        "CAND-POST-GROVE::OUTER_FOREST_LANES",
+        "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+        "CAND-POST-GROVE::OUTER_STANDARD_COURT",
+        "CAND-POST-GROVE::STONE_SPECTATOR_PATH",
+        "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE",
+        "CAND-POST-GROVE::WEST_GATE",
+        "CAND-POST-GROVE::EAST_GATE",
+        "CAND-POST-GROVE::WEST_READY_ROOM",
+        "CAND-POST-GROVE::EAST_READY_ROOM",
+        "CAND-POST-GROVE::PUBLIC_PATH",
+        "CAND-POST-GROVE::RESULT_GLADE",
+        "CAND-POST-GROVE::VIEWING_LODGE",
+        "CAND-POST-GROVE::MEDIA_GALLERY",
+        "CAND-POST-GROVE::SERVICE_YARD",
+        "CAND-POST-GROVE::RECOVERY_BAY",
+        "CAND-POST-GROVE::RUNOFF_CHANNEL",
+        "CAND-POST-GROVE::MARSHAL_STATION",
+        "CAND-POST-GROVE::HISTORY_RECESS"
+      ],
+      "history_bindings": [
+        {
+          "fixture_id": "HIST-POST-2015-SF-2",
+          "year": 2015,
+          "trace_id": "TRACE-HIST-POST-2015-SF-2",
+          "feature_handle": "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2016-SF-2",
+          "year": 2016,
+          "trace_id": "TRACE-HIST-POST-2016-SF-2",
+          "feature_handle": "CAND-POST-GROVE::OUTER_STANDARD_COURT",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2017-SF-2",
+          "year": 2017,
+          "trace_id": "TRACE-HIST-POST-2017-SF-2",
+          "feature_handle": "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2018-SF-2",
+          "year": 2018,
+          "trace_id": "TRACE-HIST-POST-2018-SF-2",
+          "feature_handle": "CAND-POST-GROVE::STONE_SPECTATOR_PATH",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2019-SF-2",
+          "year": 2019,
+          "trace_id": "TRACE-HIST-POST-2019-SF-2",
+          "feature_handle": "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2020-SF-2",
+          "year": 2020,
+          "trace_id": "TRACE-HIST-POST-2020-SF-2",
+          "feature_handle": "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2021-SF-2",
+          "year": 2021,
+          "trace_id": "TRACE-HIST-POST-2021-SF-2",
+          "feature_handle": "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2022-SF-2",
+          "year": 2022,
+          "trace_id": "TRACE-HIST-POST-2022-SF-2",
+          "feature_handle": "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2023-SF-2",
+          "year": 2023,
+          "trace_id": "TRACE-HIST-POST-2023-SF-2",
+          "feature_handle": "CAND-POST-GROVE::STONE_SPECTATOR_PATH",
+          "disposition": "ARCHIVED_PER_TRACE_KIND; DO NOT DEPICT ORIGINAL ONSITE",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2024-SF-2",
+          "year": 2024,
+          "trace_id": "TRACE-HIST-POST-2024-SF-2",
+          "feature_handle": "CAND-POST-GROVE::STONE_SPECTATOR_PATH",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2025-SF-2",
+          "year": 2025,
+          "trace_id": "TRACE-HIST-POST-2025-SF-2",
+          "feature_handle": "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        }
+      ],
+      "camera_boards": [
+        {
+          "shot_id": "GS-ESTABLISH-01",
+          "position": [
+            -1.16,
+            0.05,
+            3
+          ],
+          "target": [
+            0,
+            0.59,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-GROVE::CANOPY_RING",
+            "CAND-POST-GROVE::STANDARD_CLEARING",
+            "CAND-POST-GROVE::ROOT_EXCLUSION_EDGE"
+          ],
+          "source_purpose": "Empty canopy-framed arena and standards clearing; roots protected.",
+          "empty_reference_prompt": "Internal empty concept plate only. A living amphitheater organized around an old-growth canopy: narrow screened forest passages open into a quiet central standards clearing. Outer stone paths and removable barriers protect mature trees and roots; the forest is an environment, not a supernatural obstacle. Empty canopy-framed arena and standards clearing; roots protected. Muted greens, reinforced earth, old canopy and dappled light. No tree-mounted rigs, root damage, unapproved markers, hazardous smoke or fire. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "GS-INTERIOR-02",
+          "position": [
+            -1.18,
+            -0.52,
+            1
+          ],
+          "target": [
+            -0.92,
+            -0.52,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-GROVE::WEST_READY_ROOM",
+            "CAND-POST-GROVE::WEST_GATE"
+          ],
+          "source_purpose": "Low quiet preparation room and woodland gate.",
+          "empty_reference_prompt": "Internal empty concept plate only. A living amphitheater organized around an old-growth canopy: narrow screened forest passages open into a quiet central standards clearing. Outer stone paths and removable barriers protect mature trees and roots; the forest is an environment, not a supernatural obstacle. Low quiet preparation room and woodland gate. Muted greens, reinforced earth, old canopy and dappled light. No tree-mounted rigs, root damage, unapproved markers, hazardous smoke or fire. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "GS-HISTORY-03",
+          "position": [
+            -1.23,
+            0.15,
+            2
+          ],
+          "target": [
+            -1.08,
+            0.15,
+            2
+          ],
+          "fixed_handles": [
+            "CAND-POST-GROVE::HISTORY_RECESS",
+            "CAND-POST-GROVE::STONE_SPECTATOR_PATH"
+          ],
+          "source_purpose": "Public record recess and damp stone; no invented artifact.",
+          "empty_reference_prompt": "Internal empty concept plate only. A living amphitheater organized around an old-growth canopy: narrow screened forest passages open into a quiet central standards clearing. Outer stone paths and removable barriers protect mature trees and roots; the forest is an environment, not a supernatural obstacle. Public record recess and damp stone; no invented artifact. Muted greens, reinforced earth, old canopy and dappled light. No tree-mounted rigs, root damage, unapproved markers, hazardous smoke or fire. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "GS-TRIAL-04",
+          "position": [
+            -0.88,
+            0.2,
+            3
+          ],
+          "target": [
+            0,
+            0.03,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-GROVE::OUTER_FOREST_LANES",
+            "CAND-POST-GROVE::SHELTERED_MARKER_TERRACE"
+          ],
+          "source_purpose": "Opposing forest lanes framed by removable partitions; no hidden camera in private space.",
+          "empty_reference_prompt": "Internal empty concept plate only. A living amphitheater organized around an old-growth canopy: narrow screened forest passages open into a quiet central standards clearing. Outer stone paths and removable barriers protect mature trees and roots; the forest is an environment, not a supernatural obstacle. Opposing forest lanes framed by removable partitions; no hidden camera in private space. Muted greens, reinforced earth, old canopy and dappled light. No tree-mounted rigs, root damage, unapproved markers, hazardous smoke or fire. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "GS-FINISH-05",
+          "position": [
+            0.95,
+            0.83,
+            3
+          ],
+          "target": [
+            0,
+            0.59,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-GROVE::STANDARD_CLEARING",
+            "CAND-POST-GROVE::FOREST_EDGE_BOUNDARY"
+          ],
+          "source_purpose": "Wide protected clearing with canopy, matched to preceding light.",
+          "empty_reference_prompt": "Internal empty concept plate only. A living amphitheater organized around an old-growth canopy: narrow screened forest passages open into a quiet central standards clearing. Outer stone paths and removable barriers protect mature trees and roots; the forest is an environment, not a supernatural obstacle. Wide protected clearing with canopy, matched to preceding light. Muted greens, reinforced earth, old canopy and dappled light. No tree-mounted rigs, root damage, unapproved markers, hazardous smoke or fire. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        }
+      ],
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "WORLD_TECH_POLICY",
+        "INDEPENDENT_VISUAL_QA"
+      ],
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-LF",
+      "name": "The Last Field",
+      "week": 17,
+      "node_id": "LAST_FIELD",
+      "venue_id": "CAND-POST-LAST-FIELD",
+      "source_path": "planning/postseason/architecture/LAST_FIELD.architecture.proposal.json",
+      "source_git_blob": "cda3164b370da1a60d049db6ed2d1a3cbebad8bb",
+      "status": "INTERNAL_PREVIS_NO_APPROVED_REFERENCE_BYTES",
+      "architecture": {
+        "architecture": "The island's permanent championship oval, built around the same founding twin gates and field orientation reconstructed since 2015. Later stone galleries and proposed modern suites surround, never replace, the protected original oval.",
+        "environment": "Central rocky upland, maintained level turf and controlled drainage; open air with separate sheltered galleries. Stage infill can change but protected stone and orientation cannot.",
+        "contrast": "Symmetrical ceremonial oval with full-scale adaptable challenge floor, singular historical prestige and protected championship-only reveal."
+      },
+      "axis": {
+        "longitudinal": "south_to_north_schematic",
+        "opposing_gates": [
+          "west_side",
+          "east_side"
+        ]
+      },
+      "stage_positions": [
+        {
+          "name": "opening",
+          "A": [
+            -0.68,
+            -0.52
+          ],
+          "B": [
+            0.68,
+            -0.52
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "counterpressure",
+          "A": [
+            -0.43,
+            0.06
+          ],
+          "B": [
+            0.43,
+            0.06
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        },
+        {
+          "name": "decisive",
+          "A": [
+            -0.13,
+            0.59
+          ],
+          "B": [
+            0.13,
+            0.59
+          ],
+          "barrier_radius": 0.08,
+          "contest_ring": 0.87
+        }
+      ],
+      "materials": {
+        "permanent": [
+          "original weathered stone gates and oval",
+          "maintained turf and removable stage inserts",
+          "later neutral galleries"
+        ],
+        "replaceable": [
+          "subdued championship fabric"
+        ],
+        "conditional": [
+          "Modern broadcast and stage apparatus only under ratified World/Tech and era approval."
+        ],
+        "forbidden": [
+          "Unapproved destruction or geographic relocation",
+          "Real structural specifications or fabricated historical chronology",
+          "Unapproved tech or irreversible injury/death"
+        ]
+      },
+      "environmental_states": [
+        {
+          "condition": "DRY_INSPECTED",
+          "observable": "Even level surface, founding stone and later galleries visually distinct.",
+          "action": "Inspect replaceable stage and protected foundations; championship only."
+        },
+        {
+          "condition": "RECENT_RAIN",
+          "observable": "Dark stone joints, runoff audible, maintained surface damp.",
+          "action": "HOLD until drainage and temporary surface cleared."
+        },
+        {
+          "condition": "FOUNDATION_OR_RIG_FAILURE",
+          "observable": "Original gates closed, empty oval, separate crew inspection.",
+          "action": "HOLD event; no destruction, unauthorized alteration or venue substitution."
+        }
+      ],
+      "visual_signature": "Founding stone, maintained turf, later neutral galleries; era approval required.",
+      "ambient_sound": "Open-air ambience after approval; herald fallback.",
+      "stage_visuals": {
+        "opening": "Internal-only symmetrical oval and founding twin gates.",
+        "counterpressure": "Both principal action positions on replaceable infill; permanent foundation untouched.",
+        "decisive": "Protected decisive court and certification dais, winner held until source result."
+      },
+      "negative_rules": "No early reveal, destruction of founding fabric, speculative Belt holder, invented memorial date or unratified electronics.",
+      "landmark_handles": [
+        "CAND-POST-LAST-FIELD::WEST_FINALIST_GATE",
+        "CAND-POST-LAST-FIELD::EAST_FINALIST_GATE",
+        "CAND-POST-LAST-FIELD::SACRIFICIAL_STAGE_INFILL",
+        "CAND-POST-LAST-FIELD::CERTIFICATION_DAIS",
+        "CAND-POST-LAST-FIELD::CHAMPIONSHIP_ARCADE",
+        "CAND-POST-LAST-FIELD::OVAL_OUTER_RING",
+        "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+        "CAND-POST-LAST-FIELD::WEST_GATE_THRESHOLD",
+        "CAND-POST-LAST-FIELD::NORTHERN_PERIMETER_STONE",
+        "CAND-POST-LAST-FIELD::WEST_READY_ROOM",
+        "CAND-POST-LAST-FIELD::EAST_READY_ROOM",
+        "CAND-POST-LAST-FIELD::DECISIVE_COURT",
+        "CAND-POST-LAST-FIELD::PUBLIC_CONCOURSE",
+        "CAND-POST-LAST-FIELD::FOUNDING_TERRACES",
+        "CAND-POST-LAST-FIELD::RESULT_LOGGIA",
+        "CAND-POST-LAST-FIELD::VIEWING_ARCADE",
+        "CAND-POST-LAST-FIELD::MEDIA_GALLERY",
+        "CAND-POST-LAST-FIELD::SERVICE_YARD",
+        "CAND-POST-LAST-FIELD::RECOVERY_BAY",
+        "CAND-POST-LAST-FIELD::DRAINAGE_CUT",
+        "CAND-POST-LAST-FIELD::FOUNDING_OVAL",
+        "CAND-POST-LAST-FIELD::REMEMBRANCE_THRESHOLD"
+      ],
+      "history_bindings": [
+        {
+          "fixture_id": "HIST-POST-2015-FINAL-1",
+          "year": 2015,
+          "trace_id": "TRACE-HIST-POST-2015-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::OVAL_OUTER_RING",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2016-FINAL-1",
+          "year": 2016,
+          "trace_id": "TRACE-HIST-POST-2016-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2017-FINAL-1",
+          "year": 2017,
+          "trace_id": "TRACE-HIST-POST-2017-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2018-FINAL-1",
+          "year": 2018,
+          "trace_id": "TRACE-HIST-POST-2018-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::WEST_GATE_THRESHOLD",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2019-FINAL-1",
+          "year": 2019,
+          "trace_id": "TRACE-HIST-POST-2019-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::OVAL_OUTER_RING",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2020-FINAL-1",
+          "year": 2020,
+          "trace_id": "TRACE-HIST-POST-2020-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2021-FINAL-1",
+          "year": 2021,
+          "trace_id": "TRACE-HIST-POST-2021-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::WEST_GATE_THRESHOLD",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2022-FINAL-1",
+          "year": 2022,
+          "trace_id": "TRACE-HIST-POST-2022-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::NORTHERN_PERIMETER_STONE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2023-FINAL-1",
+          "year": 2023,
+          "trace_id": "TRACE-HIST-POST-2023-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::WEST_GATE_THRESHOLD",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2024-FINAL-1",
+          "year": 2024,
+          "trace_id": "TRACE-HIST-POST-2024-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::NORTHERN_PERIMETER_STONE",
+          "disposition": "PRESERVATION_OR_ARCHIVE_UNRESOLVED; DO NOT DEPICT ORIGINAL WITHOUT APPROVAL",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        },
+        {
+          "fixture_id": "HIST-POST-2025-FINAL-1",
+          "year": 2025,
+          "trace_id": "TRACE-HIST-POST-2025-FINAL-1",
+          "feature_handle": "CAND-POST-LAST-FIELD::SEALED_STAGE_RIG_FOUNDATION",
+          "disposition": "PROTECTED_INLAY_PER_SCREENPLAY_PROPOSAL; NOT PROMOTED",
+          "visual_permission": "HOLD_APPROVED_TRACE_DISPOSITION"
+        }
+      ],
+      "camera_boards": [
+        {
+          "shot_id": "LF-ESTABLISH-01",
+          "position": [
+            -1.12,
+            -0.2,
+            3
+          ],
+          "target": [
+            0,
+            0.25,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-LAST-FIELD::WEST_FINALIST_GATE",
+            "CAND-POST-LAST-FIELD::EAST_FINALIST_GATE",
+            "CAND-POST-LAST-FIELD::FOUNDING_TERRACES"
+          ],
+          "source_purpose": "Internal only: symmetrical empty oval and original twin gates; no early public reveal.",
+          "empty_reference_prompt": "Internal empty concept plate only. The island's permanent championship oval, built around the same founding twin gates and field orientation reconstructed since 2015. Later stone galleries and proposed modern suites surround, never replace, the protected original oval. Internal only: symmetrical empty oval and original twin gates; no early public reveal. Founding stone, maintained turf, later neutral galleries; era approval required. No early reveal, destruction of founding fabric, speculative Belt holder, invented memorial date or unratified electronics. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "LF-INTERIOR-02",
+          "position": [
+            -1.19,
+            -0.52,
+            1
+          ],
+          "target": [
+            -0.92,
+            -0.52,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-LAST-FIELD::WEST_READY_ROOM",
+            "CAND-POST-LAST-FIELD::WEST_FINALIST_GATE"
+          ],
+          "source_purpose": "Private chamber looking toward original west gate; mirrored east.",
+          "empty_reference_prompt": "Internal empty concept plate only. The island's permanent championship oval, built around the same founding twin gates and field orientation reconstructed since 2015. Later stone galleries and proposed modern suites surround, never replace, the protected original oval. Private chamber looking toward original west gate; mirrored east. Founding stone, maintained turf, later neutral galleries; era approval required. No early reveal, destruction of founding fabric, speculative Belt holder, invented memorial date or unratified electronics. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "LF-HISTORY-03",
+          "position": [
+            -1.17,
+            0.32,
+            2
+          ],
+          "target": [
+            -1.03,
+            0.32,
+            2
+          ],
+          "fixed_handles": [
+            "CAND-POST-LAST-FIELD::CHAMPIONSHIP_ARCADE"
+          ],
+          "source_purpose": "Protected arcade with time-cutoff champion record labels, only under reveal gate.",
+          "empty_reference_prompt": "Internal empty concept plate only. The island's permanent championship oval, built around the same founding twin gates and field orientation reconstructed since 2015. Later stone galleries and proposed modern suites surround, never replace, the protected original oval. Protected arcade with time-cutoff champion record labels, only under reveal gate. Founding stone, maintained turf, later neutral galleries; era approval required. No early reveal, destruction of founding fabric, speculative Belt holder, invented memorial date or unratified electronics. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "LF-TRIAL-04",
+          "position": [
+            -0.91,
+            0.55,
+            2
+          ],
+          "target": [
+            0,
+            0.02,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-LAST-FIELD::SACRIFICIAL_STAGE_INFILL",
+            "CAND-POST-LAST-FIELD::OVAL_OUTER_RING"
+          ],
+          "source_purpose": "Wide level replaceable stage with both protagonists after eligibility.",
+          "empty_reference_prompt": "Internal empty concept plate only. The island's permanent championship oval, built around the same founding twin gates and field orientation reconstructed since 2015. Later stone galleries and proposed modern suites surround, never replace, the protected original oval. Wide level replaceable stage with both protagonists after eligibility. Founding stone, maintained turf, later neutral galleries; era approval required. No early reveal, destruction of founding fabric, speculative Belt holder, invented memorial date or unratified electronics. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        },
+        {
+          "shot_id": "LF-FINISH-05",
+          "position": [
+            0.98,
+            0.82,
+            3
+          ],
+          "target": [
+            0,
+            0.59,
+            1
+          ],
+          "fixed_handles": [
+            "CAND-POST-LAST-FIELD::DECISIVE_COURT",
+            "CAND-POST-LAST-FIELD::CERTIFICATION_DAIS"
+          ],
+          "source_purpose": "Final court and protected dais; winner and award only after certified result.",
+          "empty_reference_prompt": "Internal empty concept plate only. The island's permanent championship oval, built around the same founding twin gates and field orientation reconstructed since 2015. Later stone galleries and proposed modern suites surround, never replace, the protected original oval. Final court and protected dais; winner and award only after certified result. Founding stone, maintained turf, later neutral galleries; era approval required. No early reveal, destruction of founding fabric, speculative Belt holder, invented memorial date or unratified electronics. No participants, named banners, chosen trial apparatus, scores or generated lettering. Historic fabric intact; source-approved materials only.",
+          "reference_bytes": null,
+          "render_eligible": false,
+          "publication_eligible": false
+        }
+      ],
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "WORLD_TECH_POLICY",
+        "INDEPENDENT_VISUAL_QA",
+        "FINALIST_AND_CHAMPIONSHIP_REVEAL_APPROVAL"
+      ],
+      "render_eligible": false,
+      "publication_eligible": false
+    }
+  ],
+  "support_boards": [
+    {
+      "reference_id": "POST-ENV-MAINLAND_PUBLIC_LITTORAL",
+      "node_id": "MAINLAND_PUBLIC_LITTORAL",
+      "feature_handle": "MAINLAND_PUBLIC_LITTORAL::ARRIVAL_PLAZA",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Stone road-to-shore plaza and covered queue.",
+      "civilization": "Neutral clerks and porters direct travelers.",
+      "memory": "Annual departure traditions; exact historical anchorage unknown.",
+      "composition": "Low road-to-shore view, covered queue and distant water, no owner flags.",
+      "reference_prompt": "Empty internal candidate. Neutral shore terrace: departure from the Commonwealth, not an owner-controlled border. Stone road-to-shore plaza and covered queue. Low road-to-shore view, covered queue and distant water, no owner flags. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-CAUSEWAY_OUTER_GATE",
+      "node_id": "CAUSEWAY_OUTER_GATE",
+      "feature_handle": "CAUSEWAY_OUTER_GATE::PUBLIC_GATE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Covered admission counter.",
+      "civilization": "Gatekeepers check credentials without private toll.",
+      "memory": "No specific historical arrivals assumed.",
+      "composition": "Oblique gatehouse threshold and separate queues; no generated notices.",
+      "reference_prompt": "Empty internal candidate. Neutral stone gatehouse: weather notices and separate queues. Covered admission counter. Oblique gatehouse threshold and separate queues; no generated notices. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-CAUSEWAY_RIDGE",
+      "node_id": "CAUSEWAY_RIDGE",
+      "feature_handle": "CAUSEWAY_RIDGE::PUBLIC_PROCESSION",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Raised crossing with proposed sheltered observation recesses.",
+      "civilization": "Authorized travelers and spectators; no combat.",
+      "memory": "Crossing history is candidate; no measured span.",
+      "composition": "Long lateral crossing silhouette; no identifiable Last Field reveal.",
+      "reference_prompt": "Empty internal candidate. Monumental exposed crossing toward the island skyline; not the abandoned trial. Raised crossing with proposed sheltered observation recesses. Long lateral crossing silhouette; no identifiable Last Field reveal. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-ISLAND_ENTRY_CHECK",
+      "node_id": "ISLAND_ENTRY_CHECK",
+      "feature_handle": "ISLAND_ENTRY_CHECK::ARRIVAL_HALL",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Covered hall with public wayfinding.",
+      "civilization": "Guests proceed toward commons.",
+      "memory": "Admission eligibility is not attendance.",
+      "composition": "Wide sheltered branching hall with neutral desks and no named entrant.",
+      "reference_prompt": "Empty internal candidate. First island interchange: eligibility changes which corridor is available. Covered hall with public wayfinding. Wide sheltered branching hall with neutral desks and no named entrant. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-HARBOR_RELIEF",
+      "node_id": "HARBOR_RELIEF",
+      "feature_handle": "HARBOR_RELIEF::FREIGHT_BERTH",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Sheltered quay separate from public crossing.",
+      "civilization": "Marine crew and porters.",
+      "memory": "No assumed shipment history.",
+      "composition": "Working dry quay separated from relief berth; no invented rescue or ferry departure.",
+      "reference_prompt": "Empty internal candidate. Sheltered northern working dock, distinct from beach and arena basin. Sheltered quay separate from public crossing. Working dry quay separated from relief berth; no invented rescue or ferry departure. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-BROADCAST_HQ",
+      "node_id": "BROADCAST_HQ",
+      "feature_handle": "BROADCAST_HQ::COMMENTARY_DESK",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Sheltered desk facing briefing boards.",
+      "civilization": "Commentators interpret verified results; herald fallback.",
+      "memory": "No invented early footage.",
+      "composition": "Acoustically sheltered desk, blank physical boards; modern graphics only out-of-world.",
+      "reference_prompt": "Empty internal candidate. Neutral reporting and score-registration building; modern technology remains conditional. Sheltered desk facing briefing boards. Acoustically sheltered desk, blank physical boards; modern graphics only out-of-world. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-TAILGATE_COMMONS",
+      "node_id": "TAILGATE_COMMONS",
+      "feature_handle": "TAILGATE_COMMONS::MARKET_COURT",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Open stone and earth commons with seasonal stalls.",
+      "civilization": "Neutral vendors and fans.",
+      "memory": "No invented contracts or vendor tenure.",
+      "composition": "Wide public gathering court, reversible seasonal stalls, separate wayfinding.",
+      "reference_prompt": "Empty internal candidate. Public festival court: market, gathering and stadium wayfinding; not an arena. Open stone and earth commons with seasonal stalls. Wide public gathering court, reversible seasonal stalls, separate wayfinding. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-LOSERS_BEACH",
+      "node_id": "LOSERS_BEACH",
+      "feature_handle": "LOSERS_BEACH::SHORE_PROMENADE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Dune-backed dry path and distant stadium outlook.",
+      "civilization": "Seasonal residents and permitted visitors.",
+      "memory": "Eligibility is not actual attendance.",
+      "composition": "Dune-backed modest shore, one shared resort, no assumed occupant.",
+      "reference_prompt": "Empty internal candidate. Bittersweet modest western shore, one shared seasonal resort with distant stadium views. Dune-backed dry path and distant stadium outlook. Dune-backed modest shore, one shared resort, no assumed occupant. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-BEACH_PAVILIONS",
+      "node_id": "BEACH_PAVILIONS",
+      "feature_handle": "BEACH_PAVILIONS::COMMON_TAVERN",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Low sheltered stone and timber room with shared tables.",
+      "civilization": "Neutral host and patrons; conversation without invented personal memory.",
+      "memory": "Existing handle; veteran anecdotes need evidence.",
+      "composition": "Warm communal timber/stone room, shared tables; no named bartender or habitual seat.",
+      "reference_prompt": "Empty internal candidate. Single resort social cluster: shared tavern, dining, temporary cabanas and quiet hotel wing. Low sheltered stone and timber room with shared tables. Warm communal timber/stone room, shared tables; no named bartender or habitual seat. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-CONTENDER_FORTRESS",
+      "node_id": "CONTENDER_FORTRESS",
+      "feature_handle": "CONTENDER_FORTRESS::QUALIFIER_CORRIDOR",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Secured internal spine with public-history alcoves.",
+      "civilization": "Verified qualifiers only.",
+      "memory": "67 qualifying records do not prove room assignments.",
+      "composition": "Restrained secure corridor, equivalent private thresholds and neutral record alcoves.",
+      "reference_prompt": "Empty internal candidate. Restrained neutral residence: shared record corridor, equal temporary chambers and escorted exits. Secured internal spine with public-history alcoves. Restrained secure corridor, equivalent private thresholds and neutral record alcoves. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-BYE_HOUSE",
+      "node_id": "BYE_HOUSE",
+      "feature_handle": "BYE_HOUSE::OBSERVATION_ROOM",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Sheltered public-report viewing room.",
+      "civilization": "No private rival surveillance.",
+      "memory": "No premature result or unauthorized media.",
+      "composition": "Quiet chamber with physical reporting board; no bye occupant or fictitious victory.",
+      "reference_prompt": "Empty internal candidate. Quiet protected annex for the earned bye, a place to wait rather than claim a victory. Sheltered public-report viewing room. Quiet chamber with physical reporting board; no bye occupant or fictitious victory. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-CHAMPIONS_WALK",
+      "node_id": "CHAMPIONS_WALK",
+      "feature_handle": "CHAMPIONS_WALK::SUCCESSION_CORRIDOR",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Processional gallery with year-indexed inscription positions.",
+      "civilization": "Visitors read historic team names, opponents and scores.",
+      "memory": "Existing handle; certified final cutoff.",
+      "composition": "Long chronological alcoves, reserved deterministic inscriptions; no final reveal.",
+      "reference_prompt": "Empty internal candidate. Chronological succession axis with eleven past victories; the 2026 record remains empty. Processional gallery with year-indexed inscription positions. Long chronological alcoves, reserved deterministic inscriptions; no final reveal. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-FARRELL_SANCTUARY",
+      "node_id": "FARRELL_SANCTUARY",
+      "feature_handle": "FARRELL_SANCTUARY::QUIET_APPROACH",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Controlled sheltered entry away from contest routes.",
+      "civilization": "Respectful authorized visitors.",
+      "memory": "Existing handle; no invented founding chronology.",
+      "composition": "Quiet stone threshold, no triumphalism, fabricated quotation or biography.",
+      "reference_prompt": "Empty internal candidate. Quiet protected remembrance, physically and editorially distinct from spectacle. Controlled sheltered entry away from contest routes. Quiet stone threshold, no triumphalism, fabricated quotation or biography. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-MUSEUM_TROPHY_HALL",
+      "node_id": "MUSEUM_TROPHY_HALL",
+      "feature_handle": "MUSEUM_TROPHY_HALL::TITLE_GALLERY",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Chronological public record gallery.",
+      "civilization": "Curators contextualize past champions.",
+      "memory": "11 title records, time cutoff; no assumed original trophy.",
+      "composition": "Gallery with blank label mounts; original artifacts and trophy appearance require evidence.",
+      "reference_prompt": "Empty internal candidate. Curated Contest history distinguishing certified sports records, reconstructed artifacts, remembrance and the Belt. Chronological public record gallery. Gallery with blank label mounts; original artifacts and trophy appearance require evidence. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-LAST_FIELD_SUITES",
+      "node_id": "LAST_FIELD_SUITES",
+      "feature_handle": "LAST_FIELD_SUITES::PRESS_BALCONY",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Separated approved field vantage.",
+      "civilization": "Credentialed press; tech restrictions.",
+      "memory": "Existing handle; no early release.",
+      "composition": "Internal-only neutral viewing area, no private preparation view; final reveal held.",
+      "reference_prompt": "Empty internal candidate. Later-era neutral hospitality overlooking final oval; never a private estate or residence. Separated approved field vantage. Internal-only neutral viewing area, no private preparation view; final reveal held. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA",
+        "FINALIST_AND_CHAMPIONSHIP_REVEAL_APPROVAL"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-UTILITY_PLANT",
+      "node_id": "UTILITY_PLANT",
+      "feature_handle": "UTILITY_PLANT::SERVICE_DISPATCH",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Controlled supply court.",
+      "civilization": "Neutral technicians support existing venues.",
+      "memory": "Actual maintenance records only.",
+      "composition": "Neutral maintenance yard, premodern storage, no unratified powered plant.",
+      "reference_prompt": "Empty internal candidate. Secluded southern service precinct for water, waste, maintenance and conditional energy. Controlled supply court. Neutral maintenance yard, premodern storage, no unratified powered plant. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    },
+    {
+      "reference_id": "POST-ENV-EMERGENCY_PIER",
+      "node_id": "EMERGENCY_PIER",
+      "feature_handle": "EMERGENCY_PIER::RELIEF_LANDING",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "physical": "Protected dock threshold; geometry unverified.",
+      "civilization": "Authorized emergency crews and evacuees.",
+      "memory": "No invented rescue.",
+      "composition": "Quiet protected secondary dock; no routine guest passage or fabricated evacuation.",
+      "reference_prompt": "Empty internal candidate. Secondary southern relief landing, not a normal travel shortcut. Protected dock threshold; geometry unverified. Quiet protected secondary dock; no routine guest passage or fabricated evacuation. No named people, fabricated records, unapproved historic artifacts or diegetic modern technology.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false,
+      "release_gates": [
+        "ATLAS_PROMOTION",
+        "APPROVED_ENVIRONMENT_REFERENCE_BYTES",
+        "INDEPENDENT_VISUAL_QA"
+      ]
+    }
+  ],
+  "subordinate_boards": [
+    {
+      "reference_id": "POST-ENV-CAND-POST-BRACKET-COURT",
+      "location_handle": "CAND-POST-BRACKET-COURT::CERTIFIED_DISPLAY",
+      "parent_node": "TAILGATE_COMMONS",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Covered record board and neutral audience sightline.",
+      "reference_prompt": "Empty internal study. Covered record board and neutral audience sightline. Registrar posts only source-certified progression. No named participant, score, medical condition or unapproved equipment. Parent access holds remain.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-CAND-POST-RECOVERY-HALL",
+      "location_handle": "CAND-POST-RECOVERY-HALL::RECEPTION",
+      "parent_node": "CONTENDER_FORTRESS",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Quiet controlled threshold.",
+      "reference_prompt": "Empty internal study. Quiet controlled threshold. Only authorized supervised care. No named participant, score, medical condition or unapproved equipment. Parent access holds remain.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-CAND-POST-RIG-WORKS",
+      "location_handle": "CAND-POST-RIG-WORKS::INSPECTION_BENCH",
+      "parent_node": "UTILITY_PLANT",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Protected workshop for removable apparatus.",
+      "reference_prompt": "Empty internal study. Protected workshop for removable apparatus. Technicians inspect approved modules. No named participant, score, medical condition or unapproved equipment. Parent access holds remain.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    }
+  ],
+  "heritage_boards": [
+    {
+      "reference_id": "POST-ENV-HERITAGE-OLD-RING",
+      "location_handle": "HERITAGE-OLD-RING::EXTERIOR_REFERENCE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Old stone circle, exterior viewing only.",
+      "reference_prompt": "Restricted exterior study only. Old stone circle, exterior viewing only. No official bracket appearances under Founder round law; repair record only. No active contest, visitor entry, invented damage incident or date.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-HERITAGE-VETERANS-YARD",
+      "location_handle": "HERITAGE-VETERANS-YARD::EXTERIOR_REFERENCE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Worn practice court and low banks.",
+      "reference_prompt": "Restricted exterior study only. Worn practice court and low banks. Retired practice fabric, no asserted official fixtures. No active contest, visitor entry, invented damage incident or date.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-HERITAGE-CAUSEWAY-TRIAL",
+      "location_handle": "HERITAGE-CAUSEWAY-TRIAL::EXTERIOR_REFERENCE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Isolated tidal piers apart from main causeway.",
+      "reference_prompt": "Restricted exterior study only. Isolated tidal piers apart from main causeway. Retired obstacle, no asserted verified playoff use. No active contest, visitor entry, invented damage incident or date.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-HERITAGE-POWDER-BERM",
+      "location_handle": "HERITAGE-POWDER-BERM::EXTERIOR_REFERENCE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Closed scarred tactical berm.",
+      "reference_prompt": "Restricted exterior study only. Closed scarred tactical berm. No exact blast history without approved event. No active contest, visitor entry, invented damage incident or date.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-HERITAGE-FLOODED-MAZE",
+      "location_handle": "HERITAGE-FLOODED-MAZE::EXTERIOR_REFERENCE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Low flooded masonry and brackish water.",
+      "reference_prompt": "Restricted exterior study only. Low flooded masonry and brackish water. Weather and vegetation reclaim retired route; dates unverified. No active contest, visitor entry, invented damage incident or date.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-HERITAGE-FALLEN-GALLERY",
+      "location_handle": "HERITAGE-FALLEN-GALLERY::EXTERIOR_REFERENCE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Closed ledge with old roof timber and masonry.",
+      "reference_prompt": "Restricted exterior study only. Closed ledge with old roof timber and masonry. Survey hold and documented repair history only. No active contest, visitor entry, invented damage incident or date.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-HERITAGE-RUSTED-OVAL",
+      "location_handle": "HERITAGE-RUSTED-OVAL::EXTERIOR_REFERENCE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Closed gravel circuit with weathered barriers.",
+      "reference_prompt": "Restricted exterior study only. Closed gravel circuit with weathered barriers. Do not backdate vehicle technology or assign unverified races. No active contest, visitor entry, invented damage incident or date.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-HERITAGE-ARCHERY-CRESCENT",
+      "location_handle": "HERITAGE-ARCHERY-CRESCENT::EXTERIOR_REFERENCE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Locked shuttered target range.",
+      "reference_prompt": "Restricted exterior study only. Locked shuttered target range. Retired mounts; date not confirmed. No active contest, visitor entry, invented damage incident or date.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    },
+    {
+      "reference_id": "POST-ENV-HERITAGE-PAINTBALL-FORT",
+      "location_handle": "HERITAGE-PAINTBALL-FORT::EXTERIOR_REFERENCE",
+      "source_path": "planning/postseason/architecture/INHABITED_PRECINCT.proposal.json",
+      "source_git_blob": "097b203e31ac7563a75cfe0c481fb35a04d880ed",
+      "composition": "Closed mock-fort walls and abandoned panels.",
+      "reference_prompt": "Restricted exterior study only. Closed mock-fort walls and abandoned panels. No unratified modern equipment or fabricated dates. No active contest, visitor entry, invented damage incident or date.",
+      "reference_bytes": null,
+      "render_eligible": false,
+      "publication_eligible": false
+    }
+  ],
+  "source_boundaries": {
+    "actual_rasters": 0,
+    "approved_reference_bytes": 0,
+    "world_writes": false,
+    "modern_diegetic": false,
+    "championship_public_reveal": false
+  }
+}
