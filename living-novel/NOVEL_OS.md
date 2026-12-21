@@ -1,4 +1,4 @@
-# Living Novel OS v0.1
+# Living Novel OS — operational orientation (v1.0 baseline)
 
 ## Purpose
 A repeatable, provenance-aware system for converting verified Pro Schemin' league history and live weekly events into a persistent secondary-world narrative.
@@ -22,6 +22,5 @@ verified_event -> significance_score -> fictional_interpretation -> consequence_
 Future results cannot be presumed. Establish desires, conflicts, debts, rivalries and institutions capable of producing coherent consequences under multiple future league outcomes.
 
 ## Current status
-PRE-PRODUCTION.
-Phase A Historical Archaeology initiated.
-Canonical manuscript production remains gated.
+The released [Novel OS v1.0](os/NOVEL_OS_V1_0_RELEASE.md) remains the operating baseline. Prologue and Chapters I–III are closed hard manuscript canon; Chapter IV is a soft candidate requiring exact-blob review. The Week 15.2 reconciliation is a candidate operational patch, not a new release. The verified regular-season record ends Week 14; Week 15.1 reader custody and Week 15.2 conditional preproduction are distinct. See [weekly evidence and custody register](weekly-ledger/2026_W01_W15_2_RECONCILIATION_V1.md), [continuation contract](whole-book/LIVE_NOVEL_CONTINUATION_CONTRACT_V1.md), and [review workshop](production/season-2026-catchup/REVIEW_AND_RESUME_2026-12-18.md). No future results, world-state mutation or canon promotion.
+

@@ -33,7 +33,7 @@ The selected manuscript uses that event to test Chapter III's distinction betwee
 
 Other Week 4 outcomes remain active Novel state through BANK / BACKGROUND routing rather than being forced into Chapter IV.
 
-Current score authority is `PROVISIONAL_FINAL / MORNING_REVALIDATION_REQUIRED` until ESPN/Flaim flips the matchup result state to DECIDED and the deterministic values are compared.
+Historical Week 4 provisional-final status was resolved by the October 14 provider-finality revalidation. Current evidence cutoff is W14, all 84 matchups provider-decided as of 2026-12-18; manuscript authority still closes at Chapter III. Chapter IV exact current blob differs from the reviewed historical candidate, and the revision remains a separate proposal. W15.1 historical reader custody and W15.2 conditional preproduction are not promotions.
 
 ## Anti-fork law
 
@@ -43,3 +43,12 @@ Current score authority is `PROVISIONAL_FINAL / MORNING_REVALIDATION_REQUIRED` u
 - Publication Manifest indexes authority; it does not create manuscript canon.
 - Week evidence enters through the live continuation contract and active causal-story gate.
 - no Week = Chapter shortcut.
+
+## Week 15.2 season catch-up candidate
+
+- [Evidence and Memo source coverage](../weekly-ledger/2026_W01_W15_2_RECONCILIATION_V1.md)
+- [Editorial review and resume board](../production/season-2026-catchup/REVIEW_AND_RESUME_2026-12-18.md)
+- [Revised Chapter IV candidate](../production/chapter-04/CHAPTER_04_REVISION_CANDIDATE_2026-12-18.md)
+- [Causal continuation draft](../production/season-2026-catchup/CAUSAL_CONTINUATION_DRAFT_2026-12-18.md)
+
+No canonical promotion, official draw or unplayed result.
