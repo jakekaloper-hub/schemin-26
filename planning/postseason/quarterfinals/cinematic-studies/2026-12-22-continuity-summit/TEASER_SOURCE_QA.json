@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-22 ET",
+  "scope": "P034/P035 newly drawn source studies only; final rendering held",
+  "predecessor": {
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/R1_READER_ASSEMBLY_WITH_SEMIFINAL_TEASERS.json",
+    "sha": "e4fc477878003c580af416a8e0453155e182886e"
+  },
+  "review_scope": "Actual SVG parsing and visual inspection of Inkscape-rendered development-board QA previews; specialist advisory lenses, not external attendance or final render approval",
+  "studies": [
+    {
+      "treatment_id": "P034-R2-CROWN-STAIR-TEASER",
+      "reader_position": 32,
+      "source_svg": "P034-R2-CROWN-STAIR-TEASER.svg",
+      "git_blob_sha": "279d7e8e514b328b2e1342d070b5d6fa59c885a6",
+      "sha256": "ff946754ef58ed77a71c8cf0290370586bdd47173b1c7259144f156ee0588dc3",
+      "board_geometry": [
+        1520,
+        1200
+      ],
+      "portrait_intent": [
+        1080,
+        1920
+      ],
+      "exact_print_copy_check": "PASS: all 8 strings ordered exactly; no extra copy inside portrait well",
+      "source_beats": [
+        "034A",
+        "034B",
+        "034C"
+      ],
+      "distinct_shot_check": "PASS, 3 distinct compositions, each separate clipped SVG region; technical wide board includes matching shot studies",
+      "reference_ids": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "reference_sha256": [
+        "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+        "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+      ],
+      "actual_mount_receipts": [],
+      "reference_note": "Reuse unchanged contract pins; stylized identity proxy uses established source traits. Exact source bytes not newly retrieved/rehash checked for teaser rendering. No likeness/native claim.",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "fixture": {
+        "season": 2026,
+        "week": 16,
+        "home_seed": 1,
+        "home": "His Majesty’s Blood",
+        "away_seed": 4,
+        "away": "Dr. Duckhook",
+        "outcome": "UNDECIDED"
+      },
+      "copy": [
+        "ROUND 1 PLAYOFFS",
+        "ROUND 2 PREVIEW",
+        "The Fourth Knock",
+        "CROWN STAIR",
+        "#1 His Majesty’s Blood",
+        "#4 Dr. Duckhook",
+        "2025 SEMIFINAL: The Immortal 152.20 — Dr. Duckhook 151.80",
+        "2026 WEEK 10: His Majesty’s Blood 208.76 — Dr. Duckhook 127.67"
+      ],
+      "qa_preview": "P034-R2-CROWN-STAIR-TEASER.qa-preview.png",
+      "status": "PREVIS_SOURCE_CREATED; HELD_FINAL_ART"
+    },
+    {
+      "treatment_id": "P035-R2-GROVE-TEASER",
+      "reader_position": 33,
+      "source_svg": "P035-R2-GROVE-TEASER.svg",
+      "git_blob_sha": "102f66eea5acffd324a7c78d67f07910d568c8ec",
+      "sha256": "27223d14d822a00b7fe2ca4e36dbd9daf5b580086def6d2efae1e9926bafa59c",
+      "board_geometry": [
+        1520,
+        1200
+      ],
+      "portrait_intent": [
+        1080,
+        1920
+      ],
+      "exact_print_copy_check": "PASS: all 7 strings ordered exactly; no extra copy inside portrait well",
+      "source_beats": [
+        "035A",
+        "035B",
+        "035C"
+      ],
+      "distinct_shot_check": "PASS, 3 distinct compositions, each separate clipped SVG region; technical wide board includes matching shot studies",
+      "reference_ids": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_sha256": [
+        "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+        "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "actual_mount_receipts": [],
+      "reference_note": "Reuse unchanged contract pins; stylized identity proxy uses established source traits. Exact source bytes not newly retrieved/rehash checked for teaser rendering. No likeness/native claim.",
+      "venue_candidate": "CAND-POST-GROVE",
+      "fixture": {
+        "season": 2026,
+        "week": 16,
+        "home_seed": 2,
+        "home": "Slob on my Dobb",
+        "away_seed": 3,
+        "away": "Three Dreaded Snake",
+        "outcome": "UNDECIDED"
+      },
+      "copy": [
+        "ROUND 1 PLAYOFFS",
+        "ROUND 2 PREVIEW",
+        "The Humble Pretender and the Points King",
+        "GROVE OF STANDARDS",
+        "#2 Slob on my Dobb · 2,261.71 PF",
+        "#3 Three Dreaded Snake · 1,864.54 PF",
+        "2015–2025: 1 of 11 regular-season PF leaders won the title."
+      ],
+      "qa_preview": "P035-R2-GROVE-TEASER.qa-preview.png",
+      "status": "PREVIS_SOURCE_CREATED; HELD_FINAL_ART"
+    }
+  ],
+  "status": "SOURCE_STUDIES_CREATED; independent draw and reference binding gates still open; no final PNG generation",
+  "specialist_review": [
+    {
+      "lens": "environment/location",
+      "finding": "Existing Crown Stair processional stair/crest court and Grove of Standards sheltered wooded clearing, standards and spectator protections; not promoted LOCs, actual arrival/route or official draw.",
+      "disposition": "PASS study-only"
+    },
+    {
+      "lens": "character/wardrobe",
+      "finding": "P034 hooded face concealed with luminous eyes and belt motif; Duckhook anthropomorphic white bucket hat and resting putter. P035 navy/red shoulder pads, glasses and dark handlebar, no UGA; Pitts three separated heads, one torso and two distinct feet, resting trident.",
+      "disposition": "PASS proxy morphology/attire; independent likeness check and exact appearance mount held"
+    },
+    {
+      "lens": "performance/choreography",
+      "finding": "Equal detached portrait poses, calm pre-match anticipation and no staged contact, result, violence, victory or new weapon use. Candidate staging summarized without actual access claim.",
+      "disposition": "PASS source staging only"
+    },
+    {
+      "lens": "camera/editorial",
+      "finding": "Single wide environment plus paired contrasting portrait studies, six non-identical shots across both. Tight crop chosen while Pitts remains full bipedal. Exact text preserved and historically dated context separate from undecided fixture. No fractional-week, page ID or technical notes inside portrait well.",
+      "disposition": "PASS source-only"
+    },
+    {
+      "lens": "color/lighting",
+      "finding": "Cold slate-blue stone, cool neutral fog and restrained olive wooded motifs; neutral color fields. Gold only belt/hardware and amber beak, not template palette.",
+      "disposition": "PASS previs, no native grade proof"
+    },
+    {
+      "lens": "typography/mobile",
+      "finding": "Measured exact copy against width, with P035 seed/PF lines sized independently, no panel overlap. Technical labels outside portrait. Both actual previews inspected after explicit clipping fix. Final mobile type QA still held.",
+      "disposition": "PASS development composition; final-art legibility pending"
+    },
+    {
+      "lens": "source pipeline/QA",
+      "finding": "Both SVGs parsed, valid XML, unique IDs, all contract beat groups present exactly once, exact visible source text 8/7 matches and three distinct portrait shot regions each. Git blobs and SHA256 recorded. No mutation of P001–P033, no renderer invocation or final art.",
+      "disposition": "PASS source checks; reviewer gate still pending"
+    }
+  ]
+}
