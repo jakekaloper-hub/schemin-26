@@ -28,3 +28,6 @@
 | P021-W6 | Public-safe aftermath hero sweat/scuff continuity; original acknowledgement/charm unchanged. Private authorized layout rebound with only those hero patch elements; exact private text and certified score subtree verified unchanged. |
 
 The original source artwork is stylized and limited by proxy geometry. Final independent QA should examine every actual generated character and contact shot for full morphology fidelity, proper selected gear and authentic attire, readable impact, accurate lettering, and mobile legibility before release. No final artwork generation authorized or performed.
+
+### Lead review follow-up
+P017 and P019 were additionally re-articulated from the pinned original actor shapes: wider, explicitly separate hoof placement and one raised forehoof in the drive, displaced body pivot, bent-limb lateral bipedal lunge, sharp torso recoil and a visible return to balanced recovery. Reader strings and SVG IDs remain unchanged. Public P021 scoreproof companion was rebound with only the same three public-safe art patch elements; exact certified score subtree and all text were verified unchanged. See `public-scoreproof-receipt.json`.
