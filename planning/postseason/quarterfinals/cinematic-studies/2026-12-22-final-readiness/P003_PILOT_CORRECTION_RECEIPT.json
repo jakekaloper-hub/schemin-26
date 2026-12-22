@@ -1,0 +1,58 @@
+{
+  "edition": "ROUND 1 PLAYOFFS",
+  "folio": "P003",
+  "date": "2026-12-22",
+  "predecessor_commit": "14e74be3ad9ae0877b9db624feb5abe4e45a6af8",
+  "scope": "Commissioner authorized one P003 rerender only: correct Byars established appearance and already selected Round 1 palette; remaining 29 held",
+  "source": {
+    "reference_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+    "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "fresh_sha256_verified": true,
+    "predecessor_delivery_sha256": "725fa8a29596e086572b481bc0e6dc4dc942143142d08938a694bc2545bafc21",
+    "reference_and_predecessor_image_supplied": true,
+    "actual_provider_mount": null,
+    "actual_subject_binding": null
+  },
+  "generation": {
+    "provider": "ChatGPT built-in",
+    "attempts_this_authorization": 1,
+    "raw_dimensions": [
+      941,
+      1672
+    ],
+    "raw_sha256": "937cb272151485cbfd88c1d1abce22e9f4d846d89dfec2e6212db10d514d2606",
+    "delivery_dimensions": [
+      1080,
+      1920
+    ],
+    "delivery_sha256": "907236384b3155e11b00e7f434cc244dcb42e9b134ac322baf9af2bebabdf8db",
+    "delivery_filename": "Schemin-26-Round-1-P003-His-Majestys-Blood-Bye-Suite-Corrected-1080x1920.png",
+    "method": "Proportional Lanczos fit centered extent; original raw preserved",
+    "native_qualification": false,
+    "private_delivery_archived": true
+  },
+  "qa": {
+    "independent_visual_review": "PASS",
+    "corrected": [
+      "Hood up, completely obscured face and glowing amber-gold eyes, armor/cloak/medallion consistent with locked character",
+      "Cool storm-blue warm-neutral scene, silver-white lettering and dividers, not gold editorial template"
+    ],
+    "preserved": [
+      "Three distinct shots",
+      "Exact visible text",
+      "Six upright pawns in A and B",
+      "Empty open miniature",
+      "key, resting sword, burger and armor",
+      "thumb-down toward inanimate pawns",
+      "no crown or added scene"
+    ],
+    "delivery_geometry": "PASS",
+    "provider_mount_binding_native_master": "UNVERIFIED",
+    "commissioner_approval": "PENDING"
+  },
+  "other_29_held": true,
+  "P033": "approved unchanged",
+  "inactive_six_held": true,
+  "active_generation_queue": [],
+  "release_eligible": false
+}
