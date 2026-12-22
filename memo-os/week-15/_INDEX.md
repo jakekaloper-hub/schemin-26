@@ -203,3 +203,6 @@ P023 corrected candidate: [latest reader checkpoint](../../planning/postseason/q
 
 ### P024 continuity comparison checkpoint
 P023 corrected candidate was rejected by Commissioner for narrative coherence; preserve position 5 unresolved for later reconciliation, do not activate it as approved. Only P024 (reader 6) generated for comparison, with corrected costume and no purposeless Losers Beach cameo. [Reader assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/R1_READER_ASSEMBLY_P024_CHECKPOINT.json). 26 unrendered held, P023 unresolved, P024 review pending. No queue or release.
+
+### Physical combat reconciliation — production hold
+Commissioner identified lack of actual physical clash across the duel artwork. [Combat choreography corrective direction](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/R1_PHYSICAL_COMBAT_CHOREOGRAPHY_RECONCILIATION.md) covers all 15 selected clash and three signature positions, identifies old source conflict and requires actual source redraw and specialist review before readiness. P023 rejected, P024 comparison candidate requires rework. No additional rendering or approval; all 26 unrendered held.
