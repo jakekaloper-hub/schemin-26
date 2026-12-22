@@ -1,0 +1,5 @@
+# Losers Beach editorial relevance gate — Commissioner 2026-12-22 ET
+- Every cutaway must advance the currently narrated matchup, e.g. spectators reacting to the specific duel, an explicitly authorized matchup-specific viewing event, a character-linked payoff, or a motivated editorial contrast substantiated by the manuscript. No random cameos merely because a character is available.
+- Never imply literal broadcast, actual access or a new venue connection without the applicable approved broadcast and role exceptions. Do not invent a spectator event just to keep a cameo. If no clear existing narrative basis, omit the shot.
+- P023: disconnected LLC pool cutaway fails the gate. Remove it; keep neutral civic horn/marshal, equal marker lanes, gilded door and protected arena spectators as the final shot. Exact static copy and existing preparation/outhouse beats remain intact. This supersedes optional cutaway direction for P023 only. No other render authorization.
+- Apply relevance gate in preflight for remaining 27 held folios and future Round 2. Advisory review and individual approval remain required. No queue or release authorization.
