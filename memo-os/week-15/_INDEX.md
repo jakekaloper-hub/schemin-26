@@ -195,3 +195,6 @@ Commissioner approved P002. P022 (reader 4, The Throne at Low Tide) is the only 
 
 ### P023 continuation checkpoint
 Commissioner approved P022. P023 (reader 5, Tidal Marker Recovery) is the only new generated review candidate; [current assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/R1_READER_ASSEMBLY_P023_CHECKPOINT.json) records six distinct rendered and 27 held. Conditional visual QA and exact-size export caveats recorded; P024 and subsequent positions remain held. No active queue or release authorization.
+
+### Commissioner corrective gates — P023 and remaining pages
+[Hollingshead personalized playoff attire](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md) is a mandatory lower-body costume check; trousers rejected. [Losers Beach narrative relevance gate](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/LOSERS_BEACH_EDITORIAL_RELEVANCE_GATE.md) requires a matchup-specific reason for a cutaway; P023's disconnected LLC pool inset is rejected and to be removed. Only P023 correction authorized; 27 remaining held.
