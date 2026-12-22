@@ -1,0 +1,49 @@
+# Independent visual source review — Round 1 continuity summit
+Status: source-level advisory and three candidate SVG corrections, **not native output approval**. The source pins in previews/source_pins.json are verified Git blobs for all 30 selected narrative records in readiness/R1_INTEGRATED_PRODUCTION_PACKET.json; the contact sheets are 270 × 480 crops of Inkscape-rendered *study boards*, not generated folios and not approved artwork. P033 is the independent accepted delivery PNG, viewed without editing. No alternate branch surfaced or was activated.
+
+## Five independent advisory lenses
+- **Production Design / Environment:** preserve distinct Breakwater dry paving/door/flag/protected gallery (cool morning); Saltwind terraced circular stone court and neutral marker (afternoon); Quarry geological strata and stone rests (cold dusk/night). Each architecture appears on its existing beat boards. No fourth venue, navigable island map, newly connected geographic route or changed approved color palette. Strengthen localized reflected light, windy fabric, peripheral audience faces and tactile surface details during permitted image rendering. Avoid scenic backdrops looking like identical stock arenas.
+- **Morphology / Effects:** the Saltwind gorilla-centaur four-hoof and single-body, three-head biped source modifications remain present; inspect limbs/head count at native master gate, especially when pose goes diagonal or frame becomes tight. Red remains leopard-headed with tail; Duckhook bucket hat/beak; Chins hockey mask. No cloned anatomical limbs, duplicate bodies, unsupported creature extensions, or graphic-injury inventions. Stick to existing stage cues; use physically consistent shadow, lens separation, damp sheen and costume reaction only within approved contract.
+- **Costume / Gear:** retain each canon attire, emblem, mask/hat, armor, cape and approved emblem/stowed equipment. P007 separated hammer/putter read clearly; P014 neutral staffs are distinct from identity gear; P029/P030 bowl motif remains empty with medallion separate. Do not assume new gear or costume damage is authorized. Prior accepted P033 visual establishes Look-associated book, gorilla-centaur morphology and Pitts armor, not a license to move the book/axe/armor between characters or scenes.
+- **Pose / Silhouette:** avoid identical front-facing wide handshake-like silhouettes; motivate visible changes in expression, weight distribution, eye lines, companion reaction and balanced responses. Preserve neutral outcome before selected outcome. Three actual source corrections: P025 answering beat now follows established body anchor; P026 authored reactions are independent singles (off-frame antagonist only in these views); P007 establishes silhouette, then tight answer, then reset. All full storyboard source frames survive in original board sidecars.
+- **Camera:** original source technical side panels explicitly distinguish varied lens intent, but reader portrait placeholders frequently repeat centered wide compositions, especially P025→P026 and Quarry broad standoffs. These are previsualization constraints, not fully completed photographic shots. Multiple distinct shots, not a uniform 3-grid or a mandatory shot count: use full body anchors as warranted and shorter close/details where the manuscript conditions. Every non-cover output needs multiple story-relevant approved beats, even if portrait placeholder shows just one. Where no layout edit made, preserve richer source right-side beats and require native shot QA, not a single large render that loses the narrative.
+
+## Reader-by-reader forward/reverse board inspection
+| Position/board | Actual visual observation and corrective recommendation | Disposition |
+|---|---|---|
+| 1 P001 | Source shows title over cold coastal impression/emblem venues; does not supersede the tentative approved cover. | protected, no edit |
+| 2 P002 | Original three detached impressions underperform personalized source payoff; replace with source-linked props/action and independent arena fragments, no new venue. | delegated director, no edit |
+| 3 P003 | Crownless king ensemble, burger/pawns and static sword/key; suite not physically joined to arena. Corrected approved Byars portrait takes precedence. | protected, no edit |
+| 4 P022 | Red and Jordan both frontal with equal historical card space; flag and door introduce later checkpoint. Native should show opposing expressions not greeting pose. | held, original |
+| 5 P023 | Detached private room and pool cutaway visually distinct; check exact reference and no spectacle overlap with main stage. | held, original |
+| 6 P024 | Bike-kick gag has ball silhouette and standing reaction; preserve as comic sports beat, not generic physical attack. Flag remains neutral. | held, original |
+| 7 P025 | Two marker positions readable but answering geometry originally omitted from reader layout; authored third board now in second reader shot with existing cue. | NEW candidate SVG |
+| 8 P026 | King inset separated; reader main shot formerly another two-shot despite independent reactions. Reframed reader using authentic source A/C singles while preserving shared environment and detached insert. | NEW candidate SVG |
+| 9 P027 | Muted coral static castle/target provides absurd tonal shift, deadpan reaction. Retain static structure and detached target. | held, original |
+| 10 P028 | Dry staging and centered neutral flag split preserve balanced suspense. No winning cue until P029. Native must emphasize full expressions and distinct waiting/recovery coverage. | held, original |
+| 11 P029-W3 | Selected W3 signature shows separate gold medallion and visibly empty gold bowl; don't turn medallion into head or insert character into bowl. | held, original |
+| 12 P030-W3 | Slob's raised hand/Red upright; empty bowl coda separate. Score slot remains exact packet proof. | held, original |
+| 13 P013 | Afternoon palette switch, book/rock recognizable and complete two different bodies. Keep matched portrait response with full silhouette anchors. | held, original |
+| 14 P014 | Split prep chamber; neutral staff and flag, separate identities and equal framing. Keep one animal torso/four hooves and single humanoid torso/three heads. | held, original |
+| 15 P015 | Court circle and crossed staff rhythm; prior corrected hoof geometry retained. Keep detached scenic motif static. | held, original |
+| 16 P016 | Head-driven joke is in copy and source beat cards, while portrait still wide; require reaction close coverage in native layout. Detached shield/pommel static. | held, original |
+| 17 P017 | Cape/armor opposing diagonal clear; source reader is one wide frame. Native use body anchor followed by reaction without anatomy duplication. | held, original |
+| 18 P018 | Positions settle again; aim reciprocal depth focus from source cards rather than identical central framing. No active gear additions. | held, original |
+| 19 P019 | Negative-space centered wait with equal footing. Must contrast earlier action angles and not announce winner. | held, original |
+| 20 P020-W6 | Selected triple-head emblem with rock, both intact upright; preserve craft/symbol distinction. | held, original |
+| 21 P021-W6 | Acknowledgments/body anchors with detached charm; retain approved conditional omission if not unambiguously craft. Certified score only. | held, original |
+| 22 P004 | Quarry darker grade, split equal mask/hat and gear identities; history cards read distinct. Preserve paired interviews without generic crowd. | held, original |
+| 23 P005 | Gated preparation and two rests/flag motif; no invented new prop. | held, original |
+| 24 P006 | Two previously corrected foreground rests clearly visible. Preserve exact rest pair in successive shots. | held, original |
+| 25 P007 | Main placeholder was a massive empty sky and one full standoff; existing S01 establishes, S02 closer answer, S03 reset. Reader now materializes all three authored beat boards, not a generic template. | NEW candidate SVG |
+| 26 P008 | Shelf, separate practice motif and intact bodies; vary actual camera depth and eyelines. No change to support rests. | held, original |
+| 27 P009 | Duckhook reads short practice with Chins upright; detached witness cutaway distinct. Stay composed, not fake collision. | held, original |
+| 28 P010 | Both equal at terminal marker, open middle, no victory pose. Use neutral coverage and supports. | held, original |
+| 29 P011-W12 | Selected Endless Read signature, concentrated read/managed expression and separate practice scenic insert. Preserve dignified Chins. | held, original |
+| 30 P012-W12 | Bucket hat salute, Chins upright, detached score space. Quarry night passage into literary settlement must be an editorial cut rather than new location. | held, original |
+| 31 P033 | Reviewed accepted delivery image: title, book duo, settled ledger and certified 139.34–104.54 visible. Legacy accepted artwork not native master and not amended. | protected |
+| 32 P034 | Round 2 teaser source and venues independently delegated; no predecessor board in exact old packet; do not assert previously approved venue without contract. | pending delegated source, held |
+| 33 P035 | Same: title/duel may preview only, avoid outcome or fabricated historical result. | pending delegated source, held |
+
+## Source verification
+Three candidate successors in successors/ and machine-readable source_corrections.json. Existing canon art copied from the same page's storyboard; no new characters, objects, words, locations, score data or outcomes. Original pinned source immutable, all SVG text content and placement attrs identical; full right-side source boards remain intact. Local previews were inspected for layout and readability. Candidate changes require integrated specialists/directors QA before authorization. No final folio generated by this review.
