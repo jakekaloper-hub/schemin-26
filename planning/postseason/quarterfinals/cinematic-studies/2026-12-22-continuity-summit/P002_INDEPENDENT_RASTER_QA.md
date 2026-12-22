@@ -1,0 +1,7 @@
+# P002 independent raster QA
+- Exact reviewed file: /mnt/data/Schemin-26-Round-1-P002-Opening-Drive-Revised-1080x1920.png
+- Format 1080 × 1920 PNG, 8-bit sRGB, SHA256 e0c99a571b5b76bdb84fdfa33b5196b543395f7d6687a125eeab4d303bd7cb95.
+- Visually readable: ROUND 1 PLAYOFFS; BREAKWATER GROUNDS; #7 Red Leopards; #2 Slob on my Dobb; SALTWIND STEPS; #6 D0nkey K0ng; #3 Three Dreaded Snake; IRON QUARRY; #5 Seven Deadly Chins; #4 Dr. Duckhook; #1 His Majesty’s Blood · BYE. Seed and spelling visually consistent. Enlarged zero crop shows the two intended narrow oval glyphs; OCR reads O rather than zero, so exact encoded digit cannot be mechanically established from raster alone. No special glyph or typography changed by this reviewer.
+- Three distinct, geographically independent teaser shots without character bodies or result spoilers: Breakwater dry lane stage/flag/gilded door/ball/plunger; Saltwind neutral ring/two staffs/book/rock; Quarry equal twin rests/green/flag/hammer/putter static. Layered mist and palette consistent with source-led transition. No draft annotations, page identifiers, 15.1/15.2, map, or generated geographic route.
+- Native model accuracy of putter and symbolic prop dimensions not proven by preview; this page contains no characters to validate anatomy. All artistic visuals require Commissioner acceptance; no additional render authorized by this review.
+- Disposition: visually eligible for Commissioner review as a candidate, not an approved master or automatic release.
