@@ -1,0 +1,7 @@
+# Hollingshead playoff attire corrective gate — 2026-12-22 ET
+Commissioner rejected P023 candidate specifically for trousers. This is a continuity correction, not new design or expanded render authorization.
+
+- Active character CHAR-JORDAN-HOLLINGSHEAD / Slob on my Dobb: spiked shoulder pads, Ole Miss Rebels representation, wavy hair, sunglasses, curled handlebar mustache without beard, royal golden plunger as stage-authorized. Requested lower attire is an opaque men's thong-style gladiator athletic brief, visibly bare legs where lower body appears, not trousers/shorts. Nonsexual comedic sports-fantasy staging; avoid explicit nudity or sexualized framing. Practical footwear may remain as existing.
+- Scoped 2026-12-18 handlebar reference remains exact authority for appearance above waist. It does not establish lower attire; the Commissioner-specific playoff costume direction controls below waist.
+- Existing schematic P023 source (blob 9cd515bbd1980431d4cafed470a4e131ba6ea08d) contains generic trousers placeholder; treat as superseded costume detail, not authority. Preserve its approved shots, copy and outcomes. Check this gate on every remaining active Jordan appearance, including eventual Round 2 teaser P035. Do not revise/render held folios in this correction.
+- P023 prior candidate denied for wardrobe. Only P023 correction is authorized. Other 27 folios held. No new queue or release.
