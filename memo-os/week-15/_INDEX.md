@@ -137,3 +137,6 @@ P023 LLC source-byte subgate now resolved for candidate comparison: exact approv
 
 ### Round 1 — authorized Look Book supplemental folio
 Commissioner added one dedicated Look Book settlement page. [Reader assembly successor](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/R1_READER_ASSEMBLY_WITH_LOOK_BOOK.json) now selects 31 candidate folios: all 30 certified narrative positions unchanged, plus P033-LOOK-BOOK after the Iron Quarry closing aftermath. [Editable public folio drawing](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/LOOK_BOOK_ROUND1_FOLIO_STUDY.svg); private named review candidate held separately. Earlier 30-folio assertions refer to the prior match-narrative scope, not the current supplemental selection. No extra alternate, render, or publication authorization.
+
+### P033 only — scope-limited rendering
+Commissioner instructed rendering of the Look Book settlement folio only, with Wilson Look and Three Dreaded Snake. [P033 candidate receipt](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/P033_LOOK_BOOK_RENDER_RECEIPT.json) records actual privately held PNG attempt and its nonconforming native dimensions; the other 30 reader folios remain held. No locked master or publication.

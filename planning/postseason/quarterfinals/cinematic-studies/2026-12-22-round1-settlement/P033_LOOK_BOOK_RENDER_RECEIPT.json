@@ -1,0 +1,89 @@
+{
+  "edition": "ROUND 1 PLAYOFFS",
+  "source_assembly": {
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/R1_READER_ASSEMBLY_WITH_LOOK_BOOK.json",
+    "sha": "19dff16906b649b29adeea43bac22a06b3ce2fe1"
+  },
+  "commissioner_authorization": "Render only P033 Look Book settlement folio with Wilson Look and Three Dreaded Snake, remaining 30 held.",
+  "authorized_treatment_ids": [
+    "P033-LOOK-BOOK"
+  ],
+  "held_treatment_ids": [
+    "P001",
+    "P002",
+    "P003",
+    "P022",
+    "P023",
+    "P024",
+    "P025",
+    "P026",
+    "P027",
+    "P028",
+    "P029-W3",
+    "P030-W3",
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "P019",
+    "P020-W6",
+    "P021-W6",
+    "P004",
+    "P005",
+    "P006",
+    "P007",
+    "P008",
+    "P009",
+    "P010",
+    "P011-W12",
+    "P012-W12"
+  ],
+  "generation_attempts": 1,
+  "actual_candidate": {
+    "format": "PNG",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "sha256": "fb974af38dd439344baeef65464c807443d0732a9cb9426a347e2ab8bebbde45",
+    "bytes": 3275457,
+    "custody": "Private Commissioner Library \u2014 named settlement candidate; not stored in public repo",
+    "native_target": [
+      1080,
+      1920
+    ],
+    "native_geometry_pass": false,
+    "visible_financial_arithmetic_review": "PASS visual review, all four supplied ticket stakes odds outcomes and net values, totals, Pitts net and quarterfinal score correct",
+    "copy_findings": [
+      "D0nkey K0ng stylization rendered as DONKEY KONG; correct before locked reader master",
+      "Condensed table omits individual pick legs present in prior study; review editorial preference"
+    ],
+    "appearance_review": "Candidate visual check: three heads, two legs and two arms on Snake; four hooves on gorilla centaur; established book, cloth and armor. Scope-specific independent native final QA not completed."
+  },
+  "reference_receipts": [
+    {
+      "reference": "approved Wilson Look full body, scoped December 18",
+      "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+      "fresh_hash_match": true,
+      "provided_to_generation_tool": true
+    },
+    {
+      "reference": "approved Pitts full body, scoped December 18",
+      "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+      "fresh_hash_match": true,
+      "provided_to_generation_tool": true
+    },
+    {
+      "reference": "Commissioner approved Look Book character lock corrected Library PNG",
+      "sha256": "ce257f333436971daaf662c4fca9e3f7b1b6d3a5ddf989f559b27c699a4dcb87",
+      "provided_to_generation_tool": true
+    }
+  ],
+  "render_authorization_consumed_for_candidate": true,
+  "remaining_generation_queue": [],
+  "native_master_accepted": false,
+  "release_eligible": false,
+  "other_30_render_authorized": false
+}
