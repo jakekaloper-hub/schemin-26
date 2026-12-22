@@ -198,3 +198,5 @@ Commissioner approved P022. P023 (reader 5, Tidal Marker Recovery) is the only n
 
 ### Commissioner corrective gates — P023 and remaining pages
 [Hollingshead personalized playoff attire](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md) is a mandatory lower-body costume check; trousers rejected. [Losers Beach narrative relevance gate](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/LOSERS_BEACH_EDITORIAL_RELEVANCE_GATE.md) requires a matchup-specific reason for a cutaway; P023's disconnected LLC pool inset is rejected and to be removed. Only P023 correction authorized; 27 remaining held.
+
+P023 corrected candidate: [latest reader checkpoint](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/R1_READER_ASSEMBLY_P023_CORRECTED_CHECKPOINT.json). Prior candidate rejected; costume correction and disconnected pool inset removal visually verified. 27 other folios held; only P023 awaiting Commissioner review.
