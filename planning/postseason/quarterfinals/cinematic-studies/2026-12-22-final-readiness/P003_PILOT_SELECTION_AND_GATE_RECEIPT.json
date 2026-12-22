@@ -1,0 +1,52 @@
+{
+  "edition": "ROUND 1 PLAYOFFS",
+  "source_checkpoint": "0f2a1aa80af4ce074ef55e99a921e9dc9ab1576a",
+  "integrated_packet": {
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/R1_INTEGRATED_PRODUCTION_PACKET.json",
+    "sha": "2aa5c5dcb326b66e81391559da4c4a9986a02335"
+  },
+  "authorization": "Commissioner explicitly authorized one representative 1080x1920 pilot under existing Memo OS gates; no route or geometry exceptions, no batch.",
+  "selected_pilot": "P003",
+  "selected_role": "BYE_SUITE",
+  "selection_reason": "Representative character page, one approved primary identity, two exact visible copy blocks, static costume/prop and morphology checks, three source beats; no optional reference or score dependencies. Previous failed 916x1717 attempts provide a useful regression case. P001/P002 cannot qualify character binding.",
+  "drawing": {
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P003.svg",
+    "sha": "674b84cf69ee4b29d2ee39db6d14500a42fd55aa"
+  },
+  "source_reference": {
+    "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+    "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "mount_receipt": null,
+    "subject_binding_receipt": null
+  },
+  "independent_selection_review": "Independent AI QA confirmed P003 rather than geometry-only cover; do not bypass native/mount/binding gates.",
+  "core": {
+    "commit": "ec5503d242ce28a09d66961b18632a5e6fc5ca75",
+    "command": "resume",
+    "primary": "the_setup_man",
+    "counterweights": [
+      "the_gm",
+      "the_groundskeeper"
+    ],
+    "impact": "Avoid further blind retries; simplest compliant route must first demonstrate exact sizing and reference receipts."
+  },
+  "provider_recheck": {
+    "runway": "UNAUTHORIZED_REAUTHENTICATION_REQUIRED",
+    "openart": "No credits available; applicable image-to-image modes unaffordable; no job or upload",
+    "built_in": "No width/height field and no provider mount/subject receipts; registered PROVIDER_CAPABILITY_BLOCKED",
+    "adobe": "Exact size and referenceImage mutually exclusive; not representative character route"
+  },
+  "gate_disposition": "BLOCKED_PRE_SUBMISSION; geometry and exact mounted byte/subject binding qualification absent; C1 applicable role/World/Tech remain under existing controls.",
+  "render_attempts": 0,
+  "authorization_consumed": false,
+  "other_29_held": true,
+  "active_generation_queue": [],
+  "P033": "Prior approved private delivery export preserved; not native qualification",
+  "cover_advisory": {
+    "id": "P001",
+    "current_title": "The Quarterfinals",
+    "recommendation": "The Right to Knock",
+    "concept": "Original outcome-aware symbolic cover with three victorious contenders and waiting champion as an editorial tableau, not literal meeting or approved new scene. Cold mist, three venue silhouettes; ROUND 1 PLAYOFFS only, no fractional week or page number. No copy/canon changes or new render authorized by recommendation."
+  },
+  "release_eligible": false
+}
