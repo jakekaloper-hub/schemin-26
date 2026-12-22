@@ -1,0 +1,152 @@
+{
+  "edition": "ROUND 1 PLAYOFFS",
+  "book_name": "The Look Book",
+  "house_name": "House Look",
+  "league_results": {
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/RESULT_SOURCE.json",
+    "sha": "5670f6c839f337956d9888bf26009da4fa9c8816"
+  },
+  "source": "Commissioner supplied two screenshot sections, four visible settled tickets; transcribed, not independent bookmaker ledger",
+  "source_screenshot_sha256": [
+    "48127bfe9d36c554a8e336953f7cec30500098e55c2c7f9c3b0ed44e6bde4531",
+    "3e579529c20ccdb312632c32d6a4988dec800daeec044ef0929b3e3973a6c008"
+  ],
+  "tickets": [
+    {
+      "ticket_id": 1,
+      "wager_cents": 400,
+      "american_odds": 400,
+      "legs": [
+        {
+          "team_id": 2,
+          "team_name": "Red Leopards",
+          "selection": "spread",
+          "spread": 12,
+          "final_margin": "-39.64",
+          "result": "LOSS"
+        },
+        {
+          "team_id": 11,
+          "team_name": "Seven Deadly Chins",
+          "selection": "moneyline",
+          "spread": null,
+          "final_margin": "-50.94",
+          "result": "LOSS"
+        },
+        {
+          "team_id": 5,
+          "team_name": "D0nkey K0ng",
+          "selection": "moneyline",
+          "spread": null,
+          "final_margin": "-34.80",
+          "result": "LOSS"
+        }
+      ],
+      "result": "LOSS",
+      "net_profit_cents": -400,
+      "gross_payout_cents": 0,
+      "bettor_group": "A"
+    },
+    {
+      "ticket_id": 2,
+      "wager_cents": 2500,
+      "american_odds": -125,
+      "legs": [
+        {
+          "team_id": 3,
+          "team_name": "Slob on my Dobb",
+          "selection": "moneyline",
+          "spread": null,
+          "final_margin": "39.64",
+          "result": "WIN"
+        }
+      ],
+      "result": "WIN",
+      "net_profit_cents": 2000,
+      "gross_payout_cents": 4500,
+      "bettor_group": "B"
+    },
+    {
+      "ticket_id": 3,
+      "wager_cents": 1000,
+      "american_odds": 300,
+      "legs": [
+        {
+          "team_id": 6,
+          "team_name": "Three Dreaded Snake",
+          "selection": "moneyline",
+          "spread": null,
+          "final_margin": "34.80",
+          "result": "WIN"
+        },
+        {
+          "team_id": 12,
+          "team_name": "Dr. Duckhook",
+          "selection": "moneyline",
+          "spread": null,
+          "final_margin": "50.94",
+          "result": "WIN"
+        },
+        {
+          "team_id": 3,
+          "team_name": "Slob on my Dobb",
+          "selection": "moneyline",
+          "spread": null,
+          "final_margin": "39.64",
+          "result": "WIN"
+        }
+      ],
+      "result": "WIN",
+      "net_profit_cents": 3000,
+      "gross_payout_cents": 4000,
+      "bettor_group": "B"
+    },
+    {
+      "ticket_id": 4,
+      "wager_cents": 1000,
+      "american_odds": 300,
+      "legs": [
+        {
+          "team_id": 6,
+          "team_name": "Three Dreaded Snake",
+          "selection": "moneyline",
+          "spread": null,
+          "final_margin": "34.80",
+          "result": "WIN"
+        },
+        {
+          "team_id": 12,
+          "team_name": "Dr. Duckhook",
+          "selection": "moneyline",
+          "spread": null,
+          "final_margin": "50.94",
+          "result": "WIN"
+        },
+        {
+          "team_id": 3,
+          "team_name": "Slob on my Dobb",
+          "selection": "moneyline",
+          "spread": null,
+          "final_margin": "39.64",
+          "result": "WIN"
+        }
+      ],
+      "result": "WIN",
+      "net_profit_cents": 3000,
+      "gross_payout_cents": 4000,
+      "bettor_group": "C"
+    }
+  ],
+  "total_wager_cents": 4900,
+  "total_gross_payout_cents": 12500,
+  "net_house_cents": -7600,
+  "completeness": "FOUR_VISIBLE_TICKETS_ONLY; no claim of other tickets or payment transfers",
+  "publication_state": "EDITORIAL_CANDIDATE_NOT_PRINTED",
+  "render_authorized": false,
+  "net_bettor_groups_cents": {
+    "A": -400,
+    "B": 5000,
+    "C": 3000
+  },
+  "privacy_scope": "Repository is public: no bettor surnames, screenshot binaries, contact details or private payment data. Named reconciliation remains in source chat."
+}

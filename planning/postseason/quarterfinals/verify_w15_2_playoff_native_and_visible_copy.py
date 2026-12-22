@@ -21,7 +21,7 @@ from PIL import Image
 REQUIRED = (1080, 1920)
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 FRACTIONAL_WEEK = re.compile(
-    r"\bweek\s*15\s*[.\-_/,:·–—]\s*\d+\b|\bw15\s*\.\s*\d+\b",
+    r"\bweek\s*15\s*[.\-_/,:·–—]\s*\d+\b|\bw15\s*[.\-_/,:·–—]\s*\d+\b|(?<![\w.])15\s*[.]\s*[12](?![\d.])",
     re.IGNORECASE,
 )
 INTERNAL_ID = re.compile(r"\bP\s*0\d{2}(?:\s*[-–—]\s*W\d+)?\b", re.IGNORECASE)
