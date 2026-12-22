@@ -1,0 +1,495 @@
+{
+  "edition": "ROUND 1 PLAYOFFS",
+  "anchor_commit": "7c48a170986e4668fc6403b9611b0fad76965884",
+  "scope": "Commissioner clarified established production direction: Week 4 is fidelity benchmark, not replacement template; no new art, palette, references, cover composition or structure. No global Memo OS rule superseded. Keep existing selected source and color/design locks; execution-only.",
+  "cover_disposition": "P001 The Quarterfinals, currently selected art and exact copy remain authoritative. Earlier optional The Right to Knock discussion is not adopted; no redesign. Single integrated cover composition.",
+  "noncover_disposition": "One final integrated PNG per folio, with distinguishable sequential hero/support shots already present in existing previs; not one generic scene per page, no uniform tiles or extra folios. Source-sanctioned shot hierarchy and visual rhythm; supporting shots are not new scenes, props, roster or geography. Existing approved P033 export unchanged.",
+  "benchmark": {
+    "priority": "Official Week 4 visual fidelity",
+    "evidence": {
+      "path": "memo-os/week-5/WEEK_5_CINEMATIC_ARTWORK_FIRST_FIDELITY_AMENDMENT_2026-10-13.md",
+      "sha": "10b452f625c8df1c2c28bc88cfdaa7f6cd23d8c8"
+    },
+    "checks": [
+      "Edge-to-edge cinematic cover",
+      "Integrated inset crops, strong varying camera distances and layered composition",
+      "Cohesion of location, character and lighting",
+      "Accurate embedded copy and results; phone legibility"
+    ],
+    "historical_cinema_collage_reference": {
+      "path": "memo-os/week-5/WEEK_5_COMPACT_CINEMATIC_COLLAGE_REVIEW_2026-10-12.md",
+      "sha": "86f44d424c3e541b8547a387d5cfd4b6ae0af996",
+      "status": "historical candidate reference, not new source authority"
+    }
+  },
+  "verified_sources": 30,
+  "verified_selected_beats": 94,
+  "noncover_count": 29,
+  "noncover_beats": 92,
+  "noncover_three_beat": 24,
+  "noncover_four_beat": 5,
+  "coverage": [
+    {
+      "id": "P001",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/P001-round1-copy-study.svg",
+        "sha": "f86aacbc0afe2f70087b0a13a914ab23fff69239"
+      },
+      "beat_ids": [
+        "001A",
+        "001B"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one cover hero image"
+    },
+    {
+      "id": "P002",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P002.svg",
+        "sha": "9ea1d4c2d07178ccd6b8933e103e8668c1bea138"
+      },
+      "beat_ids": [
+        "002C",
+        "002B",
+        "002A",
+        "002D"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P003",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P003.svg",
+        "sha": "674b84cf69ee4b29d2ee39db6d14500a42fd55aa"
+      },
+      "beat_ids": [
+        "003A",
+        "003B",
+        "003C"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P022",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P022.svg",
+        "sha": "e810f9fdf9f974b96bfebebd81a9c8f65ea12d7a"
+      },
+      "beat_ids": [
+        "022A",
+        "022B",
+        "022C"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P023",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/P023-reference-informed-study.svg",
+        "sha": "9cd515bbd1980431d4cafed470a4e131ba6ea08d"
+      },
+      "beat_ids": [
+        "023A",
+        "023B",
+        "023C"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P024",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P024.svg",
+        "sha": "6ecb6edc0a038a33e9b5561a96dda2608eb1fd37"
+      },
+      "beat_ids": [
+        "024A",
+        "024B",
+        "024C",
+        "024D"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P025",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P025.svg",
+        "sha": "c9ab7053a0f894792148ca3ee910b83d72ecbc87"
+      },
+      "beat_ids": [
+        "025A",
+        "025B",
+        "025C"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P026",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P026.svg",
+        "sha": "3efb5baab27fbaad48ae6404f14cb720e7b9e51b"
+      },
+      "beat_ids": [
+        "026A",
+        "026B",
+        "026C"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P027",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P027.svg",
+        "sha": "dcb71542098677e75deb5f83a0b9ee1ef2af0c8f"
+      },
+      "beat_ids": [
+        "027A",
+        "027B",
+        "027C"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P028",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P028.svg",
+        "sha": "a82ede3ba444332a1e29c99945b0bc6a270d764b"
+      },
+      "beat_ids": [
+        "028A",
+        "028B",
+        "028C"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P029-W3",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P029-W3.svg",
+        "sha": "5ea49c854b782e9d341b87780c8d24f8101e7031"
+      },
+      "beat_ids": [
+        "029A3",
+        "029B3",
+        "029C3"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P030-W3",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P030-W3.svg",
+        "sha": "42de97e002bc32dbca4cbcc820ab78e774d51d1e"
+      },
+      "beat_ids": [
+        "030A3",
+        "030B3",
+        "030C3"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P013",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P013.svg",
+        "sha": "e4e5ddda4b6b8245a027d016d62bb81f655a07c4"
+      },
+      "beat_ids": [
+        "P013-S01",
+        "P013-S02",
+        "P013-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P014",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P014.svg",
+        "sha": "923069a17465f03af16a62d4010aecde9e96fb15"
+      },
+      "beat_ids": [
+        "P014-S01",
+        "P014-S02",
+        "P014-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P015",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P015.svg",
+        "sha": "052fc7853aeda1f1d2969ab1052d4aa85d7eabea"
+      },
+      "beat_ids": [
+        "P015-S01",
+        "P015-S02",
+        "P015-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P016",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P016.svg",
+        "sha": "2560a02b7a271d02b1533be0c5ee01dbd795dadb"
+      },
+      "beat_ids": [
+        "P016-S01",
+        "P016-S02",
+        "P016-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P017",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P017.svg",
+        "sha": "4cf554faa36c282780fbe905ad5e83156ba962f5"
+      },
+      "beat_ids": [
+        "P017-S01",
+        "P017-S02",
+        "P017-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P018",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P018.svg",
+        "sha": "f1cba4cafea1957417ab3821d4e29d72b738aab2"
+      },
+      "beat_ids": [
+        "P018-S01",
+        "P018-S02",
+        "P018-S03",
+        "P018-S04"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P019",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P019.svg",
+        "sha": "2fa5d2bd550a0dc3adf1a43df6ebe0852d4f1cc7"
+      },
+      "beat_ids": [
+        "P019-S01",
+        "P019-S02",
+        "P019-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P020-W6",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P020-W6.svg",
+        "sha": "8126ad7174208243334ab835b7ceed96ca5b418d"
+      },
+      "beat_ids": [
+        "P020-W6-S01",
+        "P020-W6-S02",
+        "P020-W6-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P021-W6",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P021-W6.svg",
+        "sha": "161189c8b760e2dc8375c628318b0160a3c4a7e2"
+      },
+      "beat_ids": [
+        "P021-W6-S01",
+        "P021-W6-S02",
+        "P021-W6-S03",
+        "P021-W6-S04"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P004",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P004.svg",
+        "sha": "2a0999a034b4821b26eb777d6c4381961204fe66"
+      },
+      "beat_ids": [
+        "P004-S01",
+        "P004-S02",
+        "P004-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P005",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P005.svg",
+        "sha": "5ec35cac718e488e0fe76e12b4621c50d01d8a81"
+      },
+      "beat_ids": [
+        "P005-S01",
+        "P005-S02",
+        "P005-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P006",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-final-readiness/drawings/P006.svg",
+        "sha": "a614ad24b195b3286269d982ed55ec8ca526e37e"
+      },
+      "beat_ids": [
+        "P006-S01",
+        "P006-S02",
+        "P006-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P007",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P007.svg",
+        "sha": "998559a9d2712b0ffb24598ff40709a919b2bd0d"
+      },
+      "beat_ids": [
+        "P007-S01",
+        "P007-S02",
+        "P007-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P008",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P008.svg",
+        "sha": "604168b42907197383cced63aa504103ff83b898"
+      },
+      "beat_ids": [
+        "P008-S01",
+        "P008-S02",
+        "P008-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P009",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P009.svg",
+        "sha": "1e652a98a048ee1c8bb168128fb8cd9b6c2fa0ab"
+      },
+      "beat_ids": [
+        "P009-S01",
+        "P009-S02",
+        "P009-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P010",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P010.svg",
+        "sha": "1921356e5d7ef1481d4e1389477c2788f8352bb7"
+      },
+      "beat_ids": [
+        "P010-S01",
+        "P010-S02",
+        "P010-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P011-W12",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P011-W12.svg",
+        "sha": "9b2a52789b3c99f8ff3810bb985da6d30278d410"
+      },
+      "beat_ids": [
+        "P011-W12-S01",
+        "P011-W12-S02",
+        "P011-W12-S03"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    },
+    {
+      "id": "P012-W12",
+      "source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P012-W12.svg",
+        "sha": "a45a04663290d1cd3dd642c406fec7870e60589e"
+      },
+      "beat_ids": [
+        "P012-W12-S01",
+        "P012-W12-S02",
+        "P012-W12-S03",
+        "P012-W12-S04"
+      ],
+      "source_hash_verified": true,
+      "all_beat_labels_present": true,
+      "composition": "one integrated PNG; distinct hero and source-sanctioned story support shots, varied hierarchy; preserve established exact copy"
+    }
+  ],
+  "review_order": "Production specialist advisory review of source shots, then independent individual Bullpen/Inklings candidate acceptance before render; after generation repeat actual pixel-level independent QA. Do not claim named professional participation or final approval.",
+  "P003": {
+    "candidate_specialty_review": "Accepted P003 003A seated medium-wide, 003B table-detail six upright wooden pawns and open empty miniature, 003C close reaction thumb-down toward inanimate pawns, integrated in one PNG and same palette. Existing source only.",
+    "independent_review": "Coordinator independently checked P003's exact 003A/003B/003C SVG beat labels and existing props; accepted candidate multi-shot interpretation against specialist report. The 29 noncover source labels and hashes independently verified; final shot-by-shot rendered review remains unperformed."
+  },
+  "pilot": "P003 scope authorized but provider gate technically held; no generation. Other 29 narrative folios held; P033 previously approved untouched.",
+  "release_eligible": false,
+  "specialist_review": "MULTI_SHOT_SPECIALIST_REVIEW.md; actual prior 30-source visual review and follow-up source-beat review (12 discipline lenses). This is advice/candidate disposition, no new template or source drawing changes."
+}
