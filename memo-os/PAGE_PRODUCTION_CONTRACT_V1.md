@@ -87,3 +87,6 @@ Every contract must answer:
 - What does prose communicate that the image cannot show?
 
 If both answers are materially identical, return to composition/copy.
+
+## Proactive specialty advisory dependency (candidate extension)
+Before moving to an authorized native pilot, attach the issue's valid [Production Advisory Contract V1](PRODUCTION_ADVISORY_CONTRACT_V1.md) ledger and treatment-specific predecessor/successor and independent review receipts. Unresolved reference, visual, fact, or authority findings remain blocking; a valid advisory ledger is never render authorization.

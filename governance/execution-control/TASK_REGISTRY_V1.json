@@ -646,10 +646,10 @@
       "owner": "the_scout",
       "reviewer": "the_umpire",
       "priority": "P0",
-      "status": "WAITING_EXTERNAL",
+      "status": "COMPLETE",
       "created_at": "2026-12-18",
-      "started_at": null,
-      "completed_at": null,
+      "started_at": "2026-12-22",
+      "completed_at": "2026-12-22",
       "dependencies": [
         "MEMO-W15-206"
       ],
@@ -721,10 +721,22 @@
           "ref": "planning/postseason/quarterfinals/W15_2_FINAL_BULLPEN_PREPRODUCTION_QA_AND_HANDOFF_2026-12-21.md",
           "status": "OBSERVED",
           "note": "36/30 effective source-layer handoff, 1242 source/geometry and 818 derivative assertions; 869/869 independent technical and 58/58 Atlas plus Inklings inventory. Corrected P020-W6 and pending asset list. 24 shared + six likely W3/W6/W12 and six alternate treatments, all 8 sequences. Fresh scores unchanged, all provider still undecided. No fact lock."
+        },
+        {
+          "type": "provider_finality",
+          "ref": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/RESULT_SOURCE.json",
+          "status": "PASS",
+          "note": "FLAIM/ESPN paired winners HOME with exact final scores for IDs 3, 6, 12; Week 16 bracket corroborates advancement within same provider; bye UNDECIDED rows excluded; not a second provider."
+        },
+        {
+          "type": "paired_editorial_selection",
+          "ref": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/READER_SELECTION.json",
+          "status": "PASS",
+          "note": "30 selected reader treatments; 6 archived alternates. Atomic signatures and aftermath; P032 deferred and no standalone arrivals. No final rendering or release."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "Await official finality; certify exact scores/winners independently; use prepared matching signature/aftermath pairs, remeasure score/copy, only separately scoped selected asset/cutaway inclusion. All available non-render QA complete; no need repeat prior phases.",
+      "next_action": "Complete scoped outcome selection; retain all unresolved reference/native/approval QA; MEMO-W15-211 remains held and 212 not started.",
       "aliases": [
         "week 15.2 final results"
       ],
@@ -2492,6 +2504,14 @@
       "to": "WAITING_EXTERNAL",
       "source": "planning/postseason/quarterfinals/W15_2_CORRECTIVE_CINEMATIC_DRAWING_BOARD_2026-12-21.md",
       "note": "36 candidates, 36 final display reviews, 11 targeted second-pass redraws; remaining fidelity issues and all outcome/native/render gates intact."
+    },
+    {
+      "task_id": "MEMO-W15-210",
+      "at": "2026-12-22",
+      "event": "EVIDENCE_RECONCILIATION_REGISTERED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/READER_SELECTION.json",
+      "note": "Provider finality and matching pair selection verified; rendering held."
     }
   ]
 }

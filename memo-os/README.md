@@ -89,3 +89,6 @@ The new CI executes synthetic positive/negative artifact regression fixtures. **
 ## Native page geometry — forward-only amendment (2026-10-28)
 
 Newly produced weekly memo page PNGs (including unapproved Week 7 commissions and Week 8 onward) use **1080 × 1920 pixels, exact 9:16** as their native composition master. The authoritative fields and lock conditions are in [`PAGE_PRODUCTION_CONTRACT_V1.md`](PAGE_PRODUCTION_CONTRACT_V1.md). Validate actual bytes with `python memo-os/native_png_contract.py <page.png>`; the `test_native_png_contract.py` regression checks run in the Memo Issue Guardrail workflow. Legacy historical page packets and published images are evidence, not forward raster defaults. Changing the documented target is not proof that every generator/assembler has switched; runtime integration and visual acceptance remain independent gates.
+
+## Proactive production advisory
+During preproduction, apply [Production Advisory Contract V1](PRODUCTION_ADVISORY_CONTRACT_V1.md) before native pilot authorization. Record all twelve creative lenses, target-level implementation, independent QA and open findings; validate the ledger without changing render/release authority.
