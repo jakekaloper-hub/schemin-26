@@ -1,0 +1,47 @@
+{
+  "scope": "issue-specific preflight; no job, receipt authority, release or native proof",
+  "integrity": {
+    "held": 30,
+    "archived": 6,
+    "source_pins": 47,
+    "score_proofs": 3,
+    "all_mounts_actual": 0,
+    "source_bytes_verified": false,
+    "remote_tree_pins_compared": true
+  },
+  "simulation": {
+    "synthetic_accept": 5,
+    "synthetic_deny": 95,
+    "expected_decisions_matched": 100,
+    "total": 100,
+    "independent_nominal_simulations_passed": 100,
+    "manifest_negative_controls": 5,
+    "actual_image_attempts": 0
+  },
+  "exact_selection": {
+    "fresh_blob_hash_matches": 7,
+    "ordered_selected": 31,
+    "provider_score_pairs": 3,
+    "archived_treatments": 6
+  },
+  "P033_raw": {
+    "dimensions": [
+      916,
+      1717
+    ],
+    "sha256": "88c910a24ea9b7ea5e03137495699106f7635ce8e5318b6c76a416c57ba93135",
+    "bytes": 2814827,
+    "exact_geometry": false,
+    "native_provenance_claim": false
+  },
+  "P033_delivery": {
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "sha256": "8ab8a67224e0af4a3bbc5a8155662f6ed9e0af062df7311fff46e4fbf111528f",
+    "bytes": 3235038,
+    "exact_geometry": true,
+    "native_provenance_claim": false
+  }
+}

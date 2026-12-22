@@ -1,0 +1,1663 @@
+{
+  "schema": "schemin.round1.render_readiness_preflight.v1",
+  "checkpoint": "e9625e34ca2fbb4135aed09a564bf6cc557b7a03",
+  "edition": "ROUND 1 PLAYOFFS",
+  "authority": "PREPRODUCTION_ONLY_NO_RENDER",
+  "source_pins": [
+    {
+      "path": "canon/characters/renderer_capabilities_v1.json",
+      "sha": "de3a5659ea02890057550ceb12a4f7df7fc8d03c"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_ACTIVE_REFERENCE_CUSTODY_QA_2026-12-20.json",
+      "sha": "e0e36a7e5989908dd00bae2c712567f7d9282916"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_FINAL_NONRENDER_PREPRODUCTION_PACKET_2026-12-21.proposal.json",
+      "sha": "eeef7a1d27bddc283e9049e1415779aaa4d725a7"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/READER_SELECTION.json",
+      "sha": "48fbf20b72a67203420db53e1ac67df7a363bc15"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/ADVISORY_LEDGER.json",
+      "sha": "098cbe5a18f3b1979cf85744f9d1460020488815"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/RESULT_SOURCE.json",
+      "sha": "5670f6c839f337956d9888bf26009da4fa9c8816"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/R1_READER_ASSEMBLY_WITH_LOOK_BOOK.json",
+      "sha": "19dff16906b649b29adeea43bac22a06b3ce2fe1"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/READER_COPY_OVERRIDE.json",
+      "sha": "5d4b6947f0b43891408a6be42370790311caa6ff"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/P023_REFERENCE_CUSTODY.md",
+      "sha": "f72122ba2d13c296506a64addd1ef57020ffdf8c"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PLAYOFF_RENDERER_AND_PRESENTATION_QA_2026-12-20.md",
+      "sha": "c1bae957cfe0079964f7f47ef74b40f2672858dd"
+    },
+    {
+      "path": "memo-os/RENDERER_ADDRESSABLE_ASSET_CONTRACT_V1.md",
+      "sha": "c89ed4a8684c11ae442d7ed10b81888d2050a5d7"
+    },
+    {
+      "path": "living-novel/os/VISUAL_RENDERER_ADAPTER_CONTRACT_V1.md",
+      "sha": "c5a2be88fe7b7dbfc6b81b91f6b541f14b14b87f"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/P033_LOOK_BOOK_RERENDER_RECEIPT.json",
+      "sha": "6c90e63806e40a764f0d91d2d3790d980a1b3dc1"
+    }
+  ],
+  "reader_count": 31,
+  "held_count": 30,
+  "archived_unselected": [
+    "P029-W2",
+    "P030-W2",
+    "P020-W5",
+    "P021-W5",
+    "P011-W11",
+    "P012-W11"
+  ],
+  "protected_p033": {
+    "id": "P033-LOOK-BOOK",
+    "status": "COMMISSIONER_ACCEPTED_EXACT_SIZE_DELIVERY_EXPORT_NOT_NATIVE_MASTER",
+    "raw_dimensions": [
+      916,
+      1717
+    ],
+    "raw_sha256": "88c910a24ea9b7ea5e03137495699106f7635ce8e5318b6c76a416c57ba93135",
+    "delivery_dimensions": [
+      1080,
+      1920
+    ],
+    "delivery_sha256": "8ab8a67224e0af4a3bbc5a8155662f6ed9e0af062df7311fff46e4fbf111528f",
+    "delivery_bytes": 3235038,
+    "publication_scope": "PRIVATE_COMMISSIONER_LIBRARY_NOT_PUBLIC",
+    "native_master_accepted": false,
+    "render_authorized": false,
+    "release_eligible": false,
+    "drawing_source": {
+      "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/LOOK_BOOK_ROUND1_FOLIO_STUDY.svg",
+      "sha": "892eeef6fb4c3afff1634b7b2376a3718dfbd731"
+    }
+  },
+  "source_authority_priority": [
+    "Commissioner-approved P033 delivery only; do not regenerate.",
+    "31-position assembly establishes selected drawing/score-proof pointers.",
+    "Copy override governs exact static text, not internal study labels; 3 score proofs supply exact dynamic strings.",
+    "Latest approved narrative/source successor must be explicitly pinned and revalidated before job compilation; December 21 preview is not executable."
+  ],
+  "approved_result_winner_team_ids": [
+    3,
+    6,
+    12
+  ],
+  "verified_mount_receipt_count": 0,
+  "route_status": "PROVIDER_CAPABILITY_BLOCKED",
+  "authorized_generation_queue": [],
+  "records": [
+    {
+      "reader_position": 1,
+      "treatment_id": "P001",
+      "role": "COVER",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/P001-round1-copy-study.svg",
+        "sha": "f86aacbc0afe2f70087b0a13a914ab23fff69239"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "The Quarterfinals",
+        "PRO SCHEMIN ’26",
+        "ROUND 1 PLAYOFFS",
+        "Three arenas. Six contenders. One waiting champion."
+      ],
+      "source_beat_ids": [
+        "001A",
+        "001B"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 2,
+      "treatment_id": "P002",
+      "role": "ISLAND_EVENT_OPENER",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P002.svg",
+        "sha": "9ea1d4c2d07178ccd6b8933e103e8668c1bea138"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "BREAKWATER GROUNDS",
+        "#7 Red Leopards",
+        "#2 Slob on my Dobb",
+        "SALTWIND STEPS",
+        "#6 D0nkey K0ng",
+        "#3 Three Dreaded Snake",
+        "IRON QUARRY",
+        "#5 Seven Deadly Chins",
+        "#4 Dr. Duckhook",
+        "#1 His Majesty’s Blood · BYE"
+      ],
+      "source_beat_ids": [
+        "002C",
+        "002B",
+        "002A",
+        "002D"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 3,
+      "treatment_id": "P003",
+      "role": "BYE_SUITE",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P003.svg",
+        "sha": "674b84cf69ee4b29d2ee39db6d14500a42fd55aa"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "#1 His Majesty’s Blood · BYE",
+        "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+      ],
+      "source_beat_ids": [
+        "003A",
+        "003B",
+        "003C"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 4,
+      "treatment_id": "P022",
+      "role": "FACEOFF",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P022.svg",
+        "sha": "e810f9fdf9f974b96bfebebd81a9c8f65ea12d7a"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "The Throne at Low Tide",
+        "WEEK 3: Red Leopards 158.44 — Slob on my Dobb 141.86",
+        "WEEK 14: Slob on my Dobb 162.44 — Red Leopards 144.18",
+        "Host: “And are we talking about a championship or—”",
+        "Both: “Yes.”"
+      ],
+      "source_beat_ids": [
+        "022A",
+        "022B",
+        "022C"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-BREAKWATER::PUBLIC_PROMENADE",
+        "CAND-POST-BREAKWATER::SPECTATOR_GALLERY",
+        "CAND-POST-BREAKWATER::DRY_COURT",
+        "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+        "CAND-POST-BREAKWATER::RAISED_QUAY",
+        "CAND-POST-BREAKWATER::HISTORY_RECESS"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 5,
+      "treatment_id": "P023",
+      "role": "PREP_START",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-round1-settlement/P023-reference-informed-study.svg",
+        "sha": "9cd515bbd1980431d4cafed470a4e131ba6ea08d"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Tidal Marker Recovery",
+        "Separate rooms. Equal routes. The marshal checks both marker lanes. The civic flag and horn send them toward the same gilded door."
+      ],
+      "source_beat_ids": [
+        "023A",
+        "023B",
+        "023C"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-DAVID-BABB",
+          "sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b"
+        }
+      ],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-BREAKWATER::WEST_READY_ROOM",
+        "CAND-POST-BREAKWATER::EAST_READY_ROOM",
+        "CAND-POST-BREAKWATER::WEST_GATE",
+        "CAND-POST-BREAKWATER::EAST_GATE",
+        "CAND-POST-BREAKWATER::DRY_COURT"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 6,
+      "treatment_id": "P024",
+      "role": "CLASH_1",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P024.svg",
+        "sha": "6ecb6edc0a038a33e9b5561a96dda2608eb1fd37"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Red Leopards: “There’s a line.”",
+        "Slob on my Dobb: “You’re looking at the line.”",
+        "The flag separates them. The marker course comes first."
+      ],
+      "source_beat_ids": [
+        "024A",
+        "024B",
+        "024C",
+        "024D"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-BREAKWATER::DRY_COURT"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 7,
+      "treatment_id": "P025",
+      "role": "CLASH_2",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P025.svg",
+        "sha": "c9ab7053a0f894792148ca3ee910b83d72ecbc87"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Slob on my Dobb reaches the first checkpoint. Red Leopards answers at the next. Both recover on equal routes; the contest returns to dry ground."
+      ],
+      "source_beat_ids": [
+        "025A",
+        "025B",
+        "025C"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-BREAKWATER::RAISED_QUAY",
+        "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+        "CAND-POST-BREAKWATER::DRY_RESCUE_ACCESS"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 8,
+      "treatment_id": "P026",
+      "role": "CLASH_3",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P026.svg",
+        "sha": "3efb5baab27fbaad48ae6404f14cb720e7b9e51b"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Red Leopards: “Remember September?”",
+        "Slob on my Dobb: “You remember the last week?”",
+        "His Majesty’s Blood: “Thumbs down! I demand an execution!”",
+        "Slob on my Dobb: “He can stick that thumb.”"
+      ],
+      "source_beat_ids": [
+        "026A",
+        "026B",
+        "026C"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-BREAKWATER::BAFFLE_PLATFORM",
+        "CAND-POST-BREAKWATER::DRY_COURT",
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 9,
+      "treatment_id": "P027",
+      "role": "CLASH_4",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P027.svg",
+        "sha": "4032451093911601783542702163f5a137b29364"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Red Leopards: “Why is there a castle?”",
+        "Slob on my Dobb: “Because apparently this is a very serious sporting event.”",
+        "Their target-board contest remains unresolved."
+      ],
+      "source_beat_ids": [
+        "027A",
+        "027B",
+        "027C"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-BREAKWATER::DRY_COURT"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 10,
+      "treatment_id": "P028",
+      "role": "CLASH_5",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P028.svg",
+        "sha": "cf105aa206fa4ae1271c6d3826b3cb53e319383b"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "The last marker is within reach. Slob on my Dobb presses; Red Leopards answers. Both fight back into their own lane. The flag suspends the result."
+      ],
+      "source_beat_ids": [
+        "028A",
+        "028B",
+        "028C"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-BREAKWATER::DRY_COURT"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 11,
+      "treatment_id": "P029-W3",
+      "role": "SIGNATURE",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P029-W3.svg",
+        "sha": "92c3f0d74cb02cf5cf73adf8fd8ff0c5964a8d2f"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Royal Flush",
+        "Slob on my Dobb completes the final marker and wins the comic target contest.",
+        "Red Leopards: “I’m stuck.”",
+        "Slob on my Dobb: “That’s why I brought the good one.”"
+      ],
+      "source_beat_ids": [
+        "029A3",
+        "029B3",
+        "029C3"
+      ],
+      "selected_branch_winner_team_id": "3",
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-BREAKWATER::DRY_COURT"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 12,
+      "treatment_id": "P030-W3",
+      "role": "AFTERMATH",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P030-W3.svg",
+        "sha": "8f16af4a08f4279d442440d506223cc04bca0557"
+      },
+      "scoreproof": {
+        "winner_id": 3,
+        "loser_id": 2,
+        "visible_strings": [
+          "Slob on my Dobb",
+          "188.04",
+          "Red Leopards",
+          "148.40"
+        ],
+        "source": {
+          "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/scoreproof/P030-W3-scoreproof.svg",
+          "sha": "3ca70d8f99e285b01e37cee95845210350c49890"
+        }
+      },
+      "exact_static_copy": [
+        "The plunger pops free. Red Leopards walks out unharmed.",
+        "Slob on my Dobb: “Keep your thumb. Championship dreams: flushed.”",
+        "Red Leopards: “Next year we’re doing this on a bouncy castle.”"
+      ],
+      "source_beat_ids": [
+        "030A3",
+        "030B3",
+        "030C3"
+      ],
+      "selected_branch_winner_team_id": "3",
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-KEVIN-ZEEK",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+          "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "character_id": "CHAR-AUSTIN-BYARS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-BREAKWATER::DRY_COURT",
+        "CAND-POST-BREAKWATER::RESULT_LOGGIA",
+        "CAND-POST-BREAKWATER::HISTORY_RECESS",
+        "CAND-POST-BREAKWATER::RECOVERY_BAY",
+        "BYE_HOUSE::OBSERVATION_ROOM"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 13,
+      "treatment_id": "P013",
+      "role": "FACEOFF",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P013.svg",
+        "sha": "e4e5ddda4b6b8245a027d016d62bb81f655a07c4"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "SALTWIND STEPS · #6 D0nkey K0ng · #3 Three Dreaded Snake",
+        "WEEK 2: D0nkey K0ng 165.78 — Three Dreaded Snake 95.87",
+        "WEEK 13: Three Dreaded Snake 149.21 — D0nkey K0ng 89.72",
+        "D0nkey K0ng: “September and December are two pages. I brought the whole book.”",
+        "Three Dreaded Snake: “Then I hope you left room for an ending.”"
+      ],
+      "source_beat_ids": [
+        "P013-S01",
+        "P013-S02",
+        "P013-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-SALTWIND::LEE_COURT",
+        "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND",
+        "CAND-POST-SALTWIND::PUBLIC_CONCOURSE"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 14,
+      "treatment_id": "P014",
+      "role": "PREP_START",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P014.svg",
+        "sha": "662710834331833b56d238396073484aac662aea"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Twin Staff Balance",
+        "Axe and trident are set aside. Both face the same neutral trial.",
+        "D0nkey K0ng: “I'm not the same contender you saw last December.”",
+        "Three Dreaded Snake: “Good. I don't like repeating myself.”"
+      ],
+      "source_beat_ids": [
+        "P014-S01",
+        "P014-S02",
+        "P014-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-SALTWIND::WEST_READY_ROOM",
+        "CAND-POST-SALTWIND::EAST_READY_ROOM",
+        "CAND-POST-SALTWIND::WEST_GATE",
+        "CAND-POST-SALTWIND::EAST_GATE",
+        "CAND-POST-SALTWIND::WIND_MARKERS"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 15,
+      "treatment_id": "P015",
+      "role": "CLASH_1",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P015.svg",
+        "sha": "1203b0a186fb3c5b8099246db07f459c61234b8a"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "September is gone. December is gone. The ring remembers neither."
+      ],
+      "source_beat_ids": [
+        "P015-S01",
+        "P015-S02",
+        "P015-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-JAKE-KALOPER",
+          "sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58"
+        },
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BOBBY-MITCHELL",
+          "sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12"
+        }
+      ],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-SALTWIND::LEE_COURT",
+        "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 16,
+      "treatment_id": "P016",
+      "role": "CLASH_2",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P016.svg",
+        "sha": "15bd843599d9a50b38377cf422dbffa05a333c11"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "D0nkey K0ng: “Which one of you's calling the shots?”",
+        "Three Dreaded Snake: “All of us.”"
+      ],
+      "source_beat_ids": [
+        "P016-S01",
+        "P016-S02",
+        "P016-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_GEAR:CHAR-WILSON-LOOK:W15.2-SHIELD-V3",
+          "sha256": "e65a4d314abbeafa02b3f5b001454f4b4e371644ecbc07688eabb6be27407b0f"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_GEAR:CHAR-PHILLIP-PITTS:W15.2-WAIST-DAGGERS-V2",
+          "sha256": "f83489bb46ebd742eceb707b9d3503bd1878a11fd10414e8ffddca8122bb5213"
+        }
+      ],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-SALTWIND::LEE_COURT"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 17,
+      "treatment_id": "P017",
+      "role": "CLASH_3",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P017.svg",
+        "sha": "f3b53e70f66bfb78acf9ce02098fcab320a1cec4"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "D0nkey K0ng: “You got December.”",
+        "Three Dreaded Snake: “And you still came back.”",
+        "D0nkey K0ng: “That's what you forgot.”"
+      ],
+      "source_beat_ids": [
+        "P017-S01",
+        "P017-S02",
+        "P017-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-SALTWIND::LEE_COURT",
+        "CAND-POST-SALTWIND::WIND_MARKERS"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 18,
+      "treatment_id": "P018",
+      "role": "CLASH_4",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P018.svg",
+        "sha": "535d665a7458a83a2ee53f8e9646625ea0be5628"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "They trade ground, not excuses. Neither will surrender the center."
+      ],
+      "source_beat_ids": [
+        "P018-S01",
+        "P018-S02",
+        "P018-S03",
+        "P018-S04"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_GEAR:CHAR-WILSON-LOOK:W15.2-SHIELD-V3",
+          "sha256": "e65a4d314abbeafa02b3f5b001454f4b4e371644ecbc07688eabb6be27407b0f"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_GEAR:CHAR-PHILLIP-PITTS:W15.2-WAIST-DAGGERS-V2",
+          "sha256": "f83489bb46ebd742eceb707b9d3503bd1878a11fd10414e8ffddca8122bb5213"
+        }
+      ],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-SALTWIND::LEE_COURT",
+        "CAND-POST-SALTWIND::WIND_MARKERS",
+        "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 19,
+      "treatment_id": "P019",
+      "role": "CLASH_5",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P019.svg",
+        "sha": "d47f67f737c5a22f4f3ea92823164af480c1c953"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "One final exchange. One last answer. Nothing has been decided."
+      ],
+      "source_beat_ids": [
+        "P019-S01",
+        "P019-S02",
+        "P019-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-SALTWIND::LEE_COURT"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 20,
+      "treatment_id": "P020-W6",
+      "role": "SIGNATURE",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P020-W6.svg",
+        "sha": "8126ad7174208243334ab835b7ceed96ca5b418d"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "The Triple Strike",
+        "The boundary is won. Three heads turn as one.",
+        "Three Dreaded Snake: “Don't turn that rock over, or you will get bit.”"
+      ],
+      "source_beat_ids": [
+        "P020-W6-S01",
+        "P020-W6-S02",
+        "P020-W6-S03"
+      ],
+      "selected_branch_winner_team_id": "6",
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-SALTWIND::LEE_COURT",
+        "CAND-POST-SALTWIND::RESULT_LOGGIA"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 21,
+      "treatment_id": "P021-W6",
+      "role": "AFTERMATH",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P021-W6.svg",
+        "sha": "67f80fe5bc2ae967129070d48b0e53926b03cb0c"
+      },
+      "scoreproof": {
+        "winner_id": 6,
+        "loser_id": 5,
+        "visible_strings": [
+          "Three Dreaded Snake",
+          "139.34",
+          "D0nkey K0ng",
+          "104.54"
+        ],
+        "source": {
+          "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/scoreproof/P021-W6-scoreproof.svg",
+          "sha": "f53eca7202ee85d079dfbfcad4d5d48ea9b6cf7d"
+        }
+      },
+      "exact_static_copy": [
+        "D0nkey K0ng: “I'll bring a new chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "source_beat_ids": [
+        "P021-W6-S01",
+        "P021-W6-S02",
+        "P021-W6-S03",
+        "P021-W6-S04"
+      ],
+      "selected_branch_winner_team_id": "6",
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-SALTWIND::RESULT_LOGGIA",
+        "CAND-POST-SALTWIND::RECOVERY_BAY"
+      ],
+      "optional_variant_requires_scope": true,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 22,
+      "treatment_id": "P004",
+      "role": "FACEOFF",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P004.svg",
+        "sha": "2a0999a034b4821b26eb777d6c4381961204fe66"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "WEEK 1: Dr. Duckhook 147.32 — Seven Deadly Chins 145.82",
+        "2025 QUARTERFINAL: Dr. Duckhook 171.80 — Seven Deadly Chins 112.90",
+        "Seven Deadly Chins: “Neither hurts as much as picking a different opponent would have.”",
+        "Dr. Duckhook: “Last year it was a walk. September it was a putt. Both went in.”"
+      ],
+      "source_beat_ids": [
+        "P004-S01",
+        "P004-S02",
+        "P004-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+        "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+        "CAND-POST-IRON-QUARRY::HISTORY_RECESS"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 23,
+      "treatment_id": "P005",
+      "role": "PREP_START",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P005.svg",
+        "sha": "5ec35cac718e488e0fe76e12b4621c50d01d8a81"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Stone Carry Circuit",
+        "Two gates. Two stones. One quarry.",
+        "Seven Deadly Chins: “Then don't bring the wrong club.”"
+      ],
+      "source_beat_ids": [
+        "P005-S01",
+        "P005-S02",
+        "P005-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-IRON-QUARRY::WEST_READY_ROOM",
+        "CAND-POST-IRON-QUARRY::EAST_READY_ROOM",
+        "CAND-POST-IRON-QUARRY::WEST_GATE",
+        "CAND-POST-IRON-QUARRY::EAST_GATE",
+        "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 24,
+      "treatment_id": "P006",
+      "role": "CLASH_1",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P006.svg",
+        "sha": "b9c374c3a60b9863ef7d583060a2e54d4042cf2f"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "First circuit complete. Both stones in their rests."
+      ],
+      "source_beat_ids": [
+        "P006-S01",
+        "P006-S02",
+        "P006-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+        "CAND-POST-IRON-QUARRY::EASTERN_QUARRY_RAMP",
+        "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 25,
+      "treatment_id": "P007",
+      "role": "CLASH_2",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P007.svg",
+        "sha": "998559a9d2712b0ffb24598ff40709a919b2bd0d"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Dr. Duckhook: “That’s not an Odyssey.”",
+        "Seven Deadly Chins: “Didn’t ask.”"
+      ],
+      "source_beat_ids": [
+        "P007-S01",
+        "P007-S02",
+        "P007-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-IRON-QUARRY::STONE_FLOOR"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 26,
+      "treatment_id": "P008",
+      "role": "CLASH_3",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P008.svg",
+        "sha": "604168b42907197383cced63aa504103ff83b898"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Seven Deadly Chins: “Last year doesn’t carry your stone for you.”",
+        "Dr. Duckhook: “Then quit carrying last year.”"
+      ],
+      "source_beat_ids": [
+        "P008-S01",
+        "P008-S02",
+        "P008-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 27,
+      "treatment_id": "P009",
+      "role": "CLASH_4",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P009.svg",
+        "sha": "1e652a98a048ee1c8bb168128fb8cd9b6c2fa0ab"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Dr. Duckhook: “You don’t rush the short ones.”",
+        "Seven Deadly Chins: “Take your time. I've got all day.”",
+        "Dr. Duckhook: “You just gave me another break to read.”",
+        "Seven Deadly Chins: “Then read it.”"
+      ],
+      "source_beat_ids": [
+        "P009-S01",
+        "P009-S02",
+        "P009-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BRANDON-PRYOR",
+          "sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe"
+        },
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-MANNING-WELTY",
+          "sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965"
+        }
+      ],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-IRON-QUARRY::STONE_FLOOR"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 28,
+      "treatment_id": "P010",
+      "role": "CLASH_5",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P010.svg",
+        "sha": "1921356e5d7ef1481d4e1389477c2788f8352bb7"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "Both reach the final marker. Neither yields.",
+        "Seven Deadly Chins: “He takes himself way too seriously.”",
+        "Dr. Duckhook: “One of us has to take him down.”",
+        "Seven Deadly Chins: “Then earn it.”"
+      ],
+      "source_beat_ids": [
+        "P010-S01",
+        "P010-S02",
+        "P010-S03"
+      ],
+      "selected_branch_winner_team_id": null,
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+        "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 29,
+      "treatment_id": "P011-W12",
+      "role": "SIGNATURE",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P011-W12.svg",
+        "sha": "9b2a52789b3c99f8ff3810bb985da6d30278d410"
+      },
+      "scoreproof": null,
+      "exact_static_copy": [
+        "The Endless Read",
+        "Seven Deadly Chins: “I'm not rattled. I just have somewhere else to be.”"
+      ],
+      "source_beat_ids": [
+        "P011-W12-S01",
+        "P011-W12-S02",
+        "P011-W12-S03"
+      ],
+      "selected_branch_winner_team_id": "12",
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-IRON-QUARRY::STONE_FLOOR"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    },
+    {
+      "reader_position": 30,
+      "treatment_id": "P012-W12",
+      "role": "AFTERMATH",
+      "drawing_source": {
+        "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P012-W12.svg",
+        "sha": "a45a04663290d1cd3dd642c406fec7870e60589e"
+      },
+      "scoreproof": {
+        "winner_id": 12,
+        "loser_id": 11,
+        "visible_strings": [
+          "Dr. Duckhook",
+          "179.70",
+          "Seven Deadly Chins",
+          "128.76"
+        ],
+        "source": {
+          "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/scoreproof/P012-W12-scoreproof.svg",
+          "sha": "2b6e418a22c557e4eb6825849b4421d528f3dbc5"
+        }
+      },
+      "exact_static_copy": [
+        "Dr. Duckhook: “The short ones count the same.”",
+        "Seven Deadly Chins: “Now give the king something to worry about.”",
+        "Dr. Duckhook: “Gladly.”"
+      ],
+      "source_beat_ids": [
+        "P012-W12-S01",
+        "P012-W12-S02",
+        "P012-W12-S03",
+        "P012-W12-S04"
+      ],
+      "selected_branch_winner_team_id": "12",
+      "base_reference_requirements": [
+        {
+          "character_id": "CHAR-BEN-WHIPPLE",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-BEN-WHIPPLE",
+          "sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf"
+        },
+        {
+          "character_id": "CHAR-ZACH-WILSON",
+          "reference_id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "conditional_equipment_reference_requirements": [],
+      "conditional_detached_cutaway_reference_requirements": [],
+      "optional_cutaway_text": "NOT_AUTHORIZED_BY_CURRENT_STATIC_COPY_WHITELIST; silent or omit unless separately approved and recompiled",
+      "candidate_role_components": [
+        "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT",
+        "CAND-POST-IRON-QUARRY::WEST_UPPER_BENCH",
+        "CAND-POST-IRON-QUARRY::HISTORY_RECESS",
+        "CAND-POST-IRON-QUARRY::RECOVERY_BAY"
+      ],
+      "optional_variant_requires_scope": false,
+      "source_preview_status": "SUPERSEDED_NOT_EXECUTABLE",
+      "authorization": "HELD",
+      "actual_mount_receipts": [],
+      "actual_artifact": null,
+      "release_eligible": false
+    }
+  ],
+  "required_reference_inventory_instances_including_optional": 84,
+  "actual_mount_receipt_count": 0
+}
