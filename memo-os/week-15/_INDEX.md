@@ -192,3 +192,6 @@ The Commissioner approved the corrected P033 Look Book private exact-size 1080 Ã
 
 ### P022 continuation checkpoint
 Commissioner approved P002. P022 (reader 4, The Throne at Low Tide) is the only new generated review candidate. [Current 33-folio assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/R1_READER_ASSEMBLY_P022_CHECKPOINT.json) records five distinct rendered and 28 held; no active queue or release authorization. [Round 2 transition direction](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/R2_TRANSITION_ART_DIRECTION.md) reserved for held teasers; private editorial addendum retained separately.
+
+### P023 continuation checkpoint
+Commissioner approved P022. P023 (reader 5, Tidal Marker Recovery) is the only new generated review candidate; [current assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/R1_READER_ASSEMBLY_P023_CHECKPOINT.json) records six distinct rendered and 27 held. Conditional visual QA and exact-size export caveats recorded; P024 and subsequent positions remain held. No active queue or release authorization.
