@@ -1,0 +1,48 @@
+{
+  "status": "PASS_SOURCE_CONTRACT_STRUCTURE_ONLY",
+  "errors": [],
+  "positions": 23,
+  "treatments": 27,
+  "unique_shot_ids": 79,
+  "advisory_lenses": 12,
+  "alternate_outcome_combinations": [
+    {
+      "crown_winner_team_id": 8,
+      "grove_winner_team_id": 3,
+      "reader_count": 23,
+      "condition": "HYPOTHETICAL_ONLY"
+    },
+    {
+      "crown_winner_team_id": 8,
+      "grove_winner_team_id": 6,
+      "reader_count": 23,
+      "condition": "HYPOTHETICAL_ONLY"
+    },
+    {
+      "crown_winner_team_id": 12,
+      "grove_winner_team_id": 3,
+      "reader_count": 23,
+      "condition": "HYPOTHETICAL_ONLY"
+    },
+    {
+      "crown_winner_team_id": 12,
+      "grove_winner_team_id": 6,
+      "reader_count": 23,
+      "condition": "HYPOTHETICAL_ONLY"
+    }
+  ],
+  "exact_source_hashes": {
+    "FLAIM_WEEK16_REFRESH.json": "d9180f9d0f3723e53bee416777b9f9c06103f126",
+    "VENUE_CONTEST_GATES.json": "943fa2b7478bdb89ba1b20bf00df0e75a70230bc",
+    "R2_FLATPLAN_AND_MANUSCRIPTS.json": "d8ec6ef857cbc87eab045df982de579254fac328",
+    "R2_READER_MANUSCRIPT_AND_FLATPLAN.md": "a317b44dac346302189f5c8d6babe81e41e31b99",
+    "R2_SOURCE_ADVISORY_AND_OPEN_GATES.json": "407f3406fc1b721507c4bd99303d88808220b391"
+  },
+  "copy_word_max": 56,
+  "phone_readability": "word count only; typography/390px visual proof pending",
+  "source_readback": "GitHub exact file readback; independently reviewed prior source and reconciled findings",
+  "native_render_qa": "NOT_RUN",
+  "render_authorized": false,
+  "release_eligible": false,
+  "creative_dna": "Applied source-level patterns; playoff power rankings omission recorded, formal packet and release validator held."
+}
