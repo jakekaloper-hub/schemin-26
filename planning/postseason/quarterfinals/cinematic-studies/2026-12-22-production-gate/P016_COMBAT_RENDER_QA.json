@@ -1,0 +1,58 @@
+{
+  "schema": "schemin.memo.round1.scoped_render_qa.v1",
+  "folio": "P016",
+  "date": "2026-12-23",
+  "status": "INDEPENDENT_QA_PASSED_CANDIDATE_AWAITING_COMMISSIONER_APPROVAL",
+  "source_drawing_blob": "2560a02b7a271d02b1533be0c5ee01dbd795dadb",
+  "editorial_override_commit": "0ec2fbfe12af4658eddf11770f1bc0712af4e55f",
+  "prior_approval": {
+    "P015": "Commissioner approved; Rd1 saved corrected image native 941×1672, exact raw hash verified",
+    "mac_file": "Limestone playoff_ centaurs versus serpents.png",
+    "sha256": "1f88547f41027b892d49e09a76a8312495fc92645b3b7fa7bf0c08790232a1b3"
+  },
+  "source_copy": [
+    "D0nkey K0ng: “Which one of you's calling the shots?”",
+    "Three Dreaded Snake: “All of us.”"
+  ],
+  "location": "CAND-POST-SALTWIND::LEE_COURT",
+  "active_location_id": null,
+  "story": "Cinematic editorial duel; official neutral trial/result unchanged. No premature Triple Strike signature.",
+  "shots": [
+    "Trident fork hooks axe head, both retained grip, three heads track",
+    "Pitts shoulder/palm and near head snout check Wilson, axe and trident visibly separate",
+    "Trident shaft presses Wilson axe-gripping forearms while all three heads answer"
+  ],
+  "reference_hashes": {
+    "Wilson": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+    "Pitts_primary": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+    "Pitts_lookbook": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+  },
+  "workflow": "two single complete renders; first rejected due to fused axe/trident in middle; second corrected middle; three verified mandatory character plates mounted both. Optional shield/waist daggers omitted, no conditional gear used.",
+  "gates": {
+    "location_palette": "PASS recessed inland limestone court, protected distant sea aperture, cold sage slate",
+    "morphology": "PASS four hooves, two armored boots, three heads all shots",
+    "contact": "PASS independent reviewer distinct hook, body check, shaft counter",
+    "equipment": "PASS axe and trident distinct; lower trident head cropped in close view, shaft remains in both hands",
+    "copy": "PASS exact dialogue visual; zero/O and apostrophe stylistic typography caveat",
+    "size": "PASS native 942x1670 near 9:16; 1080x1920 proportional cover, no matte or stretch"
+  },
+  "raw": {
+    "width": 942,
+    "height": 1670,
+    "sha256": "04e1ad240100afb693c351b69bc6a4c48796ef67982624b0f8e305d54b53f82d"
+  },
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P016-All-of-Us-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "sha256": "a80a8c317e8caa98840281d57e44e2840ea924056e7adcc296476d03628c9d0b",
+    "bytes": 3159866,
+    "library_file_id": "libfile_fde3_f-e6d62f09eef88191bbc95f826a69b54b_2eee84e7ff348191b640e7e89e21c377",
+    "edge_colors": [
+      1520,
+      1688
+    ]
+  },
+  "limitations": "Final native dimensions differ slightly; full bleed export uses proportional cover trim, no substantive content crop. Close final panel crops trident head, intentional. No Mac folder writes.",
+  "next": "P017 HELD"
+}
