@@ -7,10 +7,19 @@ Round 1 reader custody remains closed within its private archive scope; [Week 15
 - [Bullpen Christmas summit and orders](../../planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md)
 - [Fresh Flaim/ESPN Week 16 evidence](../../planning/postseason/semifinals/2026-12-23-summit/FLAIM_WEEK16_REFRESH.json)
 - [Venue/contest candidates and unresolved authority](../../planning/postseason/semifinals/2026-12-23-summit/VENUE_CONTEST_GATES.json)
-- [23-reader / 27-treatment exact flatplan and manuscripts](../../planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json)
-- [Human-readable manuscripts, 79 planned shots](../../planning/postseason/semifinals/2026-12-23-summit/R2_READER_MANUSCRIPT_AND_FLATPLAN.md)
+- [Historical 23-reader / 27-treatment flatplan and manuscripts](../../planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json)
+- [Historical reader manuscripts, 79 planned shots](../../planning/postseason/semifinals/2026-12-23-summit/R2_READER_MANUSCRIPT_AND_FLATPLAN.md)
 - [12 specialty lens source advisory](../../planning/postseason/semifinals/2026-12-23-summit/R2_SOURCE_ADVISORY_AND_OPEN_GATES.json)
 - [Independent review reconciliation and structural QA](../../planning/postseason/semifinals/2026-12-23-summit/R2_SOURCE_QA_RECEIPT.json)
+
+## Commissioner-approved expanded source contract, rendering held
+- [27-reader / 31-treatment / 91-shot source contract](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_FOLIO_CONTRACT.json)
+- [Exact manuscripts and choreography](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_READER_MANUSCRIPTS.md)
+- [Structural QA and ten fault-injection checks](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_QA_RECEIPT.json)
+- [Repeatable validator](../../planning/postseason/semifinals/2026-12-23-summit/validate_r2_approved_27.mjs)
+- [Creative options dossier](../../planning/postseason/semifinals/2026-12-23-summit/R2_CREATIVE_DEEP_DIVE_2026-12-23.md)
+
+The Fourth Knock and The Stolen Christmas Standard approved as creative direction; no draw, venue, contact authorization, final score, native image or actual visual proof. Four hypothetical reader combinations; each 27 folios / 79 selected shots. Prior source contracts are historical, not generation targets. No task-state or release-gate change.
 
 ## Resumption
 Existing [task registry](../../governance/execution-control/TASK_REGISTRY_V1.json):
