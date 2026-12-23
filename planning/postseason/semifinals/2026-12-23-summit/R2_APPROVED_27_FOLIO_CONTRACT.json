@@ -105,7 +105,7 @@
       "render_authorized": false,
       "layout": {
         "mode": "single continuous portrait image",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 30,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -121,7 +121,7 @@
       "continuity_in": "Round 1 closed; creative direction approved.",
       "continuity_out": "Orientation; no outcome implied.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Island Narrows",
       "chapter_beat": "OPEN",
       "reader_takeaway": "Single detached original cover tableau, two separate arena impressions; no map or implied adjacency.",
@@ -197,7 +197,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Single detached original cover tableau, two separate arena impressions; no map or implied adjacency.",
+      "prose_tells": "Four contenders. Two final berths. One winter weekend.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -233,6 +233,19 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "cover",
+        "exact_body_blocks": [
+          "Four contenders. Two final berths. One winter weekend."
+        ],
+        "exact_static_fact_blocks": [
+          "PRO SCHEMIN ’26"
+        ],
+        "deterministic_final_fields": null,
+        "placement": "Cover title/deck, preserve single tableau",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -247,13 +260,14 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Four Remain",
+        "Christmas came to Playoff Island with four names still worth putting on the program. His Majesty’s Blood had earned an extra week to watch the others exhaust themselves. Dr. Duckhook had earned no such luxury, and now faced the owner who had ended his previous December.",
+        "Across the island, the season’s leading scorer met a challenger who had made a respectable habit of surviving an unrespectable deficit. There were two empty places in the championship. Nobody had put a name on either.",
         "CROWN STAIR",
         "#1 His Majesty’s Blood · 10–4",
         "#4 Dr. Duckhook · 9–5",
         "GROVE OF STANDARDS",
         "#2 Slob on my Dobb · 10–4",
-        "#3 Three Dreaded Snake · 8–6",
-        "Two paths to the final."
+        "#3 Three Dreaded Snake · 8–6"
       ],
       "nonprinting_manuscript": "Source-pinned seed and record data; bracket remains unresolved.",
       "shots": [
@@ -317,7 +331,7 @@
       "render_authorized": false,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 120,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -333,16 +347,19 @@
       "continuity_in": "Cover two separate impressions.",
       "continuity_out": "Four seeded contenders known.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Four Remain",
       "chapter_beat": "OPEN",
       "reader_takeaway": "Source-pinned seed and record data; bracket remains unresolved.",
       "fact_dependencies": [
         "W16_PAIRINGS",
-        "2026_RECORDS"
+        "2026_RECORDS",
+        "BYE",
+        "C25",
+        "GPF"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -414,7 +431,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Source-pinned seed and record data; bracket remains unresolved.",
+      "prose_tells": "Christmas came to Playoff Island with four names still worth putting on the program. His Majesty’s Blood had earned an extra week to watch the others exhaust themselves. Dr. Duckhook had earned no such luxury, and now faced the owner who had ended his previous December.\n\nAcross the island, the season’s leading scorer met a challenger who had made a respectable habit of surviving an unrespectable deficit. There were two empty places in the championship. Nobody had put a name on either.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -426,7 +443,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 39,
+      "mobile_copy_word_count": 116,
       "creative_dna_patterns": [
         "opening_drive",
         "cinematic_sequence"
@@ -451,6 +468,25 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "opening drive",
+        "exact_body_blocks": [
+          "Christmas came to Playoff Island with four names still worth putting on the program. His Majesty’s Blood had earned an extra week to watch the others exhaust themselves. Dr. Duckhook had earned no such luxury, and now faced the owner who had ended his previous December.",
+          "Across the island, the season’s leading scorer met a challenger who had made a respectable habit of surviving an unrespectable deficit. There were two empty places in the championship. Nobody had put a name on either."
+        ],
+        "exact_static_fact_blocks": [
+          "CROWN STAIR",
+          "#1 His Majesty’s Blood · 10–4",
+          "#4 Dr. Duckhook · 9–5",
+          "GROVE OF STANDARDS",
+          "#2 Slob on my Dobb · 10–4",
+          "#3 Three Dreaded Snake · 8–6"
+        ],
+        "deterministic_final_fields": null,
+        "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -466,8 +502,11 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "A Very Merry Eviction",
-        "Three earned their way here. One was waiting.",
-        "The first round was an invitation. Christmas weekend is an eviction notice."
+        "The quarterfinals had already dealt with three rather different ideas of invincibility. Duckhook sent the Chins home, Hollingshead disposed of the Red Leopards, and Pitts brought an abrupt end to D0nkey K0ng’s campaign.",
+        "Byars had spent the round without lifting a sword. The golfer intended to make up for that.",
+        "Dr. Duckhook 179.70 — Seven Deadly Chins 128.76",
+        "Slob on my Dobb 188.04 — Red Leopards 148.40",
+        "Three Dreaded Snake 139.34 — D0nkey K0ng 104.54"
       ],
       "nonprinting_manuscript": "Default separate QF ledger and preparations. Optional Beach only after separate admission, route, character reference and location authority; not asserted.",
       "shots": [
@@ -554,7 +593,7 @@
       "render_authorized": false,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 100,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -570,7 +609,7 @@
       "continuity_in": "Seeds established.",
       "continuity_out": "Four pristine characters ready independently.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "A Very Merry Eviction",
       "chapter_beat": "OPEN",
       "reader_takeaway": "Default separate QF ledger and preparations. Optional Beach only after separate admission, route, character reference and location authority; not asserted.",
@@ -579,7 +618,7 @@
         "BYE"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -652,7 +691,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Default separate QF ledger and preparations. Optional Beach only after separate admission, route, character reference and location authority; not asserted.",
+      "prose_tells": "The quarterfinals had already dealt with three rather different ideas of invincibility. Duckhook sent the Chins home, Hollingshead disposed of the Red Leopards, and Pitts brought an abrupt end to D0nkey K0ng’s campaign.\n\nByars had spent the round without lifting a sword. The golfer intended to make up for that.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -664,7 +703,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 27,
+      "mobile_copy_word_count": 82,
       "creative_dna_patterns": [
         "opening_drive",
         "cinematic_sequence"
@@ -695,6 +734,22 @@
         "active_location_id": null,
         "condition": "approved admission, route, character mounting, separate daylight continuity, no broadcast until ratified",
         "default": "detached editorial ledger/prep"
+      },
+      "manuscript_layout": {
+        "mode": "quarterfinal receipts and transition",
+        "exact_body_blocks": [
+          "The quarterfinals had already dealt with three rather different ideas of invincibility. Duckhook sent the Chins home, Hollingshead disposed of the Red Leopards, and Pitts brought an abrupt end to D0nkey K0ng’s campaign.",
+          "Byars had spent the round without lifting a sword. The golfer intended to make up for that."
+        ],
+        "exact_static_fact_blocks": [
+          "Dr. Duckhook 179.70 — Seven Deadly Chins 128.76",
+          "Slob on my Dobb 188.04 — Red Leopards 148.40",
+          "Three Dreaded Snake 139.34 — D0nkey K0ng 104.54"
+        ],
+        "deterministic_final_fields": null,
+        "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -710,10 +765,11 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Fourth Knock",
+        "The names on the ledger had changed. The ending had been painfully familiar. In 2018, Byars sent Wilson home by 7.43. Last December’s semifinal came down to four tenths. Their November meeting this season had been considerably less polite.",
+        "Duckhook had spent enough of his life reading greens to understand the value of a fraction. Crown Stair presented him with a decidedly different lie.",
         "2018 SEMIFINAL · Kardiac Kids 160.69 — Christopher Columbus 153.26",
         "2025 SEMIFINAL · The Immortal 152.20 — Dr. Duckhook 151.80",
-        "2026 WEEK 10 · His Majesty’s Blood 208.76 — Dr. Duckhook 127.67",
-        "Last December he missed by four tenths. This time he brought a putter."
+        "2026 WEEK 10 · His Majesty’s Blood 208.76 — Dr. Duckhook 127.67"
       ],
       "nonprinting_manuscript": "Historical records contrast a narrow semifinal defeat with a lopsided Week 10 result. Neither historical event is asserted to have occurred at Crown Stair.",
       "shots": [
@@ -786,7 +842,7 @@
       "render_authorized": false,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 75,
+        "mobile_copy_budget_words": 120,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -802,17 +858,18 @@
       "continuity_in": "P003 preparations; clean attire.",
       "continuity_out": "Both approach mid-level; no damage.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Fourth Knock",
       "chapter_beat": "CROWN_ACTION",
       "reader_takeaway": "Historical records contrast a narrow semifinal defeat with a lopsided Week 10 result. Neither historical event is asserted to have occurred at Crown Stair.",
       "fact_dependencies": [
         "C18",
         "C25",
-        "C26"
+        "C26",
+        "OWNER_LINEAGE"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -863,7 +920,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Historical records contrast a narrow semifinal defeat with a lopsided Week 10 result. Neither historical event is asserted to have occurred at Crown Stair.",
+      "prose_tells": "The names on the ledger had changed. The ending had been painfully familiar. In 2018, Byars sent Wilson home by 7.43. Last December’s semifinal came down to four tenths. Their November meeting this season had been considerably less polite.\n\nDuckhook had spent enough of his life reading greens to understand the value of a fraction. Crown Stair presented him with a decidedly different lie.",
       "art_text_ratio": "70:30 with 4 readable lines in dedicated manuscript zone",
       "mobile_risk": "MEDIUM: separate historical lines, phone width 390px and typography proof",
       "required_qa": [
@@ -875,7 +932,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 51,
+      "mobile_copy_word_count": 102,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -899,6 +956,22 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "historical overture",
+        "exact_body_blocks": [
+          "The names on the ledger had changed. The ending had been painfully familiar. In 2018, Byars sent Wilson home by 7.43. Last December’s semifinal came down to four tenths. Their November meeting this season had been considerably less polite.",
+          "Duckhook had spent enough of his life reading greens to understand the value of a fraction. Crown Stair presented him with a decidedly different lie."
+        ],
+        "exact_static_fact_blocks": [
+          "2018 SEMIFINAL · Kardiac Kids 160.69 — Christopher Columbus 153.26",
+          "2025 SEMIFINAL · The Immortal 152.20 — Dr. Duckhook 151.80",
+          "2026 WEEK 10 · His Majesty’s Blood 208.76 — Dr. Duckhook 127.67"
+        ],
+        "deterministic_final_fields": null,
+        "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -912,6 +985,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Opening Bell",
+        "Byars offered the courtesy of the season. Duckhook removed the customary politeness from his answer. The first exchange suggested the golfer ought to have checked the club’s warranty.",
         "His Majesty’s Blood: “Merry Christmas.”",
         "Dr. Duckhook: “Keep the receipt.”"
       ],
@@ -987,7 +1061,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -1003,7 +1077,7 @@
       "continuity_in": "Both arrive separately; pristine gear.",
       "continuity_out": "Both armed upright; Duckhook sleeve creased.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Opening Bell",
       "chapter_beat": "CROWN_ACTION",
       "reader_takeaway": "Ceremonial courtesy gives way to a physical first exchange.",
@@ -1056,7 +1130,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Ceremonial courtesy gives way to a physical first exchange.",
+      "prose_tells": "Byars offered the courtesy of the season. Duckhook removed the customary politeness from his answer. The first exchange suggested the golfer ought to have checked the club’s warranty.\n\nHis Majesty’s Blood: “Merry Christmas.”\n\nDr. Duckhook: “Keep the receipt.”",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -1068,7 +1142,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 16,
+      "mobile_copy_word_count": 44,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -1091,6 +1165,19 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "duel opening and dialogue",
+        "exact_body_blocks": [
+          "Byars offered the courtesy of the season. Duckhook removed the customary politeness from his answer. The first exchange suggested the golfer ought to have checked the club’s warranty.",
+          "His Majesty’s Blood: “Merry Christmas.”",
+          "Dr. Duckhook: “Keep the receipt.”"
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -1104,7 +1191,8 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Wrong Club, Again",
-        "A club built for finesse. A course built for anything but."
+        "There was an advantage to bringing the wrong club: the other man had already decided what it could do. Duckhook was happy to let him revise that opinion.",
+        "A putter had never been required to make quite so much noise."
       ],
       "nonprinting_manuscript": "A champion's close pressure is countered by the golfer's unconventional tool.",
       "shots": [
@@ -1178,7 +1266,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 55,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -1194,7 +1282,7 @@
       "continuity_in": "Both reset armed; creased sleeves.",
       "continuity_out": "Byars plate scuff, Duckhook seam tear; both upright.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Wrong Club, Again",
       "chapter_beat": "CROWN_ACTION",
       "reader_takeaway": "A champion's close pressure is countered by the golfer's unconventional tool.",
@@ -1247,7 +1335,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "A champion's close pressure is countered by the golfer's unconventional tool.",
+      "prose_tells": "There was an advantage to bringing the wrong club: the other man had already decided what it could do. Duckhook was happy to let him revise that opinion.\n\nA putter had never been required to make quite so much noise.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -1259,7 +1347,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 18,
+      "mobile_copy_word_count": 47,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -1282,6 +1370,18 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "physical reversal",
+        "exact_body_blocks": [
+          "There was an advantage to bringing the wrong club: the other man had already decided what it could do. Duckhook was happy to let him revise that opinion.",
+          "A putter had never been required to make quite so much noise."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -1296,7 +1396,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Higher Ground",
-        "The stairs were earned, not gifted. For once, neither man had the luxury of looking down."
+        "The first landing had acquainted the two men with each other’s weapons. The next introduced them to each other’s weight. Somewhere above, the spectators discovered that the best seats on Crown Stair were also the coldest."
       ],
       "nonprinting_manuscript": "Separate candidate ascent ends in a new level combat exchange.",
       "shots": [
@@ -1377,7 +1477,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 55,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -1393,7 +1493,7 @@
       "continuity_in": "P006 wear retained.",
       "continuity_out": "Hat askew, cape rumple, earlier scuffs persist.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Higher Ground",
       "chapter_beat": "CROWN_ACTION",
       "reader_takeaway": "Separate candidate ascent ends in a new level combat exchange.",
@@ -1447,7 +1547,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Separate candidate ascent ends in a new level combat exchange.",
+      "prose_tells": "The first landing had acquainted the two men with each other’s weapons. The next introduced them to each other’s weight. Somewhere above, the spectators discovered that the best seats on Crown Stair were also the coldest.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -1459,7 +1559,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 21,
+      "mobile_copy_word_count": 41,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -1482,6 +1582,17 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "ascent and endurance",
+        "exact_body_blocks": [
+          "The first landing had acquainted the two men with each other’s weapons. The next introduced them to each other’s weight. Somewhere above, the spectators discovered that the best seats on Crown Stair were also the coldest."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -1495,9 +1606,10 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Price of the Crown",
-        "His Majesty’s Blood: 2,200.29 regular-season points.",
-        "Dr. Duckhook: 2,146.62.",
-        "The crown had never looked quite as heavy."
+        "The November score told a rather extravagant story about the distance between them. Fourteen weeks told a narrower one: Byars had outscored Duckhook by just 53.67 across the regular season. The golfer had been closer than the champion’s last receipt suggested.",
+        "Neither intended to settle the argument by consulting it.",
+        "His Majesty’s Blood · 2,200.29 regular-season points",
+        "Dr. Duckhook · 2,146.62 regular-season points"
       ],
       "nonprinting_manuscript": "Season gap 53.67; historical context, never a live score.",
       "shots": [
@@ -1571,7 +1683,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 85,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -1587,16 +1699,17 @@
       "continuity_in": "Both separated at upper landing.",
       "continuity_out": "Glove scuff joins existing damage.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Price of the Crown",
       "chapter_beat": "CROWN_ACTION",
       "reader_takeaway": "Season gap 53.67; historical context, never a live score.",
       "fact_dependencies": [
         "2026_RECORDS",
-        "CROWN_REGULAR_SEASON_PF"
+        "CROWN_REGULAR_SEASON_PF",
+        "C26"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -1645,7 +1758,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Season gap 53.67; historical context, never a live score.",
+      "prose_tells": "The November score told a rather extravagant story about the distance between them. Fourteen weeks told a narrower one: Byars had outscored Duckhook by just 53.67 across the regular season. The golfer had been closer than the champion’s last receipt suggested.\n\nNeither intended to settle the argument by consulting it.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -1657,7 +1770,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 25,
+      "mobile_copy_word_count": 71,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -1680,6 +1793,21 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "mid-fight historical analysis",
+        "exact_body_blocks": [
+          "The November score told a rather extravagant story about the distance between them. Fourteen weeks told a narrower one: Byars had outscored Duckhook by just 53.67 across the regular season. The golfer had been closer than the champion’s last receipt suggested.",
+          "Neither intended to settle the argument by consulting it."
+        ],
+        "exact_static_fact_blocks": [
+          "His Majesty’s Blood · 2,200.29 regular-season points",
+          "Dr. Duckhook · 2,146.62 regular-season points"
+        ],
+        "deterministic_final_fields": null,
+        "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -1693,7 +1821,8 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Four Tenths",
-        "Four tenths had once ended a season. Here, the distance between them was narrower still."
+        "Last December, Duckhook had been left with 0.40 to think about for a year. This time he had a much simpler problem. He needed to get back on his feet.",
+        "Across the landing, the king appeared to have reached precisely the same conclusion."
       ],
       "nonprinting_manuscript": "Both suffer exhaustion and recover, no result implied.",
       "shots": [
@@ -1767,7 +1896,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -1783,7 +1912,7 @@
       "continuity_in": "Scuff/glove/hat/cape damage persists.",
       "continuity_out": "Both recover standing; knee dust and fatigue.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Four Tenths",
       "chapter_beat": "CROWN_ACTION",
       "reader_takeaway": "Both suffer exhaustion and recover, no result implied.",
@@ -1791,7 +1920,7 @@
         "C25"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -1840,7 +1969,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Both suffer exhaustion and recover, no result implied.",
+      "prose_tells": "Last December, Duckhook had been left with 0.40 to think about for a year. This time he had a much simpler problem. He needed to get back on his feet.\n\nAcross the landing, the king appeared to have reached precisely the same conclusion.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -1852,7 +1981,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 20,
+      "mobile_copy_word_count": 48,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -1875,6 +2004,18 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "quiet physical consequence",
+        "exact_body_blocks": [
+          "Last December, Duckhook had been left with 0.40 to think about for a year. This time he had a much simpler problem. He needed to get back on his feet.",
+          "Across the landing, the king appeared to have reached precisely the same conclusion."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -1890,6 +2031,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Last Landing",
+        "The championship belt still belonged to the man beneath the hood. A place in this December’s final, however, was on the other side of an argument he had yet to finish.",
         "His Majesty’s Blood: “You wanted my attention.”",
         "Dr. Duckhook: “I wanted your seat.”"
       ],
@@ -1972,7 +2114,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -1988,7 +2130,7 @@
       "continuity_in": "Both upright; all wear persists.",
       "continuity_out": "Neutral crest reset; weapons owned.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Last Landing",
       "chapter_beat": "CROWN_ACTION",
       "reader_takeaway": "Last forward approach and first crest exchange; no victor yet.",
@@ -2043,7 +2185,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Last forward approach and first crest exchange; no victor yet.",
+      "prose_tells": "The championship belt still belonged to the man beneath the hood. A place in this December’s final, however, was on the other side of an argument he had yet to finish.\n\nHis Majesty’s Blood: “You wanted my attention.”\n\nDr. Duckhook: “I wanted your seat.”",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -2055,7 +2197,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 19,
+      "mobile_copy_word_count": 50,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -2078,6 +2220,19 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "status and dialogue",
+        "exact_body_blocks": [
+          "The championship belt still belonged to the man beneath the hood. A place in this December’s final, however, was on the other side of an argument he had yet to finish.",
+          "His Majesty’s Blood: “You wanted my attention.”",
+          "Dr. Duckhook: “I wanted your seat.”"
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -2091,7 +2246,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Silent Night, No Peace",
-        "The crowd had run out of songs. Neither of them had run out of reasons."
+        "The crowd grew quiet enough to hear exhausted breathing. The cold had finally reached the spectators; the men in the court had been too occupied to notice it. Duckhook tightened his grip. Byars was still standing. There would be no comfortable approach to the last exchange."
       ],
       "nonprinting_manuscript": "Near-silent fatigue sequence; no decisive result.",
       "shots": [
@@ -2165,7 +2320,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -2181,7 +2336,7 @@
       "continuity_in": "Neutral reset; wear retained.",
       "continuity_out": "Both upright but tired; exact neutral state for either P012 branch.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Silent Night, No Peace",
       "chapter_beat": "CROWN_ACTION",
       "reader_takeaway": "Near-silent fatigue sequence; no decisive result.",
@@ -2234,7 +2389,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Near-silent fatigue sequence; no decisive result.",
+      "prose_tells": "The crowd grew quiet enough to hear exhausted breathing. The cold had finally reached the spectators; the men in the court had been too occupied to notice it. Duckhook tightened his grip. Byars was still standing. There would be no comfortable approach to the last exchange.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -2246,7 +2401,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 22,
+      "mobile_copy_word_count": 53,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -2269,6 +2424,17 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "silent-night rhythm",
+        "exact_body_blocks": [
+          "The crowd grew quiet enough to hear exhausted breathing. The cold had finally reached the spectators; the men in the court had been too occupied to notice it. Duckhook tightened his grip. Byars was still standing. There would be no comfortable approach to the last exchange."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -2282,7 +2448,8 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Fourth Knock",
-        "The king answered a fourth knock. This time the door stayed shut."
+        "The putter came to rest on the stone. Duckhook had survived the ascent, the sword and the indignity of a second December in a row spent chasing the same man. The king still had one contest left to win.",
+        "The fourth knock had gone unanswered."
       ],
       "nonprinting_manuscript": "Fictional decisive exchange only after certified result.",
       "shots": [
@@ -2359,7 +2526,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -2375,7 +2542,7 @@
       "continuity_in": "Identical P011 neutral reset.",
       "continuity_out": "Selected winner upright, loser conscious; all prior wear persists.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Fourth Knock",
       "chapter_beat": "CROWN_FINISH",
       "reader_takeaway": "Fictional decisive exchange only after certified result.",
@@ -2432,7 +2599,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Fictional decisive exchange only after certified result.",
+      "prose_tells": "The putter came to rest on the stone. Duckhook had survived the ascent, the sword and the indignity of a second December in a row spent chasing the same man. The king still had one contest left to win.\n\nThe fourth knock had gone unanswered.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -2444,7 +2611,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 18,
+      "mobile_copy_word_count": 51,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -2467,6 +2634,18 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "certified finish",
+        "exact_body_blocks": [
+          "The putter came to rest on the stone. Duckhook had survived the ascent, the sword and the indignity of a second December in a row spent chasing the same man. The king still had one contest left to win.",
+          "The fourth knock had gone unanswered."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -2480,7 +2659,8 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Door Opens",
-        "The fourth knock was the one that finally opened the door."
+        "The sword came to rest on the stone. For once, the man who had been watching from above found himself looking up from the court. Duckhook had taken the long route to the door that November and two earlier semifinals had kept shut.",
+        "This time it opened."
       ],
       "nonprinting_manuscript": "Fictional decisive exchange only after certified result.",
       "shots": [
@@ -2557,7 +2737,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -2573,15 +2753,18 @@
       "continuity_in": "Identical P011 neutral reset.",
       "continuity_out": "Selected winner upright, loser conscious; all prior wear persists.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Door Opens",
       "chapter_beat": "CROWN_FINISH",
       "reader_takeaway": "Fictional decisive exchange only after certified result.",
       "fact_dependencies": [
-        "CERTIFIED_ESPN_W16_WINNER_12"
+        "CERTIFIED_ESPN_W16_WINNER_12",
+        "C18",
+        "C25",
+        "C26"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -2630,7 +2813,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Fictional decisive exchange only after certified result.",
+      "prose_tells": "The sword came to rest on the stone. For once, the man who had been watching from above found himself looking up from the court. Duckhook had taken the long route to the door that November and two earlier semifinals had kept shut.\n\nThis time it opened.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -2642,7 +2825,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 17,
+      "mobile_copy_word_count": 53,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -2665,6 +2848,18 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "certified finish",
+        "exact_body_blocks": [
+          "The sword came to rest on the stone. For once, the man who had been watching from above found himself looking up from the court. Duckhook had taken the long route to the door that November and two earlier semifinals had kept shut.",
+          "This time it opened."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -2680,6 +2875,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Crown Result",
+        "His Majesty’s Blood had earned his way into another championship matchup. Duckhook’s putter would leave the court with its owner, along with the unpleasant knowledge that a respectable season earns no exemption from December.",
         "His Majesty’s Blood reaches the final.",
         "FINAL"
       ],
@@ -2770,7 +2966,7 @@
       },
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -2786,7 +2982,7 @@
       "continuity_in": "P012 same branch and wear.",
       "continuity_out": "Crown result certified; transition editorial to Grove, no actual travel.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Crown Result",
       "chapter_beat": "CROWN_RESULT",
       "reader_takeaway": "Selected winner remains on contest court; public score proof separate. Exact certified provider scores inserted deterministically; no unresolved placeholders.",
@@ -2857,7 +3053,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Selected winner remains on contest court; public score proof separate. Exact certified provider scores inserted deterministically; no unresolved placeholders.",
+      "prose_tells": "His Majesty’s Blood had earned his way into another championship matchup. Duckhook’s putter would leave the court with its owner, along with the unpleasant knowledge that a respectable season earns no exemption from December.\n\nHis Majesty’s Blood reaches the final.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -2869,7 +3065,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 12,
+      "mobile_copy_word_count": 46,
       "creative_dna_patterns": [
         "matchup_progression_receipt",
         "cinematic_sequence"
@@ -2894,6 +3090,32 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "aftermath and deterministic scoreboard",
+        "exact_body_blocks": [
+          "His Majesty’s Blood had earned his way into another championship matchup. Duckhook’s putter would leave the court with its owner, along with the unpleasant knowledge that a respectable season earns no exemption from December.",
+          "His Majesty’s Blood reaches the final."
+        ],
+        "exact_static_fact_blocks": [
+          "FINAL"
+        ],
+        "deterministic_final_fields": {
+          "source": "certified ESPN final row only",
+          "team_ids": [
+            8,
+            12
+          ],
+          "labels": [
+            "His Majesty’s Blood",
+            "Dr. Duckhook"
+          ],
+          "values": null,
+          "render_empty": false
+        },
+        "placement": "Caption/aftermath block and architectural result board; exact final from certification, no placeholder",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -2909,6 +3131,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Crown Result",
+        "The belt remained with its owner. The berth did not. For Duckhook, the difference between this December and the previous one could finally be expressed without a decimal.",
         "Dr. Duckhook reaches the final.",
         "FINAL"
       ],
@@ -2999,7 +3222,7 @@
       },
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -3015,15 +3238,16 @@
       "continuity_in": "P012 same branch and wear.",
       "continuity_out": "Crown result certified; transition editorial to Grove, no actual travel.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Crown Result",
       "chapter_beat": "CROWN_RESULT",
       "reader_takeaway": "Selected winner remains on contest court; public score proof separate. Exact certified provider scores inserted deterministically; no unresolved placeholders.",
       "fact_dependencies": [
-        "CERTIFIED_ESPN_W16_WINNER_12"
+        "CERTIFIED_ESPN_W16_WINNER_12",
+        "C25"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": {
         "source": "certified ESPN final row only",
@@ -3086,7 +3310,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Selected winner remains on contest court; public score proof separate. Exact certified provider scores inserted deterministically; no unresolved placeholders.",
+      "prose_tells": "The belt remained with its owner. The berth did not. For Duckhook, the difference between this December and the previous one could finally be expressed without a decimal.\n\nDr. Duckhook reaches the final.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -3098,7 +3322,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 11,
+      "mobile_copy_word_count": 39,
       "creative_dna_patterns": [
         "matchup_progression_receipt",
         "cinematic_sequence"
@@ -3123,6 +3347,32 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "aftermath and deterministic scoreboard",
+        "exact_body_blocks": [
+          "The belt remained with its owner. The berth did not. For Duckhook, the difference between this December and the previous one could finally be expressed without a decimal.",
+          "Dr. Duckhook reaches the final."
+        ],
+        "exact_static_fact_blocks": [
+          "FINAL"
+        ],
+        "deterministic_final_fields": {
+          "source": "certified ESPN final row only",
+          "team_ids": [
+            8,
+            12
+          ],
+          "labels": [
+            "His Majesty’s Blood",
+            "Dr. Duckhook"
+          ],
+          "values": null,
+          "render_empty": false
+        },
+        "placement": "Caption/aftermath block and architectural result board; exact final from certification, no placeholder",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -3136,8 +3386,9 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Stolen Christmas Standard",
-        "The island had narrowed to four. Two of them now stood beneath the standards.",
-        "2015–2025: one of eleven regular-season points leaders won the title."
+        "Hollingshead had finished 4–10 a year earlier. Pitts had endured a 1–13 season in 2023. Neither record would have made an especially convincing advertisement for a future semifinal.",
+        "Yet here they were. Hollingshead arrived as the league’s regular-season points leader, carrying an implement the grove’s standards had never been designed to honor. Pitts brought three heads, one body and a rather different opinion of what constituted royal equipment.",
+        "2015–2025 · 1 of 11 regular-season points leaders won the championship."
       ],
       "nonprinting_manuscript": "Two distinct entrants on the outer court, no contact; source statistic establishes pressure.",
       "shots": [
@@ -3210,7 +3461,7 @@
       "render_authorized": false,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 75,
+        "mobile_copy_budget_words": 100,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -3226,15 +3477,17 @@
       "continuity_in": "Separate arena, pristine gear.",
       "continuity_out": "Both ready and armed at outer court.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Stolen Christmas Standard",
       "chapter_beat": "GROVE_ACTION",
       "reader_takeaway": "Two distinct entrants on the outer court, no contact; source statistic establishes pressure.",
       "fact_dependencies": [
-        "PF11"
+        "PF11",
+        "GFORM",
+        "GPF"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -3293,7 +3546,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Two distinct entrants on the outer court, no contact; source statistic establishes pressure.",
+      "prose_tells": "Hollingshead had finished 4–10 a year earlier. Pitts had endured a 1–13 season in 2023. Neither record would have made an especially convincing advertisement for a future semifinal.\n\nYet here they were. Hollingshead arrived as the league’s regular-season points leader, carrying an implement the grove’s standards had never been designed to honor. Pitts brought three heads, one body and a rather different opinion of what constituted royal equipment.",
       "art_text_ratio": "70:30 with 4 readable lines in dedicated manuscript zone",
       "mobile_risk": "MEDIUM: separate historical lines, phone width 390px and typography proof",
       "required_qa": [
@@ -3305,7 +3558,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 31,
+      "mobile_copy_word_count": 86,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -3329,6 +3582,20 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "second chapter overture",
+        "exact_body_blocks": [
+          "Hollingshead had finished 4–10 a year earlier. Pitts had endured a 1–13 season in 2023. Neither record would have made an especially convincing advertisement for a future semifinal.",
+          "Yet here they were. Hollingshead arrived as the league’s regular-season points leader, carrying an implement the grove’s standards had never been designed to honor. Pitts brought three heads, one body and a rather different opinion of what constituted royal equipment."
+        ],
+        "exact_static_fact_blocks": [
+          "2015–2025 · 1 of 11 regular-season points leaders won the championship."
+        ],
+        "deterministic_final_fields": null,
+        "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -3344,9 +3611,12 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Margin",
-        "2026 regular season: Slob on my Dobb 2,261.71 · Three Dreaded Snake 1,864.54.",
-        "Week 9: 165.66–159.56.",
-        "397.17 points separated their seasons. Six and a tenth separated their November meeting."
+        "Pitts had won their 2024 meeting and beaten Hollingshead again in Week 11 of 2025. This November, the result went the other way.",
+        "Their season totals made the favorite look untouchable. Their most recent meeting had separated them by six and a tenth. The grove required both men to cover the same ground.",
+        "2024 WEEK 3 · Pitts 96.78 — Hollingshead 88.02",
+        "2025 WEEK 11 · Pitts 136.92 — Hollingshead 114.06",
+        "2026 WEEK 9 · Slob on my Dobb 165.66 — Three Dreaded Snake 159.56",
+        "REGULAR SEASON PF · 2,261.71 vs. 1,864.54 · Difference 397.17"
       ],
       "nonprinting_manuscript": "Source historical data, then equivalent markers and independent forward movement.",
       "shots": [
@@ -3419,7 +3689,7 @@
       "render_authorized": false,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 75,
+        "mobile_copy_budget_words": 120,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -3435,16 +3705,19 @@
       "continuity_in": "Both clean, equal start.",
       "continuity_out": "Both approach terrace by own route.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Margin",
       "chapter_beat": "GROVE_ACTION",
       "reader_takeaway": "Source historical data, then equivalent markers and independent forward movement.",
       "fact_dependencies": [
         "GPF",
-        "G26"
+        "G26",
+        "G24",
+        "G25",
+        "OWNER_LINEAGE"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -3505,7 +3778,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Source historical data, then equivalent markers and independent forward movement.",
+      "prose_tells": "Pitts had won their 2024 meeting and beaten Hollingshead again in Week 11 of 2025. This November, the result went the other way.\n\nTheir season totals made the favorite look untouchable. Their most recent meeting had separated them by six and a tenth. The grove required both men to cover the same ground.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -3517,7 +3790,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 34,
+      "mobile_copy_word_count": 100,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -3541,6 +3814,23 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "rivalry history and data",
+        "exact_body_blocks": [
+          "Pitts had won their 2024 meeting and beaten Hollingshead again in Week 11 of 2025. This November, the result went the other way.",
+          "Their season totals made the favorite look untouchable. Their most recent meeting had separated them by six and a tenth. The grove required both men to cover the same ground."
+        ],
+        "exact_static_fact_blocks": [
+          "2024 WEEK 3 · Pitts 96.78 — Hollingshead 88.02",
+          "2025 WEEK 11 · Pitts 136.92 — Hollingshead 114.06",
+          "2026 WEEK 9 · Slob on my Dobb 165.66 — Three Dreaded Snake 159.56",
+          "REGULAR SEASON PF · 2,261.71 vs. 1,864.54 · Difference 397.17"
+        ],
+        "deterministic_final_fields": null,
+        "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -3554,7 +3844,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The First Clash",
-        "The first sound was not a cheer. It was gold against gold."
+        "Pitts had arrived with a weapon fit for a warrior. Hollingshead had arrived with a weapon fit for a rather specific emergency. When the two met, the sound was considerably more dignified than the equipment."
       ],
       "nonprinting_manuscript": "The contrasting tool reach becomes clear on the protected terrace.",
       "shots": [
@@ -3628,7 +3918,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 55,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -3644,7 +3934,7 @@
       "continuity_in": "Separate lanes complete; pristine.",
       "continuity_out": "Dust/damp splashes; neither disarmed.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The First Clash",
       "chapter_beat": "GROVE_ACTION",
       "reader_takeaway": "The contrasting tool reach becomes clear on the protected terrace.",
@@ -3707,7 +3997,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "The contrasting tool reach becomes clear on the protected terrace.",
+      "prose_tells": "Pitts had arrived with a weapon fit for a warrior. Hollingshead had arrived with a weapon fit for a rather specific emergency. When the two met, the sound was considerably more dignified than the equipment.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -3719,7 +4009,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 18,
+      "mobile_copy_word_count": 41,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -3742,6 +4032,17 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "opening combat",
+        "exact_body_blocks": [
+          "Pitts had arrived with a weapon fit for a warrior. Hollingshead had arrived with a weapon fit for a rather specific emergency. When the two met, the sound was considerably more dignified than the equipment."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -3755,7 +4056,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Close the Distance",
-        "Pitts had three sets of eyes. The opening took only one body."
+        "Three heads gave Pitts plenty to look at. They did not change the fact that the work had to be done by one body. Hollingshead, finding himself on a knee, was beginning to appreciate the distinction."
       ],
       "nonprinting_manuscript": "Pitts changes from tool leverage to grounded physical contact.",
       "shots": [
@@ -3829,7 +4130,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 55,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -3845,7 +4146,7 @@
       "continuity_in": "Both armed and dusty.",
       "continuity_out": "Slob knee/hem mud, Pitts upright.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Close the Distance",
       "chapter_beat": "GROVE_ACTION",
       "reader_takeaway": "Pitts changes from tool leverage to grounded physical contact.",
@@ -3908,7 +4209,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Pitts changes from tool leverage to grounded physical contact.",
+      "prose_tells": "Three heads gave Pitts plenty to look at. They did not change the fact that the work had to be done by one body. Hollingshead, finding himself on a knee, was beginning to appreciate the distinction.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -3920,7 +4221,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 18,
+      "mobile_copy_word_count": 42,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -3943,6 +4244,17 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "physical reversal",
+        "exact_body_blocks": [
+          "Three heads gave Pitts plenty to look at. They did not change the fact that the work had to be done by one body. Hollingshead, finding himself on a knee, was beginning to appreciate the distinction."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -3956,7 +4268,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Return",
-        "The favorite had not come to admire the trident. He had come to move it."
+        "Hollingshead had not recovered from a four-win season by making a habit of staying down. His next appointment with the trident was made at considerably closer quarters. Pitts’s armor was the first piece of evidence."
       ],
       "nonprinting_manuscript": "Hollingshead recovers and reverses momentum.",
       "shots": [
@@ -4030,7 +4342,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 55,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -4046,12 +4358,16 @@
       "continuity_in": "Slob knee/hem muddy.",
       "continuity_out": "Pitts plate/gauntlet scuffed, Slob mud persists.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Return",
       "chapter_beat": "GROVE_ACTION",
       "reader_takeaway": "Hollingshead recovers and reverses momentum.",
-      "fact_dependencies": [],
-      "fact_lock_receipts": [],
+      "fact_dependencies": [
+        "GFORM"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
+      ],
       "deterministic_data_fields": null,
       "owners_present": [
         3,
@@ -4109,7 +4425,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Hollingshead recovers and reverses momentum.",
+      "prose_tells": "Hollingshead had not recovered from a four-win season by making a habit of staying down. His next appointment with the trident was made at considerably closer quarters. Pitts’s armor was the first piece of evidence.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -4121,7 +4437,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 20,
+      "mobile_copy_word_count": 40,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -4144,6 +4460,17 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "counterattack",
+        "exact_body_blocks": [
+          "Hollingshead had not recovered from a four-win season by making a habit of staying down. His next appointment with the trident was made at considerably closer quarters. Pitts’s armor was the first piece of evidence."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -4157,7 +4484,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Three Against One",
-        "Three heads. One decision. No extra points."
+        "The difficulty of arguing with Pitts was that, even when one head appeared to be considering your point, two others looked unconvinced. Happily for Hollingshead, the committee still possessed only one pair of hands."
       ],
       "nonprinting_manuscript": "Pitts coordinates differently oriented heads with one torso and one grip.",
       "shots": [
@@ -4231,7 +4558,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 55,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -4247,7 +4574,7 @@
       "continuity_in": "Both own weapons, prior wear retained.",
       "continuity_out": "Both upright, Slob fray and Pitts scuff persist.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Three Against One",
       "chapter_beat": "GROVE_ACTION",
       "reader_takeaway": "Pitts coordinates differently oriented heads with one torso and one grip.",
@@ -4310,7 +4637,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Pitts coordinates differently oriented heads with one torso and one grip.",
+      "prose_tells": "The difficulty of arguing with Pitts was that, even when one head appeared to be considering your point, two others looked unconvinced. Happily for Hollingshead, the committee still possessed only one pair of hands.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -4322,7 +4649,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 13,
+      "mobile_copy_word_count": 40,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -4345,6 +4672,17 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "tactical character comedy",
+        "exact_body_blocks": [
+          "The difficulty of arguing with Pitts was that, even when one head appeared to be considering your point, two others looked unconvinced. Happily for Hollingshead, the committee still possessed only one pair of hands."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -4359,7 +4697,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Last Standard",
-        "The clearing did not care who had won in November. It wanted an answer."
+        "The standard waited in the clearing, indifferent to their November score. Six points and a tenth had been sufficient for Hollingshead on that occasion. Today neither man had earned the right to treat the space beside the flag as his own."
       ],
       "nonprinting_manuscript": "Forward-only transition; neutral standard is an approved-objective candidate, untouched.",
       "shots": [
@@ -4440,7 +4778,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 60,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -4456,7 +4794,7 @@
       "continuity_in": "Both recovered, weapons retained.",
       "continuity_out": "Mutual recoil, visible exhaustion; neutral marker untouched.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Last Standard",
       "chapter_beat": "GROVE_ACTION",
       "reader_takeaway": "Forward-only transition; neutral standard is an approved-objective candidate, untouched.",
@@ -4464,7 +4802,7 @@
         "G26"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -4524,7 +4862,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Forward-only transition; neutral standard is an approved-objective candidate, untouched.",
+      "prose_tells": "The standard waited in the clearing, indifferent to their November score. Six points and a tenth had been sufficient for Hollingshead on that occasion. Today neither man had earned the right to treat the space beside the flag as his own.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -4536,7 +4874,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 20,
+      "mobile_copy_word_count": 47,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -4559,6 +4897,17 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "decisive approach",
+        "exact_body_blocks": [
+          "The standard waited in the clearing, indifferent to their November score. Six points and a tenth had been sufficient for Hollingshead on that occasion. Today neither man had earned the right to treat the space beside the flag as his own."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -4572,7 +4921,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Weight of Winter",
-        "The season was heavy. The last few steps were heavier."
+        "By now there was little ceremony left in either man’s appearance. Hollingshead’s finery had acquired the color of the terrace. Pitts’s expensive armor no longer looked particularly expensive. Both still had their weapons, and neither appeared willing to leave without an answer."
       ],
       "nonprinting_manuscript": "A nondecisive exhaustion page varies motion and framing before either final branch.",
       "shots": [
@@ -4646,7 +4995,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 60,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -4662,7 +5011,7 @@
       "continuity_in": "Mutual recoil from P020.",
       "continuity_out": "Identical neutral exhausted stance; no marker possession.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Weight of Winter",
       "chapter_beat": "GROVE_ACTION",
       "reader_takeaway": "A nondecisive exhaustion page varies motion and framing before either final branch.",
@@ -4725,7 +5074,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "A nondecisive exhaustion page varies motion and framing before either final branch.",
+      "prose_tells": "By now there was little ceremony left in either man’s appearance. Hollingshead’s finery had acquired the color of the terrace. Pitts’s expensive armor no longer looked particularly expensive. Both still had their weapons, and neither appeared willing to leave without an answer.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -4737,7 +5086,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 17,
+      "mobile_copy_word_count": 49,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -4760,6 +5109,17 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "quiet exhaustion",
+        "exact_body_blocks": [
+          "By now there was little ceremony left in either man’s appearance. Hollingshead’s finery had acquired the color of the terrace. Pitts’s expensive armor no longer looked particularly expensive. Both still had their weapons, and neither appeared willing to leave without an answer."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -4773,7 +5133,8 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Points King",
-        "The season’s points leader had survived another test."
+        "Pitts remained on the ground while Hollingshead rose to claim the standard. The league’s highest regular-season scorer had discovered that defending a reputation in December required considerably more than displaying it.",
+        "The plunger had found another use."
       ],
       "nonprinting_manuscript": "Certified result determines dramatized recovery and neutral marker, not vice versa.",
       "shots": [
@@ -4850,7 +5211,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -4866,15 +5227,16 @@
       "continuity_in": "Neutral P021, cumulative wear persists.",
       "continuity_out": "Selected branch; winner neutral marker, loser conscious.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Points King",
       "chapter_beat": "GROVE_FINISH",
       "reader_takeaway": "Certified result determines dramatized recovery and neutral marker, not vice versa.",
       "fact_dependencies": [
-        "CERTIFIED_ESPN_W16_WINNER_3"
+        "CERTIFIED_ESPN_W16_WINNER_3",
+        "GPF"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -4933,7 +5295,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Certified result determines dramatized recovery and neutral marker, not vice versa.",
+      "prose_tells": "Pitts remained on the ground while Hollingshead rose to claim the standard. The league’s highest regular-season scorer had discovered that defending a reputation in December required considerably more than displaying it.\n\nThe plunger had found another use.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -4945,7 +5307,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 14,
+      "mobile_copy_word_count": 43,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -4968,6 +5330,18 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "certified finish",
+        "exact_body_blocks": [
+          "Pitts remained on the ground while Hollingshead rose to claim the standard. The league’s highest regular-season scorer had discovered that defending a reputation in December required considerably more than displaying it.",
+          "The plunger had found another use."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -4981,7 +5355,8 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Threefold Verdict",
-        "Three heads had never meant three fighters. One was enough."
+        "Hollingshead had carried a 397.17-point advantage through the regular season. It could do nothing for him on the ground. Pitts rose, collected the standard and left the three heads to enjoy a rare moment of agreement.",
+        "The committee’s business was concluded."
       ],
       "nonprinting_manuscript": "Certified result determines dramatized recovery and neutral marker, not vice versa.",
       "shots": [
@@ -5058,7 +5433,7 @@
       "combat": true,
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -5074,15 +5449,16 @@
       "continuity_in": "Neutral P021, cumulative wear persists.",
       "continuity_out": "Selected branch; winner neutral marker, loser conscious.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Threefold Verdict",
       "chapter_beat": "GROVE_FINISH",
       "reader_takeaway": "Certified result determines dramatized recovery and neutral marker, not vice versa.",
       "fact_dependencies": [
-        "CERTIFIED_ESPN_W16_WINNER_6"
+        "CERTIFIED_ESPN_W16_WINNER_6",
+        "GPF"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": null,
       "owners_present": [
@@ -5141,7 +5517,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Certified result determines dramatized recovery and neutral marker, not vice versa.",
+      "prose_tells": "Hollingshead had carried a 397.17-point advantage through the regular season. It could do nothing for him on the ground. Pitts rose, collected the standard and left the three heads to enjoy a rare moment of agreement.\n\nThe committee’s business was concluded.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -5153,7 +5529,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 16,
+      "mobile_copy_word_count": 47,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -5176,6 +5552,18 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "certified finish",
+        "exact_body_blocks": [
+          "Hollingshead had carried a 397.17-point advantage through the regular season. It could do nothing for him on the ground. Pitts rose, collected the standard and left the three heads to enjoy a rare moment of agreement.",
+          "The committee’s business was concluded."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -5191,6 +5579,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Grove Result",
+        "A year after finishing 4–10, Hollingshead had reached the championship matchup. His scoring record would remain in the ledger, where it belonged. There was still another result to add before he could claim anything more.",
         "Slob on my Dobb reaches the final.",
         "FINAL"
       ],
@@ -5281,7 +5670,7 @@
       },
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -5297,15 +5686,16 @@
       "continuity_in": "P022 same branch and wear.",
       "continuity_out": "Both matchups certified only when provider confirms; no admission assumed.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Grove Result",
       "chapter_beat": "GROVE_RESULT",
       "reader_takeaway": "Exact provider final on architectural embedded board; both branches distinct; no unapproved public route.",
       "fact_dependencies": [
-        "CERTIFIED_ESPN_W16_WINNER_3"
+        "CERTIFIED_ESPN_W16_WINNER_3",
+        "GFORM"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": {
         "source": "certified ESPN final row only",
@@ -5378,7 +5768,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Exact provider final on architectural embedded board; both branches distinct; no unapproved public route.",
+      "prose_tells": "A year after finishing 4–10, Hollingshead had reached the championship matchup. His scoring record would remain in the ledger, where it belonged. There was still another result to add before he could claim anything more.\n\nSlob on my Dobb reaches the final.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -5390,7 +5780,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 13,
+      "mobile_copy_word_count": 48,
       "creative_dna_patterns": [
         "matchup_progression_receipt",
         "cinematic_sequence"
@@ -5415,6 +5805,32 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "aftermath and deterministic scoreboard",
+        "exact_body_blocks": [
+          "A year after finishing 4–10, Hollingshead had reached the championship matchup. His scoring record would remain in the ledger, where it belonged. There was still another result to add before he could claim anything more.",
+          "Slob on my Dobb reaches the final."
+        ],
+        "exact_static_fact_blocks": [
+          "FINAL"
+        ],
+        "deterministic_final_fields": {
+          "source": "certified ESPN final row only",
+          "team_ids": [
+            3,
+            6
+          ],
+          "labels": [
+            "Slob on my Dobb",
+            "Three Dreaded Snake"
+          ],
+          "values": null,
+          "render_empty": false
+        },
+        "placement": "Caption/aftermath block and architectural result board; exact final from certification, no placeholder",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -5430,6 +5846,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Grove Result",
+        "The man who once finished 1–13 had earned another week on Playoff Island. Pitts had never needed the season’s largest total to arrive here. He needed the one that the scoreboard now recorded.",
         "Three Dreaded Snake reaches the final.",
         "FINAL"
       ],
@@ -5520,7 +5937,7 @@
       },
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -5536,15 +5953,16 @@
       "continuity_in": "P022 same branch and wear.",
       "continuity_out": "Both matchups certified only when provider confirms; no admission assumed.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Grove Result",
       "chapter_beat": "GROVE_RESULT",
       "reader_takeaway": "Exact provider final on architectural embedded board; both branches distinct; no unapproved public route.",
       "fact_dependencies": [
-        "CERTIFIED_ESPN_W16_WINNER_6"
+        "CERTIFIED_ESPN_W16_WINNER_6",
+        "GFORM"
       ],
       "fact_lock_receipts": [
-        "FLAIM_WEEK16_REFRESH.json (historical inputs; certified finals still missing)"
+        "FLAIM_WEEK16_REFRESH.json: pinned historical source, no new final certification"
       ],
       "deterministic_data_fields": {
         "source": "certified ESPN final row only",
@@ -5617,7 +6035,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Exact provider final on architectural embedded board; both branches distinct; no unapproved public route.",
+      "prose_tells": "The man who once finished 1–13 had earned another week on Playoff Island. Pitts had never needed the season’s largest total to arrive here. He needed the one that the scoreboard now recorded.\n\nThree Dreaded Snake reaches the final.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -5629,7 +6047,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 12,
+      "mobile_copy_word_count": 45,
       "creative_dna_patterns": [
         "matchup_progression_receipt",
         "cinematic_sequence"
@@ -5654,6 +6072,32 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "aftermath and deterministic scoreboard",
+        "exact_body_blocks": [
+          "The man who once finished 1–13 had earned another week on Playoff Island. Pitts had never needed the season’s largest total to arrive here. He needed the one that the scoreboard now recorded.",
+          "Three Dreaded Snake reaches the final."
+        ],
+        "exact_static_fact_blocks": [
+          "FINAL"
+        ],
+        "deterministic_final_fields": {
+          "source": "certified ESPN final row only",
+          "team_ids": [
+            3,
+            6
+          ],
+          "labels": [
+            "Slob on my Dobb",
+            "Three Dreaded Snake"
+          ],
+          "values": null,
+          "render_empty": false
+        },
+        "placement": "Caption/aftermath block and architectural result board; exact final from certification, no placeholder",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -5669,7 +6113,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Christmas Silence",
-        "The field grows smaller. The island grows louder."
+        "The courts were finished with their business. In Crown Stair’s galleries, spectators still had something to say about the sword and the putter. In the grove, the standard would be spoken of long after the plunger had departed. The league’s official record had room for considerably fewer words."
       ],
       "nonprinting_manuscript": "Both certified only. Default separate public reaction and historical ledger; trace artifacts need separate accepted custody.",
       "shots": [
@@ -5746,7 +6190,7 @@
       "spectator_fallback": "Local protected galleries only; Losers Beach alternate held",
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -5762,7 +6206,7 @@
       "continuity_in": "Two certified results only.",
       "continuity_out": "Local public reaction, no beach arrivals inferred.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Christmas Silence",
       "chapter_beat": "POST",
       "reader_takeaway": "Both certified only. Default separate public reaction and historical ledger; trace artifacts need separate accepted custody.",
@@ -5806,7 +6250,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Both certified only. Default separate public reaction and historical ledger; trace artifacts need separate accepted custody.",
+      "prose_tells": "The courts were finished with their business. In Crown Stair’s galleries, spectators still had something to say about the sword and the putter. In the grove, the standard would be spoken of long after the plunger had departed. The league’s official record had room for considerably fewer words.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -5818,7 +6262,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 14,
+      "mobile_copy_word_count": 54,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -5842,6 +6286,17 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "interlude",
+        "exact_body_blocks": [
+          "The courts were finished with their business. In Crown Stair’s galleries, spectators still had something to say about the sword and the putter. In the grove, the standard would be spoken of long after the plunger had departed. The league’s official record had room for considerably fewer words."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -5853,7 +6308,8 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "Ten Out, Two In",
-        "Ten of twelve have been eliminated. Two have a final left."
+        "Five had missed the invitation. Three more had been removed from the quarterfinals. Christmas weekend had now added two names to the list. The season was over for ten owners; the right to complain about next week’s lineup belonged exclusively to the remaining two.",
+        "There would be plenty of advice from the other ten."
       ],
       "nonprinting_manuscript": "Default editorial elimination ledger not physical arrivals. Optional ten-person Beach only after admitted and mounted; no broadcast and dog not counted.",
       "shots": [
@@ -5901,7 +6357,7 @@
       "spectator_fallback": "Default local anonymous protected galleries; ten eligible beach occupants only if separately admitted and reference-mounted. No assertion of arrivals.",
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 75,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -5917,7 +6373,7 @@
       "continuity_in": "Both results certified; eight prior eliminations.",
       "continuity_out": "Ten eliminated, two finalist names certified.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Ten Out, Two In",
       "chapter_beat": "POST",
       "reader_takeaway": "Default editorial elimination ledger not physical arrivals. Optional ten-person Beach only after admitted and mounted; no broadcast and dog not counted.",
@@ -5962,7 +6418,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Default editorial elimination ledger not physical arrivals. Optional ten-person Beach only after admitted and mounted; no broadcast and dog not counted.",
+      "prose_tells": "Five had missed the invitation. Three more had been removed from the quarterfinals. Christmas weekend had now added two names to the list. The season was over for ten owners; the right to complain about next week’s lineup belonged exclusively to the remaining two.\n\nThere would be plenty of advice from the other ten.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -5974,7 +6430,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 18,
+      "mobile_copy_word_count": 61,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -6003,6 +6459,22 @@
         "active_location_id": null,
         "condition": "approved admission, route, character mounting, separate daylight continuity, no broadcast until ratified",
         "default": "detached editorial ledger/prep"
+      },
+      "manuscript_layout": {
+        "mode": "elimination ledger",
+        "exact_body_blocks": [
+          "Five had missed the invitation. Three more had been removed from the quarterfinals. Christmas weekend had now added two names to the list. The season was over for ten owners; the right to complain about next week’s lineup belonged exclusively to the remaining two.",
+          "There would be plenty of advice from the other ten."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": {
+          "source": "certified ESPN W16 losers and verified prior eliminations",
+          "render_empty": false,
+          "semifinal_loser_ids": null
+        },
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -6014,7 +6486,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Final Two",
-        "There is no bracket left to hide behind."
+        "There was no seed left to conquer, no other pairing to keep an eye on, and no convenient way to blame the bracket. Two names would occupy the championship line. Somewhere between their next lineup decisions lay an answer to the question the league had been asking since draft night."
       ],
       "nonprinting_manuscript": "Deterministic bracket uses two certified winner IDs and names. No scores repeated, no champion forecast.",
       "shots": [
@@ -6062,7 +6534,7 @@
       "spectator_fallback": "Local protected galleries only; Losers Beach alternate held",
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -6078,7 +6550,7 @@
       "continuity_in": "P025 certified eliminations.",
       "continuity_out": "Two names only, final undecided.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "The Final Two",
       "chapter_beat": "POST",
       "reader_takeaway": "Deterministic bracket uses two certified winner IDs and names. No scores repeated, no champion forecast.",
@@ -6123,7 +6595,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Deterministic bracket uses two certified winner IDs and names. No scores repeated, no champion forecast.",
+      "prose_tells": "There was no seed left to conquer, no other pairing to keep an eye on, and no convenient way to blame the bracket. Two names would occupy the championship line. Somewhere between their next lineup decisions lay an answer to the question the league had been asking since draft night.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -6135,7 +6607,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 14,
+      "mobile_copy_word_count": 56,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -6159,6 +6631,22 @@
         "copy_proof_390px": null,
         "native_png_receipt": null,
         "commissioner_approval": null
+      },
+      "manuscript_layout": {
+        "mode": "championship binding",
+        "exact_body_blocks": [
+          "There was no seed left to conquer, no other pairing to keep an eye on, and no convenient way to blame the bracket. Two names would occupy the championship line. Somewhere between their next lineup decisions lay an answer to the question the league had been asking since draft night."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": {
+          "source": "certified final ESPN results for both fixtures",
+          "winner_team_ids": null,
+          "finalist_labels": null,
+          "render_empty": false
+        },
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     },
     {
@@ -6170,7 +6658,8 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "One Last Field",
-        "Two remain. One final. No more invitations."
+        "The championship line had room for two names and only one result. No new champion had been announced; the gates on the final horizon still stood unclaimed. The island could offer both men an entrance.",
+        "Getting their hands on the trophy was their own problem."
       ],
       "nonprinting_manuscript": "Default neutral abstract teaser until Last Field reveal approved. Candidate architecture alternate only, empty and no assumed arrival.",
       "shots": [
@@ -6222,7 +6711,7 @@
       },
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
-        "mobile_copy_budget_words": 45,
+        "mobile_copy_budget_words": 65,
         "foreground": "principal/action or primary title",
         "midground": "distinct venue and opponent reaction",
         "background": "approved environment and protected spectators; no visual clutter"
@@ -6238,7 +6727,7 @@
       "continuity_in": "P026 certified finalist binding.",
       "continuity_out": "Final remains undecided; no arrival claim.",
       "page_state": "CONTRACTED_HELD",
-      "copy_status": "EXACT STATIC TEXT; outcome and score bindings withheld; final typography unproved",
+      "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "One Last Field",
       "chapter_beat": "POST",
       "reader_takeaway": "Default neutral abstract teaser until Last Field reveal approved. Candidate architecture alternate only, empty and no assumed arrival.",
@@ -6278,7 +6767,7 @@
         "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
-      "prose_tells": "Default neutral abstract teaser until Last Field reveal approved. Candidate architecture alternate only, empty and no assumed arrival.",
+      "prose_tells": "The championship line had room for two names and only one result. No new champion had been announced; the gates on the final horizon still stood unclaimed. The island could offer both men an entrance.\n\nGetting their hands on the trophy was their own problem.",
       "art_text_ratio": "85:15",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
@@ -6290,7 +6779,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 13,
+      "mobile_copy_word_count": 51,
       "creative_dna_patterns": [
         "cinematic_sequence"
       ],
@@ -6324,6 +6813,18 @@
         ],
         "active_location_id": null,
         "condition": "approved venue reveal after both results, no principals or predicted title"
+      },
+      "manuscript_layout": {
+        "mode": "quiet final preview",
+        "exact_body_blocks": [
+          "The championship line had room for two names and only one result. No new champion had been announced; the gates on the final horizon still stood unclaimed. The island could offer both men an entrance.",
+          "Getting their hands on the trophy was their own problem."
+        ],
+        "exact_static_fact_blocks": [],
+        "deterministic_final_fields": null,
+        "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
+        "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
+        "original_fiction": true
       }
     }
   ],
@@ -6724,5 +7225,26 @@
     "native_renderer": "HELD",
     "rendering": "HELD"
   },
-  "editorial_name_note": "Flaim exact provider display Slob on my Dobb; use that on official bracket and scoreboards; narrative may use known editorial alias Slob on my Dobbs but not in deterministic labels."
+  "editorial_name_note": "Flaim exact provider display Slob on my Dobb; use that on official bracket and scoreboards; narrative may use known editorial alias Slob on my Dobbs but not in deterministic labels.",
+  "manuscript_revision": {
+    "name": "Literary recovery — manuscript-first",
+    "status": "REVISED_SOURCE_FOR_COMMISSIONER_REVIEW_RENDER_HELD",
+    "prior_contract_blob": "c7d5afdcbf0c3eda61b574e88c5b4f0334ab9bf3",
+    "precedents": [
+      {
+        "blob": "bde60c4612c4a8d47fd8fc10c03f2aa70c3a88d8",
+        "path": "WEEK_6_FULL_EDITORIAL_MANUSCRIPT_REVIEW_DRAFT.md"
+      },
+      {
+        "blob": "94395760bc4a5e61c24135ee78751ad05f049b57",
+        "path": "WEEK_04_WRITING_RECOVERY_AUDIT_2026-10-06.md"
+      },
+      {
+        "blob": "d4d46f23236bc665f516965cfe95436606ed7a09",
+        "path": "COMMISSIONER_CREATIVE_DNA_V1.md"
+      }
+    ],
+    "scope": "Copy blocks, fact dependencies and copyfit allocation only. No geometry, shot, reference, condition, output, or render authority altered.",
+    "rules": "One exact issue-level reader manuscript; fictional dialogue, causal beats and institutional/character voice; fact typography deterministic; copy density varies by page; visual proof pending."
+  }
 }
