@@ -1,0 +1,48 @@
+{
+  "reader": "P030",
+  "treatment": "P012-W12",
+  "title": "The Final Verdict",
+  "status": "candidate_for_commissioner_approval",
+  "commissioner_preflight": "17b50b3764ad0453f7d3d36f53fc49963171d35e",
+  "previous_reader": {
+    "folio": "P029",
+    "commissioner_approved": "Image A (supersedes prior B candidate)",
+    "rd1_filename": "Round 1_ The Quarry Putt.png",
+    "rd1_raw_sha256": "b5aa82e5fced1ba307547b0ecda0c960c1ebfbcbb98864e31c47f745135de244",
+    "approved_reader_sha256": "661fa6782f558756aef1311bcc77d514993673ef68b6c4c1666c7f42a6d6235b",
+    "approved_reader_library_id": "libfile_fde3_f-aed47d1798548191b7b09e7599fd14de_2eee84e7ff348191b640e7e89e21c377"
+  },
+  "scoreboard_precedent": {
+    "reader": "P021",
+    "rd1_raw_sha256": "b6529f7ddd6f0ea70e4603a5ffc019e5a63242b3767eb20a43a15c7a40e43605",
+    "export_ref_sha256": "9e3e5f2985ebc304fc0efabceea3eb35c08a66a0bf183c1702f58c9b758d317d"
+  },
+  "result": {
+    "winner": "Dr. Duckhook",
+    "winner_score": "179.70",
+    "defeated": "Seven Deadly Chins",
+    "defeated_score": "128.76",
+    "advances": "Dr. Duckhook"
+  },
+  "shots": [
+    "Duckhook celebrates, unmasked Whipple remains down, sledgehammer dropped",
+    "Duckhook walks out with his putter; HMB applauds in protected balcony, defeated Whipple remains down",
+    "Physical basalt scoreboard inset in exit architecture; Duckhook leaves"
+  ],
+  "qa": {
+    "independent": "PASS exact scores and names, architecture-integrated basalt scoreboard, nighttime rain and character continuity, no P031 claims",
+    "minor_caveat": "Raised putter foreshortened in first panel versus shoulder carry in later shots, no duplication",
+    "native": "941x1672",
+    "export": "1080x1920 proportional resize and center extent, no stretching",
+    "no_page_number": true,
+    "no_next_round_claims": true
+  },
+  "artifact": {
+    "filename": "Schemin-26-Round-1-Reader-P030-The-Final-Verdict-1080x1920.png",
+    "native_sha256": "586b615813d745b0c3f48dee78f912bdf5b96771a00c7bd9df4a590c4dd8dc99",
+    "export_sha256": "4d2701558dbc8b4238f19d2df1f8eccd5d13b884458c75c99e3ff9b3838bc58d",
+    "bytes": 3226069,
+    "library_id": "libfile_fde3_f-2a88fb5870ac81919dad0ed0aa287cee_2eee84e7ff348191b640e7e89e21c377"
+  },
+  "P031": "HELD"
+}
