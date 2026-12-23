@@ -1,0 +1,70 @@
+{
+  "reader_position": 25,
+  "treatment_id": "P007",
+  "title": "The Counterattack",
+  "date": "2026-12-23",
+  "authorization": "Reader P024 approved; reader P025 individually authorized; reader P026 held",
+  "source": {
+    "original_drawing": "998559a9d2712b0ffb24598ff40709a919b2bd0d",
+    "commissioner_override_commit": "17b50b3764ad0453f7d3d36f53fc49963171d35e",
+    "previous_reader_receipt": "1e35250644ba32a52447d2e7cc9f53816c8cdee2"
+  },
+  "references": {
+    "Whipple_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+    "Wilson_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+    "prior_rd1_P024_raw_sha256": "de1f83b432d92b59c6473879745a64b541531f6df9b7ea2cf5dd124e4a3dd6d9",
+    "prior_rd1_name": "Putter versus sledgehammer.png",
+    "provider_binding_receipt": "not exposed"
+  },
+  "location": "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+  "story": [
+    "Whipple swings horizontally; Duck deflects hammer with putter",
+    "Hammer hits empty floor; Duck counterstrikes shoulder armor",
+    "Duck strikes outer thigh; Whipple staggers upright, setting up P026"
+  ],
+  "copy": [
+    "ROUND 1 PLAYOFFS",
+    "THE COUNTERATTACK"
+  ],
+  "copy_note": "Optional prior two lines omitted to prioritize physical action under commissioner override.",
+  "attempts": [
+    {
+      "sha256": "8ca001e9059952fef9fc037c8740e969e9fee77fd88966ccb6da8e001dd1770a",
+      "disposition": "rejected: double hammer haft bottom panel"
+    },
+    {
+      "sha256": "dc0c38ed0bfbb4f67a7eee8f2ccaee6bc3186bcb8cb2d7f0e86ce63497750f99",
+      "native_size": [
+        941,
+        1671
+      ],
+      "disposition": "corrected single continuous haft, independent QA pass"
+    }
+  ],
+  "export": {
+    "name": "Schemin-26-Round-1-Reader-P025-The-Counterattack-1080x1920.png",
+    "format": "PNG",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "method": "proportional full-bleed resize, no padding/stretch",
+    "sha256": "4fdafcfa91a10716c4777752224c35371ce631a8076b4de39cf6a45205b3ed35",
+    "bytes": 2912067,
+    "library_file_id": "libfile_fde3_f-57f688ac1f388191b1b11bca7447ee54_2eee84e7ff348191b640e7e89e21c377",
+    "version": 0
+  },
+  "visual_qa": {
+    "night_palette": "pass",
+    "three_weapon_exchanges": "pass",
+    "stone_continuity": "pass",
+    "character_gear": "pass visual; exact TRTL geometry not independently verified",
+    "hammer_mask": "pass",
+    "no_score": "pass",
+    "no_page_number": "pass",
+    "no_border": "pass",
+    "independent_review": "pass"
+  },
+  "status": "rendered and verified delivery, awaiting commissioner approval",
+  "reader_P026": "HELD"
+}
