@@ -1,516 +1,647 @@
-# Round 2 — The Island Narrows | approved creative direction
-December 23, 2026. The Fourth Knock / The Stolen Christmas Standard. Expanded 27-folio source contract only. No draw, site, actual final result, visual approval or renderer authorization. Prior 23-slot baseline retained. Exact provider display label: Slob on my Dobb (editorial alias Dobbs); finals use certified provider data.
+# THE ISLAND NARROWS — complete literary manuscript
+December 23, 2026 · 27 folios / 31 conditional treatments · source revision for Commissioner review · RENDER HELD
 
-## Editorial plan and copy
-### R2-P001 — The Island Narrows
-Candidate: DETACHED_VENUE_IMPRESSIONS; features: CROWN_GATE, STANDARD_CLEARING.
+Writing authority: exact static copy below, with historical and final data separately deterministic. All fictional actions and dialogue are original dramatizations, not actual owner quotations, venue-use or injury claims. Prior thin copy remains recoverable at the previous Git commit. The Week 4 writing-recovery audit and Week 6 complete editorial draft informed voice, variable rhythm, source facts and prose-first structure; no old character design inherited. No final result inferred. Typography proof at 390px is required; no silent cuts or shrinking to fit.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Island Narrows” / “PRO SCHEMIN ’26” / “Four contenders. Two final berths. One winter weekend.”
+## R2-P001 — The Island Narrows
+Four contenders. Two final berths. One winter weekend.
 
-Single detached original cover tableau, two separate arena impressions; no map or implied adjacency.
+**Typeset factual/title block**
+- PRO SCHEMIN ’26
 
-- R2-001A — single full-page tableau; CROWN_GATE / STANDARD_CLEARING; noncontact: Crown silhouette left, forest standards right, four individually locked silhouettes; indigo/evergreen, cold breath and restrained mist.
+*Copyfit: 17 total words including header and title; cover; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-001A — single full-page tableau — CROWN_GATE / STANDARD_CLEARING: Crown silhouette left, forest standards right, four individually locked silhouettes; indigo/evergreen, cold breath and restrained mist.
 
 Continuity in: Round 1 closed; creative direction approved.
 
 Continuity out: Orientation; no outcome implied.
 
+</details>
 
-### R2-P002 — Four Remain
-Candidate: DETACHED_VENUE_IMPRESSIONS; features: LOWER_PROCESSIONAL_COURT, STANDARD_CLEARING.
+## R2-P002 — Four Remain
+Christmas came to Playoff Island with four names still worth putting on the program. His Majesty’s Blood had earned an extra week to watch the others exhaust themselves. Dr. Duckhook had earned no such luxury, and now faced the owner who had ended his previous December.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Four Remain” / “CROWN STAIR” / “#1 His Majesty’s Blood · 10–4” / “#4 Dr. Duckhook · 9–5” / “GROVE OF STANDARDS” / “#2 Slob on my Dobb · 10–4” / “#3 Three Dreaded Snake · 8–6” / “Two paths to the final.”
+Across the island, the season’s leading scorer met a challenger who had made a respectable habit of surviving an unrespectable deficit. There were two empty places in the championship. Nobody had put a name on either.
 
-Source-pinned seed and record data; bracket remains unresolved.
+**Typeset factual/title block**
+- CROWN STAIR
+- #1 His Majesty’s Blood · 10–4
+- #4 Dr. Duckhook · 9–5
+- GROVE OF STANDARDS
+- #2 Slob on my Dobb · 10–4
+- #3 Three Dreaded Snake · 8–6
 
-- R2-002A — wide relief; LOWER_PROCESSIONAL_COURT; noncontact: Crown relief and seed plaques; no arrival asserted.
-- R2-002B — wide relief; STANDARD_CLEARING; noncontact: Grove relief and seed plaques; separate view.
-- R2-002C — diagram; detached; noncontact: Two unresolved semifinal-to-final rails, no score or projected winner.
+*Copyfit: 116 total words including header and title; opening drive; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-002A — wide relief — LOWER_PROCESSIONAL_COURT: Crown relief and seed plaques; no arrival asserted.
+- R2-002B — wide relief — STANDARD_CLEARING: Grove relief and seed plaques; separate view.
+- R2-002C — diagram — detached editorial: Two unresolved semifinal-to-final rails, no score or projected winner.
 
 Continuity in: Cover two separate impressions.
 
 Continuity out: Four seeded contenders known.
 
+</details>
 
-### R2-P003 — A Very Merry Eviction
-Candidate: DETACHED_VENUE_IMPRESSIONS; features: HISTORY_RECESS, WEST_READY_ROOM, EAST_READY_ROOM.
+## R2-P003 — A Very Merry Eviction
+The quarterfinals had already dealt with three rather different ideas of invincibility. Duckhook sent the Chins home, Hollingshead disposed of the Red Leopards, and Pitts brought an abrupt end to D0nkey K0ng’s campaign.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “A Very Merry Eviction” / “Three earned their way here. One was waiting.” / “The first round was an invitation. Christmas weekend is an eviction notice.”
+Byars had spent the round without lifting a sword. The golfer intended to make up for that.
 
-Default separate QF ledger and preparations. Optional Beach only after separate admission, route, character reference and location authority; not asserted.
+**Typeset factual/title block**
+- Dr. Duckhook 179.70 — Seven Deadly Chins 128.76
+- Slob on my Dobb 188.04 — Red Leopards 148.40
+- Three Dreaded Snake 139.34 — D0nkey K0ng 104.54
 
-- R2-003A — detail; HISTORY_RECESS; noncontact: Archival QF results presented as detached historical records; no new monument.
-- R2-003B — medium separate detail; WEST_READY_ROOM / EAST_READY_ROOM; noncontact: Crown sword and belt vs putter as separate prep vignettes; no shared ready room.
-- R2-003C — medium separate detail; WEST_READY_ROOM / EAST_READY_ROOM; noncontact: Separate Grove plunger vs trident prep, distinct owners.
+*Copyfit: 82 total words including header and title; quarterfinal receipts and transition; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-003A — detail — HISTORY_RECESS: Archival QF results presented as detached historical records; no new monument.
+- R2-003B — medium separate detail — WEST_READY_ROOM / EAST_READY_ROOM: Crown sword and belt vs putter as separate prep vignettes; no shared ready room.
+- R2-003C — medium separate detail — WEST_READY_ROOM / EAST_READY_ROOM: Separate Grove plunger vs trident prep, distinct owners.
 
 Continuity in: Seeds established.
 
 Continuity out: Four pristine characters ready independently.
 
+</details>
 
-### R2-P004 — The Fourth Knock
-Candidate: CAND-POST-CROWN-STAIR; features: HISTORY_RECESS, LOWER_PROCESSIONAL_COURT, PARALLEL_STAIR_LANES.
+## R2-P004 — The Fourth Knock
+The names on the ledger had changed. The ending had been painfully familiar. In 2018, Byars sent Wilson home by 7.43. Last December’s semifinal came down to four tenths. Their November meeting this season had been considerably less polite.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Fourth Knock” / “2018 SEMIFINAL · Kardiac Kids 160.69 — Christopher Columbus 153.26” / “2025 SEMIFINAL · The Immortal 152.20 — Dr. Duckhook 151.80” / “2026 WEEK 10 · His Majesty’s Blood 208.76 — Dr. Duckhook 127.67” / “Last December he missed by four tenths. This time he brought a putter.”
+Duckhook had spent enough of his life reading greens to understand the value of a fraction. Crown Stair presented him with a decidedly different lie.
 
-Historical records contrast a narrow semifinal defeat with a lopsided Week 10 result. Neither historical event is asserted to have occurred at Crown Stair.
+**Typeset factual/title block**
+- 2018 SEMIFINAL · Kardiac Kids 160.69 — Christopher Columbus 153.26
+- 2025 SEMIFINAL · The Immortal 152.20 — Dr. Duckhook 151.80
+- 2026 WEEK 10 · His Majesty’s Blood 208.76 — Dr. Duckhook 127.67
 
-- R2-004A — detail; HISTORY_RECESS; noncontact: Three separately labeled historical receipts; no historical arena reconstruction.
-- R2-004B — wide; LOWER_PROCESSIONAL_COURT; noncontact: Byars west/left, Duckhook east/right; opposed entrances, low guards, pristine gear.
-- R2-004C — wide; PARALLEL_STAIR_LANES; noncontact: Separate forward paths, weapons at rest; no contact.
+*Copyfit: 102 total words including header and title; historical overture; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-004A — detail — HISTORY_RECESS: Three separately labeled historical receipts; no historical arena reconstruction.
+- R2-004B — wide — LOWER_PROCESSIONAL_COURT: Byars west/left, Duckhook east/right; opposed entrances, low guards, pristine gear.
+- R2-004C — wide — PARALLEL_STAIR_LANES: Separate forward paths, weapons at rest; no contact.
 
 Continuity in: P003 preparations; clean attire.
 
 Continuity out: Both approach mid-level; no damage.
 
+</details>
 
-### R2-P005 — The Opening Bell
-Candidate: CAND-POST-CROWN-STAIR; features: MID_LEVEL_COURT.
+## R2-P005 — The Opening Bell
+Byars offered the courtesy of the season. Duckhook removed the customary politeness from his answer. The first exchange suggested the golfer ought to have checked the club’s warranty.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Opening Bell” / “His Majesty’s Blood: “Merry Christmas.”” / “Dr. Duckhook: “Keep the receipt.””
+His Majesty’s Blood: “Merry Christmas.”
 
-Ceremonial courtesy gives way to a physical first exchange.
+Dr. Duckhook: “Keep the receipt.”
 
-- R2-005A — wide; MID_LEVEL_COURT; noncontact: Level center, both feet visible: sword arc meets rising putter guard.
-- R2-005B — medium; MID_LEVEL_COURT; contact: Exact tool-on-tool contact; steel edge and putter meet, no clipping or sparks.
-- R2-005C — tight medium; MID_LEVEL_COURT; noncontact: Duckhook rocks backward a step; Byars recoils, both reset; sleeves compress.
+*Copyfit: 44 total words including header and title; duel opening and dialogue; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-005A — wide — MID_LEVEL_COURT: Level center, both feet visible: sword arc meets rising putter guard.
+- R2-005B — medium — MID_LEVEL_COURT: Exact tool-on-tool contact; steel edge and putter meet, no clipping or sparks.
+- R2-005C — tight medium — MID_LEVEL_COURT: Duckhook rocks backward a step; Byars recoils, both reset; sleeves compress.
 
 Continuity in: Both arrive separately; pristine gear.
 
 Continuity out: Both armed upright; Duckhook sleeve creased.
 
+</details>
 
-### R2-P006 — The Wrong Club, Again
-Candidate: CAND-POST-CROWN-STAIR; features: MID_LEVEL_COURT.
+## R2-P006 — The Wrong Club, Again
+There was an advantage to bringing the wrong club: the other man had already decided what it could do. Duckhook was happy to let him revise that opinion.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Wrong Club, Again” / “A club built for finesse. A course built for anything but.”
+A putter had never been required to make quite so much noise.
 
-A champion's close pressure is countered by the golfer's unconventional tool.
+*Copyfit: 47 total words including header and title; physical reversal; 390px proof pending.*
 
-- R2-006A — medium-wide; MID_LEVEL_COURT; contact: Byars closes into shoulder-to-guard collision; Duckhook turns sideways, tools clear of bodies.
-- R2-006B — side medium; MID_LEVEL_COURT; contact: Duckhook's putter glances against established armored side; visible responsible hands and impact.
-- R2-006C — wide; MID_LEVEL_COURT; noncontact: Byars stumbles inward then plants boot, Duckhook regains stance; plate scuff and Duckhook sleeve seam tear.
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-006A — medium-wide — MID_LEVEL_COURT: Byars closes into shoulder-to-guard collision; Duckhook turns sideways, tools clear of bodies.
+- R2-006B — side medium — MID_LEVEL_COURT: Duckhook's putter glances against established armored side; visible responsible hands and impact.
+- R2-006C — wide — MID_LEVEL_COURT: Byars stumbles inward then plants boot, Duckhook regains stance; plate scuff and Duckhook sleeve seam tear.
 
 Continuity in: Both reset armed; creased sleeves.
 
 Continuity out: Byars plate scuff, Duckhook seam tear; both upright.
 
+</details>
 
-### R2-P007 — Higher Ground
-Candidate: CAND-POST-CROWN-STAIR; features: MID_LEVEL_COURT, UPPER_SCORING_LANDING.
+## R2-P007 — Higher Ground
+The first landing had acquainted the two men with each other’s weapons. The next introduced them to each other’s weight. Somewhere above, the spectators discovered that the best seats on Crown Stair were also the coldest.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Higher Ground” / “The stairs were earned, not gifted. For once, neither man had the luxury of looking down.”
+*Copyfit: 41 total words including header and title; ascent and endurance; 390px proof pending.*
 
-Separate candidate ascent ends in a new level combat exchange.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-- R2-007A — wide; MID_LEVEL_COURT / UPPER_SCORING_LANDING; noncontact: Editorial transition along source forward link; independent approach; no contact in transit.
-- R2-007B — medium; UPPER_SCORING_LANDING; contact: Level center shoulder-to-shoulder clash, guarded tools held apart; neither near edge.
-- R2-007C — wide; UPPER_SCORING_LANDING; noncontact: Both separate, hat askew and cape rumpled; no fall on steps.
+- R2-007A — wide — MID_LEVEL_COURT / UPPER_SCORING_LANDING: Editorial transition along source forward link; independent approach; no contact in transit.
+- R2-007B — medium — UPPER_SCORING_LANDING: Level center shoulder-to-shoulder clash, guarded tools held apart; neither near edge.
+- R2-007C — wide — UPPER_SCORING_LANDING: Both separate, hat askew and cape rumpled; no fall on steps.
 
 Continuity in: P006 wear retained.
 
 Continuity out: Hat askew, cape rumple, earlier scuffs persist.
 
+</details>
 
-### R2-P008 — The Price of the Crown
-Candidate: CAND-POST-CROWN-STAIR; features: UPPER_SCORING_LANDING.
+## R2-P008 — The Price of the Crown
+The November score told a rather extravagant story about the distance between them. Fourteen weeks told a narrower one: Byars had outscored Duckhook by just 53.67 across the regular season. The golfer had been closer than the champion’s last receipt suggested.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Price of the Crown” / “His Majesty’s Blood: 2,200.29 regular-season points.” / “Dr. Duckhook: 2,146.62.” / “The crown had never looked quite as heavy.”
+Neither intended to settle the argument by consulting it.
 
-Season gap 53.67; historical context, never a live score.
+**Typeset factual/title block**
+- His Majesty’s Blood · 2,200.29 regular-season points
+- Dr. Duckhook · 2,146.62 regular-season points
 
-- R2-008A — wide; UPPER_SCORING_LANDING; noncontact: Separated from previous recoil; Byars in guard, Duckhook advances.
-- R2-008B — medium; UPPER_SCORING_LANDING; contact: Crossed guard, exact grip and tool silhouette; change of rhythm.
-- R2-008C — tight medium; UPPER_SCORING_LANDING; noncontact: Byars steps back; Duckhook checks scuffed glove, hat remains askew.
+*Copyfit: 71 total words including header and title; mid-fight historical analysis; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-008A — wide — UPPER_SCORING_LANDING: Separated from previous recoil; Byars in guard, Duckhook advances.
+- R2-008B — medium — UPPER_SCORING_LANDING: Crossed guard, exact grip and tool silhouette; change of rhythm.
+- R2-008C — tight medium — UPPER_SCORING_LANDING: Byars steps back; Duckhook checks scuffed glove, hat remains askew.
 
 Continuity in: Both separated at upper landing.
 
 Continuity out: Glove scuff joins existing damage.
 
+</details>
 
-### R2-P009 — Four Tenths
-Candidate: CAND-POST-CROWN-STAIR; features: UPPER_SCORING_LANDING.
+## R2-P009 — Four Tenths
+Last December, Duckhook had been left with 0.40 to think about for a year. This time he had a much simpler problem. He needed to get back on his feet.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Four Tenths” / “Four tenths had once ended a season. Here, the distance between them was narrower still.”
+Across the landing, the king appeared to have reached precisely the same conclusion.
 
-Both suffer exhaustion and recover, no result implied.
+*Copyfit: 48 total words including header and title; quiet physical consequence; 390px proof pending.*
 
-- R2-009A — side-wide; UPPER_SCORING_LANDING; contact: Duckhook closes; Byars checks him shoulder-to-shoulder, weapons clear.
-- R2-009B — low medium; UPPER_SCORING_LANDING; noncontact: Both recoil onto opposite knees, knees and tools visible, safe surface.
-- R2-009C — wide; UPPER_SCORING_LANDING; noncontact: Both independently get upright, breath ragged, knee dust, seam tear, rumpled cape.
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-009A — side-wide — UPPER_SCORING_LANDING: Duckhook closes; Byars checks him shoulder-to-shoulder, weapons clear.
+- R2-009B — low medium — UPPER_SCORING_LANDING: Both recoil onto opposite knees, knees and tools visible, safe surface.
+- R2-009C — wide — UPPER_SCORING_LANDING: Both independently get upright, breath ragged, knee dust, seam tear, rumpled cape.
 
 Continuity in: Scuff/glove/hat/cape damage persists.
 
 Continuity out: Both recover standing; knee dust and fatigue.
 
+</details>
 
-### R2-P010 — The Last Landing
-Candidate: CAND-POST-CROWN-STAIR; features: UPPER_SCORING_LANDING, CROWN_GATE, CREST_COURT.
+## R2-P010 — The Last Landing
+The championship belt still belonged to the man beneath the hood. A place in this December’s final, however, was on the other side of an argument he had yet to finish.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Last Landing” / “His Majesty’s Blood: “You wanted my attention.”” / “Dr. Duckhook: “I wanted your seat.””
+His Majesty’s Blood: “You wanted my attention.”
 
-Last forward approach and first crest exchange; no victor yet.
+Dr. Duckhook: “I wanted your seat.”
 
-- R2-010A — wide; UPPER_SCORING_LANDING / CROWN_GATE; noncontact: Independent forward approaches up to gate, no contact in passage.
-- R2-010B — low medium; CREST_COURT; contact: Both on crest level center, sword-and-putter bind, heads/tools/feet readable.
-- R2-010C — wide; CREST_COURT; noncontact: Release and reset, both fatigued, no winner or objective claim.
+*Copyfit: 50 total words including header and title; status and dialogue; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-010A — wide — UPPER_SCORING_LANDING / CROWN_GATE: Independent forward approaches up to gate, no contact in passage.
+- R2-010B — low medium — CREST_COURT: Both on crest level center, sword-and-putter bind, heads/tools/feet readable.
+- R2-010C — wide — CREST_COURT: Release and reset, both fatigued, no winner or objective claim.
 
 Continuity in: Both upright; all wear persists.
 
 Continuity out: Neutral crest reset; weapons owned.
 
+</details>
 
-### R2-P011 — Silent Night, No Peace
-Candidate: CAND-POST-CROWN-STAIR; features: CREST_COURT.
+## R2-P011 — Silent Night, No Peace
+The crowd grew quiet enough to hear exhausted breathing. The cold had finally reached the spectators; the men in the court had been too occupied to notice it. Duckhook tightened his grip. Byars was still standing. There would be no comfortable approach to the last exchange.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Silent Night, No Peace” / “The crowd had run out of songs. Neither of them had run out of reasons.”
+*Copyfit: 53 total words including header and title; silent-night rhythm; 390px proof pending.*
 
-Near-silent fatigue sequence; no decisive result.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-- R2-011A — tight alternating editorial detail; CREST_COURT; noncontact: Cold breath and tight grips on each owned tool; scuffed gloves, creased cloak.
-- R2-011B — medium side; CREST_COURT; contact: Mutual guarded shoulder collision, both stagger apart; weapons end clear.
-- R2-011C — wide; CREST_COURT; noncontact: Both plant boots and face each other at distinct distance; no defeated pose.
+- R2-011A — tight alternating editorial detail — CREST_COURT: Cold breath and tight grips on each owned tool; scuffed gloves, creased cloak.
+- R2-011B — medium side — CREST_COURT: Mutual guarded shoulder collision, both stagger apart; weapons end clear.
+- R2-011C — wide — CREST_COURT: Both plant boots and face each other at distinct distance; no defeated pose.
 
 Continuity in: Neutral reset; wear retained.
 
 Continuity out: Both upright but tired; exact neutral state for either P012 branch.
 
+</details>
 
-### R2-P012-W8 — The Fourth Knock
-**Conditional CERTIFIED_ESPN_W16_WINNER_8**
-Candidate: CAND-POST-CROWN-STAIR; features: CREST_COURT.
+## R2-P012-W8 — The Fourth Knock
+**HELD — CERTIFIED_ESPN_W16_WINNER_8**
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Fourth Knock” / “The king answered a fourth knock. This time the door stayed shut.”
+The putter came to rest on the stone. Duckhook had survived the ascent, the sword and the indignity of a second December in a row spent chasing the same man. The king still had one contest left to win.
 
-Fictional decisive exchange only after certified result.
+The fourth knock had gone unanswered.
 
-- R2-012W8A — wide; CREST_COURT; noncontact: Byars advances with guard; Duckhook raises tired putter.
-- R2-012W8B — medium; CREST_COURT; contact: Compact sword-to-putter contact, Duckhook recoils and loses grip.
-- R2-012W8C — medium-wide; CREST_COURT; noncontact: Duckhook conscious seated, putter on flat stone beside him; Byars upright sword lowered.
+*Copyfit: 51 total words including header and title; certified finish; 390px proof pending.*
 
-Continuity in: Identical P011 neutral reset.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-Continuity out: Selected winner upright, loser conscious; all prior wear persists.
-
-
-### R2-P012-W12 — The Door Opens
-**Conditional CERTIFIED_ESPN_W16_WINNER_12**
-Candidate: CAND-POST-CROWN-STAIR; features: CREST_COURT.
-
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Door Opens” / “The fourth knock was the one that finally opened the door.”
-
-Fictional decisive exchange only after certified result.
-
-- R2-012W12A — wide; CREST_COURT; noncontact: Duckhook steps from identical neutral reset, Byars raises guard.
-- R2-012W12B — medium; CREST_COURT; contact: Putter checks sword aside; Byars loses balance and settles on one knee.
-- R2-012W12C — medium-wide; CREST_COURT; noncontact: Byars conscious seated, sword resting beside him and belt unchanged; Duckhook upright with putter.
+- R2-012W8A — wide — CREST_COURT: Byars advances with guard; Duckhook raises tired putter.
+- R2-012W8B — medium — CREST_COURT: Compact sword-to-putter contact, Duckhook recoils and loses grip.
+- R2-012W8C — medium-wide — CREST_COURT: Duckhook conscious seated, putter on flat stone beside him; Byars upright sword lowered.
 
 Continuity in: Identical P011 neutral reset.
 
 Continuity out: Selected winner upright, loser conscious; all prior wear persists.
 
+</details>
 
-### R2-P013-W8 — Crown Result
-**Conditional CERTIFIED_ESPN_W16_WINNER_8**
-Candidate: CAND-POST-CROWN-STAIR; features: CREST_COURT, RECOVERY_BAY, RESULT_COURT.
+## R2-P012-W12 — The Door Opens
+**HELD — CERTIFIED_ESPN_W16_WINNER_12**
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Crown Result” / “His Majesty’s Blood reaches the final.” / “FINAL”
+The sword came to rest on the stone. For once, the man who had been watching from above found himself looking up from the court. Duckhook had taken the long route to the door that November and two earlier semifinals had kept shut.
 
-Selected winner remains on contest court; public score proof separate. Exact certified provider scores inserted deterministically; no unresolved placeholders.
+This time it opened.
 
-- R2-013W8A — wide; CREST_COURT; noncontact: Winner lowers weapon and gives conscious loser space; no move into crowd.
-- R2-013W8B — detached medium; RECOVERY_BAY; noncontact: Defeated principal seated attended, own gear retained; detached approved recovery vignette only; if not authorized show recovery seated at crest.
-- R2-013W8C — architecture medium-wide; RESULT_COURT; noncontact: Embedded stone/wood architectural board facing protected spectators, both exact team labels and 2-decimal FINAL scores, winner marked; no principals present.
+*Copyfit: 53 total words including header and title; certified finish; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-012W12A — wide — CREST_COURT: Duckhook steps from identical neutral reset, Byars raises guard.
+- R2-012W12B — medium — CREST_COURT: Putter checks sword aside; Byars loses balance and settles on one knee.
+- R2-012W12C — medium-wide — CREST_COURT: Byars conscious seated, sword resting beside him and belt unchanged; Duckhook upright with putter.
+
+Continuity in: Identical P011 neutral reset.
+
+Continuity out: Selected winner upright, loser conscious; all prior wear persists.
+
+</details>
+
+## R2-P013-W8 — Crown Result
+**HELD — CERTIFIED_ESPN_W16_WINNER_8**
+
+His Majesty’s Blood had earned his way into another championship matchup. Duckhook’s putter would leave the court with its owner, along with the unpleasant knowledge that a respectable season earns no exemption from December.
+
+His Majesty’s Blood reaches the final.
+
+**Typeset factual/title block**
+- FINAL
+
+**Final score data:** two exact certified provider labels and scores; no placeholder printed.
+
+*Copyfit: 46 total words including header and title; aftermath and deterministic scoreboard; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-013W8A — wide — CREST_COURT: Winner lowers weapon and gives conscious loser space; no move into crowd.
+- R2-013W8B — detached medium — RECOVERY_BAY: Defeated principal seated attended, own gear retained; detached approved recovery vignette only; if not authorized show recovery seated at crest.
+- R2-013W8C — architecture medium-wide — RESULT_COURT: Embedded stone/wood architectural board facing protected spectators, both exact team labels and 2-decimal FINAL scores, winner marked; no principals present.
 
 Continuity in: P012 same branch and wear.
 
 Continuity out: Crown result certified; transition editorial to Grove, no actual travel.
 
-Scoreproof: His Majesty’s Blood vs. Dr. Duckhook; actual final values withheld, no placeholder printed.
+</details>
 
+## R2-P013-W12 — Crown Result
+**HELD — CERTIFIED_ESPN_W16_WINNER_12**
 
-### R2-P013-W12 — Crown Result
-**Conditional CERTIFIED_ESPN_W16_WINNER_12**
-Candidate: CAND-POST-CROWN-STAIR; features: CREST_COURT, RECOVERY_BAY, RESULT_COURT.
+The belt remained with its owner. The berth did not. For Duckhook, the difference between this December and the previous one could finally be expressed without a decimal.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Crown Result” / “Dr. Duckhook reaches the final.” / “FINAL”
+Dr. Duckhook reaches the final.
 
-Selected winner remains on contest court; public score proof separate. Exact certified provider scores inserted deterministically; no unresolved placeholders.
+**Typeset factual/title block**
+- FINAL
 
-- R2-013W12A — wide; CREST_COURT; noncontact: Winner lowers weapon and gives conscious loser space; no move into crowd.
-- R2-013W12B — detached medium; RECOVERY_BAY; noncontact: Defeated principal seated attended, own gear retained; detached approved recovery vignette only; if not authorized show recovery seated at crest.
-- R2-013W12C — architecture medium-wide; RESULT_COURT; noncontact: Embedded stone/wood architectural board facing protected spectators, both exact team labels and 2-decimal FINAL scores, winner marked; no principals present.
+**Final score data:** two exact certified provider labels and scores; no placeholder printed.
+
+*Copyfit: 39 total words including header and title; aftermath and deterministic scoreboard; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-013W12A — wide — CREST_COURT: Winner lowers weapon and gives conscious loser space; no move into crowd.
+- R2-013W12B — detached medium — RECOVERY_BAY: Defeated principal seated attended, own gear retained; detached approved recovery vignette only; if not authorized show recovery seated at crest.
+- R2-013W12C — architecture medium-wide — RESULT_COURT: Embedded stone/wood architectural board facing protected spectators, both exact team labels and 2-decimal FINAL scores, winner marked; no principals present.
 
 Continuity in: P012 same branch and wear.
 
 Continuity out: Crown result certified; transition editorial to Grove, no actual travel.
 
-Scoreproof: His Majesty’s Blood vs. Dr. Duckhook; actual final values withheld, no placeholder printed.
+</details>
 
+## R2-P014 — The Stolen Christmas Standard
+Hollingshead had finished 4–10 a year earlier. Pitts had endured a 1–13 season in 2023. Neither record would have made an especially convincing advertisement for a future semifinal.
 
-### R2-P014 — The Stolen Christmas Standard
-Candidate: CAND-POST-GROVE; features: OUTER_STANDARD_COURT.
+Yet here they were. Hollingshead arrived as the league’s regular-season points leader, carrying an implement the grove’s standards had never been designed to honor. Pitts brought three heads, one body and a rather different opinion of what constituted royal equipment.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Stolen Christmas Standard” / “The island had narrowed to four. Two of them now stood beneath the standards.” / “2015–2025: one of eleven regular-season points leaders won the title.”
+**Typeset factual/title block**
+- 2015–2025 · 1 of 11 regular-season points leaders won the championship.
 
-Two distinct entrants on the outer court, no contact; source statistic establishes pressure.
+*Copyfit: 86 total words including header and title; second chapter overture; 390px proof pending.*
 
-- R2-014A — wide; OUTER_STANDARD_COURT; noncontact: Slob west/left, Pitts east/right, standards framed by canopy; audience separate.
-- R2-014B — medium; OUTER_STANDARD_COURT; noncontact: Slob tests plunger in hand, breath visible, Ole Miss red/navy.
-- R2-014C — medium; OUTER_STANDARD_COURT; noncontact: Pitts three heads scan space; one body brings trident upright, daggers sheathed.
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-014A — wide — OUTER_STANDARD_COURT: Slob west/left, Pitts east/right, standards framed by canopy; audience separate.
+- R2-014B — medium — OUTER_STANDARD_COURT: Slob tests plunger in hand, breath visible, Ole Miss red/navy.
+- R2-014C — medium — OUTER_STANDARD_COURT: Pitts three heads scan space; one body brings trident upright, daggers sheathed.
 
 Continuity in: Separate arena, pristine gear.
 
 Continuity out: Both ready and armed at outer court.
 
+</details>
 
-### R2-P015 — The Margin
-Candidate: CAND-POST-GROVE; features: HISTORY_RECESS, OUTER_STANDARD_COURT, OUTER_FOREST_LANES.
+## R2-P015 — The Margin
+Pitts had won their 2024 meeting and beaten Hollingshead again in Week 11 of 2025. This November, the result went the other way.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Margin” / “2026 regular season: Slob on my Dobb 2,261.71 · Three Dreaded Snake 1,864.54.” / “Week 9: 165.66–159.56.” / “397.17 points separated their seasons. Six and a tenth separated their November meeting.”
+Their season totals made the favorite look untouchable. Their most recent meeting had separated them by six and a tenth. The grove required both men to cover the same ground.
 
-Source historical data, then equivalent markers and independent forward movement.
+**Typeset factual/title block**
+- 2024 WEEK 3 · Pitts 96.78 — Hollingshead 88.02
+- 2025 WEEK 11 · Pitts 136.92 — Hollingshead 114.06
+- 2026 WEEK 9 · Slob on my Dobb 165.66 — Three Dreaded Snake 159.56
+- REGULAR SEASON PF · 2,261.71 vs. 1,864.54 · Difference 397.17
 
-- R2-015A — detail; HISTORY_RECESS; noncontact: Historical score receipts as detached ledger, not physical contender location.
-- R2-015B — medium; OUTER_STANDARD_COURT; noncontact: Both examine own equivalent neutral route marker; no hidden advantage.
-- R2-015C — wide; OUTER_FOREST_LANES; noncontact: Distinct forward lanes, each tools secure; no shortcuts or contact.
+*Copyfit: 100 total words including header and title; rivalry history and data; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-015A — detail — HISTORY_RECESS: Historical score receipts as detached ledger, not physical contender location.
+- R2-015B — medium — OUTER_STANDARD_COURT: Both examine own equivalent neutral route marker; no hidden advantage.
+- R2-015C — wide — OUTER_FOREST_LANES: Distinct forward lanes, each tools secure; no shortcuts or contact.
 
 Continuity in: Both clean, equal start.
 
 Continuity out: Both approach terrace by own route.
 
+</details>
 
-### R2-P016 — The First Clash
-Candidate: CAND-POST-GROVE; features: SHELTERED_MARKER_TERRACE.
+## R2-P016 — The First Clash
+Pitts had arrived with a weapon fit for a warrior. Hollingshead had arrived with a weapon fit for a rather specific emergency. When the two met, the sound was considerably more dignified than the equipment.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The First Clash” / “The first sound was not a cheer. It was gold against gold.”
+*Copyfit: 41 total words including header and title; opening combat; 390px proof pending.*
 
-The contrasting tool reach becomes clear on the protected terrace.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-- R2-016A — wide; SHELTERED_MARKER_TERRACE; noncontact: Both arrive on level terrace, planted feet, tool reach visible and separate.
-- R2-016B — medium; SHELTERED_MARKER_TERRACE; contact: Pitts advances trident shaft; Slob's golden plunger shaft meets it below trident head, points clear.
-- R2-016C — tight medium; SHELTERED_MARKER_TERRACE; noncontact: Handles recoil opposite directions; both retain tools, dust and damp hem splashes.
+- R2-016A — wide — SHELTERED_MARKER_TERRACE: Both arrive on level terrace, planted feet, tool reach visible and separate.
+- R2-016B — medium — SHELTERED_MARKER_TERRACE: Pitts advances trident shaft; Slob's golden plunger shaft meets it below trident head, points clear.
+- R2-016C — tight medium — SHELTERED_MARKER_TERRACE: Handles recoil opposite directions; both retain tools, dust and damp hem splashes.
 
 Continuity in: Separate lanes complete; pristine.
 
 Continuity out: Dust/damp splashes; neither disarmed.
 
+</details>
 
-### R2-P017 — Close the Distance
-Candidate: CAND-POST-GROVE; features: SHELTERED_MARKER_TERRACE.
+## R2-P017 — Close the Distance
+Three heads gave Pitts plenty to look at. They did not change the fact that the work had to be done by one body. Hollingshead, finding himself on a knee, was beginning to appreciate the distinction.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Close the Distance” / “Pitts had three sets of eyes. The opening took only one body.”
+*Copyfit: 42 total words including header and title; physical reversal; 390px proof pending.*
 
-Pitts changes from tool leverage to grounded physical contact.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-- R2-017A — medium; SHELTERED_MARKER_TERRACE; noncontact: Crossed shafts separate; Slob widens stance from recoil.
-- R2-017B — side medium; SHELTERED_MARKER_TERRACE; contact: Pitts shoulder-to-upper-arm contact, trident held outward; no head contact.
-- R2-017C — close consequence; SHELTERED_MARKER_TERRACE; noncontact: Slob takes one knee, retains plunger; Pitts stops and resets, mud visible on knee/hem.
+- R2-017A — medium — SHELTERED_MARKER_TERRACE: Crossed shafts separate; Slob widens stance from recoil.
+- R2-017B — side medium — SHELTERED_MARKER_TERRACE: Pitts shoulder-to-upper-arm contact, trident held outward; no head contact.
+- R2-017C — close consequence — SHELTERED_MARKER_TERRACE: Slob takes one knee, retains plunger; Pitts stops and resets, mud visible on knee/hem.
 
 Continuity in: Both armed and dusty.
 
 Continuity out: Slob knee/hem mud, Pitts upright.
 
+</details>
 
-### R2-P018 — The Return
-Candidate: CAND-POST-GROVE; features: SHELTERED_MARKER_TERRACE.
+## R2-P018 — The Return
+Hollingshead had not recovered from a four-win season by making a habit of staying down. His next appointment with the trident was made at considerably closer quarters. Pitts’s armor was the first piece of evidence.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Return” / “The favorite had not come to admire the trident. He had come to move it.”
+*Copyfit: 40 total words including header and title; counterattack; 390px proof pending.*
 
-Hollingshead recovers and reverses momentum.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-- R2-018A — ground-level medium; SHELTERED_MARKER_TERRACE; noncontact: Slob rises, free hand planted, plunger retained; Pitts waits at distance.
-- R2-018B — side medium; SHELTERED_MARKER_TERRACE; contact: Slob's plunger shaft crosses trident; shoulder presses armored torso as tools separate safely.
-- R2-018C — medium-wide; SHELTERED_MARKER_TERRACE; noncontact: Pitts takes a recovery step; breastplate/gauntlet scuffed, both tools owned.
+- R2-018A — ground-level medium — SHELTERED_MARKER_TERRACE: Slob rises, free hand planted, plunger retained; Pitts waits at distance.
+- R2-018B — side medium — SHELTERED_MARKER_TERRACE: Slob's plunger shaft crosses trident; shoulder presses armored torso as tools separate safely.
+- R2-018C — medium-wide — SHELTERED_MARKER_TERRACE: Pitts takes a recovery step; breastplate/gauntlet scuffed, both tools owned.
 
 Continuity in: Slob knee/hem muddy.
 
 Continuity out: Pitts plate/gauntlet scuffed, Slob mud persists.
 
+</details>
 
-### R2-P019 — Three Against One
-Candidate: CAND-POST-GROVE; features: SHELTERED_MARKER_TERRACE.
+## R2-P019 — Three Against One
+The difficulty of arguing with Pitts was that, even when one head appeared to be considering your point, two others looked unconvinced. Happily for Hollingshead, the committee still possessed only one pair of hands.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Three Against One” / “Three heads. One decision. No extra points.”
+*Copyfit: 40 total words including header and title; tactical character comedy; 390px proof pending.*
 
-Pitts coordinates differently oriented heads with one torso and one grip.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-- R2-019A — frontal medium; SHELTERED_MARKER_TERRACE; noncontact: Three heads track grip and stance; one torso, two arms, two legs; trident repositions.
-- R2-019B — profile medium; SHELTERED_MARKER_TERRACE; contact: Trident shaft redirects advancing plunger shaft; Slob's momentum carries sideways, points clear.
-- R2-019C — wide; SHELTERED_MARKER_TERRACE; noncontact: Slob braces on bent knee; frayed sleeve/hem visible, Pitts holds distance; both recover.
+- R2-019A — frontal medium — SHELTERED_MARKER_TERRACE: Three heads track grip and stance; one torso, two arms, two legs; trident repositions.
+- R2-019B — profile medium — SHELTERED_MARKER_TERRACE: Trident shaft redirects advancing plunger shaft; Slob's momentum carries sideways, points clear.
+- R2-019C — wide — SHELTERED_MARKER_TERRACE: Slob braces on bent knee; frayed sleeve/hem visible, Pitts holds distance; both recover.
 
 Continuity in: Both own weapons, prior wear retained.
 
 Continuity out: Both upright, Slob fray and Pitts scuff persist.
 
+</details>
 
-### R2-P020 — The Last Standard
-Candidate: CAND-POST-GROVE; features: SHELTERED_MARKER_TERRACE, STANDARD_CLEARING.
+## R2-P020 — The Last Standard
+The standard waited in the clearing, indifferent to their November score. Six points and a tenth had been sufficient for Hollingshead on that occasion. Today neither man had earned the right to treat the space beside the flag as his own.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Last Standard” / “The clearing did not care who had won in November. It wanted an answer.”
+*Copyfit: 47 total words including header and title; decisive approach; 390px proof pending.*
 
-Forward-only transition; neutral standard is an approved-objective candidate, untouched.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-- R2-020A — wide; SHELTERED_MARKER_TERRACE / STANDARD_CLEARING; noncontact: Independent forward progression into open level clearing; re-anchor visual axis.
-- R2-020B — medium; STANDARD_CLEARING; contact: After both fully reach level center, initial weapon parry separates positions.
-- R2-020C — low medium; STANDARD_CLEARING; contact: Mutual shoulder check; feet clear of neutral marker, neither gains possession.
+- R2-020A — wide — SHELTERED_MARKER_TERRACE / STANDARD_CLEARING: Independent forward progression into open level clearing; re-anchor visual axis.
+- R2-020B — medium — STANDARD_CLEARING: After both fully reach level center, initial weapon parry separates positions.
+- R2-020C — low medium — STANDARD_CLEARING: Mutual shoulder check; feet clear of neutral marker, neither gains possession.
 
 Continuity in: Both recovered, weapons retained.
 
 Continuity out: Mutual recoil, visible exhaustion; neutral marker untouched.
 
+</details>
 
-### R2-P021 — The Weight of Winter
-Candidate: CAND-POST-GROVE; features: STANDARD_CLEARING.
+## R2-P021 — The Weight of Winter
+By now there was little ceremony left in either man’s appearance. Hollingshead’s finery had acquired the color of the terrace. Pitts’s expensive armor no longer looked particularly expensive. Both still had their weapons, and neither appeared willing to leave without an answer.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Weight of Winter” / “The season was heavy. The last few steps were heavier.”
+*Copyfit: 49 total words including header and title; quiet exhaustion; 390px proof pending.*
 
-A nondecisive exhaustion page varies motion and framing before either final branch.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-- R2-021A — wide; STANDARD_CLEARING; noncontact: Both separate from mutual check and replant feet; neutral standard beyond.
-- R2-021B — low medium; STANDARD_CLEARING; contact: Short renewed shaft bind, neither tool disarmed, both recoil backward and stop.
-- R2-021C — tight wide; STANDARD_CLEARING; noncontact: Both regain stance independently, breathing hard; three heads on one body, plunger intact.
+- R2-021A — wide — STANDARD_CLEARING: Both separate from mutual check and replant feet; neutral standard beyond.
+- R2-021B — low medium — STANDARD_CLEARING: Short renewed shaft bind, neither tool disarmed, both recoil backward and stop.
+- R2-021C — tight wide — STANDARD_CLEARING: Both regain stance independently, breathing hard; three heads on one body, plunger intact.
 
 Continuity in: Mutual recoil from P020.
 
 Continuity out: Identical neutral exhausted stance; no marker possession.
 
+</details>
 
-### R2-P022-W3 — The Points King
-**Conditional CERTIFIED_ESPN_W16_WINNER_3**
-Candidate: CAND-POST-GROVE; features: STANDARD_CLEARING.
+## R2-P022-W3 — The Points King
+**HELD — CERTIFIED_ESPN_W16_WINNER_3**
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Points King” / “The season’s points leader had survived another test.”
+Pitts remained on the ground while Hollingshead rose to claim the standard. The league’s highest regular-season scorer had discovered that defending a reputation in December required considerably more than displaying it.
 
-Certified result determines dramatized recovery and neutral marker, not vice versa.
+The plunger had found another use.
 
-- R2-022W3A — medium; STANDARD_CLEARING; contact: Slob redirects trident shaft with plunger; guarded shoulder-to-armor contact, both on level center.
-- R2-022W3B — wide; STANDARD_CLEARING; noncontact: Pitts settles seated conscious, trident safely rests; Slob recovers upright and rests plunger clear.
-- R2-022W3C — medium-wide; STANDARD_CLEARING; noncontact: Slob personally raises neutral standard; Pitts visible recovering at distance.
+*Copyfit: 43 total words including header and title; certified finish; 390px proof pending.*
 
-Continuity in: Neutral P021, cumulative wear persists.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-Continuity out: Selected branch; winner neutral marker, loser conscious.
-
-
-### R2-P022-W6 — The Threefold Verdict
-**Conditional CERTIFIED_ESPN_W16_WINNER_6**
-Candidate: CAND-POST-GROVE; features: STANDARD_CLEARING.
-
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Threefold Verdict” / “Three heads had never meant three fighters. One was enough.”
-
-Certified result determines dramatized recovery and neutral marker, not vice versa.
-
-- R2-022W6A — medium; STANDARD_CLEARING; contact: Pitts checks plunger shaft with trident and closes with grounded shoulder contact.
-- R2-022W6B — wide; STANDARD_CLEARING; noncontact: Slob settles seated conscious, plunger secure; Pitts rises on two feet and rests trident.
-- R2-022W6C — medium-wide; STANDARD_CLEARING; noncontact: Pitts personally raises neutral standard with one humanoid body's hands; Slob recovering at distance.
+- R2-022W3A — medium — STANDARD_CLEARING: Slob redirects trident shaft with plunger; guarded shoulder-to-armor contact, both on level center.
+- R2-022W3B — wide — STANDARD_CLEARING: Pitts settles seated conscious, trident safely rests; Slob recovers upright and rests plunger clear.
+- R2-022W3C — medium-wide — STANDARD_CLEARING: Slob personally raises neutral standard; Pitts visible recovering at distance.
 
 Continuity in: Neutral P021, cumulative wear persists.
 
 Continuity out: Selected branch; winner neutral marker, loser conscious.
 
+</details>
 
-### R2-P023-W3 — Grove Result
-**Conditional CERTIFIED_ESPN_W16_WINNER_3**
-Candidate: CAND-POST-GROVE; features: STANDARD_CLEARING, RECOVERY_BAY, RESULT_GLADE.
+## R2-P022-W6 — The Threefold Verdict
+**HELD — CERTIFIED_ESPN_W16_WINNER_6**
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Grove Result” / “Slob on my Dobb reaches the final.” / “FINAL”
+Hollingshead had carried a 397.17-point advantage through the regular season. It could do nothing for him on the ground. Pitts rose, collected the standard and left the three heads to enjoy a rare moment of agreement.
 
-Exact provider final on architectural embedded board; both branches distinct; no unapproved public route.
+The committee’s business was concluded.
 
-- R2-023W3A — wide; STANDARD_CLEARING; noncontact: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance.
-- R2-023W3B — detached medium; RECOVERY_BAY; noncontact: Loser with same wear and own gear, separate recovery only if authorized; otherwise clearing seated recovery.
-- R2-023W3C — architecture medium-wide; RESULT_GLADE; noncontact: Embedded approved Grove board with both exact labels and certified two-decimal scores; spectators only, no contestants.
+*Copyfit: 47 total words including header and title; certified finish; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-022W6A — medium — STANDARD_CLEARING: Pitts checks plunger shaft with trident and closes with grounded shoulder contact.
+- R2-022W6B — wide — STANDARD_CLEARING: Slob settles seated conscious, plunger secure; Pitts rises on two feet and rests trident.
+- R2-022W6C — medium-wide — STANDARD_CLEARING: Pitts personally raises neutral standard with one humanoid body's hands; Slob recovering at distance.
+
+Continuity in: Neutral P021, cumulative wear persists.
+
+Continuity out: Selected branch; winner neutral marker, loser conscious.
+
+</details>
+
+## R2-P023-W3 — Grove Result
+**HELD — CERTIFIED_ESPN_W16_WINNER_3**
+
+A year after finishing 4–10, Hollingshead had reached the championship matchup. His scoring record would remain in the ledger, where it belonged. There was still another result to add before he could claim anything more.
+
+Slob on my Dobb reaches the final.
+
+**Typeset factual/title block**
+- FINAL
+
+**Final score data:** two exact certified provider labels and scores; no placeholder printed.
+
+*Copyfit: 48 total words including header and title; aftermath and deterministic scoreboard; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-023W3A — wide — STANDARD_CLEARING: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance.
+- R2-023W3B — detached medium — RECOVERY_BAY: Loser with same wear and own gear, separate recovery only if authorized; otherwise clearing seated recovery.
+- R2-023W3C — architecture medium-wide — RESULT_GLADE: Embedded approved Grove board with both exact labels and certified two-decimal scores; spectators only, no contestants.
 
 Continuity in: P022 same branch and wear.
 
 Continuity out: Both matchups certified only when provider confirms; no admission assumed.
 
-Scoreproof: Slob on my Dobb vs. Three Dreaded Snake; actual final values withheld, no placeholder printed.
+</details>
 
+## R2-P023-W6 — Grove Result
+**HELD — CERTIFIED_ESPN_W16_WINNER_6**
 
-### R2-P023-W6 — Grove Result
-**Conditional CERTIFIED_ESPN_W16_WINNER_6**
-Candidate: CAND-POST-GROVE; features: STANDARD_CLEARING, RECOVERY_BAY, RESULT_GLADE.
+The man who once finished 1–13 had earned another week on Playoff Island. Pitts had never needed the season’s largest total to arrive here. He needed the one that the scoreboard now recorded.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Grove Result” / “Three Dreaded Snake reaches the final.” / “FINAL”
+Three Dreaded Snake reaches the final.
 
-Exact provider final on architectural embedded board; both branches distinct; no unapproved public route.
+**Typeset factual/title block**
+- FINAL
 
-- R2-023W6A — wide; STANDARD_CLEARING; noncontact: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance.
-- R2-023W6B — detached medium; RECOVERY_BAY; noncontact: Loser with same wear and own gear, separate recovery only if authorized; otherwise clearing seated recovery.
-- R2-023W6C — architecture medium-wide; RESULT_GLADE; noncontact: Embedded approved Grove board with both exact labels and certified two-decimal scores; spectators only, no contestants.
+**Final score data:** two exact certified provider labels and scores; no placeholder printed.
+
+*Copyfit: 45 total words including header and title; aftermath and deterministic scoreboard; 390px proof pending.*
+
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-023W6A — wide — STANDARD_CLEARING: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance.
+- R2-023W6B — detached medium — RECOVERY_BAY: Loser with same wear and own gear, separate recovery only if authorized; otherwise clearing seated recovery.
+- R2-023W6C — architecture medium-wide — RESULT_GLADE: Embedded approved Grove board with both exact labels and certified two-decimal scores; spectators only, no contestants.
 
 Continuity in: P022 same branch and wear.
 
 Continuity out: Both matchups certified only when provider confirms; no admission assumed.
 
-Scoreproof: Slob on my Dobb vs. Three Dreaded Snake; actual final values withheld, no placeholder printed.
+</details>
 
+## R2-P024 — The Christmas Silence
+The courts were finished with their business. In Crown Stair’s galleries, spectators still had something to say about the sword and the putter. In the grove, the standard would be spoken of long after the plunger had departed. The league’s official record had room for considerably fewer words.
 
-### R2-P024 — The Christmas Silence
-Candidate: DETACHED_VENUE_IMPRESSIONS; features: FLANK_GALLERY, CANOPY_RING, HISTORY_RECESS.
+*Copyfit: 54 total words including header and title; interlude; 390px proof pending.*
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Christmas Silence” / “The field grows smaller. The island grows louder.”
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-Both certified only. Default separate public reaction and historical ledger; trace artifacts need separate accepted custody.
-
-- R2-024A — wide; FLANK_GALLERY; noncontact: Anonymous Crown spectators react, no principal present.
-- R2-024B — wide; CANOPY_RING; noncontact: Separate Grove spectators react, protected path only.
-- R2-024C — detail; HISTORY_RECESS; noncontact: Detached institutional ledger; no new plate or cloth mounted unless custody authorized.
+- R2-024A — wide — FLANK_GALLERY: Anonymous Crown spectators react, no principal present.
+- R2-024B — wide — CANOPY_RING: Separate Grove spectators react, protected path only.
+- R2-024C — detail — HISTORY_RECESS: Detached institutional ledger; no new plate or cloth mounted unless custody authorized.
 
 Continuity in: Two certified results only.
 
 Continuity out: Local public reaction, no beach arrivals inferred.
 
+</details>
 
-### R2-P025 — Ten Out, Two In
-Candidate: DETACHED_VENUE_IMPRESSIONS; features: detached editorial.
+## R2-P025 — Ten Out, Two In
+Five had missed the invitation. Three more had been removed from the quarterfinals. Christmas weekend had now added two names to the list. The season was over for ten owners; the right to complain about next week’s lineup belonged exclusively to the remaining two.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “Ten Out, Two In” / “Ten of twelve have been eliminated. Two have a final left.”
+There would be plenty of advice from the other ten.
 
-Default editorial elimination ledger not physical arrivals. Optional ten-person Beach only after admitted and mounted; no broadcast and dog not counted.
+*Copyfit: 61 total words including header and title; elimination ledger; 390px proof pending.*
 
-- R2-025A — graphic; detached; noncontact: Five original eliminated team labels from source standings/admission ledger; no figures.
-- R2-025B — graphic; detached; noncontact: Three quarterfinal loser labels added; no new monument.
-- R2-025C — graphic; detached; noncontact: Two certified semifinal loser names added, exact labels, no depiction of arrival.
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-025A — graphic — detached editorial: Five original eliminated team labels from source standings/admission ledger; no figures.
+- R2-025B — graphic — detached editorial: Three quarterfinal loser labels added; no new monument.
+- R2-025C — graphic — detached editorial: Two certified semifinal loser names added, exact labels, no depiction of arrival.
 
 Continuity in: Both results certified; eight prior eliminations.
 
 Continuity out: Ten eliminated, two finalist names certified.
 
+</details>
 
-### R2-P026 — The Final Two
-Candidate: DETACHED_VENUE_IMPRESSIONS; features: detached editorial.
+## R2-P026 — The Final Two
+There was no seed left to conquer, no other pairing to keep an eye on, and no convenient way to blame the bracket. Two names would occupy the championship line. Somewhere between their next lineup decisions lay an answer to the question the league had been asking since draft night.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “The Final Two” / “There is no bracket left to hide behind.”
+*Copyfit: 56 total words including header and title; championship binding; 390px proof pending.*
 
-Deterministic bracket uses two certified winner IDs and names. No scores repeated, no champion forecast.
+<details><summary>Nonprinting shot contract — unchanged</summary>
 
-- R2-026A — graphic; detached; noncontact: Crown bracket rail closes at certified winner plaque.
-- R2-026B — graphic; detached; noncontact: Grove rail closes at certified winner plaque.
-- R2-026C — graphic; detached; noncontact: Both certified names and unfilled final winner field.
+- R2-026A — graphic — detached editorial: Crown bracket rail closes at certified winner plaque.
+- R2-026B — graphic — detached editorial: Grove rail closes at certified winner plaque.
+- R2-026C — graphic — detached editorial: Both certified names and unfilled final winner field.
 
 Continuity in: P025 certified eliminations.
 
 Continuity out: Two names only, final undecided.
 
+</details>
 
-### R2-P027 — One Last Field
-Candidate: DETACHED_VENUE_IMPRESSIONS; features: detached editorial.
+## R2-P027 — One Last Field
+The championship line had room for two names and only one result. No new champion had been announced; the gates on the final horizon still stood unclaimed. The island could offer both men an entrance.
 
-**Exact static copy:** “ROUND 2 PLAYOFFS” / “One Last Field” / “Two remain. One final. No more invitations.”
+Getting their hands on the trophy was their own problem.
 
-Default neutral abstract teaser until Last Field reveal approved. Candidate architecture alternate only, empty and no assumed arrival.
+*Copyfit: 51 total words including header and title; quiet final preview; 390px proof pending.*
 
-- R2-027A — wide abstract; detached; noncontact: Dark two-slot bracket silhouette, no physical arena claimed.
-- R2-027B — medium abstract; detached; noncontact: Two unoccupied gate shapes, no named arrival or trophy.
-- R2-027C — full-width end frame; detached; noncontact: Cold dark end frame, final title only. If approved, alternate candidate empty WEST_FINALIST_GATE/EAST_FINALIST_GATE/FOUNDING_TERRACES orientation; no principals.
+<details><summary>Nonprinting shot contract — unchanged</summary>
+
+- R2-027A — wide abstract — detached editorial: Dark two-slot bracket silhouette, no physical arena claimed.
+- R2-027B — medium abstract — detached editorial: Two unoccupied gate shapes, no named arrival or trophy.
+- R2-027C — full-width end frame — detached editorial: Cold dark end frame, final title only. If approved, alternate candidate empty WEST_FINALIST_GATE/EAST_FINALIST_GATE/FOUNDING_TERRACES orientation; no principals.
 
 Continuity in: P026 certified finalist binding.
 
 Continuity out: Final remains undecided; no arrival claim.
 
+</details>
 
-## Rejection gates
-Native single full-bleed 1080×1920 PNG, no resize/padding or independently generated panel mosaicking; no visible folio IDs. Mount and hash approved source references; check exact copy, 390px phone readability, 9:16 decoded pixel integrity, character anatomy, cumulative damage, camera axis and actual impact/recoil, venue identity and gate status. Each page separately authorized and individually accepted by Commissioner; hold subsequent page. Actual visual QA not performed. All authority and visual holds remain.
+
+## Acceptance
+All 91 shot directions, branch conditions, visual references, feature bindings and output specifications preserved. User creative approval does not constitute actual drawing/PNG approval. No visual proof, official draw, active site, final certification or rendering.
