@@ -931,9 +931,9 @@
       "owner": "the_groundskeeper",
       "reviewer": "the_umpire",
       "priority": "P0",
-      "status": "NOT_STARTED",
+      "status": "WAITING_EXTERNAL",
       "created_at": "2026-12-18",
-      "started_at": null,
+      "started_at": "2026-12-23",
       "completed_at": null,
       "dependencies": [
         "MEMO-W15-210",
@@ -942,7 +942,7 @@
       "blocked_by": [],
       "blocks": [],
       "acceptance_criteria": [
-        "30 proposed selected native quarterfinal folios (36 candidate treatment variants; final post-result cutaway adjudication before render) and actual artifact receipts",
+        "33 selected reader positions, exact approved-delivery export custody and actual artifact receipts; original native raster qualification separately required",
         "Final independent copy, character, mobile, technical and publication fidelity QA",
         "Commissioner acceptance and publication manifest"
       ],
@@ -970,10 +970,16 @@
           "ref": "planning/postseason/quarterfinals/W15_2_SUNDAY_EVENING_INKLINGS_PRODUCTION_ADJUDICATION_2026-12-20.md",
           "status": "OBSERVED",
           "note": "36/30, 15 reciprocal clashes and 8 hypothetical selections; 104 exact copy strings, 114 storyboard beat IDs intact. Corrected stale gear/role/continuity instructions, optional lines nonprinting; all actual fact/render/mount/World gates held."
+        },
+        {
+          "type": "private_reader_assembly_and_custody",
+          "ref": "archive/publications/2026/week-15/ROUND1_READER_PRIVATE_CUSTODY_2026-12-23.json",
+          "status": "OBSERVED",
+          "note": "33/33 ordered distinct reader pages, structural 1080x1920 delivery PNG passes, private master and share PDF inspected and archived with 33-folio ZIP, verified SHA/size; native provenance/formal release not certified."
         }
       ],
       "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
-      "next_action": "After final outcomes and separately authorized qualified renderer, compile selected 30 positions ending Iron Quarry night aftermath with limited parallel spectator cutaways; no standalone Losers Beach finale, no Week 16 follow-on in this issue.",
+      "next_action": "Reader assembly and private custody complete. Independent original native/C1/fidelity and formal publication gates remain held; no rerender or new distribution absent separately scoped authority. Round 2 existing preproduction reviewed; no generation authorized.",
       "aliases": [
         "week 15.2 render and release"
       ],
@@ -2512,6 +2518,14 @@
       "to": "COMPLETE",
       "source": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/READER_SELECTION.json",
       "note": "Provider finality and matching pair selection verified; rendering held."
+    },
+    {
+      "task_id": "MEMO-W15-212",
+      "at": "2026-12-23",
+      "event": "PRIVATE_READER_ASSEMBLY_AND_CUSTODY_RECONCILED",
+      "to": "WAITING_EXTERNAL",
+      "source": "archive/publications/2026/week-15/ROUND1_READER_PRIVATE_CUSTODY_2026-12-23.json",
+      "note": "Assembly and private archival complete for 33 delivery folios, preservation verified; no formal native qualification, release, benchmark promotion or merge."
     }
   ]
 }
