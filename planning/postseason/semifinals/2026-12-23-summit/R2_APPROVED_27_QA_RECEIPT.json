@@ -1,0 +1,677 @@
+{
+  "status": "PASS_SOURCE_CONTRACT_ONLY",
+  "checks": [],
+  "reader_positions": 27,
+  "treatments": 31,
+  "unique_shots": 91,
+  "selected_shots": 79,
+  "alternate_paths": [
+    {
+      "crown": 8,
+      "grove": 3,
+      "folios": 27,
+      "shots": 79,
+      "hypothetical": true,
+      "ids": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011",
+        "R2-P012-W8",
+        "R2-P013-W8",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020",
+        "R2-P021",
+        "R2-P022-W3",
+        "R2-P023-W3",
+        "R2-P024",
+        "R2-P025",
+        "R2-P026",
+        "R2-P027"
+      ]
+    },
+    {
+      "crown": 8,
+      "grove": 6,
+      "folios": 27,
+      "shots": 79,
+      "hypothetical": true,
+      "ids": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011",
+        "R2-P012-W8",
+        "R2-P013-W8",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020",
+        "R2-P021",
+        "R2-P022-W6",
+        "R2-P023-W6",
+        "R2-P024",
+        "R2-P025",
+        "R2-P026",
+        "R2-P027"
+      ]
+    },
+    {
+      "crown": 12,
+      "grove": 3,
+      "folios": 27,
+      "shots": 79,
+      "hypothetical": true,
+      "ids": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011",
+        "R2-P012-W12",
+        "R2-P013-W12",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020",
+        "R2-P021",
+        "R2-P022-W3",
+        "R2-P023-W3",
+        "R2-P024",
+        "R2-P025",
+        "R2-P026",
+        "R2-P027"
+      ]
+    },
+    {
+      "crown": 12,
+      "grove": 6,
+      "folios": 27,
+      "shots": 79,
+      "hypothetical": true,
+      "ids": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011",
+        "R2-P012-W12",
+        "R2-P013-W12",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020",
+        "R2-P021",
+        "R2-P022-W6",
+        "R2-P023-W6",
+        "R2-P024",
+        "R2-P025",
+        "R2-P026",
+        "R2-P027"
+      ]
+    }
+  ],
+  "fault_injection": [
+    {
+      "name": "duplicate slot",
+      "rejected": true,
+      "triggered": [
+        "reader order",
+        "R2-P002 shots",
+        "branch path 8/3",
+        "branch path 8/6"
+      ]
+    },
+    {
+      "name": "wrong PNG dimensions",
+      "rejected": true,
+      "triggered": [
+        "R2-P001 format"
+      ]
+    },
+    {
+      "name": "stair combat",
+      "rejected": true,
+      "triggered": [
+        "R2-005B illegal contact"
+      ]
+    },
+    {
+      "name": "Pitts reference mutation",
+      "rejected": true,
+      "triggered": [
+        "R2-P014 ref hash REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS"
+      ]
+    },
+    {
+      "name": "branch mismatch",
+      "rejected": true,
+      "triggered": [
+        "R2-P013-W8 branch",
+        "branch path 8/3",
+        "branch path 8/6",
+        "branch path 12/3"
+      ]
+    },
+    {
+      "name": "fabricated score",
+      "rejected": true,
+      "triggered": [
+        "R2-P013-W8 scores"
+      ]
+    },
+    {
+      "name": "early render authorization",
+      "rejected": true,
+      "triggered": [
+        "R2-P001 render gate"
+      ]
+    },
+    {
+      "name": "wrong location feature",
+      "rejected": true,
+      "triggered": [
+        "R2-016B invalid feature"
+      ]
+    },
+    {
+      "name": "provider label drift",
+      "rejected": true,
+      "triggered": [
+        "R2-P023-W3 official label"
+      ]
+    },
+    {
+      "name": "premature closure",
+      "rejected": true,
+      "triggered": [
+        "R2-P027 closure finality"
+      ]
+    }
+  ],
+  "source_pins": {
+    "old_flatplan": "d8ec6ef857cbc87eab045df982de579254fac328",
+    "creative_dossier": "8390e730f499d22794263689f2d184167843c53c",
+    "flaim": "d9180f9d0f3723e53bee416777b9f9c06103f126",
+    "venue_gates": "943fa2b7478bdb89ba1b20bf00df0e75a70230bc",
+    "architecture": [
+      {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "features": [
+          "LOWER_PROCESSIONAL_COURT",
+          "UPPER_SCORING_LANDING",
+          "PARALLEL_STAIR_LANES",
+          "CROWN_GATE",
+          "PROTECTED_JUDGE_PLATFORM",
+          "CEREMONIAL_EASTERN_ARCH",
+          "WEST_GATE",
+          "EAST_GATE",
+          "WEST_READY_ROOM",
+          "EAST_READY_ROOM",
+          "MID_LEVEL_COURT",
+          "CREST_COURT",
+          "PUBLIC_ARCADE",
+          "FLANK_GALLERY",
+          "RESULT_COURT",
+          "VIEWING_LODGE",
+          "MEDIA_GALLERY",
+          "SERVICE_YARD",
+          "RECOVERY_BAY",
+          "DRAINAGE_CHANNEL",
+          "HISTORY_RECESS",
+          "FOUNDING_MASONRY"
+        ],
+        "internal_links": [
+          [
+            "PUBLIC_ARCADE",
+            "FLANK_GALLERY",
+            "PUBLIC"
+          ],
+          [
+            "PUBLIC_ARCADE",
+            "RESULT_COURT",
+            "PUBLIC"
+          ],
+          [
+            "PUBLIC_ARCADE",
+            "HISTORY_RECESS",
+            "PUBLIC"
+          ],
+          [
+            "PUBLIC_ARCADE",
+            "VIEWING_LODGE",
+            "HOSPITALITY"
+          ],
+          [
+            "WEST_READY_ROOM",
+            "WEST_GATE",
+            "CONTESTANT"
+          ],
+          [
+            "EAST_READY_ROOM",
+            "EAST_GATE",
+            "CONTESTANT"
+          ],
+          [
+            "EAST_GATE",
+            "CEREMONIAL_EASTERN_ARCH",
+            "CONTESTANT"
+          ],
+          [
+            "CEREMONIAL_EASTERN_ARCH",
+            "LOWER_PROCESSIONAL_COURT",
+            "CONTESTANT"
+          ],
+          [
+            "WEST_GATE",
+            "LOWER_PROCESSIONAL_COURT",
+            "CONTESTANT"
+          ],
+          [
+            "LOWER_PROCESSIONAL_COURT",
+            "PARALLEL_STAIR_LANES",
+            "CONTESTANT"
+          ],
+          [
+            "PARALLEL_STAIR_LANES",
+            "MID_LEVEL_COURT",
+            "CONTESTANT"
+          ],
+          [
+            "MID_LEVEL_COURT",
+            "UPPER_SCORING_LANDING",
+            "CONTESTANT"
+          ],
+          [
+            "UPPER_SCORING_LANDING",
+            "CROWN_GATE",
+            "CONTESTANT"
+          ],
+          [
+            "CROWN_GATE",
+            "CREST_COURT",
+            "CONTESTANT"
+          ],
+          [
+            "SERVICE_YARD",
+            "DRAINAGE_CHANNEL",
+            "SERVICE"
+          ],
+          [
+            "SERVICE_YARD",
+            "RECOVERY_BAY",
+            "SERVICE"
+          ],
+          [
+            "SERVICE_YARD",
+            "PROTECTED_JUDGE_PLATFORM",
+            "OFFICIAL"
+          ],
+          [
+            "RECOVERY_BAY",
+            "WEST_READY_ROOM",
+            "ESCORTED_MEDICAL"
+          ],
+          [
+            "RECOVERY_BAY",
+            "EAST_READY_ROOM",
+            "ESCORTED_MEDICAL"
+          ]
+        ],
+        "active_location_id": null,
+        "blob": "904a652bd33c176c7db985e8819119fca16991f1"
+      },
+      {
+        "venue_id": "CAND-POST-GROVE",
+        "features": [
+          "CANOPY_RING",
+          "STANDARD_CLEARING",
+          "ROOT_EXCLUSION_EDGE",
+          "OUTER_FOREST_LANES",
+          "FOREST_EDGE_BOUNDARY",
+          "OUTER_STANDARD_COURT",
+          "STONE_SPECTATOR_PATH",
+          "SHELTERED_MARKER_TERRACE",
+          "WEST_GATE",
+          "EAST_GATE",
+          "WEST_READY_ROOM",
+          "EAST_READY_ROOM",
+          "PUBLIC_PATH",
+          "RESULT_GLADE",
+          "VIEWING_LODGE",
+          "MEDIA_GALLERY",
+          "SERVICE_YARD",
+          "RECOVERY_BAY",
+          "RUNOFF_CHANNEL",
+          "MARSHAL_STATION",
+          "HISTORY_RECESS"
+        ],
+        "internal_links": [
+          [
+            "PUBLIC_PATH",
+            "STONE_SPECTATOR_PATH",
+            "PUBLIC"
+          ],
+          [
+            "STONE_SPECTATOR_PATH",
+            "CANOPY_RING",
+            "PUBLIC"
+          ],
+          [
+            "STONE_SPECTATOR_PATH",
+            "RESULT_GLADE",
+            "PUBLIC"
+          ],
+          [
+            "PUBLIC_PATH",
+            "HISTORY_RECESS",
+            "PUBLIC"
+          ],
+          [
+            "STONE_SPECTATOR_PATH",
+            "VIEWING_LODGE",
+            "HOSPITALITY"
+          ],
+          [
+            "WEST_READY_ROOM",
+            "WEST_GATE",
+            "CONTESTANT"
+          ],
+          [
+            "EAST_READY_ROOM",
+            "EAST_GATE",
+            "CONTESTANT"
+          ],
+          [
+            "WEST_GATE",
+            "OUTER_STANDARD_COURT",
+            "CONTESTANT"
+          ],
+          [
+            "EAST_GATE",
+            "OUTER_STANDARD_COURT",
+            "CONTESTANT"
+          ],
+          [
+            "OUTER_STANDARD_COURT",
+            "OUTER_FOREST_LANES",
+            "CONTESTANT"
+          ],
+          [
+            "OUTER_FOREST_LANES",
+            "SHELTERED_MARKER_TERRACE",
+            "CONTESTANT"
+          ],
+          [
+            "SHELTERED_MARKER_TERRACE",
+            "STANDARD_CLEARING",
+            "CONTESTANT"
+          ],
+          [
+            "SERVICE_YARD",
+            "RUNOFF_CHANNEL",
+            "SERVICE"
+          ],
+          [
+            "SERVICE_YARD",
+            "RECOVERY_BAY",
+            "SERVICE"
+          ],
+          [
+            "SERVICE_YARD",
+            "MARSHAL_STATION",
+            "OFFICIAL"
+          ],
+          [
+            "RECOVERY_BAY",
+            "WEST_READY_ROOM",
+            "ESCORTED_MEDICAL"
+          ],
+          [
+            "RECOVERY_BAY",
+            "EAST_READY_ROOM",
+            "ESCORTED_MEDICAL"
+          ]
+        ],
+        "active_location_id": null,
+        "blob": "4e473a5a26c78dd39afe5b03531e5433198f24c3"
+      },
+      {
+        "venue_id": "CAND-POST-LAST-FIELD",
+        "features": [
+          "WEST_FINALIST_GATE",
+          "EAST_FINALIST_GATE",
+          "SACRIFICIAL_STAGE_INFILL",
+          "CERTIFICATION_DAIS",
+          "CHAMPIONSHIP_ARCADE",
+          "OVAL_OUTER_RING",
+          "SEALED_STAGE_RIG_FOUNDATION",
+          "WEST_GATE_THRESHOLD",
+          "NORTHERN_PERIMETER_STONE",
+          "WEST_READY_ROOM",
+          "EAST_READY_ROOM",
+          "DECISIVE_COURT",
+          "PUBLIC_CONCOURSE",
+          "FOUNDING_TERRACES",
+          "RESULT_LOGGIA",
+          "VIEWING_ARCADE",
+          "MEDIA_GALLERY",
+          "SERVICE_YARD",
+          "RECOVERY_BAY",
+          "DRAINAGE_CUT",
+          "FOUNDING_OVAL",
+          "REMEMBRANCE_THRESHOLD"
+        ],
+        "internal_links": [
+          [
+            "PUBLIC_CONCOURSE",
+            "CHAMPIONSHIP_ARCADE",
+            "PUBLIC"
+          ],
+          [
+            "PUBLIC_CONCOURSE",
+            "FOUNDING_TERRACES",
+            "PUBLIC"
+          ],
+          [
+            "CHAMPIONSHIP_ARCADE",
+            "RESULT_LOGGIA",
+            "PUBLIC"
+          ],
+          [
+            "FOUNDING_TERRACES",
+            "VIEWING_ARCADE",
+            "HOSPITALITY"
+          ],
+          [
+            "WEST_READY_ROOM",
+            "WEST_FINALIST_GATE",
+            "CONTESTANT"
+          ],
+          [
+            "EAST_READY_ROOM",
+            "EAST_FINALIST_GATE",
+            "CONTESTANT"
+          ],
+          [
+            "WEST_FINALIST_GATE",
+            "WEST_GATE_THRESHOLD",
+            "CONTESTANT"
+          ],
+          [
+            "WEST_GATE_THRESHOLD",
+            "OVAL_OUTER_RING",
+            "CONTESTANT"
+          ],
+          [
+            "EAST_FINALIST_GATE",
+            "OVAL_OUTER_RING",
+            "CONTESTANT"
+          ],
+          [
+            "OVAL_OUTER_RING",
+            "SACRIFICIAL_STAGE_INFILL",
+            "CONTESTANT"
+          ],
+          [
+            "SACRIFICIAL_STAGE_INFILL",
+            "DECISIVE_COURT",
+            "CONTESTANT"
+          ],
+          [
+            "SERVICE_YARD",
+            "DRAINAGE_CUT",
+            "SERVICE"
+          ],
+          [
+            "SERVICE_YARD",
+            "RECOVERY_BAY",
+            "SERVICE"
+          ],
+          [
+            "SERVICE_YARD",
+            "CERTIFICATION_DAIS",
+            "OFFICIAL"
+          ],
+          [
+            "RECOVERY_BAY",
+            "WEST_READY_ROOM",
+            "ESCORTED_MEDICAL"
+          ],
+          [
+            "RECOVERY_BAY",
+            "EAST_READY_ROOM",
+            "ESCORTED_MEDICAL"
+          ]
+        ],
+        "active_location_id": null,
+        "blob": "cda3164b370da1a60d049db6ed2d1a3cbebad8bb"
+      }
+    ],
+    "prior_advisory": "407f3406fc1b721507c4bd99303d88808220b391"
+  },
+  "copy_word_max": 51,
+  "lens_review": [
+    {
+      "lens": "production design",
+      "owner": "Atlas / Architect",
+      "acceptance_check": "Each literal feature key exists in pinned venue JSON; no active LOC promoted",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "environment",
+      "owner": "Atlas / environment lens",
+      "acceptance_check": "Continuity across successive shots; no unverified snow, measured forecast or saturated footing claim",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "morphology/effects",
+      "owner": "Pitching Coach / morphology lens",
+      "acceptance_check": "All wide anchors preserve three heads, two legs, fixed torso and one weapon; distinct reaction without body duplication",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "costume/gear",
+      "owner": "Librarian / costume lens",
+      "acceptance_check": "Source reference IDs and SHA pins by participant; exact mount later, no UGA or driver",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "character performance",
+      "owner": "Beat Writer / performance lens",
+      "acceptance_check": "Opponents visibly respond, injuries only fictional and nonlethal; no winner before selected conditional finish",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "action staging",
+      "owner": "Inklings / combat lens",
+      "acceptance_check": "Three distinct shot beats setup-impact-consequence; final branches paired; no stair/root/lane/public-area combat",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "pose/silhouette",
+      "owner": "Pitching Coach / silhouette lens",
+      "acceptance_check": "Feet and tools visible in wide and medium impact; source geometry or conditional compatibility gate",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "camera",
+      "owner": "Director of photography lens / Beat Writer",
+      "acceptance_check": "Actual drawings show width/depth, impact and recovery, no impossible single physical camera",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "VFX/pipeline",
+      "owner": "Setup Man / production pipeline",
+      "acceptance_check": "IHDR and provenance, exact copy, 390px review and pixel integrity after separate authorizations",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "color finishing",
+      "owner": "Color finishing lens / Pitching Coach",
+      "acceptance_check": "Grayscale and 390px phone proof; consistent venue/time progression",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "editorial rhythm",
+      "owner": "Inklings / GM",
+      "acceptance_check": "Exactly one complete finish pair per fixture, conditional final data, no filler pages or redundant score recaps",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    },
+    {
+      "lens": "sound/motion",
+      "owner": "Sound/motion lens / Beat Writer",
+      "acceptance_check": "Before/after posture or residue visible; score/ritual depicted with approved non-electronic alternatives",
+      "disposition": "SOURCE_PLAN_ONLY; native and drawing evidence held"
+    }
+  ],
+  "actual_native_validation": "NOT_RUN",
+  "actual_visual_checks": "NOT_RUN",
+  "flaim": "Pinned Dec 23 3:16 PM ET; not new live refresh; no final score",
+  "render_authorized": false,
+  "release_eligible": false,
+  "plan_blob": "c7d5afdcbf0c3eda61b574e88c5b4f0334ab9bf3",
+  "plan_commit": "383606d6b66e969d661838a8d37d8224c5b3ab40",
+  "validator": "validate_r2_approved_27.mjs",
+  "execution": "Equivalent validator function and ten mutation tests executed directly against assembled JSON; exact staged file read back. Node wrapper provided for repeatability."
+}
