@@ -1,0 +1,65 @@
+{
+  "reader_position": 27,
+  "treatment_id": "P009",
+  "title": "The Unmasking",
+  "date": "2026-12-23",
+  "authorization": "Reader P026 approved; reader P027 individually authorized, P028 held",
+  "source": {
+    "original_drawing": "1e652a98a048ee1c8bb168128fb8cd9b6c2fa0ab",
+    "commissioner_override_commit": "17b50b3764ad0453f7d3d36f53fc49963171d35e",
+    "previous_reader_receipt": "cfdab9b79827d822a8b1733a0619f47bb4248ad9"
+  },
+  "references": {
+    "Whipple_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+    "Wilson_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+    "prior_rd1_P026_raw_sha256": "059c2f8a020b0d5b5861d7ae5c6e925a634c9492258aad5d8ce42eb2c535cfec",
+    "prior_rd1_name": "Duckhook’s Leap Against the Giant.png",
+    "provider_binding_receipt": "not exposed"
+  },
+  "location": "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+  "story": [
+    "Duck grabs helmet rim while riding Whipple",
+    "Mask detached, Whipple face exposed",
+    "Single mask airborne away from fighters, mounted grapple continues"
+  ],
+  "copy": [
+    "ROUND 1 PLAYOFFS",
+    "THE UNMASKING"
+  ],
+  "copy_note": "Prior unrelated golf-read dialogue superseded by commissioner visual action; mask landing deferred to P028 if shown.",
+  "render": {
+    "raw_sha256": "b41b7a05ce829c49f599197c15215fa45c392dc1770e6f8aea2128996db710ba",
+    "native_size": [
+      941,
+      1672
+    ]
+  },
+  "export": {
+    "name": "Schemin-26-Round-1-Reader-P027-The-Unmasking-1080x1920.png",
+    "format": "PNG",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "method": "proportional full-bleed resize, no padding/stretch",
+    "sha256": "d0d871d0bf373ad4c0b2a85480636af2d46304f603b37de38e2b229ce54dcc4f",
+    "bytes": 2910721,
+    "library_file_id": "libfile_fde3_f-6676530614b8819193e45fb1ba52e582_2eee84e7ff348191b640e7e89e21c377",
+    "version": 0
+  },
+  "visual_qa": {
+    "night_palette": "pass",
+    "three_mask_movements": "pass",
+    "stone_continuity": "pass",
+    "character_gear": "pass visual; exact TRTL geometry not independently verified",
+    "single_mask": "pass",
+    "Whipple_upright": "pass",
+    "supported_grapple": "pass",
+    "no_score": "pass",
+    "no_page_number": "pass",
+    "no_border": "pass",
+    "independent_review": "pass"
+  },
+  "status": "rendered and verified delivery, awaiting commissioner approval",
+  "reader_P028": "HELD"
+}
