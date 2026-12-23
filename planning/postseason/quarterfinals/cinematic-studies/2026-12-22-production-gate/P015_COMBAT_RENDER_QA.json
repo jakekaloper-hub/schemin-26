@@ -1,0 +1,49 @@
+{
+  "schema": "schemin.memo.round1.scoped_render_qa.v1",
+  "folio": "P015",
+  "date": "2026-12-23",
+  "status": "INDEPENDENT_QA_PASSED_CANDIDATE_AWAITING_COMMISSIONER_APPROVAL",
+  "source_drawing_blob": "052fc7853aeda1f1d2969ab1052d4aa85d7eabea",
+  "editorial_override_commit": "0ec2fbfe12af4658eddf11770f1bc0712af4e55f",
+  "prior_approval": {
+    "P014": "Commissioner approved; Rd1 saved first generated version, not last QA output; both used as continuity references.",
+    "mac_file": "Axe and Trident Clash at Lee Court.png",
+    "sha256": "0ef71c4a5af3eaff963ec509f72bcc85fa0faaa6ad757efafb79349f8e02db0c"
+  },
+  "location": "CAND-POST-SALTWIND::LEE_COURT",
+  "active_location_id": null,
+  "copy": "September and Week 13 are gone. The ring remembers neither.",
+  "story": "Cinematic editorial weapon duel only, official neutral trial and outcome unchanged.",
+  "shots": [
+    "Axe broad-side strike against armor with three-headed recoil",
+    "Trident blunt shaft counterblow into gorilla shoulder and recoil",
+    "Close physical shoulder to cuirass body clash while trident shaft braced and axe low"
+  ],
+  "gates": {
+    "location_palette": "PASS stone-backed pale limestone arcade and restricted coastal aperture, cold sage slate",
+    "contact": "PASS independent choreography agent verifies three distinct contact beats",
+    "anatomy": "PASS four separate hooves, two boots, three heads all panels, no extra gear; planted base instead of lunge",
+    "caption": "PASS exact full two sentences, no result or page number",
+    "rendering": "One full-bleed composition per call, first rejected for hoof occlusion; second rejected due to dropped caption; third corrected both; reference hashes verified preceding gate. Final call text-only correction uses preceding image source rather than remounting 3 plates; provider binding not independently certified.",
+    "size": "PASS native 941×1672, proportional cover fit to 1080×1920 without padding or distortion"
+  },
+  "raw": {
+    "width": 941,
+    "height": 1672,
+    "sha256": "1f88547f41027b892d49e09a76a8312495fc92645b3b7fa7bf0c08790232a1b3"
+  },
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P015-Saltwind-Physical-Clash-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "sha256": "e34fc684e23849b97bf0e590553386b55a88bb8145588dbeb2ce01a226e93101",
+    "bytes": 3215042,
+    "library_file_id": "libfile_fde3_f-7f296e3169d4819187d685fc321f3452_2eee84e7ff348191b640e7e89e21c377",
+    "edge_colors": [
+      1599,
+      1715
+    ]
+  },
+  "limitations": "Planted upper-body strike instead of explosive lunge to meet anatomy gate. No Mac file writes. Native not exact pixel dimensions; exact export verified.",
+  "next": "P016 HELD"
+}
