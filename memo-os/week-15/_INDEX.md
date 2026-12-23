@@ -238,3 +238,7 @@ P024 [Commissioner acceptance](../../planning/postseason/quarterfinals/cinematic
 
 ### P025 checkpoint contest — Commissioner review candidate
 [Candidate receipt](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P025_RENDER_RECEIPT.json) and [current reader assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/R1_READER_ASSEMBLY_P025_CANDIDATE.json). 1080×1920 PNG proportional export; exact manuscript and checkpoint order pass, three dynamic sports race shots; wet ground, badge and fuller athletic trunks caveats recorded. Eight distinct rendered positions, 25 unrendered held, no release, no active generation queue.
+
+
+### P026 history retort — Commissioner review candidate
+[P025 acceptance](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P025_COMMISSIONER_ACCEPTANCE.json) protected; [P026 candidate receipt](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P026_RENDER_RECEIPT.json), [current reader assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/R1_READER_ASSEMBLY_P026_CANDIDATE.json). 1080×1920 proportional PNG, exact visual dialogue, isolated royal intercut, P025/P003 visual continuity; seven pawns instead of six and softer reciprocal action noted. Nine distinct rendered positions; 24 unrendered held, no release or active queue.
