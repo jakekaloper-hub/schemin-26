@@ -176,7 +176,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "DETACHED_VENUE_IMPRESSIONS",
@@ -198,7 +199,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Four contenders. Two final berths. One winter weekend.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "91:9 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -226,11 +227,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P001.svg",
+          "sha256": "b0ae8a22024f1b2db36f8715cb286e4dbf072c32078215c031d309786a1afa97",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "8018c08ae9365adf2a3f374bb6b8334648d281dae0683e1791c98e2e70b551f0",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -246,6 +257,52 @@
         "placement": "Cover title/deck, preserve single tableau",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -410,7 +467,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "DETACHED_VENUE_IMPRESSIONS",
@@ -432,7 +490,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Christmas came to Playoff Island with four names still worth putting on the program. His Majesty’s Blood had earned an extra week to watch the others exhaust themselves. Dr. Duckhook had earned no such luxury, and now faced the owner who had ended his previous December.\n\nAcross the island, the season’s leading scorer met a challenger who had made a respectable habit of surviving an unrespectable deficit. There were two empty places in the championship. Nobody had put a name on either.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "52:48 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -461,11 +519,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P002.svg",
+          "sha256": "7b2cc1143dd7accac898e1b9c85f82fad7bbc9bc22423bade0e5682bac7b0b9b",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "aebed3bc09c09a110e67c910d5edc6af2b8cbec9769616d48cc0f54b58f7ee77",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -487,6 +555,53 @@
         "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "owner_presence": "Editorial reference context only; no principals depicted in relief/plaque default.",
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -669,7 +784,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "DETACHED_VENUE_IMPRESSIONS",
@@ -692,7 +808,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The quarterfinals had already dealt with three rather different ideas of invincibility. Duckhook sent the Chins home, Hollingshead disposed of the Red Leopards, and Pitts brought an abrupt end to D0nkey K0ng’s campaign.\n\nByars had spent the round without lifting a sword. The golfer intended to make up for that.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "65:35 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -722,11 +838,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P003.svg",
+          "sha256": "cbf35c241323df047952bbdce5e203126c2e07e90c9851f3ec87a8bab3c56af9",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "db50a47cfe8c667bdb4be23414839a92e6b978275f63e38d5632704f04127243",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -750,6 +876,52 @@
         "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -921,7 +1093,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The names on the ledger had changed. The ending had been painfully familiar. In 2018, Byars sent Wilson home by 7.43. Last December’s semifinal came down to four tenths. Their November meeting this season had been considerably less polite.\n\nDuckhook had spent enough of his life reading greens to understand the value of a fraction. Crown Stair presented him with a decidedly different lie.",
-      "art_text_ratio": "70:30 with 4 readable lines in dedicated manuscript zone",
+      "art_text_ratio": "60:40 schematic measured text-reservation estimate",
       "mobile_risk": "MEDIUM: separate historical lines, phone width 390px and typography proof",
       "required_qa": [
         "exact copy proof at phone width",
@@ -949,11 +1121,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P004.svg",
+          "sha256": "b69ba1ff886ccf53141c89a6cdf9ef9611dc4dca85c87d8a00465547ab0e7ba4",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "b382528c0ec78c90bdc951f7c21b8740562659a245d6c6e6c2506f736e63569d",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -972,6 +1154,27 @@
         "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -999,7 +1202,7 @@
           "shot_scale": "wide",
           "role": "contenders",
           "contact": false,
-          "direction": "Level center, both feet visible: sword arc meets rising putter guard.",
+          "direction": "Level center, both feet visible: sword arc held short of rising putter guard; closing gap, no contact yet.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -1131,7 +1334,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Byars offered the courtesy of the season. Duckhook removed the customary politeness from his answer. The first exchange suggested the golfer ought to have checked the club’s warranty.\n\nHis Majesty’s Blood: “Merry Christmas.”\n\nDr. Duckhook: “Keep the receipt.”",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "81:19 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -1158,11 +1361,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P005.svg",
+          "sha256": "8cbaf80303e9b8cef51b245564bc2a4d36e2b3703aa6449d60069cb386ae891f",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "acd24bdd8ff12164de5844641532612f8d8f0ce35937a5be65b0c833c42b1ebf",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -1178,6 +1391,29 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-005A"
+        ],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -1336,7 +1572,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "There was an advantage to bringing the wrong club: the other man had already decided what it could do. Duckhook was happy to let him revise that opinion.\n\nA putter had never been required to make quite so much noise.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "84:16 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -1363,11 +1599,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P006.svg",
+          "sha256": "cd55bd7d973724b686c35a2e313845d6303423d0c3e5176b40321cc5309eac68",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "3cccefca232cc39d56e199e38fda901798b486d0107821aa60e8e1fa903b72e6",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -1382,6 +1628,27 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -1548,7 +1815,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The first landing had acquainted the two men with each other’s weapons. The next introduced them to each other’s weight. Somewhere above, the spectators discovered that the best seats on Crown Stair were also the coldest.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "84:16 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -1575,11 +1842,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P007.svg",
+          "sha256": "ac8537c0a8673830a6b2e5c11681dc8397bdea7b9fe48ac3a1237811526a3800",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "e8e5024f7ae7904386c2b75ea58cbb37615829a578efa07ee3cd43d5066cfd92",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -1593,6 +1870,27 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -1759,7 +2057,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The November score told a rather extravagant story about the distance between them. Fourteen weeks told a narrower one: Byars had outscored Duckhook by just 53.67 across the regular season. The golfer had been closer than the champion’s last receipt suggested.\n\nNeither intended to settle the argument by consulting it.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "71:29 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -1786,11 +2084,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P008.svg",
+          "sha256": "d450465461f444bc0edc33be00c70a202c7b18ffce0e4ee1ef47260de0124bc5",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "8e2af76242e899328e5829cfb2ea8ef3d72c0cd288f26530e54b0fd0556d1e16",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -1808,6 +2116,27 @@
         "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -1970,7 +2299,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Last December, Duckhook had been left with 0.40 to think about for a year. This time he had a much simpler problem. He needed to get back on his feet.\n\nAcross the landing, the king appeared to have reached precisely the same conclusion.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "84:16 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -1997,11 +2326,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P009.svg",
+          "sha256": "045eb7b89e0b63249d327ac3ce1c354c938c26e70da9eeb51f81369f8fb55f8b",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "0eb055f1a10027a3bca537dd7b8833b2879d7b0428c981c7bb6364dededbb120",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -2016,6 +2355,27 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -2186,7 +2546,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The championship belt still belonged to the man beneath the hood. A place in this December’s final, however, was on the other side of an argument he had yet to finish.\n\nHis Majesty’s Blood: “You wanted my attention.”\n\nDr. Duckhook: “I wanted your seat.”",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "81:19 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -2213,11 +2573,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P010.svg",
+          "sha256": "3f18e70af43d6687fd54161018bb99c7b930467b7a991c9eec73959b08bf7c2e",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "ceeca83749ebe17e23cb9e4f92f17bad36a2aca8cf9ecbf07e6ba4ce577c8521",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -2233,6 +2603,27 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -2258,7 +2649,7 @@
           "shot_scale": "tight alternating editorial detail",
           "role": "contenders",
           "contact": false,
-          "direction": "Cold breath and tight grips on each owned tool; scuffed gloves, creased cloak.",
+          "direction": "Single simultaneous close composition of both owned tool grips; visible cold breath, scuffed gloves and creased cloak. No fourth shot.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -2390,7 +2781,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The crowd grew quiet enough to hear exhausted breathing. The cold had finally reached the spectators; the men in the court had been too occupied to notice it. Duckhook tightened his grip. Byars was still standing. There would be no comfortable approach to the last exchange.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "82:18 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -2417,11 +2808,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P011.svg",
+          "sha256": "e0669790afd4d8bf464d7ee3a4e12955f0d8c0c5a0fbb24467768c4f3e1a7ffa",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "dfb9b49aee0386c4de5226358d6b0a1a721b07dec16be6c1402d0b00e30c84bd",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -2435,6 +2836,29 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-011A"
+        ],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -2600,7 +3024,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The putter came to rest on the stone. Duckhook had survived the ascent, the sword and the indignity of a second December in a row spent chasing the same man. The king still had one contest left to win.\n\nThe fourth knock had gone unanswered.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "81:19 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -2627,11 +3051,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P012-W8.svg",
+          "sha256": "ca088f7ec36fea09dd4b57a4ed2d6e46ebc716fad0a7e150588459f3d034f959",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "3ef8d96d5b6a436500e137fd777a19f1d697e687793a9204bee432dbff467ad4",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -2646,6 +3080,27 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -2691,7 +3146,7 @@
           "shot_scale": "medium",
           "role": "contenders",
           "contact": true,
-          "direction": "Putter checks sword aside; Byars loses balance and settles on one knee.",
+          "direction": "Putter checks sword aside; Byars loses balance, settles to one knee, then releases his own sword beside him on flat stone as he settles; belt stays fixed.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -2814,7 +3269,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The sword came to rest on the stone. For once, the man who had been watching from above found himself looking up from the court. Duckhook had taken the long route to the door that November and two earlier semifinals had kept shut.\n\nThis time it opened.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "81:19 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -2841,11 +3296,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P012-W12.svg",
+          "sha256": "f68ca587dfcc0cb1fb8252687e047e1a2028949808096f72513f960de713a94a",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "e7bffd74a504824dc7fec2d98ac45bc8b0438068423df43c58924e4df3f73129",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -2860,6 +3325,29 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-012W12B"
+        ],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -2868,7 +3356,6 @@
       "venue_candidate": "CAND-POST-CROWN-STAIR",
       "feature_keys": [
         "CREST_COURT",
-        "RECOVERY_BAY",
         "RESULT_COURT"
       ],
       "title": "Crown Result",
@@ -2889,7 +3376,7 @@
           "shot_scale": "wide",
           "role": "contenders",
           "contact": false,
-          "direction": "Winner lowers weapon and gives conscious loser space; no move into crowd.",
+          "direction": "Winner takes a backward half-step, weapon lowered, gives conscious seated loser space; no public travel.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -2903,16 +3390,16 @@
         {
           "beat_id": "R2-013W8B",
           "feature_keys": [
-            "RECOVERY_BAY"
+            "CREST_COURT"
           ],
           "shot_scale": "detached medium",
           "role": "service editorial",
           "contact": false,
-          "direction": "Defeated principal seated attended, own gear retained; detached approved recovery vignette only; if not authorized show recovery seated at crest.",
+          "direction": "Defeated principal conscious and seated on crest with own gear retained; detached RECOVERY_BAY alternate only after approved escorted route and authority.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
-              "key": "RECOVERY_BAY",
+              "key": "CREST_COURT",
               "candidate_venues": [
                 "CAND-POST-CROWN-STAIR"
               ]
@@ -2927,7 +3414,7 @@
           "shot_scale": "architecture medium-wide",
           "role": "public",
           "contact": false,
-          "direction": "Embedded stone/wood architectural board facing protected spectators, both exact team labels and 2-decimal FINAL scores, winner marked; no principals present.",
+          "direction": "Reversible candidate stone/wood scoreboard at RESULT_COURT; public spectators only, certified two-decimal scores and winner; placement and technology held.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -3041,7 +3528,6 @@
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
           "CREST_COURT",
-          "RECOVERY_BAY",
           "RESULT_COURT"
         ],
         "route_authority": "No live route asserted; detached editorial where applicable",
@@ -3054,7 +3540,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "His Majesty’s Blood had earned his way into another championship matchup. Duckhook’s putter would leave the court with its owner, along with the unpleasant knowledge that a respectable season earns no exemption from December.\n\nHis Majesty’s Blood reaches the final.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "79:21 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -3083,11 +3569,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P013-W8.svg",
+          "sha256": "a4deb15692563ee0b6854a40d7a1716376b06ed72bed4a95f111ea87d6afcfcf",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "5d636c9b6e4ab8da485cc5eefbbf8e9c8e29a86d709ef872e44d43a2ff50165f",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -3116,6 +3612,31 @@
         "placement": "Caption/aftermath block and architectural result board; exact final from certification, no placeholder",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-013W8B",
+          "R2-013W8C",
+          "R2-013W8A"
+        ],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -3124,7 +3645,6 @@
       "venue_candidate": "CAND-POST-CROWN-STAIR",
       "feature_keys": [
         "CREST_COURT",
-        "RECOVERY_BAY",
         "RESULT_COURT"
       ],
       "title": "Crown Result",
@@ -3145,7 +3665,7 @@
           "shot_scale": "wide",
           "role": "contenders",
           "contact": false,
-          "direction": "Winner lowers weapon and gives conscious loser space; no move into crowd.",
+          "direction": "Winner takes a backward half-step, weapon lowered, gives conscious seated loser space; no public travel.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -3159,16 +3679,16 @@
         {
           "beat_id": "R2-013W12B",
           "feature_keys": [
-            "RECOVERY_BAY"
+            "CREST_COURT"
           ],
           "shot_scale": "detached medium",
           "role": "service editorial",
           "contact": false,
-          "direction": "Defeated principal seated attended, own gear retained; detached approved recovery vignette only; if not authorized show recovery seated at crest.",
+          "direction": "Defeated principal conscious and seated on crest with own gear retained; detached RECOVERY_BAY alternate only after approved escorted route and authority.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
-              "key": "RECOVERY_BAY",
+              "key": "CREST_COURT",
               "candidate_venues": [
                 "CAND-POST-CROWN-STAIR"
               ]
@@ -3183,7 +3703,7 @@
           "shot_scale": "architecture medium-wide",
           "role": "public",
           "contact": false,
-          "direction": "Embedded stone/wood architectural board facing protected spectators, both exact team labels and 2-decimal FINAL scores, winner marked; no principals present.",
+          "direction": "Reversible candidate stone/wood scoreboard at RESULT_COURT; public spectators only, certified two-decimal scores and winner; placement and technology held.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -3298,7 +3818,6 @@
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
           "CREST_COURT",
-          "RECOVERY_BAY",
           "RESULT_COURT"
         ],
         "route_authority": "No live route asserted; detached editorial where applicable",
@@ -3311,7 +3830,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The belt remained with its owner. The berth did not. For Duckhook, the difference between this December and the previous one could finally be expressed without a decimal.\n\nDr. Duckhook reaches the final.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "81:19 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -3340,11 +3859,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P013-W12.svg",
+          "sha256": "b938a77e2bc4eaecb16264c3b9122a78eb916c51b698a4f1fe4a1408cbaf346a",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "4fe8590bde53b35f5176d7d2a830907c30ef5479632dcdcbcb5af20e5c551fe5",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -3373,6 +3902,31 @@
         "placement": "Caption/aftermath block and architectural result board; exact final from certification, no placeholder",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-013W12B",
+          "R2-013W12C",
+          "R2-013W12A"
+        ],
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+            "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+            "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -3526,7 +4080,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -3547,7 +4102,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Hollingshead had finished 4–10 a year earlier. Pitts had endured a 1–13 season in 2023. Neither record would have made an especially convincing advertisement for a future semifinal.\n\nYet here they were. Hollingshead arrived as the league’s regular-season points leader, carrying an implement the grove’s standards had never been designed to honor. Pitts brought three heads, one body and a rather different opinion of what constituted royal equipment.",
-      "art_text_ratio": "70:30 with 4 readable lines in dedicated manuscript zone",
+      "art_text_ratio": "64:36 schematic measured text-reservation estimate",
       "mobile_risk": "MEDIUM: separate historical lines, phone width 390px and typography proof",
       "required_qa": [
         "exact copy proof at phone width",
@@ -3575,11 +4130,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P014.svg",
+          "sha256": "67e4eae0aee9a4d2467f42cfafac6d7584b39dca4c44053f889c2903141f97be",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "b4614daaacb63cee2e63115bd2b7070d718da44092a4ae5fe1b243e339d114ba",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -3596,6 +4161,40 @@
         "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -3756,7 +4355,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -3779,7 +4379,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Pitts had won their 2024 meeting and beaten Hollingshead again in Week 11 of 2025. This November, the result went the other way.\n\nTheir season totals made the favorite look untouchable. Their most recent meeting had separated them by six and a tenth. The grove required both men to cover the same ground.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "61:39 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -3807,11 +4407,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P015.svg",
+          "sha256": "4a74d464075674bc7709699c986065280e00c27dc63059f09a51bc01eac57f87",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "c12c8c545c85753ccf50e250f1f28d5aea6e258290d6f57e016c76bf8afc78d2",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -3831,6 +4441,40 @@
         "placement": "Reserved editorial copy area, legible reading order; exact data separately typeset; three shots remain, no microtype",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -3977,7 +4621,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -3998,7 +4643,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Pitts had arrived with a weapon fit for a warrior. Hollingshead had arrived with a weapon fit for a rather specific emergency. When the two met, the sound was considerably more dignified than the equipment.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "84:16 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -4025,11 +4670,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P016.svg",
+          "sha256": "f9899362fe5467178a4c155c36964d0e3ceda209cd2814caa56b5e8c94b249cc",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "a0487113834c769ff7f021ed45fac0b3b22aae91cb71a9b0f782cb0041591e1d",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -4043,6 +4698,40 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -4068,7 +4757,7 @@
           "shot_scale": "medium",
           "role": "contenders",
           "contact": false,
-          "direction": "Crossed shafts separate; Slob widens stance from recoil.",
+          "direction": "Handles already separated from P016 recoil; Slob widens stance, plunger retained; Pitts guards at a distance.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -4189,7 +4878,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -4210,7 +4900,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Three heads gave Pitts plenty to look at. They did not change the fact that the work had to be done by one body. Hollingshead, finding himself on a knee, was beginning to appreciate the distinction.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "87:13 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -4237,11 +4927,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P017.svg",
+          "sha256": "37217d513f6a6d2eb896dd83e10c34d9e24c43a95a6c678415d68e7c3639fa64",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "a3a8a3adddfcd98fce0839eca58fc791d2e07d573a31d764b0bf176ed80f69c7",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -4255,6 +4955,42 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-017A"
+        ],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -4405,7 +5141,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -4426,7 +5163,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Hollingshead had not recovered from a four-win season by making a habit of staying down. His next appointment with the trident was made at considerably closer quarters. Pitts’s armor was the first piece of evidence.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "84:16 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -4453,11 +5190,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P018.svg",
+          "sha256": "772325f661645951175f1807d99ed1b61a549ae8d275ba81674d9e2dbfdcdbcb",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "a2077a19b9ce68fe7a2f4e748e6895f59c0119891e098dcda4a76e8cb00c05b2",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -4471,6 +5218,40 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -4534,7 +5315,7 @@
           "shot_scale": "wide",
           "role": "contenders",
           "contact": false,
-          "direction": "Slob braces on bent knee; frayed sleeve/hem visible, Pitts holds distance; both recover.",
+          "direction": "Slob braces on bent knee; muddy knee/hem and established wear remain visible; Pitts holds distance; both recover.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -4572,7 +5353,7 @@
         "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
       ],
       "continuity_in": "Both own weapons, prior wear retained.",
-      "continuity_out": "Both upright, Slob fray and Pitts scuff persist.",
+      "continuity_out": "Both upright, Slob muddy bare knee/brief edge and Pitts scuff persist.",
       "page_state": "CONTRACTED_HELD",
       "copy_status": "REVISED LITERARY READER COPY; source-level only; deterministic outcome and score bindings remain held; 390px proof pending",
       "narrative_job": "Three Against One",
@@ -4617,7 +5398,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -4638,7 +5420,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The difficulty of arguing with Pitts was that, even when one head appeared to be considering your point, two others looked unconvinced. Happily for Hollingshead, the committee still possessed only one pair of hands.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "84:16 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -4665,11 +5447,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P019.svg",
+          "sha256": "d5159a9203408c66851e8d89e1d5a2a384cc253f0927c500a58036f3c26fd4ef",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "e973254aa089889a21f9d4c75a5e794e20adfc024bd2ae63731135ad973ed443",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -4683,6 +5475,42 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-019C"
+        ],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -4710,7 +5538,7 @@
           "shot_scale": "wide",
           "role": "contenders",
           "contact": false,
-          "direction": "Independent forward progression into open level clearing; re-anchor visual axis.",
+          "direction": "Both progress forward via the single source link in distinct positions; no contact in transit; re-anchor wide on level clearing.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -4754,7 +5582,7 @@
           "shot_scale": "low medium",
           "role": "contenders",
           "contact": true,
-          "direction": "Mutual shoulder check; feet clear of neutral marker, neither gains possession.",
+          "direction": "Mutual shoulder-check endpoint and recoil; feet clear of neutral marker, both separate, neither gains possession.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -4841,7 +5669,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -4863,7 +5692,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The standard waited in the clearing, indifferent to their November score. Six points and a tenth had been sufficient for Hollingshead on that occasion. Today neither man had earned the right to treat the space beside the flag as his own.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "84:16 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -4890,11 +5719,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P020.svg",
+          "sha256": "ce15029553e5eaecbc4ed9f172793b53b733494a2ae919b4f3a5cd12b711b92a",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "6d55a0bbb3932ac35153b0abe4c741c1f826abb767bdf5e107cb89345cc4c668",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -4908,6 +5747,43 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-020C",
+          "R2-020A"
+        ],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -5054,7 +5930,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -5075,7 +5952,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "By now there was little ceremony left in either man’s appearance. Hollingshead’s finery had acquired the color of the terrace. Pitts’s expensive armor no longer looked particularly expensive. Both still had their weapons, and neither appeared willing to leave without an answer.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "82:18 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -5102,11 +5979,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P021.svg",
+          "sha256": "7623364891ed67a09428fc96ebfc6bdedbcbbeb6af9a406e09b2c1cd2564c696",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "c8cde494124c45668cb6eb001ac6e56084823b6193d64fe2e3d830f1d7579967",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -5120,6 +6007,40 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -5275,7 +6196,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -5296,7 +6218,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Pitts remained on the ground while Hollingshead rose to claim the standard. The league’s highest regular-season scorer had discovered that defending a reputation in December required considerably more than displaying it.\n\nThe plunger had found another use.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "81:19 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -5323,11 +6245,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P022-W3.svg",
+          "sha256": "9fc4a09e0e2b54b7cc8abd1f77860d36b74ad0f9f477f44046c81548c13f7770",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "e42cd0513ca98e9d46c857b7b1732a4648cd8ed3f9968954d89b5ce5089afc02",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -5342,6 +6274,40 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -5497,7 +6463,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -5518,7 +6485,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Hollingshead had carried a 397.17-point advantage through the regular season. It could do nothing for him on the ground. Pitts rose, collected the standard and left the three heads to enjoy a rare moment of agreement.\n\nThe committee’s business was concluded.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "81:19 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -5545,11 +6512,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P022-W6.svg",
+          "sha256": "728d27a1878ae861472a27fa2500402b886fce93f3b6b163b29186b877885d32",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "c3dce495911671a35c2489f8a80975a5cefa099c5f81942e9461d14c17f75827",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -5564,6 +6541,40 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -5572,7 +6583,6 @@
       "venue_candidate": "CAND-POST-GROVE",
       "feature_keys": [
         "STANDARD_CLEARING",
-        "RECOVERY_BAY",
         "RESULT_GLADE"
       ],
       "title": "Grove Result",
@@ -5607,16 +6617,16 @@
         {
           "beat_id": "R2-023W3B",
           "feature_keys": [
-            "RECOVERY_BAY"
+            "STANDARD_CLEARING"
           ],
           "shot_scale": "detached medium",
           "role": "service editorial",
           "contact": false,
-          "direction": "Loser with same wear and own gear, separate recovery only if authorized; otherwise clearing seated recovery.",
+          "direction": "Defeated principal conscious seated in clearing with same wear and own gear; detached RECOVERY_BAY alternate only after approved escorted route and authority.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
-              "key": "RECOVERY_BAY",
+              "key": "STANDARD_CLEARING",
               "candidate_venues": [
                 "CAND-POST-GROVE"
               ]
@@ -5631,7 +6641,7 @@
           "shot_scale": "architecture medium-wide",
           "role": "public",
           "contact": false,
-          "direction": "Embedded approved Grove board with both exact labels and certified two-decimal scores; spectators only, no contestants.",
+          "direction": "Reversible candidate Grove score board at RESULT_GLADE, placement and technology held; exact certified labels and two-decimal scores, protected spectators only; no contestants or new permanent construction.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -5746,7 +6756,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -5756,7 +6767,6 @@
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
           "STANDARD_CLEARING",
-          "RECOVERY_BAY",
           "RESULT_GLADE"
         ],
         "route_authority": "No live route asserted; detached editorial where applicable",
@@ -5769,7 +6779,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "A year after finishing 4–10, Hollingshead had reached the championship matchup. His scoring record would remain in the ledger, where it belonged. There was still another result to add before he could claim anything more.\n\nSlob on my Dobb reaches the final.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "79:21 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -5798,11 +6808,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P023-W3.svg",
+          "sha256": "7eb8c15e4237372e805966ecb8518d438082d28cb603b8fff776b511c11e45e0",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "b3948ee868cdc6194e5531662f003df294dd48deaa65b68fa4cb229811a01908",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -5831,6 +6851,43 @@
         "placement": "Caption/aftermath block and architectural result board; exact final from certification, no placeholder",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-023W3B",
+          "R2-023W3C"
+        ],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -5839,7 +6896,6 @@
       "venue_candidate": "CAND-POST-GROVE",
       "feature_keys": [
         "STANDARD_CLEARING",
-        "RECOVERY_BAY",
         "RESULT_GLADE"
       ],
       "title": "Grove Result",
@@ -5874,16 +6930,16 @@
         {
           "beat_id": "R2-023W6B",
           "feature_keys": [
-            "RECOVERY_BAY"
+            "STANDARD_CLEARING"
           ],
           "shot_scale": "detached medium",
           "role": "service editorial",
           "contact": false,
-          "direction": "Loser with same wear and own gear, separate recovery only if authorized; otherwise clearing seated recovery.",
+          "direction": "Defeated principal conscious seated in clearing with same wear and own gear; detached RECOVERY_BAY alternate only after approved escorted route and authority.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
-              "key": "RECOVERY_BAY",
+              "key": "STANDARD_CLEARING",
               "candidate_venues": [
                 "CAND-POST-GROVE"
               ]
@@ -5898,7 +6954,7 @@
           "shot_scale": "architecture medium-wide",
           "role": "public",
           "contact": false,
-          "direction": "Embedded approved Grove board with both exact labels and certified two-decimal scores; spectators only, no contestants.",
+          "direction": "Reversible candidate Grove score board at RESULT_GLADE, placement and technology held; exact certified labels and two-decimal scores, protected spectators only; no contestants or new permanent construction.",
           "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending",
           "feature_bindings": [
             {
@@ -6013,7 +7069,8 @@
         "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
         "Byars cloaked concealed face gold eyes, belt, established sword",
         "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
-        "No weapon identity swap; injury effects are fictional, nonlethal"
+        "No weapon identity swap; injury effects are fictional, nonlethal",
+        "Hollingshead exact approved opaque thong-style gladiator athletic brief, bare legs, practical footwear, curled handlebar no beard, sunglasses, wavy hair and spiked pads; no trousers/shorts, no UGA."
       ],
       "encounter": {
         "venue_id": "CAND-POST-GROVE",
@@ -6023,7 +7080,6 @@
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
           "STANDARD_CLEARING",
-          "RECOVERY_BAY",
           "RESULT_GLADE"
         ],
         "route_authority": "No live route asserted; detached editorial where applicable",
@@ -6036,7 +7092,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The man who once finished 1–13 had earned another week on Playoff Island. Pitts had never needed the season’s largest total to arrive here. He needed the one that the scoreboard now recorded.\n\nThree Dreaded Snake reaches the final.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "81:19 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -6065,11 +7121,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P023-W6.svg",
+          "sha256": "2ef75a960614effbf4ba23f8c4140f388a64bf60234cd41123744e1a490bb657",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "23b38046eb58ae37b177882c8baed9f75d64638742c8ebf9a6daa5b669a178a4",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -6098,6 +7164,43 @@
         "placement": "Caption/aftermath block and architectural result board; exact final from certification, no placeholder",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [
+          "R2-023W6B",
+          "R2-023W6C"
+        ],
+        "costume_authority": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-continuity-summit/HOLLINGSHEAD_PLAYOFF_ATTIRE_CORRECTION.md @ cf3c9460d284b4d67124d48f03c2326129086777",
+        "source_ref_bytes": [
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+            "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+            "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+            "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+            "verified": true,
+            "mount": "HELD"
+          },
+          {
+            "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+            "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+            "verified": true,
+            "mount": "HELD"
+          }
+        ],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -6251,7 +7354,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The courts were finished with their business. In Crown Stair’s galleries, spectators still had something to say about the sword and the putter. In the grove, the standard would be spoken of long after the plunger had departed. The league’s official record had room for considerably fewer words.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "79:21 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -6279,11 +7382,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P024.svg",
+          "sha256": "aee4821f9b7f2b83d368da1d8dbc3e3a2b77fd0d9f51362a4df1bf970ec682f8",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "b47bddfb7d1175c956850719b9a995a08f08786b0b13b4d38a99a4396d6c99ce",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -6297,6 +7410,14 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -6419,7 +7540,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "Five had missed the invitation. Three more had been removed from the quarterfinals. Christmas weekend had now added two names to the list. The season was over for ten owners; the right to complain about next week’s lineup belonged exclusively to the remaining two.\n\nThere would be plenty of advice from the other ten.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "76:24 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -6447,11 +7568,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P025.svg",
+          "sha256": "12b84eae096f69c63b5db03c8a2ce3f153a87f281ba23d71787e499fab8f1961",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "6eefc38de7e90a7c9c539b766eff9505ea32f2eb9206abe5ce79186f30b6e00b",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -6475,6 +7606,14 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -6596,7 +7735,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "There was no seed left to conquer, no other pairing to keep an eye on, and no convenient way to blame the bracket. Two names would occupy the championship line. Somewhere between their next lineup decisions lay an answer to the question the league had been asking since draft night.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "82:18 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -6624,11 +7763,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P026.svg",
+          "sha256": "a4b0e9c29e6418642f795abf4b563162873c55146f8832e86cb27065c04895d8",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "15e5b1a863a93876e9d0a787139f914a5451b0b338203e3b7c85e74ae9931646",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -6647,6 +7796,14 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     },
     {
@@ -6768,7 +7925,7 @@
       },
       "image_tells": "Scene geometry, body position and visible changes across all shots; candidate environment only.",
       "prose_tells": "The championship line had room for two names and only one result. No new champion had been announced; the gates on the final horizon still stood unclaimed. The island could offer both men an entrance.\n\nGetting their hands on the trophy was their own problem.",
-      "art_text_ratio": "85:15",
+      "art_text_ratio": "81:19 schematic measured text-reservation estimate",
       "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
       "required_qa": [
         "exact copy proof at phone width",
@@ -6796,11 +7953,21 @@
         "Reject if reference file cannot be mounted with matching digest, exact copy not legible at 390px or any score/branch data inconsistent"
       ],
       "proof_requirements": {
-        "editable_drawing": null,
+        "editable_drawing": {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/visual-preflight/drawings/R2-P027.svg",
+          "sha256": "5d727395c60997cab5eb0e455ff592eeecaa14ceffc6e48ee6ed86d19a25119d",
+          "scope": "editable schematic blocking; not likeness approval"
+        },
         "angle_proof": null,
         "reference_mount_receipt": null,
         "contact_compatibility_receipt": null,
-        "copy_proof_390px": null,
+        "copy_proof_390px": {
+          "width": 390,
+          "height": 693,
+          "sha256": "4bc9e5acef35a2b292143a67c82a39bb508c362ee0497f4b8ca699ac8a0c4b03",
+          "status": "SCHEMATIC_COPYFIT_ONLY",
+          "native_proof": false
+        },
         "native_png_receipt": null,
         "commissioner_approval": null
       },
@@ -6825,6 +7992,14 @@
         "placement": "Short integrated narration and dialogue in negative space; do not describe or obscure contact",
         "copyfit_status": "HELD: editable 390px proof; reduce prose only by explicit editorial revision, never shrink or silently truncate",
         "original_fiction": true
+      },
+      "visual_preflight": {
+        "state": "EDITABLE_BLOCKING_AND_COPYFIT_COMPLETE_SOURCE_ONLY",
+        "not_render_authorization": true,
+        "angle_authority": "HELD candidate shot angle; no source camera packet implies exact physical camera spanning distinct features",
+        "corrections": [],
+        "source_ref_bytes": [],
+        "critical_area": "Final native art must preserve actual subject framing, contact, approved character morphology and typography; schematic pixels cannot certify any of these."
       }
     }
   ],
@@ -7246,5 +8421,207 @@
     ],
     "scope": "Copy blocks, fact dependencies and copyfit allocation only. No geometry, shot, reference, condition, output, or render authority altered.",
     "rules": "One exact issue-level reader manuscript; fictional dialogue, causal beats and institutional/character voice; fact typography deterministic; copy density varies by page; visual proof pending."
+  },
+  "visual_preflight": {
+    "status": "SCHEMATIC_ONLY_NOT_READY_FOR_RENDER",
+    "original_contract_blob": "f42a29ddfdd499294075e2843fdbfeabc9874033",
+    "source_geometry": "candidate, not actual surveyed pose/camera/contact clearance",
+    "readers": 27,
+    "treatments": 31,
+    "beats": 91,
+    "source_reference_hashes": "Six required reference bytes found and SHA256 verified in recovered private workspace; no generation-provider mount",
+    "mac_native_discrepancy": "Read-only Mac rd1 audit 34 PNG files incl LookBook; 1 native 1080x1920, 33 mismatch; preserve reference bytes and never resize into native authority",
+    "native_render_authorized": false,
+    "corrections": [
+      {
+        "id": "R2-005A",
+        "before": "Level center, both feet visible: sword arc meets rising putter guard.",
+        "after": "Level center, both feet visible: sword arc held short of rising putter guard; closing gap, no contact yet.",
+        "old_features": [
+          "MID_LEVEL_COURT"
+        ],
+        "new_features": [
+          "MID_LEVEL_COURT"
+        ]
+      },
+      {
+        "id": "R2-011A",
+        "before": "Cold breath and tight grips on each owned tool; scuffed gloves, creased cloak.",
+        "after": "Single simultaneous close composition of both owned tool grips; visible cold breath, scuffed gloves and creased cloak. No fourth shot.",
+        "old_features": [
+          "CREST_COURT"
+        ],
+        "new_features": [
+          "CREST_COURT"
+        ]
+      },
+      {
+        "id": "R2-013W8B",
+        "before": "Defeated principal seated attended, own gear retained; detached approved recovery vignette only; if not authorized show recovery seated at crest.",
+        "after": "Defeated principal conscious and seated on crest with own gear retained; detached RECOVERY_BAY alternate only after approved escorted route and authority.",
+        "old_features": [
+          "RECOVERY_BAY"
+        ],
+        "new_features": [
+          "CREST_COURT"
+        ]
+      },
+      {
+        "id": "R2-013W8C",
+        "before": "Embedded stone/wood architectural board facing protected spectators, both exact team labels and 2-decimal FINAL scores, winner marked; no principals present.",
+        "after": "Reversible candidate stone/wood scoreboard at RESULT_COURT; public spectators only, certified two-decimal scores and winner; placement and technology held.",
+        "old_features": [
+          "RESULT_COURT"
+        ],
+        "new_features": [
+          "RESULT_COURT"
+        ]
+      },
+      {
+        "id": "R2-013W12B",
+        "before": "Defeated principal seated attended, own gear retained; detached approved recovery vignette only; if not authorized show recovery seated at crest.",
+        "after": "Defeated principal conscious and seated on crest with own gear retained; detached RECOVERY_BAY alternate only after approved escorted route and authority.",
+        "old_features": [
+          "RECOVERY_BAY"
+        ],
+        "new_features": [
+          "CREST_COURT"
+        ]
+      },
+      {
+        "id": "R2-013W12C",
+        "before": "Embedded stone/wood architectural board facing protected spectators, both exact team labels and 2-decimal FINAL scores, winner marked; no principals present.",
+        "after": "Reversible candidate stone/wood scoreboard at RESULT_COURT; public spectators only, certified two-decimal scores and winner; placement and technology held.",
+        "old_features": [
+          "RESULT_COURT"
+        ],
+        "new_features": [
+          "RESULT_COURT"
+        ]
+      },
+      {
+        "id": "R2-020C",
+        "before": "Mutual shoulder check; feet clear of neutral marker, neither gains possession.",
+        "after": "Mutual shoulder-check endpoint and recoil; feet clear of neutral marker, both separate, neither gains possession.",
+        "old_features": [
+          "STANDARD_CLEARING"
+        ],
+        "new_features": [
+          "STANDARD_CLEARING"
+        ]
+      },
+      {
+        "id": "R2-023W3B",
+        "before": "Loser with same wear and own gear, separate recovery only if authorized; otherwise clearing seated recovery.",
+        "after": "Defeated principal conscious seated in clearing with same wear and own gear; detached RECOVERY_BAY alternate only after approved escorted route and authority.",
+        "old_features": [
+          "RECOVERY_BAY"
+        ],
+        "new_features": [
+          "STANDARD_CLEARING"
+        ]
+      },
+      {
+        "id": "R2-023W3C",
+        "before": "Embedded approved Grove board with both exact labels and certified two-decimal scores; spectators only, no contestants.",
+        "after": "Reversible candidate Grove score board at RESULT_GLADE, placement and technology held; exact certified labels and two-decimal scores, protected spectators only; no contestants or new permanent construction.",
+        "old_features": [
+          "RESULT_GLADE"
+        ],
+        "new_features": [
+          "RESULT_GLADE"
+        ]
+      },
+      {
+        "id": "R2-023W6B",
+        "before": "Loser with same wear and own gear, separate recovery only if authorized; otherwise clearing seated recovery.",
+        "after": "Defeated principal conscious seated in clearing with same wear and own gear; detached RECOVERY_BAY alternate only after approved escorted route and authority.",
+        "old_features": [
+          "RECOVERY_BAY"
+        ],
+        "new_features": [
+          "STANDARD_CLEARING"
+        ]
+      },
+      {
+        "id": "R2-023W6C",
+        "before": "Embedded approved Grove board with both exact labels and certified two-decimal scores; spectators only, no contestants.",
+        "after": "Reversible candidate Grove score board at RESULT_GLADE, placement and technology held; exact certified labels and two-decimal scores, protected spectators only; no contestants or new permanent construction.",
+        "old_features": [
+          "RESULT_GLADE"
+        ],
+        "new_features": [
+          "RESULT_GLADE"
+        ]
+      },
+      {
+        "id": "R2-012W12B",
+        "before": "Putter checks sword aside; Byars loses balance and settles on one knee.",
+        "after": "Putter checks sword aside; Byars loses balance, settles to one knee, then releases his own sword beside him on flat stone as he settles; belt stays fixed.",
+        "old_features": [
+          "CREST_COURT"
+        ],
+        "new_features": [
+          "CREST_COURT"
+        ]
+      },
+      {
+        "id": "R2-013W8A",
+        "before": "Winner lowers weapon and gives conscious loser space; no move into crowd.",
+        "after": "Winner takes a backward half-step, weapon lowered, gives conscious seated loser space; no public travel.",
+        "old_features": [
+          "CREST_COURT"
+        ],
+        "new_features": [
+          "CREST_COURT"
+        ]
+      },
+      {
+        "id": "R2-013W12A",
+        "before": "Winner lowers weapon and gives conscious loser space; no move into crowd.",
+        "after": "Winner takes a backward half-step, weapon lowered, gives conscious seated loser space; no public travel.",
+        "old_features": [
+          "CREST_COURT"
+        ],
+        "new_features": [
+          "CREST_COURT"
+        ]
+      },
+      {
+        "id": "R2-017A",
+        "before": "Crossed shafts separate; Slob widens stance from recoil.",
+        "after": "Handles already separated from P016 recoil; Slob widens stance, plunger retained; Pitts guards at a distance.",
+        "old_features": [
+          "SHELTERED_MARKER_TERRACE"
+        ],
+        "new_features": [
+          "SHELTERED_MARKER_TERRACE"
+        ]
+      },
+      {
+        "id": "R2-019C",
+        "before": "Slob braces on bent knee; frayed sleeve/hem visible, Pitts holds distance; both recover.",
+        "after": "Slob braces on bent knee; muddy knee/hem and established wear remain visible; Pitts holds distance; both recover.",
+        "old_features": [
+          "SHELTERED_MARKER_TERRACE"
+        ],
+        "new_features": [
+          "SHELTERED_MARKER_TERRACE"
+        ]
+      },
+      {
+        "id": "R2-020A",
+        "before": "Independent forward progression into open level clearing; re-anchor visual axis.",
+        "after": "Both progress forward via the single source link in distinct positions; no contact in transit; re-anchor wide on level clearing.",
+        "old_features": [
+          "SHELTERED_MARKER_TERRACE",
+          "STANDARD_CLEARING"
+        ],
+        "new_features": [
+          "SHELTERED_MARKER_TERRACE",
+          "STANDARD_CLEARING"
+        ]
+      }
+    ]
   }
 }

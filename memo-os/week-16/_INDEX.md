@@ -22,11 +22,18 @@ Round 1 reader custody remains closed within its private archive scope; [Week 15
 
 The Fourth Knock and The Stolen Christmas Standard approved as creative direction. Literary source revision restored the Week 4/6 manuscript-first discipline; copyfit proof held. 27-folio manuscript revision is the current review target; no draw, venue, contact authorization, final score, native image or actual visual proof. Four hypothetical reader combinations; each 27 folios / 79 selected shots. Prior source contracts are historical, not generation targets. No task-state or release-gate change.
 
+## Editable visual preflight — schematic copyfit completed; render held
+- [31 editable treatment drawings and index](../../planning/postseason/semifinals/2026-12-23-summit/visual-preflight/README.md)
+- [Bounded visual preflight / 12-lens evidence receipt](../../planning/postseason/semifinals/2026-12-23-summit/visual-preflight/R2_VISUAL_PREFLIGHT_RECEIPT.json)
+- [390px schematic copy proof receipts](../../planning/postseason/semifinals/2026-12-23-summit/visual-preflight/phone_receipts.json)
+
+All manuscript text preserved. First-pass drawing defects corrected and all 31 schematic proofs measured at 390px. Actual native final visual QA and renderer mount are not performed; external authority, results and official draw remain held.
+
 ## Resumption
 Existing [task registry](../../governance/execution-control/TASK_REGISTRY_V1.json):
 - MEMO-W16-101 complete for bounded source summit only.
 - MEMO-W16-102 waiting external: unique fixture IDs, signed compatible pool, independent precommit or explicitly scoped editorial-only exception; active location/physical compatibility not certified.
-- MEMO-W16-103 not started: editable drawings, exact copy proof, formal advisory lineage and source-mount preflight.
+- MEMO-W16-103 partial: editable schematic drawings, 390px schematic copyfit, six exact source byte checks and provisional advisory lineage recorded; detailed physical/visual approval, formal lineage and renderer mount still blocked. Task registry status not promoted.
 - MEMO-W16-104 waiting external: final ESPN scores/results and paired outcome selection.
 - MEMO-W16-105 not started/held: manual individual render approval, native visual QA, assembly and publication review.
 
