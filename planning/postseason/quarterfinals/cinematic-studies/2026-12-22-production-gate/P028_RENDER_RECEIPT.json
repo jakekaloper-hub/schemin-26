@@ -1,0 +1,51 @@
+{
+  "id": "P028",
+  "reader_position": 10,
+  "status": "RENDERED_CANDIDATE_COMMISSIONER_REVIEW_REQUIRED",
+  "authorization": "Commissioner explicitly authorized individual P028 1080 × 1920 PNG on 2026-12-23; scope consumed",
+  "source_checkpoint": "62cc5342583b29c790283bf5c27d6221d81c5ff5",
+  "source": {
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/drawings/P028.svg",
+    "git_blob": "c676c286a926ba97c308d406b5a7fda6fd0000ca",
+    "sha256": "1fdeaa040afb834f0c3faabb079e269ace685b9d38cca6ea4973a54fb926573d"
+  },
+  "reader_copy_exact": [
+    "The last marker is within reach. Slob on my Dobb presses; Red Leopards answers. Both reset in their own lanes. The flag holds the verdict."
+  ],
+  "reference_inputs": {
+    "source_render": "7cc509b568ad0c93d6bb34baa269bb97a7b7038ca2bd35c85882fe4fb7344f7f",
+    "P027": "83cd7dc4eb14b612bdd363a45a1128accf193423ba814d7ddb97eb2d80c47d11",
+    "Jordan_primary": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+    "Zeek_primary": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+    "Jordan_handlebar": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+  },
+  "native_dimensions": [
+    916,
+    1717
+  ],
+  "raw_sha256": "092aab784c2ef2c177ae92d468c704d73492808718ff9edb3d56d3a5020769dc",
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P028-The-Final-Marker-1080x1920.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "format": "PNG",
+    "sha256": "cab9e6a6f3451590b5986f8cba7616897586940c8dbf20e6fde1e0c2c9a6a385",
+    "bytes": 3065807,
+    "native_master": false,
+    "proportional_padded_export": true,
+    "custody": "Private Commissioner Library"
+  },
+  "qa": {
+    "copy": "Visually exact; OCR misread lowercase l in lanes as J but glyph confirmed visually",
+    "identity": "Visual continuity to P027 and supplied registered identity and handlebar reference; actual provider source mount/binding unproven",
+    "scene": "Three shots, contact/counter-pressure/reset; separate lanes and neutral flag, no score or result",
+    "caveat": "First two shots are similar contact compositions; neutral marker visible only in final panel. Golden plunger held safely at side rather than actively meeting guard as in source sketch.",
+    "review": "Assistant visual and dimension QA completed; no independent reviewer claimed; Commissioner review required"
+  },
+  "mac_custody": "User reports Desktop/Rd1; folder inspected read-only, no Mac writes performed.",
+  "active_generation_queue": [],
+  "render_authorized": false,
+  "release_eligible": false
+}
