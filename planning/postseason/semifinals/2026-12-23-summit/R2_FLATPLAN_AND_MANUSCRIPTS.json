@@ -652,7 +652,7 @@
         },
         {
           "beat_id": "R2-005B",
-          "direction": "Medium tool-on-tool impact, sparks as cinematic reflection not actual fire; bent sleeves, recoil."
+          "direction": "Medium tool-on-tool impact; cold metal glint only, no sparks, fire or new effects; bent sleeves and recoil."
         },
         {
           "beat_id": "R2-005C",
@@ -1615,6 +1615,7 @@
       "id": "R2-P012-W8",
       "venue_candidate": "CAND-POST-CROWN-STAIR",
       "feature_keys": [
+        "CREST_COURT",
         "RESULT_COURT",
         "RECOVERY_BAY"
       ],
@@ -1625,19 +1626,19 @@
         "His Majesty’s Blood reaches the final.",
         "FINAL"
       ],
-      "nonprinting_manuscript": "Three shots follow the selected ending into protected recovery and public result acknowledgement. Exact official final score on a physically embedded stone-mounted result board, no invented tally or fake digital feed. Both official score strings, winner and labels inserted separately after certification.",
+      "nonprinting_manuscript": "Winner acknowledges the certified finish from protected contest court; detached separate recovery shot, then editorial public score-board cut. No passage into spectator result areas or assertion of route. Deterministic exact certified final score; no placeholder rendered.",
       "shots": [
         {
           "beat_id": "R2-012W8A",
-          "direction": "Winning principal leaves crest towards candidate result court; no unapproved route assertion."
+          "direction": "Winning principal remains in CREST_COURT, weapon lowered, acknowledges result from protected area; no travel toward public area."
         },
         {
           "beat_id": "R2-012W8B",
-          "direction": "Defeated principal remains seated/assisted, separate official care."
+          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended."
         },
         {
           "beat_id": "R2-012W8C",
-          "direction": "In-world physical final score panel anchored to result court, facing bundled spectators; no placeholder rendered."
+          "direction": "Public-only in-world scoreboard embedded at RESULT_COURT; exact provider final, no participant entering the area and no placeholder."
         }
       ],
       "phase": "CROWN_RESULT",
@@ -1741,6 +1742,7 @@
         "route_required": false,
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
+          "CREST_COURT",
           "RESULT_COURT",
           "RECOVERY_BAY"
         ]
@@ -1769,6 +1771,7 @@
       "id": "R2-P012-W12",
       "venue_candidate": "CAND-POST-CROWN-STAIR",
       "feature_keys": [
+        "CREST_COURT",
         "RESULT_COURT",
         "RECOVERY_BAY"
       ],
@@ -1779,19 +1782,19 @@
         "Dr. Duckhook reaches the final.",
         "FINAL"
       ],
-      "nonprinting_manuscript": "Three shots follow the selected ending into protected recovery and public result acknowledgement. Exact official final score on a physically embedded stone-mounted result board, no invented tally or fake digital feed. Both official score strings, winner and labels inserted separately after certification.",
+      "nonprinting_manuscript": "Winner acknowledges the certified finish from protected contest court; detached separate recovery shot, then editorial public score-board cut. No passage into spectator result areas or assertion of route. Deterministic exact certified final score; no placeholder rendered.",
       "shots": [
         {
           "beat_id": "R2-012W12A",
-          "direction": "Winning principal leaves crest towards candidate result court; no unapproved route assertion."
+          "direction": "Winning principal remains in CREST_COURT, weapon lowered, acknowledges result from protected area; no travel toward public area."
         },
         {
           "beat_id": "R2-012W12B",
-          "direction": "Defeated principal remains seated/assisted, separate official care."
+          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended."
         },
         {
           "beat_id": "R2-012W12C",
-          "direction": "In-world physical final score panel anchored to result court, facing bundled spectators; no placeholder rendered."
+          "direction": "Public-only in-world scoreboard embedded at RESULT_COURT; exact provider final, no participant entering the area and no placeholder."
         }
       ],
       "phase": "CROWN_RESULT",
@@ -1895,6 +1898,7 @@
         "route_required": false,
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
+          "CREST_COURT",
           "RESULT_COURT",
           "RECOVERY_BAY"
         ]
@@ -1931,7 +1935,7 @@
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "The Humble Pretender and the Points King",
-        "REGULAR SEASON POINTS: 2,261.71 — 1,864.54",
+        "2026 REGULAR SEASON PF: Slob on my Dobb 2,261.71 · Three Dreaded Snake 1,864.54",
         "2026 WEEK 9: Slob on my Dobb 165.66 — Three Dreaded Snake 159.56",
         "2015–2025: 1 of 11 regular-season points leaders won the title.",
         "Numbers are impressive. They do not swing a weapon."
@@ -1948,7 +1952,7 @@
         },
         {
           "beat_id": "R2-013C",
-          "direction": "Pitts exactly three heads on bipedal humanoid body and dark samurai armor, trident in measured stance; visible stats in separate readable plaque."
+          "direction": "Pitts exactly three heads on bipedal humanoid body and dark samurai armor, trident in measured stance; visible stats in separate readable plaque. Each regular-season number visibly paired with its full team name."
         }
       ],
       "phase": "GROVE_ACT_I",
@@ -2063,7 +2067,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 48
+      "mobile_copy_word_count": 56
     },
     {
       "slot": 14,
@@ -2071,14 +2075,15 @@
       "venue_candidate": "CAND-POST-GROVE",
       "feature_keys": [
         "OUTER_STANDARD_COURT",
-        "OUTER_FOREST_LANES"
+        "OUTER_FOREST_LANES",
+        "SHELTERED_MARKER_TERRACE"
       ],
       "title": "A Very Unholy Night",
       "exact_static_copy": [
         "ROUND 2 PLAYOFFS",
         "A Very Unholy Night",
         "The woods have rules. Neither owner has ever been accused of enjoying them.",
-        "2025 WEEK 11: Pitts 136.92 — Hollingshead 114.06"
+        "Last November: the challenger won by 22.86."
       ],
       "nonprinting_manuscript": "Fictional standards trial introduction, exact mechanism only if contest approved. Both personally inspect equivalent cloth markers and protected lane boundaries. First encounter is a wary fake-out; no physical exchanges in narrow lanes or roots.",
       "shots": [
@@ -2092,7 +2097,7 @@
         },
         {
           "beat_id": "R2-014C",
-          "direction": "Both step onto protected level contact court, marker secured to each side, weapons brought forward."
+          "direction": "Both independently approach the sheltered marker terrace from their matched forward lanes; no contact yet. Both pause at the level court edge pending official clearance."
         }
       ],
       "phase": "GROVE_ACT_I",
@@ -2105,7 +2110,8 @@
       },
       "render_authorized": false,
       "facts": [
-        "G25"
+        "G25",
+        "OWNER_LINEAGE"
       ],
       "layout": {
         "mode": "one composed page; three chronological editorial shots within full bleed portrait",
@@ -2130,7 +2136,8 @@
       "chapter_beat": "GROVE_ACT_I",
       "reader_takeaway": "Fictional standards trial introduction, exact mechanism only if contest approved. Both personally inspect equivalent cloth markers and protected lane boundaries. First encounter is a wary fake-out; no physical exchanges in narrow lanes or roots.",
       "fact_dependencies": [
-        "G25"
+        "G25",
+        "OWNER_LINEAGE"
       ],
       "fact_lock_receipts": [
         "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
@@ -2182,7 +2189,8 @@
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
           "OUTER_STANDARD_COURT",
-          "OUTER_FOREST_LANES"
+          "OUTER_FOREST_LANES",
+          "SHELTERED_MARKER_TERRACE"
         ]
       },
       "camera_and_composition": {
@@ -2202,7 +2210,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 28
+      "mobile_copy_word_count": 27
     },
     {
       "slot": 15,
@@ -2339,7 +2347,6 @@
       "id": "R2-P016",
       "venue_candidate": "CAND-POST-GROVE",
       "feature_keys": [
-        "OUTER_FOREST_LANES",
         "SHELTERED_MARKER_TERRACE"
       ],
       "title": "No Shortcuts",
@@ -2348,19 +2355,19 @@
         "No Shortcuts",
         "The woods reward the man who stops looking for shortcuts."
       ],
-      "nonprinting_manuscript": "Each leaves the terrace briefly on separate protected paths, personally guarding marker. No collision in root zones or against partitions. At the next inspected level terrace their weapons meet as they race for center.",
+      "nonprinting_manuscript": "Both remain on the protected terrace. Holli feints toward the neutral marker, Pitts intercepts from the opposite side; both abandon the objective momentarily for a visible weapon collision. No reverse path, lane contact, roots or partition impacts.",
       "shots": [
         {
           "beat_id": "R2-016A",
-          "direction": "Over-shoulder: Holli on reinforced lane, marker in free hand, Pitts on matched parallel route."
+          "direction": "Wide: Holli feints toward the near side of the neutral marker, Pitts mirrors from the opposite side; previous scuffs visible."
         },
         {
           "beat_id": "R2-016B",
-          "direction": "Low close each returning to terrace, breath and chilled fingers, previous scuffs intact."
+          "direction": "Close: Pitts turns his three heads towards the marker; Holli's plunger sweeps back into view to challenge him."
         },
         {
           "beat_id": "R2-016C",
-          "direction": "Wide same-side axis as both reach level station; trident and plunger collide, both rebound."
+          "direction": "Wide reverse: trident and plunger collide on the same level marker terrace, both recoil from the contested marker."
         }
       ],
       "phase": "GROVE_ACT_II",
@@ -2443,7 +2450,6 @@
         "route_required": false,
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
-          "OUTER_FOREST_LANES",
           "SHELTERED_MARKER_TERRACE"
         ]
       },
@@ -2480,7 +2486,7 @@
         "Slob on my Dobb: “Royal delivery.”",
         "Three Dreaded Snake: “All three of us refuse.”"
       ],
-      "nonprinting_manuscript": "The putter is not here: plunger against trident. Holli's next sweep catches the trident's guard, but Pitts reverses and shoves the berserker against empty padded boundary; he rolls back to stance. Show physical fatigue, scuffed armor, one cheek bruise.",
+      "nonprinting_manuscript": "The putter is not here: plunger against trident. Holli's next sweep catches the trident's guard, but Pitts reverses and shoves the berserker against protected level surface, with a removable protective mat only if cleared; he rolls back to stance. Show physical fatigue, scuffed armor, one cheek bruise.",
       "shots": [
         {
           "beat_id": "R2-017A",
@@ -2492,7 +2498,7 @@
         },
         {
           "beat_id": "R2-017C",
-          "direction": "Wide consequence: Pitts's sweeping body-check throws Holli onto the bounded mat and his plunger skids a short distance; Holli reaches it and gets to a knee. The next folio begins after recovery."
+          "direction": "Wide consequence: Pitts's sweeping body-check throws Holli onto a level protected detachable landing surface (candidate mat only; verify apparatus); his plunger skids a short distance; Holli reaches it and gets to a knee. The next folio begins after recovery."
         }
       ],
       "phase": "GROVE_ACT_II",
@@ -3136,6 +3142,7 @@
       "id": "R2-P021-W3",
       "venue_candidate": "CAND-POST-GROVE",
       "feature_keys": [
+        "STANDARD_CLEARING",
         "RESULT_GLADE",
         "RECOVERY_BAY"
       ],
@@ -3146,19 +3153,19 @@
         "Slob on my Dobb reaches the final.",
         "FINAL"
       ],
-      "nonprinting_manuscript": "Selected winner acknowledgment; losing owner remains under recovery protocol. Final certified provider result is fitted as a separate physical board in the result glade; no invented numbers. Temporary holiday marker archived as a trace, no damaged live trees.",
+      "nonprinting_manuscript": "Winner acknowledges the certified finish from protected contest court; detached separate recovery shot, then editorial public score-board cut. No passage into spectator result areas or assertion of route. Deterministic exact certified final score; no placeholder rendered.",
       "shots": [
         {
           "beat_id": "R2-021W3A",
-          "direction": "Winner holds established weapon unthreateningly and walks to result glade."
+          "direction": "Winning principal remains in STANDARD_CLEARING, weapon lowered, acknowledges result from protected area; no travel toward public area."
         },
         {
           "beat_id": "R2-021W3B",
-          "direction": "Defeated owner remains in recovery area, clearly separate."
+          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended."
         },
         {
           "beat_id": "R2-021W3C",
-          "direction": "Immersed wooden/stone score board beneath protected public viewing canopy, exact final score supplied deterministically."
+          "direction": "Public-only in-world scoreboard embedded at RESULT_GLADE; exact provider final, no participant entering the area and no placeholder."
         }
       ],
       "phase": "GROVE_RESULT",
@@ -3272,6 +3279,7 @@
         "route_required": false,
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
+          "STANDARD_CLEARING",
           "RESULT_GLADE",
           "RECOVERY_BAY"
         ]
@@ -3300,6 +3308,7 @@
       "id": "R2-P021-W6",
       "venue_candidate": "CAND-POST-GROVE",
       "feature_keys": [
+        "STANDARD_CLEARING",
         "RESULT_GLADE",
         "RECOVERY_BAY"
       ],
@@ -3310,19 +3319,19 @@
         "Three Dreaded Snake reaches the final.",
         "FINAL"
       ],
-      "nonprinting_manuscript": "Selected winner acknowledgment; losing owner remains under recovery protocol. Final certified provider result is fitted as a separate physical board in the result glade; no invented numbers. Temporary holiday marker archived as a trace, no damaged live trees.",
+      "nonprinting_manuscript": "Winner acknowledges the certified finish from protected contest court; detached separate recovery shot, then editorial public score-board cut. No passage into spectator result areas or assertion of route. Deterministic exact certified final score; no placeholder rendered.",
       "shots": [
         {
           "beat_id": "R2-021W6A",
-          "direction": "Winner holds established weapon unthreateningly and walks to result glade."
+          "direction": "Winning principal remains in STANDARD_CLEARING, weapon lowered, acknowledges result from protected area; no travel toward public area."
         },
         {
           "beat_id": "R2-021W6B",
-          "direction": "Defeated owner remains in recovery area, clearly separate."
+          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended."
         },
         {
           "beat_id": "R2-021W6C",
-          "direction": "Immersed wooden/stone score board beneath protected public viewing canopy, exact final score supplied deterministically."
+          "direction": "Public-only in-world scoreboard embedded at RESULT_GLADE; exact provider final, no participant entering the area and no placeholder."
         }
       ],
       "phase": "GROVE_RESULT",
@@ -3436,6 +3445,7 @@
         "route_required": false,
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
+          "STANDARD_CLEARING",
           "RESULT_GLADE",
           "RECOVERY_BAY"
         ]
@@ -3578,8 +3588,9 @@
       "id": "R2-P023",
       "venue_candidate": "CAND-POST-LAST-FIELD",
       "feature_keys": [
-        "FOUNDING_OVAL",
-        "REMEMBRANCE_THRESHOLD"
+        "WEST_FINALIST_GATE",
+        "EAST_FINALIST_GATE",
+        "FOUNDING_TERRACES"
       ],
       "title": "One Last Field",
       "exact_static_copy": [
@@ -3670,8 +3681,9 @@
         "route_required": false,
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
-          "FOUNDING_OVAL",
-          "REMEMBRANCE_THRESHOLD"
+          "WEST_FINALIST_GATE",
+          "EAST_FINALIST_GATE",
+          "FOUNDING_TERRACES"
         ]
       },
       "camera_and_composition": {
@@ -3701,5 +3713,6 @@
     "git_blob": "4dc60e53057d8e67c123d411adeec52eb6905f62",
     "scope": "approved preview reference pins, no native mount certification"
   },
-  "global_fiction_disclosure": "All new dialogue/action is original fictional dramatization, not verbatim owner quotes; no actual injury or event result claim."
+  "global_fiction_disclosure": "All new dialogue/action is original fictional dramatization, not verbatim owner quotes; no actual injury or event result claim.",
+  "independent_source_review": "Atlas and Inklings host reviews: 23/27/79 structural pass; location/camera crosswalk valid; P014–P016, P012/P021, P023 route/feature issues and historic-copy attribution addressed in this successor. No independent native QA claimed."
 }
