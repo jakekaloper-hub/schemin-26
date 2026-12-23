@@ -65,7 +65,8 @@
       "shots": [
         {
           "beat_id": "R2-001A",
-          "direction": "Single cover tableau: cold monumental stair rising left, dark forest standards right, silhouettes spatially detached; muted seasonal cloth, low fog, readable type."
+          "direction": "Single cover tableau: cold monumental stair rising left, dark forest standards right, silhouettes spatially detached; muted seasonal cloth, low fog, readable type.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "OPEN",
@@ -165,7 +166,8 @@
       },
       "camera_and_composition": {
         "packet": "separate editorial vignettes",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -206,15 +208,18 @@
       "shots": [
         {
           "beat_id": "R2-002A",
-          "direction": "Crown wide from CS-ESTABLISH-01 with paired seed plaques on stone."
+          "direction": "Crown wide from CS-ESTABLISH-01 with paired seed plaques on stone.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-002B",
-          "direction": "Grove wide from GS-ESTABLISH-01 with paired seed plaques among standards."
+          "direction": "Grove wide from GS-ESTABLISH-01 with paired seed plaques among standards.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-002C",
-          "direction": "Neutral bracket rail joining only the two unresolved final-berth slots."
+          "direction": "Neutral bracket rail joining only the two unresolved final-berth slots.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "OPEN",
@@ -323,7 +328,8 @@
       },
       "camera_and_composition": {
         "packet": "separate editorial vignettes",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -360,15 +366,18 @@
       "shots": [
         {
           "beat_id": "R2-003A",
-          "direction": "Public record recess and cold silver festive greenery on removable furnishings, anonymous bundled crowd."
+          "direction": "Public record recess and cold silver festive greenery on removable furnishings, anonymous bundled crowd.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-003B",
-          "direction": "Detached Crown ready-room reverse: belt fastened, putter checked; no direct encounter."
+          "direction": "Detached Crown ready-room reverse: belt fastened, putter checked; no direct encounter.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-003C",
-          "direction": "Detached Grove ready-room reverse: royal plunger held, three heads ready; trident set at hand."
+          "direction": "Detached Grove ready-room reverse: royal plunger held, three heads ready; trident set at hand.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "OPEN",
@@ -478,7 +487,8 @@
       },
       "camera_and_composition": {
         "packet": "separate editorial vignettes",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -501,7 +511,9 @@
       "venue_candidate": "CAND-POST-CROWN-STAIR",
       "feature_keys": [
         "LOWER_PROCESSIONAL_COURT",
-        "HISTORY_RECESS"
+        "HISTORY_RECESS",
+        "FLANK_GALLERY",
+        "PROTECTED_JUDGE_PLATFORM"
       ],
       "title": "The Fourth Knock",
       "exact_static_copy": [
@@ -516,15 +528,18 @@
       "shots": [
         {
           "beat_id": "R2-004A",
-          "direction": "Crown ascending wide with opposing gates and bundled spectators behind barriers."
+          "direction": "Crown ascending wide with opposing gates and bundled spectators behind barriers.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-004B",
-          "direction": "Byars low eye-line in established hood, belt, sword; neutral host clearance gesture."
+          "direction": "Byars low eye-line in established hood, belt, sword; neutral host clearance gesture.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-004C",
-          "direction": "Duckhook close hat brim, white bucket hat, putter face; historical record overlay in bottom band."
+          "direction": "Duckhook close hat brim, white bucket hat, putter face; historical record overlay in bottom band.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_ACT_I",
@@ -608,12 +623,15 @@
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
           "LOWER_PROCESSIONAL_COURT",
-          "HISTORY_RECESS"
+          "HISTORY_RECESS",
+          "FLANK_GALLERY",
+          "PROTECTED_JUDGE_PLATFORM"
         ]
       },
       "camera_and_composition": {
         "packet": "CS-ESTABLISH-01",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -648,15 +666,18 @@
       "shots": [
         {
           "beat_id": "R2-005A",
-          "direction": "Level wide establishes both planted feet, initial sword-to-putter swing setup."
+          "direction": "Level wide establishes both planted feet, initial sword-to-putter swing setup.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-005B",
-          "direction": "Medium tool-on-tool impact; cold metal glint only, no sparks, fire or new effects; bent sleeves and recoil."
+          "direction": "Medium tool-on-tool impact; cold metal glint only, no sparks, fire or new effects; bent sleeves and recoil.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-005C",
-          "direction": "Reverse close on Duckhook pivoting clear, Byars's cape whips as both regain stance."
+          "direction": "Reverse close on Duckhook pivoting clear, Byars's cape whips as both regain stance.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_ACT_I",
@@ -684,7 +705,7 @@
         "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
         "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
       ],
-      "continuity_in": "reader P004 selected treatment",
+      "continuity_in": "P004 lower court orientation; editorial cut across unapproved non-contact approach to mid-level court, no live route implied",
       "continuity_out": "reader P006",
       "page_state": "CONTRACTED_HELD",
       "copy_status": "EXACT STATIC PREPRODUCTION MANUSCRIPT; deterministic winner/scores withheld until certified; typography not yet native-proofed",
@@ -734,7 +755,8 @@
       },
       "camera_and_composition": {
         "packet": "CS-TRIAL-04",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -768,15 +790,18 @@
       "shots": [
         {
           "beat_id": "R2-006A",
-          "direction": "Champion advances from previous reset, Duckhook's back foot visibly slides."
+          "direction": "Champion advances from previous reset, Duckhook's back foot visibly slides.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-006B",
-          "direction": "Close putter makes glancing contact with the champion's plate; fabric snaps, both weapons intact."
+          "direction": "Close putter makes glancing contact with the champion's plate; fabric snaps, both weapons intact.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-006C",
-          "direction": "Low reverse shows Byars stumbling into safe level court, planting a boot and raising guard."
+          "direction": "Low reverse shows Byars stumbling into safe level court, planting a boot and raising guard.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_ACT_I",
@@ -854,7 +879,8 @@
       },
       "camera_and_composition": {
         "packet": "CS-TRIAL-04",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -885,19 +911,22 @@
         "Higher Ground",
         "The stairs are earned, not gifted."
       ],
-      "nonprinting_manuscript": "Both climb equal protected lanes separately; winter breath and fatigue show previous hits matter. On the level protected landing only, renewed shoulder contact displaces both. No combat on stairs or edges.",
+      "nonprinting_manuscript": "Candidate forward ascent segment only, pending route and leveled-contact approval; both ascend through matched protected lanes separately. Winter breath and fatigue show previous hits matter. On the level upper landing only, renewed shoulder contact displaces both. No new physical stairs or reverse route, no contact on stairs or edges.",
       "shots": [
         {
           "beat_id": "R2-007A",
-          "direction": "Lateral CS-TRIAL-04: both independently ascend matched stair lanes."
+          "direction": "Lateral CS-TRIAL-04: both independently ascend matched stair lanes.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-007B",
-          "direction": "Close double inset within one composition: frost breath, scuffed putter and sword; boots on clear steps."
+          "direction": "Close double inset within one composition: frost breath, scuffed putter and sword; boots on clear steps.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-007C",
-          "direction": "Wide level landing: both arrive and swing simultaneously from distinct lanes; tool contact opens into a brief shoulder clash before reciprocal recoil toward level center."
+          "direction": "Wide level landing: both arrive and swing simultaneously from distinct lanes; tool contact opens into a brief shoulder clash before reciprocal recoil toward level center.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_ACT_II",
@@ -967,16 +996,18 @@
         "venue_id": "CAND-POST-CROWN-STAIR",
         "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
         "provisional_location": true,
-        "route_required": false,
+        "route_required": true,
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
           "PARALLEL_STAIR_LANES",
           "UPPER_SCORING_LANDING"
-        ]
+        ],
+        "route_authority": "HELD: editorial candidate traversal only; approved actual access/geometry required before execution"
       },
       "camera_and_composition": {
         "packet": "CS-TRIAL-04",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -1010,15 +1041,18 @@
       "shots": [
         {
           "beat_id": "R2-008A",
-          "direction": "Medium reverse: sword and putter jam visibly, Byars leans in."
+          "direction": "Medium reverse: sword and putter jam visibly, Byars leans in.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-008B",
-          "direction": "Impact close: guarded shoulder meets shoulder; Duckhook's hat shifts, no dismemberment."
+          "direction": "Impact close: guarded shoulder meets shoulder; Duckhook's hat shifts, no dismemberment.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-008C",
-          "direction": "Wide aftermath: Byars driven back half a step; Duckhook still gripping club, both switch footing."
+          "direction": "Wide aftermath: Byars driven back half a step; Duckhook still gripping club, both switch footing.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_ACT_II",
@@ -1096,7 +1130,8 @@
       },
       "camera_and_composition": {
         "packet": "CS-TRIAL-04",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -1131,15 +1166,18 @@
       "shots": [
         {
           "beat_id": "R2-009A",
-          "direction": "Byars advances into the previous space, swinging low against the guard."
+          "direction": "Byars advances into the previous space, swinging low against the guard.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-009B",
-          "direction": "At contact the blocked weapon and arm pressure drive Duckhook to one knee on the level surface."
+          "direction": "At contact the blocked weapon and arm pressure drive Duckhook to one knee on the level surface.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-009C",
-          "direction": "Duckhook plants his free hand, rises and shoves chest-to-chest, driving Byars backward to a neutral reset."
+          "direction": "Duckhook plants his free hand, rises and shoves chest-to-chest, driving Byars backward to a neutral reset.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_ACT_II",
@@ -1217,7 +1255,8 @@
       },
       "camera_and_composition": {
         "packet": "CS-TRIAL-04",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -1240,7 +1279,9 @@
       "venue_candidate": "CAND-POST-CROWN-STAIR",
       "feature_keys": [
         "CROWN_GATE",
-        "CREST_COURT"
+        "CREST_COURT",
+        "FLANK_GALLERY",
+        "PROTECTED_JUDGE_PLATFORM"
       ],
       "title": "The Crest",
       "exact_static_copy": [
@@ -1252,15 +1293,18 @@
       "shots": [
         {
           "beat_id": "R2-010A",
-          "direction": "Wide CS-FINISH-05: neutral crown gate and clear crest court, spectators separated."
+          "direction": "Wide CS-FINISH-05: neutral crown gate and clear crest court, spectators separated.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-010B",
-          "direction": "Medium simultaneous sword and putter clash at level center."
+          "direction": "Medium simultaneous sword and putter clash at level center.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-010C",
-          "direction": "Reverse close-wide: the weapons spring apart; bruised and winded, Duckhook wipes a small superficial cheek cut with his sleeve, Byars steadies himself; both upright, no winner."
+          "direction": "Reverse close-wide: the weapons spring apart; bruised and winded, Duckhook wipes a small superficial cheek cut with his sleeve, Byars steadies himself; both upright, no winner.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_ACT_III",
@@ -1334,12 +1378,15 @@
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
           "CROWN_GATE",
-          "CREST_COURT"
+          "CREST_COURT",
+          "FLANK_GALLERY",
+          "PROTECTED_JUDGE_PLATFORM"
         ]
       },
       "camera_and_composition": {
         "packet": "CS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -1373,15 +1420,18 @@
       "shots": [
         {
           "beat_id": "R2-011W8A",
-          "direction": "Final crossed tool impact from both squared guards."
+          "direction": "Final crossed tool impact from both squared guards.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-011W8B",
-          "direction": "The putter falls clear as Byars's armored shoulder drives the challenger backward."
+          "direction": "The putter falls clear as Byars's armored shoulder drives the challenger backward.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-011W8C",
-          "direction": "Duckhook lands on protected surface, awake and recovering; Byars remains standing and eases sword down."
+          "direction": "Duckhook lands on protected surface, awake and recovering; Byars remains standing and eases sword down.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_ACT_III",
@@ -1466,7 +1516,8 @@
       },
       "camera_and_composition": {
         "packet": "CS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -1500,15 +1551,18 @@
       "shots": [
         {
           "beat_id": "R2-011W12A",
-          "direction": "Both surge into final sword-to-putter clash, low and close."
+          "direction": "Both surge into final sword-to-putter clash, low and close.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-011W12B",
-          "direction": "Duckhook's club diverts sword clear, then a committed shoulder ram turns Byars off balance."
+          "direction": "Duckhook's club diverts sword clear, then a committed shoulder ram turns Byars off balance.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-011W12C",
-          "direction": "Byars lies conscious on protected court, his sword clear; Duckhook stands exhausted, holding white hat and putter."
+          "direction": "Byars lies conscious on protected court, his sword clear; Duckhook stands exhausted, holding white hat and putter.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_ACT_III",
@@ -1593,7 +1647,8 @@
       },
       "camera_and_composition": {
         "packet": "CS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -1630,15 +1685,18 @@
       "shots": [
         {
           "beat_id": "R2-012W8A",
-          "direction": "Winning principal remains in CREST_COURT, weapon lowered, acknowledges result from protected area; no travel toward public area."
+          "direction": "Winning principal remains in CREST_COURT, weapon lowered, acknowledges result from protected area; no travel toward public area.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-012W8B",
-          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended."
+          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-012W8C",
-          "direction": "Public-only in-world scoreboard embedded at RESULT_COURT; exact provider final, no participant entering the area and no placeholder."
+          "direction": "Public-only in-world scoreboard embedded at RESULT_COURT; exact provider final, no participant entering the area and no placeholder.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_RESULT",
@@ -1749,7 +1807,8 @@
       },
       "camera_and_composition": {
         "packet": "CS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -1786,15 +1845,18 @@
       "shots": [
         {
           "beat_id": "R2-012W12A",
-          "direction": "Winning principal remains in CREST_COURT, weapon lowered, acknowledges result from protected area; no travel toward public area."
+          "direction": "Winning principal remains in CREST_COURT, weapon lowered, acknowledges result from protected area; no travel toward public area.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-012W12B",
-          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended."
+          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-012W12C",
-          "direction": "Public-only in-world scoreboard embedded at RESULT_COURT; exact provider final, no participant entering the area and no placeholder."
+          "direction": "Public-only in-world scoreboard embedded at RESULT_COURT; exact provider final, no participant entering the area and no placeholder.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "CROWN_RESULT",
@@ -1905,7 +1967,8 @@
       },
       "camera_and_composition": {
         "packet": "CS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -1929,7 +1992,8 @@
       "feature_keys": [
         "CANOPY_RING",
         "HISTORY_RECESS",
-        "OUTER_STANDARD_COURT"
+        "OUTER_STANDARD_COURT",
+        "MARSHAL_STATION"
       ],
       "title": "The Humble Pretender and the Points King",
       "exact_static_copy": [
@@ -1944,15 +2008,18 @@
       "shots": [
         {
           "beat_id": "R2-013A",
-          "direction": "GS-ESTABLISH-01: sheltered ring and two gates among dark greenery, dry protected floor."
+          "direction": "GS-ESTABLISH-01: sheltered ring and two gates among dark greenery, dry protected floor.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-013B",
-          "direction": "Hollingshead’s handlebar moustache, Ole Miss red/navy gear and royal plunger, first reverse."
+          "direction": "Hollingshead’s handlebar moustache, Ole Miss red/navy gear and royal plunger, first reverse.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-013C",
-          "direction": "Pitts exactly three heads on bipedal humanoid body and dark samurai armor, trident in measured stance; visible stats in separate readable plaque. Each regular-season number visibly paired with its full team name."
+          "direction": "Pitts exactly three heads on bipedal humanoid body and dark samurai armor, trident in measured stance; visible stats in separate readable plaque. Each regular-season number visibly paired with its full team name.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_ACT_I",
@@ -2047,12 +2114,14 @@
         "persistent_landmarks": [
           "CANOPY_RING",
           "HISTORY_RECESS",
-          "OUTER_STANDARD_COURT"
+          "OUTER_STANDARD_COURT",
+          "MARSHAL_STATION"
         ]
       },
       "camera_and_composition": {
         "packet": "GS-ESTABLISH-01",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -2083,21 +2152,24 @@
         "ROUND 2 PLAYOFFS",
         "A Very Unholy Night",
         "The woods have rules. Neither owner has ever been accused of enjoying them.",
-        "Last November: the challenger won by 22.86."
+        "2025 WEEK 11: the challenger won by 22.86."
       ],
       "nonprinting_manuscript": "Fictional standards trial introduction, exact mechanism only if contest approved. Both personally inspect equivalent cloth markers and protected lane boundaries. First encounter is a wary fake-out; no physical exchanges in narrow lanes or roots.",
       "shots": [
         {
           "beat_id": "R2-014A",
-          "direction": "Officials demonstrate neutral visible markers at outer court; no live tech."
+          "direction": "Officials demonstrate neutral visible markers at outer court; no live tech.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-014B",
-          "direction": "Matched separate paths and removable barriers, no contact in lanes."
+          "direction": "Matched separate paths and removable barriers, no contact in lanes.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-014C",
-          "direction": "Both independently approach the sheltered marker terrace from their matched forward lanes; no contact yet. Both pause at the level court edge pending official clearance."
+          "direction": "Both independently approach the sheltered marker terrace from their matched forward lanes; no contact yet. Both pause at the level court edge pending official clearance.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_ACT_I",
@@ -2185,17 +2257,19 @@
         "venue_id": "CAND-POST-GROVE",
         "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
         "provisional_location": true,
-        "route_required": false,
+        "route_required": true,
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
           "OUTER_STANDARD_COURT",
           "OUTER_FOREST_LANES",
           "SHELTERED_MARKER_TERRACE"
-        ]
+        ],
+        "route_authority": "HELD: editorial candidate traversal only; approved actual access/geometry required before execution"
       },
       "camera_and_composition": {
         "packet": "GS-TRIAL-04",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -2210,7 +2284,7 @@
         "exact native master PNG QA before approval"
       ],
       "manual_approval_required": true,
-      "mobile_copy_word_count": 27
+      "mobile_copy_word_count": 28
     },
     {
       "slot": 15,
@@ -2229,15 +2303,18 @@
       "shots": [
         {
           "beat_id": "R2-015A",
-          "direction": "Wide guarded terrace with both weapons and both principals."
+          "direction": "Wide guarded terrace with both weapons and both principals.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-015B",
-          "direction": "Close trident and plunger shaft contact, reflected cold light, obvious cup direction."
+          "direction": "Close trident and plunger shaft contact, reflected cold light, obvious cup direction.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-015C",
-          "direction": "Reverse: plunger cup bounces against armor, all three heads recoil; Pitts plants two feet and counters by pushing back."
+          "direction": "Reverse: plunger cup bounces against armor, all three heads recoil; Pitts plants two feet and counters by pushing back.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_ACT_I",
@@ -2325,7 +2402,8 @@
       },
       "camera_and_composition": {
         "packet": "GS-TRIAL-04",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -2359,15 +2437,18 @@
       "shots": [
         {
           "beat_id": "R2-016A",
-          "direction": "Wide: Holli feints toward the near side of the neutral marker, Pitts mirrors from the opposite side; previous scuffs visible."
+          "direction": "Wide: Holli feints toward the near side of the neutral marker, Pitts mirrors from the opposite side; previous scuffs visible.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-016B",
-          "direction": "Close: Pitts turns his three heads towards the marker; Holli's plunger sweeps back into view to challenge him."
+          "direction": "Close: Pitts turns his three heads towards the marker; Holli's plunger sweeps back into view to challenge him.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-016C",
-          "direction": "Wide reverse: trident and plunger collide on the same level marker terrace, both recoil from the contested marker."
+          "direction": "Wide reverse: trident and plunger collide on the same level marker terrace, both recoil from the contested marker.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_ACT_II",
@@ -2455,7 +2536,8 @@
       },
       "camera_and_composition": {
         "packet": "GS-TRIAL-04",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -2490,15 +2572,18 @@
       "shots": [
         {
           "beat_id": "R2-017A",
-          "direction": "Holli brings the plunger across from guard stance in the open terrace."
+          "direction": "Holli brings the plunger across from guard stance in the open terrace.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-017B",
-          "direction": "Pitts rotates trident crosswise into the plunger, forcing visible recoil; close contact."
+          "direction": "Pitts rotates trident crosswise into the plunger, forcing visible recoil; close contact.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-017C",
-          "direction": "Wide consequence: Pitts's sweeping body-check throws Holli onto a level protected detachable landing surface (candidate mat only; verify apparatus); his plunger skids a short distance; Holli reaches it and gets to a knee. The next folio begins after recovery."
+          "direction": "Wide consequence: Pitts's sweeping body-check throws Holli onto a level protected detachable landing surface (candidate mat only; verify apparatus); his plunger skids a short distance; Holli reaches it and gets to a knee. The next folio begins after recovery.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_ACT_II",
@@ -2586,7 +2671,8 @@
       },
       "camera_and_composition": {
         "packet": "GS-TRIAL-04",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -2608,7 +2694,9 @@
       "id": "R2-P018",
       "venue_candidate": "CAND-POST-GROVE",
       "feature_keys": [
-        "STANDARD_CLEARING"
+        "STANDARD_CLEARING",
+        "CANOPY_RING",
+        "MARSHAL_STATION"
       ],
       "title": "The Clearing",
       "exact_static_copy": [
@@ -2620,15 +2708,18 @@
       "shots": [
         {
           "beat_id": "R2-018A",
-          "direction": "GS-FINISH-05 clearing wide; both enter center separately and square up."
+          "direction": "GS-FINISH-05 clearing wide; both enter center separately and square up.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-018B",
-          "direction": "Medium powerful reciprocal shoulder contact and weapons clack, feet visible."
+          "direction": "Medium powerful reciprocal shoulder contact and weapons clack, feet visible.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-018C",
-          "direction": "Reverse wide: shoulder collision sends Holli sliding back and Pitts stumbling sideways, both on the protected clearing; scuffed clothing and non-graphic bruises visible, neither defeated."
+          "direction": "Reverse wide: shoulder collision sends Holli sliding back and Pitts stumbling sideways, both on the protected clearing; scuffed clothing and non-graphic bruises visible, neither defeated.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_ACT_III",
@@ -2711,12 +2802,15 @@
         "route_required": false,
         "world_state_in": "Candidate; no route, access, official draw or native asset authority",
         "persistent_landmarks": [
-          "STANDARD_CLEARING"
+          "STANDARD_CLEARING",
+          "CANOPY_RING",
+          "MARSHAL_STATION"
         ]
       },
       "camera_and_composition": {
         "packet": "GS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -2750,15 +2844,18 @@
       "shots": [
         {
           "beat_id": "R2-019A",
-          "direction": "Medium all three heads disagree while one trident and two legs stay coordinated."
+          "direction": "Medium all three heads disagree while one trident and two legs stay coordinated.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-019B",
-          "direction": "The plunger cup lands a glancing hit on armor; Pitts visibly reels, then catches its returning shaft with his trident; cloth is torn and scuffs accumulate, no graphic injury."
+          "direction": "The plunger cup lands a glancing hit on armor; Pitts visibly reels, then catches its returning shaft with his trident; cloth is torn and scuffs accumulate, no graphic injury.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-019C",
-          "direction": "Wide both slide to bounded reset positions in same axis, markers still present; neither down."
+          "direction": "Wide both slide to bounded reset positions in same axis, markers still present; neither down.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_ACT_III",
@@ -2846,7 +2943,8 @@
       },
       "camera_and_composition": {
         "packet": "GS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -2880,15 +2978,18 @@
       "shots": [
         {
           "beat_id": "R2-020W3A",
-          "direction": "Holli uses plunger shaft to meet the trident and shoulder clash in center."
+          "direction": "Holli uses plunger shaft to meet the trident and shoulder clash in center.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-020W3B",
-          "direction": "Pitts drops trident clear while staggering; exactly three heads, two legs still visible."
+          "direction": "Pitts drops trident clear while staggering; exactly three heads, two legs still visible.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-020W3C",
-          "direction": "Pitts down, conscious and recovering; Holli upright raises marker, plunger held at rest."
+          "direction": "Pitts down, conscious and recovering; Holli upright raises marker, plunger held at rest.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_ACT_III",
@@ -2983,7 +3084,8 @@
       },
       "camera_and_composition": {
         "packet": "GS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -3017,15 +3119,18 @@
       "shots": [
         {
           "beat_id": "R2-020W6A",
-          "direction": "Holli and Pitts enter final contested tool lock in center."
+          "direction": "Holli and Pitts enter final contested tool lock in center.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-020W6B",
-          "direction": "Pitts twists trident clear and both collide shoulder-to-shoulder; plunger falls away."
+          "direction": "Pitts twists trident clear and both collide shoulder-to-shoulder; plunger falls away.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-020W6C",
-          "direction": "Holli down and awake on protected clearing; Pitts upright three-headed humanoid raises standard, trident resting."
+          "direction": "Holli down and awake on protected clearing; Pitts upright three-headed humanoid raises standard, trident resting.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_ACT_III",
@@ -3120,7 +3225,8 @@
       },
       "camera_and_composition": {
         "packet": "GS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -3157,15 +3263,18 @@
       "shots": [
         {
           "beat_id": "R2-021W3A",
-          "direction": "Winning principal remains in STANDARD_CLEARING, weapon lowered, acknowledges result from protected area; no travel toward public area."
+          "direction": "Winning principal remains in STANDARD_CLEARING, weapon lowered, acknowledges result from protected area; no travel toward public area.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-021W3B",
-          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended."
+          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-021W3C",
-          "direction": "Public-only in-world scoreboard embedded at RESULT_GLADE; exact provider final, no participant entering the area and no placeholder."
+          "direction": "Public-only in-world scoreboard embedded at RESULT_GLADE; exact provider final, no participant entering the area and no placeholder.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_RESULT",
@@ -3286,7 +3395,8 @@
       },
       "camera_and_composition": {
         "packet": "GS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -3323,15 +3433,18 @@
       "shots": [
         {
           "beat_id": "R2-021W6A",
-          "direction": "Winning principal remains in STANDARD_CLEARING, weapon lowered, acknowledges result from protected area; no travel toward public area."
+          "direction": "Winning principal remains in STANDARD_CLEARING, weapon lowered, acknowledges result from protected area; no travel toward public area.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-021W6B",
-          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended."
+          "direction": "Detached recovery editorial shot, no route implied, defeated principal attended.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-021W6C",
-          "direction": "Public-only in-world scoreboard embedded at RESULT_GLADE; exact provider final, no participant entering the area and no placeholder."
+          "direction": "Public-only in-world scoreboard embedded at RESULT_GLADE; exact provider final, no participant entering the area and no placeholder.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "GROVE_RESULT",
@@ -3452,7 +3565,8 @@
       },
       "camera_and_composition": {
         "packet": "GS-FINISH-05",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -3488,15 +3602,18 @@
       "shots": [
         {
           "beat_id": "R2-022A",
-          "direction": "Crown gallery reaction after final board."
+          "direction": "Crown gallery reaction after final board.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-022B",
-          "direction": "Grove protected canopy spectators reacting to result."
+          "direction": "Grove protected canopy spectators reacting to result.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-022C",
-          "direction": "Separate institutional record recess close-up (HISTORY_RECESS), a safely replaceable dated marker from each certified semifinal; no new monument or public broadcast."
+          "direction": "Separate institutional record recess close-up (HISTORY_RECESS), a safely replaceable dated marker from each certified semifinal; no new monument or public broadcast.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "POST",
@@ -3566,7 +3683,8 @@
       },
       "camera_and_composition": {
         "packet": "separate editorial vignettes",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -3602,15 +3720,18 @@
       "shots": [
         {
           "beat_id": "R2-023A",
-          "direction": "Detached empty LF-ESTABLISH-01 candidate preview only; if Last Field reveal is not authorized, use only original neutral dark bracket graphic. No person or arrival."
+          "direction": "Detached empty LF-ESTABLISH-01 candidate preview only; if Last Field reveal is not authorized, use only original neutral dark bracket graphic. No person or arrival.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-023B",
-          "direction": "Two championship berth emblems/name plates inserted only on certified finals."
+          "direction": "Two championship berth emblems/name plates inserted only on certified finals.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         },
         {
           "beat_id": "R2-023C",
-          "direction": "Cold end frame, no predicted champion."
+          "direction": "Cold end frame, no predicted champion.",
+          "camera_status": "EDITORIAL_CAMERA_INTENT; exact physical camera/role/site approval pending"
         }
       ],
       "phase": "POST",
@@ -3688,7 +3809,8 @@
       },
       "camera_and_composition": {
         "packet": "LF-ESTABLISH-01 or neutral fallback",
-        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor.",
+        "scope": "Source camera packet anchor for establishing viewpoint only; detached reaction/detail/recovery/scoreboard vignettes require role/feature-specific angle study, no single camera claims across incompatible venues."
       },
       "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
       "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
@@ -3714,5 +3836,5 @@
     "scope": "approved preview reference pins, no native mount certification"
   },
   "global_fiction_disclosure": "All new dialogue/action is original fictional dramatization, not verbatim owner quotes; no actual injury or event result claim.",
-  "independent_source_review": "Atlas and Inklings host reviews: 23/27/79 structural pass; location/camera crosswalk valid; P014–P016, P012/P021, P023 route/feature issues and historic-copy attribution addressed in this successor. No independent native QA claimed."
+  "independent_source_review": "Atlas and Inklings host reviews: 23/27/79 structural pass; location/camera crosswalk valid; P014–P016, P012/P021, P023 route/feature issues and historic-copy attribution addressed in this successor. No independent native QA claimed. Added public/official feature keys, marked traversal routes as future held authority, and separated source-camera anchor from detached vignettes; no reverse route or contestant public crossover."
 }
