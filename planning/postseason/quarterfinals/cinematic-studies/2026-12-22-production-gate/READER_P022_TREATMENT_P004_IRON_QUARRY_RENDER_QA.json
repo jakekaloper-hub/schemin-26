@@ -1,0 +1,80 @@
+{
+  "reader_position": 22,
+  "treatment_id": "P004",
+  "title": "Iron Quarry faceoff",
+  "date": "2026-12-23",
+  "authorization": "Reader P022 individually authorized; P023 held; explicit night continuity supersedes earlier morning schedule",
+  "source": {
+    "drawing": "2a0999a034b4821b26eb777d6c4381961204fe66",
+    "reader_checkpoint": "R1_READER_ASSEMBLY_P024_CHECKPOINT.json",
+    "quarry_gate": "QUARRY_ADVISORY_GATE.md",
+    "reviewed_reader_positions": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "reviewed_treatment_ids": [
+      "P004",
+      "P005",
+      "P006",
+      "P007",
+      "P008",
+      "P009",
+      "P010",
+      "P011-W12",
+      "P012-W12"
+    ]
+  },
+  "references": {
+    "Whipple_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+    "Wilson_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+    "path_supplied": true,
+    "provider_binding_receipt": "not exposed"
+  },
+  "location": "CAND-POST-IRON-QUARRY::PUBLIC_RESULT_COURT / WEST_UPPER_BENCH / HISTORY_RECESS; detached portraits, no access promotion",
+  "copy": [
+    "WEEK 1: Dr. Duckhook 147.32 — Seven Deadly Chins 145.82",
+    "2025 QUARTERFINAL: Dr. Duckhook 171.80 — Seven Deadly Chins 112.90",
+    "Seven Deadly Chins: “Neither hurts as much as picking a different opponent would have.”",
+    "Dr. Duckhook: “Last year it was a walk. September it was a putt. Both went in.”"
+  ],
+  "render": {
+    "raw_sha256": "1faf0587c4bb71ca42d1f5d874528489dcdcd99fbcb1b1ba7fbbbecf0495256b",
+    "native_size": [
+      941,
+      1672
+    ]
+  },
+  "export": {
+    "name": "Schemin-26-Round-1-Reader-P022-Iron-Quarry-Faceoff-1080x1920.png",
+    "format": "PNG",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "method": "proportional full-bleed resize, no padding/stretch",
+    "sha256": "4e45e145d522ef56332189b69280adbbf3ba7df1b74a6ca253158893f8d4994d",
+    "bytes": 2944458,
+    "library_file_id": "libfile_fde3_f-fb23434994588191b5380032f1012afb_2eee84e7ff348191b640e7e89e21c377",
+    "version": 0
+  },
+  "visual_qa": {
+    "night_palette": "pass",
+    "three_distinct_shots": "pass",
+    "character_gear": "pass at visual reference level; exact putter hardware model geometry not verified",
+    "historical_copy": "pass",
+    "quotes": "pass",
+    "outcome_neutral": "pass",
+    "no_page_number": "pass",
+    "no_border": "pass",
+    "independent_review": "pass"
+  },
+  "status": "rendered and verified delivery, awaiting commissioner approval",
+  "reader_P023": "HELD"
+}
