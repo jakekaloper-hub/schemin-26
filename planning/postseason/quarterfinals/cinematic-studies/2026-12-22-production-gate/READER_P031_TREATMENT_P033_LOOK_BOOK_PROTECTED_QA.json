@@ -1,0 +1,44 @@
+{
+  "reader": "P031",
+  "treatment": "P033-LOOK-BOOK",
+  "title": "The Look Book",
+  "status": "protected_previously_approved_art_reused_for_commissioner_reader_review",
+  "approved_predecessor": {
+    "reader": "P030",
+    "rd1_filename": "Duckhook's final quarry verdict.png",
+    "sha256": "586b615813d745b0c3f48dee78f912bdf5b96771a00c7bd9df4a590c4dd8dc99"
+  },
+  "reader_plan": "R1_READER_ASSEMBLY_PRODUCTION_GATE.json",
+  "settlement_source_sha": "db969db7855e39c9af8d5bbc23fec4e3b4a4d551",
+  "settlement": {
+    "total_wagered": "49.00",
+    "gross_payout": "125.00",
+    "net_house": "-76.00",
+    "winning_tickets": 3,
+    "losing_tickets": 1,
+    "quarterfinal_score": "139.34–104.54",
+    "completeness": "Four submitted tickets only; no payment transfers asserted"
+  },
+  "artifact": {
+    "name": "Schemin-26-Round-1-The-Look-Book-Settlement-1080x1920.png",
+    "sha256": "8ab8a67224e0af4a3bbc5a8155662f6ed9e0af062df7311fff46e4fbf111528f",
+    "library_id": "libfile_fde3_f-f4f1d3d10a5c819199d588559a9fe34d_2eee84e7ff348191b640e7e89e21c377",
+    "dimensions": "1080x1920",
+    "bytes": 3235038
+  },
+  "qa": {
+    "independent": "PASS scores, actual wagers and results, typography and character morphology. No printed reader number or Round 2 claims.",
+    "existing_exceptions": "Narrow existing dark pillar margins and edge crop to trident; original approved art protected, no alteration or fresh render.",
+    "privacy": "No bettor names copied into public receipt."
+  },
+  "rd1_audit": {
+    "png_count": 30,
+    "method": "All 30 filenames/hash inventory; 25 exact local-copy visuals reviewed contact sheet; 5 remaining thumbnails from Mac reviewed.",
+    "findings": [
+      "P018 raw and standardized copies visually duplicate the same folio; choose normalized version at assembly.",
+      "No standalone P003 waiting-champion scene in Rd1 inventory; reconcile protected existing artwork during assembly."
+    ],
+    "files_modified": false
+  },
+  "P032": "HELD"
+}
