@@ -234,3 +234,7 @@ Commissioner rejected static closing pose and challenged disconnected dialogue. 
 
 ### P025 scoped generation — held
 P024 [Commissioner acceptance](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P024_COMMISSIONER_ACCEPTANCE.json) protected. P025 [source and manuscript gate](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P025_GENERATION_PACKET.json) passed; ChatGPT image generation rejected output, no P025 artifact delivered. [Current reader assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/R1_READER_ASSEMBLY_P025_BLOCKED.json): seven distinct rendered positions, 26 unrendered including P025; all held, no release.
+
+
+### P025 checkpoint contest — Commissioner review candidate
+[Candidate receipt](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P025_RENDER_RECEIPT.json) and [current reader assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/R1_READER_ASSEMBLY_P025_CANDIDATE.json). 1080×1920 PNG proportional export; exact manuscript and checkpoint order pass, three dynamic sports race shots; wet ground, badge and fuller athletic trunks caveats recorded. Eight distinct rendered positions, 25 unrendered held, no release, no active generation queue.
