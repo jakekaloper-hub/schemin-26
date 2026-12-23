@@ -242,3 +242,7 @@ P024 [Commissioner acceptance](../../planning/postseason/quarterfinals/cinematic
 
 ### P026 history retort — Commissioner review candidate
 [P025 acceptance](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P025_COMMISSIONER_ACCEPTANCE.json) protected; [P026 candidate receipt](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P026_RENDER_RECEIPT.json), [current reader assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/R1_READER_ASSEMBLY_P026_CANDIDATE.json). 1080×1920 proportional PNG, exact visual dialogue, isolated royal intercut, P025/P003 visual continuity; seven pawns instead of six and softer reciprocal action noted. Nine distinct rendered positions; 24 unrendered held, no release or active queue.
+
+
+### P027 castle gag — Commissioner review candidate
+[P026 acceptance](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P026_COMMISSIONER_ACCEPTANCE.json) protected; [P027 render receipt](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P027_RENDER_RECEIPT.json), [current reader assembly](../../planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/R1_READER_ASSEMBLY_P027_CANDIDATE.json). 1080×1920 proportional PNG, exact copy, scenic castle, distinct moving action and unresolved target board pass independent visual QA; opening echoes P026, minor stone sheen. Ten distinct rendered positions; 23 unrendered held, no release or active queue.
