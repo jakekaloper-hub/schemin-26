@@ -1,0 +1,59 @@
+{
+  "id": "P029-W3",
+  "reader_position": 11,
+  "status": "RENDERED_CANDIDATE_COMMISSIONER_REVIEW_REQUIRED",
+  "authorization": "Commissioner explicitly approved P028 reattempt and authorized individual P029 at 1080 × 1920 on 2026-12-23; scope consumed",
+  "predecessor_acceptance": {
+    "id": "P028",
+    "receipt": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P028_REATTEMPT_RENDER_RECEIPT.json",
+    "sha256": "89c2a7fb9cd792e6f1fbb293c4cf277913a44d7abf832c1ae872aa3740c10e2b",
+    "status": "COMMISSIONER_APPROVED"
+  },
+  "source_checkpoint": "30db7de37a30568db017fe1f9853cafec9bd0e3c",
+  "source": {
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/drawings/P029-W3.svg",
+    "git_blob": "6ddfd620bf24e28fe8502f0484e9a4425642ef77",
+    "sha256": "f70afb244a778578b1ca6edb8df2dffc8939eb5f7f93a5d3f9790944de54617b"
+  },
+  "selected_winner_team_id": "3",
+  "reader_copy_exact": [
+    "Royal Flush",
+    "Slob on my Dobb completes the final marker and wins the comic target contest.",
+    "Red Leopards: “That’s my crest!”",
+    "Slob on my Dobb: “That’s why I brought the good one.”"
+  ],
+  "reference_inputs": {
+    "source_render": "cb7cdc11b5fdf46483be84d30d1131fd80e4d9812651034e0d7f0a02fd619eb2",
+    "P028_approved_reattempt": "89c2a7fb9cd792e6f1fbb293c4cf277913a44d7abf832c1ae872aa3740c10e2b",
+    "Jordan_primary": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+    "Zeek_primary": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+    "Jordan_handlebar": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+  },
+  "native_dimensions": [
+    941,
+    1672
+  ],
+  "raw_sha256": "fed65350fb98e94ef95a5f889bbc5ca4b84b0cfed0cb8ad1d01359ee0596be08",
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P029-Royal-Flush-1080x1920.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "format": "PNG",
+    "sha256": "d62778799b5570d933ab811b3236baf82052bf930c0dd9be9fd438bb9976eca3",
+    "bytes": 3093705,
+    "native_master": false,
+    "proportional_padded_export": true,
+    "custody": "Private Commissioner Library"
+  },
+  "qa": {
+    "copy": "Exact by full visual inspection; automated OCR incomplete, not a clean OCR pass.",
+    "identity": "Visual continuity to approved preceding P028 reattempt, same attire, plunger, handlebar, injuries; no provider mount/binding proof.",
+    "scene": "Three shots: final marker completed and guard contact; visible empty bowl and detached crest; victory pose with Red standing aside; no score or competing outcome.",
+    "caveat": "Second shot crest is held by Red, then shown on stand in third; a small offscreen staging transition. Native generator returned smaller raster, delivery proportionally fitted. No independent QA reviewer claimed."
+  },
+  "active_generation_queue": [],
+  "render_authorized": false,
+  "release_eligible": false
+}
