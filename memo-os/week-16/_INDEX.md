@@ -1,0 +1,23 @@
+# Week 16 — Round 2 Playoffs issue index
+**Current checkpoint:** 2026-12-23 ET. **Authority:** binding [Memo OS index](../_INDEX.md), V5.5 and subordinate production gates. **Rendering HELD.**
+
+Round 1 reader custody remains closed within its private archive scope; [Week 15 index](../week-15/_INDEX.md) and formal native/release holds remain historical and intact. This is a separate playoff issue, not an edit to Round 1.
+
+## Current source handoff
+- [Bullpen Christmas summit and orders](../../planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md)
+- [Fresh Flaim/ESPN Week 16 evidence](../../planning/postseason/semifinals/2026-12-23-summit/FLAIM_WEEK16_REFRESH.json)
+- [Venue/contest candidates and unresolved authority](../../planning/postseason/semifinals/2026-12-23-summit/VENUE_CONTEST_GATES.json)
+- [23-reader / 27-treatment exact flatplan and manuscripts](../../planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json)
+- [Human-readable manuscripts, 79 planned shots](../../planning/postseason/semifinals/2026-12-23-summit/R2_READER_MANUSCRIPT_AND_FLATPLAN.md)
+- [12 specialty lens source advisory](../../planning/postseason/semifinals/2026-12-23-summit/R2_SOURCE_ADVISORY_AND_OPEN_GATES.json)
+- [Independent review reconciliation and structural QA](../../planning/postseason/semifinals/2026-12-23-summit/R2_SOURCE_QA_RECEIPT.json)
+
+## Resumption
+Existing [task registry](../../governance/execution-control/TASK_REGISTRY_V1.json):
+- MEMO-W16-101 complete for bounded source summit only.
+- MEMO-W16-102 waiting external: unique fixture IDs, signed compatible pool, independent precommit or explicitly scoped editorial-only exception; active location/physical compatibility not certified.
+- MEMO-W16-103 not started: editable drawings, exact copy proof, formal advisory lineage and source-mount preflight.
+- MEMO-W16-104 waiting external: final ESPN scores/results and paired outcome selection.
+- MEMO-W16-105 not started/held: manual individual render approval, native visual QA, assembly and publication review.
+
+Working creative preferences: Crown Wrestling Ladder `OBST-01-06` @ `CAND-POST-CROWN-STAIR`, Midnight Flag Heist `OBST-05-04` @ `CAND-POST-GROVE`, not official draw results. Four semifinalists, two unresolved fixtures; no winner, no championship arrival, no public output, no merge. Christmas-week original combat-driven reader, dark Round 2 palette. No generation queue active.
