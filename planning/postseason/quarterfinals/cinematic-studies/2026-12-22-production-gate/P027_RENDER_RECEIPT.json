@@ -1,0 +1,45 @@
+{
+  "id": "P027",
+  "reader_position": 9,
+  "status": "RENDERED_CANDIDATE_COMMISSIONER_REVIEW_REQUIRED",
+  "source_packet": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P027_GENERATION_PACKET.json",
+  "reader_copy_exact": [
+    "Red Leopards: “Why is there a castle?”",
+    "Slob on my Dobb: “Because apparently this is a very serious sporting event.”",
+    "The target-board verdict waits for the final marker."
+  ],
+  "reference_inputs": {
+    "source_render": "875458a36734666a20edf3d7412e2ba1f78b10cce96c28f3a5c39bfb0ff07898",
+    "P026": "e36016c2852d1e27985ed6a0e7d6721d065b7e66ab7b4004edc857567e7ca4e0",
+    "P025": "3f92abb06835246529e0f6473c82cd19551af28442b16d49bf9996e6e76eba41"
+  },
+  "native_dimensions": [
+    941,
+    1672
+  ],
+  "raw_sha256": "399e03e3e23d39f877041a1e5d315421c83bcc765de85511bf4d58c9e27eaa8d",
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P027-Castle-Gag-1080x1920.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "format": "PNG",
+    "sha256": "83cd7dc4eb14b612bdd363a45a1128accf193423ba814d7ddb97eb2d80c47d11",
+    "bytes": 3408467,
+    "native_master": false,
+    "proportional_padded_export": true,
+    "custody": "Private Commissioner Library"
+  },
+  "qa": {
+    "copy": "PASS OCR and visual exact",
+    "identity": "PASS visual P025/P026 identity and outfit",
+    "action": "PASS distinct shoulder contact, airborne comedic recoil, paired moving recovery toward separate stationary target; no projectile or outcome",
+    "castle": "PASS scenic prop behind barrier, no actual ride",
+    "caveats": "Opening composition closely echoes P026 opening; stone sheen without standing water or splashes.",
+    "review": "Independent AI visual QA pass; Commissioner review required"
+  },
+  "active_generation_queue": [],
+  "render_authorized": false,
+  "release_eligible": false
+}
