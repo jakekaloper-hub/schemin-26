@@ -1,0 +1,3652 @@
+{
+  "schema": "schemin.memo.round2.flatplan_manuscript.v1",
+  "edition": "ROUND 2 PLAYOFFS",
+  "season": 2026,
+  "week": 16,
+  "reader_count": 23,
+  "treatment_count": 27,
+  "read_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "unselected_branches": "Four selected conditional positions (11,12,20,21) each have two mutually exclusive outcomes; P22–23 withhold until both certified.",
+  "spine": "Christmas at the Crown; opening 3, Crown 9, Grove 9, result bridge 2",
+  "style_reference": "Original siege tension, high-low counter rhythm and underdog endurance inspired by general cinematic grammar (Die Hard, Rocky, swashbuckler duels, woodland pursuit), no recognizable scene duplication, characters, text or exact blocking from films.",
+  "candidate_contests": {
+    "CROWN": {
+      "preferred": "OBST-01-06 Crown Wrestling Ladder",
+      "fallback": "OBST-08-09 Crown Stair Gauntlet",
+      "status": "EDITORIAL_WORKING_PREFERENCE_NOT_DRAW; contact/weapon compatibility and F12 receipt held"
+    },
+    "GROVE": {
+      "preferred": "OBST-05-04 Midnight Flag Heist",
+      "fallback": "OBST-11-07 Hidden Standards",
+      "status": "EDITORIAL_WORKING_PREFERENCE_NOT_DRAW; daylight-to-dusk/level melee compatibility held, no live lighting"
+    }
+  },
+  "pages": [
+    {
+      "slot": 1,
+      "id": "R2-P001",
+      "venue_candidate": "DETACHED_VENUE_IMPRESSIONS",
+      "feature_keys": [
+        "CROWN_GATE",
+        "STANDARD_CLEARING"
+      ],
+      "title": "Christmas at the Crown",
+      "exact_static_copy": [
+        "Christmas at the Crown",
+        "PRO SCHEMIN ’26",
+        "ROUND 2 PLAYOFFS",
+        "Four contenders. Two final berths. One winter weekend."
+      ],
+      "nonprinting_manuscript": "The first cold December light reveals two separate venues. A single editorial composition splits the stone crown from the wooded clearing, four figures as detached silhouettes. No final plane or map implies physical adjacency.",
+      "shots": [
+        {
+          "beat_id": "R2-001A",
+          "direction": "Single cover tableau: cold monumental stair rising left, dark forest standards right, silhouettes spatially detached; muted seasonal cloth, low fog, readable type."
+        }
+      ],
+      "phase": "OPEN",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "layout": {
+        "mode": "single continuous portrait image",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "Round 1 accepted previews",
+      "continuity_out": "reader P002",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "Christmas at the Crown",
+      "chapter_beat": "OPEN",
+      "reader_takeaway": "The first cold December light reveals two separate venues. A single editorial composition splits the stone crown from the wooded clearing, four figures as detached silhouettes. No final plane or map implies physical adjacency.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12,
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "DETACHED_VENUE_IMPRESSIONS",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "CROWN_GATE",
+          "STANDARD_CLEARING"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "separate editorial vignettes",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 2,
+      "id": "R2-P002",
+      "venue_candidate": "DETACHED_VENUE_IMPRESSIONS",
+      "feature_keys": [
+        "LOWER_PROCESSIONAL_COURT",
+        "STANDARD_CLEARING"
+      ],
+      "title": "Four Remain",
+      "exact_static_copy": [
+        "Four Remain",
+        "CROWN STAIR",
+        "#1 His Majesty’s Blood · 10–4",
+        "#4 Dr. Duckhook · 9–5",
+        "GROVE OF STANDARDS",
+        "#2 Slob on my Dobb · 10–4",
+        "#3 Three Dreaded Snake · 8–6",
+        "Two matchups. Two places in the final."
+      ],
+      "nonprinting_manuscript": "Reader's orientation page; show official bracket pairings, no projected scores or predictions. Detached venue reliefs are not a navigable map.",
+      "shots": [
+        {
+          "beat_id": "R2-002A",
+          "direction": "Crown wide from CS-ESTABLISH-01 with paired seed plaques on stone."
+        },
+        {
+          "beat_id": "R2-002B",
+          "direction": "Grove wide from GS-ESTABLISH-01 with paired seed plaques among standards."
+        },
+        {
+          "beat_id": "R2-002C",
+          "direction": "Neutral bracket rail joining only the two unresolved final-berth slots."
+        }
+      ],
+      "phase": "OPEN",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "facts": [
+        "W16_PAIRINGS",
+        "2026_RECORDS"
+      ],
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P001 selected treatment",
+      "continuity_out": "reader P003",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "Four Remain",
+      "chapter_beat": "OPEN",
+      "reader_takeaway": "Reader's orientation page; show official bracket pairings, no projected scores or predictions. Detached venue reliefs are not a navigable map.",
+      "fact_dependencies": [
+        "W16_PAIRINGS",
+        "2026_RECORDS"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12,
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "DETACHED_VENUE_IMPRESSIONS",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "LOWER_PROCESSIONAL_COURT",
+          "STANDARD_CLEARING"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "separate editorial vignettes",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 3,
+      "id": "R2-P003",
+      "venue_candidate": "DETACHED_VENUE_IMPRESSIONS",
+      "feature_keys": [
+        "HISTORY_RECESS",
+        "WEST_READY_ROOM",
+        "EAST_READY_ROOM"
+      ],
+      "title": "A Very Merry Eviction",
+      "exact_static_copy": [
+        "A Very Merry Eviction",
+        "The first round was an invitation. Christmas weekend is an eviction notice.",
+        "Three earned their way here. One was waiting."
+      ],
+      "nonprinting_manuscript": "Original seasonal bridge: winter-breath silhouettes, empty ceremonial score recess, separated preparations. Champion's bye is not a win; former winners earned entry. No spectator sees private rooms.",
+      "shots": [
+        {
+          "beat_id": "R2-003A",
+          "direction": "Public record recess and cold silver festive greenery on removable furnishings, anonymous bundled crowd."
+        },
+        {
+          "beat_id": "R2-003B",
+          "direction": "Detached Crown ready-room reverse: belt fastened, putter checked; no direct encounter."
+        },
+        {
+          "beat_id": "R2-003C",
+          "direction": "Detached Grove ready-room reverse: royal plunger held, three heads ready; trident set at hand."
+        }
+      ],
+      "phase": "OPEN",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "facts": [
+        "W15_RESULTS",
+        "BYE"
+      ],
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P002 selected treatment",
+      "continuity_out": "reader P004",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "A Very Merry Eviction",
+      "chapter_beat": "OPEN",
+      "reader_takeaway": "Original seasonal bridge: winter-breath silhouettes, empty ceremonial score recess, separated preparations. Champion's bye is not a win; former winners earned entry. No spectator sees private rooms.",
+      "fact_dependencies": [
+        "W15_RESULTS",
+        "BYE"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12,
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "DETACHED_VENUE_IMPRESSIONS",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "HISTORY_RECESS",
+          "WEST_READY_ROOM",
+          "EAST_READY_ROOM"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "separate editorial vignettes",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 4,
+      "id": "R2-P004",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "LOWER_PROCESSIONAL_COURT",
+        "HISTORY_RECESS"
+      ],
+      "title": "The Fourth Knock",
+      "exact_static_copy": [
+        "The Fourth Knock",
+        "2018 SEMIFINAL: Kardiac Kids 160.69 — Christopher Columbus 153.26",
+        "2025 SEMIFINAL: The Immortal 152.20 — Dr. Duckhook 151.80",
+        "2026 WEEK 10: His Majesty’s Blood 208.76 — Dr. Duckhook 127.67",
+        "Four tenths of a point. He still remembers."
+      ],
+      "nonprinting_manuscript": "Byars has a reputation; Duckhook has a receipt. Three source-bound past encounters in editorial record plaque, no claim of their historical occurrence at Crown. Fictional line from Duckhook: “I didn’t bring a driver. I brought something for the last four tenths.”",
+      "shots": [
+        {
+          "beat_id": "R2-004A",
+          "direction": "Crown ascending wide with opposing gates and bundled spectators behind barriers."
+        },
+        {
+          "beat_id": "R2-004B",
+          "direction": "Byars low eye-line in established hood, belt, sword; neutral host clearance gesture."
+        },
+        {
+          "beat_id": "R2-004C",
+          "direction": "Duckhook close hat brim, white bucket hat, putter face; historical record overlay in bottom band."
+        }
+      ],
+      "phase": "CROWN_ACT_I",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "facts": [
+        "C18",
+        "C25",
+        "C26"
+      ],
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 75,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P003 selected treatment",
+      "continuity_out": "reader P005",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Fourth Knock",
+      "chapter_beat": "CROWN_ACT_I",
+      "reader_takeaway": "Byars has a reputation; Duckhook has a receipt. Three source-bound past encounters in editorial record plaque, no claim of their historical occurrence at Crown. Fictional line from Duckhook: “I didn’t bring a driver. I brought something for the last four tenths.”",
+      "fact_dependencies": [
+        "C18",
+        "C25",
+        "C26"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "LOWER_PROCESSIONAL_COURT",
+          "HISTORY_RECESS"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-ESTABLISH-01",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "70:30 with 4 readable lines in dedicated manuscript zone",
+      "mobile_risk": "MEDIUM: separate historical lines, phone width 390px and typography proof",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 5,
+      "id": "R2-P005",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "MID_LEVEL_COURT"
+      ],
+      "title": "The Opening Bell",
+      "exact_static_copy": [
+        "The Opening Bell",
+        "His Majesty’s Blood: “Merry Christmas.”",
+        "Dr. Duckhook: “Leave the receipt.”"
+      ],
+      "nonprinting_manuscript": "The moment the official releases both principals on a level court, the champion's first broad swing meets the putter; Duckhook absorbs the blow and forces a reset. Distinct shots show force, not just pose. Dialogue is fictional.",
+      "shots": [
+        {
+          "beat_id": "R2-005A",
+          "direction": "Level wide establishes both planted feet, initial sword-to-putter swing setup."
+        },
+        {
+          "beat_id": "R2-005B",
+          "direction": "Medium tool-on-tool impact, sparks as cinematic reflection not actual fire; bent sleeves, recoil."
+        },
+        {
+          "beat_id": "R2-005C",
+          "direction": "Reverse close on Duckhook pivoting clear, Byars's cape whips as both regain stance."
+        }
+      ],
+      "phase": "CROWN_ACT_I",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P004 selected treatment",
+      "continuity_out": "reader P006",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Opening Bell",
+      "chapter_beat": "CROWN_ACT_I",
+      "reader_takeaway": "The moment the official releases both principals on a level court, the champion's first broad swing meets the putter; Duckhook absorbs the blow and forces a reset. Distinct shots show force, not just pose. Dialogue is fictional.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "MID_LEVEL_COURT"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-TRIAL-04",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 6,
+      "id": "R2-P006",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "MID_LEVEL_COURT"
+      ],
+      "title": "The Wrong Club, Again",
+      "exact_static_copy": [
+        "The Wrong Club, Again",
+        "A club made for finesse has found a very different course."
+      ],
+      "nonprinting_manuscript": "Byars advances with shielded armor, shoulder knocks Duckhook off-balance. Duckhook answers with a broad putter swing into armored flank; champion stumbles, then recovers. Dramatic scuffs, a split sleeve and bruising only; preserve character gear.",
+      "shots": [
+        {
+          "beat_id": "R2-006A",
+          "direction": "Champion advances from previous reset, Duckhook's back foot visibly slides."
+        },
+        {
+          "beat_id": "R2-006B",
+          "direction": "Close putter makes glancing contact with the champion's plate; fabric snaps, both weapons intact."
+        },
+        {
+          "beat_id": "R2-006C",
+          "direction": "Low reverse shows Byars stumbling into safe level court, planting a boot and raising guard."
+        }
+      ],
+      "phase": "CROWN_ACT_I",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P005 selected treatment",
+      "continuity_out": "reader P007",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Wrong Club, Again",
+      "chapter_beat": "CROWN_ACT_I",
+      "reader_takeaway": "Byars advances with shielded armor, shoulder knocks Duckhook off-balance. Duckhook answers with a broad putter swing into armored flank; champion stumbles, then recovers. Dramatic scuffs, a split sleeve and bruising only; preserve character gear.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "MID_LEVEL_COURT"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-TRIAL-04",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 7,
+      "id": "R2-P007",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "PARALLEL_STAIR_LANES",
+        "UPPER_SCORING_LANDING"
+      ],
+      "title": "Higher Ground",
+      "exact_static_copy": [
+        "Higher Ground",
+        "The stairs are earned, not gifted."
+      ],
+      "nonprinting_manuscript": "Both climb equal protected lanes separately; winter breath and fatigue show previous hits matter. On the level protected landing only, renewed shoulder contact displaces both. No combat on stairs or edges.",
+      "shots": [
+        {
+          "beat_id": "R2-007A",
+          "direction": "Lateral CS-TRIAL-04: both independently ascend matched stair lanes."
+        },
+        {
+          "beat_id": "R2-007B",
+          "direction": "Close double inset within one composition: frost breath, scuffed putter and sword; boots on clear steps."
+        },
+        {
+          "beat_id": "R2-007C",
+          "direction": "Wide level landing: both arrive, immediate shoulder clash and recoil away from bounded center."
+        }
+      ],
+      "phase": "CROWN_ACT_II",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P006 selected treatment",
+      "continuity_out": "reader P008",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "Higher Ground",
+      "chapter_beat": "CROWN_ACT_II",
+      "reader_takeaway": "Both climb equal protected lanes separately; winter breath and fatigue show previous hits matter. On the level protected landing only, renewed shoulder contact displaces both. No combat on stairs or edges.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "PARALLEL_STAIR_LANES",
+          "UPPER_SCORING_LANDING"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-TRIAL-04",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 8,
+      "id": "R2-P008",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "UPPER_SCORING_LANDING"
+      ],
+      "title": "No Green Committee",
+      "exact_static_copy": [
+        "No Green Committee",
+        "Dr. Duckhook: “You can't mark me down for that.”"
+      ],
+      "nonprinting_manuscript": "Byars's blade strikes the putter guard and knocks the bucket hat askew. Duckhook answers with a fierce full-body shoulder drive; both stagger with unchanged weapon ownership.",
+      "shots": [
+        {
+          "beat_id": "R2-008A",
+          "direction": "Medium reverse: sword and putter jam visibly, Byars leans in."
+        },
+        {
+          "beat_id": "R2-008B",
+          "direction": "Impact close: guarded shoulder meets shoulder; Duckhook's hat shifts, no dismemberment."
+        },
+        {
+          "beat_id": "R2-008C",
+          "direction": "Wide aftermath: Byars driven back half a step; Duckhook still gripping club, both switch footing."
+        }
+      ],
+      "phase": "CROWN_ACT_II",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P007 selected treatment",
+      "continuity_out": "reader P009",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "No Green Committee",
+      "chapter_beat": "CROWN_ACT_II",
+      "reader_takeaway": "Byars's blade strikes the putter guard and knocks the bucket hat askew. Duckhook answers with a fierce full-body shoulder drive; both stagger with unchanged weapon ownership.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "UPPER_SCORING_LANDING"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-TRIAL-04",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 9,
+      "id": "R2-P009",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "UPPER_SCORING_LANDING"
+      ],
+      "title": "The Crown's Reply",
+      "exact_static_copy": [
+        "The Crown's Reply",
+        "His Majesty’s Blood: “You wanted my attention.”",
+        "Dr. Duckhook: “I wanted your seat.”"
+      ],
+      "nonprinting_manuscript": "Byars answers the challenger with a heavy armored counter. The putter catches the blade; Duckhook is pushed to one knee and surges upright, forcing the champion to yield space. No premature winner.",
+      "shots": [
+        {
+          "beat_id": "R2-009A",
+          "direction": "Byars advances into the previous space, swinging low against the guard."
+        },
+        {
+          "beat_id": "R2-009B",
+          "direction": "At contact the blocked weapon and arm pressure drive Duckhook to one knee on the level surface."
+        },
+        {
+          "beat_id": "R2-009C",
+          "direction": "Duckhook plants his free hand, rises and shoves chest-to-chest, driving Byars backward to a neutral reset."
+        }
+      ],
+      "phase": "CROWN_ACT_II",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P008 selected treatment",
+      "continuity_out": "reader P010",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Crown's Reply",
+      "chapter_beat": "CROWN_ACT_II",
+      "reader_takeaway": "Byars answers the challenger with a heavy armored counter. The putter catches the blade; Duckhook is pushed to one knee and surges upright, forcing the champion to yield space. No premature winner.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "UPPER_SCORING_LANDING"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-TRIAL-04",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 10,
+      "id": "R2-P010",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "CROWN_GATE",
+        "CREST_COURT"
+      ],
+      "title": "The Crest",
+      "exact_static_copy": [
+        "The Crest",
+        "No hiding place. No second chance."
+      ],
+      "nonprinting_manuscript": "At the upper crest neutral court, both principal contenders are exhausted; the marshal clears the last bounded area. Tool contact and shoulder recoil end with both still standing. Neither score nor outcome appears before certification.",
+      "shots": [
+        {
+          "beat_id": "R2-010A",
+          "direction": "Wide CS-FINISH-05: neutral crown gate and clear crest court, spectators separated."
+        },
+        {
+          "beat_id": "R2-010B",
+          "direction": "Medium simultaneous sword and putter clash at level center."
+        },
+        {
+          "beat_id": "R2-010C",
+          "direction": "Close wide reverse: weapons spring apart, both remaining upright, tight final eye-lines."
+        }
+      ],
+      "phase": "CROWN_ACT_III",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P009 selected treatment",
+      "continuity_out": "reader P011",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Crest",
+      "chapter_beat": "CROWN_ACT_III",
+      "reader_takeaway": "At the upper crest neutral court, both principal contenders are exhausted; the marshal clears the last bounded area. Tool contact and shoulder recoil end with both still standing. Neither score nor outcome appears before certification.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "CROWN_GATE",
+          "CREST_COURT"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 11,
+      "id": "R2-P011-W8",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "CREST_COURT"
+      ],
+      "title": "The Crown Defended",
+      "exact_static_copy": [
+        "The Crown Defended",
+        "The claimant is down. The crown is not."
+      ],
+      "nonprinting_manuscript": "If team 8 wins, one last crossed-weapon exchange, putter dislodges, Duckhook goes down on level court and visibly breathes. The champion remains standing; referee intervenes. No lethal result or real injury implication.",
+      "shots": [
+        {
+          "beat_id": "R2-011W8A",
+          "direction": "Final crossed tool impact from both squared guards."
+        },
+        {
+          "beat_id": "R2-011W8B",
+          "direction": "The putter falls clear as Byars's armored shoulder drives the challenger backward."
+        },
+        {
+          "beat_id": "R2-011W8C",
+          "direction": "Duckhook lands on protected surface, awake and recovering; Byars remains standing and eases sword down."
+        }
+      ],
+      "phase": "CROWN_ACT_III",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "variant": "W8",
+      "winner_team_id": 8,
+      "condition": "CERTIFIED_ESPN_W16_WINNER_8",
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P010 selected treatment",
+      "continuity_out": "reader P012",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Crown Defended",
+      "chapter_beat": "CROWN_ACT_III",
+      "reader_takeaway": "If team 8 wins, one last crossed-weapon exchange, putter dislodges, Duckhook goes down on level court and visibly breathes. The champion remains standing; referee intervenes. No lethal result or real injury implication.",
+      "fact_dependencies": [
+        "CERTIFIED_ESPN_W16_WINNER_8"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "CREST_COURT"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 11,
+      "id": "R2-P011-W12",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "CREST_COURT"
+      ],
+      "title": "The Last Putt",
+      "exact_static_copy": [
+        "The Last Putt",
+        "The challenger finally sinks the one that matters."
+      ],
+      "nonprinting_manuscript": "If team 12 wins, Duckhook answers sword pressure with a decisive comedic but physical reversal, turns the blade aside, drives Byars down onto the level court and stands. Champion cloak and belt remain intact; no permanent injury.",
+      "shots": [
+        {
+          "beat_id": "R2-011W12A",
+          "direction": "Both surge into final sword-to-putter clash, low and close."
+        },
+        {
+          "beat_id": "R2-011W12B",
+          "direction": "Duckhook's club diverts sword clear, then a committed shoulder ram turns Byars off balance."
+        },
+        {
+          "beat_id": "R2-011W12C",
+          "direction": "Byars lies conscious on protected court, his sword clear; Duckhook stands exhausted, holding white hat and putter."
+        }
+      ],
+      "phase": "CROWN_ACT_III",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "variant": "W12",
+      "winner_team_id": 12,
+      "condition": "CERTIFIED_ESPN_W16_WINNER_12",
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P010 selected treatment",
+      "continuity_out": "reader P012",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Last Putt",
+      "chapter_beat": "CROWN_ACT_III",
+      "reader_takeaway": "If team 12 wins, Duckhook answers sword pressure with a decisive comedic but physical reversal, turns the blade aside, drives Byars down onto the level court and stands. Champion cloak and belt remain intact; no permanent injury.",
+      "fact_dependencies": [
+        "CERTIFIED_ESPN_W16_WINNER_12"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "CREST_COURT"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 12,
+      "id": "R2-P012-W8",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "RESULT_COURT",
+        "RECOVERY_BAY"
+      ],
+      "title": "Crown Defended",
+      "exact_static_copy": [
+        "Crown Defended",
+        "His Majesty’s Blood reaches the final.",
+        "FINAL"
+      ],
+      "nonprinting_manuscript": "Three shots follow the selected ending into protected recovery and public result acknowledgement. Exact official final score on a physically embedded stone-mounted result board, no invented tally or fake digital feed. Both official score strings, winner and labels inserted separately after certification.",
+      "shots": [
+        {
+          "beat_id": "R2-012W8A",
+          "direction": "Winning principal leaves crest towards candidate result court; no unapproved route assertion."
+        },
+        {
+          "beat_id": "R2-012W8B",
+          "direction": "Defeated principal remains seated/assisted, separate official care."
+        },
+        {
+          "beat_id": "R2-012W8C",
+          "direction": "In-world physical final score panel anchored to result court, facing bundled spectators; no placeholder rendered."
+        }
+      ],
+      "phase": "CROWN_RESULT",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "variant": "W8",
+      "winner_team_id": 8,
+      "condition": "CERTIFIED_ESPN_W16_WINNER_8",
+      "scoreproof": {
+        "source": "certified ESPN final row only",
+        "team_ids": [
+          8,
+          12
+        ],
+        "labels": [
+          "His Majesty’s Blood",
+          "Dr. Duckhook"
+        ],
+        "values": null,
+        "render_empty": false
+      },
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P011 selected treatment",
+      "continuity_out": "reader P013",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "Crown Defended",
+      "chapter_beat": "CROWN_RESULT",
+      "reader_takeaway": "Three shots follow the selected ending into protected recovery and public result acknowledgement. Exact official final score on a physically embedded stone-mounted result board, no invented tally or fake digital feed. Both official score strings, winner and labels inserted separately after certification.",
+      "fact_dependencies": [
+        "CERTIFIED_ESPN_W16_WINNER_8"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": {
+        "source": "certified ESPN final row only",
+        "team_ids": [
+          8,
+          12
+        ],
+        "labels": [
+          "His Majesty’s Blood",
+          "Dr. Duckhook"
+        ],
+        "values": null,
+        "render_empty": false
+      },
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "RESULT_COURT",
+          "RECOVERY_BAY"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 12,
+      "id": "R2-P012-W12",
+      "venue_candidate": "CAND-POST-CROWN-STAIR",
+      "feature_keys": [
+        "RESULT_COURT",
+        "RECOVERY_BAY"
+      ],
+      "title": "The Challenger Advances",
+      "exact_static_copy": [
+        "The Challenger Advances",
+        "Dr. Duckhook reaches the final.",
+        "FINAL"
+      ],
+      "nonprinting_manuscript": "Three shots follow the selected ending into protected recovery and public result acknowledgement. Exact official final score on a physically embedded stone-mounted result board, no invented tally or fake digital feed. Both official score strings, winner and labels inserted separately after certification.",
+      "shots": [
+        {
+          "beat_id": "R2-012W12A",
+          "direction": "Winning principal leaves crest towards candidate result court; no unapproved route assertion."
+        },
+        {
+          "beat_id": "R2-012W12B",
+          "direction": "Defeated principal remains seated/assisted, separate official care."
+        },
+        {
+          "beat_id": "R2-012W12C",
+          "direction": "In-world physical final score panel anchored to result court, facing bundled spectators; no placeholder rendered."
+        }
+      ],
+      "phase": "CROWN_RESULT",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "variant": "W12",
+      "winner_team_id": 12,
+      "condition": "CERTIFIED_ESPN_W16_WINNER_12",
+      "scoreproof": {
+        "source": "certified ESPN final row only",
+        "team_ids": [
+          8,
+          12
+        ],
+        "labels": [
+          "His Majesty’s Blood",
+          "Dr. Duckhook"
+        ],
+        "values": null,
+        "render_empty": false
+      },
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P011 selected treatment",
+      "continuity_out": "reader P013",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Challenger Advances",
+      "chapter_beat": "CROWN_RESULT",
+      "reader_takeaway": "Three shots follow the selected ending into protected recovery and public result acknowledgement. Exact official final score on a physically embedded stone-mounted result board, no invented tally or fake digital feed. Both official score strings, winner and labels inserted separately after certification.",
+      "fact_dependencies": [
+        "CERTIFIED_ESPN_W16_WINNER_12"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": {
+        "source": "certified ESPN final row only",
+        "team_ids": [
+          8,
+          12
+        ],
+        "labels": [
+          "His Majesty’s Blood",
+          "Dr. Duckhook"
+        ],
+        "values": null,
+        "render_empty": false
+      },
+      "owners_present": [
+        8,
+        12
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+        "REGISTERED_PRIMARY:CHAR-ZACH-WILSON"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+          "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-ZACH-WILSON",
+          "sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-CROWN-STAIR",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "RESULT_COURT",
+          "RECOVERY_BAY"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "CS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 13,
+      "id": "R2-P013",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "CANOPY_RING",
+        "HISTORY_RECESS",
+        "OUTER_STANDARD_COURT"
+      ],
+      "title": "The Humble Pretender and the Points King",
+      "exact_static_copy": [
+        "The Humble Pretender and the Points King",
+        "REGULAR SEASON POINTS: 2,261.71 — 1,864.54",
+        "2026 WEEK 9: Slob on my Dobb 165.66 — Three Dreaded Snake 159.56",
+        "2015–2025: 1 of 11 regular-season points leaders won the title.",
+        "Numbers are impressive. They do not swing a weapon."
+      ],
+      "nonprinting_manuscript": "The league’s scoring leader and lower-scoring third seed confront at the edge of the sheltered grove. This is an unequal regular-season ledger, not a predicted semifinal. Use clear lower manuscript, not three similar portraits.",
+      "shots": [
+        {
+          "beat_id": "R2-013A",
+          "direction": "GS-ESTABLISH-01: sheltered ring and two gates among dark greenery, dry protected floor."
+        },
+        {
+          "beat_id": "R2-013B",
+          "direction": "Hollingshead’s handlebar moustache, Ole Miss red/navy gear and royal plunger, first reverse."
+        },
+        {
+          "beat_id": "R2-013C",
+          "direction": "Pitts exactly three heads on bipedal humanoid body and dark samurai armor, trident in measured stance; visible stats in separate readable plaque."
+        }
+      ],
+      "phase": "GROVE_ACT_I",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "facts": [
+        "GPF",
+        "G26",
+        "PF11"
+      ],
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 75,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P012 selected treatment",
+      "continuity_out": "reader P014",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Humble Pretender and the Points King",
+      "chapter_beat": "GROVE_ACT_I",
+      "reader_takeaway": "The league’s scoring leader and lower-scoring third seed confront at the edge of the sheltered grove. This is an unequal regular-season ledger, not a predicted semifinal. Use clear lower manuscript, not three similar portraits.",
+      "fact_dependencies": [
+        "GPF",
+        "G26",
+        "PF11"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "CANOPY_RING",
+          "HISTORY_RECESS",
+          "OUTER_STANDARD_COURT"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-ESTABLISH-01",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "70:30 with 4 readable lines in dedicated manuscript zone",
+      "mobile_risk": "MEDIUM: separate historical lines, phone width 390px and typography proof",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 14,
+      "id": "R2-P014",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "OUTER_STANDARD_COURT",
+        "OUTER_FOREST_LANES"
+      ],
+      "title": "A Very Unholy Night",
+      "exact_static_copy": [
+        "A Very Unholy Night",
+        "The woods have rules. Neither owner has ever been accused of enjoying them.",
+        "2025 WEEK 11: Pitts 136.92 — Hollingshead 114.06"
+      ],
+      "nonprinting_manuscript": "Fictional standards trial introduction, exact mechanism only if contest approved. Both personally inspect equivalent cloth markers and protected lane boundaries. First encounter is a wary fake-out; no physical exchanges in narrow lanes or roots.",
+      "shots": [
+        {
+          "beat_id": "R2-014A",
+          "direction": "Officials demonstrate neutral visible markers at outer court; no live tech."
+        },
+        {
+          "beat_id": "R2-014B",
+          "direction": "Matched separate paths and removable barriers, no contact in lanes."
+        },
+        {
+          "beat_id": "R2-014C",
+          "direction": "Both step onto protected level contact court, marker secured to each side, weapons brought forward."
+        }
+      ],
+      "phase": "GROVE_ACT_I",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "facts": [
+        "G25"
+      ],
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P013 selected treatment",
+      "continuity_out": "reader P015",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "A Very Unholy Night",
+      "chapter_beat": "GROVE_ACT_I",
+      "reader_takeaway": "Fictional standards trial introduction, exact mechanism only if contest approved. Both personally inspect equivalent cloth markers and protected lane boundaries. First encounter is a wary fake-out; no physical exchanges in narrow lanes or roots.",
+      "fact_dependencies": [
+        "G25"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "OUTER_STANDARD_COURT",
+          "OUTER_FOREST_LANES"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-TRIAL-04",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 15,
+      "id": "R2-P015",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "SHELTERED_MARKER_TERRACE"
+      ],
+      "title": "Three Heads, One Headache",
+      "exact_static_copy": [
+        "Three Heads, One Headache",
+        "Three sets of eyes. One very real headache."
+      ],
+      "nonprinting_manuscript": "Pitts strikes across the plunger shaft; Holli repels it with a firm shoulder-shove, tags the samurai's breastplate with the golden cup. Both react; all three heads have distinct reaction, body one. This is a prop duel, not a real-life injury.",
+      "shots": [
+        {
+          "beat_id": "R2-015A",
+          "direction": "Wide guarded terrace with both weapons and both principals."
+        },
+        {
+          "beat_id": "R2-015B",
+          "direction": "Close trident and plunger shaft contact, reflected cold light, obvious cup direction."
+        },
+        {
+          "beat_id": "R2-015C",
+          "direction": "Reverse: plunger cup bounces against armor, all three heads recoil; Pitts plants two feet and counters by pushing back."
+        }
+      ],
+      "phase": "GROVE_ACT_I",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P014 selected treatment",
+      "continuity_out": "reader P016",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "Three Heads, One Headache",
+      "chapter_beat": "GROVE_ACT_I",
+      "reader_takeaway": "Pitts strikes across the plunger shaft; Holli repels it with a firm shoulder-shove, tags the samurai's breastplate with the golden cup. Both react; all three heads have distinct reaction, body one. This is a prop duel, not a real-life injury.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "SHELTERED_MARKER_TERRACE"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-TRIAL-04",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 16,
+      "id": "R2-P016",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "OUTER_FOREST_LANES",
+        "SHELTERED_MARKER_TERRACE"
+      ],
+      "title": "No Shortcuts",
+      "exact_static_copy": [
+        "No Shortcuts",
+        "The woods reward the man who stops looking for shortcuts."
+      ],
+      "nonprinting_manuscript": "Each leaves the terrace briefly on separate protected paths, personally guarding marker. No collision in root zones or against partitions. At the next inspected level terrace their weapons meet as they race for center.",
+      "shots": [
+        {
+          "beat_id": "R2-016A",
+          "direction": "Over-shoulder: Holli on reinforced lane, marker in free hand, Pitts on matched parallel route."
+        },
+        {
+          "beat_id": "R2-016B",
+          "direction": "Low close each returning to terrace, breath and chilled fingers, previous scuffs intact."
+        },
+        {
+          "beat_id": "R2-016C",
+          "direction": "Wide same-side axis as both reach level station; trident and plunger collide, both rebound."
+        }
+      ],
+      "phase": "GROVE_ACT_II",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P015 selected treatment",
+      "continuity_out": "reader P017",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "No Shortcuts",
+      "chapter_beat": "GROVE_ACT_II",
+      "reader_takeaway": "Each leaves the terrace briefly on separate protected paths, personally guarding marker. No collision in root zones or against partitions. At the next inspected level terrace their weapons meet as they race for center.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "OUTER_FOREST_LANES",
+          "SHELTERED_MARKER_TERRACE"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-TRIAL-04",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 17,
+      "id": "R2-P017",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "SHELTERED_MARKER_TERRACE"
+      ],
+      "title": "Return to Sender",
+      "exact_static_copy": [
+        "Return to Sender",
+        "Slob on my Dobb: “Royal delivery.”",
+        "Three Dreaded Snake: “All three of us refuse.”"
+      ],
+      "nonprinting_manuscript": "The putter is not here: plunger against trident. Holli's next sweep catches the trident's guard, but Pitts reverses and shoves the berserker against empty padded boundary; he rolls back to stance. Show physical fatigue, scuffed armor, one cheek bruise.",
+      "shots": [
+        {
+          "beat_id": "R2-017A",
+          "direction": "Holli brings the plunger across from guard stance in the open terrace."
+        },
+        {
+          "beat_id": "R2-017B",
+          "direction": "Pitts rotates trident crosswise into the plunger, forcing visible recoil; close contact."
+        },
+        {
+          "beat_id": "R2-017C",
+          "direction": "Pitts forearm shoves Holli to the level boundary mat; Holli gets to a knee and raises the plunger."
+        }
+      ],
+      "phase": "GROVE_ACT_II",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P016 selected treatment",
+      "continuity_out": "reader P018",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "Return to Sender",
+      "chapter_beat": "GROVE_ACT_II",
+      "reader_takeaway": "The putter is not here: plunger against trident. Holli's next sweep catches the trident's guard, but Pitts reverses and shoves the berserker against empty padded boundary; he rolls back to stance. Show physical fatigue, scuffed armor, one cheek bruise.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "SHELTERED_MARKER_TERRACE"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-TRIAL-04",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 18,
+      "id": "R2-P018",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "STANDARD_CLEARING"
+      ],
+      "title": "The Clearing",
+      "exact_static_copy": [
+        "The Clearing",
+        "Neither came for a scenic woodland walk."
+      ],
+      "nonprinting_manuscript": "Both reach the protected clearing independently, marshal and civilians remain at a distance. The trident and plunger collide as they charge; Holli's weight and Pitts's dexterity both matter. No root attachments.",
+      "shots": [
+        {
+          "beat_id": "R2-018A",
+          "direction": "GS-FINISH-05 clearing wide; both enter center separately and square up."
+        },
+        {
+          "beat_id": "R2-018B",
+          "direction": "Medium powerful reciprocal shoulder contact and weapons clack, feet visible."
+        },
+        {
+          "beat_id": "R2-018C",
+          "direction": "Reverse wide both rebound, drifts of breath, damaged sleeves and armor continuity; no victor."
+        }
+      ],
+      "phase": "GROVE_ACT_III",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P017 selected treatment",
+      "continuity_out": "reader P019",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Clearing",
+      "chapter_beat": "GROVE_ACT_III",
+      "reader_takeaway": "Both reach the protected clearing independently, marshal and civilians remain at a distance. The trident and plunger collide as they charge; Holli's weight and Pitts's dexterity both matter. No root attachments.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "STANDARD_CLEARING"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 19,
+      "id": "R2-P019",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "STANDARD_CLEARING"
+      ],
+      "title": "A Committee of Three",
+      "exact_static_copy": [
+        "A Committee of Three",
+        "The committee has voted unanimously: this is getting out of hand."
+      ],
+      "nonprinting_manuscript": "The three heads snap different expressions while one body counters the returning plunger. Holli lands a glancing blow on protective armor; Pitts braces and stumbles then catches the handle in a visible tool lock. Their final reset is contested.",
+      "shots": [
+        {
+          "beat_id": "R2-019A",
+          "direction": "Medium all three heads disagree while one trident and two legs stay coordinated."
+        },
+        {
+          "beat_id": "R2-019B",
+          "direction": "Plunger strikes armored flank; Pitts catches shaft using trident, clear force in both arms."
+        },
+        {
+          "beat_id": "R2-019C",
+          "direction": "Wide both slide to bounded reset positions in same axis, markers still present; neither down."
+        }
+      ],
+      "phase": "GROVE_ACT_III",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P018 selected treatment",
+      "continuity_out": "reader P020",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "A Committee of Three",
+      "chapter_beat": "GROVE_ACT_III",
+      "reader_takeaway": "The three heads snap different expressions while one body counters the returning plunger. Holli lands a glancing blow on protective armor; Pitts braces and stumbles then catches the handle in a visible tool lock. Their final reset is contested.",
+      "fact_dependencies": [],
+      "fact_lock_receipts": [],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "STANDARD_CLEARING"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 20,
+      "id": "R2-P020-W3",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "STANDARD_CLEARING"
+      ],
+      "title": "The Royal Flush",
+      "exact_static_copy": [
+        "The Royal Flush",
+        "The porcelain throne claims another petitioner."
+      ],
+      "nonprinting_manuscript": "If team 3 wins, Holli physically knocks trident aside and after shoulder contact Pitts drops it, staggered onto the protected clearing; Holli claims the neutral standard marker with his own hand. Humiliation through symbol, nonlethal recovery, not decapitation.",
+      "shots": [
+        {
+          "beat_id": "R2-020W3A",
+          "direction": "Holli uses plunger shaft to meet the trident and shoulder clash in center."
+        },
+        {
+          "beat_id": "R2-020W3B",
+          "direction": "Pitts drops trident clear while staggering; exactly three heads, two legs still visible."
+        },
+        {
+          "beat_id": "R2-020W3C",
+          "direction": "Pitts down, conscious and recovering; Holli upright raises marker, plunger held at rest."
+        }
+      ],
+      "phase": "GROVE_ACT_III",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "variant": "W3",
+      "winner_team_id": 3,
+      "condition": "CERTIFIED_ESPN_W16_WINNER_3",
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P019 selected treatment",
+      "continuity_out": "reader P021",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Royal Flush",
+      "chapter_beat": "GROVE_ACT_III",
+      "reader_takeaway": "If team 3 wins, Holli physically knocks trident aside and after shoulder contact Pitts drops it, staggered onto the protected clearing; Holli claims the neutral standard marker with his own hand. Humiliation through symbol, nonlethal recovery, not decapitation.",
+      "fact_dependencies": [
+        "CERTIFIED_ESPN_W16_WINNER_3"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "STANDARD_CLEARING"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 20,
+      "id": "R2-P020-W6",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "STANDARD_CLEARING"
+      ],
+      "title": "The Threefold Verdict",
+      "exact_static_copy": [
+        "The Threefold Verdict",
+        "Even three voices can agree on a verdict."
+      ],
+      "nonprinting_manuscript": "If team 6 wins, Pitts wins the final weapon lock, Holli loses the plunger after shoulder impact; Pitts takes the neutral standard while Holli recovers. No ritual violence or root damage; no death.",
+      "shots": [
+        {
+          "beat_id": "R2-020W6A",
+          "direction": "Holli and Pitts enter final contested tool lock in center."
+        },
+        {
+          "beat_id": "R2-020W6B",
+          "direction": "Pitts twists trident clear and both collide shoulder-to-shoulder; plunger falls away."
+        },
+        {
+          "beat_id": "R2-020W6C",
+          "direction": "Holli down and awake on protected clearing; Pitts upright three-headed humanoid raises standard, trident resting."
+        }
+      ],
+      "phase": "GROVE_ACT_III",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "variant": "W6",
+      "winner_team_id": 6,
+      "condition": "CERTIFIED_ESPN_W16_WINNER_6",
+      "combat": true,
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P019 selected treatment",
+      "continuity_out": "reader P021",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Threefold Verdict",
+      "chapter_beat": "GROVE_ACT_III",
+      "reader_takeaway": "If team 6 wins, Pitts wins the final weapon lock, Holli loses the plunger after shoulder impact; Pitts takes the neutral standard while Holli recovers. No ritual violence or root damage; no death.",
+      "fact_dependencies": [
+        "CERTIFIED_ESPN_W16_WINNER_6"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "STANDARD_CLEARING"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 21,
+      "id": "R2-P021-W3",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "RESULT_GLADE",
+        "RECOVERY_BAY"
+      ],
+      "title": "The Points King Advances",
+      "exact_static_copy": [
+        "The Points King Advances",
+        "Slob on my Dobb reaches the final.",
+        "FINAL"
+      ],
+      "nonprinting_manuscript": "Selected winner acknowledgment; losing owner remains under recovery protocol. Final certified provider result is fitted as a separate physical board in the result glade; no invented numbers. Temporary holiday marker archived as a trace, no damaged live trees.",
+      "shots": [
+        {
+          "beat_id": "R2-021W3A",
+          "direction": "Winner holds established weapon unthreateningly and walks to result glade."
+        },
+        {
+          "beat_id": "R2-021W3B",
+          "direction": "Defeated owner remains in recovery area, clearly separate."
+        },
+        {
+          "beat_id": "R2-021W3C",
+          "direction": "Immersed wooden/stone score board beneath protected public viewing canopy, exact final score supplied deterministically."
+        }
+      ],
+      "phase": "GROVE_RESULT",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "variant": "W3",
+      "winner_team_id": 3,
+      "condition": "CERTIFIED_ESPN_W16_WINNER_3",
+      "scoreproof": {
+        "source": "certified ESPN final row only",
+        "team_ids": [
+          3,
+          6
+        ],
+        "labels": [
+          "Slob on my Dobb",
+          "Three Dreaded Snake"
+        ],
+        "values": null,
+        "render_empty": false
+      },
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P020 selected treatment",
+      "continuity_out": "reader P022",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Points King Advances",
+      "chapter_beat": "GROVE_RESULT",
+      "reader_takeaway": "Selected winner acknowledgment; losing owner remains under recovery protocol. Final certified provider result is fitted as a separate physical board in the result glade; no invented numbers. Temporary holiday marker archived as a trace, no damaged live trees.",
+      "fact_dependencies": [
+        "CERTIFIED_ESPN_W16_WINNER_3"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": {
+        "source": "certified ESPN final row only",
+        "team_ids": [
+          3,
+          6
+        ],
+        "labels": [
+          "Slob on my Dobb",
+          "Three Dreaded Snake"
+        ],
+        "values": null,
+        "render_empty": false
+      },
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "RESULT_GLADE",
+          "RECOVERY_BAY"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 21,
+      "id": "R2-P021-W6",
+      "venue_candidate": "CAND-POST-GROVE",
+      "feature_keys": [
+        "RESULT_GLADE",
+        "RECOVERY_BAY"
+      ],
+      "title": "The Threefold Advance",
+      "exact_static_copy": [
+        "The Threefold Advance",
+        "Three Dreaded Snake reaches the final.",
+        "FINAL"
+      ],
+      "nonprinting_manuscript": "Selected winner acknowledgment; losing owner remains under recovery protocol. Final certified provider result is fitted as a separate physical board in the result glade; no invented numbers. Temporary holiday marker archived as a trace, no damaged live trees.",
+      "shots": [
+        {
+          "beat_id": "R2-021W6A",
+          "direction": "Winner holds established weapon unthreateningly and walks to result glade."
+        },
+        {
+          "beat_id": "R2-021W6B",
+          "direction": "Defeated owner remains in recovery area, clearly separate."
+        },
+        {
+          "beat_id": "R2-021W6C",
+          "direction": "Immersed wooden/stone score board beneath protected public viewing canopy, exact final score supplied deterministically."
+        }
+      ],
+      "phase": "GROVE_RESULT",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "variant": "W6",
+      "winner_team_id": 6,
+      "condition": "CERTIFIED_ESPN_W16_WINNER_6",
+      "scoreproof": {
+        "source": "certified ESPN final row only",
+        "team_ids": [
+          3,
+          6
+        ],
+        "labels": [
+          "Slob on my Dobb",
+          "Three Dreaded Snake"
+        ],
+        "values": null,
+        "render_empty": false
+      },
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P020 selected treatment",
+      "continuity_out": "reader P022",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Threefold Advance",
+      "chapter_beat": "GROVE_RESULT",
+      "reader_takeaway": "Selected winner acknowledgment; losing owner remains under recovery protocol. Final certified provider result is fitted as a separate physical board in the result glade; no invented numbers. Temporary holiday marker archived as a trace, no damaged live trees.",
+      "fact_dependencies": [
+        "CERTIFIED_ESPN_W16_WINNER_6"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": {
+        "source": "certified ESPN final row only",
+        "team_ids": [
+          3,
+          6
+        ],
+        "labels": [
+          "Slob on my Dobb",
+          "Three Dreaded Snake"
+        ],
+        "values": null,
+        "render_empty": false
+      },
+      "owners_present": [
+        3,
+        6
+      ],
+      "characters_present": [
+        "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+        "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+          "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596"
+        },
+        {
+          "id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c"
+        },
+        {
+          "id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        }
+      ],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-GROVE",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "RESULT_GLADE",
+          "RECOVERY_BAY"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "GS-FINISH-05",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 22,
+      "id": "R2-P022",
+      "venue_candidate": "DETACHED_VENUE_IMPRESSIONS",
+      "feature_keys": [
+        "FLANK_GALLERY",
+        "CANOPY_RING",
+        "HISTORY_RECESS"
+      ],
+      "title": "The Christmas Silence",
+      "exact_static_copy": [
+        "The Christmas Silence",
+        "The field grows smaller. The island grows louder."
+      ],
+      "nonprinting_manuscript": "Detached reaction to certified finals: no teleportation or new electronic stadium screen. Default is anonymous bundled public galleries in the two arenas, contrasting celebration and stunned silence. Optional Losers Beach branch only if admitted identities and broadcast/route separately certified.",
+      "shots": [
+        {
+          "beat_id": "R2-022A",
+          "direction": "Crown gallery reaction after final board."
+        },
+        {
+          "beat_id": "R2-022B",
+          "direction": "Grove protected canopy spectators reacting to result."
+        },
+        {
+          "beat_id": "R2-022C",
+          "direction": "Separate institutional record recess close-up (HISTORY_RECESS), a safely replaceable dated marker from each certified semifinal; no new monument or public broadcast."
+        }
+      ],
+      "phase": "POST",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "condition": "BOTH_SEMIFINALS_CERTIFIED",
+      "spectator_fallback": "Local protected galleries only; Losers Beach alternate held",
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P021 selected treatment",
+      "continuity_out": "reader P023",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "The Christmas Silence",
+      "chapter_beat": "POST",
+      "reader_takeaway": "Detached reaction to certified finals: no teleportation or new electronic stadium screen. Default is anonymous bundled public galleries in the two arenas, contrasting celebration and stunned silence. Optional Losers Beach branch only if admitted identities and broadcast/route separately certified.",
+      "fact_dependencies": [
+        "BOTH_SEMIFINALS_CERTIFIED"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": null,
+      "owners_present": [],
+      "characters_present": [],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "DETACHED_VENUE_IMPRESSIONS",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "FLANK_GALLERY",
+          "CANOPY_RING",
+          "HISTORY_RECESS"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "separate editorial vignettes",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    },
+    {
+      "slot": 23,
+      "id": "R2-P023",
+      "venue_candidate": "CAND-POST-LAST-FIELD",
+      "feature_keys": [
+        "FOUNDING_OVAL",
+        "REMEMBRANCE_THRESHOLD"
+      ],
+      "title": "One Last Field",
+      "exact_static_copy": [
+        "One Last Field",
+        "Two remain. One final. No more invitations."
+      ],
+      "nonprinting_manuscript": "Editorial empty Last Field preview only (no active arrival, no championship action). Show two exact names of certified semifinal winners on a separate data-bound bracket card. Protected Michael Farrell memorial doctrine respected, no new inscription or altered orientation. If venue preview cannot be cleared use neutral closed bracket only. No final outcome or projection.",
+      "shots": [
+        {
+          "beat_id": "R2-023A",
+          "direction": "Detached empty LF-ESTABLISH-01 candidate preview only; if Last Field reveal is not authorized, use only original neutral dark bracket graphic. No person or arrival."
+        },
+        {
+          "beat_id": "R2-023B",
+          "direction": "Two championship berth emblems/name plates inserted only on certified finals."
+        },
+        {
+          "beat_id": "R2-023C",
+          "direction": "Cold end frame, no predicted champion."
+        }
+      ],
+      "phase": "POST",
+      "output": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1920,
+        "aspect": "9:16",
+        "visible_folio_number": false
+      },
+      "render_authorized": false,
+      "condition": "BOTH_SEMIFINALS_CERTIFIED",
+      "finalist_binding": {
+        "source": "two final Week 16 winner team IDs",
+        "values": null,
+        "render_empty": false
+      },
+      "layout": {
+        "mode": "one composed page; three chronological editorial shots within full bleed portrait",
+        "mobile_copy_budget_words": 45,
+        "foreground": "principal/action or primary title",
+        "midground": "distinct venue and opponent reaction",
+        "background": "approved environment and protected spectators; no visual clutter"
+      },
+      "venue_status": "CANDIDATE_ONLY_NOT_ACTIVE_LOC",
+      "failure_conditions": [
+        "No printed folio number / internal Week 16 labels",
+        "No unverified historical data, scores, actual draw or active location claim",
+        "No generated substitute reference, no morphology or weapon drift",
+        "Reject if fight contact lacks setup or consequence, if three lookalike poses, or if protected zones entered",
+        "No unsupported tech, new public artwork, permanent principal death or actual real-life injury claim"
+      ],
+      "continuity_in": "reader P022 selected treatment",
+      "continuity_out": "Round 3 preview only",
+      "page_state": "CONTRACTED_HELD",
+      "copy_status": "EXACT_STATIC_PROPOSED_MANUSCRIPT; score/name insert conditional",
+      "narrative_job": "One Last Field",
+      "chapter_beat": "POST",
+      "reader_takeaway": "Editorial empty Last Field preview only (no active arrival, no championship action). Show two exact names of certified semifinal winners on a separate data-bound bracket card. Protected Michael Farrell memorial doctrine respected, no new inscription or altered orientation. If venue preview cannot be cleared use neutral closed bracket only. No final outcome or projection.",
+      "fact_dependencies": [
+        "BOTH_SEMIFINALS_CERTIFIED"
+      ],
+      "fact_lock_receipts": [
+        "FLAIM_WEEK16_REFRESH.json; historical inputs only, final condition unresolved"
+      ],
+      "deterministic_data_fields": {
+        "source": "two final Week 16 winner team IDs",
+        "values": null,
+        "render_empty": false
+      },
+      "owners_present": [],
+      "characters_present": [],
+      "temporal_canon_receipts": [
+        "Round 1 P032/P033 accepted preview reference pins; not a native renderer mount"
+      ],
+      "reference_assets": [],
+      "forbidden_mutations": [
+        "Pitts three distinct serpent heads, two-legged single humanoid body",
+        "Hollingshead handlebar moustache, Ole Miss red/navy, royal golden plunger; no UGA",
+        "Byars cloaked concealed face gold eyes, belt, established sword",
+        "Duckhook white bucket hat and Odyssey TRTL putter; no driver",
+        "No weapon identity swap; injury effects are fictional, nonlethal"
+      ],
+      "encounter": {
+        "venue_id": "CAND-POST-LAST-FIELD",
+        "venue_type": "CANDIDATE_DESIGN_OR_DETACHED_EDITORIAL",
+        "provisional_location": true,
+        "route_required": false,
+        "world_state_in": "Candidate; no route, access, official draw or native asset authority",
+        "persistent_landmarks": [
+          "FOUNDING_OVAL",
+          "REMEMBRANCE_THRESHOLD"
+        ]
+      },
+      "camera_and_composition": {
+        "packet": "LF-ESTABLISH-01 or neutral fallback",
+        "axis": "One spatial axis and clear opposite entrance orientation; contact shown in wide→medium impact→reverse consequence; no 180° flip without anchor."
+      },
+      "image_tells": "Distinct venue/material, visible physical setup/contact/consequence, weapons/framing, reactions and atmospheric continuity.",
+      "prose_tells": "Story irony, verified historical context and certified provider results only; no duplicated picture description.",
+      "art_text_ratio": "85:15",
+      "mobile_risk": "LOW-to-MEDIUM: short exact copy; phone-width review required",
+      "required_qa": [
+        "exact copy proof at phone width",
+        "three unique chronological shots or cover exception",
+        "candidate feature match, anatomy/weapon and attire reference checks",
+        "result branch isolation",
+        "actual provider final before scoreproof",
+        "exact native master PNG QA before approval"
+      ],
+      "manual_approval_required": true
+    }
+  ],
+  "render_authorized": false,
+  "release_eligible": false,
+  "reference_source": {
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/R1_READER_ASSEMBLY_PRODUCTION_GATE.json",
+    "git_blob": "4dc60e53057d8e67c123d411adeec52eb6905f62",
+    "scope": "approved preview reference pins, no native mount certification"
+  },
+  "global_fiction_disclosure": "All new dialogue/action is original fictional dramatization, not verbatim owner quotes; no actual injury or event result claim."
+}
