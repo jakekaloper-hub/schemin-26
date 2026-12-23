@@ -14,12 +14,13 @@ Round 1 reader custody remains closed within its private archive scope; [Week 15
 
 ## Commissioner-approved expanded source contract, rendering held
 - [27-reader / 31-treatment / 91-shot source contract](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_FOLIO_CONTRACT.json)
-- [Exact manuscripts and choreography](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_READER_MANUSCRIPTS.md)
-- [Structural QA and ten fault-injection checks](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_QA_RECEIPT.json)
+- [Revised literary manuscripts and unchanged choreography](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_READER_MANUSCRIPTS.md)
+- [Historical structural QA and ten fault-injection checks](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_QA_RECEIPT.json)
+- [Manuscript recovery QA and unchanged-shot evidence](../../planning/postseason/semifinals/2026-12-23-summit/R2_MANUSCRIPT_RECOVERY_QA.json)
 - [Repeatable validator](../../planning/postseason/semifinals/2026-12-23-summit/validate_r2_approved_27.mjs)
 - [Creative options dossier](../../planning/postseason/semifinals/2026-12-23-summit/R2_CREATIVE_DEEP_DIVE_2026-12-23.md)
 
-The Fourth Knock and The Stolen Christmas Standard approved as creative direction; no draw, venue, contact authorization, final score, native image or actual visual proof. Four hypothetical reader combinations; each 27 folios / 79 selected shots. Prior source contracts are historical, not generation targets. No task-state or release-gate change.
+The Fourth Knock and The Stolen Christmas Standard approved as creative direction. Literary source revision restored the Week 4/6 manuscript-first discipline; copyfit proof held. 27-folio manuscript revision is the current review target; no draw, venue, contact authorization, final score, native image or actual visual proof. Four hypothetical reader combinations; each 27 folios / 79 selected shots. Prior source contracts are historical, not generation targets. No task-state or release-gate change.
 
 ## Resumption
 Existing [task registry](../../governance/execution-control/TASK_REGISTRY_V1.json):
