@@ -1,0 +1,62 @@
+{
+  "folio": "P020",
+  "title": "The Triple Strike: Defiance",
+  "date": "2026-12-23",
+  "authorization": "P020 individually authorized; P021 held",
+  "source_preflight": {
+    "commit": "4db402f11a9d4c1de6c92ec20f1dc61accf7fc35",
+    "blob": "0543fd3b0fe3531c13dc09584ba55853b65b88ff",
+    "original_drawing_blob": "8126ad7174208243334ab835b7ceed96ca5b418d"
+  },
+  "continuity": {
+    "location": "CAND-POST-SALTWIND::LEE_COURT",
+    "box": "SHELTERED_GRANDSTAND editorial staging, no Atlas promotion",
+    "P018_rd1_verified": "f9f54751b1d6d91972fa48a703f2cb3b0a6ddb98136a31089d2f1fdf1a5a1dcf",
+    "P019_rd1_verified": "b5fa9993b0408313e5c0e4671c8b8d058ba9867db69bc977369b13faedfc35db",
+    "P019_native_size": [
+      941,
+      1672
+    ],
+    "P019_size_normalization_outside_scope": true
+  },
+  "attempts": [
+    {
+      "raw_sha256": "436236dde720a00987a48213832461eeb99bf50af9c4c12c02bcc4b2bc02feec",
+      "disposition": "rejected staging; HMB insufficiently recoils and Pitts departure direction unclear"
+    },
+    {
+      "raw_sha256": "7c129b2ee68be37908ceaf18a5b31800004568cec4dee6ef27b563209660202b",
+      "native_size": [
+        941,
+        1671
+      ],
+      "disposition": "independent visual QA pass"
+    }
+  ],
+  "export": {
+    "name": "Schemin-26-Round-1-P020-The-Triple-Strike-Defiance-1080x1920.png",
+    "format": "PNG",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "method": "proportional full-bleed resize, at most rounding crop, no padding/stretch",
+    "sha256": "13ea62270dd85569abf64f515aa0ef7b82a047d405ec8155eaff57cd2ca3afc3",
+    "bytes": 3054740,
+    "library_file_id": "libfile_fde3_f-4b8884158d648191828851da27270de1_2eee84e7ff348191b640e7e89e21c377",
+    "version": 1
+  },
+  "copy": "Don’t turn that rock over, or you will get bit.",
+  "visual_qa": {
+    "three_shots": "pass",
+    "HMB_ducks_parapet_impact": "pass",
+    "Pitts_departure": "pass",
+    "character_and_gear": "pass; trident recovered off-panel, held in opposite hand in last shot",
+    "palette": "pass",
+    "no_score": "pass",
+    "no_page_number": "pass",
+    "no_border": "pass"
+  },
+  "disposition": "rendered and verified, awaiting commissioner approval",
+  "P021": "HELD"
+}
