@@ -1,0 +1,1032 @@
+{
+  "schema": "schemin.memo.round2.source_advisory_preflight.v1",
+  "issue_id": "ROUND_2_PLAYOFFS_2026_WEEK_16",
+  "status": "TWELVE_LENSES_RECONCILED_IN_TEXT; FULL_MEMO_OS_DRAWING_LEDGER_HELD",
+  "expected_treatment_ids": [
+    "R2-P001",
+    "R2-P002",
+    "R2-P003",
+    "R2-P004",
+    "R2-P005",
+    "R2-P006",
+    "R2-P007",
+    "R2-P008",
+    "R2-P009",
+    "R2-P010",
+    "R2-P011-W8",
+    "R2-P011-W12",
+    "R2-P012-W8",
+    "R2-P012-W12",
+    "R2-P013",
+    "R2-P014",
+    "R2-P015",
+    "R2-P016",
+    "R2-P017",
+    "R2-P018",
+    "R2-P019",
+    "R2-P020-W3",
+    "R2-P020-W6",
+    "R2-P021-W3",
+    "R2-P021-W6",
+    "R2-P022",
+    "R2-P023"
+  ],
+  "treatments": [
+    {
+      "id": "R2-P001",
+      "source_beat_ids": [
+        "R2-001A"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P002",
+      "source_beat_ids": [
+        "R2-002A",
+        "R2-002B",
+        "R2-002C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P003",
+      "source_beat_ids": [
+        "R2-003A",
+        "R2-003B",
+        "R2-003C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P004",
+      "source_beat_ids": [
+        "R2-004A",
+        "R2-004B",
+        "R2-004C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P005",
+      "source_beat_ids": [
+        "R2-005A",
+        "R2-005B",
+        "R2-005C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P006",
+      "source_beat_ids": [
+        "R2-006A",
+        "R2-006B",
+        "R2-006C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P007",
+      "source_beat_ids": [
+        "R2-007A",
+        "R2-007B",
+        "R2-007C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P008",
+      "source_beat_ids": [
+        "R2-008A",
+        "R2-008B",
+        "R2-008C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P009",
+      "source_beat_ids": [
+        "R2-009A",
+        "R2-009B",
+        "R2-009C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P010",
+      "source_beat_ids": [
+        "R2-010A",
+        "R2-010B",
+        "R2-010C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P011-W8",
+      "source_beat_ids": [
+        "R2-011W8A",
+        "R2-011W8B",
+        "R2-011W8C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P011-W12",
+      "source_beat_ids": [
+        "R2-011W12A",
+        "R2-011W12B",
+        "R2-011W12C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P012-W8",
+      "source_beat_ids": [
+        "R2-012W8A",
+        "R2-012W8B",
+        "R2-012W8C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P012-W12",
+      "source_beat_ids": [
+        "R2-012W12A",
+        "R2-012W12B",
+        "R2-012W12C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P013",
+      "source_beat_ids": [
+        "R2-013A",
+        "R2-013B",
+        "R2-013C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P014",
+      "source_beat_ids": [
+        "R2-014A",
+        "R2-014B",
+        "R2-014C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P015",
+      "source_beat_ids": [
+        "R2-015A",
+        "R2-015B",
+        "R2-015C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P016",
+      "source_beat_ids": [
+        "R2-016A",
+        "R2-016B",
+        "R2-016C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P017",
+      "source_beat_ids": [
+        "R2-017A",
+        "R2-017B",
+        "R2-017C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P018",
+      "source_beat_ids": [
+        "R2-018A",
+        "R2-018B",
+        "R2-018C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P019",
+      "source_beat_ids": [
+        "R2-019A",
+        "R2-019B",
+        "R2-019C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P020-W3",
+      "source_beat_ids": [
+        "R2-020W3A",
+        "R2-020W3B",
+        "R2-020W3C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P020-W6",
+      "source_beat_ids": [
+        "R2-020W6A",
+        "R2-020W6B",
+        "R2-020W6C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P021-W3",
+      "source_beat_ids": [
+        "R2-021W3A",
+        "R2-021W3B",
+        "R2-021W3C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P021-W6",
+      "source_beat_ids": [
+        "R2-021W6A",
+        "R2-021W6B",
+        "R2-021W6C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P022",
+      "source_beat_ids": [
+        "R2-022A",
+        "R2-022B",
+        "R2-022C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    },
+    {
+      "id": "R2-P023",
+      "source_beat_ids": [
+        "R2-023A",
+        "R2-023B",
+        "R2-023C"
+      ],
+      "planned_successor_contract": {
+        "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+        "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+      },
+      "predecessor_drawing": null,
+      "successor_drawing": null,
+      "render_authorized": false
+    }
+  ],
+  "advisories": [
+    {
+      "lens": "production design",
+      "owner": "Atlas / Architect",
+      "targets": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6",
+        "R2-P022",
+        "R2-P023"
+      ],
+      "opportunity": "Repeated arena layouts or wrong IDs",
+      "change": "Exact candidate feature keys and planned role separation; neutral fallbacks on Last Field and spectator intercuts",
+      "acceptance_check": "Each literal feature key exists in pinned venue JSON; no active LOC promoted",
+      "disposition": "PARTIAL",
+      "rationale": "Spatial continuity reduces prior incorrect location-ID failures. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "environment",
+      "owner": "Atlas / environment lens",
+      "targets": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6",
+        "R2-P022",
+        "R2-P023"
+      ],
+      "opportunity": "Holiday setting could create random snow or impossible weather",
+      "change": "Darker Round 2 winter mist, cold silver stone, evergreen Grove, indoor/covered shadows and protected dry footing",
+      "acceptance_check": "Continuity across successive shots; no unverified snow, measured forecast or saturated footing claim",
+      "disposition": "PARTIAL",
+      "rationale": "Christmas is atmosphere and seasonal storytelling, not a new climate canon. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "morphology/effects",
+      "owner": "Pitching Coach / morphology lens",
+      "targets": [
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6"
+      ],
+      "opportunity": "Pitts anatomy drift and unnecessary graphic damage",
+      "change": "Three independent serpent heads on one single bipedal torso; visible two arms and two legs; non-graphic bruises/scuffs",
+      "acceptance_check": "All wide anchors preserve three heads, two legs, fixed torso and one weapon; distinct reaction without body duplication",
+      "disposition": "PARTIAL",
+      "rationale": "Preserves Round 1 and Look Book character lock. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "costume/gear",
+      "owner": "Librarian / costume lens",
+      "targets": [
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6"
+      ],
+      "opportunity": "Swapped weapons, hats and team affiliation",
+      "change": "Byars cloak/belt/sword, Duckhook white bucket hat/Odyssey TRTL putter, Hollingshead Ole Miss/handlebar/plunger, Pitts emerald samurai/trident",
+      "acceptance_check": "Source reference IDs and SHA pins by participant; exact mount later, no UGA or driver",
+      "disposition": "PARTIAL",
+      "rationale": "Gear continuity supports the actual joke and contact. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "character performance",
+      "owner": "Beat Writer / performance lens",
+      "targets": [
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6"
+      ],
+      "opportunity": "Static expressions and staged poses",
+      "change": "Progressive fatigue, visible consequence, purposeful comeback, each principal active in all three phases",
+      "acceptance_check": "Opponents visibly respond, injuries only fictional and nonlethal; no winner before selected conditional finish",
+      "disposition": "PARTIAL",
+      "rationale": "Original performance makes stakes and physicality readable. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "action staging",
+      "owner": "Inklings / combat lens",
+      "targets": [
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6"
+      ],
+      "opportunity": "Repeated weapon-pose panels without cause/effect",
+      "change": "Six authored contact-bearing slots per matchup plus conditional decisive beat; push, recoil, guard, stumble, recover; use protected level contact only",
+      "acceptance_check": "Three distinct shot beats setup-impact-consequence; final branches paired; no stair/root/lane/public-area combat",
+      "disposition": "PARTIAL",
+      "rationale": "Cinematic originality and physical causality; no recreation of existing films. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "pose/silhouette",
+      "owner": "Pitching Coach / silhouette lens",
+      "targets": [
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6"
+      ],
+      "opportunity": "Contact obscured by closeups",
+      "change": "Establish wide silhouette and valid contact points; reverse shows outcome without identity drift",
+      "acceptance_check": "Feet and tools visible in wide and medium impact; source geometry or conditional compatibility gate",
+      "disposition": "PARTIAL",
+      "rationale": "Makes the force and direction readable without extrapolation. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "camera",
+      "owner": "Director of photography lens / Beat Writer",
+      "targets": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6",
+        "R2-P022",
+        "R2-P023"
+      ],
+      "opportunity": "Identical camera shots and route confusion",
+      "change": "Source CS/GS camera anchor plus distinct role-specific detached vignettes; continuity on same axis",
+      "acceptance_check": "Actual drawings show width/depth, impact and recovery, no impossible single physical camera",
+      "disposition": "PARTIAL",
+      "rationale": "Editorial separation from actual route/tech permission. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "VFX/pipeline",
+      "owner": "Setup Man / production pipeline",
+      "targets": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6",
+        "R2-P022",
+        "R2-P023"
+      ],
+      "opportunity": "Raw generator geometry mislabeled native and montage mismatches",
+      "change": "Exact 1080×1920 native PNG required; one whole page, no padding, no separate render collage or false native claim; retain hold",
+      "acceptance_check": "IHDR and provenance, exact copy, 390px review and pixel integrity after separate authorizations",
+      "disposition": "PARTIAL",
+      "rationale": "Round 1 normalization exceptions do not become native precedent. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "color finishing",
+      "owner": "Color finishing lens / Pitching Coach",
+      "targets": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6",
+        "R2-P022",
+        "R2-P023"
+      ],
+      "opportunity": "Excess gold or unreadable dark backgrounds",
+      "change": "Charcoal, midnight indigo, cold silver, evergreen and restrained crimson; ivory manuscript contrast; gold only physical established props",
+      "acceptance_check": "Grayscale and 390px phone proof; consistent venue/time progression",
+      "disposition": "PARTIAL",
+      "rationale": "Keeps darker Round 2 palette and lively visual contrast. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "editorial rhythm",
+      "owner": "Inklings / GM",
+      "targets": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6",
+        "R2-P022",
+        "R2-P023"
+      ],
+      "opportunity": "Overlong opening or scoreboard exposition",
+      "change": "23 reader slots, anchor facts on P004/P013–14; 27 alternate treatments; authored quips, one scene bridge, two-after-final closure",
+      "acceptance_check": "Exactly one complete finish pair per fixture, conditional final data, no filler pages or redundant score recaps",
+      "disposition": "PARTIAL",
+      "rationale": "Balanced Christmas tone, harsh action and rich rivalry history. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    },
+    {
+      "lens": "sound/motion",
+      "owner": "Sound/motion lens / Beat Writer",
+      "targets": [
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6"
+      ],
+      "opportunity": "Impact lacks momentum or accidentally implies unapproved sound hardware",
+      "change": "Communicate weight through breath, fabric whip, guarded clang and physical recoil; no separate audio/lighting files",
+      "acceptance_check": "Before/after posture or residue visible; score/ritual depicted with approved non-electronic alternatives",
+      "disposition": "PARTIAL",
+      "rationale": "Reads strongly even as silent mobile PNG. Applied to flatplan/manuscript only; editable drawing lineage and independent visual proof not yet present.",
+      "evidence": [
+        {
+          "path": "planning/postseason/semifinals/2026-12-23-summit/R2_FLATPLAN_AND_MANUSCRIPTS.json",
+          "sha": "0be9266778f9c2025040ae0c7db25bbd28c84444"
+        }
+      ]
+    }
+  ],
+  "actual_review_scope": "Three separate host agents independently reviewed Atlas/geography/contest gates, refreshed Scout data, Inklings and 12 specialty lens recommendations. Atlas and Inklings returned explicit corrections to committed source. Coordinating agent applied corrections; no claim of separate invocation/sign-off by 18 humans/director runtime or 12 independent agents. Review source only; no drawing, full artwork or native QA.",
+  "independent_reviews": [
+    {
+      "reviewer": "Scout/provenance host review",
+      "targets": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6",
+        "R2-P022",
+        "R2-P023"
+      ],
+      "evidence": "FLAIM_WEEK16_REFRESH.json; fresh result data, historical points and owner-era continuity; projections excluded"
+    },
+    {
+      "reviewer": "Atlas/World host review",
+      "targets": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6",
+        "R2-P022",
+        "R2-P023"
+      ],
+      "evidence": "VENUE_CONTEST_GATES.json; source feature/camera crosswalk and candidate gates; P014, P016, result court separation and Last Field source anchors corrected"
+    },
+    {
+      "reviewer": "Inklings source readback",
+      "targets": [
+        "R2-P001",
+        "R2-P002",
+        "R2-P003",
+        "R2-P004",
+        "R2-P005",
+        "R2-P006",
+        "R2-P007",
+        "R2-P008",
+        "R2-P009",
+        "R2-P010",
+        "R2-P011-W8",
+        "R2-P011-W12",
+        "R2-P012-W8",
+        "R2-P012-W12",
+        "R2-P013",
+        "R2-P014",
+        "R2-P015",
+        "R2-P016",
+        "R2-P017",
+        "R2-P018",
+        "R2-P019",
+        "R2-P020-W3",
+        "R2-P020-W6",
+        "R2-P021-W3",
+        "R2-P021-W6",
+        "R2-P022",
+        "R2-P023"
+      ],
+      "evidence": "23 slots, 27 unique treatments, 79 unique shot IDs; no final scores; P013 label and P014 attribution corrected"
+    }
+  ],
+  "open_findings": [
+    {
+      "id": "R2-F12",
+      "owner": "Umpire / external custodians",
+      "next_action": "Unique official fixture IDs plus signed eligible pool/precommit required; or Commissioner separately scopes editorial exception. No retroactive or self-signed draw."
+    },
+    {
+      "id": "R2-WORLD",
+      "owner": "Atlas / World-Tech",
+      "next_action": "Authorize physical access, venue promotion, contact/apparatus compatibility and route/camera/spectator checks."
+    },
+    {
+      "id": "R2-DRAWINGS",
+      "owner": "Inklings / Production",
+      "next_action": "Build original editable source drawings and type proof for selected candidate interface; attach predecessor/successor and separate independent visual QA in canonical advisory schema."
+    },
+    {
+      "id": "R2-FACT",
+      "owner": "Scout",
+      "next_action": "Final ESPN outcomes, exact score strings/winner, official tiebreak where necessary; reselect branches."
+    },
+    {
+      "id": "R2-NATIVE",
+      "owner": "Pitching Coach / Setup Man / Umpire",
+      "next_action": "Prove native renderer capability, reference mount, individual PNG approval, phone-level and source QA before any individually authorized render."
+    }
+  ],
+  "canonical_advisory_validator": "Not run/claimed PASS as a drawing ledger: missing actual predecessor/successor source drawing hashes, exact copy preservation proofs and independent visual drawing receipts. Existing validator and requirements preserved.",
+  "render_authorized": false,
+  "release_eligible": false
+}
