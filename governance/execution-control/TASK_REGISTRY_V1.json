@@ -2076,6 +2076,224 @@
       "aliases": [],
       "supersedes": [],
       "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W16-101",
+      "title": "Round 2 summit — Flaim refresh, source reconciliation and dual-outcome manuscript",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 16 Round 2 Playoff Island Production",
+      "phase": "Semifinal preproduction and held production",
+      "milestone": "Round 2 summit — Flaim refresh, source reconciliation and dual-outcome manuscript",
+      "workstream": "Semifinal production",
+      "owner": "the_librarian",
+      "reviewer": "the_umpire",
+      "priority": "P1",
+      "status": "COMPLETE",
+      "created_at": "2026-12-23",
+      "started_at": "2026-12-23",
+      "completed_at": "2026-12-23",
+      "dependencies": [],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W16-102",
+        "MEMO-W16-104"
+      ],
+      "acceptance_criteria": [
+        "Fresh provider semifinal matchup evidence and pinned candidate venue sources",
+        "23-position flatplan, 27 conditional treatments and 12 specialty source review",
+        "Independent source review and four hypothetical combinations; render/official draw held"
+      ],
+      "evidence": [
+        {
+          "type": "summit_source_scope",
+          "ref": "planning/postseason/semifinals/2026-12-23-summit/R2_SOURCE_QA_RECEIPT.json",
+          "status": "PASS",
+          "note": "23/27/79 checked, four outcome combinations each 23 positions, readback no errors; scope source structure only."
+        },
+        {
+          "type": "sport_refresh",
+          "ref": "planning/postseason/semifinals/2026-12-23-summit/FLAIM_WEEK16_REFRESH.json",
+          "status": "OBSERVED",
+          "note": "HTTP 200 explicit ESPN refresh; pairings confirmed both undecided, no unique fixture IDs."
+        }
+      ],
+      "source_authority": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "next_action": "Bounded summit source deliverables complete; no repeat unless dependency changes. Continue at official gate 102 and provider finality 104.",
+      "aliases": [
+        "round 2 summit",
+        "week 16 preproduction summit"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W16-102",
+      "title": "Round 2 official venue, contest and authority closure",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 16 Round 2 Playoff Island Production",
+      "phase": "Semifinal preproduction and held production",
+      "milestone": "Round 2 official venue, contest and authority closure",
+      "workstream": "Semifinal production",
+      "owner": "the_architect",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-23",
+      "started_at": "2026-12-23",
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W16-101"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W16-103"
+      ],
+      "acceptance_criteria": [
+        "Unique official provider fixture identities and signed Atlas/World-Tech venue/pool authority",
+        "Independent pre-result ceremonial draw receipt or distinctly scoped authorized editorial exception",
+        "Actual location, neutral route, access, contact and apparatus compatibility disposition"
+      ],
+      "evidence": [
+        {
+          "type": "venue_contest_source_gate",
+          "ref": "planning/postseason/semifinals/2026-12-23-summit/VENUE_CONTEST_GATES.json",
+          "status": "OBSERVED",
+          "note": "Candidate venue source bindings and eight shortlist entries reviewed; preferences not drawn, active LOC IDs null; exact fixture IDs and signers absent."
+        }
+      ],
+      "source_authority": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "next_action": "Obtain independently verified authorities; if scoped editorial exception chosen record separately without pretending official F12 draw. No rendering.",
+      "aliases": [
+        "round 2 venue and contest gates"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W16-103",
+      "title": "Round 2 editable scene studies, manuscript type proof and native preflight",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 16 Round 2 Playoff Island Production",
+      "phase": "Semifinal preproduction and held production",
+      "milestone": "Round 2 editable scene studies, manuscript type proof and native preflight",
+      "workstream": "Semifinal production",
+      "owner": "the_beat_writer",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "NOT_STARTED",
+      "created_at": "2026-12-23",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W16-102"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W16-105"
+      ],
+      "acceptance_criteria": [
+        "Original source drawings and exact visible copy/beat lineage per selected interface",
+        "Twelve-specialty canonical advisory ledger and independent visual/mobile/source checks",
+        "Reference mount/natively sized renderer feasibility and manual authorization packet"
+      ],
+      "evidence": [
+        {
+          "type": "contracted_source",
+          "ref": "planning/postseason/semifinals/2026-12-23-summit/R2_SOURCE_ADVISORY_AND_OPEN_GATES.json",
+          "status": "OBSERVED",
+          "note": "Twelve text-level lens findings; editable drawing lineage and formal drawing validator not closed."
+        }
+      ],
+      "source_authority": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "next_action": "Perform after authorized venue/contest disposition, no image generation without independent separate authorization.",
+      "aliases": [
+        "round 2 source drawing preflight"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W16-104",
+      "title": "Round 2 official Week 16 finality and branch selection",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 16 Round 2 Playoff Island Production",
+      "phase": "Semifinal preproduction and held production",
+      "milestone": "Round 2 official Week 16 finality and branch selection",
+      "workstream": "Semifinal production",
+      "owner": "the_scout",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "WAITING_EXTERNAL",
+      "created_at": "2026-12-23",
+      "started_at": "2026-12-23",
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W16-101"
+      ],
+      "blocked_by": [],
+      "blocks": [
+        "MEMO-W16-105"
+      ],
+      "acceptance_criteria": [
+        "Provider final score and winner for exact two winners-bracket matchups",
+        "Select paired two-page winner treatments per matchup, exact deterministic scoreboard and finalists",
+        "Persist result source/tiebreak if applicable; never prefill actual scores"
+      ],
+      "evidence": [
+        {
+          "type": "week16_initial_matchups",
+          "ref": "planning/postseason/semifinals/2026-12-23-summit/FLAIM_WEEK16_REFRESH.json",
+          "status": "OBSERVED",
+          "note": "Both UNDECIDED; 4 hypothetical branch combinations preserve 23 reader positions."
+        }
+      ],
+      "source_authority": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "next_action": "Refresh after final NFL inputs settle; no winner guess or score on a conditional folio.",
+      "aliases": [
+        "round 2 final score lock"
+      ],
+      "supersedes": [],
+      "superseded_by": null
+    },
+    {
+      "task_id": "MEMO-W16-105",
+      "title": "Round 2 individually authorized native render, reader assembly and release review",
+      "project": "Schemin '26",
+      "program": "Weekly Memo",
+      "roadmap": "Week 16 Round 2 Playoff Island Production",
+      "phase": "Semifinal preproduction and held production",
+      "milestone": "Round 2 individually authorized native render, reader assembly and release review",
+      "workstream": "Semifinal production",
+      "owner": "the_groundskeeper",
+      "reviewer": "the_umpire",
+      "priority": "P0",
+      "status": "NOT_STARTED",
+      "created_at": "2026-12-23",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [
+        "MEMO-W16-103",
+        "MEMO-W16-104"
+      ],
+      "blocked_by": [],
+      "blocks": [],
+      "acceptance_criteria": [
+        "Compiler and independent full source, native, character, copy, visual and phone gates",
+        "Individual Commissioner render approval with no batch authorization",
+        "Final reader assembly and independent formal release approval/custody"
+      ],
+      "evidence": [],
+      "source_authority": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "next_action": "HELD explicitly by Commissioner. No image generation/release until separately authorized and preceding gates close.",
+      "aliases": [
+        "round 2 render and release"
+      ],
+      "supersedes": [],
+      "superseded_by": null
     }
   ],
   "history": [
@@ -2526,6 +2744,46 @@
       "to": "WAITING_EXTERNAL",
       "source": "archive/publications/2026/week-15/ROUND1_READER_PRIVATE_CUSTODY_2026-12-23.json",
       "note": "Assembly and private archival complete for 33 delivery folios, preservation verified; no formal native qualification, release, benchmark promotion or merge."
+    },
+    {
+      "task_id": "MEMO-W16-101",
+      "at": "2026-12-23",
+      "event": "BOUNDED_SUMMIT_SOURCE_RECONCILED",
+      "to": "COMPLETE",
+      "source": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "note": "Bounded summit source deliverables complete; no repeat unless dependency changes. Continue at official gate 102 and provider finality 104."
+    },
+    {
+      "task_id": "MEMO-W16-102",
+      "at": "2026-12-23",
+      "event": "ROUND2_GATE_REGISTERED",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "note": "Obtain independently verified authorities; if scoped editorial exception chosen record separately without pretending official F12 draw. No rendering."
+    },
+    {
+      "task_id": "MEMO-W16-103",
+      "at": "2026-12-23",
+      "event": "ROUND2_GATE_REGISTERED",
+      "to": "NOT_STARTED",
+      "source": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "note": "Perform after authorized venue/contest disposition, no image generation without independent separate authorization."
+    },
+    {
+      "task_id": "MEMO-W16-104",
+      "at": "2026-12-23",
+      "event": "ROUND2_GATE_REGISTERED",
+      "to": "WAITING_EXTERNAL",
+      "source": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "note": "Refresh after final NFL inputs settle; no winner guess or score on a conditional folio."
+    },
+    {
+      "task_id": "MEMO-W16-105",
+      "at": "2026-12-23",
+      "event": "ROUND2_GATE_REGISTERED",
+      "to": "NOT_STARTED",
+      "source": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
+      "note": "HELD explicitly by Commissioner. No image generation/release until separately authorized and preceding gates close."
     }
   ]
 }
