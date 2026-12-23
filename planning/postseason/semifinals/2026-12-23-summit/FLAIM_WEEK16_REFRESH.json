@@ -143,7 +143,9 @@
       "winner_id": 6,
       "points": "136.92",
       "loser_id": 3,
-      "loser_points": "114.06"
+      "loser_points": "114.06",
+      "margin": "22.86",
+      "owner_lineage_verified": true
     },
     {
       "id": "G26",
@@ -192,5 +194,13 @@
     "new_leagues": 0,
     "post_refresh_session": "2026-12-23T20:16:31.397Z",
     "post_refresh_matchup_read": "UNCHANGED both bracket pairings, scores, projections and UNDECIDED; still no fixture IDs"
+  },
+  "historical_owner_lineage": {
+    "source": "Annual Flaim get_league_info 2015–2026; verified owner continuity for current identities",
+    "team3": "Jordan Hollingshead 2020–2026; 2019 title predates his ownership",
+    "team6": "Phillip Pitts 2015–2026; 2025 owner continuity verified",
+    "team8": "Austin Byars 2015–2026",
+    "team12": "Zach Wilson 2016–2026; 2015 team-slot title is not his",
+    "usage": "2025 W11 challenger reference uses verified team6 owner continuity only; no career H2H or title extrapolation"
   }
 }
