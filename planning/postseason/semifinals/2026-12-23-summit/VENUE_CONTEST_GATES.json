@@ -1,0 +1,161 @@
+{
+  "schema": "schemin.round2.venue_contest_gate.v1",
+  "date": "2026-12-23",
+  "status": "CANDIDATE_BINDINGS_AND_SCREENING_RESOLVED; OFFICIAL_DRAW_HELD",
+  "authority": "Commissioner requests summit, venue/contest gate resolution, flatplan/manuscript, no render. This record selects editorial working preferences only; no official F12 draw, active LOC or proof of authority.",
+  "source_pins": {
+    "foundation_commit": "e729ba7935feead9d31c67b595f0326322d41968",
+    "round1_checkpoint": "c9d12f028a0422b1bfa50f373a7778dc12f60d30",
+    "founder_f12": "planning/postseason/FOUNDER_INTERVIEW_II_DECISION_REGISTER_2026_11_19.md @ 2b2675f0790c01fe018159aa8aa1abb8e684afae",
+    "event_binding": "planning/postseason/visual/POSTSEASON_EVENT_BINDING_ACCEPTANCE_HANDOFF.md @ fe502d0cc472034b27ca61d8f4c4105a40220bbb",
+    "trust_verifier": "planning/postseason/postseason_trusted_evidence.mjs @ c8cb3857afc6c52bd43dfdc8dd6437fff04166a2",
+    "draw_engine": "planning/postseason/draw_championship_trials.mjs @ d28bbd42709cf7ee46c6bb2a2c0cdc02f1d4646c",
+    "atlas_crosswalk": "planning/postseason/ATLAS_GEOGRAPHY_RECONCILIATION_V2.proposal.json @ 489380844dca4412def1e3130cf505887d5762fc",
+    "topology": "planning/postseason/ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json @ 2edc3efcb8e50dba35f851a0a861c785680bffad",
+    "tech": "planning/postseason/ISLAND_WORLD_TECH_EXCEPTION_RATIFICATION_V1.md @ 954cb888ccc9af3afa0b4a849dbf7a1f3312d7dd",
+    "provider": "FLAIM_WEEK16_REFRESH.json"
+  },
+  "fixtures": [
+    {
+      "work_key": "ESPN:football:1417621:2026:16:8:12",
+      "provider_fixture_id": null,
+      "candidate_id": "CAND-POST-CROWN-STAIR",
+      "proposed_loc_id": "LOC-POST-CROWN-STAIR",
+      "active_location_id": null,
+      "architecture_blob": "904a652bd33c176c7db985e8819119fca16991f1",
+      "plan_blob": "738be18e770fb34a9be923397dfcd53acc8dd7eb",
+      "source_path": "planning/postseason/architecture/CROWN_STAIR.architecture.proposal.json",
+      "challenge_review": [
+        {
+          "id": "OBST-01-06",
+          "name": "Crown Wrestling Ladder",
+          "status": "PREFERRED_EDITORIAL_CONDITIONAL",
+          "why": "Existing melee_ring and three-level protected contact stages best answer combat-first brief; weapon interface/neutral compatibility must be approved."
+        },
+        {
+          "id": "OBST-08-09",
+          "name": "Crown Stair Gauntlet",
+          "status": "FALLBACK_ADVISORY",
+          "why": "Atlas-favored equal ascents and level counter stations; preserve geometry, actual rigs/fall protection held."
+        },
+        {
+          "id": "OBST-07-03",
+          "name": "Tower of Counterweights",
+          "status": "DEFERRED_ADVISORY",
+          "why": "Structural rig inspection and historic-load separation; less direct combat."
+        },
+        {
+          "id": "OBST-03-06",
+          "name": "Sled Drag Dash",
+          "status": "DEFERRED_ADVISORY",
+          "why": "VEHICLE risk classification and equivalent apparatus inspection unresolved; not a fit for continuous duel."
+        }
+      ],
+      "contact_features": [
+        "MID_LEVEL_COURT",
+        "UPPER_SCORING_LANDING",
+        "CREST_COURT"
+      ],
+      "no_contact": [
+        "PARALLEL_STAIR_LANES",
+        "stair edges",
+        "public/official paths"
+      ],
+      "route_handles": [
+        "CAND-ISL-EDGE-012",
+        "CAND-ISL-EDGE-023",
+        "CAND-ISL-EDGE-032"
+      ],
+      "audience": "PUBLIC_ARCADE / FLANK_GALLERY / RESULT_COURT; candidate only, no live traversal",
+      "officials": "PROTECTED_JUDGE_PLATFORM; RECOVERY_BAY separate",
+      "camera_packets": [
+        "CS-ESTABLISH-01",
+        "CS-INTERIOR-02",
+        "CS-HISTORY-03",
+        "CS-TRIAL-04",
+        "CS-FINISH-05"
+      ],
+      "persistent_trace_candidate": "Removable dated ceremonial record plate set in public HISTORY_RECESS after certified outcome, no original masonry damage."
+    },
+    {
+      "work_key": "ESPN:football:1417621:2026:16:3:6",
+      "provider_fixture_id": null,
+      "candidate_id": "CAND-POST-GROVE",
+      "proposed_loc_id": "LOC-POST-GROVE-STANDARDS",
+      "active_location_id": null,
+      "architecture_blob": "4e473a5a26c78dd39afe5b03531e5433198f24c3",
+      "plan_blob": "7fe927ae19fe27fd35cba5a5d0d8ddaa1fe59e59",
+      "source_path": "planning/postseason/architecture/GROVE_STANDARDS.architecture.proposal.json",
+      "challenge_review": [
+        {
+          "id": "OBST-05-04",
+          "name": "Midnight Flag Heist",
+          "status": "PREFERRED_EDITORIAL_CONDITIONAL",
+          "why": "Equivalent bounded routes and marker objective plus level protected contact court; name not actual night or theft, dusk visibility and melee interface require clearance."
+        },
+        {
+          "id": "OBST-11-07",
+          "name": "Hidden Standards",
+          "status": "FALLBACK_ADVISORY",
+          "why": "Atlas-favored equal clues, no new gear/tech; convert optional contact to approved level stages only."
+        },
+        {
+          "id": "OBST-08-06",
+          "name": "Logwalk Exchange",
+          "status": "DEFERRED_ADVISORY",
+          "why": "Rated replacement balance structures and fall protection unresolved; no root/stair or balance combat."
+        },
+        {
+          "id": "OBST-12-09",
+          "name": "Paintball Puzzle",
+          "status": "DEFERRED_ADVISORY",
+          "why": "Modern marking technology not ratified; not appropriate for melee-focused edition."
+        }
+      ],
+      "contact_features": [
+        "SHELTERED_MARKER_TERRACE",
+        "STANDARD_CLEARING"
+      ],
+      "no_contact": [
+        "OUTER_FOREST_LANES",
+        "ROOT_EXCLUSION_EDGE",
+        "FOREST_EDGE_BOUNDARY",
+        "partitions"
+      ],
+      "route_handles": [
+        "CAND-ISL-EDGE-013",
+        "CAND-ISL-EDGE-024",
+        "CAND-ISL-EDGE-033"
+      ],
+      "audience": "PUBLIC_PATH / STONE_SPECTATOR_PATH / CANOPY_RING / RESULT_GLADE; planning-only",
+      "officials": "MARSHAL_STATION; RECOVERY_BAY separate",
+      "camera_packets": [
+        "GS-ESTABLISH-01",
+        "GS-INTERIOR-02",
+        "GS-HISTORY-03",
+        "GS-TRIAL-04",
+        "GS-FINISH-05"
+      ],
+      "persistent_trace_candidate": "Archive replaceable dated cloth marker at public HISTORY_RECESS/result glade; no roots or living tree damage."
+    }
+  ],
+  "gate_states": {
+    "fresh_flaim_bracket": "PASS_WINNERS_BRACKET_PAIRINGS_NO_FINALS",
+    "candidate_venue_source_binding": "PASS_SOURCE_ONLY",
+    "challenge_shortlist_review": "PASS_EDITORIAL_RECOMMENDATION_ONLY",
+    "active_loc_authority": "HELD",
+    "neutral_route_and_physical_compatibility": "HELD",
+    "official_fixture_id": "UNAVAILABLE_FROM_FLAIM",
+    "signed_ATLAS_WORLD_TECH_eligible_pool": "HELD_MISSING",
+    "independent_precommit_receipt": "HELD_MISSING",
+    "official_draw_selected": null,
+    "clue_and_weapon_compatibility": "HELD",
+    "provider_finality": "UNDECIDED",
+    "native_renderer": "HELD",
+    "rendering": "HELD"
+  },
+  "next_action": "Acquire independent provider fixture IDs and signed pool/precommit from enrolled role-specific custodians before official draw. If Commissioner wants to waive F12 for editorial fiction only, record a separate explicit current-dated exception. No self-attestation, invented IDs, retroactive draw, or inferred win. Manuscripts remain conditional and modular; four alternative contest interfaces stay separate.",
+  "environment": "Fictional Christmas cold sea mist, visible breath, progressively darker indigo/evergreen palette, no snow or real weather forecast asserted; inspected safe footing, no assumed saturated ground or unratified lighting. Seasonal removable decor not yet active world state.",
+  "render_authorized": false,
+  "release_eligible": false
+}

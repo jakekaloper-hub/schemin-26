@@ -1,0 +1,92 @@
+{
+  "schema": "schemin.w15.2.p003_experimental_generation_receipt.v1",
+  "source_commit": "bdcda43344c67981d8bb67fff3cb2745a6add48d",
+  "date": "2026-12-20",
+  "treatment_id": "P003",
+  "scope": "ONE COMMISSIONER-AUTHORIZED NONPRODUCTION EXPERIMENT, outside formal release/render qualification. No policy change or additional submission.",
+  "authorization_verbatim": "Authorized. /bullpen resume — proceed with one experimental P003 generation using the exact approved character reference, follow Memo OS quality checks, and keep both victory scenarios open.",
+  "attempt_count": 1,
+  "tool": "image_gen.imagegen",
+  "input": {
+    "prompt_path": "P003_EXPERIMENTAL_PROMPT_2026-12-20.txt",
+    "prompt_sha256": "5cfd0b1987d3dbd7129854e72c1738bc4c98fc080c316d18e3296beb8e62c5d8",
+    "reference_asset_id": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+    "reference_repository_path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+    "reference_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "reference_git_blob_sha": "aa7e51ab08a31e6595c9c19d5eab67fb107d8dda",
+    "reference_local_pre_submit_sha256_verified": true,
+    "reference_path_supplied_to_tool": true,
+    "transparent_background": false,
+    "requested_png_dimensions": [
+      1080,
+      1920
+    ],
+    "provider_explicit_size_parameter": null,
+    "provider_mounted_sha256": null,
+    "provider_attachment_receipt": null,
+    "provider_deterministic_subject_binding_receipt": null
+  },
+  "raw_result": {
+    "path": "W15_2_P003_EXPERIMENTAL_RAW_2026-12-20.png",
+    "host_output_basename": "exec-9fdd70e6-39b1-41b6-88d5-7727bf0e1b31.png",
+    "size_bytes": 2435567,
+    "sha256": "286109b41afd131489b31c95624d9bdc5ddf38c3b065e44257b87592ae085b2a",
+    "git_blob_sha": "9b924ab8399788ae974f17aaf1337875ff5f3c23",
+    "format": "PNG",
+    "mode": "RGB",
+    "dimensions": [
+      916,
+      1717
+    ],
+    "raw_unmodified": true,
+    "native_geometry_pass": false,
+    "generation_success": true
+  },
+  "coordinator_review": {
+    "native_1080x1920": "FAIL",
+    "copy_visual_review": "PASS_AS_VISUALLY_TRANSCRIBED; OCR misreads stylized top type; visually all exact copy is readable.",
+    "390px_view": "PASS_VISUAL_LEGIBILITY_ONLY; 390×731 view-only thumbnail; not delivered/production asset.",
+    "safe_margin": "FAIL / title approaches edge, below scaled 72px intent",
+    "character_primary_visual_anchor": "PASS_ADVISORY: black hood/cloak, armor, prominent gold belt, gold eyes, burgers, sword, key, six pawns. No crown or extra character.",
+    "gesture": "FAIL: downward-pointing index finger rather than thumb-down.",
+    "miniature_pillory": "FAIL: empty tabletop model appears closed/stock-like, not visibly open as specified.",
+    "role_world_tech": "PASS_VISUAL_SCOPE: no actual sightline, screen, body restraint, active ingress, command enactment or additional person.",
+    "result_scope": "PASS: text #1 BYE is descriptive, no quarterfinal winner or score displayed.",
+    "formal_C1": "NOT_PROVEN; no deterministic mounted-byte/subject binding receipt and native output fails.",
+    "technical_acceptance": false,
+    "publication_fidelity": false
+  },
+  "fantasy_truth_at_review": {
+    "time_et": "2026-12-20 11:38 ET (observation window)",
+    "source": "ESPN via Flaim league 1417621 week 15 fresh seven fixture rows",
+    "winners": [
+      "UNDECIDED",
+      "UNDECIDED",
+      "UNDECIDED",
+      "UNDECIDED",
+      "UNDECIDED",
+      "UNDECIDED",
+      "UNDECIDED"
+    ],
+    "hmb_current_points": 49.28,
+    "certified_winners": null,
+    "certified_losers": null,
+    "all_six_victory_scenarios_open": true,
+    "all_eight_combinations_open": true,
+    "P032_selection": null
+  },
+  "production_status": "EXPERIMENT_COMPLETED_REJECTED_FOR_NATIVE_PRODUCTION",
+  "production_gate": "PROVIDER_CAPABILITY_BLOCKED; exact native geometry failed; do not resize/crop, relabel as native, rerender or submit additional folios.",
+  "actual_production_artifact": null,
+  "actual_mount_receipt": null,
+  "active_generation_queue": [],
+  "release_authorized": false,
+  "next_action": "Preserve raw test as experimental evidence. Obtain a verified capable renderer or explicitly approved revised experimental scope; address thumb-down and open miniature prop / copy safe margin; formal scoped FACT_LOCK, C1 and native acceptance remain required. Do not claim completion of MEMO-W15-211 or select outcome branches.",
+  "independent_qa": {
+    "source": "planning/postseason/quarterfinals/experimental/P003/W15_2_P003_INDEPENDENT_EXPERIMENTAL_RASTER_QA_2026-12-20.json",
+    "pass": 9,
+    "fail": 4,
+    "not_proven": 3,
+    "outcome": "REJECT_FOR_PRODUCTION_CONSISTENT_WITH_USER_EXPERIMENTAL_SCOPE"
+  }
+}

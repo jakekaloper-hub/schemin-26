@@ -1,0 +1,73 @@
+{
+  "reader": "P033",
+  "treatment": "P035-R2-GROVE-TEASER",
+  "status": "candidate_for_commissioner_approval_final_folio_not_release",
+  "title": "The Humble Pretender and the Points King",
+  "prior_reader": {
+    "folio": "P032",
+    "rd1_filename": "Crown Stair playoff preview.png",
+    "rd1_native_sha256": "485f306dad544d5ded985012558a0f06777ab44a8cd9ad3818708bee4956a8f2"
+  },
+  "venue_candidate": "CAND-POST-GROVE",
+  "scope": "Editorial preview only; no promoted venue, actual arrival, or outcome",
+  "drawing_source": {
+    "blob": "3d5417bea92cabed7c878cada24e997bd7142d0b",
+    "sha256": "3212680a659822933ac03ca593b84b7c8ad9bcc4df6ee7f1908a9a60f1e447c9"
+  },
+  "reference_sha256": [
+    "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+    "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+    "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+    "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+  ],
+  "fixture": {
+    "home": "#2 Slob on my Dobb",
+    "away": "#3 Three Dreaded Snake",
+    "outcome": "UNDECIDED (preview)"
+  },
+  "data_source": "Flaim ESPN league 2024 weeks 1–14, 2025 weeks 1–14, 2026 weeks 1–14; standings and ownership 2015–2026 checked 2026-12-23",
+  "historical": [
+    {
+      "year": 2024,
+      "week": 3,
+      "hollingshead": 88.02,
+      "pitts": 96.78
+    },
+    {
+      "year": 2025,
+      "week": 11,
+      "hollingshead": 114.06,
+      "pitts": 136.92
+    },
+    {
+      "year": 2026,
+      "week": 9,
+      "hollingshead": 165.66,
+      "pitts": 159.56
+    }
+  ],
+  "regular_season": {
+    "hollingshead_pf": 2261.71,
+    "pitts_pf": 1864.54,
+    "gap": 397.17,
+    "week9_margin": 6.1,
+    "pf_leader_title_count": "1 of 11, 2015–2025",
+    "hollingshead_2025_record": "4–10",
+    "pitts_2023_record": "1–13"
+  },
+  "editorial_notes": "No individual career championship claims due to conflict between older character card and provider ownership/outcomes. No fabricated quotations. Character and darker template retained.",
+  "qa": {
+    "independent": "PASS three shots, grove protected roots and standards, equal detached portraits, correct three heads, Ole Miss armor, handlebar moustache, trident and scores, all historical manuscript and PF stats, no outcome",
+    "native": "916x1717",
+    "export": "1080x1920 proportional width scaling, north-aligned crop of only ~104 pixels of decorative lower foliage; all text and important imagery retained, no stretch or bars",
+    "final_visual_review": "PASS"
+  },
+  "artifact": {
+    "filename": "Schemin-26-Round-1-Reader-P033-Humble-Pretender-and-Points-King-1080x1920.png",
+    "native_sha256": "29cee3bd3be01397d6bd98f412268c09fb52607b74337a12cd43a4369b04b783",
+    "export_sha256": "deec3d297dc5377800454ec51cd94d57b42b257a30683ef9331dddbb84a7692e",
+    "bytes": 3105114,
+    "library_id": "libfile_fde3_f-70df4af483d081919e8f681f2cf7b90e_2eee84e7ff348191b640e7e89e21c377"
+  },
+  "next": "No additional rendering, final assembly pending commissioner approval and Rd1 reconciliation"
+}

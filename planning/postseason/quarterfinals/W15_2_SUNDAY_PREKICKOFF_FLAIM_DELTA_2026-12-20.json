@@ -1,0 +1,1161 @@
+{
+  "schema": "W15_2_PREKICKOFF_FLAIM_DELTA_V1",
+  "baseline_commit": "5004e638d59e88514ca017237d4ee624e6d1a30d",
+  "baseline_snapshot": "2026-12-20T10:55:47-05:00",
+  "observed_window_et": "2026-12-20 11:11 ET (local session clock; provider responses do not have per-record timestamps)",
+  "source": "Flaim read-only ESPN fantasy football league 1417621, season 2026, matchup period 15; fresh summary plus seven player-detail selections covering all 12 teams",
+  "all_matchup_winner_markers": "UNDECIDED",
+  "result_certified": false,
+  "notes": [
+    "No completed-score change for any of 12 teams; 10 active lineup slots each. No matchup outcome or win odds inferred.",
+    "Tyler Allgeier now appears at FLEX instead of Harrison Wallace III in Three Dreaded Snake's observed roster; retrieved total projection increases, no points from swap as observed.",
+    "Provider total projections are retrieval-time values, not guaranteed finals or historical pregame projections.",
+    "No new availability verification or NFL performance claimed. No newly completed games or correction inferred solely from score stability."
+  ],
+  "deltas": [
+    {
+      "teamId": 8,
+      "team": "His Majesty's Blood",
+      "score": 49.28,
+      "projection": 160.72514392,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 12,
+      "team": "Dr. Duckhook",
+      "score": 34.1,
+      "projection": 164.09417577,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 11,
+      "team": "Seven Deadly Chins",
+      "score": 28.3,
+      "projection": 156.89626606,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 6,
+      "team": "Three Dreaded Snake",
+      "score": 74.44,
+      "projection": 157.26536234,
+      "added": [
+        {
+          "id": "4373626",
+          "name": "Tyler Allgeier",
+          "slot": "FLEX",
+          "points": 0,
+          "projection": 13.25
+        }
+      ],
+      "removed": [
+        {
+          "name": "Harrison Wallace III",
+          "projection": 9.39,
+          "slot": "FLEX"
+        }
+      ],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 3.87
+    },
+    {
+      "teamId": 5,
+      "team": "D0nkey K0ng",
+      "score": 4,
+      "projection": 133.02318857,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 3,
+      "team": "Slob on my Dobb",
+      "score": 73.94,
+      "projection": 198.1662686,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 2,
+      "team": "Red Leopards",
+      "score": 10.8,
+      "projection": 143.54278762,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 7,
+      "team": "The Chili Cheesers ",
+      "score": 0,
+      "projection": 146.2820596,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 9,
+      "team": "El Niño",
+      "score": 31.1,
+      "projection": 134.6868066,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 4,
+      "team": "The LLC",
+      "score": 40.1,
+      "projection": 161.30726805,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 10,
+      "team": "Mud Dogs",
+      "score": 25.8,
+      "projection": 112.40357058,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    },
+    {
+      "teamId": 1,
+      "team": "ObiWan Jacoby",
+      "score": 9.6,
+      "projection": 129.22458291,
+      "added": [],
+      "removed": [],
+      "slotCount": 10,
+      "changedPoints": false,
+      "projectionDelta": 0
+    }
+  ],
+  "matchups": [
+    {
+      "selector": "8",
+      "ok": true,
+      "matchups": [
+        {
+          "winner": "UNDECIDED",
+          "bracket": "WINNERS_BRACKET",
+          "home": {
+            "teamId": 8,
+            "currentPoints": 49.28,
+            "projection": 160.72514392,
+            "players": [
+              {
+                "id": "4430878",
+                "name": "Jaxon Smith-Njigba",
+                "slot": "WR/TE",
+                "points": 17.5,
+                "projection": 21.65
+              },
+              {
+                "id": "4426388",
+                "name": "Jameson Williams",
+                "slot": "WR",
+                "points": 0,
+                "projection": 12.48
+              },
+              {
+                "id": "4241416",
+                "name": "Chuba Hubbard",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 24.47
+              },
+              {
+                "id": "4871023",
+                "name": "Carnell Tate",
+                "slot": "WR",
+                "points": 0,
+                "projection": 17.27
+              },
+              {
+                "id": "4430539",
+                "name": "Brenton Strange",
+                "slot": "TE",
+                "points": 0,
+                "projection": 6.31
+              },
+              {
+                "id": "-16016",
+                "name": "Vikings D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 8.94
+              },
+              {
+                "id": "3042519",
+                "name": "Aaron Jones Sr.",
+                "slot": "RB",
+                "points": 0,
+                "projection": 11.44
+              },
+              {
+                "id": "4702555",
+                "name": "Jonah Coleman",
+                "slot": "RB",
+                "points": 0,
+                "projection": 20.59
+              },
+              {
+                "id": "4686361",
+                "name": "Cam Little",
+                "slot": "K",
+                "points": 0,
+                "projection": 9.95
+              },
+              {
+                "id": "4361741",
+                "name": "Brock Purdy",
+                "slot": "QB",
+                "points": 31.78,
+                "projection": 29.28
+              }
+            ]
+          },
+          "away": null
+        }
+      ]
+    },
+    {
+      "selector": "12",
+      "ok": true,
+      "matchups": [
+        {
+          "winner": "UNDECIDED",
+          "bracket": "WINNERS_BRACKET",
+          "home": {
+            "teamId": 12,
+            "currentPoints": 34.1,
+            "projection": 164.09417577,
+            "players": [
+              {
+                "id": "4429795",
+                "name": "Jahmyr Gibbs",
+                "slot": "RB",
+                "points": 0,
+                "projection": 25.33
+              },
+              {
+                "id": "4569173",
+                "name": "Rhamondre Stevenson",
+                "slot": "RB",
+                "points": 0,
+                "projection": 13.94
+              },
+              {
+                "id": "4701936",
+                "name": "Matthew Golden",
+                "slot": "WR",
+                "points": 0,
+                "projection": 18.42
+              },
+              {
+                "id": "4429205",
+                "name": "Jordan Addison",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 9.25
+              },
+              {
+                "id": "4373678",
+                "name": "Khalil Shakir",
+                "slot": "WR",
+                "points": 26.1,
+                "projection": 11.73
+              },
+              {
+                "id": "4361370",
+                "name": "Chris Olave",
+                "slot": "WR/TE",
+                "points": 0,
+                "projection": 15.01
+              },
+              {
+                "id": "3917232",
+                "name": "Tyler Bass",
+                "slot": "K",
+                "points": 8,
+                "projection": 9.62
+              },
+              {
+                "id": "-16027",
+                "name": "Buccaneers D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 12.25
+              },
+              {
+                "id": "15847",
+                "name": "Travis Kelce",
+                "slot": "TE",
+                "points": 0,
+                "projection": 11.77
+              },
+              {
+                "id": "4429084",
+                "name": "Anthony Richardson Sr.",
+                "slot": "QB",
+                "points": 0,
+                "projection": 24.01
+              }
+            ]
+          },
+          "away": {
+            "teamId": 11,
+            "currentPoints": 28.3,
+            "projection": 156.89626606,
+            "players": [
+              {
+                "id": "4262921",
+                "name": "Justin Jefferson",
+                "slot": "WR",
+                "points": 0,
+                "projection": 20.75
+              },
+              {
+                "id": "4259545",
+                "name": "D'Andre Swift",
+                "slot": "RB",
+                "points": 17.4,
+                "projection": 15.53
+              },
+              {
+                "id": "4569987",
+                "name": "Jaylen Warren",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 17.85
+              },
+              {
+                "id": "4567750",
+                "name": "Emeka Egbuka",
+                "slot": "WR",
+                "points": 0,
+                "projection": 12.04
+              },
+              {
+                "id": "3139477",
+                "name": "Patrick Mahomes",
+                "slot": "QB",
+                "points": 0,
+                "projection": 22.98
+              },
+              {
+                "id": "4431459",
+                "name": "Tyler Warren",
+                "slot": "TE",
+                "points": 0,
+                "projection": 10.32
+              },
+              {
+                "id": "4429096",
+                "name": "Blake Corum",
+                "slot": "RB",
+                "points": 0,
+                "projection": 21.75
+              },
+              {
+                "id": "-16026",
+                "name": "Seahawks D/ST",
+                "slot": "D/ST",
+                "points": 10.899999999999999,
+                "projection": 13.96
+              },
+              {
+                "id": "4600981",
+                "name": "Pat Bryant",
+                "slot": "WR/TE",
+                "points": 0,
+                "projection": 11.81
+              },
+              {
+                "id": "5081335",
+                "name": "Drew Stevens",
+                "slot": "K",
+                "points": 0,
+                "projection": 11.1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "selector": "6",
+      "ok": true,
+      "matchups": [
+        {
+          "winner": "UNDECIDED",
+          "bracket": "WINNERS_BRACKET",
+          "home": {
+            "teamId": 6,
+            "currentPoints": 74.44,
+            "projection": 157.26536234,
+            "players": [
+              {
+                "id": "4361579",
+                "name": "Javonte Williams",
+                "slot": "RB",
+                "points": 0,
+                "projection": 17.68
+              },
+              {
+                "id": "4431611",
+                "name": "Caleb Williams",
+                "slot": "QB",
+                "points": 36.040000000000006,
+                "projection": 20.76
+              },
+              {
+                "id": "4036133",
+                "name": "T.J. Hockenson",
+                "slot": "TE",
+                "points": 0,
+                "projection": 11.73
+              },
+              {
+                "id": "4685278",
+                "name": "Luther Burden III",
+                "slot": "WR",
+                "points": 21.200000000000003,
+                "projection": 12.6
+              },
+              {
+                "id": "-16025",
+                "name": "49ers D/ST",
+                "slot": "D/ST",
+                "points": 12.9,
+                "projection": 13.3
+              },
+              {
+                "id": "4882093",
+                "name": "Bhayshul Tuten",
+                "slot": "RB",
+                "points": 0,
+                "projection": 16.68
+              },
+              {
+                "id": "4870653",
+                "name": "KC Concepcion",
+                "slot": "WR/TE",
+                "points": 0,
+                "projection": 13.69
+              },
+              {
+                "id": "4612826",
+                "name": "Ladd McConkey",
+                "slot": "WR",
+                "points": 4.300000000000001,
+                "projection": 12.96
+              },
+              {
+                "id": "4373626",
+                "name": "Tyler Allgeier",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 13.25
+              },
+              {
+                "id": "15683",
+                "name": "Justin Tucker",
+                "slot": "K",
+                "points": 0,
+                "projection": 9.79
+              }
+            ]
+          },
+          "away": {
+            "teamId": 5,
+            "currentPoints": 4,
+            "projection": 133.02318857,
+            "players": [
+              {
+                "id": "4430807",
+                "name": "Bijan Robinson",
+                "slot": "RB",
+                "points": 0,
+                "projection": 21.4
+              },
+              {
+                "id": "4361307",
+                "name": "Trey McBride",
+                "slot": "WR/TE",
+                "points": 0,
+                "projection": 15.4
+              },
+              {
+                "id": "4427366",
+                "name": "Breece Hall",
+                "slot": "RB",
+                "points": 0,
+                "projection": 15.28
+              },
+              {
+                "id": "4047650",
+                "name": "DK Metcalf",
+                "slot": "WR",
+                "points": 0,
+                "projection": 11.68
+              },
+              {
+                "id": "-16012",
+                "name": "Chiefs D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 13.04
+              },
+              {
+                "id": "4686422",
+                "name": "Xavier Hutchinson",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 8.12
+              },
+              {
+                "id": "4832800",
+                "name": "Denzel Boston",
+                "slot": "WR",
+                "points": 0,
+                "projection": 11.11
+              },
+              {
+                "id": "4426338",
+                "name": "Bo Nix",
+                "slot": "QB",
+                "points": 0,
+                "projection": 23.69
+              },
+              {
+                "id": "17427",
+                "name": "Cairo Santos",
+                "slot": "K",
+                "points": 4,
+                "projection": 9.62
+              },
+              {
+                "id": "4243331",
+                "name": "Cade Otton",
+                "slot": "TE",
+                "points": 0,
+                "projection": 9.32
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "selector": "3",
+      "ok": true,
+      "matchups": [
+        {
+          "winner": "UNDECIDED",
+          "bracket": "WINNERS_BRACKET",
+          "home": {
+            "teamId": 3,
+            "currentPoints": 73.94,
+            "projection": 198.1662686,
+            "players": [
+              {
+                "id": "3117251",
+                "name": "Christian McCaffrey",
+                "slot": "RB",
+                "points": 32.7,
+                "projection": 23.33
+              },
+              {
+                "id": "4241389",
+                "name": "CeeDee Lamb",
+                "slot": "WR",
+                "points": 0,
+                "projection": 20.8
+              },
+              {
+                "id": "3918298",
+                "name": "Josh Allen",
+                "slot": "QB",
+                "points": 41.24,
+                "projection": 25.97
+              },
+              {
+                "id": "4685472",
+                "name": "Tetairoa McMillan",
+                "slot": "WR/TE",
+                "points": 0,
+                "projection": 15.02
+              },
+              {
+                "id": "5083076",
+                "name": "Harold Fannin Jr.",
+                "slot": "TE",
+                "points": 0,
+                "projection": 12.02
+              },
+              {
+                "id": "4047365",
+                "name": "Josh Jacobs",
+                "slot": "RB",
+                "points": 0,
+                "projection": 19.77
+              },
+              {
+                "id": "-16007",
+                "name": "Broncos D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 12
+              },
+              {
+                "id": "4426502",
+                "name": "Drake London",
+                "slot": "WR",
+                "points": 0,
+                "projection": 15.36
+              },
+              {
+                "id": "4869461",
+                "name": "Trey Smack",
+                "slot": "K",
+                "points": 0,
+                "projection": 9.8
+              },
+              {
+                "id": "4430871",
+                "name": "Sean Tucker",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 19.47
+              }
+            ]
+          },
+          "away": {
+            "teamId": 2,
+            "currentPoints": 10.8,
+            "projection": 143.54278762,
+            "players": [
+              {
+                "id": "4362628",
+                "name": "Ja'Marr Chase",
+                "slot": "WR",
+                "points": 0,
+                "projection": 22.02
+              },
+              {
+                "id": "4429615",
+                "name": "Zay Flowers",
+                "slot": "WR/TE",
+                "points": 0,
+                "projection": 14.37
+              },
+              {
+                "id": "3916148",
+                "name": "Tony Pollard",
+                "slot": "RB",
+                "points": 0,
+                "projection": 22.88
+              },
+              {
+                "id": "4385690",
+                "name": "Dalton Kincaid",
+                "slot": "TE",
+                "points": 1.6,
+                "projection": 7.85
+              },
+              {
+                "id": "4426385",
+                "name": "Zach Charbonnet",
+                "slot": "RB",
+                "points": 9.2,
+                "projection": 22.5
+              },
+              {
+                "id": "4430737",
+                "name": "Kyren Williams",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 15.55
+              },
+              {
+                "id": "4571557",
+                "name": "Spencer Shrader",
+                "slot": "K",
+                "points": 0,
+                "projection": 11.81
+              },
+              {
+                "id": "4695883",
+                "name": "Jalen Coker",
+                "slot": "WR",
+                "points": 0,
+                "projection": 13.04
+              },
+              {
+                "id": "4685720",
+                "name": "Bryce Young",
+                "slot": "QB",
+                "points": 0,
+                "projection": 21.33
+              },
+              {
+                "id": "-16020",
+                "name": "Jets D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 11.75
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "selector": "7",
+      "ok": true,
+      "matchups": [
+        {
+          "winner": "UNDECIDED",
+          "bracket": "LOSERS_CONSOLATION_LADDER",
+          "home": {
+            "teamId": 7,
+            "currentPoints": 0,
+            "projection": 146.2820596,
+            "players": [
+              {
+                "id": "4374302",
+                "name": "Amon-Ra St. Brown",
+                "slot": "WR",
+                "points": 0,
+                "projection": 17.92
+              },
+              {
+                "id": "4595348",
+                "name": "Malik Nabers",
+                "slot": "WR",
+                "points": 0,
+                "projection": 13.91
+              },
+              {
+                "id": "4696981",
+                "name": "Cam Skattebo",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 11.41
+              },
+              {
+                "id": "4248528",
+                "name": "Christian Watson",
+                "slot": "WR/TE",
+                "points": 0,
+                "projection": 16.96
+              },
+              {
+                "id": "4432665",
+                "name": "Brock Bowers",
+                "slot": "TE",
+                "points": 0,
+                "projection": 13.65
+              },
+              {
+                "id": "-16023",
+                "name": "Steelers D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 12.09
+              },
+              {
+                "id": "5081397",
+                "name": "Dylan Sampson",
+                "slot": "RB",
+                "points": 0,
+                "projection": 12.36
+              },
+              {
+                "id": "4568490",
+                "name": "RJ Harvey",
+                "slot": "RB",
+                "points": 0,
+                "projection": 12.53
+              },
+              {
+                "id": "4688380",
+                "name": "Cam Ward",
+                "slot": "QB",
+                "points": 0,
+                "projection": 21.89
+              },
+              {
+                "id": "3124679",
+                "name": "Jason Sanders",
+                "slot": "K",
+                "points": 0,
+                "projection": 13.56
+              }
+            ]
+          },
+          "away": {
+            "teamId": 9,
+            "currentPoints": 31.1,
+            "projection": 134.6868066,
+            "players": [
+              {
+                "id": "4379399",
+                "name": "James Cook III",
+                "slot": "RB",
+                "points": 14.5,
+                "projection": 20.45
+              },
+              {
+                "id": "4362238",
+                "name": "Chase Brown",
+                "slot": "RB",
+                "points": 0,
+                "projection": 16.66
+              },
+              {
+                "id": "4426354",
+                "name": "George Pickens",
+                "slot": "WR",
+                "points": 0,
+                "projection": 14.22
+              },
+              {
+                "id": "4239993",
+                "name": "Tee Higgins",
+                "slot": "WR",
+                "points": 0,
+                "projection": 15.27
+              },
+              {
+                "id": "16737",
+                "name": "Mike Evans",
+                "slot": "FLEX",
+                "points": 16.6,
+                "projection": 14.67
+              },
+              {
+                "id": "4258173",
+                "name": "Nico Collins",
+                "slot": "WR/TE",
+                "points": 0,
+                "projection": 12.22
+              },
+              {
+                "id": "2971573",
+                "name": "Ka'imi Fairbairn",
+                "slot": "K",
+                "points": 0,
+                "projection": 10.52
+              },
+              {
+                "id": "14880",
+                "name": "Kirk Cousins",
+                "slot": "QB",
+                "points": 0,
+                "projection": 18.27
+              },
+              {
+                "id": "-16018",
+                "name": "Saints D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 8.2
+              },
+              {
+                "id": "4242557",
+                "name": "Colby Parkinson",
+                "slot": "TE",
+                "points": 0,
+                "projection": 8.23
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "selector": "4",
+      "ok": true,
+      "matchups": [
+        {
+          "winner": "UNDECIDED",
+          "bracket": "LOSERS_CONSOLATION_LADDER",
+          "home": {
+            "teamId": 4,
+            "currentPoints": 40.1,
+            "projection": 161.30726805,
+            "players": [
+              {
+                "id": "4242335",
+                "name": "Jonathan Taylor",
+                "slot": "RB",
+                "points": 0,
+                "projection": 22.65
+              },
+              {
+                "id": "4685382",
+                "name": "Omarion Hampton",
+                "slot": "RB",
+                "points": 9.8,
+                "projection": 13.57
+              },
+              {
+                "id": "4239996",
+                "name": "Travis Etienne Jr.",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 14.33
+              },
+              {
+                "id": "4569618",
+                "name": "Garrett Wilson",
+                "slot": "WR",
+                "points": 0,
+                "projection": 13.46
+              },
+              {
+                "id": "3915416",
+                "name": "DJ Moore",
+                "slot": "WR",
+                "points": 30.3,
+                "projection": 13.28
+              },
+              {
+                "id": "4432620",
+                "name": "Parker Washington",
+                "slot": "WR/TE",
+                "points": 0,
+                "projection": 14.89
+              },
+              {
+                "id": "3915511",
+                "name": "Joe Burrow",
+                "slot": "QB",
+                "points": 0,
+                "projection": 27.47
+              },
+              {
+                "id": "4361050",
+                "name": "Isaiah Likely",
+                "slot": "TE",
+                "points": 0,
+                "projection": 12.61
+              },
+              {
+                "id": "-16029",
+                "name": "Panthers D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 7.02
+              },
+              {
+                "id": "4689936",
+                "name": "Jake Bates",
+                "slot": "K",
+                "points": 0,
+                "projection": 8.77
+              }
+            ]
+          },
+          "away": {
+            "teamId": 10,
+            "currentPoints": 25.8,
+            "projection": 112.40357058,
+            "players": [
+              {
+                "id": "3929630",
+                "name": "Saquon Barkley",
+                "slot": "RB",
+                "points": 8.700000000000001,
+                "projection": 9.81
+              },
+              {
+                "id": "4890973",
+                "name": "Ashton Jeanty",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 16.64
+              },
+              {
+                "id": "4430027",
+                "name": "Sam LaPorta",
+                "slot": "TE",
+                "points": 0,
+                "projection": 9.63
+              },
+              {
+                "id": "3040151",
+                "name": "George Kittle",
+                "slot": "WR/TE",
+                "points": 13.8,
+                "projection": 14.31
+              },
+              {
+                "id": "3916433",
+                "name": "Jakobi Meyers",
+                "slot": "WR",
+                "points": 0,
+                "projection": 9.36
+              },
+              {
+                "id": "3046779",
+                "name": "Jared Goff",
+                "slot": "QB",
+                "points": 0,
+                "projection": 18.71
+              },
+              {
+                "id": "4429059",
+                "name": "Woody Marks",
+                "slot": "RB",
+                "points": 0,
+                "projection": 10.29
+              },
+              {
+                "id": "15818",
+                "name": "Keenan Allen",
+                "slot": "WR",
+                "points": 3.3,
+                "projection": 7.59
+              },
+              {
+                "id": "-16005",
+                "name": "Browns D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 11.52
+              },
+              {
+                "id": "4567104",
+                "name": "Will Reichard",
+                "slot": "K",
+                "points": 0,
+                "projection": 10.46
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "selector": "1",
+      "ok": true,
+      "matchups": [
+        {
+          "winner": "UNDECIDED",
+          "bracket": "LOSERS_CONSOLATION_LADDER",
+          "home": {
+            "teamId": 1,
+            "currentPoints": 9.6,
+            "projection": 129.22458291,
+            "players": [
+              {
+                "id": "3043078",
+                "name": "Derrick Henry",
+                "slot": "RB",
+                "points": 0,
+                "projection": 15.46
+              },
+              {
+                "id": "4567048",
+                "name": "Kenneth Walker III",
+                "slot": "RB",
+                "points": 0,
+                "projection": 25.32
+              },
+              {
+                "id": "12483",
+                "name": "Matthew Stafford",
+                "slot": "QB",
+                "points": 0,
+                "projection": 19.91
+              },
+              {
+                "id": "3126486",
+                "name": "Deebo Samuel Sr.",
+                "slot": "WR/TE",
+                "points": 9.600000000000001,
+                "projection": 15.71
+              },
+              {
+                "id": "-16014",
+                "name": "Rams D/ST",
+                "slot": "D/ST",
+                "points": 0,
+                "projection": 9.32
+              },
+              {
+                "id": "4428331",
+                "name": "Rashee Rice",
+                "slot": "WR",
+                "points": 0,
+                "projection": 9.65
+              },
+              {
+                "id": "4575131",
+                "name": "Jacory Croskey-Merritt",
+                "slot": "FLEX",
+                "points": 0,
+                "projection": 15.52
+              },
+              {
+                "id": "3116164",
+                "name": "Mike Gesicki",
+                "slot": "TE",
+                "points": 0,
+                "projection": 6.9
+              },
+              {
+                "id": "4682648",
+                "name": "Malachi Fields",
+                "slot": "WR",
+                "points": 0,
+                "projection": 9
+              },
+              {
+                "id": "3150744",
+                "name": "Chase McLaughlin",
+                "slot": "K",
+                "points": 0,
+                "projection": 8.53
+              }
+            ]
+          },
+          "away": null
+        }
+      ]
+    }
+  ]
+}

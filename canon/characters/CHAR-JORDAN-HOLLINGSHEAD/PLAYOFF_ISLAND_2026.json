@@ -7,7 +7,7 @@
   "opponent_preference": "anybody standing in my way",
   "finisher_inspiration": "flushing my enemies championship dreams down the drain whether it be with ease or painful",
   "visual_reference": "canon/characters/CHAR-JORDAN-HOLLINGSHEAD/PLAYOFF_ISLAND_2026_COSTUME.svg",
-  "production_direction": "Use the supplied costume image only for the spiked silhouette, dark shades, headband and arms-wide bravado. It is historical shape evidence, not affiliation evidence. Jordan is an Ole Miss Rebels fan. Replace any Georgia/UGA marks on the armor, headband, costume, chariot or character-associated signage with Ole Miss treatment; do not reproduce Georgia branding. Where the logo cannot be rendered legibly, use neutral unbranded armor instead of an incorrect mark. Keep Jordan’s established character identity. The royal plunger follows his written gold-and-jewels specification. Portray the flush as the rival’s championship hopes disappearing down the drain, with the payoff following the official result.",
+  "production_direction": "Use the supplied costume image only for the spiked silhouette, dark shades, headband and arms-wide bravado. It is historical shape evidence, not affiliation evidence. Jordan is an Ole Miss Rebels fan. Replace any Georgia/UGA marks on the armor, headband, costume, chariot or character-associated signage with Ole Miss treatment; do not reproduce Georgia branding. Where the logo cannot be rendered legibly, use neutral unbranded armor instead of an incorrect mark. Keep Jordan’s established character identity. The royal plunger follows his written gold-and-jewels specification. Portray the flush as the rival’s championship hopes disappearing down the drain, with the payoff following the official result. For Week 15.2 onward, apply the facial_hair lock with the established primary as identity evidence; the historical beard is not current appearance authority. Preserve dark shades/headband and all Ole Miss wardrobe and Royal Plunger locks. Use the explicitly Founder-approved handlebar portrait as the current scoped appearance authority alongside historical identity, never the historical beard. Fresh actual mount and independent per-folio likeness review remain mandatory.",
   "storyroom_2026": {
     "provenance": "Inklings and production editorial options; owner instructions above govern.",
     "rounds": {
@@ -16,5 +16,48 @@
       "17": "At the Last Field the announcer rehearses his formal title. Jordan quietly corrects the pronunciation of “da da da duhs.” Play the attendant’s solemn second attempt over a close shot of Jordan’s shades."
     },
     "aftermath": "After a verified win, a paper copy of the defeated team’s championship hopes circles a prop basin. For a close result it takes an embarrassing second plunge. On exit he signs the royal plunger out of equipment check himself."
+  },
+  "facial_hair": {
+    "effective_scope": "Week 15.2 and subsequent 2026 playoff character production; no automatic refresh of previously accepted Week 15.1 folios",
+    "owner_direction": "Shave off beard and install a prominent handlebar mustache.",
+    "positive_lock": "A thick sculpted handlebar mustache with pronounced symmetrical upturned curled ends; cheeks, jawline and chin clean-shaven. Mustache is the only facial hair.",
+    "negative_lock": "No full beard, chin beard, goatee, cheek beard, stubble, connected sideburn beard or facial hair on jaw/chin. Do not change established hair/head silhouette, face identity, anatomy, skin/fur, body type, or persona.",
+    "provenance": "Jordan Hollingshead owner feedback relayed by Founder on 2026-12-18; Founder explicitly approved the new portrait on 2026-12-18. Scoped appearance lock."
+  },
+  "approved_postseason_appearance_reference": {
+    "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+    "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+    "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+    "approval_date": "2026-12-18",
+    "approval_evidence": "Founder explicitly approved the generated Jordan character portrait and instructed locking it in GitHub.",
+    "scope": "Week 15.2 onward, 2026 playoffs; visual face/upper-body/costume appearance, not retroactive W15.1",
+    "repository_path": "canon/characters/assets/CHAR-JORDAN-HOLLINGSHEAD/approved/PLAYOFF_ISLAND_2026_W15_2_HANDLEBAR.png",
+    "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+    "git_blob_sha": "7ce70be3ae60fd9e434e1738005b3aa7aae307ed",
+    "bytes": 2726254,
+    "dimensions": {
+      "width": 1312,
+      "height": 1199
+    },
+    "mime_type": "image/png",
+    "historical_primary_identity_sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+    "primary_identity_supersession": false,
+    "current_appearance_supersedes_historical_beard": true,
+    "reference_lineage": [
+      {
+        "folio": "P010",
+        "sha256": "f237af9ddb9d32e32bc2943f6caf3156b3afe282d4b1a160d81deb872df9ae19"
+      },
+      {
+        "folio": "P004",
+        "sha256": "ba63a5238007a504098106a419b6cc474e023d16b31e14f3ace454c5264e9a95"
+      }
+    ],
+    "source_pdf_sha256": "99d83ffa32010cbf72b635cd8143f71a4589f40871e15eeccce63c475490f0a6",
+    "visual_scope_limit": "Waist-up reference; no lower-body, full costume or actual renderer mount proof; retain geometry and prior costume locks; headband not depicted but required where established.",
+    "mount_rule": "Fresh Path A exact SHA-256 fetch and subject-bound actual job receipt required, in addition to registered historical identity anchor (where required). Historical portrait never controls facial hair. Do not use old Library handle as approved appearance or claim actual mount.",
+    "actual_mount": null,
+    "independent_final_character_qa": "PENDING_PER_FOLIO",
+    "release_eligible": false
   }
 }

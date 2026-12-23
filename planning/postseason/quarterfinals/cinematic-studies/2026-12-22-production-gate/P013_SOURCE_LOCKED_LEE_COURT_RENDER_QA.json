@@ -1,0 +1,81 @@
+{
+  "schema": "schemin.memo.round1.scoped_render_qa.v1",
+  "folio": "P013",
+  "date": "2026-12-23",
+  "status": "INDEPENDENT_QA_PASSED_CANDIDATE_AWAITING_COMMISSIONER_APPROVAL",
+  "authorization": "/bullpen resume — call upon all applicable directors and production specialists to resolve these failures, enforce our existing Memo OS, and reattempt P013 correctly. Hold P014.",
+  "superseded_candidate": "2ca59f3426bf5aee16e9f714d27049fcf775c4a9",
+  "source": {
+    "drawing": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P013.svg",
+    "blob": "e4e5ddda4b6b8245a027d016d62bb81f655a07c4",
+    "architecture": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+    "opening": "Accepted Week 15 Opening Ceremonies PDF page 9, isolated grounds preview",
+    "venue": "CAND-POST-SALTWIND",
+    "node": "SALTWIND_STEPS",
+    "reserved_location_id": "LOC-POST-SALTWIND-STEPS",
+    "active_location_id": null,
+    "components": [
+      "CAND-POST-SALTWIND::LEE_COURT",
+      "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND",
+      "CAND-POST-SALTWIND::PUBLIC_CONCOURSE"
+    ]
+  },
+  "references": {
+    "Wilson_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+    "Pitts_primary_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+    "Pitts_approved_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+    "submission": "All three verified character sources submitted to first whole-folio render. Subsequent whole-folio architecture correction submitted prior image, approved opening location crop, plan, Wilson and Pitts current plates; historical primary inherited from initial render. Provider subject binding not independently confirmed."
+  },
+  "workflow": "Simulated applicable Atlas/architecture, Memo production/QA, and creative/cinematography directors in three independent agent workstreams. Initial raster rejected for court reading too coastal/exposed. Correction rendered the complete folio in one image output, no assembly of separately generated panels. Post-render Atlas and Memo QA independently passed candidate.",
+  "gates": [
+    {
+      "id": "LOCATION_ID",
+      "status": "PASS_CANDIDATE",
+      "evidence": "Recessed stone-backed court, lateral sheltered limestone arcade, sea through restricted aperture; no world promotion. Protected distinct gallery."
+    },
+    {
+      "id": "PALETTE_ATMOSPHERE",
+      "status": "PASS",
+      "evidence": "Muted coastal sage/gray-green limestone, diffuse cold afternoon, no fire or precipitation."
+    },
+    {
+      "id": "CHARACTER_EQUIPMENT",
+      "status": "PASS",
+      "evidence": "Four separate hooves; one gorilla torso and two arms, axe secured; Pitts one torso, three heads, two arms and two legs, trident, no dagger."
+    },
+    {
+      "id": "STORY_COPY",
+      "status": "PASS_VISUAL",
+      "evidence": "Both quotes and historical cards visually correct: 165.78, 95.87, 149.21, 89.72. Italic O/0 glyph OCR ambiguous but human visual reading as intended; no present outcome or page number."
+    },
+    {
+      "id": "ASPECT_FULL_BLEED",
+      "status": "PASS",
+      "evidence": "941x1672 native near-exact 9:16, proportional cover export, distinct edge colors both sides, no bars."
+    },
+    {
+      "id": "EXACT_DELIVERY",
+      "status": "PASS",
+      "evidence": "1080x1920 PNG verified by identify."
+    }
+  ],
+  "raw": {
+    "width": 941,
+    "height": 1672,
+    "sha256": "0f42ff12bcd6188fae6465ee1b0da4486f04e729ea880e80e36699b671142ff3"
+  },
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P013-Saltwind-Lee-Court-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "sha256": "8fcbc8f4fe4265a0eb5f4efb46e8434015de7c6b95d35e72052986232cd4ba97",
+    "bytes": 3484480,
+    "library_file_id": "libfile_fde3_f-e90098367498819194b3fd6674727567_2eee84e7ff348191b640e7e89e21c377",
+    "edge_distinct_color_count": {
+      "left": 1703,
+      "right": 1774
+    }
+  },
+  "limitations": "Native exact 1080×1920 cannot be guaranteed by current image generator; resized from native near-exact 9:16 via cover without padding. Full-body angle less intimate than rejected close-up, chosen to meet anatomy gate. Atlas candidate staging is visual and not survey-verified/promoted geography. No Mac folder write.",
+  "stop_rule": "Fail or ambiguity in a hard release gate returns candidate to review; no automatic next folio. P014 HELD. P013 pending commissioner acceptance."
+}

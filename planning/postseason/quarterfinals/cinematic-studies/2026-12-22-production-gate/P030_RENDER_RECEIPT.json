@@ -1,0 +1,72 @@
+{
+  "id": "P030-W3",
+  "reader_position": 12,
+  "status": "RENDERED_CANDIDATE_COMMISSIONER_REVIEW_REQUIRED",
+  "authorization": "Commissioner approved P029 outhouse reattempt and authorized P030 at 1080 × 1920 on 2026-12-23; scope consumed",
+  "predecessor_acceptance": {
+    "id": "P029-W3",
+    "receipt": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P029_OUTHOUSE_REATTEMPT_RENDER_RECEIPT.json",
+    "sha256": "7359379b1b41c813a9c488aa617d685c4574e644f048e8858cc73d824b187325",
+    "status": "COMMISSIONER_APPROVED"
+  },
+  "source_checkpoint": "c1f773bf598c3e19af30550b009bc4169a7fc8ff",
+  "scoreproof": {
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/scoreproof/P030-W3.svg",
+    "git_blob": "18b3795ad537618aaf5fd9a5fff61519b8c4781e",
+    "sha256": "8bd06a2b98369915000a64130612f5dc1485f734ff8de8f192717d68762b8138",
+    "winner": "Slob on my Dobb",
+    "winner_score": "188.04",
+    "loser": "Red Leopards",
+    "loser_score": "148.40"
+  },
+  "reader_copy_candidate": [
+    "Drenched and bruised, Red Leopards leaves Breakwater on his own two feet.",
+    "Slob on my Dobb: “Keep your thumb. Championship dreams: flushed.”",
+    "Red Leopards: “Next year we’re doing this on a bouncy castle.”"
+  ],
+  "copy_authority": "Assistant changed original dry-bowl/unharmed narration to follow Commissioner-approved P029 outhouse/swirl continuity; both dialogue lines preserved; pending Commissioner approval.",
+  "mac_review": {
+    "folder": "Desktop/Rd1",
+    "asset_count": 10,
+    "reviewed": [
+      "Royal Flush at the Outhouse.png",
+      "Royal plunger clash in the mist.png",
+      "Castle Surprise Obstacle Race.png",
+      "The Throne at Low Tide.png"
+    ],
+    "scope": "Relevant assets visually reviewed; folder read-only."
+  },
+  "reference_inputs": {
+    "P029_approved": "7359379b1b41c813a9c488aa617d685c4574e644f048e8858cc73d824b187325",
+    "P027": "83cd7dc4eb14b612bdd363a45a1128accf193423ba814d7ddb97eb2d80c47d11",
+    "P003_corrected": "907236384b3155e11b00e7f434cc244dcb42e9b134ac322baf9af2bebabdf8db",
+    "HMB_primary": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "scoreproof_render": "c2b7ef96ab3ab3226f5db94457bfa78c81f4ea383fb9c2e4df4cf04d59bda56e"
+  },
+  "native_dimensions": [
+    941,
+    1672
+  ],
+  "raw_sha256": "0e83f69eaa721bb08607004973ec6be5a4302bbcf27ee5f073826690fac15676",
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P030-Breakwater-Aftermath-Final-1080x1920.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "format": "PNG",
+    "sha256": "05620a5183e8a2b059a13c78b4705ab272e26791fb7635332b48988579027ac2",
+    "bytes": 2947626,
+    "native_master": false,
+    "proportional_padded_export": true,
+    "custody": "Private Commissioner Library"
+  },
+  "qa": {
+    "copy": "Visually exact candidate narration and both dialogue lines; OCR imperfect; visual score verified exact 188.04–148.40.",
+    "continuity": "P029 wet Red and bruising, crescent wooden outhouse, royal plunger, P027 bouncy castle and corrected P003 detached HMB suite with six pawns and thumb.",
+    "caveat": "Private P030 layout override not recovered; used pinned scoreproof, amended to match the approved wet sequence. No provider mount proof or independent reviewer claimed."
+  },
+  "active_generation_queue": [],
+  "render_authorized": false,
+  "release_eligible": false
+}

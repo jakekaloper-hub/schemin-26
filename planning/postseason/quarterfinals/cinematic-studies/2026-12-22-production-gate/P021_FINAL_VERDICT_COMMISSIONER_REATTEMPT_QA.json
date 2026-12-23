@@ -1,0 +1,60 @@
+{
+  "folio": "P021",
+  "title": "The Final Verdict",
+  "revision": 2,
+  "date": "2026-12-23",
+  "authorization": "Commissioner reattempt: Wilson remains knocked out, Pitts celebrates leaving, Byars yells behind in suite, immersive physical scoreboard. P022 held.",
+  "supersedes": {
+    "commit": "0dbfa7b70e2eb6d6ac9129c92afc31b7b6695f94",
+    "previous_export_sha256": "af95b966724374f92d8ee469f1ff712666fbf6bb31dac9ad6048a28cf856afe7",
+    "story": "recovered Wilson and separate departures rejected"
+  },
+  "continuity": {
+    "location": "CAND-POST-SALTWIND::LEE_COURT / SHELTERED_GRANDSTAND / RESULT_LOGGIA",
+    "P020_rd1_verified": "7c129b2ee68be37908ceaf18a5b31800004568cec4dee6ef27b563209660202b",
+    "P020_standardized_sha256": "13ea62270dd85569abf64f515aa0ef7b82a047d405ec8155eaff57cd2ca3afc3",
+    "result_loggia": "physical slate scoreboard inset into limestone architecture; scoped editorial staging, not Atlas promotion"
+  },
+  "render": {
+    "raw_sha256": "b6529f7ddd6f0ea70e4603a5ffc019e5a63242b3767eb20a43a15c7a40e43605",
+    "native_size": [
+      941,
+      1672
+    ]
+  },
+  "export": {
+    "name": "Schemin-26-Round-1-P021-The-Final-Verdict-1080x1920.png",
+    "format": "PNG",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "method": "proportional full-bleed resize, at most rounding crop, no padding/stretch",
+    "sha256": "9e3e5f2985ebc304fc0efabceea3eb35c08a66a0bf183c1702f58c9b758d317d",
+    "bytes": 3107335,
+    "library_file_id": "libfile_fde3_f-a887535dde94819197332f1f3b78949f_2eee84e7ff348191b640e7e89e21c377",
+    "version": 1
+  },
+  "score": {
+    "winner": "Three Dreaded Snake",
+    "winner_score": "139.34",
+    "loser": "D0nkey K0ng",
+    "loser_score": "104.54",
+    "advancement": "Three Dreaded Snake advances"
+  },
+  "visual_qa": {
+    "three_shots": "pass",
+    "Wilson_unconscious": "pass",
+    "Pitts_celebrates_and_exits_alone": "pass",
+    "Byars_rage_in_suite": "pass; conveyed through gestures without invented dialogue",
+    "scoreboard_in_scene": "pass",
+    "character_gear": "pass",
+    "palette": "pass",
+    "exact_score_and_advancement": "pass",
+    "no_round2_outcome": "pass",
+    "no_page_number": "pass",
+    "no_border": "pass"
+  },
+  "disposition": "corrected render verified, awaiting commissioner approval",
+  "P022": "HELD"
+}

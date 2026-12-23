@@ -1,0 +1,1692 @@
+{
+  "schema": "schemin.week15.corrective_cinematic_drawing.v1",
+  "date": "2026-12-21 ET",
+  "baseline_commit": "58d6657d88b449351dfa77bb0b2fa0d08dd1d5c8",
+  "prior_study_manifest_sha": "f4483e5619685d4cdce0998461d948d666678da2",
+  "prior_visual_qa_sha": "e332c23ebbd5cc7a0b015b8b4456f6eafa53bb72",
+  "authority": {
+    "north_star": "SCHEMIN_26_PROJECT_MISSION.md",
+    "page_fidelity": "memo-os/PAGE_FIDELITY_MODEL_V1.md",
+    "page_contract": "memo-os/PAGE_PRODUCTION_CONTRACT_V1.md"
+  },
+  "method": {
+    "authored_editable_original_vector_studies": 36,
+    "actual_independent_final_display_inspections": 36,
+    "source_beat_labels_preserved": 114,
+    "exact_type_reserve_lines_preserved": true,
+    "xml_parsed": 36,
+    "local_git_blob_sha_matches": 36,
+    "additional_targeted_pose_revisions": 11,
+    "temporary_display_only_previews": "Inkscape opens authored SVGs at reduced display scale. No production PNG master, no new renderer jobs.",
+    "actual_human_specialist_participation": false
+  },
+  "status": "CORRECTIVE_DRAWING_CANDIDATES_ARCHIVED_NOT_CINEMATIC_ACCEPTANCE",
+  "adjudication": {
+    "revised_source_studies": 36,
+    "p0": 20,
+    "p1": 16,
+    "usable_next_drawing_briefs": 36,
+    "cinematic_art_handoff_pass": 0,
+    "publication_acceptance": 0,
+    "remaining_eight_specific_focus_issues": [
+      "P023",
+      "P026",
+      "P028",
+      "P029-W3",
+      "P021-W5",
+      "P007",
+      "P008",
+      "P010"
+    ],
+    "reader_slots": 30,
+    "conditional_treatments": 12,
+    "possible_combined_outcomes": 8,
+    "reason": "Meaningful improvements but substantive residual art-quality issues; no character/source mount evidence or approved native masters."
+  },
+  "work_priority": {
+    "mode": "PROVISIONAL_PREPRODUCTION_WORKLIST_ONLY",
+    "source": "Fresh read-only Flaim ESPN Week 15 summary on Dec 21 ET agrees with prior commissioner snapshot; all seven provider markers undecided. Prepared not selected.",
+    "priorities": [
+      {
+        "fixture": "88",
+        "arena": "Breakwater Grounds",
+        "leader": 3,
+        "other": 2,
+        "priority": "P1_FIRST_PREP",
+        "rationale": "39.64 current lead; no remaining scheduled starters from prior roster/schedule mapping, provider still undecided. Finish and aftermath first.",
+        "likely": [
+          "P029-W3",
+          "P030-W3"
+        ],
+        "fallback": [
+          "P029-W2",
+          "P030-W2"
+        ],
+        "leader_name": "Slob on my Dobb",
+        "other_name": "Red Leopards",
+        "actual_score_so_far": [
+          188.04,
+          148.4
+        ],
+        "provider_projected": [
+          188.04,
+          148.4
+        ],
+        "provider_result": "UNDECIDED",
+        "actual_winner": null,
+        "render_authorized": false
+      },
+      {
+        "fixture": "87",
+        "arena": "Saltwind Steps",
+        "leader": 6,
+        "other": 5,
+        "priority": "P2_FIRST_PREP",
+        "rationale": "35.60 current lead and 32.36 projected final margin; Tucker and Chiefs D/ST pending per earlier lineup/club mapping. Rock portrait first, craft charm concept; still maintain selected W5 emblems.",
+        "likely": [
+          "P020-W6",
+          "P021-W6"
+        ],
+        "fallback": [
+          "P020-W5",
+          "P021-W5"
+        ],
+        "leader_name": "Three Dreaded Snake",
+        "other_name": "D0nkey K0ng",
+        "actual_score_so_far": [
+          130.34,
+          94.74
+        ],
+        "provider_projected": [
+          140.13432735,
+          107.77641303
+        ],
+        "provider_result": "UNDECIDED",
+        "actual_winner": null,
+        "render_authorized": false
+      },
+      {
+        "fixture": "86",
+        "arena": "Iron Quarry",
+        "leader": 12,
+        "other": 11,
+        "priority": "P3_PARALLEL_BOTH",
+        "rationale": "27.80 current lead, 31.73 projected final margin; Mahomes vs Stevenson/Kelce remains. Develop Duck first, keep Chins alternative at equal practical readiness; do not infer certainty.",
+        "likely": [
+          "P011-W12",
+          "P012-W12"
+        ],
+        "fallback": [
+          "P011-W11",
+          "P012-W11"
+        ],
+        "leader_name": "Dr. Duckhook",
+        "other_name": "Seven Deadly Chins",
+        "actual_score_so_far": [
+          149.8,
+          122
+        ],
+        "provider_projected": [
+          176.71254541,
+          144.98367145
+        ],
+        "provider_result": "UNDECIDED",
+        "actual_winner": null,
+        "render_authorized": false
+      }
+    ],
+    "certification_required": true,
+    "active_generation_queue": [],
+    "provisional_30_position_worklist": [
+      "P001",
+      "P002",
+      "P003",
+      "P022",
+      "P023",
+      "P024",
+      "P025",
+      "P026",
+      "P027",
+      "P028",
+      "P029-W3",
+      "P030-W3",
+      "P013",
+      "P014",
+      "P015",
+      "P016",
+      "P017",
+      "P018",
+      "P019",
+      "P020-W6",
+      "P021-W6",
+      "P004",
+      "P005",
+      "P006",
+      "P007",
+      "P008",
+      "P009",
+      "P010",
+      "P011-W12",
+      "P012-W12"
+    ],
+    "alternative_6_treatments": [
+      "P029-W2",
+      "P030-W2",
+      "P020-W5",
+      "P021-W5",
+      "P011-W11",
+      "P012-W11"
+    ],
+    "actual_selected_sequence": null
+  },
+  "role_lenses": [
+    {
+      "name": "Doug Chiang",
+      "domain": "production design",
+      "actual_participation": false
+    },
+    {
+      "name": "Dylan Cole",
+      "domain": "environment design",
+      "actual_participation": false
+    },
+    {
+      "name": "Joe Letteri",
+      "domain": "character visual effects",
+      "actual_participation": false
+    },
+    {
+      "name": "Ngila Dickson",
+      "domain": "costume",
+      "actual_participation": false
+    },
+    {
+      "name": "Andy Serkis",
+      "domain": "performance",
+      "actual_participation": false
+    },
+    {
+      "name": "Rob Alonzo",
+      "domain": "stunt blocking",
+      "actual_participation": false
+    },
+    {
+      "name": "James Baxter",
+      "domain": "pose and silhouette",
+      "actual_participation": false
+    },
+    {
+      "name": "Frank Masi",
+      "domain": "unit stills",
+      "actual_participation": false
+    },
+    {
+      "name": "John Knoll",
+      "domain": "VFX pipeline",
+      "actual_participation": false
+    },
+    {
+      "name": "Jill Bogdanowicz",
+      "domain": "color finishing",
+      "actual_participation": false
+    },
+    {
+      "name": "Thelma Schoonmaker",
+      "domain": "editing",
+      "actual_participation": false
+    },
+    {
+      "name": "Randy Thom",
+      "domain": "sound and motion",
+      "actual_participation": false
+    }
+  ],
+  "records": [
+    {
+      "treatment_id": "P001",
+      "reader_slot": 1,
+      "role": "COVER",
+      "previous_priority": "P1",
+      "previous_source_sha": "3d497bc3bc1a24ccb9b7e8806229f7a5fd80e284",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P001.cinematic-study.svg",
+      "correction_requirement": "Differentiate three approved arena impressions by silhouette and layered rock/flags/crowds; soften horizon into cold mist and place exact title in continuous negative sky.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P001.corrective-study.svg",
+      "revised_blob_sha": "52b5f8f7bac44c94146cfc18f24910bd74db98eb",
+      "source_beat_ids": [
+        "001A",
+        "001B"
+      ],
+      "source_exact_copy": [
+        "The Quarterfinals",
+        "PRO SCHEMIN ’26",
+        "PLAYOFF ISLAND · ROUND ONE",
+        "Three arenas. Six contenders. One waiting champion."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Differentiated basin/ring/quarry reliefs in fog, crowd and coastal foreground; integrated title rather than separate white text block.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P002",
+      "reader_slot": 2,
+      "role": "ISLAND_EVENT_OPENER",
+      "previous_priority": "P1",
+      "previous_source_sha": "af86be176d714b91533ac645effc698f99e6ab64",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P002.cinematic-study.svg",
+      "correction_requirement": "Draw three independent venue reliefs with different elevations, approved distinctive features, and tonal continuity through manuscript space; never imply geographic connection.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P002.corrective-study.svg",
+      "revised_blob_sha": "2b73349d9b86d3bffcd5d6342e8eaae07dc63fb2",
+      "source_beat_ids": [
+        "002C",
+        "002B",
+        "002A",
+        "002D"
+      ],
+      "source_exact_copy": [
+        "BREAKWATER GROUNDS",
+        "#7 Red Leopards",
+        "#2 Slob on my Dobb",
+        "SALTWIND STEPS",
+        "#6 D0nkey K0ng",
+        "#3 Three Dreaded Snake",
+        "IRON QUARRY",
+        "#5 Seven Deadly Chins",
+        "#4 Dr. Duckhook",
+        "#1 His Majesty’s Blood · BYE"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Three distinctly shaped venue reliefs, independently staged; source-exact seed/team copy and copy-only bye retained; repetitive tonal treatment.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P003",
+      "reader_slot": 3,
+      "role": "BYE_SUITE",
+      "previous_priority": "P0",
+      "previous_source_sha": "01e6ed1741a76fea10edb8f1b2f2a0e39d992950",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P003.cinematic-study.svg",
+      "correction_requirement": "Draw weight-bearing reclined three-quarter pose, foreshortened table, six legible distinct pawns, separately empty model, approved sword/key/burger/belt; insert shot of symbolic thumb-down and separate reaction; no actual punishment or broadcast.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P003.corrective-study.svg",
+      "revised_blob_sha": "642809accbbf97fdce2b2d5d38de9ba14b2d3913",
+      "source_beat_ids": [
+        "003A",
+        "003B",
+        "003C"
+      ],
+      "source_exact_copy": [
+        "#1 His Majesty’s Blood · BYE",
+        "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Seated crownless HMB with burger/belt, six pawns, sword/key, open empty model and clear isolated hand insert; symbolic only.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P022",
+      "reader_slot": 4,
+      "role": "FACEOFF",
+      "previous_priority": "P1",
+      "previous_source_sha": "f4b6f6b62762e53b4de6c9b18af4296455ec7d6d",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P022.cinematic-study.svg",
+      "correction_requirement": "Draw opposed eye-lines with identity-specific close or three-quarter portraits, separately established host and stands within approved editorial scope; tighten copy space.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P022.corrective-study.svg",
+      "revised_blob_sha": "eae7057955463f539812089b988791afeea13717",
+      "source_beat_ids": [
+        "022A",
+        "022B",
+        "022C"
+      ],
+      "source_exact_copy": [
+        "The Throne at Low Tide",
+        "WEEK 3: Red Leopards 158.44 — Slob on my Dobb 141.86",
+        "WEEK 14: Slob on my Dobb 162.44 — Red Leopards 144.18",
+        "Host: “And are we talking about a championship or—”",
+        "Both: “Yes.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Specific feline/handlebar costume proxies and doorway/faceoff scene; host/identity fidelity still requires actual references.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P023",
+      "reader_slot": 5,
+      "role": "PREP_START",
+      "previous_priority": "P0",
+      "previous_source_sha": "232306106895b0b38efbe27517548ec852dd6bae",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P023.cinematic-study.svg",
+      "correction_requirement": "Differentiate original comic feet-first entrance and pre-fight soccer drill; provide readable LLC head above pool and separate resort context; preserve roles and handlebar mustache.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P023.corrective-study.svg",
+      "revised_blob_sha": "7b0bd7a1b174d3ba6c925fe7ba520296eaea1375",
+      "source_beat_ids": [
+        "023A",
+        "023B",
+        "023C"
+      ],
+      "source_exact_copy": [
+        "Tidal Marker Recovery",
+        "Separate rooms. Equal routes. The marshal checks both marker lanes. The civic flag and horn send them toward the same gilded door."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Separate feet-first facade entrance and soccer prep, detached LLC pool cameo; highly stylized.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": "Low-information LLC likeness; character-specific canon cannot be certified.",
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P024",
+      "reader_slot": 6,
+      "role": "CLASH_1",
+      "previous_priority": "P0",
+      "previous_source_sha": "c73ff1f232442772a4d5b6467c23b01951475b60",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P024.cinematic-study.svg",
+      "correction_requirement": "Draw a clear fictional aerial bicycle-kick pose, comic surprised response and separate reset, using distinct shot rhythm; no injury detail; keep both characters readable.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P024.corrective-study.svg",
+      "revised_blob_sha": "93b20138259d2aef2c8d2d6e4f41f0a1211da9fd",
+      "source_beat_ids": [
+        "024A",
+        "024B",
+        "024C",
+        "024D"
+      ],
+      "source_exact_copy": [
+        "Red Leopards: “There’s a line.”",
+        "Slob on my Dobb: “You’re looking at the line.”",
+        "The flag separates them. The marker course comes first."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Airborne bicycle-kick silhouette and surprised opponent; separate marker reset. Dynamic pose substantially improved.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P025",
+      "reader_slot": 7,
+      "role": "CLASH_2",
+      "previous_priority": "P1",
+      "previous_source_sha": "02674ecff5b419ae6473d1947b0a9d49816245af",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P025.cinematic-study.svg",
+      "correction_requirement": "Draw changing posture, gaze and response, maintain dry static marker geography and equal neutral endpoint.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P025.corrective-study.svg",
+      "revised_blob_sha": "bfe56ab24fa9abbc246612cf08585a4793e833d3",
+      "source_beat_ids": [
+        "025A",
+        "025B",
+        "025C"
+      ],
+      "source_exact_copy": [
+        "Slob on my Dobb reaches the first checkpoint. Red Leopards answers at the next. Both recover on equal routes; the contest returns to dry ground."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Marker-related reciprocal poses and separate beats; distinct combat pressure still limited.",
+      "second_pass_targeted_revision": "Off-axis stride/recoil and separate reply; meaningful differentiation.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P026",
+      "reader_slot": 8,
+      "role": "CLASH_3",
+      "previous_priority": "P1",
+      "previous_source_sha": "8b064f0db83d844ecc5a275cc3d6cab9dac92db8",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P026.cinematic-study.svg",
+      "correction_requirement": "Opposing singles with distinct answer/reversal; detached suite close shot with expressive symbolic arrogance and no live feed.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P026.corrective-study.svg",
+      "revised_blob_sha": "cbb745990c5f38b3ef3a4656604a9e86d114a8d5",
+      "source_beat_ids": [
+        "026A",
+        "026B",
+        "026C"
+      ],
+      "source_exact_copy": [
+        "Red Leopards: “Remember September?”",
+        "Slob on my Dobb: “You remember the last week?”",
+        "His Majesty’s Blood: “Thumbs down! I demand an execution!”",
+        "Slob on my Dobb: “He can stick that thumb.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Separate HMB suite cue and pawn representation, intercut remains editorial; neutral exchange still stylized.",
+      "second_pass_targeted_revision": "Crownless HMB and individualized close scale; support A/C upper heads cropped.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": "Support A/C head crops must be corrected in future drawing handoff.",
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P027",
+      "reader_slot": 9,
+      "role": "CLASH_4",
+      "previous_priority": "P0",
+      "previous_source_sha": "60603cd0e940d9266f15515cd6b8a29948879de2",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P027.cinematic-study.svg",
+      "correction_requirement": "Design unmistakable inflated-looking castle silhouette in approved static scenery; distinct exaggerated comic recoil/response and safe reset, no newly authorized apparatus.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P027.corrective-study.svg",
+      "revised_blob_sha": "1400c767683bcd4ee90154d79a042cdeadc3aeb3",
+      "source_beat_ids": [
+        "027A",
+        "027B",
+        "027C"
+      ],
+      "source_exact_copy": [
+        "Red Leopards: “Why is there a castle?”",
+        "Slob on my Dobb: “Because apparently this is a very serious sporting event.”",
+        "Their target-board contest remains unresolved."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Identifiable colorful castle-shaped static scenery with target insert and expressive gestures; no functional apparatus.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P028",
+      "reader_slot": 10,
+      "role": "CLASH_5",
+      "previous_priority": "P1",
+      "previous_source_sha": "e9271bad5d6687623f7a4d2e0449ea20421bd9bf",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P028.cinematic-study.svg",
+      "correction_requirement": "Distinct wider/closer late-clash accumulation and simultaneous readiness; restrained open ending with no winner or score.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P028.corrective-study.svg",
+      "revised_blob_sha": "2bf305eb79e9dbc818ca18596963955afc81d29a",
+      "source_beat_ids": [
+        "028A",
+        "028B",
+        "028C"
+      ],
+      "source_exact_copy": [
+        "The last marker is within reach. Slob on my Dobb presses; Red Leopards answers. Both fight back into their own lane. The flag suspends the result."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Neutral flags/markers and paired preparation; suspense through stance not yet cinematic choreography.",
+      "second_pass_targeted_revision": "Matched separate poses and central flag, hands separated; tight outer-arm crop.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": "Tight outer-arm framing; retain separation.",
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P029-W2",
+      "reader_slot": 11,
+      "role": "SIGNATURE",
+      "previous_priority": "P0",
+      "previous_source_sha": "9e34871e58162a10564481100d5baf211bdb75ef",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P029-W2.cinematic-study.svg",
+      "correction_requirement": "Draw decisive certified-only darts-victory tableau, clear recognition and distinct reaction; both upright and fully legible, no actual injury.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P029-W2.corrective-study.svg",
+      "revised_blob_sha": "9957758f562d8d6b9cf0de9241ad672825a9b769",
+      "source_beat_ids": [
+        "029A2",
+        "029B2",
+        "029C2"
+      ],
+      "source_exact_copy": [
+        "Predator’s Bullseye",
+        "Red Leopards reclaims the final marker. His symbolic dart finds the bullseye. The rival pennant drops."
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "2",
+        "actual_outcome": null,
+        "paired_treatment": "P030-W2",
+        "release_eligible": false
+      },
+      "revision_observed": "Symbolic darts challenge victory; matched branch framing and intact participants.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P029-W3",
+      "reader_slot": 11,
+      "role": "SIGNATURE",
+      "previous_priority": "P0",
+      "previous_source_sha": "6e1fe2971dc0a18481e7b5e408e178f86a93e412",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P029-W3.cinematic-study.svg",
+      "correction_requirement": "Draw unmistakable intact cartoon mascot in stylized gilded fixture gag and plunger motif; real Red remains upright separate, Jordan visually triumphant; no real entrapment.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P029-W3.corrective-study.svg",
+      "revised_blob_sha": "586f17acb3b9001858755a44cd8e2273c6097b45",
+      "source_beat_ids": [
+        "029A3",
+        "029B3",
+        "029C3"
+      ],
+      "source_exact_copy": [
+        "Royal Flush",
+        "Slob on my Dobb completes the final marker and wins the comic target contest.",
+        "Red Leopards: “I’m stuck.”",
+        "Slob on my Dobb: “That’s why I brought the good one.”"
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "3",
+        "actual_outcome": null,
+        "paired_treatment": "P030-W3",
+        "release_eligible": false
+      },
+      "revision_observed": "Recognizable cartoon mascot in stylized gilded bowl with separate plunger and actual Red upright; matched branch framing.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": "Gilded fixture reads partly as bowl/trophy; refine toilet silhouette while maintaining intact mascot.",
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P030-W2",
+      "reader_slot": 12,
+      "role": "AFTERMATH",
+      "previous_priority": "P0",
+      "previous_source_sha": "b9b636c2bc866c82bae4813bf8b1f94e487b2c72",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P030-W2.cinematic-study.svg",
+      "correction_requirement": "Draw recognizable costume-attached comedic darts, packed-gear exit and Red victory gesture; separate suite rejection reaction, no body contact.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P030-W2.corrective-study.svg",
+      "revised_blob_sha": "3c0a39d12c4cdeb857dc5fe5dda6ba87da937394",
+      "source_beat_ids": [
+        "030A2",
+        "030B2",
+        "030C2"
+      ],
+      "source_exact_copy": [
+        "Red Leopards: “Keep your thumb, Your Majesty. Occupied.”",
+        "Slob on my Dobb: “Pack the bag. Leave the darts.”",
+        "Red Leopards: “Safe travels.”"
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "2",
+        "actual_outcome": null,
+        "paired_treatment": "P029-W2",
+        "release_eligible": false
+      },
+      "revision_observed": "Costume-attached dart motif, acknowledgment/exit and detached HMB beat; proxy-only.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P030-W3",
+      "reader_slot": 12,
+      "role": "AFTERMATH",
+      "previous_priority": "P0",
+      "previous_source_sha": "a3a7d5603c46d45b17996cffd0608bc670430d0e",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P030-W3.cinematic-study.svg",
+      "correction_requirement": "Make unique victory acknowledgment and symbolic cartoon release; intact Red exits upright; detached theatrical HMB reaction; preserve equal branch stature.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P030-W3.corrective-study.svg",
+      "revised_blob_sha": "9e3bf55af3eb9bb2e0d780ca9dce71ed024efc8d",
+      "source_beat_ids": [
+        "030A3",
+        "030B3",
+        "030C3"
+      ],
+      "source_exact_copy": [
+        "The plunger pops free. Red Leopards walks out unharmed.",
+        "Slob on my Dobb: “Keep your thumb. Championship dreams: flushed.”",
+        "Red Leopards: “Next year we’re doing this on a bouncy castle.”"
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "3",
+        "actual_outcome": null,
+        "paired_treatment": "P029-W3",
+        "release_eligible": false
+      },
+      "revision_observed": "Separate symbolic mascot and intact opponent, distinct acknowledgment; proxy-only.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P013",
+      "reader_slot": 13,
+      "role": "FACEOFF",
+      "previous_priority": "P1",
+      "previous_source_sha": "5df5bb1765b9b049d6407139194a0b83c88f7258",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P013.cinematic-study.svg",
+      "correction_requirement": "Add approved book and rock as scene-specific separate motifs; turned heads, three distinct depth layers and independent crowd field.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P013.corrective-study.svg",
+      "revised_blob_sha": "59133708f161bc2996a6c69aebec9fb4eb90df04",
+      "source_beat_ids": [
+        "P013-S01",
+        "P013-S02",
+        "P013-S03"
+      ],
+      "source_exact_copy": [
+        "SALTWIND STEPS · #6 D0nkey K0ng · #3 Three Dreaded Snake",
+        "WEEK 2: D0nkey K0ng 165.78 — Three Dreaded Snake 95.87",
+        "WEEK 13: Three Dreaded Snake 149.21 — D0nkey K0ng 89.72",
+        "D0nkey K0ng: “September and December are two pages. I brought the whole book.”",
+        "Three Dreaded Snake: “Then I hope you left room for an ending.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Visible book/rock rivalry motifs and consistent centaur/three-headed morphology; detached context.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P014",
+      "reader_slot": 14,
+      "role": "PREP_START",
+      "previous_priority": "P0",
+      "previous_source_sha": "abb2b2a49a5473e446d1371cf42fe59a526711df",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P014.cinematic-study.svg",
+      "correction_requirement": "Separate two preparation fields, draw four-hoof reference pose and bipedal armor/equipment checks; civic flag as separate editorial cue, no route inference.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P014.corrective-study.svg",
+      "revised_blob_sha": "2438da932fdee0470f549fab3ce8847e3eba3b49",
+      "source_beat_ids": [
+        "P014-S01",
+        "P014-S02",
+        "P014-S03"
+      ],
+      "source_exact_copy": [
+        "Twin Staff Balance",
+        "Axe and trident are set aside. Both face the same neutral trial.",
+        "D0nkey K0ng: “I'm not the same contender you saw last December.”",
+        "Three Dreaded Snake: “Good. I don't like repeating myself.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Separated preparation fields and gear motifs, visible four-hoof/full-body stance and two-leg three-headed opponent.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P015",
+      "reader_slot": 15,
+      "role": "CLASH_1",
+      "previous_priority": "P1",
+      "previous_source_sha": "ef9c58cde03022c1c837f14c8d80809e8fade168",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P015.cinematic-study.svg",
+      "correction_requirement": "Draw readable reciprocal opening action and response with both fully opaque, use separate recognizable spectator pool-side reaction and landmark cues.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P015.corrective-study.svg",
+      "revised_blob_sha": "e9ab7d27e2869193ec403b6abd9337b6e6420b8b",
+      "source_beat_ids": [
+        "P015-S01",
+        "P015-S02",
+        "P015-S03"
+      ],
+      "source_exact_copy": [
+        "September is gone. December is gone. The ring remembers neither."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Recognizable separated pool reaction, stronger character silhouette; clash anatomy remain stylized.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P016",
+      "reader_slot": 16,
+      "role": "CLASH_2",
+      "previous_priority": "P0",
+      "previous_source_sha": "298ce50c7440307fd0a90f2c7363e7307b97ceb3",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P016.cinematic-study.svg",
+      "correction_requirement": "Distinct gaze, weight-shift and recovery; exact approved shield/harness and daggers only as scoped appearance, detach optional static cue; no actual binding claim.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P016.corrective-study.svg",
+      "revised_blob_sha": "0b2680cbe304b561f4edcca25bbc3482c6d22e47",
+      "source_beat_ids": [
+        "P016-S01",
+        "P016-S02",
+        "P016-S03"
+      ],
+      "source_exact_copy": [
+        "D0nkey K0ng: “Which one of you's calling the shots?”",
+        "Three Dreaded Snake: “All of us.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Close-up gaze coverage and distinct detached shield/sheaths; not exact approved source equipment.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P017",
+      "reader_slot": 17,
+      "role": "CLASH_3",
+      "previous_priority": "P1",
+      "previous_source_sha": "4a4d680fc75351e8d36ef6a12d74a55f4cff9d82",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P017.cinematic-study.svg",
+      "correction_requirement": "Draw crimson cape silhouette, green armor, distinct diagonal frame and guard/recovery; no transparency to signify defeat.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P017.corrective-study.svg",
+      "revised_blob_sha": "8659d41c8cf9e45b00cb1d8d3669f55641482600",
+      "source_beat_ids": [
+        "P017-S01",
+        "P017-S02",
+        "P017-S03"
+      ],
+      "source_exact_copy": [
+        "D0nkey K0ng: “You got December.”",
+        "Three Dreaded Snake: “And you still came back.”",
+        "D0nkey K0ng: “That's what you forgot.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Crimson cape and green armor show chapter signature; reciprocal motion still stylized.",
+      "second_pass_targeted_revision": "Diagonal view and leaning reciprocal pose, distinct upright reset.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P018",
+      "reader_slot": 18,
+      "role": "CLASH_4",
+      "previous_priority": "P1",
+      "previous_source_sha": "6637e7c268c974b44b3a479eff31765efbf8b6ac",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P018.cinematic-study.svg",
+      "correction_requirement": "Draw reciprocal spatial change at equal ending positions; distinct low angle and clear approved static gear detail, no invented access or active equipment use.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P018.corrective-study.svg",
+      "revised_blob_sha": "04c48942d667965f18476029e61768fd376f8088",
+      "source_beat_ids": [
+        "P018-S01",
+        "P018-S02",
+        "P018-S03",
+        "P018-S04"
+      ],
+      "source_exact_copy": [
+        "They trade ground, not excuses. Neither will surrender the center."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Defined marker geometry and gear cue, same venue; distinct spatial motion remains limited.",
+      "second_pass_targeted_revision": "Low-angle braced stance, clearer spatial separation and contained gear insert.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P019",
+      "reader_slot": 19,
+      "role": "CLASH_5",
+      "previous_priority": "P1",
+      "previous_source_sha": "b738ee33f337bf22c3e545eaccc475b4c0c1beb6",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P019.cinematic-study.svg",
+      "correction_requirement": "Draw unique final mutual hold with clear neutral separation, strong body/gaze tension and compact integrated copy space.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P019.corrective-study.svg",
+      "revised_blob_sha": "f6e7698538706dd4fcc5ba3995fc56e9baaf125a",
+      "source_beat_ids": [
+        "P019-S01",
+        "P019-S02",
+        "P019-S03"
+      ],
+      "source_exact_copy": [
+        "One final exchange. One last answer. Nothing has been decided."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Clear neutral hold/marker motif; support thumbnail cropping and repeated pose concern.",
+      "second_pass_targeted_revision": "Wide settled neutral hold and marker detail, previous head crop removed.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P020-W5",
+      "reader_slot": 20,
+      "role": "SIGNATURE",
+      "previous_priority": "P0",
+      "previous_source_sha": "52c5f453572ecfc0704f190396b871b1b146ba64",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P020-W5.cinematic-study.svg",
+      "correction_requirement": "Draw three distinct symbolic serpent-head emblems and Kong's distinctive triumph, avoid body harm and preserve intact Pitts.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P020-W5.corrective-study.svg",
+      "revised_blob_sha": "98c9a8a97837ace68eb9489decde04670111708a",
+      "source_beat_ids": [
+        "P020-W5-S01",
+        "P020-W5-S02",
+        "P020-W5-S03"
+      ],
+      "source_exact_copy": [
+        "Tear the Page",
+        "The boundary is won. The banner is only a ceremonial copy.",
+        "D0nkey K0ng: “That's how you close a book.”"
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "5",
+        "actual_outcome": null,
+        "paired_treatment": "P021-W5",
+        "release_eligible": false
+      },
+      "revision_observed": "Three individually colored heraldic serpent-head emblems on symbolic paper; both opponents intact.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P020-W6",
+      "reader_slot": 20,
+      "role": "SIGNATURE",
+      "previous_priority": "P0",
+      "previous_source_sha": "407a23bfc60dbed0c7ce6c2baa77c00eb5178eb4",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P020-W6.cinematic-study.svg",
+      "correction_requirement": "Draw rock-themed Pitts signature portrait and coordinated three heads, with intact Kong clearly visible separately; no flattening, no actual harm; art placement balanced.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P020-W6.corrective-study.svg",
+      "revised_blob_sha": "ab9d29f8c52c824f592bd8069ac8b35d7d32dd52",
+      "source_beat_ids": [
+        "P020-W6-S01",
+        "P020-W6-S02",
+        "P020-W6-S03"
+      ],
+      "source_exact_copy": [
+        "The Triple Strike",
+        "The boundary is won. Three heads turn as one.",
+        "Three Dreaded Snake: “Don't turn that rock over, or you will get bit.”"
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "6",
+        "actual_outcome": null,
+        "paired_treatment": "P021-W6",
+        "release_eligible": false
+      },
+      "revision_observed": "Distinct rock-themed portrait/rock and emerald echoes, intact Kong. Less detailed than final visual ambition.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P021-W5",
+      "reader_slot": 21,
+      "role": "AFTERMATH",
+      "previous_priority": "P0",
+      "previous_source_sha": "d26b08573acf66ec6aa979e85cf07cbfa6508de7",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P021-W5.cinematic-study.svg",
+      "correction_requirement": "Make a symbolic throne ascent via independent editorial emblem composition, distinct acknowledgment and intact defeated competitor; no new physical route.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P021-W5.corrective-study.svg",
+      "revised_blob_sha": "113973891bee5b9831c84bbd7b3cca87f9f184b2",
+      "source_beat_ids": [
+        "P021-W5-S01",
+        "P021-W5-S02",
+        "P021-W5-S03",
+        "P021-W5-S04"
+      ],
+      "source_exact_copy": [
+        "Three Dreaded Snake: “Don't mistake a page for the last chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "5",
+        "actual_outcome": null,
+        "paired_treatment": "P020-W5",
+        "release_eligible": false
+      },
+      "revision_observed": "Emblems and symbolic stair/ascent motif; detached image rather than literal route.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": "Symbolic staircase remains detached icon; stronger character-performance staging needed.",
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P021-W6",
+      "reader_slot": 21,
+      "role": "AFTERMATH",
+      "previous_priority": "P0",
+      "previous_source_sha": "9fda984b37ffbf5728d5f5b43d52fec7de90814a",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P021-W6.cinematic-study.svg",
+      "correction_requirement": "Design explicitly carved gorilla-finger-shaped charm, not a body part, as conditional craft candidate only; distinct three-headed acknowledgment and intact Kong.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P021-W6.corrective-study.svg",
+      "revised_blob_sha": "c2b8f35347bceabc0825570e8dc2a775de92d1ad",
+      "source_beat_ids": [
+        "P021-W6-S01",
+        "P021-W6-S02",
+        "P021-W6-S03",
+        "P021-W6-S04"
+      ],
+      "source_exact_copy": [
+        "D0nkey K0ng: “I'll bring a new chapter.”",
+        "Both leave the ring standing. Neither waits for the champion’s permission."
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "6",
+        "actual_outcome": null,
+        "paired_treatment": "P020-W6",
+        "release_eligible": false
+      },
+      "revision_observed": "Purpose-built carved charm design motif, intact opponents, no literal body part; scope-gated.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P004",
+      "reader_slot": 22,
+      "role": "FACEOFF",
+      "previous_priority": "P1",
+      "previous_source_sha": "e61f2078cc4e6fb3044cb5457f2da1375a1bccf8",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P004.cinematic-study.svg",
+      "correction_requirement": "Pose distinctive matched interview portraits with separate backgrounds, actual mask/hat silhouettes and rival eye-lines.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P004.corrective-study.svg",
+      "revised_blob_sha": "f2bcf7eb1d19c033aebe4cd750d11e3ee063b5b0",
+      "source_beat_ids": [
+        "P004-S01",
+        "P004-S02",
+        "P004-S03"
+      ],
+      "source_exact_copy": [
+        "WEEK 1: Dr. Duckhook 147.32 — Seven Deadly Chins 145.82",
+        "2025 QUARTERFINAL: Dr. Duckhook 171.80 — Seven Deadly Chins 112.90",
+        "Seven Deadly Chins: “Neither hurts as much as picking a different opponent would have.”",
+        "Dr. Duckhook: “Last year it was a walk. September it was a putt. Both went in.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "More recognizable mask and hat, portrait/costume differentiation; separate settings and copy overlap risk need recheck.",
+      "second_pass_targeted_revision": "Copy/portrait overlap corrected; detached tonal fields now distinguish portraits.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P005",
+      "reader_slot": 23,
+      "role": "PREP_START",
+      "previous_priority": "P1",
+      "previous_source_sha": "11e62f75437b84f1134ee586b236a719a6e98f68",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P005.cinematic-study.svg",
+      "correction_requirement": "Show separate mask/pads and bucket-hat/putter preparation gestures; separate civic signal; no implied access.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P005.corrective-study.svg",
+      "revised_blob_sha": "d54dcbde7566a0f8c7967772dff7090abe661805",
+      "source_beat_ids": [
+        "P005-S01",
+        "P005-S02",
+        "P005-S03"
+      ],
+      "source_exact_copy": [
+        "Stone Carry Circuit",
+        "Two gates. Two stones. One quarry.",
+        "Seven Deadly Chins: “Then don't bring the wrong club.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Mask/pads/putter preparation emphasis, separate signal; similar backgrounds.",
+      "second_pass_targeted_revision": "Two different prep niches and mask/hat gestures now distinguish scenes.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P006",
+      "reader_slot": 24,
+      "role": "CLASH_1",
+      "previous_priority": "P0",
+      "previous_source_sha": "7a453e4f5f976b9327e6e6800314694198a0963f",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P006.cinematic-study.svg",
+      "correction_requirement": "Draw first reciprocal fictional exchange, pressure, reaction, reset with both equally legible; identify deposited scenic stone cue.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P006.corrective-study.svg",
+      "revised_blob_sha": "1ec0f9ed639b3ad0ad334ced4fb5c71ec09a1c5d",
+      "source_beat_ids": [
+        "P006-S01",
+        "P006-S02",
+        "P006-S03"
+      ],
+      "source_exact_copy": [
+        "First circuit complete. Both stones in their rests."
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Quarry strata, clear stone cues and different guard poses; recognizable equipment and no ghosted participants.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P007",
+      "reader_slot": 25,
+      "role": "CLASH_2",
+      "previous_priority": "P1",
+      "previous_source_sha": "0989e48195c21d0f082cd38fbcbb83939ec8dfa5",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P007.cinematic-study.svg",
+      "correction_requirement": "Draw distinctive opposed profile coverage, approved static hammer/putter identity and distinct response/recovery beats; preserve ground geography.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P007.corrective-study.svg",
+      "revised_blob_sha": "64be002ed88363f071412c6edb6e8e3f374b34ba",
+      "source_beat_ids": [
+        "P007-S01",
+        "P007-S02",
+        "P007-S03"
+      ],
+      "source_exact_copy": [
+        "Dr. Duckhook: “That’s not an Odyssey.”",
+        "Seven Deadly Chins: “Didn’t ask.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Distinct hammer/putter motifs and changed posture; strong profile coverage still limited.",
+      "second_pass_targeted_revision": "Contained profile-oriented equipment and opposing positions; still largely frontal; motion limited.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": "Mostly front rather than actual profile; motion not convincing.",
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P008",
+      "reader_slot": 26,
+      "role": "CLASH_3",
+      "previous_priority": "P1",
+      "previous_source_sha": "b071c43c6a50b1927df8863e20443afabd40b16b",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P008.cinematic-study.svg",
+      "correction_requirement": "Use visually distinct intermediate actions and alternate reactions; clarify separate scenic panel/practice-green graphic, no infrastructure operation.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P008.corrective-study.svg",
+      "revised_blob_sha": "adf66a82339cdbe0b21e82b07930cdf4439ec02d",
+      "source_beat_ids": [
+        "P008-S01",
+        "P008-S02",
+        "P008-S03"
+      ],
+      "source_exact_copy": [
+        "Seven Deadly Chins: “Last year doesn’t carry your stone for you.”",
+        "Dr. Duckhook: “Then quit carrying last year.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Practice and scenic panel cue clearer, graphic more symbolic than environment-specific.",
+      "second_pass_targeted_revision": "Lower brace/counter and green detail distinguish composition; reciprocal motion still limited.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": "Still limited reciprocal body motion.",
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P009",
+      "reader_slot": 27,
+      "role": "CLASH_4",
+      "previous_priority": "P0",
+      "previous_source_sha": "1e6eee5a846f59adaa5d10d7d3364e57a9174d1e",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P009.cinematic-study.svg",
+      "correction_requirement": "Draw close green-read expression and composed Chins counter-shot, authentic detached resort Chili/El Niño reaction with warm-neutral value; restore full internal caption; no electronics or actual infrastructure alteration.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P009.corrective-study.svg",
+      "revised_blob_sha": "80f7d29a6cacca8c36840e72499856cfabffe4e9",
+      "source_beat_ids": [
+        "P009-S01",
+        "P009-S02",
+        "P009-S03"
+      ],
+      "source_exact_copy": [
+        "Dr. Duckhook: “You don’t rush the short ones.”",
+        "Seven Deadly Chins: “Take your time. I've got all day.”",
+        "Dr. Duckhook: “You just gave me another break to read.”",
+        "Seven Deadly Chins: “Then read it.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Recognizable putting-read/patient stance, distinct warmer resort insert; generic spectator proxies; no live technology.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P010",
+      "reader_slot": 28,
+      "role": "CLASH_5",
+      "previous_priority": "P1",
+      "previous_source_sha": "76b4ccd9a96c1efa453c34e6807969e640acfb31",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P010.cinematic-study.svg",
+      "correction_requirement": "Draw low wide shared guarded hold with paired rest markers and readable glance; an earned late-clash pause, no result yet.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P010.corrective-study.svg",
+      "revised_blob_sha": "7376c06889b73907a727171256c2571cdbffdf0a",
+      "source_beat_ids": [
+        "P010-S01",
+        "P010-S02",
+        "P010-S03"
+      ],
+      "source_exact_copy": [
+        "Both reach the final marker. Neither yields.",
+        "Seven Deadly Chins: “He takes himself way too seriously.”",
+        "Dr. Duckhook: “One of us has to take him down.”",
+        "Seven Deadly Chins: “Then earn it.”"
+      ],
+      "branch_guard": {
+        "mode": "SHARED_OUTCOME_NEUTRAL",
+        "required_certified_winner_team_id": null,
+        "actual_outcome": null,
+        "paired_treatment": null,
+        "release_eligible": false
+      },
+      "revision_observed": "Defined paired rest markers and guarded two-shot; repeated posed figures still limit suspense.",
+      "second_pass_targeted_revision": "Low open center with neutral paired marks; convincing eye-line still absent.",
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": "Eye-line/suspense still insufficient.",
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P011-W11",
+      "reader_slot": 29,
+      "role": "SIGNATURE",
+      "previous_priority": "P0",
+      "previous_source_sha": "5937795b421490af53b8d7889aba00376d794840",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P011-W11.cinematic-study.svg",
+      "correction_requirement": "Distinct non-destructive Chins signature image with clearly identified approved equipment and separated static scenic replica; dignified Duck, equal scale.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P011-W11.corrective-study.svg",
+      "revised_blob_sha": "0f487d41f4819f2ab6150b4bbde898180fd1905b",
+      "source_beat_ids": [
+        "P011-W11-S01",
+        "P011-W11-S02",
+        "P011-W11-S03"
+      ],
+      "source_exact_copy": [
+        "Line ’Em Up",
+        "Seven Deadly Chins: “Put my number back on the board.”"
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "11",
+        "actual_outcome": null,
+        "paired_treatment": "P012-W11",
+        "release_eligible": false
+      },
+      "revision_observed": "Distinct symbolic hammer/scenic replica cue and dignified opponent, no real infrastructure destruction.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P011-W12",
+      "reader_slot": 29,
+      "role": "SIGNATURE",
+      "previous_priority": "P0",
+      "previous_source_sha": "dc6fdc01963975c6ad05dd0e528bdd07973763e7",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P011-W12.cinematic-study.svg",
+      "correction_requirement": "Distinct calm patient Duck victory pose and recognizable putter, detached nonoperational green motif; Chins fully legible and dignified.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P011-W12.corrective-study.svg",
+      "revised_blob_sha": "d298086b827dbf54bb8f0232b33810d5d520330b",
+      "source_beat_ids": [
+        "P011-W12-S01",
+        "P011-W12-S02",
+        "P011-W12-S03"
+      ],
+      "source_exact_copy": [
+        "The Endless Read",
+        "Seven Deadly Chins: “I'm not rattled. I just have somewhere else to be.”"
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "12",
+        "actual_outcome": null,
+        "paired_treatment": "P012-W12",
+        "release_eligible": false
+      },
+      "revision_observed": "Duck identified by bucket hat/putter and detached green; Chins hammer lowered after initial visual imbalance.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P012-W11",
+      "reader_slot": 30,
+      "role": "AFTERMATH",
+      "previous_priority": "P0",
+      "previous_source_sha": "145c17b812535a6b14816ddce54033026b92eabe",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P012-W11.cinematic-study.svg",
+      "correction_requirement": "Individual Chins celebration, counterpart acknowledgment, unique insert and clearly contained internal notes; preserve empty score reserve/lineage.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P012-W11.corrective-study.svg",
+      "revised_blob_sha": "cafc82464e2fe5d5bae6ba44890e18fc373e897c",
+      "source_beat_ids": [
+        "P012-W11-S01",
+        "P012-W11-S02",
+        "P012-W11-S03",
+        "P012-W11-S04"
+      ],
+      "source_exact_copy": [
+        "Seven Deadly Chins: “I told you. I’ve got all day.”",
+        "Dr. Duckhook: “Fair enough. Now give the king something to worry about.”",
+        "Seven Deadly Chins: “That’s the plan.”"
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "11",
+        "actual_outcome": null,
+        "paired_treatment": "P011-W11",
+        "release_eligible": false
+      },
+      "revision_observed": "Distinct branch recognition and detached cue, protected empty score reserve; stylized pose.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    },
+    {
+      "treatment_id": "P012-W12",
+      "reader_slot": 30,
+      "role": "AFTERMATH",
+      "previous_priority": "P0",
+      "previous_source_sha": "f3089199f6c5741231c0d0184d8f952b1c483281",
+      "source_study_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21/P012-W12.cinematic-study.svg",
+      "correction_requirement": "Individual Duck acknowledgment, genuine match closure and equally dignified Chins, separate insert; preserve branch parity and no Week 16 tag.",
+      "revised_source_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-21-corrective/P012-W12.corrective-study.svg",
+      "revised_blob_sha": "752bab05c5de85a5fbae92b0d2a39551c4689721",
+      "source_beat_ids": [
+        "P012-W12-S01",
+        "P012-W12-S02",
+        "P012-W12-S03",
+        "P012-W12-S04"
+      ],
+      "source_exact_copy": [
+        "Dr. Duckhook: “The short ones count the same.”",
+        "Seven Deadly Chins: “Now give the king something to worry about.”",
+        "Dr. Duckhook: “Gladly.”"
+      ],
+      "branch_guard": {
+        "mode": "CONDITIONAL_VICTORY",
+        "required_certified_winner_team_id": "12",
+        "actual_outcome": null,
+        "paired_treatment": "P011-W12",
+        "release_eligible": false
+      },
+      "revision_observed": "Duck golf acknowledgment with separate closure cue, protected empty score reserve; stylized pose.",
+      "second_pass_targeted_revision": null,
+      "independent_final_display_review": "INSPECTED",
+      "correction_status": "MATERIALLY_IMPROVED_CANDIDATE_NOT_CINEMATIC_ACCEPTANCE",
+      "remaining_specific_issue": null,
+      "remaining_shared_issue": "Stylized hand-authored vector anatomy, proxy faces, repeated front-view staging and generic spectators; exact source comparison, cinematic final quality and native mobile fidelity not demonstrated.",
+      "actual_result": null,
+      "actual_asset": null,
+      "actual_character_mount": null,
+      "actual_raster": null,
+      "render_authorized": false,
+      "release_eligible": false
+    }
+  ],
+  "actual_result_selection": null,
+  "render_authorized": false,
+  "active_generation_queue": [],
+  "release_eligible": false
+}

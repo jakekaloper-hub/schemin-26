@@ -1,0 +1,709 @@
+{
+  "schema": "schemin.week15.phase02.source_binding.proposal.v1",
+  "status": "CANDIDATE_RECONCILIATION_ONLY_NOT_CANON_OR_DRAW",
+  "source_commit": "1457fdb2a5ab925425df2c7654654aa0654ddd1b",
+  "phase01_record": "planning/postseason/quarterfinals/W15_2_PHASE_01_SOURCE_RECONCILIATION_2026-12-18.md",
+  "source_refs": [
+    {
+      "path": "planning/postseason/PLAYOFF_ISLAND_ATLAS_MEMO_LOCATION_DEPTH_2026-12-02.proposal.json",
+      "git_blob_sha": "569538407ff368ddb96d6ff27fb144ecc6fe4b9b"
+    },
+    {
+      "path": "planning/postseason/architecture/ARENA_ARCHITECTURE_INDEX.proposal.json",
+      "git_blob_sha": "6e7f6c2ac3d146e4b544d74c90ff1578bf2fb9e4"
+    },
+    {
+      "path": "planning/postseason/opening-night/W15_CUSTODIAN_SUBMISSION.json",
+      "git_blob_sha": "9551ee55c35d988211c64505f122d45187dfb3b5"
+    },
+    {
+      "path": "planning/postseason/ATLAS_GEOGRAPHY_RECONCILIATION_V2.proposal.json",
+      "git_blob_sha": "489380844dca4412def1e3130cf505887d5762fc"
+    },
+    {
+      "path": "planning/postseason/ISLAND_CAUSEWAY_TOPOLOGY.founder_v2.json",
+      "git_blob_sha": "2edc3efcb8e50dba35f851a0a861c785680bffad"
+    },
+    {
+      "path": "planning/postseason/OBSTACLE_LEXICON_120_V1.json",
+      "git_blob_sha": "4e18e42adb9536b6e6d875f5ea3b613bd4fb70ee"
+    },
+    {
+      "path": "planning/postseason/opening-night/W15_DRAW_REHEARSAL.json",
+      "git_blob_sha": "0f114e4ba4c9d9692b8bf0da4f773d7e86d7bd03"
+    },
+    {
+      "path": "world/data/locations.json",
+      "git_blob_sha": "35215b0e4151148c70f37ed8e7d493268187ac23"
+    },
+    {
+      "path": "world/data/routes.json",
+      "git_blob_sha": "da418245708c1f9d2128775df0ce7d26e7eeaa18"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture_id": "86",
+      "source_pairing": {
+        "home_id": "12",
+        "away_id": "11"
+      },
+      "arena": {
+        "node_id": "IRON_QUARRY",
+        "venue_candidate_id": "CAND-POST-IRON-QUARRY",
+        "proposed_location_id": "LOC-POST-IRON-QUARRY",
+        "active_location_id": null,
+        "position_status": "NONMETRIC_UNPROMOTED_SCHEMATIC"
+      },
+      "source_architecture": {
+        "path": "planning/postseason/architecture/IRON_QUARRY.architecture.proposal.json",
+        "git_blob_sha": "1e0aa416e6b880717e73a398a3813a6beb18a34f"
+      },
+      "layers_ref": {
+        "source": "planning/postseason/PLAYOFF_ISLAND_ATLAS_MEMO_LOCATION_DEPTH_2026-12-02.proposal.json",
+        "selector": "locations[node_id=IRON_QUARRY].layers",
+        "names": [
+          "physical_arrival_environment",
+          "civilization_inhabitants",
+          "historical_memory_evolving_state"
+        ]
+      },
+      "feature_handle_prefix": "CAND-POST-IRON-QUARRY::",
+      "feature_keys_by_access": {
+        "PUBLIC": [
+          "WEST_UPPER_BENCH",
+          "PUBLIC_CONCOURSE",
+          "PUBLIC_RESULT_COURT",
+          "HISTORY_RECESS"
+        ],
+        "CONTESTANT": [
+          "LOWER_QUARRY_SHELF",
+          "STONE_FLOOR",
+          "WEST_GATE",
+          "EAST_GATE",
+          "WEST_READY_ROOM",
+          "EAST_READY_ROOM",
+          "WESTERN_QUARRY_RAMP",
+          "EASTERN_QUARRY_RAMP"
+        ],
+        "SERVICE": [
+          "DRAINAGE_CUT",
+          "PROTECTED_IMPACT_WALL",
+          "SERVICE_YARD",
+          "RECOVERY_BAY"
+        ],
+        "OFFICIAL": [
+          "STONE_MARSHAL_PLATFORM"
+        ],
+        "HOSPITALITY": [
+          "NEUTRAL_VIEWING_LODGE"
+        ],
+        "MEDIA": [
+          "MEDIA_GALLERY"
+        ],
+        "RESTRICTED": [
+          "FOUNDING_CUT_FACE"
+        ]
+      },
+      "internal_links_count": 17,
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-009",
+          "entry_key": "PUBLIC_CONCOURSE",
+          "mode": "PUBLIC"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-020",
+          "entry_key": "WEST_READY_ROOM",
+          "mode": "CONTESTANT"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-020",
+          "entry_key": "EAST_READY_ROOM",
+          "mode": "CONTESTANT"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-029",
+          "entry_key": "SERVICE_YARD",
+          "mode": "SERVICE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-039",
+          "entry_key": "MEDIA_GALLERY",
+          "mode": "MEDIA"
+        }
+      ],
+      "history_trace_refs": [
+        {
+          "trace_id": "TRACE-HIST-POST-2017-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::STONE_MARSHAL_PLATFORM",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2018-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2019-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2020-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2021-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2022-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::WESTERN_QUARRY_RAMP",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2023-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::PROTECTED_IMPACT_WALL",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2024-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2025-QF-1",
+          "feature_handle": "CAND-POST-IRON-QUARRY::LOWER_QUARRY_SHELF",
+          "status": "UNPROMOTED"
+        }
+      ],
+      "camera_packet_ids": [
+        "IQ-ESTABLISH-01",
+        "IQ-INTERIOR-02",
+        "IQ-HISTORY-03",
+        "IQ-TRIAL-04",
+        "IQ-FINISH-05"
+      ],
+      "challenge": {
+        "pool_policy_status": "UNSIGNED_PROPOSED_SHORTLIST",
+        "pool_ids": [
+          "OBST-10-01",
+          "OBST-08-10"
+        ],
+        "selected_id": null,
+        "rehearsal_excluded_id": "OBST-03-06",
+        "selection_status": "BLOCKED_MISSING_AUTHENTICATED_PRECONTEST_DRAW"
+      },
+      "world_state": null,
+      "eligible_for_combat_choreography": false,
+      "eligible_for_final_render": false
+    },
+    {
+      "fixture_id": "87",
+      "source_pairing": {
+        "home_id": "6",
+        "away_id": "5"
+      },
+      "arena": {
+        "node_id": "SALTWIND_STEPS",
+        "venue_candidate_id": "CAND-POST-SALTWIND",
+        "proposed_location_id": "LOC-POST-SALTWIND-STEPS",
+        "active_location_id": null,
+        "position_status": "NONMETRIC_UNPROMOTED_SCHEMATIC"
+      },
+      "source_architecture": {
+        "path": "planning/postseason/architecture/SALTWIND_STEPS.architecture.proposal.json",
+        "git_blob_sha": "726844df0b25f995f24c8955b919e6fe9bcf2c60"
+      },
+      "layers_ref": {
+        "source": "planning/postseason/PLAYOFF_ISLAND_ATLAS_MEMO_LOCATION_DEPTH_2026-12-02.proposal.json",
+        "selector": "locations[node_id=SALTWIND_STEPS].layers",
+        "names": [
+          "physical_arrival_environment",
+          "civilization_inhabitants",
+          "historical_memory_evolving_state"
+        ]
+      },
+      "feature_handle_prefix": "CAND-POST-SALTWIND::",
+      "feature_keys_by_access": {
+        "CONTESTANT": [
+          "WINDWARD_TERRACE",
+          "LEE_COURT",
+          "STAIR_LANES",
+          "WEST_GATE",
+          "EAST_GATE",
+          "WEST_READY_ROOM",
+          "EAST_READY_ROOM",
+          "UPPER_COURSE_TURNOUT",
+          "PROTECTED_FINISH_TERRACE"
+        ],
+        "OFFICIAL": [
+          "WIND_MARKERS"
+        ],
+        "SERVICE": [
+          "SOUTHERN_WINDSCREEN_FOUNDATIONS",
+          "SERVICE_YARD",
+          "RECOVERY_BAY"
+        ],
+        "RESTRICTED": [
+          "WINDWARD_PARAPET",
+          "SEA_FACE"
+        ],
+        "PUBLIC": [
+          "PUBLIC_CONCOURSE",
+          "SHELTERED_GRANDSTAND",
+          "RESULT_LOGGIA"
+        ],
+        "HOSPITALITY": [
+          "NEUTRAL_VIEWING_LODGE"
+        ],
+        "MEDIA": [
+          "MEDIA_GALLERY"
+        ]
+      },
+      "internal_links_count": 17,
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-010",
+          "entry_key": "PUBLIC_CONCOURSE",
+          "mode": "PUBLIC"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-021",
+          "entry_key": "WEST_READY_ROOM",
+          "mode": "CONTESTANT"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-021",
+          "entry_key": "EAST_READY_ROOM",
+          "mode": "CONTESTANT"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-030",
+          "entry_key": "SERVICE_YARD",
+          "mode": "SERVICE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-040",
+          "entry_key": "MEDIA_GALLERY",
+          "mode": "MEDIA"
+        }
+      ],
+      "history_trace_refs": [
+        {
+          "trace_id": "TRACE-HIST-POST-2017-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::UPPER_COURSE_TURNOUT",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2018-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2019-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2020-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2021-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2022-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::PROTECTED_FINISH_TERRACE",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2023-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2024-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::WINDWARD_PARAPET",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2025-QF-2",
+          "feature_handle": "CAND-POST-SALTWIND::SOUTHERN_WINDSCREEN_FOUNDATIONS",
+          "status": "UNPROMOTED"
+        }
+      ],
+      "camera_packet_ids": [
+        "SS-ESTABLISH-01",
+        "SS-INTERIOR-02",
+        "SS-HISTORY-03",
+        "SS-TRIAL-04",
+        "SS-FINISH-05"
+      ],
+      "challenge": {
+        "pool_policy_status": "UNSIGNED_PROPOSED_SHORTLIST",
+        "pool_ids": [
+          "OBST-08-02",
+          "OBST-01-04"
+        ],
+        "selected_id": null,
+        "rehearsal_excluded_id": "OBST-07-09",
+        "selection_status": "BLOCKED_MISSING_AUTHENTICATED_PRECONTEST_DRAW"
+      },
+      "world_state": null,
+      "eligible_for_combat_choreography": false,
+      "eligible_for_final_render": false
+    },
+    {
+      "fixture_id": "88",
+      "source_pairing": {
+        "home_id": "3",
+        "away_id": "2"
+      },
+      "arena": {
+        "node_id": "BREAKWATER_GROUNDS",
+        "venue_candidate_id": "CAND-POST-BREAKWATER",
+        "proposed_location_id": "LOC-POST-BREAKWATER-GROUNDS",
+        "active_location_id": null,
+        "position_status": "NONMETRIC_UNPROMOTED_SCHEMATIC"
+      },
+      "source_architecture": {
+        "path": "planning/postseason/architecture/BREAKWATER_GROUNDS.architecture.proposal.json",
+        "git_blob_sha": "394f1d7411d4512d68619adb4e776f87d6ba8dd2"
+      },
+      "layers_ref": {
+        "source": "planning/postseason/PLAYOFF_ISLAND_ATLAS_MEMO_LOCATION_DEPTH_2026-12-02.proposal.json",
+        "selector": "locations[node_id=BREAKWATER_GROUNDS].layers",
+        "names": [
+          "physical_arrival_environment",
+          "civilization_inhabitants",
+          "historical_memory_evolving_state"
+        ]
+      },
+      "feature_handle_prefix": "CAND-POST-BREAKWATER::",
+      "feature_keys_by_access": {
+        "CONTESTANT": [
+          "TIDE_GATED_BASIN",
+          "RAISED_QUAY",
+          "BAFFLE_PLATFORM",
+          "DRY_COURT",
+          "SEAWALL_INNER_LANE",
+          "NORTH_HARBOR_STEPS",
+          "WEST_GATE",
+          "EAST_GATE",
+          "WEST_READY_ROOM",
+          "EAST_READY_ROOM"
+        ],
+        "SERVICE": [
+          "DRY_RESCUE_ACCESS",
+          "SERVICE_YARD",
+          "RECOVERY_BAY"
+        ],
+        "PUBLIC": [
+          "PUBLIC_PROMENADE",
+          "SPECTATOR_GALLERY",
+          "RESULT_LOGGIA",
+          "HISTORY_RECESS"
+        ],
+        "HOSPITALITY": [
+          "HOSPITALITY_LODGE"
+        ],
+        "MEDIA": [
+          "MEDIA_GALLERY"
+        ],
+        "OFFICIAL": [
+          "TIDE_CONTROL_STATION"
+        ],
+        "RESTRICTED": [
+          "OUTER_SEAWALL"
+        ]
+      },
+      "internal_links_count": 19,
+      "external_interfaces": [
+        {
+          "edge_id": "CAND-ISL-EDGE-011",
+          "entry_key": "PUBLIC_PROMENADE",
+          "mode": "PUBLIC"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-022",
+          "entry_key": "WEST_READY_ROOM",
+          "mode": "CONTESTANT"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-022",
+          "entry_key": "EAST_READY_ROOM",
+          "mode": "CONTESTANT"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-031",
+          "entry_key": "SERVICE_YARD",
+          "mode": "SERVICE"
+        },
+        {
+          "edge_id": "CAND-ISL-EDGE-041",
+          "entry_key": "MEDIA_GALLERY",
+          "mode": "MEDIA"
+        }
+      ],
+      "history_trace_refs": [
+        {
+          "trace_id": "TRACE-HIST-POST-2021-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::SEAWALL_INNER_LANE",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2022-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2023-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::DRY_RESCUE_ACCESS",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2024-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::SEAWALL_INNER_LANE",
+          "status": "UNPROMOTED"
+        },
+        {
+          "trace_id": "TRACE-HIST-POST-2025-QF-3",
+          "feature_handle": "CAND-POST-BREAKWATER::NORTH_HARBOR_STEPS",
+          "status": "UNPROMOTED"
+        }
+      ],
+      "camera_packet_ids": [
+        "BW-ESTABLISH-01",
+        "BW-INTERIOR-02",
+        "BW-HISTORY-03",
+        "BW-TRIAL-04",
+        "BW-FINISH-05"
+      ],
+      "challenge": {
+        "pool_policy_status": "UNSIGNED_PROPOSED_SHORTLIST",
+        "pool_ids": [
+          "OBST-09-08",
+          "OBST-09-01",
+          "OBST-12-04"
+        ],
+        "selected_id": null,
+        "rehearsal_excluded_id": "OBST-06-03",
+        "selection_status": "BLOCKED_MISSING_AUTHENTICATED_PRECONTEST_DRAW"
+      },
+      "world_state": null,
+      "eligible_for_combat_choreography": false,
+      "eligible_for_final_render": false
+    }
+  ],
+  "bye": {
+    "fixture_id": "85",
+    "team_id": "8",
+    "node_id": "BYE_HOUSE",
+    "feature_handle": "BYE_HOUSE::OBSERVATION_ROOM",
+    "proposed_location_id": "LOC-POST-BYE-HOUSE",
+    "active_location_id": null,
+    "contestant": false
+  },
+  "checks": {
+    "method": "fresh host JS cross-record structural comparisons of exact GitHub text; not canonical runtime validation or engineering. Normalized architecture CONTESTANT to topology contender explicitly; initial literal lower-case comparison mismatched labels, not source edges.",
+    "total": 44,
+    "passed": 44,
+    "failed": [],
+    "cases": [
+      {
+        "name": "three fixture IDs match source order",
+        "pass": true
+      },
+      {
+        "name": "first-seed bye unchanged",
+        "pass": true
+      },
+      {
+        "name": "no production attestations or receipts",
+        "pass": true
+      },
+      {
+        "name": "86 venue and proposed location identity",
+        "pass": true
+      },
+      {
+        "name": "86 candidate only, proposed ID absent from live registry",
+        "pass": true
+      },
+      {
+        "name": "86 three parent layers present",
+        "pass": true
+      },
+      {
+        "name": "86 all child layers present and candidate",
+        "pass": true
+      },
+      {
+        "name": "86 unique features and correct index count",
+        "pass": true
+      },
+      {
+        "name": "86 all internal link endpoints valid",
+        "pass": true
+      },
+      {
+        "name": "86 link count/index",
+        "pass": true
+      },
+      {
+        "name": "86 source geography routes match parent",
+        "pass": true
+      },
+      {
+        "name": "86 external interfaces match candidate edge/feature",
+        "pass": true
+      },
+      {
+        "name": "86 historical traces source anchors valid and unpromoted",
+        "pass": true
+      },
+      {
+        "name": "86 camera packets keys and landmarks match",
+        "pass": true
+      },
+      {
+        "name": "86 all latest proposed pool tickets in advisory and lexicon",
+        "pass": true
+      },
+      {
+        "name": "86 rehearsal selected not in latest proposed pool",
+        "pass": true
+      },
+      {
+        "name": "87 venue and proposed location identity",
+        "pass": true
+      },
+      {
+        "name": "87 candidate only, proposed ID absent from live registry",
+        "pass": true
+      },
+      {
+        "name": "87 three parent layers present",
+        "pass": true
+      },
+      {
+        "name": "87 all child layers present and candidate",
+        "pass": true
+      },
+      {
+        "name": "87 unique features and correct index count",
+        "pass": true
+      },
+      {
+        "name": "87 all internal link endpoints valid",
+        "pass": true
+      },
+      {
+        "name": "87 link count/index",
+        "pass": true
+      },
+      {
+        "name": "87 source geography routes match parent",
+        "pass": true
+      },
+      {
+        "name": "87 external interfaces match candidate edge/feature",
+        "pass": true
+      },
+      {
+        "name": "87 historical traces source anchors valid and unpromoted",
+        "pass": true
+      },
+      {
+        "name": "87 camera packets keys and landmarks match",
+        "pass": true
+      },
+      {
+        "name": "87 all latest proposed pool tickets in advisory and lexicon",
+        "pass": true
+      },
+      {
+        "name": "87 rehearsal selected not in latest proposed pool",
+        "pass": true
+      },
+      {
+        "name": "88 venue and proposed location identity",
+        "pass": true
+      },
+      {
+        "name": "88 candidate only, proposed ID absent from live registry",
+        "pass": true
+      },
+      {
+        "name": "88 three parent layers present",
+        "pass": true
+      },
+      {
+        "name": "88 all child layers present and candidate",
+        "pass": true
+      },
+      {
+        "name": "88 unique features and correct index count",
+        "pass": true
+      },
+      {
+        "name": "88 all internal link endpoints valid",
+        "pass": true
+      },
+      {
+        "name": "88 link count/index",
+        "pass": true
+      },
+      {
+        "name": "88 source geography routes match parent",
+        "pass": true
+      },
+      {
+        "name": "88 external interfaces match candidate edge/feature",
+        "pass": true
+      },
+      {
+        "name": "88 historical traces source anchors valid and unpromoted",
+        "pass": true
+      },
+      {
+        "name": "88 camera packets keys and landmarks match",
+        "pass": true
+      },
+      {
+        "name": "88 all latest proposed pool tickets in advisory and lexicon",
+        "pass": true
+      },
+      {
+        "name": "88 rehearsal selected not in latest proposed pool",
+        "pass": true
+      },
+      {
+        "name": "all 61 features unique across arenas",
+        "pass": true
+      },
+      {
+        "name": "12 distinct candidate edge mappings",
+        "pass": true
+      }
+    ]
+  },
+  "phase02_status": "SOURCE_RECONCILED_CANDIDATE_ONLY_DRAW_HOLD",
+  "production_holds": [
+    "AUTHENTICATED_PRECONTEST_CHALLENGE_DRAW",
+    "ATLAS_PROMOTION_AND_SITE_CONDITIONS",
+    "CHARACTER_COMPATIBLE_EQUIPMENT_AND_ACCESS",
+    "WORLD_TECH_TECHNICAL_RATIFICATION",
+    "INDEPENDENT_APPROVAL",
+    "CERTIFIED_RESULT"
+  ],
+  "active_world_mutations": false,
+  "challenge_selection_computed": false
+}

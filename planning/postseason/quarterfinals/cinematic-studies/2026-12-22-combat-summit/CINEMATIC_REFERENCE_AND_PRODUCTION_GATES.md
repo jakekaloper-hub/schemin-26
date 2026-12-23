@@ -1,0 +1,20 @@
+# Round 1 cinematic combat research and production gates
+2026-12-22 ET · Source-only summit. No final PNG generation or release permission.
+
+## Reference study: transferable cinematic principles
+The research is about film grammar, original characterization and visual clarity — not re-creating exact movie shots, actors, franchises, fight sequences or footage. No assets from these films are embedded.
+
+| Genre / reference | What the source teaches | Original production application |
+|---|---|---|
+| Action comedy / Jackie Chan film analysis | Tony Zhou's action-comedy essay emphasizes disadvantage, reaction visible together with action, environment, rhythm and earned payoff. https://vimeo.com/113439313 | Breakwater: show one physical interruption and its immediate funny reaction, use soccer/outhouse/plunger motifs instead of copied stunts. |
+| Martial arts / The Raid production notes | The filmmaker previsualizes the full sequence before choosing shot angles, maintaining spatial coherence and rhythm. https://media.fetch.fm/media/uploads/production-notes/2012/03/28/THE_RAID_production_notes_UK_FINAL.pdf | Every matchup: establish contact geography, choose a decisive frame, then match the response and recovery to the next frame. |
+| Action thriller / Chad Stahelski interview | Choreography is built around individual performers rather than generic moves. https://www.denofgeek.com/movies/chad-stahelski-interview-john-wick-2-highlander/ | Saltwind: centaur mass versus three-head synchronized perception; Quarry: hammer power versus precise golf timing. |
+| Sports drama / Creed director breakdown | Coordination between stunt department, cinematographer and performer produces a sustained legible physical sequence. https://theplaylist.net/watch-ryan-coogler-breaks-down-the-single-take-boxing-round-in-creed-20151204/ | Progressive physical exertion and recovery; no resetting bruises, moisture, scuffed gear or fatigue between adjacent pages. |
+| Gladiatorial epic / American Cinematographer interview | Period design, costume and cinematography work together to communicate scale, texture and arena spectacle. https://theasc.com/article/gladiator-death-or-glory/ | Use familiar island environments, weather, protected spectators and lighting progression to support the combat rather than obscure it. |
+| Pro wrestling / performer selling and character reactions | Audience attachment depends on physical and facial reactions that make a fictional contest emotionally credible. https://www.f4wonline.com/news/stephanie-mcmahon-advice-aspiring-wwe-wrestlers/ | Match each blow, defensive action or collision to a visible consequence; finishers earn their comedy by escalating from earlier moves. |
+
+## Mandatory beats per clash
+Each actual board must visually establish target/space, include a legible physical contact or committed physical counter with visible reaction, and lead into the next action or recovery. No generic standoff as only coverage. Multiple distinguishable shots, not just duplicated pose or extra text. Original moves, no copied action sequences. No gratuitous gore; restrained surface blood, sweat, scuffed/torn material and bruising are fictional performance texture, with continuity across adjacent pages. No new weapon if gear authority is not established. No unrelated resort insert. No actual real-world routes, operations, attack instruction, or broadcast claim.
+
+## Evidence and approval boundaries
+Three independent AI workstreams each represent four production advisory domains; lead reconciles the 12 lenses and acts as independent structural/source review of their files. This is not a claim of attendance by twelve authenticated human specialists or twelve separate model sessions. Storyboard file QA is not finished raster QA, deterministic identity binding, native rendering, or permission to generate. All prior approved delivery art remains untouched. P023 and P024 previously rejected/unsuitable candidates are retained as history, not selected final art. Preserve all 33 positions, six inactive alternate branches, selected fantasy outcomes, and both semifinal teasers held. No final PNGs.

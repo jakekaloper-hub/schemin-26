@@ -1,0 +1,94 @@
+{
+  "schema": "schemin.week15.2.character_reference_candidate_review.v1",
+  "status": "INDEPENDENT_VISUAL_QA_PASS_FOR_OWNER_REVIEW_ONLY",
+  "date": "2026-12-18",
+  "source_commit": "1e0cf46e107f5418cb54ebfa1f556004894d4fd0",
+  "task": "MEMO-W15-208",
+  "commissioner_decisions": [
+    "Prepare separate full-body reference candidates for review",
+    "Use existing body of Wilson Lurk in 15.1 folder"
+  ],
+  "scope": "Standalone draft reference candidates only. User's latest correction directs Wilson Look/D0nkey K0ng established Week 15.1 body, not a redesign. No folios or authority promotion.",
+  "generation": {
+    "method": "first-party built-in image generation; one single-subject appearance reference candidate per character",
+    "actual_governed_C1": false,
+    "actual_folio_generation_jobs": 0
+  },
+  "characters": [
+    {
+      "character_id": "CHAR-WILSON-LOOK",
+      "source": {
+        "filename": "P009 - The Book and the rock.png",
+        "mac_project_relative_path": "2026 Memos/Weeks/wk15/wk15.1/P009 - The Book and the rock.png",
+        "sha256": "8d5ce940d91af107226946f58737558bfd64fea72c283ff2ed4d84aa330bf74d",
+        "dimensions": [
+          941,
+          1671
+        ],
+        "original_mac_sha256_matches_transferred_bytes": true,
+        "source_role": "EXACT_APPROVED_OPENING_FOLIO_WILSON_BODY_PRECEDENT_ONLY",
+        "original_raw_asset_uploaded": false
+      },
+      "candidate": {
+        "path": "canon/characters/assets/CHAR-WILSON-LOOK/candidate/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_REVIEW_V1.png",
+        "sha256": "ebcefc1e3806cc48d7fef3b5e571b0680afe3d09d361a2161f44db31a26e5329",
+        "git_blob_sha": "0bc743619d2b0ece910a6024ea4a7965f604fc9b",
+        "dimensions": [
+          1199,
+          1312
+        ],
+        "bytes": 2541617
+      },
+      "independent_visual_qa": {
+        "status": "PASS_FOR_OWNER_REVIEW",
+        "findings": "One gorilla head and integrated upper torso, two arms and hands; one equine lower body with exactly four distinct hooves; one tail; red velvet gold-brocade cape, trophy/laurel crest, gold clasp, Arsenal cannon axe retained.",
+        "limitations": "Generated standalone interpretation, not pixel extraction. More upright neutral pose; cape drape, trophy placement, hair/face subtly differ, axe shaft partly occluded, frontal hip cannon panel not necessarily visible."
+      },
+      "request": "Prepare faithful isolated full-body neutral reference from exact Week 15.1 P009; preserve four-hoof integrated gorilla-centaur morphology, crimson gold-trim cape, Arsenal cannon axe; no redesign or other subject.",
+      "historical_identity_retained": true,
+      "old_bipedal_renderer_source_blocked": true,
+      "owner_approval": null,
+      "reference_promotion": null,
+      "actual_renderer_mount": null,
+      "formal_C1": null
+    },
+    {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "source": {
+        "filename": "Schemin-26-W15-The-Look-Book-Character-Lock-Corrected.png",
+        "sha256": "ce257f333436971daaf662c4fca9e3f7b1b6d3a5ddf989f559b27c699a4dcb87",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "source_role": "COMMISSIONER_AUTHORIZED_SCOPED_SUPPLEMENTAL_APPEARANCE_ONLY",
+        "original_raw_asset_uploaded": false
+      },
+      "candidate": {
+        "path": "canon/characters/assets/CHAR-PHILLIP-PITTS/candidate/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_REVIEW_V1.png",
+        "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+        "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "bytes": 2722074
+      },
+      "independent_visual_qa": {
+        "status": "PASS_FOR_OWNER_REVIEW",
+        "findings": "Exactly three serpent heads and necks attached to one humanoid torso, two arms/hands and two armored legs/boots; no tail or coil. Gold chain, dark gold-trim plates, rope waist, three-pronged golden trident, separate rock.",
+        "limitations": "Generated interpretation rather than pixel extraction; armor glyph placement, head poses and lighting/scale differ subtly."
+      },
+      "request": "Isolate Pitts's corrected Dec 17 bipedal three-headed appearance with dark gold-trim armor, trident and rock; no coils or extra limbs, neutral full-body studio review reference.",
+      "historical_identity_retained": true,
+      "owner_approval": null,
+      "reference_promotion": null,
+      "actual_renderer_mount": null,
+      "formal_C1": null
+    }
+  ],
+  "approval_next": "Commissioner review of each standalone candidate independently. Preserve historical identity and current source conflict until explicit scoped approval and proper renderer source binding, independent formal C1 and separate folio authorization.",
+  "render_authorized": false,
+  "release_eligible": false,
+  "actual_results": null
+}

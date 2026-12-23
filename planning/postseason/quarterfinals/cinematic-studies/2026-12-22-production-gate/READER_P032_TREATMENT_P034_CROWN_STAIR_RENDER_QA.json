@@ -1,0 +1,47 @@
+{
+  "reader": "P032",
+  "treatment": "P034-R2-CROWN-STAIR-TEASER",
+  "title": "The Fourth Knock",
+  "status": "candidate_for_commissioner_approval",
+  "previous_reader": {
+    "folio": "P031",
+    "rd1_filename": "LookBook.PNG",
+    "rd1_sha256": "d0f88192eae2e9f6ace44064b0e819f412f0edeea220bd7b0b4a51df88b85f61",
+    "rd1_dimensions": "916x1717",
+    "visual_review": "Matches protected approved composition; standardized 1080x1920 Library copy available separately, no Mac edits"
+  },
+  "venue_candidate": "CAND-POST-CROWN-STAIR",
+  "scope": "Editorial semifinal venue preview only; no Atlas promotion, arrival claim, or outcome",
+  "drawing_source": {
+    "blob": "d6c62775b1436db0f3d0c8f5f47f1d110a27f276",
+    "sha256": "28a4a25d6df104be14fef7cb5d11ac5445672007ac8a34222d11db80c577b498"
+  },
+  "reference_sha256": [
+    "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb"
+  ],
+  "fixture": {
+    "home": "#1 His Majesty’s Blood",
+    "away": "#4 Dr. Duckhook",
+    "outcome": "UNDECIDED (preview)"
+  },
+  "historical_copy": [
+    "2025 SEMIFINAL: The Immortal 152.20 — Dr. Duckhook 151.80",
+    "2026 WEEK 10: His Majesty’s Blood 208.76 — Dr. Duckhook 127.67"
+  ],
+  "qa": {
+    "independent_attempt_A": "Venue, character HMB, layout, historical copy and seeds PASS; Duckhook club duplicated clubhead and missing forearm, required revision",
+    "attempt_B": "Lead visual recheck: one supported putter with rubber grip and single blade, mechanical/braced arm restored, no alteration to historic text; dark charcoal/slate palette, protected galleries, separated portraits, no current outcome",
+    "native": "941x1672",
+    "export": "1080x1920 proportional resize and center extent, no stretching",
+    "no_page_number": true
+  },
+  "artifact": {
+    "filename": "Schemin-26-Round-1-Reader-P032-The-Fourth-Knock-1080x1920.png",
+    "native_sha256": "d1d3cf2f6e7a54b76cfc5bc05b6ffb24f63a81a7718784ca75a9540402b56abe",
+    "export_sha256": "2e2d6cd732ca2b5852e37cd1b33b758c5999e2b0780e6d96262b1bf2b1098e3e",
+    "bytes": 2632597,
+    "library_id": "libfile_fde3_f-b6d9753c602c81918d707d9db9280d9b_2eee84e7ff348191b640e7e89e21c377"
+  },
+  "P033": "HELD"
+}

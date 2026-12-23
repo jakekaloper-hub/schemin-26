@@ -1,0 +1,73 @@
+{
+  "id": "P023",
+  "reader_position": 5,
+  "authorization": "COMMISSIONER_SCOPED_REATTEMPT_ONLY_COMPLETED",
+  "status": "COMMISSIONER_REVIEW_CANDIDATE_CONDITIONAL_SOURCE_SURFACE",
+  "source": {
+    "git_blob": "56430255828b9cc6c00c0bec00204a318f08a12c",
+    "sha256": "2727803bc4cfed925b2bda0ea4a34e40602b7adfe34f3a2ae77d716425836585",
+    "note": "Verified active branch blob. Exact source file must be attached and inspected on authorized generation.",
+    "repository_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/drawings/P023.svg"
+  },
+  "reference_hashes": [
+    {
+      "reference_id": "REGISTERED_PRIMARY:CHAR-KEVIN-ZEEK",
+      "sha256": "df597e71aed77ddf510fd81f3fcd4ee812ac22b8f8e129e276dc5edfbd9dddc1",
+      "local_bytes_reverified": true,
+      "submitted_as_input": true
+    },
+    {
+      "reference_id": "REGISTERED_PRIMARY:CHAR-JORDAN-HOLLINGSHEAD",
+      "sha256": "c052e8c74939338517f1b14bbca5f2ea3d57146794f675d065698a44fb1064e8",
+      "local_bytes_reverified": true,
+      "submitted_as_input": true
+    },
+    {
+      "reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+      "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+      "local_bytes_reverified": true,
+      "submitted_as_input": true
+    }
+  ],
+  "style_reference": {
+    "id": "P022",
+    "sha256": "40271ae173fa4bacc42d4be660dd0e70285b1beb78de32334c79dc76d7f3c7a1"
+  },
+  "source_visual_reference_sha256": "5b00b8978fc41e462c14ac68ed70ef9953135d69d86666ab8a8333175dee22aa",
+  "provider_deterministic_subject_binding_receipt": false,
+  "native_dimensions": [
+    941,
+    1672
+  ],
+  "raw_sha256": "902403370c32c8fe0e0294461731e7959e51ebff6efe557664659bfe292d450b",
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P023-Tidal-Marker-Recovery-Reattempt-1080x1920.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "format": "PNG",
+    "sha256": "75e4c21f525a330761432f5ddd15dd01c95edd944a788f4396e7901c67bbb5bc",
+    "bytes": 3283764,
+    "aspect_preserving_export": true,
+    "native_master": false,
+    "custody": "Private Commissioner Library; no public raster publication"
+  },
+  "qa": {
+    "exact_reader_copy": "PASS_VISUAL",
+    "header": "ROUND 1 PLAYOFFS",
+    "shots": "PASS_3_SEQUENTIAL_BEATS_WITH_PAIR_PREP_SPLIT",
+    "wardrobe": "PASS_VISUAL",
+    "character_likeness": "PASS_VISUAL_REFERENCE_COMPARISON_NOT_DETERMINISTIC_CERTIFICATION",
+    "location": "CONDITIONAL_GLOSSY_DAMP_LOOKING_STONE_NOT_STRICTLY_DRY_NO_FLOODING",
+    "sigils_and_props": "PASS_VISUAL_MARSHAL_HORN_FLAG_EQUAL_MARKERS; gold prop resembles approved ceremonial reference, goblet-like shape",
+    "unmotivated_cutaways": "ABSENT",
+    "result": "UNDECIDED_PREP",
+    "independent_review": "SUITABLE_FOR_COMMISSIONER_REVIEW_WITH_LIMITATIONS",
+    "final_acceptance": false
+  },
+  "active_generation_queue": [],
+  "render_authorized": false,
+  "p024_authorized": false,
+  "release_eligible": false
+}

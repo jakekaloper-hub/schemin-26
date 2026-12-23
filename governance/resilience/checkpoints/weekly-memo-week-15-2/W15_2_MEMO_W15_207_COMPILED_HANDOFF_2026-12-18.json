@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0",
+  "checkpoint_id": "W15_2_MEMO_W15_207_COMPILED_HANDOFF_2026-12-18",
+  "project": "Schemin '26",
+  "workflow": "weekly-memo-week-15-2",
+  "stage": "MEMO-W15-207 compiled candidate and scoped gate handoff; no art/results or active world",
+  "owner": "the_librarian",
+  "source_authority": "planning/postseason/quarterfinals/W15_2_MEMO_W15_207_CLOSURE_AND_GATES_2026-12-18.md",
+  "completed_at": "2026-12-18T20:14:11.601936+00:00",
+  "input_fingerprints": [
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_RECOMPILED_MEMO_PAGE_CONTRACTS.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "37a3939b28582da4ba47109e8fd33f9e53ebeb88"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_RECOMPILED_GENERATION_INTENT_PACKETS.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "52a19a5e142b5a77d4b36be77c9288b1fbbe4862"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMBAT_BEACH_RESULTS_2026-12-18.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "55cad08a6c5beb2c4369e2fa51d82f1da957b127"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_SCOPED_AUTHORITY_DOSSIER_2026-12-18.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "581390760d7147fa6003ca59254ecff6d27ed4e6"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_SCOPED_SALTWIND_APPEARANCE_AUTHORITY_2026-12-18.json",
+      "digest_algo": "git_blob",
+      "digest": "0c9731a6204b825ef8896d336bc3ab26a9d58f2d"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_SCOPED_BROADCAST_EXCEPTION_FUTURE_REVIEW_2026-12-18.md",
+      "digest_algo": "git_blob",
+      "digest": "1538486d01d84ba44e95c80e06ffcaf2615f8c41"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_PAGE_CONTRACTS.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "ad77a8f83e1ac73f76c7082240e9810c2dd9a084"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILED_GENERATION_INTENT_PACKETS.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "176e306debe6f598df7e779fb6124bb0084ca5ab"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILE_QA_2026-12-18.json",
+      "digest_algo": "git_blob",
+      "digest": "75c905d3726845d9f8249ccd7d63aafba9d583c8"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_MEMO_W15_207_CLOSURE_AND_GATES_2026-12-18.md",
+      "digest_algo": "git_blob",
+      "digest": "215503048bc35b5d29dfebead596a21748eb11d8"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/validate_w15_2_phase06_continuation.py",
+      "digest_algo": "git_blob",
+      "digest": "7005b22a8567861367d5db9fe4aa1c91b00339aa"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/compile_w15_2_phase06_continuation.py",
+      "digest_algo": "git_blob",
+      "digest": "3025967f5e6a0b1343428643114007e1a003d06d"
+    },
+    {
+      "path": "planning/postseason/LOSERS_BEACH_WARDROBE_2026.json",
+      "digest_algo": "git_blob",
+      "digest": "0da9fdaa55cb3a34ca5230436276ca7a7b95f7ba"
+    },
+    {
+      "path": "planning/postseason/test_world_tech_exception.mjs",
+      "digest_algo": "git_blob",
+      "digest": "ddfa190816d6f4c988f29152bd6e811d20e3bbf4"
+    },
+    {
+      "path": "governance/execution-control/TASK_REGISTRY_V1.json",
+      "digest_algo": "git_blob",
+      "digest": "1f6409bc27f2be62fc0fdf78e5663c7840561022"
+    },
+    {
+      "path": "memo-os/week-15/_INDEX.md",
+      "digest_algo": "git_blob",
+      "digest": "edc3fc8e5bf52978f046a619d371063f08a88dc9"
+    },
+    {
+      "path": "memo-os/week-15/W15_2_MEMO_W15_207_RUNTIME_VERIFICATION_2026-12-18.json",
+      "digest_algo": "git_blob",
+      "digest": "15c70e09f182ed4df9cdc1fcdee511ecd1a950e7"
+    }
+  ],
+  "evidence": [
+    "planning/postseason/quarterfinals/W15_2_MEMO_W15_207_CLOSURE_AND_GATES_2026-12-18.md",
+    "planning/postseason/quarterfinals/W15_2_PHASE_06_CONTINUATION_COMPILE_QA_2026-12-18.json",
+    "memo-os/week-15/W15_2_MEMO_W15_207_RUNTIME_VERIFICATION_2026-12-18.json",
+    "commit:238f5650bfb143360a9a48f9a189d60020c02279"
+  ],
+  "invalidation_triggers": [
+    "New character source or owner feedback, wardrobe/source authority changes",
+    "Actual scoped Atlas or World/Tech permission or new broadcast ratification",
+    "Certified final data or scoring correction; House Looks authorized pregame text recovered",
+    "Exact contract, intent, source or registry/index changes; no render authority inferred"
+  ]
+}

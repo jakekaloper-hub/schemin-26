@@ -27,7 +27,9 @@ t('Early historical island media episodes do not assert electronic camera archiv
 t('Modern fixtures in recent seasons explicitly require World Tech ratification',()=>{
  assert.match(proposal,/2025.*WORLD\/TECH EXCEPTION REQUIRED/);
  assert.match(proposal,/2026.*WORLD\/TECH EXCEPTION REQUIRED/);
- assert.match(broadcast.status,/WORLD_TECH_CANON_HELD/);
+ assert.equal(broadcast.status,'FOUNDER_F08_AUTHORIZED_CREATIVE_DIRECTION_TECH_CANON_HELD');
+ assert.equal(broadcast.technical_doctrine.distribution_to_mainland.state,'HOLD_WORLD_TECH');
+ assert.equal(broadcast.current_2026.release_gate,'NEEDS_ACTIVE_ATLAS_LOC_AND_WORLD_TECH_ACCEPTANCE_AND_2026_OFFICIAL_RESULT_LOCK');
 });
 t('The island remains owner-neutral and physically unpromoted while technology is unresolved',()=>{
  assert.equal(atlas.hypothesis.public_mainland_gate.owner_character_id,null);

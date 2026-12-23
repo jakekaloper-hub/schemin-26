@@ -1,0 +1,206 @@
+{
+  "schema": "schemin.postseason.semifinal.flaim_refresh.v1",
+  "capture": "2026-12-23T20:12:56.458Z (initial fresh reads; post-registry-refresh confirmation 2026-12-23T20:16:31.397Z)",
+  "provider": "Flaim / ESPN football 1417621",
+  "season": 2026,
+  "week": 16,
+  "provider_current_matchup_period": 16,
+  "standings_update_date": "2026-12-23T08:04:52.841Z",
+  "source_calls": [
+    "get_user_session",
+    "get_league_info",
+    "get_matchups week 16 (standard/detail)",
+    "get_matchups week 15 and selected historic weeks",
+    "get_standings 2015–2026",
+    "refresh_leagues ESPN",
+    "get_user_session",
+    "get_matchups week 16",
+    "get_league_info"
+  ],
+  "bracket": [
+    {
+      "key": "ESPN:football:1417621:2026:16:8:12",
+      "provider_unique_fixture_id": null,
+      "home": {
+        "id": 8,
+        "name": "His Majesty’s Blood",
+        "seed": 1,
+        "record": "10–4",
+        "regular_season_pf": "2200.29",
+        "score": "0.00",
+        "projected": "145.82547199"
+      },
+      "away": {
+        "id": 12,
+        "name": "Dr. Duckhook",
+        "seed": 4,
+        "record": "9–5",
+        "regular_season_pf": "2146.62",
+        "score": "0.00",
+        "projected": "160.68804958"
+      },
+      "winner": "UNDECIDED",
+      "tier": "WINNERS_BRACKET"
+    },
+    {
+      "key": "ESPN:football:1417621:2026:16:3:6",
+      "provider_unique_fixture_id": null,
+      "home": {
+        "id": 3,
+        "name": "Slob on my Dobb",
+        "seed": 2,
+        "record": "10–4",
+        "regular_season_pf": "2261.71",
+        "score": "0.00",
+        "projected": "167.45608969"
+      },
+      "away": {
+        "id": 6,
+        "name": "Three Dreaded Snake",
+        "seed": 3,
+        "record": "8–6",
+        "regular_season_pf": "1864.54",
+        "score": "0.00",
+        "projected": "143.67596142"
+      },
+      "winner": "UNDECIDED",
+      "tier": "WINNERS_BRACKET"
+    }
+  ],
+  "quarterfinal_results": [
+    {
+      "winner_id": 12,
+      "loser_id": 11,
+      "score": "179.70–128.76"
+    },
+    {
+      "winner_id": 6,
+      "loser_id": 5,
+      "score": "139.34–104.54"
+    },
+    {
+      "winner_id": 3,
+      "loser_id": 2,
+      "score": "188.04–148.40"
+    }
+  ],
+  "bye": {
+    "team_id": 8,
+    "disposition": "BYE; no quarterfinal win"
+  },
+  "history": [
+    {
+      "id": "C18",
+      "season": 2018,
+      "week": 16,
+      "stage": "SEMIFINAL",
+      "winner": "Kardiac Kids",
+      "winner_id": 8,
+      "points": "160.69",
+      "loser": "Christopher Columbus",
+      "loser_id": 12,
+      "loser_points": "153.26",
+      "margin": "7.43"
+    },
+    {
+      "id": "C25",
+      "season": 2025,
+      "week": 16,
+      "stage": "SEMIFINAL",
+      "winner": "The Immortal",
+      "winner_id": 8,
+      "points": "152.20",
+      "loser": "Dr. Duckhook",
+      "loser_id": 12,
+      "loser_points": "151.80",
+      "margin": "0.40"
+    },
+    {
+      "id": "C26",
+      "season": 2026,
+      "week": 10,
+      "winner": "His Majesty’s Blood",
+      "winner_id": 8,
+      "points": "208.76",
+      "loser": "Dr. Duckhook",
+      "loser_id": 12,
+      "loser_points": "127.67",
+      "margin": "81.09"
+    },
+    {
+      "id": "G24",
+      "season": 2024,
+      "week": 3,
+      "winner_id": 6,
+      "points": "96.78",
+      "loser_id": 3,
+      "loser_points": "88.02"
+    },
+    {
+      "id": "G25",
+      "season": 2025,
+      "week": 11,
+      "winner_id": 6,
+      "points": "136.92",
+      "loser_id": 3,
+      "loser_points": "114.06",
+      "margin": "22.86",
+      "owner_lineage_verified": true
+    },
+    {
+      "id": "G26",
+      "season": 2026,
+      "week": 9,
+      "winner_id": 3,
+      "points": "165.66",
+      "loser_id": 6,
+      "loser_points": "159.56",
+      "margin": "6.10"
+    },
+    {
+      "id": "GPF",
+      "season": 2026,
+      "week": 14,
+      "home_pf": "2261.71",
+      "away_pf": "1864.54",
+      "gap": "397.17"
+    },
+    {
+      "id": "PF11",
+      "years": "2015–2025",
+      "total_seasons": 11,
+      "regular_season_pf_leader_champions": 1,
+      "champion_year": 2017
+    },
+    {
+      "id": "GFORM",
+      "Hollingshead_2025_regular_record": "4–10",
+      "Pitts_2023_regular_record": "1–13"
+    }
+  ],
+  "limitations": [
+    "Provider matchupPeriodId:16 is shared, not a unique fixture ID; composite keys are derived locators only.",
+    "Winner bracket rows direct authority; standings seasonPhase anomalously regular_season, no scores decided.",
+    "Projection values stale quickly, not result or manuscript fact; render only final scores on certified outcome pages.",
+    "No signer/draw receipt or authorized alternate ESPN fixture ID source located; existing RESULT_SOURCE.json blob 5670f6c839f337956d9888bf26009da4fa9c8816 has same limitation.",
+    "No career total or all-time H2H inference from changing team names/owners; do not place 2025 rematch in Crown Stair as a historical location claim."
+  ],
+  "render_authorized": false,
+  "registry_refresh": {
+    "status": "SUCCESS",
+    "http_status": 200,
+    "current_leagues_refreshed": 5,
+    "historical_leagues_refreshed": 26,
+    "new_leagues": 0,
+    "post_refresh_session": "2026-12-23T20:16:31.397Z",
+    "post_refresh_matchup_read": "UNCHANGED both bracket pairings, scores, projections and UNDECIDED; still no fixture IDs"
+  },
+  "historical_owner_lineage": {
+    "source": "Annual Flaim get_league_info 2015–2026; verified owner continuity for current identities",
+    "team3": "Jordan Hollingshead 2020–2026; 2019 title predates his ownership",
+    "team6": "Phillip Pitts 2015–2026; 2025 owner continuity verified",
+    "team8": "Austin Byars 2015–2026",
+    "team12": "Zach Wilson 2016–2026; 2015 team-slot title is not his",
+    "usage": "2025 W11 challenger reference uses verified team6 owner continuity only; no career H2H or title extrapolation"
+  }
+}

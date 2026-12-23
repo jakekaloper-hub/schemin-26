@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "checkpoint_id": "W15_2_PHASE06_CONTROL_RECONCILIATION_2026-12-18",
+  "project": "Schemin '26",
+  "workflow": "weekly-memo-week-15-2",
+  "stage": "Phase06 bounded preproduction / backend source reconciliation, no render",
+  "owner": "the_librarian",
+  "source_authority": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+  "completed_at": "2026-12-18T19:36:06.114905+00:00",
+  "input_fingerprints": [
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+      "digest_algo": "git_blob",
+      "digest": "3e03bb5ce8046a29707dcada8fb154b74cbea14e"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_05_OWNER_FEEDBACK_AMENDMENT_2026-12-18.json",
+      "digest_algo": "git_blob",
+      "digest": "12b7281a43a2ebbae5eea6d4d93ca5b8b851b67e"
+    },
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_RECOMPILED_MEMO_PAGE_CONTRACTS.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "37a3939b28582da4ba47109e8fd33f9e53ebeb88"
+    },
+    {
+      "path": "canon/characters/CHAR-JORDAN-HOLLINGSHEAD/PLAYOFF_ISLAND_2026.json",
+      "digest_algo": "git_blob",
+      "digest": "1149ff901b6fc4d7d3ce654909dc40c4e002ed14"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "planning/postseason/quarterfinals/W15_2_PHASE_06_RECOMPILED_GENERATION_INTENT_PACKETS.proposal.json",
+      "digest_algo": "git_blob",
+      "digest": "52a19a5e142b5a77d4b36be77c9288b1fbbe4862"
+    },
+    {
+      "path": "governance/execution-control/TASK_REGISTRY_V1.json",
+      "digest_algo": "git_blob",
+      "digest": "269cd32ed3acb49bf0894b6e16403c255d747add"
+    },
+    {
+      "path": "memo-os/_INDEX.md",
+      "digest_algo": "git_blob",
+      "digest": "41a037ab0dc7e5059d5d72ded52a367af1228a73"
+    },
+    {
+      "path": "memo-os/week-15/_INDEX.md",
+      "digest_algo": "git_blob",
+      "digest": "114fcf76d78a4d53f9d0d91ae0576ca0fb2744d6"
+    },
+    {
+      "path": "memo-os/week-15/BACKEND_CONTROL_RECONCILIATION_2026-12-18.md",
+      "digest_algo": "git_blob",
+      "digest": "e354790c891c2e2e01d24cda095bc475f17030db"
+    }
+  ],
+  "evidence": [
+    "memo-os/week-15/BACKEND_CONTROL_RECONCILIATION_2026-12-18.md",
+    "planning/postseason/quarterfinals/W15_2_PHASE_06_FINAL_VISUAL_DIRECTION_BOARD_2026-12-18.md",
+    "commit:aba5db94181778dcff08b812fcdace825fa20945",
+    "commit:bc7af304124789b127b1321ca7a0b4d638b27b69"
+  ],
+  "invalidation_triggers": [
+    "Authoritative character source, owner feedback, or candidate source changes",
+    "Verified league truth or conditional branch gate changes",
+    "Intent/registry/index/receipt changes or missing exact bytes",
+    "Commissioner reopens scope; actual approval gates remain separate"
+  ]
+}

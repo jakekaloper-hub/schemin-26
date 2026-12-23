@@ -1,0 +1,40 @@
+{
+  "id": "P025",
+  "reader_position": 7,
+  "status": "RENDERED_CANDIDATE_COMMISSIONER_REVIEW_REQUIRED",
+  "source_packet": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P025_GENERATION_PACKET.json",
+  "prior_attempt": "Blocked no artifact",
+  "scope": "Nonviolent competitive checkpoint race, incidental sports contact, fuller athletic trunks; source narrative and print copy preserved",
+  "reader_copy_exact": "Slob on my Dobb reaches the first checkpoint. Red Leopards answers at the next. Both recover on equal routes; the contest returns to dry ground.",
+  "reference_inputs": [
+    "37de5ed71dd13c842cdfbb40ba08d95de01a6a45a332ded46cd623437c1f34bc",
+    "449f1360c4d86dfab8f6553a5950f67f989c2fe92e6d4b557125f2a9c5e30281"
+  ],
+  "native_dimensions": [
+    941,
+    1672
+  ],
+  "raw_sha256": "4b71c25a4c1cb20596feecd1448048ccf9952387bcfa637028fa34cd52491a9a",
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P025-Checkpoint-Contest-1080x1920.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "format": "PNG",
+    "sha256": "3f92abb06835246529e0f6473c82cd19551af28442b16d49bf9996e6e76eba41",
+    "bytes": 3413381,
+    "native_master": false,
+    "proportional_padded_export": true,
+    "custody": "Private Commissioner Library"
+  },
+  "qa": {
+    "copy": "PASS exact OCR and visual",
+    "action": "PASS three active shots, correct marker ownership, both move on equal routes, outcome neutral",
+    "continuity": "CONDITIONAL: reflective wet ground and splashes contradict dry-ground caption; badge changed from Ole Miss to stylized team badge; athletic trunks fuller; only source and approved P024 mounted",
+    "review": "Independent AI QA; candidate only; not a strict full pass"
+  },
+  "render_authorized": false,
+  "active_generation_queue": [],
+  "release_eligible": false
+}

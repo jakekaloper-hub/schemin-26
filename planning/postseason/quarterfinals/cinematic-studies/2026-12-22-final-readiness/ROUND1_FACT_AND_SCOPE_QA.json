@@ -1,0 +1,49 @@
+{
+  "source_commit": "e9625e34ca2fbb4135aed09a564bf6cc557b7a03",
+  "edition": "ROUND 1 PLAYOFFS",
+  "checks": {
+    "assembly_31": true,
+    "copy_override_30": true,
+    "sequence_preserved": true,
+    "all_drawing_and_score_sources_pin_match": true,
+    "three_scoreproofs": true,
+    "last_approved_P033": true,
+    "no_active_queue": true,
+    "only_active_finishes": true,
+    "no_fractional_label": true
+  },
+  "wins": [
+    {
+      "winner": "Dr. Duckhook",
+      "loser": "Seven Deadly Chins",
+      "winning_score": 179.7,
+      "losing_score": 128.76
+    },
+    {
+      "winner": "Three Dreaded Snake",
+      "loser": "D0nkey K0ng",
+      "winning_score": 139.34,
+      "losing_score": 104.54
+    },
+    {
+      "winner": "Slob on my Dobb",
+      "loser": "Red Leopards",
+      "winning_score": 188.04,
+      "losing_score": 148.4
+    }
+  ],
+  "assembly_sha": "19dff16906b649b29adeea43bac22a06b3ce2fe1",
+  "copy_sha": "5d4b6947f0b43891408a6be42370790311caa6ff",
+  "disposition": "Source selection integrity verified; no live change claims, new render, physical world approval, or release. User accepted P033 exact-size private export; native gate still unproven.",
+  "p033_export": {
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "sha256": "8ab8a67224e0af4a3bbc5a8155662f6ed9e0af062df7311fff46e4fbf111528f",
+    "freshly_rehashed": true,
+    "approved_in_chat": true,
+    "native": false
+  },
+  "held": 30
+}

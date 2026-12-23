@@ -1,0 +1,53 @@
+{
+  "id": "P024",
+  "reader_position": 6,
+  "status": "EDITORIAL_REATTEMPT_RENDERED_COMMISSIONER_REVIEW_REQUIRED",
+  "predecessor_candidate": "P024_REATTEMPT_RENDER_RECEIPT.json",
+  "source": {
+    "repository_path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/drawings/P024-editorial-v4.svg",
+    "git_blob": "80fcb8f5b0914b11f90994e04f1ba329cb799855",
+    "sha256": "d9b7a4025e2d26afa28092ef2bf2bfce6ac92ae843b66aad4929ed000c8c63f9"
+  },
+  "manuscript_overlay": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/P024_MANUSCRIPT_COPY_RECONCILIATION.json",
+  "reader_copy_exact": [
+    "Slob on my Dobb: “Wrong football!”",
+    "Red Leopards: “Nice save, keeper.”",
+    "The marshal cuts in: “Markers first!”",
+    "Both break for the opening checkpoint."
+  ],
+  "reference_input_sha256s": [
+    "134d6d635940b1087954f5ba85b986a0dc9c97ae23a6a8ab0745ca8de73b36a9",
+    "47c837d14faf428af2d544313bd138032aa55ba7748cfcc7a3de36139fd95c1e",
+    "75e4c21f525a330761432f5ddd15dd01c95edd944a788f4396e7901c67bbb5bc"
+  ],
+  "provider_deterministic_subject_binding_receipt": false,
+  "native_dimensions": [
+    916,
+    1717
+  ],
+  "raw_sha256": "c64369ad296bb331ea23d9d796e6b826ba07d2d97c51a4fd587637cb168cebd1",
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P024-Opening-Clash-Editorial-Reattempt-1080x1920.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "format": "PNG",
+    "sha256": "449f1360c4d86dfab8f6553a5950f67f989c2fe92e6d4b557125f2a9c5e30281",
+    "bytes": 3259823,
+    "proportional_padded_export": true,
+    "native_master": false,
+    "custody": "Private Commissioner Library"
+  },
+  "qa": {
+    "reader_copy": "PASS_VISUAL_EXACT_NEW_COPY",
+    "action": "PASS_4_BEATS_ACTIVE_MARSHAL_REDIRECT_BOTH_FIGHTERS_IN_MOTION",
+    "join": "P023 ball warmup and civic cue; P025 unclaimed checkpoint next",
+    "continuity": "PASS_VISUAL_COSTUME_CHARACTER_GEOGRAPHY",
+    "limitations": "Reflective stone/splashes not strictly dry, plunger ceremonial shape, close-up counter footwork cropped; no deterministic subject binding. Padded export, no stretching.",
+    "review": "Independent AI visual review suitable for Commissioner; no automatic acceptance."
+  },
+  "active_generation_queue": [],
+  "render_authorized": false,
+  "release_eligible": false
+}

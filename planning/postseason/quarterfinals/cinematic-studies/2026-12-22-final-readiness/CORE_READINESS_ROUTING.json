@@ -1,0 +1,441 @@
+{
+  "core_commit": "ec5503d242ce28a09d66961b18632a5e6fc5ca75",
+  "source_git_hashes_verified": 18,
+  "registered_commands": [
+    "status",
+    "next",
+    "quick",
+    "consult",
+    "explore",
+    "map",
+    "brainstorm",
+    "challenge",
+    "premortem",
+    "research",
+    "spec",
+    "plan",
+    "execute",
+    "run",
+    "mission",
+    "debug",
+    "incident",
+    "test",
+    "verify",
+    "audit",
+    "redteam",
+    "quality_gate",
+    "polish",
+    "reconcile",
+    "sync",
+    "handoff",
+    "resume",
+    "ship",
+    "retro",
+    "learn",
+    "strengthen",
+    "gaps",
+    "board",
+    "explain",
+    "history"
+  ],
+  "routes": [
+    {
+      "command": "mission",
+      "lifecycle": [
+        "status",
+        "research",
+        "spec",
+        "premortem",
+        "plan",
+        "execute",
+        "test",
+        "verify",
+        "audit",
+        "redteam",
+        "polish",
+        "test",
+        "reconcile",
+        "handoff",
+        "retro",
+        "next"
+      ],
+      "mode": "build",
+      "primary": "the_beat_writer",
+      "secondary": [
+        "the_closer",
+        "the_gm"
+      ],
+      "directors": [
+        "the_closer",
+        "the_groundskeeper",
+        "the_beat_writer",
+        "the_gm"
+      ],
+      "counterweight_plan": {
+        "primary": "the_beat_writer",
+        "activated": true,
+        "edge": "truth-preserving narrative quality",
+        "failure_mode": "narrative coherence becoming stronger than evidentiary truth",
+        "counterweights": [
+          "the_scout",
+          "the_librarian"
+        ],
+        "trigger_reasons": [
+          "profile_trigger:storyline"
+        ],
+        "challenge_questions": [
+          "What is the verified event spine?",
+          "Which statements are interpretation rather than fact?",
+          "Did creative framing alter causality or history?"
+        ],
+        "preflight": [
+          "build the fact spine before prose"
+        ],
+        "during": [
+          "keep creative framing subordinate to the event spine"
+        ],
+        "postflight": [
+          "reconcile narrative claims against evidence and provenance"
+        ],
+        "tension": {
+          "id": "story_truth",
+          "name": "Claim Provenance",
+          "principle": "Every meaningful factual claim must know where it came from."
+        }
+      },
+      "participants": [
+        "the_beat_writer",
+        "the_closer",
+        "the_gm",
+        "the_scout",
+        "the_librarian"
+      ],
+      "orientation": {
+        "version": "1.0.0",
+        "task": "/bullpen mission finalize Round 1 storyline creative quality and production readiness, cross-domain board, 30 held folios",
+        "command": "mission",
+        "project": "schemin-26",
+        "planning_depth": "deep",
+        "matched_routes": [
+          {
+            "id": "command-and-director-routing",
+            "score": 1,
+            "hits": [
+              "mission"
+            ]
+          }
+        ],
+        "context_sources": [
+          "BULLPEN.md",
+          "docs/COMMAND_SYSTEM_V2.md",
+          "runtime/intentCompiler.js",
+          "runtime/router.js"
+        ],
+        "planning_contract": {
+          "max_context_sources": 6,
+          "max_preplanning_passes": 3,
+          "max_directors_before_action": 4,
+          "research": "reuse_known_evidence_then_fill_only_material_gaps",
+          "spec": "required_only_when_acceptance_or_authority_is_unclear",
+          "premortem": "material_risks_only_not_generic_brainstorming",
+          "board": "targeted_board_not_full_board_by_default",
+          "proof": "tests_verify_audit_with_regression_where_relevant"
+        },
+        "existing_task": null,
+        "expansion_rule": "Expand context only when a material evidence gap, authority conflict, failed test, or cross-domain dependency appears.",
+        "execution_rule": "Resolve an existing roadmap/task before creating a new one. Do not serialize every lifecycle phase into a separate planning pass. Collapse compatible work and move to execution once the minimum authoritative context is sufficient."
+      }
+    },
+    {
+      "command": "strengthen",
+      "lifecycle": [
+        "research",
+        "plan",
+        "execute",
+        "test",
+        "audit",
+        "learn"
+      ],
+      "mode": "build",
+      "primary": "the_setup_man",
+      "secondary": [
+        "the_commissioner",
+        "the_groundskeeper",
+        "the_architect"
+      ],
+      "directors": [
+        "the_closer",
+        "the_architect",
+        "the_umpire",
+        "the_setup_man",
+        "the_commissioner",
+        "the_groundskeeper"
+      ],
+      "counterweight_plan": {
+        "primary": "the_setup_man",
+        "activated": false,
+        "edge": "reliable systems architecture",
+        "failure_mode": "overengineering and solving scale problems before evidence earns the complexity",
+        "counterweights": [],
+        "trigger_reasons": [
+          "no_material_trigger_detected"
+        ],
+        "challenge_questions": [
+          "What observed failure earns this complexity today?",
+          "What is the simplest viable implementation?",
+          "What is the cost of delaying this sophistication?"
+        ],
+        "preflight": [
+          "state observed problem",
+          "describe simplest viable solution",
+          "state expected scale and delay cost"
+        ],
+        "during": [
+          "stay on the simplest path until an explicit expansion trigger is met"
+        ],
+        "postflight": [
+          "compare operational benefit, complexity introduced, and maintenance burden"
+        ],
+        "tension": {
+          "id": "quality_complexity",
+          "name": "Complexity Warrant",
+          "principle": "No material complexity increase without an identified failure, opportunity, or measurable quality gain."
+        }
+      },
+      "participants": [
+        "the_setup_man",
+        "the_commissioner",
+        "the_groundskeeper",
+        "the_architect"
+      ],
+      "orientation": {
+        "version": "1.0.0",
+        "task": "/bullpen strengthen renderer reliability workflow retry pipeline and 100 successful delivery preflight",
+        "command": "strengthen",
+        "project": "schemin-26",
+        "planning_depth": "deep",
+        "matched_routes": [
+          {
+            "id": "runtime-performance-and-reliability",
+            "score": 3,
+            "hits": [
+              "workflow",
+              "pipeline",
+              "retry"
+            ]
+          }
+        ],
+        "context_sources": [
+          "BULLPEN.md",
+          "runtime/lifecycleEngine.js",
+          "runtime/intentCompiler.js",
+          "runtime/capabilityRuntimeRouter.js"
+        ],
+        "planning_contract": {
+          "max_context_sources": 6,
+          "max_preplanning_passes": 3,
+          "max_directors_before_action": 4,
+          "research": "reuse_known_evidence_then_fill_only_material_gaps",
+          "spec": "required_only_when_acceptance_or_authority_is_unclear",
+          "premortem": "material_risks_only_not_generic_brainstorming",
+          "board": "targeted_board_not_full_board_by_default",
+          "proof": "tests_verify_audit_with_regression_where_relevant"
+        },
+        "existing_task": null,
+        "expansion_rule": "Expand context only when a material evidence gap, authority conflict, failed test, or cross-domain dependency appears.",
+        "execution_rule": "Resolve an existing roadmap/task before creating a new one. Do not serialize every lifecycle phase into a separate planning pass. Collapse compatible work and move to execution once the minimum authoritative context is sufficient."
+      }
+    },
+    {
+      "command": "audit",
+      "lifecycle": [
+        "audit"
+      ],
+      "mode": "audit",
+      "primary": "the_umpire",
+      "secondary": [
+        "the_librarian",
+        "the_warden"
+      ],
+      "directors": [
+        "the_umpire",
+        "the_architect",
+        "the_librarian",
+        "the_warden"
+      ],
+      "counterweight_plan": {
+        "primary": "the_umpire",
+        "activated": true,
+        "edge": "evidence-bound governance",
+        "failure_mode": "rigid governance and compliance theater",
+        "counterweights": [
+          "the_architect",
+          "the_closer"
+        ],
+        "trigger_reasons": [
+          "material_trigger:audit"
+        ],
+        "challenge_questions": [
+          "Which material failure does this control prevent or detect?",
+          "Can this be machine-enforced instead of documented?",
+          "Is this the minimum effective governance?"
+        ],
+        "preflight": [
+          "classify severity, blast radius, likelihood, and enforceability"
+        ],
+        "during": [
+          "prefer machine constraint, automated test, mandatory review, then documentation"
+        ],
+        "postflight": [
+          "retire or revise controls that neither prevent nor detect material failure"
+        ],
+        "tension": {
+          "id": "speed_certainty",
+          "name": "Decision Confidence Protocol",
+          "principle": "State urgency, reversibility, evidence confidence, and remaining uncertainty."
+        }
+      },
+      "participants": [
+        "the_umpire",
+        "the_librarian",
+        "the_warden",
+        "the_architect",
+        "the_closer"
+      ],
+      "orientation": {
+        "version": "1.0.0",
+        "task": "/bullpen audit independent quality gate provenance authority completion",
+        "command": "audit",
+        "project": "schemin-26",
+        "planning_depth": "standard",
+        "matched_routes": [
+          {
+            "id": "governance-and-proof",
+            "score": 4,
+            "hits": [
+              "audit",
+              "quality gate"
+            ]
+          },
+          {
+            "id": "execution-control",
+            "score": 1,
+            "hits": [
+              "completion"
+            ]
+          }
+        ],
+        "context_sources": [
+          "BULLPEN.md",
+          "governance/BULLPEN_EVIDENCE_STANDARD.md",
+          "governance/validators.js",
+          "docs/COMMAND_SYSTEM_V2.md"
+        ],
+        "planning_contract": {
+          "max_context_sources": 4,
+          "max_preplanning_passes": 2,
+          "max_directors_before_action": 3,
+          "research": "gap_driven_only",
+          "spec": "inline_unless_acceptance_or_scope_is_ambiguous",
+          "premortem": "only_for_material_failure_modes",
+          "board": "only_for_cross_domain_conflict_or_material_tradeoff",
+          "proof": "evidence_readback"
+        },
+        "existing_task": null,
+        "expansion_rule": "Expand context only when a material evidence gap, authority conflict, failed test, or cross-domain dependency appears.",
+        "execution_rule": "Resolve an existing roadmap/task before creating a new one. Do not serialize every lifecycle phase into a separate planning pass. Collapse compatible work and move to execution once the minimum authoritative context is sufficient."
+      }
+    },
+    {
+      "command": "reconcile",
+      "lifecycle": [
+        "reconcile"
+      ],
+      "mode": "audit",
+      "primary": "the_librarian",
+      "secondary": [
+        "the_scout",
+        "the_beat_writer",
+        "the_umpire"
+      ],
+      "directors": [
+        "the_librarian",
+        "the_umpire",
+        "the_scout",
+        "the_beat_writer"
+      ],
+      "counterweight_plan": {
+        "primary": "the_librarian",
+        "activated": false,
+        "edge": "canonical knowledge and provenance",
+        "failure_mode": "documentation accumulation and protection of obsolete canonical structure",
+        "counterweights": [],
+        "trigger_reasons": [
+          "no_material_trigger_detected"
+        ],
+        "challenge_questions": [
+          "Does an authoritative artifact already exist?",
+          "Who will use this and when?",
+          "What does this supersede and when can it retire?"
+        ],
+        "preflight": [
+          "search existing canon before creating a new authoritative artifact"
+        ],
+        "during": [
+          "extend authoritative sources instead of duplicating them where possible"
+        ],
+        "postflight": [
+          "retire or supersede displaced material and record lifecycle metadata"
+        ],
+        "tension": {
+          "id": "story_truth",
+          "name": "Claim Provenance",
+          "principle": "Every meaningful factual claim must know where it came from."
+        }
+      },
+      "participants": [
+        "the_librarian",
+        "the_scout",
+        "the_beat_writer",
+        "the_umpire"
+      ],
+      "orientation": {
+        "version": "1.0.0",
+        "task": "/bullpen reconcile canonical storyline score data quality and source of truth",
+        "command": "reconcile",
+        "project": "schemin-26",
+        "planning_depth": "standard",
+        "matched_routes": [
+          {
+            "id": "knowledge-and-session-context",
+            "score": 3,
+            "hits": [
+              "source of truth"
+            ]
+          }
+        ],
+        "context_sources": [
+          "BULLPEN.md",
+          "projects/PROJECT_CONTEXT_CONTRACT.md",
+          "projects/contextEngine.js",
+          "knowledge/memoryStore.js"
+        ],
+        "planning_contract": {
+          "max_context_sources": 4,
+          "max_preplanning_passes": 2,
+          "max_directors_before_action": 3,
+          "research": "gap_driven_only",
+          "spec": "inline_unless_acceptance_or_scope_is_ambiguous",
+          "premortem": "only_for_material_failure_modes",
+          "board": "only_for_cross_domain_conflict_or_material_tradeoff",
+          "proof": "targeted_tests_then_readback"
+        },
+        "existing_task": null,
+        "expansion_rule": "Expand context only when a material evidence gap, authority conflict, failed test, or cross-domain dependency appears.",
+        "execution_rule": "Resolve an existing roadmap/task before creating a new one. Do not serialize every lifecycle phase into a separate planning pass. Collapse compatible work and move to execution once the minimum authoritative context is sufficient."
+      }
+    }
+  ],
+  "scope": "Reversible preproduction only; no generation, merge, release or physical/world authority. Core routing is actual; staff execution requires separate evidence.",
+  "held_count": 30
+}

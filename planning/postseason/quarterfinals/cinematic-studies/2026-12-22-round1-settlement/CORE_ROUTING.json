@@ -1,0 +1,53 @@
+{
+  "core_commit": "ec5503d242ce28a09d66961b18632a5e6fc5ca75",
+  "command": "resume",
+  "mode": "build",
+  "primary": "the_beat_writer",
+  "secondary": [],
+  "counterweight_plan": {
+    "primary": "the_beat_writer",
+    "activated": true,
+    "edge": "truth-preserving narrative quality",
+    "failure_mode": "narrative coherence becoming stronger than evidentiary truth",
+    "counterweights": [
+      "the_scout",
+      "the_librarian"
+    ],
+    "trigger_reasons": [
+      "profile_trigger:storyline"
+    ],
+    "challenge_questions": [
+      "What is the verified event spine?",
+      "Which statements are interpretation rather than fact?",
+      "Did creative framing alter causality or history?"
+    ],
+    "preflight": [
+      "build the fact spine before prose"
+    ],
+    "during": [
+      "keep creative framing subordinate to the event spine"
+    ],
+    "postflight": [
+      "reconcile narrative claims against evidence and provenance"
+    ],
+    "tension": {
+      "id": "story_truth",
+      "name": "Claim Provenance",
+      "principle": "Every meaningful factual claim must know where it came from."
+    }
+  },
+  "orientation_keys": [
+    "version",
+    "task",
+    "command",
+    "project",
+    "planning_depth",
+    "matched_routes",
+    "context_sources",
+    "planning_contract",
+    "existing_task",
+    "expansion_rule",
+    "execution_rule"
+  ]
+}
+

@@ -1,0 +1,84 @@
+{
+  "schema": "schemin.w15.2.p003_experimental_reattempt_receipt.v1",
+  "source_commit": "27e074f84c2d80a09648ce587ed8314f62066e2a",
+  "date": "2026-12-20",
+  "treatment_id": "P003",
+  "scope": "ONE USER-AUTHORIZED EXPERIMENTAL REATTEMPT, no production or publication, not a blanket policy amendment.",
+  "user_directive": "/bullpen resume — resolve the renderer limitations, fix the four P003 QA findings and proceed with one reattempt following our Memo OS. Keep both victory scenarios open. Also expand storyline staging, storyboard and continuity.",
+  "attempt_count_this_turn": 1,
+  "cumulative_experimental_attempts": 2,
+  "provider_route_assessment": {
+    "registered_route": "CURRENT_CHATGPT_IMAGE_RENDERER",
+    "status": "PROVIDER_CAPABILITY_BLOCKED",
+    "potential_exact_geometry_route": "Runway Gen-4 image; official API indicates 1080:1920 support; actual applicable model/connector verification unavailable",
+    "connection_test": "whoami returned requires reauthentication, no Runway generation, uploads or charges",
+    "production_path_resolved": false
+  },
+  "tool": "image_gen.imagegen",
+  "input": {
+    "prompt_path": "P003_REATTEMPT_PROMPT_2026-12-20.txt",
+    "prompt_sha256": "b9d9423e9982a9c6e2f6bce82c2f607e56ee1f77bc6242965f253fc59529218e",
+    "identity_reference": "REGISTERED_PRIMARY:CHAR-AUSTIN-BYARS",
+    "identity_source_path": "canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg",
+    "identity_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "art_direction_only_reference": "W15_2_P003_EXPERIMENTAL_RAW_2026-12-20.png",
+    "art_direction_reference_sha256": "286109b41afd131489b31c95624d9bdc5ddf38c3b065e44257b87592ae085b2a",
+    "both_exact_local_paths_supplied_to_tool": true,
+    "requested_png_geometry": [
+      1080,
+      1920
+    ],
+    "provider_size_parameter": null,
+    "provider_attachment_receipt": null,
+    "provider_mounted_sha256": null,
+    "provider_deterministic_subject_binding_receipt": null
+  },
+  "raw_result": {
+    "path": "W15_2_P003_EXPERIMENTAL_REATTEMPT_RAW_2026-12-20.png",
+    "host_output_basename": "exec-d38556cf-4922-4d59-b6e4-4ce93ebac709.png",
+    "sha256": "d3bcbac16dc8201e55cda5db94151276704505568b3d0bb7927ee64f55f46ded",
+    "git_blob_sha": "2ba2ac39632b05fb43c04d3429d02824d92b85c8",
+    "bytes": 2328210,
+    "format": "PNG",
+    "mode": "RGB",
+    "dimensions": [
+      916,
+      1717
+    ],
+    "native_1080x1920": false,
+    "raw_unmodified": true
+  },
+  "independent_qa": {
+    "receipt": "W15_2_P003_REATTEMPT_INDEPENDENT_RASTER_QA_2026-12-20.json",
+    "pass": 12,
+    "fail": 2,
+    "not_proven": 3,
+    "original_four_defect_delta": {
+      "native_geometry": "FAIL STILL 916×1717",
+      "original_72px_proportional_typography_safe_margin": "PASS corrected; approximate min horizontal 106 px, top 67 px, bottom 142 px; original proportionate minimum 61.07px horizontal, 64.39px vertical",
+      "thumb_down": "PASS corrected",
+      "empty_open_miniature_pillory": "PASS corrected"
+    },
+    "strengthened_108px_target_margin": "FAIL on enhanced top margin target (67px vs scaled ~96.6px). Not a repeat of original safe-margin failure.",
+    "exact_copy_and_390px_legibility": "PASS visually",
+    "actual_formal_C1_fact_lock_and_renderer_receipts": "NOT PROVEN",
+    "technical_acceptance": false,
+    "publication_fidelity": false
+  },
+  "truth_scope": {
+    "source": "Flaim ESPN week 15 league 1417621 11:43 ET current summary",
+    "all_seven_fixture_rows_UNDECIDED": true,
+    "current_scores_unchanged": true,
+    "all_six_victory_scenarios_open": true,
+    "all_eight_combined_permutations_open": true,
+    "certified_results": null,
+    "P032_selection": null
+  },
+  "storyboard_scope": "121 previsualization beats covering 38 existing treatments/32 reader slots, all original 15 clashes, no new exact copy, no matches resolved; separate candidate storyboard contracts.",
+  "production_status": "EXPERIMENTAL_REATTEMPT_COMPLETE_NOT_NATIVE_PRODUCTION",
+  "active_generation_queue": [],
+  "actual_production_artifact": null,
+  "actual_mount_receipt": null,
+  "release_authorized": false,
+  "next_action": "This experiment quota is exhausted; preserve both raw tests. Reconnect or prove another receipt-capable, exact-geometry route; no more submissions absent fresh scoped authorization. Do not resize or crop any experiment to claim native production. Formal fact lock, C1, per-intent QA, conditional result and physical/tech gates still apply."
+}

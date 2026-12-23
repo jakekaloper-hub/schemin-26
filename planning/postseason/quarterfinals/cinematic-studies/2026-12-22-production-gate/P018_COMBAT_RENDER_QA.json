@@ -1,0 +1,60 @@
+{
+  "schema": "schemin.memo.round1.scoped_render_qa.v1",
+  "folio": "P018",
+  "date": "2026-12-23",
+  "status": "INDEPENDENT_QA_PASSED_CANDIDATE_AWAITING_COMMISSIONER_APPROVAL",
+  "source_drawing_blob": "f1cba4cafea1957417ab3821d4e29d72b738aab2",
+  "editorial_override_commit": "0ec2fbfe12af4658eddf11770f1bc0712af4e55f",
+  "commissioner_direction": "P018 Pitts throws rock knocking Wilson out, HMB laughing, three distinct fighting shots, P019 held; overrides prior later-finisher timing for visual KO only.",
+  "prior_approval": {
+    "P017": "Commissioner approved; exact Rd1 saved native hash verified",
+    "mac_file": "Three-panel centaur clash at Lee Court.png",
+    "sha256": "5af0cc4dffd5f2cd0763d58040a635363e66720f8b80f3ac2e5d4a23c37ffd3b"
+  },
+  "source_copy": [
+    "They trade ground, not excuses. Neither will surrender the center."
+  ],
+  "location": "CAND-POST-SALTWIND::LEE_COURT",
+  "active_location_id": null,
+  "story": "Editorial knockout; official neutral trial and certified result not changed, no numeric verdict. HMB detached editorial reaction only, not assumed direct attendance, route or broadcast.",
+  "shots": [
+    "Pitts throws P017 rock; trident laid on paving; all four Wilson hooves visible",
+    "Rock hits Wilson's forehead, non-graphic stunned reaction",
+    "Wilson collapsed intact, axe and rock separate, Pitts trident recovered, HMB laughing editorial inset"
+  ],
+  "reference_hashes": {
+    "Wilson": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+    "Pitts_primary": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+    "Pitts_lookbook": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+    "HMB_primary": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76"
+  },
+  "workflow": "First complete render rejected due gold editorial perimeter and dividers; second complete render corrected frame only; current character plates and HMB primary mounted, Pitts historical primary mounted first render. No optional dagger or shield. Independent agent verified final.",
+  "gates": {
+    "location_palette": "PASS",
+    "morphology": "PASS hero four hooves and two boots, 3 serpent heads each shot; collapsed hooves partly occluded naturally",
+    "contact": "PASS throw-impact-collapse non-graphic",
+    "cameo": "PASS HMB registered primary, hood and gold eyes, hand on chest/head tilted indicates laughter without mouth or invented face; detached inset",
+    "copy": "PASS exact two-sentence caption before throw, no current score",
+    "style": "PASS no gold template borders, ivory dividers; gold character props only",
+    "size": "PASS native 941×1672 near 9:16 and 1080×1920 cover fit without padding or stretching"
+  },
+  "raw": {
+    "width": 941,
+    "height": 1672,
+    "sha256": "b8d79f8f05efbb4da50f8a87b1503a9212e1e771cfc9508b2747be539e693c40"
+  },
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P018-The-Rock-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "sha256": "f9f54751b1d6d91972fa48a703f2cb3b0a6ddb98136a31089d2f1fdf1a5a1dcf",
+    "bytes": 3109845,
+    "library_file_id": "libfile_fde3_f-62c7f0f55be48191bbdf3039ddd42c98_2eee84e7ff348191b640e7e89e21c377",
+    "edge_colors": [
+      1567,
+      1529
+    ]
+  },
+  "limits": "HMB laughter inferred from posture, hood obscures mouth. Knockout is editorial only, not medical or official result declaration. Native near exact 9:16, no Mac writes.",
+  "next": "P019 HELD; reconcile P019–P020 final exchange/Triple Strike source to reflect P018 KO before authorizing; preserve final score P021."
+}

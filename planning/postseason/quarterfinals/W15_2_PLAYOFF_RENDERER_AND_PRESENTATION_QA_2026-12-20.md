@@ -1,0 +1,92 @@
+# W15.2 — Architect / Umpire issue-wide presentation and renderer gates
+Date: 2026-12-20 · America/New_York  
+Authority: Commissioner presentation correction; Architect/Umpire proposed implementation and fail-fast acceptance contract.  
+Source baseline: PR #356 head `6e958a2948bdcd5035068b4d338f9f8ae9fb8acf`.  
+Disposition: CANDIDATE GOVERNANCE / HOLD ALL PRODUCTION JOBS. This internal document name and its folio IDs are not audience-facing copy.
+
+## Findings to close (and do not misstate as closed)
+
+Both P003 diagnostics failed the exact native geometry gate. The first and second unmodified PNGs each have 916 × 1717 pixels (approximately 0.5335 width/height vs required 0.5625). Independent review of the second corrected the earlier proportional margin, thumb-down gesture and opened empty miniature pillory; it still failed native dimensions and the strengthened top-margin target. A prior proportional margin pass cannot establish native margin compliance. The commissioner then superseded the entire old visual direction, including the formerly accepted audience-facing version label, visible page identifier and generic repeated gold styling. Consequently the experimental rasters are archived diagnostic artifacts only, neither identity authorities nor template exemplars. Do not recertify either under the new hierarchy.
+
+| Artifact | Original dimensions / bytes | SHA-256 | Git blob |
+|---|---|---|---|
+| First diagnostic | 916 × 1717 / 2,435,567 | `286109b41afd131489b31c95624d9bdc5ddf38c3b065e44257b87592ae085b2a` | `9b924ab8399788ae974f17aaf1337875ff5f3c23` |
+| Second diagnostic | 916 × 1717 / 2,328,210 | `d3bcbac16dc8201e55cda5db94151276704505568b3d0bb7927ee64f55f46ded` | `2ba2ac39632b05fb43c04d3429d02824d92b85c8` |
+
+The two separately authorized experiments are exhausted. No additional attempt, external upload, provider spend, active route registration, outcome determination, release or publication is authorized by this board.
+
+## One preflight, one evidence chain
+
+Do not infer capabilities from a 9:16 request, output marketing, visual likeness, a successful attachment upload, an SDK's syntactic acceptance or a local file hash. Native geometry and formal Canon binding are separate necessary gates.
+
+- Current route `CURRENT_CHATGPT_IMAGE_RENDERER`: registry `canon/characters/renderer_capabilities_v1.json`, blob `de3a5659ea02890057550ceb12a4f7df7fc8d03c`, UNPROVEN. Exposed built-in generation has prompt and reference paths but no explicit native pixels and no required provider-side binding evidence. The two outcomes corroborate the limitation. No more prompt retries.
+- Runway Gen-4 Image is the promising **candidate** based on documented 1080:1920 ratio/pixel enumeration and reference/tag inputs. Prior read-only connector whoami returned reauthentication required. Model availability and actual provider mounted-byte hash, attachment, deterministic binding and generation receipts remain unestablished. Reauthentication alone does not fix Canon.
+- Runway GPT Image 2.5 1K portrait is documented as 1088 × 1920, not 1080 × 1920. Everygen exposes coarse ratio/tier rather than native pixels. Adobe Firefly generation args make exact size incompatible with the exposed referenceImage mode; exposed edit args use MP tiers. OpenArt route not proven. See prior `W15_2_P003_RENDERER_ROUTE_PREFLIGHT_2026-12-20.md`. No silent substitution or third-party uploads.
+- A controlled rendering pipeline would be a separate candidate only if it truly generates the original 1080 × 1920 integrated frame, implements the exact approved subject binding, records immutable input/output evidence and is registered by the competent authority. An off-canvas crop, resize, upscale, pad, letterbox, stretched plate, or text application to retrofit an incorrectly sized render is not that route. No presently qualified route evidenced. Do not promise a zero-failure stochastic output; engineer a zero-nonconforming-acceptance process.
+
+Before any paid call, job reservation or reference transfer, Architect establishes and Librarian/Umpire independently review:
+
+1. Provider model/version and accessible account; supported exact native width 1080, height 1920 PNG, with compatible reference mechanism, in current provider API/model docs or verified capability evidence. Explicitly select exact geometry, not a ratio-only proxy or an approximate portrait tier.
+2. Canon's approved repo path, immutable Git blob, hash, byte length and applicable scope for each depicted character; actual independently verified source matches. Confirm asset use authorization and permitted provider handling. P003 canonical HMB source is `canon/characters/assets/CHAR-AUSTIN-BYARS/primary/IMG_2179.jpeg`, blob `aa7e51ab08a31e6595c9c19d5eab67fb107d8dda`, SHA-256 `eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76`, 238145 bytes, 858 × 1606 JPEG: source dimensions are not delivery dimensions.
+3. Obtain capability receipt and proof of actual provider attachment/mount bytes and deterministic per-subject binding; approved hash equals mounted-byte hash. Follow `canon/characters/CCCP_TASK_LEDGER_V1.md` (blob `4c42709d62af89178f1901c8ce51a47dce625e68`) rather than inventing a relaxed local receipt. A tag, URL, source-side hash or resemblance alone is insufficient.
+4. Record route ID, model/version, capability evidence, input/attachment identifiers, source and mounted hashes, deterministic binding identity/receipt, request manifest digest, corresponding generation-reference and generated artifact receipt, timestamps, plus exact native size and actual unmodified output hash. Pre-submit missing prerequisites HOLD; job-specific receipts are required at their actual lifecycle stage and not purported to exist beforehand. Verify all receipts under the existing registry/runtime validators; absent or mismatched evidence is HOLD, never PASS.
+5. Only after route and intent gates close and specific authorization exists, permit a single tightly controlled pilot on one eligible treatment; Umpire validates original geometry, artwork, copy and receipt chain independently. No bulk work until pilot independently passed and Director releases the next stage. No more diagnostic-only P003 attempts under the used-up exception.
+
+MEMO-W15-211 remains WAITING_EXTERNAL until compliant route and evidence actually exist. MEMO-W15-210 remains dependent on official results and scoped fact locks; 212 remains NOT_STARTED. User need not direct another speculative rendering design. Only if a technically plausible alternate route and scope are ready for formal verification should a necessary owner-only authentication or source-transfer approval be escalated; that would not be an instruction to render.
+
+## All 38 proposed treatments — presentation recompile gate
+
+The existing Phase 06 compiled page contracts (blob `ad77a8f83e1ac73f76c7082240e9810c2dd9a084`), generation intent packets (blob `176e306debe6f598df7e779fb6124bb0084ca5ab`), source reconciliation and role staging overlay (role overlay blob `31d0491de5c7f25294596ebeb994e36d0e3e3a2c`) are preserved historically, not overwritten by hand. Compose the newly adjudicated treatment-indexed presentation overlay into the existing compiler's next candidate version, alongside the master cinematic storyboard and existing authoritative truth, character, Atlas, World/Tech scopes. No unnecessary new OS or renderer bypass. Overlay establishes new audience furniture authority; facts, approved assets, speaker intent, branching, arena restrictions and authoritative historical quotations remain intact unless separately adjudicated. Internal IDs remain exactly stable for provenance.
+
+- Coverage must equal the exact set of 38 source treatment IDs representing 32 reader slots, 25 shared static treatments, 12 conditional treatments (six possible winner branches, two treatments each), one dynamic P032. No missing/extra/duplicate key, fallback to obsolete presentation, or unresolved conflict silently compiled. Preserve 15 reciprocal combat exchanges and 121 storyboard beats. A treatment is not a selected reader slot; eventual result-dependent selection remains blocked. P032 remains dynamic until outcome lock.
+- Each candidate has an explicit complete audience-visible string list (including optional approved intentional labels), layout/negative-space/art-text direction, scene-specific textile/material palette, type treatment, composition, and prohibited visible furniture. Text that exists only as internal tracking label, version, page_title field, prompt instruction or filename is not automatically included in generated lettering. Distinguish approved optional titles from automatic titles: omission is allowed only in the explicit presentation decision, not lossy compiler behavior.
+- No version label “Week 15.2” (or decimal fractional equivalents using punctuation/spacing), no internal folio IDs such as P003 or P029-W2, no reader page/folio numbers, no automatic corner counters. Internal values may exist in the prompt's metadata but must not be authored into the visible text zone. Allowed when useful: “Week 15”, “Playoff Round One” (and “Playoff Round 1”), legitimate seed “#1” etc., meaningful historical week numbers, exact scores and sport/challenge facts. These are not page numbers. For art-indicated numerals, separate content-derived marks from page furniture. Review both typography strings and actual artwork against the explicit whitelist.
+- Candidate presentation overlay takes priority over old repeated furniture/style statements specifically in visible title, masthead, page number and graphical design fields. Recompile both candidate page contracts and candidate generation intents so obsolete prompts do not survive. Manifest records canonical source hashes/paths, overlay hash, storyboard hash, compiler version and per-intent digest. Preserve underlying source locks and truth dependencies.
+- Compiler verification reports coverage, explicit visible strings, treatment/branch identity unchanged and all existing no-render/conditional/technical HOLD states preserved. All visible strings pass automated hygiene; visually inspect whether one of the prompts would inadvertently summon a page number or obsolete banner even if the list itself clean. No claim that a sidecar alone has updated renderer job eligibility. This board does not silently set `ready_for_render`, approval, technical acceptance, production receipt, actual artifact or publication flags.
+
+## Image-first folio acceptance (every candidate, independently)
+
+The art is the story. Audience typography is senior editorial craft integrated into the native composition, never an opaque poster placed over the action; it must coexist with the subject, environment and visual rhythm. Baseline furniture no longer mandates gold or a repeated masthead. Retain gold only where character design/approved props or the adjudicated palette specifically calls for it (e.g., a canonical jeweled dagger or golden toilet); do not tint the entire issue by default. Each scene earns its material palette and type; distinct arena atmosphere rather than interchangeable parchment. Dynamic lighting, body language, opposing vectors, tactical cause/effect and clearly visible character-specific weapon continuity take precedence over redundant headings.
+
+Before generation, examine all 38 treatments as designed stories, not 38 similar posters. Establish setting/entrance, challenge geography, combat initiation, reversible exchange, response, reaction/recovery, transitions, signature move and aftermath when appropriate. Use physical continuity through the 3 arena layers under approved Atlas staging bounds; do not convert an editorial cut into certified access. Preserve source character equipment, anatomy, props and safe nonfatal endings. HMB ceremonial arrogance is fictional and detached; no actual commands enforced. Losers Beach uses editorial viewing, not a newly approved functioning broadcast. The story/art Director and relevant specialists compare neighboring treatments and confirm no skipped action or inexplicable gear/position resets. All 6 eventual winner branches remain open; scores/projections never treated as results. Require prior review of substitutions in text where factual data or dynamics need separate FACT_LOCK.
+
+After a duly authorized generation, accept only an unmodified single integrated PNG, exact 1080 × 1920 with valid successful full decoding and correct aspect (9:16). Umpire verifies:
+
+| Gate | Acceptance evidence |
+|---|---|
+| Native file | PNG signature, parsed first IHDR 13-byte length and CRC, IHDR width=1080 height=1920, Pillow decode and verify, static PNG, admissible RGB/RGBA or existing Memo OS equivalent; preserve original bytes. Reject wrong-size IHDR even if a preview looks portrait. |
+| Raw provenance | Original provider artifact hash equals repository artifact hash, request/generation/capability/reference receipts identify exact intent and approved raw native output. No crop/resize/pad/overlay repair. A dimension pass alone is not proof of generation-native provenance. |
+| Copy | Compare all visible text in visual order with newly compiled whitelist. No obsolete title, fraction, page numbering, unsourced marks, unintended duplicate text, misspellings, character confusion or fantasy score inventions. OCR is advisory; human reading controls. |
+| Text safety | Write all visible glyph bounds on original canvas. Hard minimum 108 px from every edge for lettering (strengthened from prior 72 baseline for this candidate QA escalation); art may bleed deliberately. Plan larger where sensible. Include descenders, stroke/shadow making a mark and intended subtitle/quote. A top or side violation is a FAIL, not “close enough.” |
+| Phone read | Create separate 390 × 693 view-only scaled QA derivative (390 × 1920/1080 ≈ 693.33 rounded), retain original PNG and hash; compare every intended line at 100% view without zoom. Readable hierarchy, contrast and spacing, no crushed text, no clipping. Aim at approximately 14 device px for ordinary manuscript at standard mobile view; human review is necessary and practical size varies by typeface. Do not exaggerate in-page headings to chase read metric. |
+| Integration | Art-first frame; typography is purposeful within environmental or reserved compositional space. No opaque panels, generic title cards, unreadable type on busy subjects, covering faces/weapon action, pointless identifiers or repeated universal gold. Diegetic copy is permissible if source-valid, distinct and readable. |
+| Continuity and Canon | Independent review against exact approved references/receipts, storyboard, previous/next shot, scene challenge, Atlas layer and editorial-only boundaries; count actual props/subject details where applicable. No fabricated anatomy, gear, modern screen or location access promotion. |
+| Truth/approval | Actual locked facts and conditional branch rules; formal C1 and existing T15/T16/release gates and director approvals remain distinct. Outcome-dependent treatments cannot be accepted before official results. |
+
+Technical triage: fail native gate immediately upon receipt if dimensions differ; record diagnostic evidence and stop. Never expend additional attempts without authorization. Review design/character/manuscript only as diagnostic suggestions, not as a production pass. If actual output succeeds technically but other gates fail, retain raw artifact as failed candidate, compare against approved exact copy and board, and record specific cause. Separate actual failure from unknown evidence; no aggregate average or majority vote can overrule a hard gate.
+
+## Minimal verification utility
+
+`verify_w15_2_playoff_native_and_visible_copy.py` provides a read-only command for raw PNG signature/IHDR/CRC/size, full decode, original SHA-256/Git object hash/byte count and audience-string hygiene. Run against each approved candidate overlay whitelist and raw provider artifact. It is an auxiliary hard-fail check, not a new Canon receipt generator, OCR authority, native-origin attestation or full visual acceptance program. Automated acceptance reports PASS only for the named tests. Reviewer signs independent visual and formal receipt evidence separately.
+
+Example (negative controls, local diagnostic originals):
+```bash
+python verify_w15_2_playoff_native_and_visible_copy.py --png FIRST_RAW.png
+python verify_w15_2_playoff_native_and_visible_copy.py --png SECOND_RAW.png
+```
+Expected nonzero exit and 916 × 1717 reports on both. `--visible-copy` accepts a JSON list of strings (or object with `visible_strings` list) exported from the per-treatment candidate; internal metadata never passed as visible text. The script records seed/score legitimate exceptions and flags standalone digit-only strings for specific manual adjudication instead of silently letting a page number through. No generation work performed.
+
+### Board execution evidence
+
+- Both archived diagnostics tested read-only; signature, CRC and format valid, RGB and static; actual 916 × 1717 in IHDR and full decode, each failed geometry with exit code 1. Hash and byte count matched prior receipts.
+- Candidate manuscript hierarchy overlay tested against prior compiled contracts, exactly 38 unique treatment IDs, exactly 32 reader slots, 115 static visible strings, all source copy provenance and internal slots preserved, visible strings and ordered static slots consistent, candidate dimensions correct, no unauthorized outcome/render/release promotions. Zero automated hygiene/coverage violations; exit code 0. This is *candidate presentation copy* acceptance only, not a recompile, raster review or an eligible generation queue.
+- Old P003 labels, fractional/malformed week labels, internal conditional IDs, page number and bare counter negative-control strings fail; legitimate public Week 15, Playoff Round One/1, seed #1 accompanying character and historical Week 1 score line pass.
+
+From the quarterfinals directory, after staging the new manuscript overlay:
+```bash
+python verify_w15_2_playoff_native_and_visible_copy.py \
+  --audience-overlay W15_2_ROUND_ONE_AUDIENCE_COPY_HIERARCHY_2026-12-20.proposal.json \
+  --source-contracts W15_2_PHASE_06_CONTINUATION_COMPILED_PAGE_CONTRACTS.proposal.json
+```
+
+No native qualifying raster tested or produced. The actual native geometry acceptance remains unproven; 1080 × 1920 is the acceptance threshold, not a claim of accomplished production.

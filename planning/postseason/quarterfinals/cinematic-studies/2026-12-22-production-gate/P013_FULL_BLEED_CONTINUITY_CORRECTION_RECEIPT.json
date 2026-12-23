@@ -1,0 +1,29 @@
+{
+  "folio": "P013",
+  "date": "2026-12-23",
+  "status": "CORRECTED_RENDER_CANDIDATE_AWAITING_COMMISSIONER_APPROVAL",
+  "supersedes": "1903b44c6f86d269a17204e95ebaac652b84afe2",
+  "authorization": "Commissioner requested sizing reattempt, asked about matchup palette, then directed Bullpen to identify and resolve overlooked issues.",
+  "review": {
+    "production_qa": "Independent agent found padded artwork and an extra baked-in left matte. Direct read-only Mac Desktop/Rd1 inventory: 9 PNGs at 941x1672, 2 at 916x1717. Native preview dimensions differ; exact delivery requires full-bleed export.",
+    "continuity": "Independent agent confirmed P013 source sea-glass/sage/slate, separate protected grandstand, cold midday mist and natural limestone light, no unapproved precipitation or artificial lighting. Render corrected to remove flames and reflections; no current result.",
+    "source": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-advisory/drawings/P013.svg",
+    "score_verification": "165.78, 95.87, 149.21, 89.72 checked visually."
+  },
+  "raw": {
+    "width": 941,
+    "height": 1672,
+    "sha256": "f110ba331e6e71dcf2d505f08b1dcb5ce28e08f6fe79dba09c1f75fc3e176830"
+  },
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P013-Saltwind-Steps-Full-Bleed-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "sha256": "5acad6d4af225d1c353035e57db0c2ed533fab250adadb6a83b1223fde9ae233",
+    "bytes": 3147815,
+    "library_file_id": "libfile_fde3_f-2b41e4ae92b481918b2143d3b1734d3b_2eee84e7ff348191b640e7e89e21c377",
+    "method": "Proportional full-bleed cover resize; no matte bars, no stretch; edge variation left 1599 colors, right 1552."
+  },
+  "limitations": "Native generation 941x1672 matches majority of Rd1 folder, not native 1080x1920. Close-up intentionally does not show full anatomy; dagger visible as previously requested postseason character element, not active neutral trial equipment. Trace light speckling on spectators' clothes is visible; no depiction of falling snow. Mac folder read-only; original files not changed.",
+  "future_gate": "Require native aspect ratio check, full-bleed edge verification, explicit venue palette, atmosphere and equipment check, safe typography and scoring verification prior to delivery; P014 held."
+}

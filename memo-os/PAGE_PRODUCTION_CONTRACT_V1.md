@@ -87,3 +87,9 @@ Every contract must answer:
 - What does prose communicate that the image cannot show?
 
 If both answers are materially identical, return to composition/copy.
+
+## Proactive specialty advisory dependency (candidate extension)
+Before moving to an authorized native pilot, attach the issue's valid [Production Advisory Contract V1](PRODUCTION_ADVISORY_CONTRACT_V1.md) ledger and treatment-specific predecessor/successor and independent review receipts. Unresolved reference, visual, fact, or authority findings remain blocking; a valid advisory ledger is never render authorization.
+
+## Postseason reader-facing naming (Commissioner, 2026-12-22)
+For the 2026 opening and quarterfinal lineage, use **ROUND 1 PLAYOFFS** as the reader-facing edition label whenever an edition label appears on a newly produced PNG. Internal identifiers Week 15.1, Week 15.2, W15.1, W15.2 and bare 15.1/15.2 must not appear in visible PNG copy. Retain them in repository metadata and production sheets only; do not regenerate historical accepted assets merely to rename them. The Round 1 cover must use the exact edition label. Validate explicit approved visible-copy strings before generation and inspect the actual PNG/OCR and human-readable lettering after separately authorized native production. An internal text check is not proof of rendered text. No rendering permission is implied.

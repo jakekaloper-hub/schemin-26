@@ -1,0 +1,165 @@
+{
+  "schema": "schemin.w15.2.experimental_raster_independent_reattempt_qa.v1",
+  "review_date": "2026-12-20",
+  "review_role": "Independent Umpire / production raster QA; diagnostic only",
+  "source": "generated_images/exec-d38556cf-4922-4d59-b6e4-4ce93ebac709.png",
+  "intent_id": "W15.2-P003-DRAFT-V4",
+  "user_scope": "Exactly one experimental reattempt after first failed native pilot; no outcome/release promotion",
+  "raster": {
+    "sha256": "d3bcbac16dc8201e55cda5db94151276704505568b3d0bb7927ee64f55f46ded",
+    "git_blob_sha": "2ba2ac39632b05fb43c04d3429d02824d92b85c8",
+    "bytes": 2328210,
+    "format": "PNG",
+    "mode": "RGB",
+    "dimensions": [
+      916,
+      1717
+    ],
+    "ihdr_dimensions": [
+      916,
+      1717
+    ],
+    "required_dimensions": [
+      1080,
+      1920
+    ],
+    "native_acceptance": false
+  },
+  "previous_experiment": {
+    "path": "generated_images/exec-9fdd70e6-39b1-41b6-88d5-7727bf0e1b31.png",
+    "sha256": "286109b41afd131489b31c95624d9bdc5ddf38c3b065e44257b87592ae085b2a",
+    "dimensions": [
+      916,
+      1717
+    ],
+    "reference_scope": "Art-direction only, not identity authority or qualifying production raster."
+  },
+  "source_reference": {
+    "path": "sunday-resume/private-source/IMG_2179.repo.jpeg",
+    "sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "expected_sha256": "eedfaaf0b2e2dd78a7a32e11aef333cab41278c206b65ec78c4aa4f1fd2c4f76",
+    "provider_mount_receipt": null
+  },
+  "prompt_source": "p003-reattempt/P003_REATTEMPT_PROMPT_2026-12-20.txt",
+  "prompt_file_sha256": "6c7d09366e9986670e41d348b40e4c6b31e82cd6b7de6d72729fc40e085b0232",
+  "intent_expected_visible_copy": [
+    "PRO SCHEMIN ’26 · WEEK 15.2",
+    "P003",
+    "The Waiting Champion",
+    "#1 His Majesty’s Blood · BYE",
+    "His Majesty’s Blood: “They’re playing for the right to knock on my door. I demand an execution.”"
+  ],
+  "checks": [
+    {
+      "criterion": "PNG signature / IHDR / decode",
+      "status": "PASS",
+      "finding": "Unmodified RGB PNG decodes and verifies; IHDR 916×1717."
+    },
+    {
+      "criterion": "Native 1080×1920 geometry",
+      "status": "FAIL",
+      "finding": "Exact same nonconforming output dimensions as prior attempt, 916×1717 versus required 1080×1920; aspect ratio differs from 9:16. The raw pixel array is not resized or cropped; no native production acceptance."
+    },
+    {
+      "criterion": "Integrated original artwork and exact copy readability",
+      "status": "PASS",
+      "finding": "All five ordered strings match the V4 copy by visual read, with permissible title and dialogue line wraps; no unintended text, labels, logos or app UI. OCR is imperfect on ornate typography and mid-dot punctuation; visual comparison is primary."
+    },
+    {
+      "criterion": "390-pixel phone-width readability",
+      "status": "PASS",
+      "finding": "Separate 390×731 view-only thumbnail: upper header/title/bye and bottom quote are legible with high contrast. Original PNG not altered."
+    },
+    {
+      "criterion": "Original 72px safe text margins, proportionally tested",
+      "status": "PASS",
+      "finding": "Original intended 72px at 1080×1920 is equivalent to ~61.07px horizontal / ~64.39px vertical on this actual image. Thresholded bright-letter regions and OCR boxes give approximate text extents: x=112..809, header upper glyph y=67, quotation lower glyph y≈1574; min observed side ~106px and bottom ~142px. Original proportional visual margin defect corrected, but absolute native canvas requirement remains failed and actual 67px top is not literally 72 native pixels."
+    },
+    {
+      "criterion": "Stronger reattempt 108px margin target",
+      "status": "FAIL",
+      "finding": "108px at intended canvas scales to ~91.60px horizontal / ~96.58px vertical on this raster; observed top text starts around y67, ~29.6px short; lateral and bottom pass proportional target. Stronger prompt margin not entirely delivered; distinct from repaired original proportional 72px safe-area defect."
+    },
+    {
+      "criterion": "HMB visual resemblance / 2026 overlay",
+      "status": "PASS",
+      "finding": "Recognizable single hooded armored champion, layered charcoal cloak, prominent gold belt, glowing gold rather than red-orange eyes; no crown or captured source UI. Visual likeness only, not formal C1."
+    },
+    {
+      "criterion": "Burgers, ceremonial key, sword",
+      "status": "PASS",
+      "finding": "Burger held; tray of burgers/key on table; straight sword at rest to right, no weapon use."
+    },
+    {
+      "criterion": "Six wooden tabletop pawns",
+      "status": "PASS",
+      "finding": "Exactly six distinct upright tabletop pawns; no additional character indicated."
+    },
+    {
+      "criterion": "Empty miniature pillory",
+      "status": "PASS",
+      "finding": "Small tabletop wooden model empty; no person restrained or harmed."
+    },
+    {
+      "criterion": "Open miniature pillory",
+      "status": "PASS",
+      "finding": "Raised upper board visible at diagonal, open lower half-circle notches and intervening open air; repair of prior closed stock. Hinge join is artistically implied, not a practical mechanism."
+    },
+    {
+      "criterion": "Thumb-down gesture toward only model",
+      "status": "PASS",
+      "finding": "Four fingers visibly folded in gloved fist, thumb extended vertically downward in clear silhouette toward inanimate pawns; repair of prior extended index finger."
+    },
+    {
+      "criterion": "Detached observation-room staging",
+      "status": "PASS",
+      "finding": "Single seated luxurious wood/stone suite composition; no arena view, access, route, live TV/screen, audience, opponent, another character, actual command or physical restraint."
+    },
+    {
+      "criterion": "Outcome neutrality",
+      "status": "PASS",
+      "finding": "Seed #1 bye shown, no invented scores, opponent/winner or actual execution; theatrical statement alone. All other matchups unresolved; artwork not a result."
+    },
+    {
+      "criterion": "Formal scoped FACT_LOCK",
+      "status": "NOT PROVEN",
+      "finding": "Prior observation corroborates seed/bye, but formal signed fact-lock receipt remains pending; no outcome lock."
+    },
+    {
+      "criterion": "Provider mount/hash/subject-binding receipts",
+      "status": "NOT PROVEN",
+      "finding": "Exact original reference hash verified and source paths supplied by parent, with previous experimental output as art direction only; no mounted-byte/subject binding receipt. Registered renderer remains unqualified."
+    },
+    {
+      "criterion": "Formal C1, T15/T16/release acceptance",
+      "status": "NOT PROVEN",
+      "finding": "Visual character likeness and improvements are advisory; native dimensions and capability evidence absent, so formal release not permitted."
+    }
+  ],
+  "original_four_defect_delta": {
+    "native_geometry": "FAIL_UNCHANGED",
+    "safe_margin_72px_proportional_visual": "PASS_REPAIRED_WITH_NATIVE_GEOMETRY_STILL_HELD",
+    "thumb_down": "PASS_REPAIRED",
+    "open_empty_pillory": "PASS_REPAIRED",
+    "coordinator_note": "3/4 original visual findings improved; additional strengthened 108px top target fails. No implication of certified technical acceptance."
+  },
+  "mobile_qa": {
+    "preview": "p003-reattempt/qa/390px-view-only.png",
+    "dimensions": [
+      390,
+      731
+    ],
+    "purpose": "View-only QA preview, not transformed production folio."
+  },
+  "result": "HOLD_NOT_NATIVE_FOLIO; EXPERIMENTAL_DIAGNOSTIC_ONLY",
+  "no_additional_generation": true,
+  "no_resize_or_crop_of_actual_artifact": true,
+  "all_outcome_branches_open": true,
+  "release_eligible": false,
+  "actual_production_generation_receipt": null,
+  "summary": {
+    "PASS": 12,
+    "FAIL": 2,
+    "NOT PROVEN": 3
+  }
+}

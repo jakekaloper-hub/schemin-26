@@ -1,0 +1,2344 @@
+{
+  "schema": "schemin.week15.monday_pregame_flaim_snapshot.v1",
+  "observed_et": "2026-12-21 approximately 12:17–12:20 ET, before Monday Night Football",
+  "baseline_commit": "1203be8e6fcb0b72ea1371d1f75c524e17ef60e5",
+  "source": "Flaim ESPN league 1417621 (Week 15, 2026); two consistent summary reads before Monday night's game, seven current matchup-detail selections covering 12 teams/120 starters, fresh team 6 roster read for Allgeier club",
+  "previous_evidence": {
+    "path": "W15_2_SUNDAY_EVENING_FLAIM_REFRESH_2026-12-20.json",
+    "blob": "ef2fd0989b98f34a4f14d1ab0b57140e2b5010a8"
+  },
+  "team_club_mapping": "Sunday Sports Intelligence mapped player club, corroborated Monday scheduled matchup; current lineup names checked. Updated club of Allgeier from fresh Flaim roster. No final inactives; no projected totals treated as certainty.",
+  "matchups": [
+    {
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 8,
+        "teamName": "His Majesty's Blood",
+        "totalPoints": 0,
+        "currentPoints": 149.48,
+        "totalProjectedPoints": 149.48,
+        "pointsByScoringPeriod": {
+          "15": 149.48
+        }
+      },
+      "away": null,
+      "winner": "UNDECIDED",
+      "playoffTierType": "WINNERS_BRACKET"
+    },
+    {
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 12,
+        "teamName": "Dr. Duckhook",
+        "totalPoints": 0,
+        "currentPoints": 149.8,
+        "totalProjectedPoints": 176.71254541,
+        "pointsByScoringPeriod": {
+          "15": 149.8
+        }
+      },
+      "away": {
+        "teamId": 11,
+        "teamName": "Seven Deadly Chins",
+        "totalPoints": 0,
+        "currentPoints": 122,
+        "totalProjectedPoints": 144.98367145,
+        "pointsByScoringPeriod": {
+          "15": 122
+        }
+      },
+      "winner": "UNDECIDED",
+      "playoffTierType": "WINNERS_BRACKET"
+    },
+    {
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 6,
+        "teamName": "Three Dreaded Snake",
+        "totalPoints": 0,
+        "currentPoints": 130.34,
+        "totalProjectedPoints": 140.13432735,
+        "pointsByScoringPeriod": {
+          "15": 130.34
+        }
+      },
+      "away": {
+        "teamId": 5,
+        "teamName": "D0nkey K0ng",
+        "totalPoints": 0,
+        "currentPoints": 94.74,
+        "totalProjectedPoints": 107.77641303,
+        "pointsByScoringPeriod": {
+          "15": 94.74
+        }
+      },
+      "winner": "UNDECIDED",
+      "playoffTierType": "WINNERS_BRACKET"
+    },
+    {
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 3,
+        "teamName": "Slob on my Dobb",
+        "totalPoints": 0,
+        "currentPoints": 188.04,
+        "totalProjectedPoints": 188.04,
+        "pointsByScoringPeriod": {
+          "15": 188.04
+        }
+      },
+      "away": {
+        "teamId": 2,
+        "teamName": "Red Leopards",
+        "totalPoints": 0,
+        "currentPoints": 148.4,
+        "totalProjectedPoints": 148.4,
+        "pointsByScoringPeriod": {
+          "15": 148.4
+        }
+      },
+      "winner": "UNDECIDED",
+      "playoffTierType": "WINNERS_BRACKET"
+    },
+    {
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 7,
+        "teamName": "The Chili Cheesers ",
+        "totalPoints": 0,
+        "currentPoints": 156.96,
+        "totalProjectedPoints": 156.96,
+        "pointsByScoringPeriod": {
+          "15": 156.96
+        }
+      },
+      "away": {
+        "teamId": 9,
+        "teamName": "El Niño",
+        "totalPoints": 0,
+        "currentPoints": 154.88,
+        "totalProjectedPoints": 154.88,
+        "pointsByScoringPeriod": {
+          "15": 154.88
+        }
+      },
+      "winner": "UNDECIDED",
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 4,
+        "teamName": "The LLC",
+        "totalPoints": 0,
+        "currentPoints": 134.98,
+        "totalProjectedPoints": 134.98,
+        "pointsByScoringPeriod": {
+          "15": 134.98
+        }
+      },
+      "away": {
+        "teamId": 10,
+        "teamName": "Mud Dogs",
+        "totalPoints": 0,
+        "currentPoints": 83.78,
+        "totalProjectedPoints": 83.78,
+        "pointsByScoringPeriod": {
+          "15": 83.78
+        }
+      },
+      "winner": "UNDECIDED",
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 1,
+        "teamName": "ObiWan Jacoby",
+        "totalPoints": 0,
+        "currentPoints": 67.3,
+        "totalProjectedPoints": 102.27568523,
+        "pointsByScoringPeriod": {
+          "15": 67.3
+        }
+      },
+      "away": null,
+      "winner": "UNDECIDED",
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER"
+    }
+  ],
+  "teams": [
+    {
+      "id": 3,
+      "team": "Slob on my Dobb",
+      "current": 188.04,
+      "projection": 188.04,
+      "sunday_evening": 188.04,
+      "delta": 0,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 2,
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "PF": 2261.71,
+        "PA": 1965.53
+      },
+      "starters": [
+        {
+          "name": "Christian McCaffrey",
+          "slot": "RB",
+          "points": 32.7,
+          "previous_points": 32.7,
+          "change": 0,
+          "provider_player_projection": 23.33,
+          "prior_nfl_club": "SF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "CeeDee Lamb",
+          "slot": "WR",
+          "points": 4.1,
+          "previous_points": 4.1,
+          "change": 0,
+          "provider_player_projection": 20.97,
+          "prior_nfl_club": "DAL",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Josh Allen",
+          "slot": "QB",
+          "points": 41.24,
+          "previous_points": 41.24,
+          "change": 0,
+          "provider_player_projection": 25.97,
+          "prior_nfl_club": "BUF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Tetairoa McMillan",
+          "slot": "WR/TE",
+          "points": 37.1,
+          "previous_points": 37.1,
+          "change": 0,
+          "provider_player_projection": 15.02,
+          "prior_nfl_club": "CAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Harold Fannin Jr.",
+          "slot": "TE",
+          "points": 19.4,
+          "previous_points": 19.4,
+          "change": 0,
+          "provider_player_projection": 12.02,
+          "prior_nfl_club": "CLE",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Josh Jacobs",
+          "slot": "RB",
+          "points": 19.7,
+          "previous_points": 19.7,
+          "change": 0,
+          "provider_player_projection": 19.77,
+          "prior_nfl_club": "GB",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Broncos D/ST",
+          "slot": "D/ST",
+          "points": 6.4,
+          "previous_points": 6.4,
+          "change": 0,
+          "provider_player_projection": 12,
+          "prior_nfl_club": "DEN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Drake London",
+          "slot": "WR",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 15.28,
+          "prior_nfl_club": "ATL",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Trey Smack",
+          "slot": "K",
+          "points": 4,
+          "previous_points": 4,
+          "change": 0,
+          "provider_player_projection": 9.8,
+          "prior_nfl_club": "GB",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Sean Tucker",
+          "slot": "FLEX",
+          "points": 23.4,
+          "previous_points": 23.4,
+          "change": 0,
+          "provider_player_projection": 19.66,
+          "prior_nfl_club": "TB",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "Bucky Irving",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Rome Odunze",
+          "slot": "Bench",
+          "points": 16.2,
+          "projection": 13.01
+        },
+        {
+          "name": "Bills D/ST",
+          "slot": "Bench",
+          "points": 1.6,
+          "projection": 8.83
+        },
+        {
+          "name": "Jordan Mason",
+          "slot": "Bench",
+          "points": 4.6,
+          "projection": 10.25
+        },
+        {
+          "name": "Marvin Harrison Jr.",
+          "slot": "Bench",
+          "points": 15.8,
+          "projection": 9.51
+        },
+        {
+          "name": "Raheim Sanders",
+          "slot": "Bench",
+          "points": 13.3,
+          "projection": 13.96
+        },
+        {
+          "name": "Josh Williams",
+          "slot": "Bench",
+          "points": 14.35,
+          "projection": 10.52
+        },
+        {
+          "name": "Tommy Tremble",
+          "slot": "Bench",
+          "points": 17,
+          "projection": 9.03
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "team": "Red Leopards",
+      "current": 148.4,
+      "projection": 148.4,
+      "sunday_evening": 148.4,
+      "delta": 0,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 7,
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "PF": 1955.33,
+        "PA": 1969.04
+      },
+      "starters": [
+        {
+          "name": "Ja'Marr Chase",
+          "slot": "WR",
+          "points": 28.1,
+          "previous_points": 28.1,
+          "change": 0,
+          "provider_player_projection": 22.02,
+          "prior_nfl_club": "CIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Zay Flowers",
+          "slot": "WR/TE",
+          "points": 10.4,
+          "previous_points": 10.4,
+          "change": 0,
+          "provider_player_projection": 14.38,
+          "prior_nfl_club": "BAL",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Tony Pollard",
+          "slot": "RB",
+          "points": 21.3,
+          "previous_points": 21.3,
+          "change": 0,
+          "provider_player_projection": 22.88,
+          "prior_nfl_club": "TEN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Dalton Kincaid",
+          "slot": "TE",
+          "points": 1.6,
+          "previous_points": 1.6,
+          "change": 0,
+          "provider_player_projection": 7.85,
+          "prior_nfl_club": "BUF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Zach Charbonnet",
+          "slot": "RB",
+          "points": 9.2,
+          "previous_points": 9.2,
+          "change": 0,
+          "provider_player_projection": 22.5,
+          "prior_nfl_club": "SEA",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Kyren Williams",
+          "slot": "FLEX",
+          "points": 14.5,
+          "previous_points": 14.5,
+          "change": 0,
+          "provider_player_projection": 15.55,
+          "prior_nfl_club": "LAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Spencer Shrader",
+          "slot": "K",
+          "points": 2,
+          "previous_points": 2,
+          "change": 0,
+          "provider_player_projection": 11.81,
+          "prior_nfl_club": "IND",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jalen Coker",
+          "slot": "WR",
+          "points": 4.8,
+          "previous_points": 4.8,
+          "change": 0,
+          "provider_player_projection": 13.04,
+          "prior_nfl_club": "CAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Bryce Young",
+          "slot": "QB",
+          "points": 41.6,
+          "previous_points": 41.6,
+          "change": 0,
+          "provider_player_projection": 21.33,
+          "prior_nfl_club": "CAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jets D/ST",
+          "slot": "D/ST",
+          "points": 14.9,
+          "previous_points": 14.9,
+          "change": 0,
+          "provider_player_projection": 11.75,
+          "prior_nfl_club": "NYJ",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "DeVonta Smith",
+          "slot": "Bench",
+          "points": 21.9,
+          "projection": 15.01
+        },
+        {
+          "name": "Lamar Jackson",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Rico Dowdle",
+          "slot": "Bench",
+          "points": 8,
+          "projection": 8.81
+        },
+        {
+          "name": "Josh Downs",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 10.69
+        },
+        {
+          "name": "Devaughn Vele",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 7.82
+        },
+        {
+          "name": "Pat Freiermuth",
+          "slot": "Bench",
+          "points": 9.7,
+          "projection": 7.76
+        },
+        {
+          "name": "J.J. McCarthy",
+          "slot": "Bench",
+          "points": 11.22,
+          "projection": 17.39
+        },
+        {
+          "name": "Keaton Mitchell",
+          "slot": "Bench",
+          "points": 4.7,
+          "projection": 6.27
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "team": "Three Dreaded Snake",
+      "current": 130.34,
+      "projection": 140.13432735,
+      "sunday_evening": 115.14,
+      "delta": 15.2,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 3,
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "PF": 1864.54,
+        "PA": 1785.82
+      },
+      "starters": [
+        {
+          "name": "Javonte Williams",
+          "slot": "RB",
+          "points": 11.3,
+          "previous_points": 11.3,
+          "change": 0,
+          "provider_player_projection": 17.71,
+          "prior_nfl_club": "DAL",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Caleb Williams",
+          "slot": "QB",
+          "points": 36.04,
+          "previous_points": 36.04,
+          "change": 0,
+          "provider_player_projection": 20.76,
+          "prior_nfl_club": "CHI",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "T.J. Hockenson",
+          "slot": "TE",
+          "points": 15.2,
+          "previous_points": 0,
+          "change": 15.2,
+          "provider_player_projection": 11.73,
+          "prior_nfl_club": "MIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Luther Burden III",
+          "slot": "WR",
+          "points": 21.2,
+          "previous_points": 21.2,
+          "change": 0,
+          "provider_player_projection": 12.6,
+          "prior_nfl_club": "CHI",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "49ers D/ST",
+          "slot": "D/ST",
+          "points": 12.9,
+          "previous_points": 12.9,
+          "change": 0,
+          "provider_player_projection": 13.3,
+          "prior_nfl_club": "SF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Bhayshul Tuten",
+          "slot": "RB",
+          "points": 16,
+          "previous_points": 16,
+          "change": 0,
+          "provider_player_projection": 16.68,
+          "prior_nfl_club": "JAX",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "KC Concepcion",
+          "slot": "WR/TE",
+          "points": 5.6,
+          "previous_points": 5.6,
+          "change": 0,
+          "provider_player_projection": 13.69,
+          "prior_nfl_club": "CLE",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Ladd McConkey",
+          "slot": "WR",
+          "points": 4.3,
+          "previous_points": 4.3,
+          "change": 0,
+          "provider_player_projection": 12.96,
+          "prior_nfl_club": "LAC",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Tyler Allgeier",
+          "slot": "FLEX",
+          "points": 7.8,
+          "previous_points": 7.8,
+          "change": 0,
+          "provider_player_projection": 13.25,
+          "prior_nfl_club": "ARI",
+          "scheduled_monday_from_prior_roster_mapping": false,
+          "club_source": "Fresh Flaim team roster read at Monday checkpoint, in contrast to Sunday earlier club mapping"
+        },
+        {
+          "name": "Justin Tucker",
+          "slot": "K",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 9.79,
+          "prior_nfl_club": "KC",
+          "scheduled_monday_from_prior_roster_mapping": true
+        }
+      ],
+      "bench": [
+        {
+          "name": "Makai Lemon",
+          "slot": "Bench",
+          "points": 10.4,
+          "projection": 7.71
+        },
+        {
+          "name": "A.J. Brown",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Ted Hurst III",
+          "slot": "Bench",
+          "points": 3.9,
+          "projection": 9.28
+        },
+        {
+          "name": "Shedeur Sanders",
+          "slot": "Bench",
+          "points": 5.32,
+          "projection": 20.06
+        },
+        {
+          "name": "Harrison Wallace III",
+          "slot": "Bench",
+          "points": 21.4,
+          "projection": 9.39
+        },
+        {
+          "name": "Audric Estime",
+          "slot": "Bench",
+          "points": 23.8,
+          "projection": 11.46
+        },
+        {
+          "name": "Tyler Higbee",
+          "slot": "Bench",
+          "points": 1.4,
+          "projection": 8.4
+        },
+        {
+          "name": "Romeo Doubs",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 9.48
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "team": "D0nkey K0ng",
+      "current": 94.74,
+      "projection": 107.77641303,
+      "sunday_evening": 94.74,
+      "delta": 0,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 6,
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "PF": 1874.99,
+        "PA": 1875.26
+      },
+      "starters": [
+        {
+          "name": "Bijan Robinson",
+          "slot": "RB",
+          "points": 13.8,
+          "previous_points": 13.8,
+          "change": 0,
+          "provider_player_projection": 21.37,
+          "prior_nfl_club": "ATL",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Trey McBride",
+          "slot": "WR/TE",
+          "points": 13.1,
+          "previous_points": 13.1,
+          "change": 0,
+          "provider_player_projection": 15.4,
+          "prior_nfl_club": "ARI",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Breece Hall",
+          "slot": "RB",
+          "points": 7.2,
+          "previous_points": 7.2,
+          "change": 0,
+          "provider_player_projection": 15.29,
+          "prior_nfl_club": "NYJ",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "DK Metcalf",
+          "slot": "WR",
+          "points": 12.7,
+          "previous_points": 12.7,
+          "change": 0,
+          "provider_player_projection": 11.67,
+          "prior_nfl_club": "PIT",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Chiefs D/ST",
+          "slot": "D/ST",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 13.04,
+          "prior_nfl_club": "KC",
+          "scheduled_monday_from_prior_roster_mapping": true
+        },
+        {
+          "name": "Xavier Hutchinson",
+          "slot": "FLEX",
+          "points": 7.7,
+          "previous_points": 7.7,
+          "change": 0,
+          "provider_player_projection": 8.68,
+          "prior_nfl_club": "HOU",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Denzel Boston",
+          "slot": "WR",
+          "points": 2.6,
+          "previous_points": 2.6,
+          "change": 0,
+          "provider_player_projection": 11.11,
+          "prior_nfl_club": "CLE",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Bo Nix",
+          "slot": "QB",
+          "points": 28.44,
+          "previous_points": 28.44,
+          "change": 0,
+          "provider_player_projection": 23.68,
+          "prior_nfl_club": "DEN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Cairo Santos",
+          "slot": "K",
+          "points": 4,
+          "previous_points": 4,
+          "change": 0,
+          "provider_player_projection": 9.62,
+          "prior_nfl_club": "CHI",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Cade Otton",
+          "slot": "TE",
+          "points": 5.2,
+          "previous_points": 5.2,
+          "change": 0,
+          "provider_player_projection": 9.32,
+          "prior_nfl_club": "TB",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "Davante Adams",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Dak Prescott",
+          "slot": "Bench",
+          "points": 28.74,
+          "projection": 20.68
+        },
+        {
+          "name": "Brandon Aubrey",
+          "slot": "Bench",
+          "points": 5,
+          "projection": 9.24
+        },
+        {
+          "name": "Alec Pierce",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Dallas Goedert",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Texans D/ST",
+          "slot": "Bench",
+          "points": 11.8,
+          "projection": 10.25
+        },
+        {
+          "name": "Alvin Kamara",
+          "slot": "Bench",
+          "points": 2.3,
+          "projection": 1.9
+        },
+        {
+          "name": "Travis Hunter",
+          "slot": "Bench",
+          "points": 1.7,
+          "projection": 2.63
+        },
+        {
+          "name": "Dohnte Meyers",
+          "slot": "Bench",
+          "points": 3.2,
+          "projection": 7.63
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "team": "Dr. Duckhook",
+      "current": 149.8,
+      "projection": 176.71254541,
+      "sunday_evening": 90.3,
+      "delta": 59.5,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 4,
+        "wins": 9,
+        "losses": 5,
+        "ties": 0,
+        "PF": 2146.62,
+        "PA": 2150.37
+      },
+      "starters": [
+        {
+          "name": "Jahmyr Gibbs",
+          "slot": "RB",
+          "points": 35.8,
+          "previous_points": 0,
+          "change": 35.8,
+          "provider_player_projection": 25.33,
+          "prior_nfl_club": "DET",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Rhamondre Stevenson",
+          "slot": "RB",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 15.14,
+          "prior_nfl_club": "NE",
+          "scheduled_monday_from_prior_roster_mapping": true
+        },
+        {
+          "name": "Matthew Golden",
+          "slot": "WR",
+          "points": 8.5,
+          "previous_points": 8.5,
+          "change": 0,
+          "provider_player_projection": 18.42,
+          "prior_nfl_club": "GB",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jordan Addison",
+          "slot": "FLEX",
+          "points": 23.7,
+          "previous_points": 0,
+          "change": 23.7,
+          "provider_player_projection": 9.25,
+          "prior_nfl_club": "MIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Khalil Shakir",
+          "slot": "WR",
+          "points": 26.1,
+          "previous_points": 26.1,
+          "change": 0,
+          "provider_player_projection": 11.73,
+          "prior_nfl_club": "BUF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Chris Olave",
+          "slot": "WR/TE",
+          "points": 22.4,
+          "previous_points": 22.4,
+          "change": 0,
+          "provider_player_projection": 15.01,
+          "prior_nfl_club": "NO",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Tyler Bass",
+          "slot": "K",
+          "points": 8,
+          "previous_points": 8,
+          "change": 0,
+          "provider_player_projection": 9.62,
+          "prior_nfl_club": "BUF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Buccaneers D/ST",
+          "slot": "D/ST",
+          "points": 8.1,
+          "previous_points": 8.1,
+          "change": 0,
+          "provider_player_projection": 12.25,
+          "prior_nfl_club": "TB",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Travis Kelce",
+          "slot": "TE",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 11.77,
+          "prior_nfl_club": "KC",
+          "scheduled_monday_from_prior_roster_mapping": true
+        },
+        {
+          "name": "Anthony Richardson Sr.",
+          "slot": "QB",
+          "points": 17.2,
+          "previous_points": 17.2,
+          "change": 0,
+          "provider_player_projection": 24.01,
+          "prior_nfl_club": "IND",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "Drake Maye",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Ollie Gordon II",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Kaelon Black",
+          "slot": "Bench",
+          "points": 10,
+          "projection": 6.82
+        },
+        {
+          "name": "Jaguars D/ST",
+          "slot": "Bench",
+          "points": 18,
+          "projection": 10.78
+        },
+        {
+          "name": "C.J. Stroud",
+          "slot": "Bench",
+          "points": 11.2,
+          "projection": 18.92
+        },
+        {
+          "name": "Austin Ekeler",
+          "slot": "Bench",
+          "points": 3,
+          "projection": 10.98
+        },
+        {
+          "name": "Omar Cooper Jr.",
+          "slot": "Bench",
+          "points": 2.4,
+          "projection": 8.89
+        },
+        {
+          "name": "Kaytron Allen",
+          "slot": "Bench",
+          "points": 1.2,
+          "projection": 10.8
+        },
+        {
+          "name": "Adonai Mitchell",
+          "slot": "Bench",
+          "points": 6.9,
+          "projection": 10.2
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "team": "Seven Deadly Chins",
+      "current": 122,
+      "projection": 144.98367145,
+      "sunday_evening": 102.6,
+      "delta": 19.4,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 5,
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "PF": 1902.16,
+        "PA": 1826.44
+      },
+      "starters": [
+        {
+          "name": "Justin Jefferson",
+          "slot": "WR",
+          "points": 19.4,
+          "previous_points": 0,
+          "change": 19.4,
+          "provider_player_projection": 20.75,
+          "prior_nfl_club": "MIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "D'Andre Swift",
+          "slot": "RB",
+          "points": 17.4,
+          "previous_points": 17.4,
+          "change": 0,
+          "provider_player_projection": 15.53,
+          "prior_nfl_club": "CHI",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jaylen Warren",
+          "slot": "FLEX",
+          "points": 6.2,
+          "previous_points": 6.2,
+          "change": 0,
+          "provider_player_projection": 17.84,
+          "prior_nfl_club": "PIT",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Emeka Egbuka",
+          "slot": "WR",
+          "points": 4.1,
+          "previous_points": 4.1,
+          "change": 0,
+          "provider_player_projection": 12.03,
+          "prior_nfl_club": "TB",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Patrick Mahomes",
+          "slot": "QB",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 22.98,
+          "prior_nfl_club": "KC",
+          "scheduled_monday_from_prior_roster_mapping": true
+        },
+        {
+          "name": "Tyler Warren",
+          "slot": "TE",
+          "points": 12.5,
+          "previous_points": 12.5,
+          "change": 0,
+          "provider_player_projection": 10.32,
+          "prior_nfl_club": "IND",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Blake Corum",
+          "slot": "RB",
+          "points": 27.1,
+          "previous_points": 27.1,
+          "change": 0,
+          "provider_player_projection": 21.75,
+          "prior_nfl_club": "LAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Seahawks D/ST",
+          "slot": "D/ST",
+          "points": 10.9,
+          "previous_points": 10.9,
+          "change": 0,
+          "provider_player_projection": 13.96,
+          "prior_nfl_club": "SEA",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Pat Bryant",
+          "slot": "WR/TE",
+          "points": 21.4,
+          "previous_points": 21.4,
+          "change": 0,
+          "provider_player_projection": 11.81,
+          "prior_nfl_club": "DEN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Drew Stevens",
+          "slot": "K",
+          "points": 3,
+          "previous_points": 3,
+          "change": 0,
+          "provider_player_projection": 11.1,
+          "prior_nfl_club": "WSH",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "Jeremiyah Love",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Braelon Allen",
+          "slot": "Bench",
+          "points": 23,
+          "projection": 12.72
+        },
+        {
+          "name": "Caleb Douglas",
+          "slot": "Bench",
+          "points": 3.6,
+          "projection": 10.96
+        },
+        {
+          "name": "Chig Okonkwo",
+          "slot": "Bench",
+          "points": 1.9,
+          "projection": 9.33
+        },
+        {
+          "name": "Fernando Mendoza",
+          "slot": "Bench",
+          "points": 34.36,
+          "projection": 17.67
+        },
+        {
+          "name": "Tank Bigsby",
+          "slot": "Bench",
+          "points": 3.55,
+          "projection": 1.46
+        },
+        {
+          "name": "Reggie Virgil",
+          "slot": "Bench",
+          "points": 18.9,
+          "projection": 8.26
+        },
+        {
+          "name": "Jaylen Wright",
+          "slot": "Bench",
+          "points": 4.7,
+          "projection": 12.15
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "team": "His Majesty's Blood",
+      "current": 149.48,
+      "projection": 149.48,
+      "sunday_evening": 118.48,
+      "delta": 31,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 1,
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "PF": 2200.29,
+        "PA": 1841.65
+      },
+      "starters": [
+        {
+          "name": "Jaxon Smith-Njigba",
+          "slot": "WR/TE",
+          "points": 17.5,
+          "previous_points": 17.5,
+          "change": 0,
+          "provider_player_projection": 21.65,
+          "prior_nfl_club": "SEA",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jameson Williams",
+          "slot": "WR",
+          "points": 13.8,
+          "previous_points": 0,
+          "change": 13.8,
+          "provider_player_projection": 12.48,
+          "prior_nfl_club": "DET",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Chuba Hubbard",
+          "slot": "FLEX",
+          "points": 28.9,
+          "previous_points": 28.9,
+          "change": 0,
+          "provider_player_projection": 24.47,
+          "prior_nfl_club": "CAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Carnell Tate",
+          "slot": "WR",
+          "points": 5.1,
+          "previous_points": 5.1,
+          "change": 0,
+          "provider_player_projection": 17.27,
+          "prior_nfl_club": "TEN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Brenton Strange",
+          "slot": "TE",
+          "points": 4,
+          "previous_points": 4,
+          "change": 0,
+          "provider_player_projection": 6.31,
+          "prior_nfl_club": "JAX",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Vikings D/ST",
+          "slot": "D/ST",
+          "points": 7.1,
+          "previous_points": 0,
+          "change": 7.1,
+          "provider_player_projection": 8.94,
+          "prior_nfl_club": "MIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Aaron Jones Sr.",
+          "slot": "RB",
+          "points": 10.1,
+          "previous_points": 0,
+          "change": 10.1,
+          "provider_player_projection": 11.44,
+          "prior_nfl_club": "MIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jonah Coleman",
+          "slot": "RB",
+          "points": 19.2,
+          "previous_points": 19.2,
+          "change": 0,
+          "provider_player_projection": 20.59,
+          "prior_nfl_club": "DEN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Cam Little",
+          "slot": "K",
+          "points": 12,
+          "previous_points": 12,
+          "change": 0,
+          "provider_player_projection": 9.95,
+          "prior_nfl_club": "JAX",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Brock Purdy",
+          "slot": "QB",
+          "points": 31.78,
+          "previous_points": 31.78,
+          "change": 0,
+          "provider_player_projection": 29.28,
+          "prior_nfl_club": "SF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "Rachaad White",
+          "slot": "Bench",
+          "points": 9.5,
+          "projection": 5.33
+        },
+        {
+          "name": "Ryan Flournoy",
+          "slot": "Bench",
+          "points": 8.2,
+          "projection": 7.62
+        },
+        {
+          "name": "Antonio Williams",
+          "slot": "IR",
+          "points": 14.6,
+          "projection": 9.47
+        },
+        {
+          "name": "Xavier Worthy",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 5.38
+        },
+        {
+          "name": "Konata Mumpfield",
+          "slot": "Bench",
+          "points": 17,
+          "projection": 10.85
+        },
+        {
+          "name": "Justice Hill",
+          "slot": "Bench",
+          "points": 13.7,
+          "projection": 10.3
+        },
+        {
+          "name": "Commanders D/ST",
+          "slot": "Bench",
+          "points": 12,
+          "projection": 11.5
+        },
+        {
+          "name": "Emanuel Wilson",
+          "slot": "Bench",
+          "points": 12.5,
+          "projection": 8.64
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "team": "The Chili Cheesers",
+      "current": 156.96,
+      "projection": 156.96,
+      "sunday_evening": 150.56,
+      "delta": 6.4,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 8,
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "PF": 1931.72,
+        "PA": 2002.28
+      },
+      "starters": [
+        {
+          "name": "Amon-Ra St. Brown",
+          "slot": "WR",
+          "points": 6.4,
+          "previous_points": 0,
+          "change": 6.4,
+          "provider_player_projection": 17.92,
+          "prior_nfl_club": "DET",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Malik Nabers",
+          "slot": "WR",
+          "points": 21.4,
+          "previous_points": 21.4,
+          "change": 0,
+          "provider_player_projection": 13.91,
+          "prior_nfl_club": "NYG",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Cam Skattebo",
+          "slot": "FLEX",
+          "points": 22,
+          "previous_points": 22,
+          "change": 0,
+          "provider_player_projection": 11.41,
+          "prior_nfl_club": "NYG",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Christian Watson",
+          "slot": "WR/TE",
+          "points": 17.6,
+          "previous_points": 17.6,
+          "change": 0,
+          "provider_player_projection": 16.96,
+          "prior_nfl_club": "GB",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Brock Bowers",
+          "slot": "TE",
+          "points": 21,
+          "previous_points": 21,
+          "change": 0,
+          "provider_player_projection": 13.6,
+          "prior_nfl_club": "LV",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Steelers D/ST",
+          "slot": "D/ST",
+          "points": 15,
+          "previous_points": 15,
+          "change": 0,
+          "provider_player_projection": 12.08,
+          "prior_nfl_club": "PIT",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Dylan Sampson",
+          "slot": "RB",
+          "points": 9.1,
+          "previous_points": 9.1,
+          "change": 0,
+          "provider_player_projection": 13.84,
+          "prior_nfl_club": "CLE",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "RJ Harvey",
+          "slot": "RB",
+          "points": 12.3,
+          "previous_points": 12.3,
+          "change": 0,
+          "provider_player_projection": 12.53,
+          "prior_nfl_club": "DEN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Cam Ward",
+          "slot": "QB",
+          "points": 23.16,
+          "previous_points": 23.16,
+          "change": 0,
+          "provider_player_projection": 21.89,
+          "prior_nfl_club": "TEN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jason Sanders",
+          "slot": "K",
+          "points": 9,
+          "previous_points": 9,
+          "change": 0,
+          "provider_player_projection": 13.56,
+          "prior_nfl_club": "NYJ",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "David Montgomery",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Kyle Pitts Sr.",
+          "slot": "Bench",
+          "points": 17.7,
+          "projection": 7.8
+        },
+        {
+          "name": "Chris Godwin Jr.",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 8.94
+        },
+        {
+          "name": "Hunter Henry",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 6.98
+        },
+        {
+          "name": "Michael Mayer",
+          "slot": "Bench",
+          "points": 3.8,
+          "projection": 5.99
+        },
+        {
+          "name": "Chimere Dike",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Myles Price",
+          "slot": "Bench",
+          "points": 9.55,
+          "projection": 7.56
+        },
+        {
+          "name": "Elic Ayomanor",
+          "slot": "Bench",
+          "points": 19,
+          "projection": 7.51
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "team": "El Niño",
+      "current": 154.88,
+      "projection": 154.88,
+      "sunday_evening": 130,
+      "delta": 24.88,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 9,
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "PF": 1913.34,
+        "PA": 1918.8
+      },
+      "starters": [
+        {
+          "name": "James Cook III",
+          "slot": "RB",
+          "points": 14.5,
+          "previous_points": 14.5,
+          "change": 0,
+          "provider_player_projection": 20.45,
+          "prior_nfl_club": "BUF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Chase Brown",
+          "slot": "RB",
+          "points": 12.4,
+          "previous_points": 12.4,
+          "change": 0,
+          "provider_player_projection": 16.66,
+          "prior_nfl_club": "CIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "George Pickens",
+          "slot": "WR",
+          "points": 14,
+          "previous_points": 14,
+          "change": 0,
+          "provider_player_projection": 14.33,
+          "prior_nfl_club": "DAL",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Tee Higgins",
+          "slot": "WR",
+          "points": 23.6,
+          "previous_points": 23.6,
+          "change": 0,
+          "provider_player_projection": 15.27,
+          "prior_nfl_club": "CIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Mike Evans",
+          "slot": "FLEX",
+          "points": 16.6,
+          "previous_points": 16.6,
+          "change": 0,
+          "provider_player_projection": 14.67,
+          "prior_nfl_club": "SF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Nico Collins",
+          "slot": "WR/TE",
+          "points": 8.7,
+          "previous_points": 8.7,
+          "change": 0,
+          "provider_player_projection": 12.86,
+          "prior_nfl_club": "HOU",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Ka'imi Fairbairn",
+          "slot": "K",
+          "points": 6,
+          "previous_points": 6,
+          "change": 0,
+          "provider_player_projection": 10.52,
+          "prior_nfl_club": "HOU",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Kirk Cousins",
+          "slot": "QB",
+          "points": 24.88,
+          "previous_points": 0,
+          "change": 24.88,
+          "provider_player_projection": 18.27,
+          "prior_nfl_club": "MIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Saints D/ST",
+          "slot": "D/ST",
+          "points": 19.1,
+          "previous_points": 19.1,
+          "change": 0,
+          "provider_player_projection": 8.2,
+          "prior_nfl_club": "NO",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Colby Parkinson",
+          "slot": "TE",
+          "points": 15.1,
+          "previous_points": 15.1,
+          "change": 0,
+          "provider_player_projection": 8.23,
+          "prior_nfl_club": "LAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "Jalen Hurts",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Tucker Kraft",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Stefon Diggs",
+          "slot": "Bench",
+          "points": 12.4,
+          "projection": 11.29
+        },
+        {
+          "name": "Quentin Johnston",
+          "slot": "Bench",
+          "points": 12.2,
+          "projection": 9.25
+        },
+        {
+          "name": "Tre Tucker",
+          "slot": "Bench",
+          "points": 9.6,
+          "projection": 7.39
+        },
+        {
+          "name": "Tre' Harris",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Emmett Johnson",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 10.08
+        },
+        {
+          "name": "Chad Ryland",
+          "slot": "Bench",
+          "points": 1,
+          "projection": 8.48
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "team": "The LLC",
+      "current": 134.98,
+      "projection": 134.98,
+      "sunday_evening": 123.98,
+      "delta": 11,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 10,
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "PF": 1951.06,
+        "PA": 2155.21
+      },
+      "starters": [
+        {
+          "name": "Jonathan Taylor",
+          "slot": "RB",
+          "points": 10.7,
+          "previous_points": 10.7,
+          "change": 0,
+          "provider_player_projection": 22.65,
+          "prior_nfl_club": "IND",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Omarion Hampton",
+          "slot": "RB",
+          "points": 9.8,
+          "previous_points": 9.8,
+          "change": 0,
+          "provider_player_projection": 13.57,
+          "prior_nfl_club": "LAC",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Travis Etienne Jr.",
+          "slot": "FLEX",
+          "points": 15.7,
+          "previous_points": 15.7,
+          "change": 0,
+          "provider_player_projection": 14.33,
+          "prior_nfl_club": "NO",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Garrett Wilson",
+          "slot": "WR",
+          "points": 17.7,
+          "previous_points": 17.7,
+          "change": 0,
+          "provider_player_projection": 13.46,
+          "prior_nfl_club": "NYJ",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "DJ Moore",
+          "slot": "WR",
+          "points": 30.3,
+          "previous_points": 30.3,
+          "change": 0,
+          "provider_player_projection": 13.28,
+          "prior_nfl_club": "BUF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Parker Washington",
+          "slot": "WR/TE",
+          "points": 8.3,
+          "previous_points": 8.3,
+          "change": 0,
+          "provider_player_projection": 14.89,
+          "prior_nfl_club": "JAX",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Joe Burrow",
+          "slot": "QB",
+          "points": 22.28,
+          "previous_points": 22.28,
+          "change": 0,
+          "provider_player_projection": 27.47,
+          "prior_nfl_club": "CIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Isaiah Likely",
+          "slot": "TE",
+          "points": 4,
+          "previous_points": 4,
+          "change": 0,
+          "provider_player_projection": 12.61,
+          "prior_nfl_club": "NYG",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Panthers D/ST",
+          "slot": "D/ST",
+          "points": 5.2,
+          "previous_points": 5.2,
+          "change": 0,
+          "provider_player_projection": 7.02,
+          "prior_nfl_club": "CAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jake Bates",
+          "slot": "K",
+          "points": 11,
+          "previous_points": 0,
+          "change": 11,
+          "provider_player_projection": 8.77,
+          "prior_nfl_club": "DET",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "Jonathon Brooks",
+          "slot": "Bench",
+          "points": 5.5,
+          "projection": 6.3
+        },
+        {
+          "name": "Michael Wilson",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Colston Loveland",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Jordyn Tyson",
+          "slot": "Bench",
+          "points": 7.8,
+          "projection": 8.32
+        },
+        {
+          "name": "Jordan Love",
+          "slot": "Bench",
+          "points": 31.9,
+          "projection": 26.16
+        },
+        {
+          "name": "DeMario Douglas",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 7.39
+        },
+        {
+          "name": "Quinshon Judkins",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Zavion Thomas",
+          "slot": "Bench",
+          "points": 9.75,
+          "projection": 8.55
+        },
+        {
+          "name": "Rashid Shaheed",
+          "slot": "Bench",
+          "points": 4.55,
+          "projection": 9.61
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "team": "Mud Dogs",
+      "current": 83.78,
+      "projection": 83.78,
+      "sunday_evening": 63.8,
+      "delta": 19.98,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 11,
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "PF": 1728.69,
+        "PA": 2021.88
+      },
+      "starters": [
+        {
+          "name": "Saquon Barkley",
+          "slot": "RB",
+          "points": 8.7,
+          "previous_points": 8.7,
+          "change": 0,
+          "provider_player_projection": 9.81,
+          "prior_nfl_club": "PHI",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Ashton Jeanty",
+          "slot": "FLEX",
+          "points": 23.9,
+          "previous_points": 23.9,
+          "change": 0,
+          "provider_player_projection": 16.63,
+          "prior_nfl_club": "LV",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Sam LaPorta",
+          "slot": "TE",
+          "points": 6.3,
+          "previous_points": 0,
+          "change": 6.3,
+          "provider_player_projection": 9.63,
+          "prior_nfl_club": "DET",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "George Kittle",
+          "slot": "WR/TE",
+          "points": 13.8,
+          "previous_points": 13.8,
+          "change": 0,
+          "provider_player_projection": 14.31,
+          "prior_nfl_club": "SF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jakobi Meyers",
+          "slot": "WR",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 9.36,
+          "prior_nfl_club": "JAX",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Jared Goff",
+          "slot": "QB",
+          "points": 6.68,
+          "previous_points": 0,
+          "change": 6.68,
+          "provider_player_projection": 18.71,
+          "prior_nfl_club": "DET",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Woody Marks",
+          "slot": "RB",
+          "points": 5,
+          "previous_points": 5,
+          "change": 0,
+          "provider_player_projection": 10.29,
+          "prior_nfl_club": "HOU",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Keenan Allen",
+          "slot": "WR",
+          "points": 3.3,
+          "previous_points": 3.3,
+          "change": 0,
+          "provider_player_projection": 7.59,
+          "prior_nfl_club": "SF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Browns D/ST",
+          "slot": "D/ST",
+          "points": 9.1,
+          "previous_points": 9.1,
+          "change": 0,
+          "provider_player_projection": 11.52,
+          "prior_nfl_club": "CLE",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Will Reichard",
+          "slot": "K",
+          "points": 7,
+          "previous_points": 0,
+          "change": 7,
+          "provider_player_projection": 10.46,
+          "prior_nfl_club": "MIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "Jayden Daniels",
+          "slot": "Bench",
+          "points": 18.38,
+          "projection": 22.94
+        },
+        {
+          "name": "Michael Pittman Jr.",
+          "slot": "Bench",
+          "points": 0.9,
+          "projection": 3.92
+        },
+        {
+          "name": "Kenny Gainwell",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Brian Robinson Jr.",
+          "slot": "IR",
+          "points": 7.9,
+          "projection": 4.01
+        },
+        {
+          "name": "Rashod Bateman",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 5.29
+        },
+        {
+          "name": "Samaje Perine",
+          "slot": "Bench",
+          "points": 3.9,
+          "projection": 10.74
+        },
+        {
+          "name": "Treylon Burks",
+          "slot": "Bench",
+          "points": 14.3,
+          "projection": 5.63
+        },
+        {
+          "name": "Packers D/ST",
+          "slot": "Bench",
+          "points": 16.9,
+          "projection": 11.56
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "team": "ObiWan Jacoby",
+      "current": 67.3,
+      "projection": 102.27568523,
+      "sunday_evening": 67.3,
+      "delta": 0,
+      "starter_count": 10,
+      "reg_season": {
+        "seed": 12,
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "PF": 1746.18,
+        "PA": 1964.35
+      },
+      "starters": [
+        {
+          "name": "Derrick Henry",
+          "slot": "RB",
+          "points": 14.4,
+          "previous_points": 14.4,
+          "change": 0,
+          "provider_player_projection": 15.46,
+          "prior_nfl_club": "BAL",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Kenneth Walker III",
+          "slot": "RB",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 25.32,
+          "prior_nfl_club": "KC",
+          "scheduled_monday_from_prior_roster_mapping": true
+        },
+        {
+          "name": "Matthew Stafford",
+          "slot": "QB",
+          "points": 19.2,
+          "previous_points": 19.2,
+          "change": 0,
+          "provider_player_projection": 19.91,
+          "prior_nfl_club": "LAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Deebo Samuel Sr.",
+          "slot": "WR/TE",
+          "points": 9.6,
+          "previous_points": 9.6,
+          "change": 0,
+          "provider_player_projection": 15.71,
+          "prior_nfl_club": "SF",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Rams D/ST",
+          "slot": "D/ST",
+          "points": 10,
+          "previous_points": 10,
+          "change": 0,
+          "provider_player_projection": 9.32,
+          "prior_nfl_club": "LAR",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Rashee Rice",
+          "slot": "WR",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 9.65,
+          "prior_nfl_club": "KC",
+          "scheduled_monday_from_prior_roster_mapping": true
+        },
+        {
+          "name": "Jacory Croskey-Merritt",
+          "slot": "FLEX",
+          "points": 2.6,
+          "previous_points": 2.6,
+          "change": 0,
+          "provider_player_projection": 15.52,
+          "prior_nfl_club": "WSH",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Mike Gesicki",
+          "slot": "TE",
+          "points": 0,
+          "previous_points": 0,
+          "change": 0,
+          "provider_player_projection": 6.9,
+          "prior_nfl_club": "CIN",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Malachi Fields",
+          "slot": "WR",
+          "points": 1.5,
+          "previous_points": 1.5,
+          "change": 0,
+          "provider_player_projection": 9,
+          "prior_nfl_club": "NYG",
+          "scheduled_monday_from_prior_roster_mapping": false
+        },
+        {
+          "name": "Chase McLaughlin",
+          "slot": "K",
+          "points": 10,
+          "previous_points": 10,
+          "change": 0,
+          "provider_player_projection": 8.53,
+          "prior_nfl_club": "TB",
+          "scheduled_monday_from_prior_roster_mapping": false
+        }
+      ],
+      "bench": [
+        {
+          "name": "Jaylen Waddle",
+          "slot": "Bench",
+          "points": 10.4,
+          "projection": 9.36
+        },
+        {
+          "name": "Kyle Monangai",
+          "slot": "Bench",
+          "points": 13.8,
+          "projection": 10.74
+        },
+        {
+          "name": "Puka Nacua",
+          "slot": "IR",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Mark Andrews",
+          "slot": "Bench",
+          "points": 5.3,
+          "projection": 4.51
+        },
+        {
+          "name": "Trevor Lawrence",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 0
+        },
+        {
+          "name": "Kalif Raymond",
+          "slot": "Bench",
+          "points": 7.95,
+          "projection": 8.96
+        },
+        {
+          "name": "Josh Cameron",
+          "slot": "Bench",
+          "points": 9.05,
+          "projection": 6.93
+        },
+        {
+          "name": "Mack Hollins",
+          "slot": "Bench",
+          "points": 0,
+          "projection": 7.83
+        }
+      ]
+    }
+  ],
+  "nfl_schedule": {
+    "generated_at": "2026-12-21T12:17:38-05:00",
+    "games": [
+      {
+        "away": "MIA",
+        "home": "GB",
+        "status": "closed",
+        "away_points": 7,
+        "home_points": 28,
+        "scheduled": "2026-12-20T18:00:00+00:00"
+      },
+      {
+        "away": "NO",
+        "home": "TB",
+        "status": "closed",
+        "away_points": 32,
+        "home_points": 20,
+        "scheduled": "2026-12-20T18:00:00+00:00"
+      },
+      {
+        "away": "IND",
+        "home": "TEN",
+        "status": "closed",
+        "away_points": 14,
+        "home_points": 20,
+        "scheduled": "2026-12-20T18:00:00+00:00"
+      },
+      {
+        "away": "ATL",
+        "home": "WAS",
+        "status": "closed",
+        "away_points": 22,
+        "home_points": 21,
+        "scheduled": "2026-12-20T18:00:00+00:00"
+      },
+      {
+        "away": "CIN",
+        "home": "CAR",
+        "status": "closed",
+        "away_points": 20,
+        "home_points": 45,
+        "scheduled": "2026-12-20T18:00:00+00:00"
+      },
+      {
+        "away": "CLE",
+        "home": "NYG",
+        "status": "closed",
+        "away_points": 13,
+        "home_points": 21,
+        "scheduled": "2026-12-20T18:00:00+00:00"
+      },
+      {
+        "away": "BAL",
+        "home": "PIT",
+        "status": "closed",
+        "away_points": 13,
+        "home_points": 13,
+        "scheduled": "2026-12-20T18:00:00+00:00"
+      },
+      {
+        "away": "JAC",
+        "home": "HOU",
+        "status": "closed",
+        "away_points": 16,
+        "home_points": 10,
+        "scheduled": "2026-12-20T18:00:00+00:00"
+      },
+      {
+        "away": "NYJ",
+        "home": "ARI",
+        "status": "closed",
+        "away_points": 35,
+        "home_points": 14,
+        "scheduled": "2026-12-20T21:05:00+00:00"
+      },
+      {
+        "away": "DEN",
+        "home": "LV",
+        "status": "closed",
+        "away_points": 31,
+        "home_points": 30,
+        "scheduled": "2026-12-20T21:25:00+00:00"
+      },
+      {
+        "away": "DAL",
+        "home": "LA",
+        "status": "closed",
+        "away_points": 23,
+        "home_points": 30,
+        "scheduled": "2026-12-20T21:25:00+00:00"
+      },
+      {
+        "away": "DET",
+        "home": "MIN",
+        "status": "closed",
+        "away_points": 27,
+        "home_points": 24,
+        "scheduled": "2026-12-21T01:20:00+00:00"
+      },
+      {
+        "away": "NE",
+        "home": "KC",
+        "status": "created",
+        "away_points": null,
+        "home_points": null,
+        "scheduled": "2026-12-22T01:15:00+00:00"
+      }
+    ],
+    "official_urls": [
+      "https://www.nfl.com/schedules/2026/prime-time/monday-night-football",
+      "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs",
+      "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
+    ]
+  },
+  "qa": {
+    "teams": 12,
+    "starters": 120,
+    "starter_sums_match": true,
+    "two_summary_reads_consistent": true,
+    "all_provider_markers": "UNDECIDED",
+    "result_certified": false
+  },
+  "actual_results": null,
+  "render_authorized": false,
+  "release_eligible": false
+}

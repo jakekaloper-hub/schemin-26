@@ -1,0 +1,70 @@
+{
+  "reader_position": 23,
+  "treatment_id": "P005",
+  "title": "Stone Carry Circuit",
+  "date": "2026-12-23",
+  "authorization": "Reader P022 approved; reader P023 individually authorized; reader P024 held",
+  "source": {
+    "drawing": "5ec35cac718e488e0fe76e12b4621c50d01d8a81",
+    "quarry_gate": "QUARRY_ADVISORY_GATE.md",
+    "previous_reader_receipt": "34cc09ad9a1a4c5fc029a697d8d48a00e3569932"
+  },
+  "references": {
+    "Whipple_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+    "Wilson_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+    "prior_rd1_P022_raw_sha256": "1faf0587c4bb71ca42d1f5d874528489dcdcd99fbcb1b1ba7fbbbecf0495256b",
+    "prior_rd1_P022_native_dimensions": [
+      941,
+      1672
+    ],
+    "provider_binding_receipt": "not exposed"
+  },
+  "location": "CAND-POST-IRON-QUARRY::WEST_READY_ROOM / EAST_READY_ROOM / WEST_GATE / EAST_GATE / STONE_MARSHAL_PLATFORM; detached views, no access promotion",
+  "copy": [
+    "Stone Carry Circuit",
+    "Two gates. Two stones. One quarry.",
+    "Seven Deadly Chins: “Then don't bring the wrong club.”"
+  ],
+  "attempts": [
+    {
+      "sha256": "2c3fe100fe9c26fe00a690820753866666cef113e1e75009e0281c2f621e4d1a",
+      "disposition": "rejected: double-ended putter"
+    },
+    {
+      "sha256": "ed8a8210853f874747514d4b4f3db2df66d745e2ee8e18a873dd706a298e70ea",
+      "native_size": [
+        941,
+        1671
+      ],
+      "disposition": "corrected, independent QA pass"
+    }
+  ],
+  "export": {
+    "name": "Schemin-26-Round-1-Reader-P023-Stone-Carry-Circuit-1080x1920.png",
+    "format": "PNG",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "method": "proportional full-bleed resize, no padding/stretch",
+    "sha256": "edf8daa54319d7a4ec6a4ca52ead6e140b832587010ef3f50329c42e6e529bf5",
+    "bytes": 2599869,
+    "library_file_id": "libfile_fde3_f-1eed5d92a30c819184dbac60eb5d4cf6_2eee84e7ff348191b640e7e89e21c377",
+    "version": 0
+  },
+  "visual_qa": {
+    "night_palette": "pass",
+    "three_shots": "pass",
+    "character_gear": "pass visual; putter geometry normal blade, exact TRTL hardware geometry not verified",
+    "matching_ready_rooms": "pass",
+    "equal_gates_stones": "pass",
+    "flag": "pass",
+    "copy": "pass",
+    "outcome_neutral": "pass",
+    "no_page_number": "pass",
+    "no_border": "pass",
+    "independent_review": "pass"
+  },
+  "status": "rendered and verified delivery, awaiting commissioner approval",
+  "reader_P024": "HELD"
+}

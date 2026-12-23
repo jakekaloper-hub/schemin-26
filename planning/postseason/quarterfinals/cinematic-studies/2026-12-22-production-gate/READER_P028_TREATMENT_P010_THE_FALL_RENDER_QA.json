@@ -1,0 +1,65 @@
+{
+  "reader_position": 28,
+  "treatment_id": "P010",
+  "title": "The Fall",
+  "date": "2026-12-23",
+  "authorization": "Reader P027 approved; reader P028 individually authorized, P029 held",
+  "source": {
+    "original_drawing": "1921356e5d7ef1481d4e1389477c2788f8352bb7",
+    "commissioner_override_commit": "17b50b3764ad0453f7d3d36f53fc49963171d35e",
+    "previous_reader_receipt": "29b0e29249e6f802b56d774230c40e37e56b0d8b"
+  },
+  "references": {
+    "Whipple_sha256": "c4401f79783637c9e3974f02de20ba5aeb1209e7ed4e0f5620e2bfcce3b270cf",
+    "Wilson_sha256": "c8124a1f1146c0acc65b5e82d1c21289afd6a74a8ac2046895e39794619dcefb",
+    "prior_rd1_P027_raw_sha256": "b41b7a05ce829c49f599197c15215fa45c392dc1770e6f8aea2128996db710ba",
+    "prior_rd1_name": "The Unmasking at Iron Quarry.png",
+    "provider_binding_receipt": "not exposed"
+  },
+  "location": "CAND-POST-IRON-QUARRY::STONE_FLOOR",
+  "story": [
+    "Unmasked Whipple struggles with mounted Duckhook; mask landed away",
+    "Duckhook dismounts and brings Whipple down by armor harness",
+    "Whipple grounded, Duckhook recovers putter and addresses head without strike"
+  ],
+  "copy": [
+    "ROUND 1 PLAYOFFS",
+    "THE FALL"
+  ],
+  "copy_note": "Prior dialogue and neutral marker beat superseded by commissioner-led takedown.",
+  "render": {
+    "raw_sha256": "990e9df5f64f1271bfe15ffd69a641f2501c36b936ba4d27f557924da7c036c3",
+    "native_size": [
+      941,
+      1672
+    ]
+  },
+  "export": {
+    "name": "Schemin-26-Round-1-Reader-P028-The-Fall-1080x1920.png",
+    "format": "PNG",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "method": "proportional full-bleed resize, no padding/stretch",
+    "sha256": "76e2e6858c25aae0c64d7574605230993393060621b0fb92d956eed155cd0feb",
+    "bytes": 2857630,
+    "library_file_id": "libfile_fde3_f-ea15f48c38048191b1f3b2a143cd271a_2eee84e7ff348191b640e7e89e21c377",
+    "version": 0
+  },
+  "visual_qa": {
+    "night_palette": "pass",
+    "three_distinct_movements": "pass",
+    "stone_continuity": "pass",
+    "character_gear": "pass visual; exact TRTL geometry not independently verified",
+    "mask_grounded": "pass",
+    "Whipple_fallen_intact": "pass",
+    "putter_setup_no_strike": "pass",
+    "no_score": "pass",
+    "no_page_number": "pass",
+    "no_border": "pass",
+    "independent_review": "pass"
+  },
+  "status": "rendered and verified delivery, awaiting commissioner approval",
+  "reader_P029": "HELD"
+}

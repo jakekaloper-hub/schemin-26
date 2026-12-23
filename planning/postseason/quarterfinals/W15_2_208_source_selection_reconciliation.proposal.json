@@ -1,0 +1,2882 @@
+{
+  "schema": "W15_2_MEMO_W15_208_AND_COMEDY_SCOPED_SOURCE_RECONCILIATION_PROPOSAL_V1",
+  "status": "PROPOSAL_ONLY; DO_NOT_EXECUTE_OR_USE_AS_RENDERER_ARGS; REVISED GEAR ASSETS PENDING COMMISSIONER SOURCE SELECTION",
+  "readback_base_head": "93ac57b3ba9736e549cf9788bf895ea6c34898d8",
+  "base_contract_blob": "ad77a8f83e1ac73f76c7082240e9810c2dd9a084",
+  "base_intent_blob": "176e306debe6f598df7e779fb6124bb0084ca5ab",
+  "source_selection_runtime_path": "W15_2_STANDALONE_C1_SOURCE_SELECTION",
+  "approved_prior_source_selections": {
+    "CHAR-WILSON-LOOK": {
+      "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+      "character_id": "CHAR-WILSON-LOOK",
+      "repository_path": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+      "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+      "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331",
+      "bytes": 2414478,
+      "dimensions": {
+        "width": 1199,
+        "height": 1312
+      },
+      "local_file": "generated_images/exec-945e1f95-0300-49c4-99a9-51802e734c76.png",
+      "prior_identity_mount_policy": "BLOCK_STALE_REGISTERED_BIPEDAL; PROVENANCE ONLY",
+      "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+      "scope": "W15.2 onward 2026 playoffs; not retroactive W15.1",
+      "runtime_path": "W15_2_STANDALONE_C1_SOURCE_SELECTION",
+      "primary_identity_supersession": false,
+      "formal_independent_C1_receipt": null,
+      "renderer_eligible": false,
+      "actual_mount": null,
+      "approved_source_commit": null,
+      "alternate_gear_revision": {
+        "reference_id": null,
+        "repository_path": "canon/characters/assets/CHAR-WILSON-LOOK/candidate/PLAYOFF_ISLAND_2026_W15_2_SHIELD_GEAR_REVIEW_V3.png",
+        "sha256": "e65a4d314abbeafa02b3f5b001454f4b4e371644ecbc07688eabb6be27407b0f",
+        "git_blob_sha": "c5b7418efad6299d2c25d497042b11d3e834eb76",
+        "bytes": 2320579,
+        "dimensions": {
+          "width": 1199,
+          "height": 1312
+        },
+        "local_file": "generated_images/exec-d54701a5-b0ec-4bb1-b17b-ca0c3b08925d.png",
+        "approved": false,
+        "candidate_only": true,
+        "actual_mount": null,
+        "renderer_eligible": false,
+        "local_byte_receipt": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; CANDIDATE ONLY"
+      },
+      "local_byte_receipt": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED"
+    },
+    "CHAR-PHILLIP-PITTS": {
+      "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "repository_path": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+      "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+      "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155",
+      "bytes": 2722074,
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "local_file": "generated_images/exec-a17720dd-cd53-4ac8-86e3-6cfffc90a70c.png",
+      "prior_identity_mount_policy": "RETAIN_REGISTERED_IDENTITY_ANCHOR_ALONGSIDE_SCOPED_APPEARANCE; NO COIL",
+      "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+      "scope": "W15.2 onward 2026 playoffs; not retroactive W15.1",
+      "runtime_path": "W15_2_STANDALONE_C1_SOURCE_SELECTION",
+      "primary_identity_supersession": false,
+      "formal_independent_C1_receipt": null,
+      "renderer_eligible": false,
+      "actual_mount": null,
+      "approved_source_commit": null,
+      "alternate_gear_revision": {
+        "reference_id": null,
+        "repository_path": "canon/characters/assets/CHAR-PHILLIP-PITTS/candidate/PLAYOFF_ISLAND_2026_W15_2_DUAL_DAGGERS_GEAR_REVIEW_V2.png",
+        "sha256": "f83489bb46ebd742eceb707b9d3503bd1878a11fd10414e8ffddca8122bb5213",
+        "git_blob_sha": "2cc3468f042247fa1040101c616139847af978f2",
+        "bytes": 2474482,
+        "dimensions": {
+          "width": 1024,
+          "height": 1536
+        },
+        "local_file": "generated_images/exec-39d90ff5-e2af-477c-b635-98938da2fa31.png",
+        "approved": false,
+        "candidate_only": true,
+        "actual_mount": null,
+        "renderer_eligible": false,
+        "local_byte_receipt": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; CANDIDATE ONLY"
+      },
+      "local_byte_receipt": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED"
+    }
+  },
+  "historical_provenance": {
+    "wilson_stale_primary": {
+      "character_id": "CHAR-WILSON-LOOK",
+      "expected_sha256": "d6279c5ca904c20de1e5800490d1fed42aa24c8674d051654b29838291459a10",
+      "expected_filename": "IMG_7866(1).jpeg",
+      "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+      "binding_state": "VISUAL_CANON_CONFLICT_HOLD",
+      "mount_receipt": null,
+      "render_source_override": "BLOCKED_STALE_VISUAL_REFERENCE_DO_NOT_USE_REGISTERED_HANDLE"
+    },
+    "pitts_prior_primary": {
+      "character_id": "CHAR-PHILLIP-PITTS",
+      "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+      "expected_filename": "IMG_2178.jpeg",
+      "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+      "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+      "mount_receipt": null,
+      "render_source_override": "VERIFY_CURRENT_3_HEAD_BIPEDAL_SEMANTIC_LOCK; STALE_COILED_ART_NOT_AUTHORITY"
+    },
+    "supplementary_corrected_composite_sha256": "ce257f333436971daaf662c4fca9e3f7b1b6d3a5ddf989f559b27c699a4dcb87",
+    "candidate_receipt_blob": "b521e179d2b43c83f68efb1f33312c348b74e4d0",
+    "candidate_route_intents_blob": "15b17cecb275b25abbb42b8b56ba85ae30c5ee25",
+    "beach_wardrobe_corrected_source_blob": "0da9fdaa55cb3a34ca5230436276ca7a7b95f7ba"
+  },
+  "truth_gate": {
+    "league": "ESPN:football:1417621",
+    "season": 2026,
+    "matchup_period": 15,
+    "round": "QF",
+    "certified_results": null,
+    "pairing_payload_sha256": "1525c26269fa6dd85dbef6581ecb53c8067bc8d4472410115fa269b1b9538935",
+    "fixture_teams": {
+      "86": [
+        "11",
+        "12"
+      ],
+      "87": [
+        "5",
+        "6"
+      ],
+      "88": [
+        "2",
+        "3"
+      ]
+    },
+    "rule": "Require independently trusted final provider evidence, pairing/league/date and unique one-of-two winner; choose both corresponding P11–12/P20–21/P29–30 treatments atomically, never mix. Nonfinal, conflicting, missing or outside fixture evidence holds. P32 only if all three valid, distinct losers; HMB team8 never selected. No alternative rendered in this phase.",
+    "truth_table": [
+      {
+        "certified_winners": [
+          "11",
+          "5",
+          "2"
+        ],
+        "eliminated_arrivals": [
+          "12",
+          "6",
+          "3"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "11",
+          "5",
+          "3"
+        ],
+        "eliminated_arrivals": [
+          "12",
+          "6",
+          "2"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "11",
+          "6",
+          "2"
+        ],
+        "eliminated_arrivals": [
+          "12",
+          "5",
+          "3"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "11",
+          "6",
+          "3"
+        ],
+        "eliminated_arrivals": [
+          "12",
+          "5",
+          "2"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "12",
+          "5",
+          "2"
+        ],
+        "eliminated_arrivals": [
+          "11",
+          "6",
+          "3"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "12",
+          "5",
+          "3"
+        ],
+        "eliminated_arrivals": [
+          "11",
+          "6",
+          "2"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "12",
+          "6",
+          "2"
+        ],
+        "eliminated_arrivals": [
+          "11",
+          "5",
+          "3"
+        ],
+        "resolve_to_one_integrated_P032": true
+      },
+      {
+        "certified_winners": [
+          "12",
+          "6",
+          "3"
+        ],
+        "eliminated_arrivals": [
+          "11",
+          "5",
+          "2"
+        ],
+        "resolve_to_one_integrated_P032": true
+      }
+    ]
+  },
+  "actual_results": null,
+  "actual_renderer_mounts": [],
+  "renderer_eligible": false,
+  "source_contract_pointer_rule": "If only staging sources/route guidance, write new bounded sidecar receipts without altering compiled master; however actual shortlisted source-vector/semantic change, combat gear rules and P023/P024/P025 choreography require versioned recompile and fresh exact C1/geometry/source/QA projection evidence. Recompute source_commit provenance and exact compiled contract blob; update every intent source_contract pointer after actual compiler output, including unaffected 23. Update package/overlay authority path/blob pointers only from approved GitHub readback. Never rewrite historical candidate/approved receipts.",
+  "fixed_saltwind_treatments": [
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "P019",
+    "P020-W5",
+    "P020-W6",
+    "P021-W5",
+    "P021-W6"
+  ],
+  "breakwater_visual_continuity_treatments": [
+    "P023",
+    "P024",
+    "P025"
+  ],
+  "dynamic_only_treatment": "P032",
+  "untouched_semantic_treatments": [
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005",
+    "P006",
+    "P007",
+    "P008",
+    "P009",
+    "P010",
+    "P011-W11",
+    "P011-W12",
+    "P012-W11",
+    "P012-W12",
+    "P022",
+    "P026",
+    "P027",
+    "P028",
+    "P029-W2",
+    "P029-W3",
+    "P030-W2",
+    "P030-W3",
+    "P031"
+  ],
+  "per_treatment_reconciliation": {
+    "P013": {
+      "immutable": {
+        "copy": [
+          "SALTWIND STEPS · #6 D0nkey K0ng · #3 Three Dreaded Snake",
+          "WEEK 2: D0nkey K0ng 165.78 — Three Dreaded Snake 95.87",
+          "WEEK 13: Three Dreaded Snake 149.21 — D0nkey K0ng 89.72",
+          "D0nkey K0ng: “September and December are two pages. I brought the whole book.”",
+          "Three Dreaded Snake: “Then I hope you left room for an ending.”"
+        ],
+        "copy_sha256": "a85d9edeb1d8812dc0c831b4852ed480d17b5c71e3b385b0642e3af1d6c79668",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::LEE_COURT",
+          "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND",
+          "CAND-POST-SALTWIND::PUBLIC_CONCOURSE"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "Both full-body rivals are equally legible. If iconic gear is visible: Wilson’s axe is hand-held or visibly secured by tested visual harness continuity; battle shield carried/stowed visibly secure; Pitts’s trident and two gold elvish-inspired daggers with distinct emerald and ruby gem pommels, each in its own custom green-leather waist sheath, no fused sheaths, no extra arms. No equipment creates a trial advantage or obscures essential body proof.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P013-DRAFT-V3",
+        "page_id": "P013",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1"
+      ],
+      "non_scoring_vignette_policy": null,
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P014": {
+      "immutable": {
+        "copy": [
+          "Twin Staff Balance",
+          "Axe and trident are set aside. Both face the same neutral trial.",
+          "D0nkey K0ng: “I'm not the same contender you saw last December.”",
+          "Three Dreaded Snake: “Good. I don't like repeating myself.”"
+        ],
+        "copy_sha256": "e9c0fa8b561715ad56e8a07ce46f008adefa93738d875cbe63be2393b94ddca7",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::WEST_READY_ROOM",
+          "CAND-POST-SALTWIND::EAST_READY_ROOM",
+          "CAND-POST-SALTWIND::WEST_GATE",
+          "CAND-POST-SALTWIND::EAST_GATE",
+          "CAND-POST-SALTWIND::WIND_MARKERS"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "In separate ready-room inspection shots, prove Wilson’s axe harness and shield and Pitts’s two sheathed gold daggers with emerald/ruby gem pommels, then set axe, shield, trident and both sheathed daggers aside securely off-trial before matched neutral staffs. Do not infer a continuous gate route. Keep exact approved copy and trigger.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P014-DRAFT-V3",
+        "page_id": "P014",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1"
+      ],
+      "non_scoring_vignette_policy": null,
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P015": {
+      "immutable": {
+        "copy": [
+          "September is gone. December is gone. The ring remembers neither."
+        ],
+        "copy_sha256": "ed55aec1c367f599f936e924fb7f219d9062aab6180d200506a337a731eb6673",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::LEE_COURT",
+          "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "Matched neutral staffs are the sole contact/competitive implements; Wilson’s axe/shield and Pitts’s trident/two sheathed daggers remain secured off-trial and outside active court framing. No substitute weapon, lingering loose prop or gear advantage.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P015-DRAFT-V3",
+        "page_id": "P015",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1"
+      ],
+      "non_scoring_vignette_policy": null,
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P016": {
+      "immutable": {
+        "copy": [
+          "D0nkey K0ng: “Which one of you's calling the shots?”",
+          "Three Dreaded Snake: “All of us.”"
+        ],
+        "copy_sha256": "d7ff71406f08619d474d8729eab3d96cad208151b0ea51cb84361b4e252f1c15",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::LEE_COURT"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "Keep neutral staffs as the only scored implements and all iconic gear secured off-trial in the physical contest. After the equal clash-two reset, insert a visually detached NON-SCORING original fantasy editorial duel vignette between the same rivals: Pitts briefly draws the two gold daggers from separate green-leather sheaths, emerald and ruby pommels legible; one stylized magical golden dagger arc is deflected by Wilson’s iconic battle shield, no body hit, penetration or injury. Wilson’s axe remains visibly harness-secured if shown. This is a cinematic metaphor/interlude, not a separate route, active trial prop or factual historical event; neutral-staff court resumes with identical positions and scoring state. No actual projectile rig or physical weapon choreography authorized. Full four-hoof and two-foot silhouette proof uninterrupted.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P016-DRAFT-V3",
+        "page_id": "P016",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1",
+        "HOLD_NONSCORING_FANTASY_WEAPON_VIGNETTE_FORM_AND_SEPARATE_STAGING_PERMISSION"
+      ],
+      "non_scoring_vignette_policy": {
+        "editorial_only": true,
+        "physical_trial_weapon_permission": false,
+        "stage_permission": false,
+        "after_equal_staff_reset": true,
+        "body_contact": false,
+        "alter_result": false,
+        "return_to_neutral_staff": true,
+        "candidate_geography_unchanged": true,
+        "alternate_if_not_editorial": "Keep staff-only folio; hold any physical non-scoring weapon performance until separate role/stunt/prop/safety approval."
+      },
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P017": {
+      "immutable": {
+        "copy": [
+          "D0nkey K0ng: “You got December.”",
+          "Three Dreaded Snake: “And you still came back.”",
+          "D0nkey K0ng: “That's what you forgot.”"
+        ],
+        "copy_sha256": "5944aec29bde9960a8faad77a8f6c6b6a85293e5da352ac7aa30153c5976ece1",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::LEE_COURT",
+          "CAND-POST-SALTWIND::WIND_MARKERS"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "Keep only neutral staffs in active court; all iconic axe/shield/trident/dagger gear remains secured off-trial. Dialogue pause, horn and reciprocal exchanges unchanged.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P017-DRAFT-V3",
+        "page_id": "P017",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1"
+      ],
+      "non_scoring_vignette_policy": null,
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P018": {
+      "immutable": {
+        "copy": [
+          "They trade ground, not excuses. Neither will surrender the center."
+        ],
+        "copy_sha256": "fdf98727565d9b7522ebdbc99f3b48666bf573e103cbb7542ffba3d4af35158a",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::LEE_COURT",
+          "CAND-POST-SALTWIND::WIND_MARKERS",
+          "CAND-POST-SALTWIND::SHELTERED_GRANDSTAND"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "Keep matched neutral staffs as the sole scored implements; iconic kit stays off-trial in the physical contest. After the equal clash-four reset, insert a visually detached NON-SCORING cinematic weapon vignette: Pitts’s twin gold ritual daggers, separate emerald and ruby gem pommels, meet the face of Wilson’s iconic shield only; Wilson’s shield counter image rebuffs the daggers with stylized sparks, neither rival hit or pierced, axes/trident not used. Both return upright in matched neutral-staff action, no marker credit or status change; no extra limbs or shield replacing a neutral stave. This is original fantasy editorial combat, not factual past occurrence, new location, physical stunt or actual sparring permission.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P018-DRAFT-V3",
+        "page_id": "P018",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1",
+        "HOLD_NONSCORING_FANTASY_WEAPON_VIGNETTE_FORM_AND_SEPARATE_STAGING_PERMISSION"
+      ],
+      "non_scoring_vignette_policy": {
+        "editorial_only": true,
+        "physical_trial_weapon_permission": false,
+        "stage_permission": false,
+        "after_equal_staff_reset": true,
+        "body_contact": false,
+        "alter_result": false,
+        "return_to_neutral_staff": true,
+        "candidate_geography_unchanged": true,
+        "alternate_if_not_editorial": "Keep staff-only folio; hold any physical non-scoring weapon performance until separate role/stunt/prop/safety approval."
+      },
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P019": {
+      "immutable": {
+        "copy": [
+          "One final exchange. One last answer. Nothing has been decided."
+        ],
+        "copy_sha256": "c91e958951a71800e36442eba2cd4dc7b0fd5844cc6376559e58a1fb029c9da7",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::LEE_COURT"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "Keep only neutral staffs in active court; both icons remain secured off-trial until certified neutral boundary ruling; no iconic weapon determines the contest.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P019-DRAFT-V3",
+        "page_id": "P019",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1"
+      ],
+      "non_scoring_vignette_policy": null,
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P020-W5": {
+      "immutable": {
+        "copy": [
+          "The boundary is won. The banner is only a ceremonial copy.",
+          "D0nkey K0ng: “That's how you close a book.”"
+        ],
+        "copy_sha256": "25a472ab19238d04f8f59bc8f811aa6cd12a2b8b7c0f023b58a219d3e3d3b593",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::LEE_COURT",
+          "CAND-POST-SALTWIND::RESULT_LOGGIA"
+        ],
+        "branch": {
+          "mode": "CONDITIONAL_VICTORY",
+          "required_certified_winner_team_id": "5",
+          "actual_outcome": null,
+          "paired_treatment": "P021-W5",
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "Only after certified neutral boundary ruling and staff return, symbolic replica-banner/book flourish; if Wilson’s axe/shield or Pitts’s trident/dagger gear is seen, visibly secured or ceremonially hand-held; actual opponent never targeted. Daggers remain sheathed, separate green-leather waist sheaths, emerald/ruby pommels.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P020-W5-DRAFT-V3",
+        "page_id": "P020",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "ESPN_FINAL_CERTIFIED_WINNER_REQUIRED_MATCHED_PAIR",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1"
+      ],
+      "non_scoring_vignette_policy": null,
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P020-W6": {
+      "immutable": {
+        "copy": [
+          "The boundary is won. Three heads turn as one.",
+          "Three Dreaded Snake: “Don't turn that rock over, or you will get bit.”"
+        ],
+        "copy_sha256": "f3b91e842d41bcb21dd41b99baef79538fc7d9e3a52fd828edf38f93bf0f3255",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::LEE_COURT",
+          "CAND-POST-SALTWIND::RESULT_LOGGIA"
+        ],
+        "branch": {
+          "mode": "CONDITIONAL_VICTORY",
+          "required_certified_winner_team_id": "6",
+          "actual_outcome": null,
+          "paired_treatment": "P021-W6",
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "Only after certified neutral boundary ruling and staff return, symbolic replica/rock/logo flourish; if iconic props are seen, Wilson’s axe/shield and Pitts’s trident visibly secured or ceremonially held, dual gold daggers remain separately sheathed, no actual opponent targeted. Preserve team6 official logo only postcertified win.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P020-W6-DRAFT-V3",
+        "page_id": "P020",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "ESPN_FINAL_CERTIFIED_WINNER_REQUIRED_MATCHED_PAIR",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1"
+      ],
+      "non_scoring_vignette_policy": null,
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P021-W5": {
+      "immutable": {
+        "copy": [
+          "Three Dreaded Snake: “Don't mistake a page for the last chapter.”",
+          "Both leave the ring standing. Neither waits for the champion’s permission."
+        ],
+        "copy_sha256": "fb6c5171e86ad5428ade7c948d8948cb6916c64e9f536f0cd3d92fc24c794439",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::RESULT_LOGGIA",
+          "CAND-POST-SALTWIND::RECOVERY_BAY"
+        ],
+        "branch": {
+          "mode": "CONDITIONAL_VICTORY",
+          "required_certified_winner_team_id": "5",
+          "actual_outcome": null,
+          "paired_treatment": "P020-W5",
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "After public result recognition, retrieve or securely stow iconic gear only in appropriate separated editorial recovery shot; Wilson’s axe hand-held or visibly harnessed, shield secure; Pitts’s two separate green-leather sheaths with emerald/ruby pommels, trident secure. No continuous route shown.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P021-W5-DRAFT-V3",
+        "page_id": "P021",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "ESPN_FINAL_CERTIFIED_WINNER_REQUIRED_MATCHED_PAIR",
+        "PHASE06_ACTUAL_CANDIDATE_ACCESS_SOURCE_MOUNT_AND_FACT_AUTHORIZATION_PENDING",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1"
+      ],
+      "non_scoring_vignette_policy": null,
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P021-W6": {
+      "immutable": {
+        "copy": [
+          "D0nkey K0ng: “I'll bring a new chapter.”",
+          "Both leave the ring standing. Neither waits for the champion’s permission."
+        ],
+        "copy_sha256": "98bae051cc6d015dcdb7af8c15c729b90bbf577fa1319d47e1950691dfa2598d",
+        "venue": "CAND-POST-SALTWIND",
+        "location_feature_handles": [
+          "CAND-POST-SALTWIND::RESULT_LOGGIA",
+          "CAND-POST-SALTWIND::RECOVERY_BAY"
+        ],
+        "branch": {
+          "mode": "CONDITIONAL_VICTORY",
+          "required_certified_winner_team_id": "6",
+          "actual_outcome": null,
+          "paired_treatment": "P020-W6",
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "gear_visual_delta": "After public result recognition, retrieve or securely stow iconic gear only in appropriate separated editorial recovery shot; Wilson’s axe hand-held or visibly harnessed, shield secure; Pitts’s two separate green-leather sheaths with emerald/ruby pommels, trident secure. No continuous route shown.",
+      "replace_legacy_supplemental_guard": {
+        "old": "Commissioner approved exact corrected Look Book supplementary appearance guidance only, not primary replacement or renderer conditioning; independent C1 remains held.",
+        "new": "The exact corrected Dec17 composite remains supplementary continuity evidence only and is not a renderer input. Commissioner-approved scoped standalone character-source selections are held for independent C1 and a fresh actual subject-bound mount. Wilson’s historic stale bipedal primary is provenance only and must never be conditioned; Pitts’s historic primary anchors identity alongside the separate approved bipedal appearance. Final revised shield/dagger source identity, approved-path bytes, and independent equipment C1 remain pending; do not infer authority from new candidate art."
+      },
+      "reference_assets.required_character_refs": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "expected_filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+          "mount_receipt": null,
+          "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+          "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+          "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+        }
+      ],
+      "reference_requirements": [
+        {
+          "character_id": "CHAR-WILSON-LOOK",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "filename": "IMG_2178.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-PHILLIP-PITTS",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+          "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+          "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+          "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+          "actual_mount": null
+        }
+      ],
+      "reference_asset_ids": [
+        "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+        "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+        "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+      ],
+      "reference_asset_hashes": [
+        "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+        "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+        "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P021-W6-DRAFT-V3",
+        "page_id": "P021",
+        "expected_reference_ids": [
+          "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+          "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+          "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1"
+        ],
+        "expected_reference_hashes": [
+          "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+          "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+          "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "WILSON_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_OLD_BIPEDAL_BLOCKED",
+        "ESPN_FINAL_CERTIFIED_WINNER_REQUIRED_MATCHED_PAIR",
+        "PHASE06_ACTUAL_CANDIDATE_ACCESS_SOURCE_MOUNT_AND_FACT_AUTHORIZATION_PENDING",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_EQUIVALENT_BODY_COMPATIBLE_LEVEL_INGRESS",
+        "HOLD_WIND_RAIN_BARRIER_STAFF_BODY_FIT",
+        "PITTS_APPROVED_SCOPED_SOURCE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING_PRIMARY_IDENTITY_PRESERVED",
+        "HOLD_SUPERVISED_CONTESTANT_TO_PUBLIC_RESULT_TRANSITION",
+        "HOLD_REVISED_SHIELD_DAGGER_SCOPED_APPEARANCE_AND_EQUIPMENT_C1"
+      ],
+      "non_scoring_vignette_policy": null,
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "method": "Append gear note outside locked SOURCE TEXT; replace old scope sentence wherever present. Rebuild projected body/camera/creative scene beats from same revised contract; do not independently paraphrase exact copy. Update semantic locks and scoped reference receipts for Wilson/Pitts; preserve actual empty/null jobs and all candidate-only geography."
+    },
+    "P023": {
+      "immutable": {
+        "copy": [
+          "Tidal Marker Recovery",
+          "Separate rooms. Equal routes. The marshal checks both marker lanes. The civic flag and horn send them toward the same gilded door."
+        ],
+        "copy_sha256": "d70833a8668a7bc0f27ac9855ab39a28f94555146bfc012773d84aef316b2618",
+        "venue": "CAND-POST-BREAKWATER",
+        "location_feature_handles": [
+          "CAND-POST-BREAKWATER::WEST_READY_ROOM",
+          "CAND-POST-BREAKWATER::EAST_READY_ROOM",
+          "CAND-POST-BREAKWATER::WEST_GATE",
+          "CAND-POST-BREAKWATER::EAST_GATE",
+          "CAND-POST-BREAKWATER::DRY_COURT"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "visual_delta": "In dry prep, Red harmlessly juggles/dribbles a theatrical soft foam soccer ball; Jordan readies his golden plunger. After the marshal checks both equal marker lanes and civic flag/horn, separate original comic inset shows Jordan bursting feet-first through an easily detached freestanding outhouse-like scenic facade (not the venue gate, not the gilded bathroom contest door; no infrastructure damage). Use stylized paper/cloth scenic fragments, no real breakaway rig approved. Red’s ball and Jordan still on protected dry court; no early marker credit.",
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "continuity_in",
+          "continuity_out",
+          "forbidden_mutations",
+          "failure_conditions"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.blocking.physical_contact",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "blockers"
+        ]
+      },
+      "guard_scope_replacement": {
+        "old": "Static gilded door, castle and target props, no working plumbing, slide, projectile, actual restraint or injury.",
+        "new": "Keep gilded door, castle and target props static. Only this original visually symbolic sporting foam-ball gag and detached scenic outhouse-like facade are proposed as nonfunctional performance props, not actual venue gates, infrastructure, dart/hard projectile weapon, plumbing, slide, actual restraint or injury. No actuation or permanent damage; prop safety and approval remain held."
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "PHASE06_ACTUAL_CANDIDATE_ACCESS_SOURCE_MOUNT_AND_FACT_AUTHORIZATION_PENDING",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_CONTROLLED_TIDAL_WINDOW_CONTAINED_ROUTE_RESCUE",
+        "HOLD_SCENIC_FACADE_SOFT_BALL_PROP_BLOCKING_AND_DRY_COURT_SAFETY_REVIEW"
+      ],
+      "continuity_rule": "No additional reader folio, no new route/location ID, no score credit, no changed canonical weapon or owner identities. Existing reciprocal encounters, challenge, exact locked copy, trigger, result variants preserved. P025 does not depict the props."
+    },
+    "P024": {
+      "immutable": {
+        "copy": [
+          "Red Leopards: “There’s a line.”",
+          "Slob on my Dobb: “You’re looking at the line.”",
+          "The flag separates them. The marker course comes first."
+        ],
+        "copy_sha256": "db0bb30e1e124b85eaf1afabe8632c9cef51a4fc4e90214138ed1406243f9f0a",
+        "venue": "CAND-POST-BREAKWATER",
+        "location_feature_handles": [
+          "CAND-POST-BREAKWATER::DRY_COURT"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "visual_delta": "First common dry-court exchange: Red’s soccer dribble flows into a stylized bicycle-kick foam-ball gag arriving at Jordan’s non-injurious costume silhouette, with harmless exaggerated recoil only; Jordan immediately recovers. Retain existing Slob presses / Red replies / Slob returns / neutral flag reset; gilded door standoff and disputed priority remain; marker course comes first. Remove soft ball and scenic fragments from play before course. One original composition, no exact film recreation; no actual projectile weapon, hard ball, darts, impact injury, score or winner.",
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "continuity_in",
+          "continuity_out",
+          "forbidden_mutations",
+          "failure_conditions"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.blocking.physical_contact",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "blockers"
+        ]
+      },
+      "guard_scope_replacement": {
+        "old": "Static gilded door, castle and target props, no working plumbing, slide, projectile, actual restraint or injury.",
+        "new": "Keep gilded door, castle and target props static. Only this original visually symbolic sporting foam-ball gag and detached scenic outhouse-like facade are proposed as nonfunctional performance props, not actual venue gates, infrastructure, dart/hard projectile weapon, plumbing, slide, actual restraint or injury. No actuation or permanent damage; prop safety and approval remain held."
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "PHASE06_ACTUAL_CANDIDATE_ACCESS_SOURCE_MOUNT_AND_FACT_AUTHORIZATION_PENDING",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_CONTROLLED_TIDAL_WINDOW_CONTAINED_ROUTE_RESCUE",
+        "HOLD_SCENIC_FACADE_SOFT_BALL_PROP_BLOCKING_AND_DRY_COURT_SAFETY_REVIEW"
+      ],
+      "continuity_rule": "No additional reader folio, no new route/location ID, no score credit, no changed canonical weapon or owner identities. Existing reciprocal encounters, challenge, exact locked copy, trigger, result variants preserved. P025 does not depict the props."
+    },
+    "P025": {
+      "immutable": {
+        "copy": [
+          "Slob on my Dobb reaches the first checkpoint. Red Leopards answers at the next. Both recover on equal routes; the contest returns to dry ground."
+        ],
+        "copy_sha256": "5574597a14bb28e8e1f521e2a955665ea2b96ae47f3985a7e9dfb101d59dd8e8",
+        "venue": "CAND-POST-BREAKWATER",
+        "location_feature_handles": [
+          "CAND-POST-BREAKWATER::RAISED_QUAY",
+          "CAND-POST-BREAKWATER::TIDE_GATED_BASIN",
+          "CAND-POST-BREAKWATER::DRY_RESCUE_ACCESS"
+        ],
+        "branch": {
+          "mode": "SHARED_OUTCOME_NEUTRAL",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "visual_delta": "Opening comic ball and detachable scenic facade are absent from competitive lane; begin from equal upright P024 reset, then unchanged separate marker pursuit on authorized candidate geometry; no contact in water and no substitute on adverse tide.",
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "continuity_in",
+          "continuity_out",
+          "forbidden_mutations",
+          "failure_conditions"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.blocking.physical_contact",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "blockers"
+        ]
+      },
+      "guard_scope_replacement": {
+        "old": "Static gilded door, castle and target props, no working plumbing, slide, projectile, actual restraint or injury.",
+        "new": "Keep gilded door, castle and target props static. Only this original visually symbolic sporting foam-ball gag and detached scenic outhouse-like facade are proposed as nonfunctional performance props, not actual venue gates, infrastructure, dart/hard projectile weapon, plumbing, slide, actual restraint or injury. No actuation or permanent damage; prop safety and approval remain held."
+      },
+      "blockers": [
+        "CANDIDATE_ART_WORKFLOW_APPROVAL_AND_BODY_FIT",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "PHASE06_ACTUAL_CANDIDATE_ACCESS_SOURCE_MOUNT_AND_FACT_AUTHORIZATION_PENDING",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_CONTROLLED_TIDAL_WINDOW_CONTAINED_ROUTE_RESCUE",
+        "HOLD_SCENIC_FACADE_SOFT_BALL_PROP_BLOCKING_AND_DRY_COURT_SAFETY_REVIEW"
+      ],
+      "continuity_rule": "No additional reader folio, no new route/location ID, no score credit, no changed canonical weapon or owner identities. Existing reciprocal encounters, challenge, exact locked copy, trigger, result variants preserved. P025 does not depict the props."
+    },
+    "P032": {
+      "immutable": {
+        "copy": [
+          "The beach welcomes the quarterfinals’ three eliminated contenders.",
+          "Mud Dogs: “Room for three more.”",
+          "The LLC: “Try the pool. Nobody’s asking you for a score.”",
+          "ObiWan Jacoby: “Leave the arena at the gate.”",
+          "El Niño: “Five became eight. Pull up a chair.”",
+          "See you at the shore."
+        ],
+        "copy_sha256": "cca18ca1cbd0be52268b307cde8f2eda1046dc47014492688e42a140a444a422",
+        "venue": "LOSERS_BEACH",
+        "location_feature_handles": [
+          "CONTENDER_FORTRESS::SHOREWARD_RELEASE",
+          "LOSERS_BEACH::SHOREWARD_RECEPTION"
+        ],
+        "branch": {
+          "mode": "ROUND_CERTIFIED_MODULAR_RESOLUTION",
+          "required_certified_winner_team_id": null,
+          "actual_outcome": null,
+          "paired_treatment": null,
+          "release_eligible": false
+        },
+        "result": null,
+        "render_authorized": false
+      },
+      "visual_delta": "Only after all three independently certified finals, select exactly one fixture87 loser. Wilson if selected: four-legged integrated gorilla-centaur, approved scoped appearance identity and approved beach wardrobe, short red-gold cape towel clipped high, Arsenal visor and saddle cooler; no weapon/shield/harness imposed by full-body fight reference. Pitts if selected: three heads, one torso, two arms, two humanoid legs, no coil; dark emerald suncloth waist and gold-trimmed rock-pattern parasol, no trident/dagger fighting kit. Only chosen loser source vector; no unselected fixture member, no all-six refs. Maintain five initial residents and three distinct selected arrivals; Jordan conditional approval unchanged.",
+      "reference_assets.conditional_scoped_standalone_appearances": {
+        "CHAR-WILSON-LOOK": {
+          "only_when_selected_character_id": "CHAR-WILSON-LOOK",
+          "required_contract_refs": [
+            {
+              "character_id": "CHAR-WILSON-LOOK",
+              "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+              "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+              "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+              "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+              "mount_receipt": null,
+              "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+              "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+              "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+              "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+            }
+          ],
+          "required_intent_refs": [
+            {
+              "character_id": "CHAR-WILSON-LOOK",
+              "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+              "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+              "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+              "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+              "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+              "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+              "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+              "actual_mount": null
+            }
+          ],
+          "historical_primary_identity_mount_forbidden": true,
+          "wardrobe": "Four hoof integrated centaur; approved resort wardrobe only; no combat gear."
+        },
+        "CHAR-PHILLIP-PITTS": {
+          "only_when_selected_character_id": "CHAR-PHILLIP-PITTS",
+          "required_contract_refs": [
+            {
+              "character_id": "CHAR-PHILLIP-PITTS",
+              "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+              "expected_filename": "IMG_2178.jpeg",
+              "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+              "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+              "mount_receipt": null,
+              "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+            },
+            {
+              "character_id": "CHAR-PHILLIP-PITTS",
+              "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+              "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+              "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+              "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+              "mount_receipt": null,
+              "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+              "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+              "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+              "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+            }
+          ],
+          "required_intent_refs": [
+            {
+              "character_id": "CHAR-PHILLIP-PITTS",
+              "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+              "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+              "filename": "IMG_2178.jpeg",
+              "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+              "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+              "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+              "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+              "actual_mount": null
+            },
+            {
+              "character_id": "CHAR-PHILLIP-PITTS",
+              "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+              "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+              "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+              "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+              "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+              "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+              "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+              "actual_mount": null
+            }
+          ],
+          "retain_historical_identity": true,
+          "wardrobe": "Three heads, one torso, two arms, two bipedal legs, no coil; approved resort wardrobe only; no combat gear."
+        }
+      },
+      "dynamic_cast_selector.conditional_scoped_standalone_appearances": {
+        "CHAR-WILSON-LOOK": {
+          "only_when_selected_character_id": "CHAR-WILSON-LOOK",
+          "required_contract_refs": [
+            {
+              "character_id": "CHAR-WILSON-LOOK",
+              "expected_sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+              "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+              "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+              "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+              "mount_receipt": null,
+              "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+              "reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+              "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+              "git_blob_sha": "3c32729541483bc6e13a17726ece76caf9102331"
+            }
+          ],
+          "required_intent_refs": [
+            {
+              "character_id": "CHAR-WILSON-LOOK",
+              "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-WILSON-LOOK:W15.2-P009-HARNESS-V2",
+              "sha256": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+              "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+              "source_selector": "canon/characters/assets/CHAR-WILSON-LOOK/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_P009_HARNESS_V2.png",
+              "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+              "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+              "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+              "actual_mount": null
+            }
+          ],
+          "historical_primary_identity_mount_forbidden": true,
+          "wardrobe": "Four hoof integrated centaur; approved resort wardrobe only; no combat gear."
+        },
+        "CHAR-PHILLIP-PITTS": {
+          "only_when_selected_character_id": "CHAR-PHILLIP-PITTS",
+          "required_contract_refs": [
+            {
+              "character_id": "CHAR-PHILLIP-PITTS",
+              "expected_sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+              "expected_filename": "IMG_2178.jpeg",
+              "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+              "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+              "mount_receipt": null,
+              "render_source_override": "HISTORICAL_IDENTITY_ANCHOR_WITH_APPROVED_SCOPED_BIPEDAL_APPEARANCE; STALE_COILED_ART_NOT_AUTHORITY; FRESH_C1_AND_MOUNT_PENDING"
+            },
+            {
+              "character_id": "CHAR-PHILLIP-PITTS",
+              "expected_sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+              "expected_filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+              "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+              "binding_state": "APPROVED_SCOPED_STANDALONE_SELECTION_C1_AND_ACTUAL_MOUNT_PENDING",
+              "mount_receipt": null,
+              "render_source_override": "SELECTION_ONLY_NOT_RENDERER_ELIGIBLE",
+              "reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+              "classification": "COMMISSIONER_APPROVED_SCOPED_POSTSEASON_APPEARANCE_REFERENCE",
+              "git_blob_sha": "071ec9291272970ad9792f3fd1d463da9693a155"
+            }
+          ],
+          "required_intent_refs": [
+            {
+              "character_id": "CHAR-PHILLIP-PITTS",
+              "expected_reference_id": "REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS",
+              "sha256": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+              "filename": "IMG_2178.jpeg",
+              "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+              "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+              "semantic_status": "HISTORICAL_IDENTITY_ANCHOR_PRESERVED; SCOPED_STANDALONE_APPEARANCE_SELECTED; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING; BEACH_ANATOMY_TEXT_CORRECTED_NO_COIL",
+              "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+              "actual_mount": null
+            },
+            {
+              "character_id": "CHAR-PHILLIP-PITTS",
+              "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-PHILLIP-PITTS:W15.2-LOOK-BOOK-V1",
+              "sha256": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+              "filename": "PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+              "source_selector": "canon/characters/assets/CHAR-PHILLIP-PITTS/approved/PLAYOFF_ISLAND_2026_W15_2_FULL_BODY_LOOK_BOOK_V1.png",
+              "byte_verification": "LOCAL_EXACT_HASH_AND_GIT_BLOB_AND_LENGTH_VERIFIED; APPROVED GITHUB PATH READBACK STILL REQUIRED",
+              "semantic_status": "COMMISSIONER_APPROVED_SCOPED_STANDALONE_SELECTION_ONLY; INDEPENDENT_C1_AND_ACTUAL_MOUNT_PENDING",
+              "expected_path_rule": "Fetch approved repository path at exact approved commit; fresh SHA-256, independent semantic C1 and subject-bound actual mount receipt required. Selection metadata alone is not renderer authority.",
+              "actual_mount": null
+            }
+          ],
+          "retain_historical_identity": true,
+          "wardrobe": "Three heads, one torso, two arms, two bipedal legs, no coil; approved resort wardrobe only; no combat gear."
+        }
+      },
+      "required_initial_refs_unchanged": [
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "expected_sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "expected_filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "NO_FRESH_MOUNT_PROOF"
+        },
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "expected_sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "expected_filename": "76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "NO_FRESH_MOUNT_PROOF"
+        },
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "expected_sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "expected_filename": "A6F3AA99-CDB1-4265-AB08-3728117089A3.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "NO_FRESH_MOUNT_PROOF"
+        },
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "expected_sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "expected_filename": "2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "NO_FRESH_MOUNT_PROOF"
+        },
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "expected_sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "expected_filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "binding_state": "DIRECT_CANONICAL_HANDLE_READY",
+          "mount_receipt": null,
+          "render_source_override": "NO_FRESH_MOUNT_PROOF"
+        }
+      ],
+      "initial_intent_refs_unchanged": [
+        {
+          "character_id": "CHAR-JAKE-KALOPER",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-JAKE-KALOPER",
+          "sha256": "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "filename": "73B4BF07-22E9-44CA-BCBB-882612DFA9C1.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-BRANDON-PRYOR",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-BRANDON-PRYOR",
+          "sha256": "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "filename": "76344FB3-1974-48D0-AA90-8B231E6008F7.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-DAVID-BABB",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-DAVID-BABB",
+          "sha256": "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "filename": "A6F3AA99-CDB1-4265-AB08-3728117089A3.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-MANNING-WELTY",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-MANNING-WELTY",
+          "sha256": "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "filename": "2FA6D29A-5E4C-4CA1-9790-88BE5E75F14E.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        },
+        {
+          "character_id": "CHAR-BOBBY-MITCHELL",
+          "expected_reference_id": "REGISTERED_PRIMARY:CHAR-BOBBY-MITCHELL",
+          "sha256": "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12",
+          "filename": "17E68E6F-7825-460F-A612-734BE1E2A543.jpeg",
+          "source_selector": "canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json",
+          "byte_verification": "FRESH_SHA256_MATCHED_PREPROD",
+          "semantic_status": "BYTE_AVAILABLE_SEMANTIC_AND_MOUNT_GATE_PENDING",
+          "expected_path_rule": "Resolve temporary local byte copy by approved expected hash; do not use stale historical ID as actual tool parameter.",
+          "actual_mount": null
+        }
+      ],
+      "mount_receipt": {
+        "generation_intent_id": "W15.2-P032-DRAFT-V3",
+        "page_id": "P032",
+        "expected_reference_ids": [
+          "REGISTERED_PRIMARY:CHAR-JAKE-KALOPER",
+          "REGISTERED_PRIMARY:CHAR-BRANDON-PRYOR",
+          "REGISTERED_PRIMARY:CHAR-DAVID-BABB",
+          "REGISTERED_PRIMARY:CHAR-MANNING-WELTY",
+          "REGISTERED_PRIMARY:CHAR-BOBBY-MITCHELL"
+        ],
+        "expected_reference_hashes": [
+          "e9b6690899566864fc9d56b3bc9dbce0e1eb43a2901d23c0949170be4da91e58",
+          "0bb99794f3a0b9fa1a7f791e17e6885fffcca4b79c824057623bab5c74598cfe",
+          "ce3137d1472d63deb7a026d114d200f338d2461d3d223647f34b473794e1f85b",
+          "5e43eadf7ea6426ea8ba2c3af80c108714638625db5adc9d5a32492ff84fc965",
+          "4ad8693d7f155f2ee99722f87eb74ea99490eebdfe0b30ca2f17f05004e7cf12"
+        ],
+        "mounted_reference_ids": [],
+        "mounted_reference_hashes": [],
+        "mount_status": "BLOCKED_NOT_MOUNTED",
+        "verified_at": null,
+        "conditional_expected_reference_selector": "ONLY AFTER ALL 3 CERTIFIED RESULTS; Jordan identity + approved handlebar if selected; fixture87 exactly one selected Wilson (scoped standalone, stale old bipedal prohibited) or Pitts (historical identity + approved scoped standalone); actual refs not mounted."
+      },
+      "blockers": [
+        "CANDIDATE_SHOREWARD_RELEASE_AND_3_CERTIFIED_ELIMINATIONS",
+        "FINAL_SCOPED_FACT_LOCK_PENDING",
+        "ACTUAL_RENDER_AUTHORIZATION_NOT_ISSUED",
+        "NATIVE_GEOMETRY_AND_RASTER_QA_UNEXECUTED",
+        "ACTUAL_REFERENCE_MOUNT_RECEIPT_PENDING",
+        "CHARACTER_SOURCE_SEMANTIC_C1_PENDING",
+        "ESPN_COMPLETE_3_RESULTS_REQUIRED_AND_CAST_RESOLUTION",
+        "PITTS_OR_WILSON_IF_SELECTED_SCOPED_SELECTION_AND_BEACH_WARDROBE_C1_PENDING",
+        "PHASE06_ACTUAL_CANDIDATE_ACCESS_SOURCE_MOUNT_AND_FACT_AUTHORIZATION_PENDING",
+        "HOLD_ATLAS_PROMOTION_ROLE_ACCESS_AND_WORLD_TECH_ACTUAL_AUTHORIZATION",
+        "HOLD_PUBLIC_RESORT_ADMISSION_INFRASTRUCTURE_AND_ELECTRONIC_FEEDS",
+        "HOLD_ESCORTED_ROUTE_042_AND_THREE_CERTIFIED_UNIQUE_ELIMINATIONS",
+        "PITTS_OR_WILSON_IF_SELECTED_INDEPENDENT_C1_AND_ACTUAL_RENDERER_MOUNT_PENDING"
+      ],
+      "projections_recompile": {
+        "contract": [
+          "image_tells",
+          "continuity_in",
+          "continuity_out",
+          "camera_and_composition.exact_editorial_brief",
+          "midground",
+          "forbidden_mutations",
+          "temporal_canon_receipts",
+          "reference_assets.required_character_refs"
+        ],
+        "intent": [
+          "composition",
+          "scene_specific_refinement",
+          "camera.decisive_instant",
+          "camera.focal_hierarchy",
+          "midground",
+          "draft_prompt",
+          "prohibited_outputs",
+          "scene_direction_projection.blocking.positions",
+          "scene_direction_projection.camera.decisive_instant",
+          "scene_direction_projection.camera.focal_hierarchy",
+          "scene_direction_projection.character_intentions",
+          "creative_dna_projection.image_tells",
+          "creative_dna_projection.creative_dna.cinematic_sequence.sequence_beats",
+          "reference_requirements",
+          "reference_asset_ids",
+          "reference_asset_hashes",
+          "mount_receipt.expected_reference_ids",
+          "mount_receipt.expected_reference_hashes",
+          "blockers"
+        ]
+      },
+      "selected_losers": null,
+      "conditional_previous_jordan_selector_unchanged": {
+        "only_when_selected_character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+        "required_reference": {
+          "character_id": "CHAR-JORDAN-HOLLINGSHEAD",
+          "expected_reference_id": "PLAYOFF_APPEARANCE:CHAR-JORDAN-HOLLINGSHEAD:W15.2-HANDLEBAR",
+          "sha256": "5852ac34895006faf91a7796124a7883f795a3cec07bf80a186c4de4687c7596",
+          "filename": "PLAYOFF_ISLAND_2026_W15_2_HANDLEBAR.png",
+          "source_selector": "canon/characters/assets/CHAR-JORDAN-HOLLINGSHEAD/approved/PLAYOFF_ISLAND_2026_W15_2_HANDLEBAR.png",
+          "byte_verification": "EXACT_GITHUB_RAW_BYTES_SHA256_INDEPENDENTLY_VERIFIED",
+          "semantic_status": "FOUNDER_APPROVED_SCOPED_APPEARANCE; FULL_BODY_AND_ACTUAL_MOUNT_PENDING",
+          "expected_path_rule": "Fetch repository path at exact approved commit; fresh hash and subject-bound actual receipt required.",
+          "actual_mount": null
+        },
+        "retain_historical_identity": true,
+        "wardrobe": "Beach wardrobe; mustache only; remove dart costume patch",
+        "actual_mount": null
+      }
+    }
+  },
+  "invariants": {
+    "treatment_count": 38,
+    "native_geometry_unchanged": {
+      "format": "PNG",
+      "width": 1080,
+      "height": 1920,
+      "aspect": "9:16",
+      "mobile_width": 390
+    },
+    "copy_all_38_unchanged": true,
+    "fact_and_result_gates_preserved": true,
+    "fixed_fixture87_treatments": 11,
+    "conditional_beach_choice_count": 1,
+    "no_render": true,
+    "no_atlas_or_world_promotion": true,
+    "a_b_branches_open": true
+  },
+  "validation": {
+    "assertions_passed": true,
+    "recompile_audit_required": true,
+    "pending": "new reviewed shield/daggers asset descriptors (if revised); approved GitHub path/hash+commit readback; per-folio independent C1; role and facility approval; current facts/results; actual mount receipts; native raster/publication QA."
+  }
+}
