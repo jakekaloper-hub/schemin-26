@@ -1,18 +1,21 @@
 {
   "schema": "schemin.postseason.semifinal.flaim_refresh.v1",
-  "capture": "2026-12-23T20:12:56.458Z",
+  "capture": "2026-12-23T20:12:56.458Z (initial fresh reads; post-registry-refresh confirmation 2026-12-23T20:16:31.397Z)",
   "provider": "Flaim / ESPN football 1417621",
   "season": 2026,
   "week": 16,
   "provider_current_matchup_period": 16,
   "standings_update_date": "2026-12-23T08:04:52.841Z",
   "source_calls": [
-    "refresh_leagues",
     "get_user_session",
     "get_league_info",
     "get_matchups week 16 (standard/detail)",
-    "get_matchups week 15 and historical selected weeks",
-    "get_standings 2015–2026"
+    "get_matchups week 15 and selected historic weeks",
+    "get_standings 2015–2026",
+    "refresh_leagues ESPN",
+    "get_user_session",
+    "get_matchups week 16",
+    "get_league_info"
   ],
   "bracket": [
     {
@@ -180,5 +183,14 @@
     "No signer/draw receipt or authorized alternate ESPN fixture ID source located; existing RESULT_SOURCE.json blob 5670f6c839f337956d9888bf26009da4fa9c8816 has same limitation.",
     "No career total or all-time H2H inference from changing team names/owners; do not place 2025 rematch in Crown Stair as a historical location claim."
   ],
-  "render_authorized": false
+  "render_authorized": false,
+  "registry_refresh": {
+    "status": "SUCCESS",
+    "http_status": 200,
+    "current_leagues_refreshed": 5,
+    "historical_leagues_refreshed": 26,
+    "new_leagues": 0,
+    "post_refresh_session": "2026-12-23T20:16:31.397Z",
+    "post_refresh_matchup_read": "UNCHANGED both bracket pairings, scores, projections and UNDECIDED; still no fixture IDs"
+  }
 }
