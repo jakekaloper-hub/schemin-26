@@ -1,0 +1,48 @@
+{
+  "schema": "schemin.memo.round1.scoped_render_qa.v1",
+  "folio": "P014",
+  "date": "2026-12-23",
+  "status": "INDEPENDENT_QA_PASSED_CANDIDATE_AWAITING_COMMISSIONER_APPROVAL",
+  "override_commit": "0ec2fbfe12af4658eddf11770f1bc0712af4e55f",
+  "P013_acceptance": "Commissioner approved image B; Mac Rd1 file Saltwind Court Showdown.png verified byte-for-byte sha256 0f42ff12bcd6188fae6465ee1b0da4486f04e729ea880e80e36699b671142ff3",
+  "location": "CAND-POST-SALTWIND::LEE_COURT",
+  "active_location_id": null,
+  "official_trial_note": "Cinematic axe/trident duel editorial treatment per commissioner; official neutral-challenge record and certified score not changed.",
+  "copy": [
+    "ROUND 1 PLAYOFFS",
+    "THE DUEL BEGINS",
+    "Axe meets trident. The rematch turns to steel.",
+    "D0nkey K0ng: “I’m not the same contender you saw in Week 13.”",
+    "Three Dreaded Snake: “Good. I don't like repeating myself.”"
+  ],
+  "reference_integrity": {
+    "Wilson": "cb54f14c5f4e0020279c8cadab927a1ee4037a6380f7b17f958f5e50ef7bf49b",
+    "Pitts_primary": "31b9d7be295ba662b1332897ef7c33e2f64e92aeefb2d6abe625c08bac914c0c",
+    "Pitts_lookbook": "f2359f72f37e1fec0794022a4f7b15dc5848c8f209e7a437e9792373bf7fafb4",
+    "note": "All three reference files mounted in first scoped rendering and final correction, alongside prior folio and candidate; provider subject binding not separately proven."
+  },
+  "workflow": "Three complete single-image renders, first and second rejected due to fourth hoof occlusion. Third used planted four-hoof base/upper-body strike to resolve. No assembly of separately rendered shots.",
+  "gates": {
+    "location": "PASS source-matched Lee Court, stone-backed arcade plus restricted ocean aperture",
+    "palette": "PASS sage slate limestone/cold afternoon",
+    "physical_contact": "PASS independent reviewers: axe blade meets trident shaft, thrust meets haft, close bind; no premature winner",
+    "morphology": "PASS independent reviewers four hooves, two boots, three heads in all three shots, one torso each, two arms each",
+    "copy": "PASS visual exact revised captions and dialogue, italic zero/O ambiguous to OCR",
+    "aspect": "PASS 941x1672 native near 9:16; full bleed 1080x1920 proportional cover-fit; edge color counts left 1578 and right 1708"
+  },
+  "raw": {
+    "width": 941,
+    "height": 1672,
+    "sha256": "b623a7f2d639caa860ee2601561dff970ddd09eafd9beeb2d80bd2c06abe7c04"
+  },
+  "delivery": {
+    "filename": "Schemin-26-Round-1-P014-The-Duel-Begins-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "sha256": "0be1441a0d46e8f39d049018ab1c151b2c580426c477752d6ab9f8b77480d086",
+    "bytes": 3275927,
+    "library_file_id": "libfile_fde3_f-176b3573150c81918cac9d89a5ad648d_2eee84e7ff348191b640e7e89e21c377"
+  },
+  "limitations": "Planted strike less explosive than lunge, chosen for verified canonical anatomy; second and third panels depict successive stages of weapon bind rather than wholly divergent actions. Native pixel size not exact but full bleed cover export exact, no padding. Mac folder only read, not modified.",
+  "next": "P015 and all later renders HELD. P014 pending approval."
+}
