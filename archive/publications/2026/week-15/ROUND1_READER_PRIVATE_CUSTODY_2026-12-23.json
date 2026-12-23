@@ -1,0 +1,473 @@
+{
+  "schema": "schemin.memo.reader.private_custody.v1",
+  "date": "2026-12-23",
+  "edition": "ROUND 1 PLAYOFFS",
+  "week": 15,
+  "status": "COMMISSIONER_AUTHORIZED_PRIVATE_READER_ARCHIVE",
+  "authority": "Commissioner authorized final assembly, share copy and Round 1 archival; no new distribution, render, public release or native certification.",
+  "scope": "Final reader assembly/archive only. Full private artifacts include league-only editorial material and are retained in the Commissioner Library; no public raster or PDF and no private locators or names.",
+  "source_checkpoint": {
+    "branch": "production/week-15-quarterfinals-phase01-20261218",
+    "commit": "88fa64f90ec6fb3452af1ac23315ec2929b82839",
+    "path": "planning/postseason/quarterfinals/cinematic-studies/2026-12-22-production-gate/R1_READER_ASSEMBLY_PRODUCTION_GATE.json",
+    "git_blob": "4dc60e53057d8e67c123d411adeec52eb6905f62"
+  },
+  "reader_count": 33,
+  "reconciliation": {
+    "mac_png_count": 33,
+    "unique_reader_positions_present": 32,
+    "missing_position_recovered": 3,
+    "duplicate_excluded_position": 18,
+    "original_mac_assets_untouched": true,
+    "cover_disposition": "Previously tentative cover carried in authorized final assembly; no independent new cover approval inferred",
+    "normalized_p019": "Proportional Lanczos fit to 1080x1920 from 941x1672; not native source certification.",
+    "protected_exports": "Existing normalized delivery PNGs retained for other positions; not native certification."
+  },
+  "artifacts": [
+    {
+      "role": "MASTER_READER",
+      "filename": "Schemin-26-Round-1-Playoffs.pdf",
+      "bytes": 103382924,
+      "sha256": "89369daa66d5918aa0fbcec991deb6506f0776affb6a59cc97bb4e389ac9513e",
+      "pages": 33,
+      "storage": "PRIVATE_COMMISSIONER_LIBRARY",
+      "version": 0
+    },
+    {
+      "role": "LEAGUE_SHARE_READER",
+      "filename": "Schemin-26-Round-1-Playoffs-Share.pdf",
+      "bytes": 99861908,
+      "sha256": "5c4bb74304953ebd74589f07a19b5439b560cdcc4e3c31fb8e6a6a43cdac0351",
+      "pages": 33,
+      "storage": "PRIVATE_COMMISSIONER_LIBRARY",
+      "version": 0
+    },
+    {
+      "role": "FINAL_READER_FOLIOS_ARCHIVE",
+      "filename": "Schemin-26-Round-1-Reader-Folios-Archive.zip",
+      "bytes": 103443596,
+      "sha256": "84058f6b8eab9c76cd578154aae001e5ceb8103f9af7c15facfe2c54c92c8eef",
+      "folios": 33,
+      "storage": "PRIVATE_COMMISSIONER_LIBRARY",
+      "version": 0
+    }
+  ],
+  "folios": [
+    {
+      "reader_position": 1,
+      "treatment_id": "P001",
+      "asset_name": "P001.png",
+      "source_sha256": "65637de6664463ac92df4fbd60134874174e44dc9561ef6d21da65a9d987b7d8",
+      "delivery_sha256": "65637de6664463ac92df4fbd60134874174e44dc9561ef6d21da65a9d987b7d8",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 2,
+      "treatment_id": "P002",
+      "asset_name": "P002.png",
+      "source_sha256": "e0c99a571b5b76bdb84fdfa33b5196b543395f7d6687a125eeab4d303bd7cb95",
+      "delivery_sha256": "e0c99a571b5b76bdb84fdfa33b5196b543395f7d6687a125eeab4d303bd7cb95",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 3,
+      "treatment_id": "P003",
+      "asset_name": "P003.png",
+      "source_sha256": "907236384b3155e11b00e7f434cc244dcb42e9b134ac322baf9af2bebabdf8db",
+      "delivery_sha256": "907236384b3155e11b00e7f434cc244dcb42e9b134ac322baf9af2bebabdf8db",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 4,
+      "treatment_id": "P022",
+      "asset_name": "P004.png",
+      "source_sha256": "40271ae173fa4bacc42d4be660dd0e70285b1beb78de32334c79dc76d7f3c7a1",
+      "delivery_sha256": "40271ae173fa4bacc42d4be660dd0e70285b1beb78de32334c79dc76d7f3c7a1",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 5,
+      "treatment_id": "P023",
+      "asset_name": "P005.png",
+      "source_sha256": "75e4c21f525a330761432f5ddd15dd01c95edd944a788f4396e7901c67bbb5bc",
+      "delivery_sha256": "75e4c21f525a330761432f5ddd15dd01c95edd944a788f4396e7901c67bbb5bc",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 6,
+      "treatment_id": "P024",
+      "asset_name": "P006.png",
+      "source_sha256": "449f1360c4d86dfab8f6553a5950f67f989c2fe92e6d4b557125f2a9c5e30281",
+      "delivery_sha256": "449f1360c4d86dfab8f6553a5950f67f989c2fe92e6d4b557125f2a9c5e30281",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 7,
+      "treatment_id": "P025",
+      "asset_name": "P007.png",
+      "source_sha256": "3f92abb06835246529e0f6473c82cd19551af28442b16d49bf9996e6e76eba41",
+      "delivery_sha256": "3f92abb06835246529e0f6473c82cd19551af28442b16d49bf9996e6e76eba41",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 8,
+      "treatment_id": "P026",
+      "asset_name": "P008.png",
+      "source_sha256": "e36016c2852d1e27985ed6a0e7d6721d065b7e66ab7b4004edc857567e7ca4e0",
+      "delivery_sha256": "e36016c2852d1e27985ed6a0e7d6721d065b7e66ab7b4004edc857567e7ca4e0",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 9,
+      "treatment_id": "P027",
+      "asset_name": "P009.png",
+      "source_sha256": "83cd7dc4eb14b612bdd363a45a1128accf193423ba814d7ddb97eb2d80c47d11",
+      "delivery_sha256": "83cd7dc4eb14b612bdd363a45a1128accf193423ba814d7ddb97eb2d80c47d11",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 10,
+      "treatment_id": "P028",
+      "asset_name": "P010.png",
+      "source_sha256": "89c2a7fb9cd792e6f1fbb293c4cf277913a44d7abf832c1ae872aa3740c10e2b",
+      "delivery_sha256": "89c2a7fb9cd792e6f1fbb293c4cf277913a44d7abf832c1ae872aa3740c10e2b",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 11,
+      "treatment_id": "P029-W3",
+      "asset_name": "P011.png",
+      "source_sha256": "7359379b1b41c813a9c488aa617d685c4574e644f048e8858cc73d824b187325",
+      "delivery_sha256": "7359379b1b41c813a9c488aa617d685c4574e644f048e8858cc73d824b187325",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 12,
+      "treatment_id": "P030-W3",
+      "asset_name": "P012.png",
+      "source_sha256": "05620a5183e8a2b059a13c78b4705ab272e26791fb7635332b48988579027ac2",
+      "delivery_sha256": "05620a5183e8a2b059a13c78b4705ab272e26791fb7635332b48988579027ac2",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 13,
+      "treatment_id": "P013",
+      "asset_name": "P013.png",
+      "source_sha256": "8fcbc8f4fe4265a0eb5f4efb46e8434015de7c6b95d35e72052986232cd4ba97",
+      "delivery_sha256": "8fcbc8f4fe4265a0eb5f4efb46e8434015de7c6b95d35e72052986232cd4ba97",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 14,
+      "treatment_id": "P014",
+      "asset_name": "P014.png",
+      "source_sha256": "0be1441a0d46e8f39d049018ab1c151b2c580426c477752d6ab9f8b77480d086",
+      "delivery_sha256": "0be1441a0d46e8f39d049018ab1c151b2c580426c477752d6ab9f8b77480d086",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 15,
+      "treatment_id": "P015",
+      "asset_name": "P015.png",
+      "source_sha256": "e34fc684e23849b97bf0e590553386b55a88bb8145588dbeb2ce01a226e93101",
+      "delivery_sha256": "e34fc684e23849b97bf0e590553386b55a88bb8145588dbeb2ce01a226e93101",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 16,
+      "treatment_id": "P016",
+      "asset_name": "P016.png",
+      "source_sha256": "a80a8c317e8caa98840281d57e44e2840ea924056e7adcc296476d03628c9d0b",
+      "delivery_sha256": "a80a8c317e8caa98840281d57e44e2840ea924056e7adcc296476d03628c9d0b",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 17,
+      "treatment_id": "P017",
+      "asset_name": "P017.png",
+      "source_sha256": "64f80cfa5766c59b95d888638901f4aeaca00a93d7b3cbd5f1584aa023057fb5",
+      "delivery_sha256": "64f80cfa5766c59b95d888638901f4aeaca00a93d7b3cbd5f1584aa023057fb5",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 18,
+      "treatment_id": "P018",
+      "asset_name": "P018.png",
+      "source_sha256": "f9f54751b1d6d91972fa48a703f2cb3b0a6ddb98136a31089d2f1fdf1a5a1dcf",
+      "delivery_sha256": "f9f54751b1d6d91972fa48a703f2cb3b0a6ddb98136a31089d2f1fdf1a5a1dcf",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 19,
+      "treatment_id": "P019",
+      "asset_name": "P019.png",
+      "source_sha256": "b5fa9993b0408313e5c0e4671c8b8d058ba9867db69bc977369b13faedfc35db",
+      "delivery_sha256": "b8aace86274e8fa506dfba7deb0d7670cf3a925b330a21de9f094cf966759578",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "PROPORTIONAL_DELIVERY_NORMALIZATION"
+    },
+    {
+      "reader_position": 20,
+      "treatment_id": "P020-W6",
+      "asset_name": "P020.png",
+      "source_sha256": "13ea62270dd85569abf64f515aa0ef7b82a047d405ec8155eaff57cd2ca3afc3",
+      "delivery_sha256": "13ea62270dd85569abf64f515aa0ef7b82a047d405ec8155eaff57cd2ca3afc3",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 21,
+      "treatment_id": "P021-W6",
+      "asset_name": "P021.png",
+      "source_sha256": "9e3e5f2985ebc304fc0efabceea3eb35c08a66a0bf183c1702f58c9b758d317d",
+      "delivery_sha256": "9e3e5f2985ebc304fc0efabceea3eb35c08a66a0bf183c1702f58c9b758d317d",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 22,
+      "treatment_id": "P004",
+      "asset_name": "P022.png",
+      "source_sha256": "4e45e145d522ef56332189b69280adbbf3ba7df1b74a6ca253158893f8d4994d",
+      "delivery_sha256": "4e45e145d522ef56332189b69280adbbf3ba7df1b74a6ca253158893f8d4994d",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 23,
+      "treatment_id": "P005",
+      "asset_name": "P023.png",
+      "source_sha256": "edf8daa54319d7a4ec6a4ca52ead6e140b832587010ef3f50329c42e6e529bf5",
+      "delivery_sha256": "edf8daa54319d7a4ec6a4ca52ead6e140b832587010ef3f50329c42e6e529bf5",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 24,
+      "treatment_id": "P006",
+      "asset_name": "P024.png",
+      "source_sha256": "575c6670c4f1bceca82753b31997debd5fa4d0c7e619d2c92ec97ce47cd1c84f",
+      "delivery_sha256": "575c6670c4f1bceca82753b31997debd5fa4d0c7e619d2c92ec97ce47cd1c84f",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 25,
+      "treatment_id": "P007",
+      "asset_name": "P025.png",
+      "source_sha256": "4fdafcfa91a10716c4777752224c35371ce631a8076b4de39cf6a45205b3ed35",
+      "delivery_sha256": "4fdafcfa91a10716c4777752224c35371ce631a8076b4de39cf6a45205b3ed35",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 26,
+      "treatment_id": "P008",
+      "asset_name": "P026.png",
+      "source_sha256": "ff72c5095f1253c0385a4576ec6a9a82481880224d0570be5df8dd7649746da1",
+      "delivery_sha256": "ff72c5095f1253c0385a4576ec6a9a82481880224d0570be5df8dd7649746da1",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 27,
+      "treatment_id": "P009",
+      "asset_name": "P027.png",
+      "source_sha256": "d0d871d0bf373ad4c0b2a85480636af2d46304f603b37de38e2b229ce54dcc4f",
+      "delivery_sha256": "d0d871d0bf373ad4c0b2a85480636af2d46304f603b37de38e2b229ce54dcc4f",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 28,
+      "treatment_id": "P010",
+      "asset_name": "P028.png",
+      "source_sha256": "76e2e6858c25aae0c64d7574605230993393060621b0fb92d956eed155cd0feb",
+      "delivery_sha256": "76e2e6858c25aae0c64d7574605230993393060621b0fb92d956eed155cd0feb",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 29,
+      "treatment_id": "P011-W12",
+      "asset_name": "P029.png",
+      "source_sha256": "661fa6782f558756aef1311bcc77d514993673ef68b6c4c1666c7f42a6d6235b",
+      "delivery_sha256": "661fa6782f558756aef1311bcc77d514993673ef68b6c4c1666c7f42a6d6235b",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 30,
+      "treatment_id": "P012-W12",
+      "asset_name": "P030.png",
+      "source_sha256": "4d2701558dbc8b4238f19d2df1f8eccd5d13b884458c75c99e3ff9b3838bc58d",
+      "delivery_sha256": "4d2701558dbc8b4238f19d2df1f8eccd5d13b884458c75c99e3ff9b3838bc58d",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 31,
+      "treatment_id": "P033-LOOK-BOOK",
+      "asset_name": "P031.png",
+      "source_sha256": "8ab8a67224e0af4a3bbc5a8155662f6ed9e0af062df7311fff46e4fbf111528f",
+      "delivery_sha256": "8ab8a67224e0af4a3bbc5a8155662f6ed9e0af062df7311fff46e4fbf111528f",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 32,
+      "treatment_id": "P034-R2-CROWN-STAIR-TEASER",
+      "asset_name": "P032.png",
+      "source_sha256": "a8ecc59cc96aca636984558798f0ebd923cceb353301558f3e22564565ea0695",
+      "delivery_sha256": "a8ecc59cc96aca636984558798f0ebd923cceb353301558f3e22564565ea0695",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    },
+    {
+      "reader_position": 33,
+      "treatment_id": "P035-R2-GROVE-TEASER",
+      "asset_name": "P033.png",
+      "source_sha256": "deec3d297dc5377800454ec51cd94d57b42b257a30683ef9331dddbb84a7692e",
+      "delivery_sha256": "deec3d297dc5377800454ec51cd94d57b42b257a30683ef9331dddbb84a7692e",
+      "delivery_dimensions": [
+        1080,
+        1920
+      ],
+      "disposition": "EXISTING_DELIVERY_EXPORT"
+    }
+  ],
+  "verification": {
+    "memo_os_artifact_inspect_function": "PASS both PDFs; actual hash, PDF page count, valid 390px render (33 each), all 33 PNG hash/decode/dimension/CRC checks",
+    "full_page_embedded_rgb_pixel_comparison": "33/33 per PDF, byte-identical to staged reader PNG pixel arrays",
+    "page_size_points": [
+      540,
+      960
+    ],
+    "archive_zip_crc_and_hash": "PASS 33/33",
+    "share_under_decimal_100mb": true,
+    "formal_release_validator": "NOT_EXECUTED_AS_RELEASE; no fabricated approval or printed folio label",
+    "actual_native_renderer_proof": "NOT_CERTIFIED",
+    "privacy": "No public artwork, PDF, raw screenshots or named settlement information."
+  },
+  "hold": {
+    "round1_render_authorized": false,
+    "round2_render_authorized": false,
+    "publication_release_eligible": false,
+    "benchmark_promotion": false,
+    "branch_merge_authorized": false
+  }
+}
