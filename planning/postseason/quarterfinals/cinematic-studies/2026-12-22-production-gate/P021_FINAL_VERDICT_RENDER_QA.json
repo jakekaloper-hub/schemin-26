@@ -1,0 +1,67 @@
+{
+  "folio": "P021",
+  "title": "The Final Verdict",
+  "date": "2026-12-23",
+  "authorization": "P020 Image B approved; P021 individually authorized; P022 held",
+  "source_preflight": {
+    "commit": "4db402f11a9d4c1de6c92ec20f1dc61accf7fc35",
+    "blob": "0543fd3b0fe3531c13dc09584ba55853b65b88ff",
+    "original_drawing_blob": "161189c8b760e2dc8375c628318b0160a3c4a7e2",
+    "scoreproof_blob": "67173fe6ac48c11efb72983ac3ed2c4d06ea3855"
+  },
+  "continuity": {
+    "location": "CAND-POST-SALTWIND::LEE_COURT / RECOVERY_BAY / RESULT_LOGGIA",
+    "P020_rd1_verified": "7c129b2ee68be37908ceaf18a5b31800004568cec4dee6ef27b563209660202b",
+    "P020_rd1_native_size": [
+      941,
+      1671
+    ],
+    "P020_standardized_sha256": "13ea62270dd85569abf64f515aa0ef7b82a047d405ec8155eaff57cd2ca3afc3",
+    "P020_mac_size_normalization_outside_scope": true
+  },
+  "render": {
+    "raw_sha256": "52489159a443c26a7aefc13121997d3ac0a9e6261a4084ba350fe81ed60174a5",
+    "native_size": [
+      941,
+      1672
+    ]
+  },
+  "export": {
+    "name": "Schemin-26-Round-1-P021-The-Final-Verdict-1080x1920.png",
+    "format": "PNG",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "method": "proportional full-bleed resize, at most rounding crop, no padding/stretch",
+    "sha256": "af95b966724374f92d8ee469f1ff712666fbf6bb31dac9ad6048a28cf856afe7",
+    "bytes": 3108820,
+    "library_file_id": "libfile_fde3_f-a887535dde94819197332f1f3b78949f_2eee84e7ff348191b640e7e89e21c377",
+    "version": 0
+  },
+  "score": {
+    "winner": "Three Dreaded Snake",
+    "winner_score": "139.34",
+    "loser": "D0nkey K0ng",
+    "loser_score": "104.54",
+    "advancement": "Three Dreaded Snake advances"
+  },
+  "copy": [
+    "D0nkey K0ng: “I’ll bring a new chapter.”",
+    "Both leave the ring standing. Neither waits for the champion’s permission."
+  ],
+  "visual_qa": {
+    "three_shots": "pass",
+    "Wilson_recovered_four_hooves": "pass",
+    "Pitts_three_heads_biped": "pass",
+    "weapons": "pass",
+    "separate_departure": "pass; separate lanes toward shared far end, not separate gates",
+    "palette": "pass",
+    "exact_score_and_advancement": "pass",
+    "no_round2_outcome": "pass",
+    "no_page_number": "pass",
+    "no_border": "pass"
+  },
+  "disposition": "rendered and verified, awaiting commissioner approval",
+  "P022": "HELD"
+}
