@@ -27,6 +27,11 @@ class IntegratedCollaborationTests(unittest.TestCase):
     def test_private_mercer_blocked(self):
         h = handoff(); h["mercer_derived"] = True
         self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-002", h)["reason"], "MERCER_FIREWALL_VIOLATION")
+    def test_malformed_handoff_blocked(self):
+        for value in (None, [], ["bad"], "bad", 7, True, 1.5):
+            with self.subTest(value=value):
+                self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-002", value),
+                                 {"status": "BLOCKED", "reason": "CONTRACT_VIOLATION"})
     def test_wrong_assignment_blocked(self):
         self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-002", handoff("OTHER"))["reason"], "CONTRACT_VIOLATION")
     def test_incomplete_dependencies_blocked(self):
