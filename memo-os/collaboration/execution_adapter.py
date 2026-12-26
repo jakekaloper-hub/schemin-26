@@ -32,6 +32,8 @@ def evaluate_assignment(task_id: str, handoff: dict, registry: dict | None = Non
         return {"status": "BLOCKED", "reason": "INVALID_STATE"}
     if task.get("blocked_by") or not ec.dependency_complete(task, index):
         return {"status": "BLOCKED", "reason": "MISSING_DEPENDENCY"}
+    if not isinstance(handoff, dict):
+        return {"status": "BLOCKED", "reason": "CONTRACT_VIOLATION"}
     if handoff.get("assignment_id") != task_id:
         return {"status": "BLOCKED", "reason": "CONTRACT_VIOLATION"}
     result = contract.handoff(handoff)
