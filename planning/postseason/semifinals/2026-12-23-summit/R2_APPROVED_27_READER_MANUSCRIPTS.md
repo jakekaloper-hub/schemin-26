@@ -1,7 +1,7 @@
 # THE ISLAND NARROWS — complete literary manuscript and visual preflight handoff
 December 23, 2026 · 27 folios / 31 conditional treatments · RENDER HELD
 
-December 27 correction to P004, P012-W12 and P025. All outcomes held. Source-only visual preflight corrected ambiguous contact, wardrobe, recovery routing and schematic layout; no result or location authority approved. All new action and dialogue original fictional dramatization. Deterministic certified data held. [Editable drawing index](visual-preflight/README.md) · [Preflight receipt](visual-preflight/R2_VISUAL_PREFLIGHT_RECEIPT.json).
+December 27 · The Cross of Thirteen revision covers P004, P005 and conditional P012-W12. P025 correction retained. All outcomes held. Source-only visual preflight corrected ambiguous contact, wardrobe, recovery routing and schematic layout; no result or location authority approved. All new action and dialogue original fictional dramatization. Deterministic certified data held. [Editable drawing index](visual-preflight/README.md) · [Preflight receipt](visual-preflight/R2_VISUAL_PREFLIGHT_RECEIPT.json).
 
 ## R2-P001 — The Island Narrows
 Four contenders. Two final berths. One winter weekend.
@@ -79,51 +79,53 @@ Continuity out: Four pristine characters ready independently.
 </details>
 
 ## R2-P004 — The Fourth Knock
-In the 2018 championship, Kardiac Kids edged Christopher Columbus by 7.43. Last December’s semifinal came down to four tenths. Their November meeting this season had been considerably less polite.
+Last December, four tenths had kept Duckhook out of the final. This Christmas he arrived dragging a wooden cross. Across its arms hung the jersey of Byars’s quarterback, Brock Purdy.
 
-Duckhook had spent enough of his life reading greens to understand the value of a fraction. Crown Stair presented him with a decidedly different lie.
+“I’ve carried this son of a bitch long enough.”
+
+“Then put him down,” said Byars.
 
 **Typeset factual/title block**
 - 2018 FINAL · Kardiac Kids 160.69 — Christopher Columbus 153.26
 - 2025 SEMIFINAL · The Immortal 152.20 — Dr. Duckhook 151.80
 - 2026 WEEK 10 · His Majesty’s Blood 208.76 — Dr. Duckhook 127.67
 
-*Copyfit: 92 total words including header/title; historical overture; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 83 total words including header/title; historical overture; vector bounds passed, updated 390px and native raster held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P004.svg)
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
 - R2-004A — detail — HISTORY_RECESS: Three separately labeled historical receipts; no historical arena reconstruction.
-- R2-004B — wide — LOWER_PROCESSIONAL_COURT: Byars west/left, Duckhook east/right; opposed entrances, low guards, pristine gear.
-- R2-004C — wide — PARALLEL_STAIR_LANES: Separate forward paths, weapons at rest; no contact.
+- R2-004B — wide — LOWER_PROCESSIONAL_COURT: Byars enters left. On level stone Duckhook drags the timber from the east, jersey 13 facing us. His other hand holds the putter low.
+- R2-004C — wide — PARALLEL_STAIR_LANES: Hold the parked cross at the east margin below the separate stair lanes. PURDY 13 faces camera. Both ascend apart, weapons resting.
 
 Continuity in: P003 preparations; clean attire.
 
-Continuity out: Both approach mid-level; no damage.
+Continuity out: The jersey stays below on a freestanding support. Both approach mid-level unhurt.
 
 </details>
 
 ## R2-P005 — The Opening Bell
-Byars offered the courtesy of the season. Duckhook removed the customary politeness from his answer. The first exchange suggested the golfer ought to have checked the club’s warranty.
+Duckhook left Thirteen at the foot of the stairs. One last look back nearly cost him his hat. The putter caught the sword an inch above the brim.
 
 His Majesty’s Blood: “Merry Christmas.”
 
 Dr. Duckhook: “Keep the receipt.”
 
-*Copyfit: 44 total words including header/title; duel opening and dialogue; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 44 total words including header/title; duel opening and dialogue; vector bounds passed, updated 390px and native raster held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P005.svg)
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
-- R2-005A — wide — MID_LEVEL_COURT: Level center, both feet visible: sword arc held short of rising putter guard; closing gap, no contact yet.
-- R2-005B — medium — MID_LEVEL_COURT: Exact tool-on-tool contact; steel edge and putter meet, no clipping or sparks.
-- R2-005C — tight medium — MID_LEVEL_COURT: Duckhook rocks backward a step; Byars recoils, both reset; sleeves compress.
+- R2-005A — wide — MID_LEVEL_COURT: On the level court Duckhook glances back over his shoulder. Byars closes from the left. Both feet planted, putter rising, blades still apart.
+- R2-005B — medium — MID_LEVEL_COURT: Cross the blade and putter just above the white brim. Match the timber silhouette for one instant. Keep both grips clear, no sparks.
+- R2-005C — tight medium — MID_LEVEL_COURT: Both recoil. Duckhook turns fully toward Byars and tightens his grip. Sleeve creased, hat intact. The jersey stays offscreen.
 
-Continuity in: Both arrive separately; pristine gear.
+Continuity in: The cross stays below. Both reach the level court separately with pristine gear.
 
-Continuity out: Both armed upright; Duckhook sleeve creased.
+Continuity out: Both upright, sleeve creased. Duckhook now watches Byars.
 
 </details>
 
@@ -281,11 +283,13 @@ Continuity out: Selected winner upright, loser conscious; all prior wear persist
 ## R2-P012-W12 — The Door Opens
 **HELD — CERTIFIED_ESPN_W16_WINNER_12**
 
-The sword came to rest on the stone. For once, the man who had been watching from above found himself looking up from the court. Duckhook had taken the long route to the door that last December and November had kept shut.
+The sword settled on the stone. Byars looked up and gave him a little nod. Duckhook tried to keep a straight face. He lasted about four tenths of a second.
 
-This time it opened.
+Pointing at Byars, he broke into a laugh.
 
-*Copyfit: 52 total words including header/title; certified finish; 390px schematic proof complete, actual final raster held.*
+Dr. Duckhook: “byars got duckhooked”
+
+*Copyfit: 49 total words including header/title; certified finish; vector bounds passed, updated 390px and native raster held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P012-W12.svg)
 
@@ -293,11 +297,11 @@ This time it opened.
 
 - R2-012W12A — wide — CREST_COURT: Duckhook steps from identical neutral reset, Byars raises guard.
 - R2-012W12B — medium — CREST_COURT: Putter checks sword aside; Byars loses balance, settles to one knee, then releases his own sword beside him on flat stone as he settles; belt stays fixed.
-- R2-012W12C — medium-wide — CREST_COURT: Byars conscious seated, sword resting beside him and belt unchanged; Duckhook upright with putter.
+- R2-012W12C — medium-wide — CREST_COURT: Byars sits upright and nods, belt on, sword grounded. Duckhook points at him with one free index finger and laughs, bill open. Putter lowered in the other hand.
 
 Continuity in: Identical P011 neutral reset.
 
-Continuity out: Selected winner upright, loser conscious; all prior wear persists.
+Continuity out: Duckhook lowers his hand before the result cut. Byars keeps his belt and sword.
 
 </details>
 

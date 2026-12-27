@@ -60,7 +60,7 @@ def tool(k,x,y,X,Y,sz=1):
  if k=='P':
   for dx in [-19,0,19]:path(f'M0 {-l+36}L{dx} {-l+26}v-25','none',gold,5);path(f'M{dx-5} {-l+9}l5 -16 5 16Z','#87d5ac')
  end()
-def head(k):
+def head(k,pose):
  if k=='P':
   for j in [-1,1,0]:
    group('serpent',f'translate({j*33} {abs(j)*13}) rotate({j*16})')
@@ -73,17 +73,25 @@ def head(k):
   if k=='D':
    dot(0,2,24,'#eae8db');dot(13,6,3,ink)
    path('M10 11Q30 16 45 12Q50 27 12 24Z','#e99948',ink)
+   if pose=='laugh':
+    group('laugh');path('M8 12L46 10 20 32 8 22Z',ink);path('M7 20L33 33Q15 39 7 20Z','#f39736');path('M7 8q6 -8 12 -1','none',ink,3);end()
    path('M-31 0L-22 -24H18L25 -8 38 3 -15 6Z',bone,ink);line(-24,-6,25,-6,slate,4)
   else:
    for i in range(-20,22,9):dot(i,-17+abs(i)*.35,9,'#382f2c')
    path('M-18 -5H24L20 5H0L-6 -2Z',ink)
    path('M-1 10q-10 12 -12 1M-1 10q8 -5 14 1t11 -3','none','#43291c',4)
  path('M27 8q15 -7 25 0t33 -4M41 16q23 5 36 -3','none','#abc8ca',1.2)
+def iflook(k,pose):
+ if pose=='look':group('glance','scale(-1 1)');head(k,pose);end()
+ elif pose=='nod':group('nod','rotate(12)');head(k,pose);end()
+ else:head(k,pose)
 def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  group(k+'-'+pose,f'translate({x} {y}) scale({sz*side} {sz})')
  col={'B':'#384661','D':'#608c98','P':'#24584f','S':'#243963'}[k]
  edge={'B':gold,'D':bone,'P':'#87bea3','S':'#dc545c'}[k]
  skin='#c89371' if k=='S' else col
+ nod=pose=='nod'
+ if nod:pose='sit'
  h={'sit':28,'release':76,'knee':76,'rise':77,'brace':108,'clash':112,'flag':139}.get(pose,130)
  b=-h;u=b-86
  if pose=='sit':lean=-28
@@ -120,7 +128,7 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  if k=='D':path('M-19 -94L0 -64 19 -94M-29 -18H26','none',bone,5)
  if wear: path('M-13 -66l-9 9m17 -6l-13 13m27 -9l-7 7','none',ice,2)
  end()
- group('head',f'translate({lean} {u-28}) rotate({-9 if k=="D" and wear else 0})');head(k);end()
+ group('head',f'translate({lean} {u-28}) rotate({-9 if k=="D" and wear else 0})');iflook(k,'nod' if nod else pose);end()
  drop=pose in ['sit','drop','flag','release']
  hand=(lean+67,u+36)
  tip=(hand[0]+45,hand[1]-122)
@@ -140,7 +148,12 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  if pose in ['rise','sit']:other=(-68,-10)
  if pose=='flag':other=(76,-185)
  if pose in ['clash','press']:other=(lean+32,u+29)
- if not drop:tool(k,*hand,*tip)
+ if pose=='carry':other=(-90,-144);hand=(64,-134);tip=(129,-34)
+ if pose=='laugh':
+  group('friendly-point');other=(-63,-119);hand=(132,-165);tip=(-100,-13)
+  line(132,-165,170,-152,bone,8);dot(170,-152,4,bone);end()
+ if pose=='laugh':tool(k,*other,*tip)
+ elif not drop:tool(k,*hand,*tip)
  for i,(X,Y) in enumerate([other,hand]):
   A=lean+(-27 if not i else 28);B=u+14
   limb([(A,B),((A+X)/2+(-20 if not i else 2),(B+Y)/2+22),(X,Y)],skin if k=='S' else col,15)
@@ -164,7 +177,24 @@ def grip(k,x,d):
   group('finger',f'translate({j*-9} {226+j*26}) rotate(21)');box(-67,-14,97,24,ink);line(-61,-12,19,-12,ice,3);line(-35,-9,-45,4,slate,3);end()
  path('M-185 44q50 -26 90 0t94 -4M-180 61q60 -30 101 5','none',ice,3)
  end()
+def timber(x,y,angle,z):
+ group('cross-of-thirteen',f'translate({x} {y}) rotate({angle}) scale({z})')
+ box(-15,-355,30,355,'#895537');box(-121,-279,242,32,'#a97546')
+ line(-10,-350,-10,-4,gold,2);line(-116,-272,116,-272,gold,2)
+ path('M-74 -280L-23 -288Q0 -266 23 -288L74 -280 110 -227 69 -204 60 -222 60 -108 -60 -108 -60 -222 -69 -204 -110 -227Z','#a32c3e',bone,3)
+ path('M-100 -238L-75 -223M100 -238L75 -223','none',bone,6)
+ if angle==0:txt(-50,-235,'PURDY',28,'#ffffff')
+ txt(-52,-143,'13',81,'#ffffff')
+ end()
 def action(n,i,w):
+ if n==4 and i==1:
+  timber(960,376,-51,.94);figure('B',204,374,1,'lower',4,.97);figure('D',691,374,-1,'carry',20,.97);return
+ if n==4 and i==2:
+  box(824,385,168,15,ink);timber(908,386,0,.92)
+ if n==12 and i==2 and w==12:
+  figure('B',313,375,1,'nod',0,1.04,wear=1);parked('B',313,1)
+  figure('D',696,375,-1,'laugh',-8,1.04,wear=1);return
+
  g=n>=14;L,R='SP' if g else 'BD'
  if n==11 and i==0:grip('B',270,1);grip('D',750,-1);return
  if n==14 and i:figure('SP'[i-1],510,390,1 if i==1 else -1,'guard',10,1.19);return
@@ -217,6 +247,8 @@ def action(n,i,w):
   if key=='61':hit=None if side==1 else (225,-152)
   if mode=='press':hit=(sep/scale,-254);pose='press'
   if key=='220':t=35 if (w==3)==(side==1) else 24
+  if key=='50' and k=='D':pose='look'
+  if key=='51':hit=(sep/scale+29,-302)
   figure(k,x,374,side,pose,t,scale,hit,n>=7 if not g else n>=18 or key=='172')
 def plaque(x,y,w,label):
  box(x,y,w,56,ink);line(x,y,x+w,y,gold,2);txt(x+18,y+37,label,22)
@@ -257,8 +289,8 @@ notes=[
 'Separate stone from woodland. The four silhouettes carry equal weight.',
 'Hold both open rails. Leave the championship unclaimed.',
 'Cut between separate rooms on matching metal edges.',
-'Move from the old ledger to opposed entries and parallel ascents.',
-'Save the first sound of metal for the middle frame.',
+'The Cross of Thirteen  /  Leave the jersey below the stairs.',
+'Match the timber in steel. One glance back is enough.',
 'Follow the compressed sleeve into a visible tear and plate scuff.',
 'Restore both feet on the landing before the shoulder check.',
 'Read the crossing through the negative space between gloves.',

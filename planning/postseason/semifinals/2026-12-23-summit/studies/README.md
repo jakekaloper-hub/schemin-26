@@ -1,4 +1,5 @@
 # The Island Narrows
+[Cross of Thirteen revision and current proof scope](CROSS.md) supersedes the three affected studies and layout proof references below.
 ### Week 16.2 · Cinematic drawing review · 27 December 2026
 
 **Conditional design review. Final artwork held.** Each link opens an editable vector study with annotated shot framing. Read these beside the [approved manuscript](../R2_APPROVED_27_READER_MANUSCRIPTS.md) and [phone layouts](../visual-preflight/README.md). The wide staging panels isolate performance and movement for review. Keep the portrait reader geometry and original copy. All alternate finishes remain unselected.
