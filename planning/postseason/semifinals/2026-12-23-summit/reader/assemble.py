@@ -18,36 +18,47 @@ for a in base['pages']:
  pages.append(p)
  if n==3:
   add(4,'LB-A','Room for Two','10:05',[
-  'By midmorning the five regulars at Losers Beach had taught three quarterfinalists to play bocce. They’d made the mistake of letting Babb keep score.',
+  'Wilson Look had eighteen bets in his book. The last line read BROCK PURDY UNDER 20.0. Out on the terrace, Babb was measuring the same gap between two bocce balls for the third time.',
   '“We’re short two chairs,” Whipple said.',
   'Jake counted again. Eight of them. Eight places.',
   '“Ben, we’ve got enough.”',
   'Whipple shook the sand out of his towel. “Till supper.”'],[
   '28 mm, knee height on the sheltered terrace. Mud Dogs noses the jack. Jake checks the retriever with a striped towel. Pryor guards the red ball with his foot. Keep both dogs separate.',
   '50 mm across the same diagonal. Welty braces the cloud-striped board against the wind. Babb draws the cord taut. Zeek holds the far end in two claws, amber lenses just above the line.',
-  '40 mm profile. Whipple snaps his mask towel toward an empty strip of deck. Look shifts his four hooves clear. Two chair widths of bare boards lead the eye to the next page’s stone steps.'],cast,'Requires eight spectator admissions and terrace clearance. Fictional morning intercut.')
+  '40 mm profile. Whipple snaps his mask towel toward an empty strip of deck. Look shifts his four hooves clear. Leave two chair widths bare. Carry the white towel edge into the red jersey on stone. The prop stays in narration. No betting handoff.'],cast,'Requires eight spectator admissions and terrace clearance. Fictional morning intercut.')
  if n==13 and a['id'].endswith('W12'):
   add(15,'LB-B','The Look Book','14:55',[
-  'Babb brought the measuring cord inside. He laid it across Wilson Look’s book.',
-  '“Pitts lost to Hollingshead by 6.10 last time. You’re giving him 22.5?”',
-  'Look held the cord down with one finger.',
-  '“You want to argue about the line, David, or the bocce?”',
-  '“Both.”'],[
+  'Babb laid his bocce cord across two entries in The Look Book. Both said THE LOOK BOOK HEIST.',
+  'Pitts getting 22½. Duckhook to win. Over 311½ at the Crown Stair.',
+  '“Same three picks,” Babb said. “How come they got two different prices?”',
+  'Look glanced at the cord. “How far was that ball?”',
+  '“Which time?”'],[
   '65 mm from table height in the common tavern. Follow the damp cord past Babb’s rolled cuff to the paper ledger. A cold window stripe catches the wet fibers.',
   '35 mm unobstructed side master. Look plants four hooves and pins the string with one finger. Babb keeps his end. Zeek, who went out to Hollingshead, tilts his shades down.',
-  '85 mm overhead insert. Portable THE LOOK BOOK slip. Typeset only Three Dreaded Snake +22.5 beside Slob on my Dobb −22.5. Keep settlement blank. Match the cord to the standard’s seam.'],[cast[j] for j in (4,7,5)],'Tavern access, Dec 24 posted spread recheck and preceding Crown result. Week 9 margin 165.66 minus 159.56. No tickets, stakes or payout.')
+  '85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heist entries. Show the shared legs once. Crop the price columns and keep bettor names out. Match the cord to the standard’s seam.'],[cast[j] for j in (4,7,5)],'Tavern access, preceding Crown result and market recheck. Retrospective dialogue only. Do not infer when the prices were set or why they differ.')
  if n==25:
   for c,g in itertools.product([8,12],[3,6]):
    l,r=20-c,9-g
    first={8:'Byars stopped at the first chair. He tucked the belt under his arm to straighten the towel.',12:'Duckhook stopped at the first chair and read the slope of the deck all the way down to the water.'}[l]
    second={3:'Hollingshead eased his shades down. “Who’s winning?”',6:'One of Pitts’s heads studied the jack. The other two turned to Babb. “Who’s winning?”'}[r]
    add(28,f'LB-C-W{c}-W{g}','Till Supper','16:30',[
-   first,second,'Nobody answered. Eight heads went down over a piece of string.',
+   first,second,'Look closed the book. “Ask me something easy.”',
    'Whipple slid the two chairs together. “Merry Christmas, boys.”'],[
    '50 mm after separate shore reception and check-in. '+{8:'Byars in gold-edged black hood, eyes gold. Keep the belt in his custody, the burger towel on his own chair. Leave the second seat free.',12:'White duck in bucket hat, orange bill low over the holly towel. Follow his sightline along the boards. Ball marker stays with him.'}[l],
    '40 mm after the other check-in. '+{3:'Hollingshead tips his shades above the handlebar. Open terry robe, split trunks and tiny gold plunger on the towel.',6:'Pitts holds the rock parasol with one hand. Three distinct necks on one torso above emerald suncloth, two arms and two human-shaped legs.'}[r],
-   '28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple closes the gap, Look bends from his gorilla torso. The other six follow the cord down. Cut on the two chair backs to the championship rails.'],cast+[names[l],names[r]],'BOTH certified losers only. Independent reception, security, lodge check-in, clothing change and terrace clearance for each. No claim of travel order.')
+   '28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. The other six watch Babb measure again. Cut on the two chair backs to the championship rails.'],cast+[names[l],names[r]],'BOTH certified losers only. Independent reception, security, lodge check-in, clothing change and terrace clearance for each. No claim of travel order.')
    pages[-1].update(winners=[c,g],arrivals=[l,r])
+for p in pages:
+ if p['slot']==26:
+  p['exact_static_copy'][2:]=['In the gallery they argued about the putter. Under the trees they argued about the plunger.', 'Somebody at the Beach called out the winners. Wilson Look kept his pencil in the air.', '“By how many?”']
+ if p['slot'] in (4,5,6,15,26,28):
+  p['direction_note']={
+   4:'The final entry means last in listing order. Use the threshold as a page turn. No bettor identity or bet-placement time.',
+   5:'From 20.0 on the previous page to 42.86 in the November recollection to 13 on the jersey. Keep the camera still until the jersey clears the timber. Only the jersey hangs there.',
+   6:'The glance back costs him the first move. Hold the blade an inch above the brim. Let “Keep the receipt” land on the recoil. No wager graphic over the fight.',
+   15:'Read both entries along the string. Put the punch line beneath the insert, then match the diagonal to the Grove standard.',
+   26:'Keep the Beach voice in narration over the separate official record. The official score settles advancement. A spread still needs the margin. No payout implied.',
+   28:'Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.'}[p['slot']]
 paths={}
 for c,g in itertools.product([8,12],[3,6]):
  def take(p):
@@ -74,6 +85,8 @@ for p in pages:
 md.append('''
 ## Direction across the issue
 
+**Wager source pass · 27 December.** Wilson Look’s Round 2 listing supplied by the commissioner. The original video stays private. At 00:03.64 and 00:07.27 the two Heist entries show matching legs and distinct prices. At 00:12.03 the last row shows the Purdy under. All 18 were marked open in the recording. No claim about actual acceptance time, settlement or the reason for the different prices. The cord, dialogue and chair business are invented. Earlier study IDs remain unchanged. Story time runs 10:05 to 16:30 between the chair beats.
+
 The Inklings pass carries one joke through three cuts. A shortage of chairs becomes an argument over inches, then an act of hospitality. The Look Book gives the gallery’s later question about margin a reason. The eight have their own game to finish when the two arrive. No telecast, betting result or named bettor is implied.
 
 |Specialty|Production direction|
@@ -88,7 +101,7 @@ The Inklings pass carries one joke through three cuts. A shortage of chairs beco
 |Camera|Low wide to hand detail to profile. Follow paper to cloth into the Grove. Reverse the morning view for the welcome.|
 |VFX and pipeline|Bake occlusion beneath feet and furniture. Preserve weave, wet grain, fur and feather edges. Hold native likeness and phone proof.|
 |Color finishing|Silver morning fill from the water. Warm reflected wood under the ledger at 14:55. Indigo shadows under the seats by 16:30. Avoid global glow.|
-|Editorial rhythm|Hold the pause before “Both.” Reprise the cord after Ten Out, Two In. Cut from the chairs to two bare championship rails.|
+|Editorial rhythm|Hold the pause before “Which time?” Reprise the cord after Ten Out, Two In. Cut from the chairs to two bare championship rails.|
 |Sound and motion|Towel snap, pencil scratch, chair feet scraping boards. Convey each through the physical gesture. No audio track.|
 
 **Check-in continuity.** Shoreward reception, security and lodge check-in remain separate permissions. P028 cuts to the first encounter after both clearances. Ten eligible teams do not establish ten physical admissions. No transit time or travel route is asserted. Hold when evidence is absent. Refresh Flaim and EdgeOS before Fact Lock.
@@ -98,7 +111,12 @@ The Inklings pass carries one joke through three cuts. A shortage of chairs beco
 for p in pages:
  id=p['id']
  md.append(f"\n## P{p['slot']:03} · {p['title']}\n\n[{id} · drawing]({p['board']})\n")
- if 'source_slot' in p:
+ if 'direction_note' in p:md.append('*Nonprinting direction · '+p['direction_note']+'*\n')
+ if p['slot']==26:
+  md.append('\n\n'.join(p['exact_static_copy'][2:]))
+  md.append('\n**Hold until both certified results.**\n')
+  md.append('\n'.join('- '+q['beat_id']+' — '+q['direction'] for q in p['shots']))
+ elif 'source_slot' in p:
   s=old.split('## '+id+' — ')[1].split('\n',1)[1].split('\n## ')[0]
   md.append(s.replace('(visual-preflight/','(../visual-preflight/'))
  else:

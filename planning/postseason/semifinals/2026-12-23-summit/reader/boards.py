@@ -87,8 +87,8 @@ def scene(i):
    actor('Z',101,277,1);actor('L',260,361,1.29);actor('K',702,365,1.35,-1)
    box(328,235,307,16,'#80583c');line(353,235,584,235,gold,5)
   if i==2:
-   box(108,44,804,320,bone);txt(164,120,'THE LOOK BOOK',41,ink,True);line(164,150,864,150,ink,3)
-   txt(164,221,'Three Dreaded Snake     +22.5',37,ink);txt(164,292,'Slob on my Dobb             −22.5',37,ink)
+   box(108,44,804,320,bone);txt(145,99,'THE LOOK BOOK HEIST',30,ink,True);txt(145,152,'THE LOOK BOOK HEIST',30,ink,True);line(140,172,874,172,gold,6)
+   txt(144,219,'Three Dreaded Snake +22.5',32,ink);txt(144,270,'Dr. Duckhook to win',32,ink);txt(144,323,'Duckhook / HMB   ·   Over 311.5',32,ink)
  else:
   if i<2:
    chair(557);chair(807);actor(pair[i],392 if not i else 703,350,1.15 if pair[i]=='P' else 1.6,1 if not i else -1,7 if not i else 0)
@@ -96,7 +96,7 @@ def scene(i):
    for j,k in enumerate('JMCE LZ'.replace(' ','')):actor(k,[62,204,332,456,575,688][j],200,.77,1 if j<3 else -1,9)
    actor('K',881,225,.87,-1,12);actor('W',502,302,.89,-1,9)
    actor(pair[0],147,361,1.15);actor(pair[1],860,361,1.1,-1)
-   chair(334);chair(588);line(274,248,655,248,gold,4);dot(430,248,9,red)
+   box(770,136,96,27,ink);line(770,163,866,163,gold,3);chair(390);chair(537);line(274,248,655,248,gold,4);dot(430,248,9,red)
  box(0,374,1020,42,ink);txt(18,403,labels[i],22,ice)
  end()
  txt(1080,204+i*474,'ABC'[i]+'   /   '+p['shots'][i]['beat_id'],23,gold)
@@ -105,7 +105,7 @@ def scene(i):
 for p in json.load(open('contract.json'))['pages']:
  if not p['id'].startswith('LB'):continue
  b='ABC'.index(p['id'][3]);pair=[{8:'B',12:'D',6:'P',3:'H'}[x] for x in p.get('arrivals',[])]
- labels=[['Mud Dogs   /   ObiWan Jacoby + retriever   /   The Chili Cheesers','El Niño   /   The LLC   /   Red Leopards','Seven Deadly Chins   /   D0nkey K0ng   /   two chair widths'],['Babb   /   damp cord on paper','Zeek   /   Babb   /   Wilson Look','Posted spread only   /   no settlement'],p['cast'][-2:]+['Eight regulars   /   two arrivals   /   no finalists']][b]
+ labels=[['Mud Dogs   /   ObiWan Jacoby + retriever   /   The Chili Cheesers','El Niño   /   The LLC   /   Red Leopards','Seven Deadly Chins   /   D0nkey K0ng   /   two chair widths'],['Babb   /   damp cord on paper','Zeek   /   Babb   /   Wilson Look','Two entries   /   identical legs   /   no settlement'],p['cast'][-2:]+['Eight regulars   /   two arrivals   /   no finalists']][b]
  out=['<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1640" viewBox="0 0 1600 1640">']
  box(0,0,1600,1640,ink);txt(33,53,f"THE ISLAND NARROWS    /    {p['slot']:02}    /    {p['time']}    /    {p['id']}     •     STAGING STUDY     /     HELD",23,gold);txt(30,120,p['title'],49,bone,True)
  for i in range(3):scene(i)

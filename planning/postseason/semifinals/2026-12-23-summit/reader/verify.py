@@ -56,3 +56,29 @@ for key,seq in d['paths'].items():
  tests[key]=dict(positions=30,shots=88,cast=10,arrivals=pages[seq[27]]['cast'][-2:],rejected_swaps=5)
 P('qa.json').write_text(json.dumps(dict(paths=tests,boards=checks,scope='Source sequence, character layers, SVG text bounds only. Native art, final facts, location and render held.'),indent=2))
 print(tests)
+from PIL import ImageFont
+font=ImageFont.truetype(subprocess.check_output(['fc-match','-f','%{file}','Merriweather']).decode(),44)
+fit={}
+for p in pages.values():
+ if p['slot'] not in [4,15,26,28]:continue
+ rows=[]
+ for para in p['exact_static_copy'][2:]:
+  assert para in P('README.md').read_text()
+  line=''
+  for word in para.split():
+   if font.getlength((line+' '+word).strip())>944:
+    rows.append(line)
+    line=''
+   line=(line+' '+word).strip()
+  rows.append(line)
+ h=56*len(rows)+10*(len(p['exact_static_copy'])-3)
+ fit[p['id']]=dict(lines=rows,body_height=h,max_width=max(round(font.getlength(q),1) for q in rows))
+ assert h<= (430 if p['slot']==26 else 720) and fit[p['id']]['max_width']<=944
+assert 'BROCK PURDY UNDER 20.0' in str(pages['LB-A'])
+assert P('boards/LB-B.svg').read_text().count('THE LOOK BOOK HEIST')==2
+for p in pages.values():
+ if 'direction_note' in p:assert not re.search(r'\$|\+423|\+325|\+200',str(p))
+q=json.loads(P('qa.json').read_text())
+q.update(copyfit=fit,fit_scope='Body only, Merriweather 44 on 1080, equivalent 15.89 px at 390. Width 944. Reserve 720 vertical for Beach, 430 for P026. Schematic, no raster.')
+P('qa.json').write_text(json.dumps(q,indent=2,ensure_ascii=False))
+print({k:v['body_height'] for k,v in fit.items()})

@@ -44,12 +44,12 @@
   "boards": [
     {
       "board": "LB-A",
-      "boxes": 27,
+      "boxes": 28,
       "errors": []
     },
     {
       "board": "LB-B",
-      "boxes": 28,
+      "boxes": 30,
       "errors": []
     },
     {
@@ -73,5 +73,114 @@
       "errors": []
     }
   ],
-  "scope": "Source sequence, character layers, SVG text bounds only. Native art, final facts, location and render held."
+  "scope": "Source sequence, character layers, SVG text bounds only. Native art, final facts, location and render held.",
+  "copyfit": {
+    "LB-A": {
+      "lines": [
+        "Wilson Look had eighteen bets in his book.",
+        "The last line read BROCK PURDY UNDER",
+        "20.0. Out on the terrace, Babb was",
+        "measuring the same gap between two bocce",
+        "balls for the third time.",
+        "“We’re short two chairs,” Whipple said.",
+        "Jake counted again. Eight of them. Eight",
+        "places.",
+        "“Ben, we’ve got enough.”",
+        "Whipple shook the sand out of his towel.",
+        "“Till supper.”"
+      ],
+      "body_height": 656,
+      "max_width": 931.9
+    },
+    "LB-B": {
+      "lines": [
+        "Babb laid his bocce cord across two entries",
+        "in The Look Book. Both said THE LOOK",
+        "BOOK HEIST.",
+        "Pitts getting 22½. Duckhook to win. Over",
+        "311½ at the Crown Stair.",
+        "“Same three picks,” Babb said. “How come",
+        "they got two different prices?”",
+        "Look glanced at the cord. “How far was that",
+        "ball?”",
+        "“Which time?”"
+      ],
+      "body_height": 600,
+      "max_width": 916.0
+    },
+    "R2-P024": {
+      "lines": [
+        "In the gallery they argued about the putter.",
+        "Under the trees they argued about the",
+        "plunger.",
+        "Somebody at the Beach called out the",
+        "winners. Wilson Look kept his pencil in the",
+        "air.",
+        "“By how many?”"
+      ],
+      "body_height": 412,
+      "max_width": 915.1
+    },
+    "LB-C-W8-W3": {
+      "lines": [
+        "Duckhook stopped at the first chair and read",
+        "the slope of the deck all the way down to the",
+        "water.",
+        "One of Pitts’s heads studied the jack. The",
+        "other two turned to Babb. “Who’s winning?”",
+        "Look closed the book. “Ask me something",
+        "easy.”",
+        "Whipple slid the two chairs together. “Merry",
+        "Christmas, boys.”"
+      ],
+      "body_height": 534,
+      "max_width": 940.0
+    },
+    "LB-C-W8-W6": {
+      "lines": [
+        "Duckhook stopped at the first chair and read",
+        "the slope of the deck all the way down to the",
+        "water.",
+        "Hollingshead eased his shades down. “Who’s",
+        "winning?”",
+        "Look closed the book. “Ask me something",
+        "easy.”",
+        "Whipple slid the two chairs together. “Merry",
+        "Christmas, boys.”"
+      ],
+      "body_height": 534,
+      "max_width": 943.6
+    },
+    "LB-C-W12-W3": {
+      "lines": [
+        "Byars stopped at the first chair. He tucked",
+        "the belt under his arm to straighten the",
+        "towel.",
+        "One of Pitts’s heads studied the jack. The",
+        "other two turned to Babb. “Who’s winning?”",
+        "Look closed the book. “Ask me something",
+        "easy.”",
+        "Whipple slid the two chairs together. “Merry",
+        "Christmas, boys.”"
+      ],
+      "body_height": 534,
+      "max_width": 936.2
+    },
+    "LB-C-W12-W6": {
+      "lines": [
+        "Byars stopped at the first chair. He tucked",
+        "the belt under his arm to straighten the",
+        "towel.",
+        "Hollingshead eased his shades down. “Who’s",
+        "winning?”",
+        "Look closed the book. “Ask me something",
+        "easy.”",
+        "Whipple slid the two chairs together. “Merry",
+        "Christmas, boys.”"
+      ],
+      "body_height": 534,
+      "max_width": 943.6
+    }
+  },
+  "fit_scope": "Body only, Merriweather 44 on 1080, equivalent 15.89 px at 390. Width 944. Reserve 720 vertical for Beach, 430 for P026. Schematic, no raster."
 }
