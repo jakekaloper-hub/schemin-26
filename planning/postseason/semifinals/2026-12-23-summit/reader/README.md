@@ -3,47 +3,47 @@
 
 Read in position order. Choose one treatment per position only after certification. All four paths remain open. Position numbers and immutable study IDs are production metadata, never printed. Each path has 88 shots. [Contract](contract.json) · [Tests](qa.json) · [Week 10 and season sources](../studies/SEASON.md) · [Costume register](../../../LOSERS_BEACH_WARDROBE_2026.json).
 
-The drawing IDs retain the original source numbering. P005–006 carry The Cross of Thirteen. P013 carries the Duckhook line only on his winning route. P014 and P025 require certified results. P026–030 require both. P028 additionally requires two individually cleared admissions. Dialogue and the island clock are fictional. No branch selection, render, release or merge.
+The drawing IDs retain the original source numbering. P005–006 carry The Cross of Thirteen. P013 carries the Duckhook line only on his winning route. P014 and P025 require certified results. P026–030 require both. P028 additionally requires two individually cleared admissions. Dialogue and the island clock are fictional. No branch selection, render, release or merge. [PNG grades and acceptance tests](PNG_REVIEW.md). The current position notes supersede older layout directions in the linked studies.
 
 |Position|Title|Editable board and condition|
 |---|---|---|
-|01|The Island Narrows|[R2-P001](../studies/R2-P001.svg)|
-|02|Four Remain|[R2-P002](../studies/R2-P002.svg)|
-|03|A Very Merry Eviction|[R2-P003](../studies/R2-P003.svg)|
+|01|The Island Narrows|[R2-P001](boards/R2-P001.svg)|
+|02|Four Remain|[R2-P002](boards/R2-P002.svg)|
+|03|A Very Merry Eviction|[R2-P003](boards/R2-P003.svg)|
 |04|Room for Two|[LB-A](boards/LB-A.svg)|
-|05|The Fourth Knock|[R2-P004](../studies/R2-P004.svg)|
-|06|The Opening Bell|[R2-P005](../studies/R2-P005.svg)|
-|07|The Wrong Club, Again|[R2-P006](../studies/R2-P006.svg)|
-|08|Higher Ground|[R2-P007](../studies/R2-P007.svg)|
-|09|The Price of the Crown|[R2-P008](../studies/R2-P008.svg)|
-|10|Four Tenths|[R2-P009](../studies/R2-P009.svg)|
-|11|The Last Landing|[R2-P010](../studies/R2-P010.svg)|
-|12|Silent Night, No Peace|[R2-P011](../studies/R2-P011.svg)|
-|13|The Fourth Knock|[R2-P012-W8](../studies/R2-P012-W8.svg) · if Byars advances|
-|13|The Door Opens|[R2-P012-W12](../studies/R2-P012-W12.svg) · if Duckhook advances|
-|14|Crown Result|[R2-P013-W8](../studies/R2-P013-W8.svg) · if Byars advances|
-|14|Crown Result|[R2-P013-W12](../studies/R2-P013-W12.svg) · if Duckhook advances|
+|05|The Fourth Knock|[R2-P004](boards/R2-P004.svg)|
+|06|The Opening Bell|[R2-P005](boards/R2-P005.svg)|
+|07|The Wrong Club, Again|[R2-P006](boards/R2-P006.svg)|
+|08|Higher Ground|[R2-P007](boards/R2-P007.svg)|
+|09|The Price of the Crown|[R2-P008](boards/R2-P008.svg)|
+|10|Four Tenths|[R2-P009](boards/R2-P009.svg)|
+|11|The Last Landing|[R2-P010](boards/R2-P010.svg)|
+|12|Silent Night, No Peace|[R2-P011](boards/R2-P011.svg)|
+|13|The Fourth Knock|[R2-P012-W8](boards/R2-P012-W8.svg) · if Byars advances|
+|13|The Door Opens|[R2-P012-W12](boards/R2-P012-W12.svg) · if Duckhook advances|
+|14|Crown Result|[R2-P013-W8](boards/R2-P013-W8.svg) · if Byars advances|
+|14|Crown Result|[R2-P013-W12](boards/R2-P013-W12.svg) · if Duckhook advances|
 |15|The Look Book|[LB-B](boards/LB-B.svg)|
-|16|The Stolen Christmas Standard|[R2-P014](../studies/R2-P014.svg)|
-|17|The Margin|[R2-P015](../studies/R2-P015.svg)|
-|18|The First Clash|[R2-P016](../studies/R2-P016.svg)|
-|19|Close the Distance|[R2-P017](../studies/R2-P017.svg)|
-|20|The Return|[R2-P018](../studies/R2-P018.svg)|
-|21|Three Against One|[R2-P019](../studies/R2-P019.svg)|
-|22|The Last Standard|[R2-P020](../studies/R2-P020.svg)|
-|23|The Weight of Winter|[R2-P021](../studies/R2-P021.svg)|
-|24|The Points King|[R2-P022-W3](../studies/R2-P022-W3.svg) · if Hollingshead advances|
-|24|The Threefold Verdict|[R2-P022-W6](../studies/R2-P022-W6.svg) · if Pitts advances|
-|25|Grove Result|[R2-P023-W3](../studies/R2-P023-W3.svg) · if Hollingshead advances|
-|25|Grove Result|[R2-P023-W6](../studies/R2-P023-W6.svg) · if Pitts advances|
-|26|The Christmas Silence|[R2-P024](../studies/R2-P024.svg)|
-|27|Ten Out, Two In|[R2-P025](../studies/R2-P025.svg)|
+|16|The Stolen Christmas Standard|[R2-P014](boards/R2-P014.svg)|
+|17|The Margin|[R2-P015](boards/R2-P015.svg)|
+|18|The First Clash|[R2-P016](boards/R2-P016.svg)|
+|19|Close the Distance|[R2-P017](boards/R2-P017.svg)|
+|20|The Return|[R2-P018](boards/R2-P018.svg)|
+|21|Three Against One|[R2-P019](boards/R2-P019.svg)|
+|22|The Last Standard|[R2-P020](boards/R2-P020.svg)|
+|23|The Weight of Winter|[R2-P021](boards/R2-P021.svg)|
+|24|The Points King|[R2-P022-W3](boards/R2-P022-W3.svg) · if Hollingshead advances|
+|24|The Threefold Verdict|[R2-P022-W6](boards/R2-P022-W6.svg) · if Pitts advances|
+|25|Grove Result|[R2-P023-W3](boards/R2-P023-W3.svg) · if Hollingshead advances|
+|25|Grove Result|[R2-P023-W6](boards/R2-P023-W6.svg) · if Pitts advances|
+|26|The Christmas Silence|[R2-P024](boards/R2-P024.svg)|
+|27|Ten Out, Two In|[R2-P025](boards/R2-P025.svg)|
 |28|Till Supper|[LB-C-W8-W3](boards/LB-C-W8-W3.svg) · arrivals Duckhook and Pitts|
 |28|Till Supper|[LB-C-W8-W6](boards/LB-C-W8-W6.svg) · arrivals Duckhook and Hollingshead|
 |28|Till Supper|[LB-C-W12-W3](boards/LB-C-W12-W3.svg) · arrivals Byars and Pitts|
 |28|Till Supper|[LB-C-W12-W6](boards/LB-C-W12-W6.svg) · arrivals Byars and Hollingshead|
-|29|The Final Two|[R2-P026](../studies/R2-P026.svg)|
-|30|One Last Field|[R2-P027](../studies/R2-P027.svg)|
+|29|The Final Two|[R2-P026](boards/R2-P026.svg)|
+|30|One Last Field|[R2-P027](boards/R2-P027.svg)|
 
 ## Direction across the issue
 
@@ -73,7 +73,9 @@ The Inklings pass carries one joke through three cuts. A shortage of chairs beco
 
 ## P001 · The Island Narrows
 
-[R2-P001 · drawing](../studies/R2-P001.svg)
+[R2-P001 · drawing](boards/R2-P001.svg)
+
+*PNG composition · 09:30 · One 35 mm tableau. Separate cold carved stone and green cloth through mist. Set the masthead in open sky. Keep all four silhouettes equally weighted.*
 
 Four contenders. Two final berths. One winter weekend.
 
@@ -97,7 +99,9 @@ Continuity out: Orientation; no outcome implied.
 
 ## P002 · Four Remain
 
-[R2-P002 · drawing](../studies/R2-P002.svg)
+[R2-P002 · drawing](boards/R2-P002.svg)
+
+*PNG composition · 09:40 · Let the two reliefs occupy the upper half. Set the seeds on parallel rails below. Preserve full names and equal space for both contenders.*
 
 Five weeks in, Duckhook, Hollingshead and Pitts were all 2–3. The only man with a winning record had lost his first two. By Christmas, Byars had earned a week off and Duckhook had earned another shot at him.
 
@@ -130,7 +134,9 @@ Continuity out: Four seeded contenders known.
 
 ## P003 · A Very Merry Eviction
 
-[R2-P003 · drawing](../studies/R2-P003.svg)
+[R2-P003 · drawing](boards/R2-P003.svg)
+
+*PNG composition · 09:55 · Quarterfinals occupy the lead panel. Match the edge of the receipts to separate equipment details. Do not suggest a shared room.*
 
 The quarterfinals had already dealt with three rather different ideas of invincibility. Duckhook sent the Chins home, Hollingshead disposed of the Red Leopards, and Pitts brought an abrupt end to D0nkey K0ng’s campaign.
 
@@ -164,9 +170,15 @@ Continuity out: Four pristine characters ready independently.
 
 *Nonprinting direction · The final entry means last in listing order. Use the threshold as a page turn. No bettor identity or bet-placement time.*
 
+*PNG composition · 10:05 · Low terrace wide, cord at eye level, then clear deck. Preserve the two empty chair widths. Set the Purdy threshold on a line of its own above the towel snap.*
+
 **Production hold · 10:05 · Requires eight spectator admissions and terrace clearance. Fictional morning intercut.**
 
-Wilson Look had eighteen bets in his book. The last line read BROCK PURDY UNDER 20.0. Out on the terrace, Babb was measuring the same gap between two bocce balls for the third time.
+Wilson Look had eighteen bets in his book. The last line read
+
+BROCK PURDY UNDER 20.0
+
+Babb was measuring the same two bocce balls for the third time.
 
 “We’re short two chairs,” Whipple said.
 
@@ -184,9 +196,11 @@ Whipple shook the sand out of his towel. “Till supper.”
 
 ## P005 · The Fourth Knock
 
-[R2-P004 · drawing](../studies/R2-P004.svg)
+[R2-P004 · drawing](boards/R2-P004.svg)
 
 *Nonprinting direction · From 20.0 on the previous page to 42.86 in the November recollection to 13 on the jersey. Keep the camera still until the jersey clears the timber. Only the jersey hangs there.*
+
+*PNG composition · 10:15 · Receipts in three matte lines above the hero approach. Keep a hand wrapped around the timber and a free lane for the club. Red fabric must read against silver stone.*
 
 Four tenths last December. A faceful of cake in November. Brock Purdy scored 42.86 for Byars that night. Now his jersey hung on the cross Duckhook dragged in.
 
@@ -218,9 +232,11 @@ Continuity out: The jersey stays below on a freestanding support. Both approach 
 
 ## P006 · The Opening Bell
 
-[R2-P005 · drawing](../studies/R2-P005.svg)
+[R2-P005 · drawing](boards/R2-P005.svg)
 
 *Nonprinting direction · The glance back costs him the first move. Hold the blade an inch above the brim. Let “Keep the receipt” land on the recoil. No wager graphic over the fight.*
+
+*PNG composition · 10:20 · Cut from the backward glance to a level 50 mm bind, then the bill. Keep the hat brim clear of the type and show the crease after recoil.*
 
 Duckhook left Thirteen at the foot of the stairs. One last look back nearly cost him his hat. The putter caught the sword an inch above the brim.
 
@@ -247,7 +263,9 @@ Continuity out: Both upright, sleeve creased. Duckhook now watches Byars.
 
 ## P007 · The Wrong Club, Again
 
-[R2-P006 · drawing](../studies/R2-P006.svg)
+[R2-P006 · drawing](boards/R2-P006.svg)
+
+*PNG composition · 10:23 · Frame the sidestep from the outside hip at 40 mm. Follow the club through open air and land on the new foot position. Leave the caption on still stone.*
 
 There was an advantage to bringing the wrong club: the other man had already decided what it could do. Duckhook was happy to let him revise that opinion.
 
@@ -272,7 +290,9 @@ Continuity out: Byars plate scuff, Duckhook seam tear; both upright.
 
 ## P008 · Higher Ground
 
-[R2-P007 · drawing](../studies/R2-P007.svg)
+[R2-P007 · drawing](boards/R2-P007.svg)
+
+*PNG composition · 10:30 · High gallery view. Catch the collar pull behind the rail before contact, both spectators leaning at contact. Keep the clash on level ground. Let the crooked hat carry the exit.*
 
 A man in the gallery leaned across his neighbor to see the landing. His neighbor pulled him back by the collar. When the shoulders met, both men were leaning.
 
@@ -282,7 +302,7 @@ A man in the gallery leaned across his neighbor to see the landing. His neighbor
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
-- R2-007A — wide — MID_LEVEL_COURT / UPPER_SCORING_LANDING: Editorial transition along source forward link; independent approach; no contact in transit.
+- R2-007A — wide — MID_LEVEL_COURT / UPPER_SCORING_LANDING: Editorial transition along source forward link; independent approach; no contact in transit. In the protected gallery, a neighbor catches a leaning fan by the collar. Both lean forward on the next beat.
 - R2-007B — medium — UPPER_SCORING_LANDING: Level center shoulder-to-shoulder clash, guarded tools held apart; neither near edge.
 - R2-007C — wide — UPPER_SCORING_LANDING: Both separate, hat askew and cape rumpled; no fall on steps.
 
@@ -295,7 +315,9 @@ Continuity out: Hat askew, cape rumple, earlier scuffs persist.
 
 ## P009 · The Price of the Crown
 
-[R2-P008 · drawing](../studies/R2-P008.svg)
+[R2-P008 · drawing](boards/R2-P008.svg)
+
+*PNG composition · 10:34 · Score difference in a quiet inset. Hold a 65 mm over-guard view until Byars gives ground. Keep his belt and both heels visible in the recovery.*
 
 Byars had beaten him by 81.09 in November. Over fourteen weeks the difference was only 53.67.
 
@@ -324,7 +346,9 @@ Continuity out: Glove scuff joins existing damage.
 
 ## P010 · Four Tenths
 
-[R2-P009 · drawing](../studies/R2-P009.svg)
+[R2-P009 · drawing](boards/R2-P009.svg)
+
+*PNG composition · 10:36 · Drop to knee height. Carry the 0.40 history in type only. Let stone grit press through the cloth at the weight-bearing knee.*
 
 Byars had escaped the Mud Dogs by 0.12. Duckhook had spent a year thinking about 0.40.
 
@@ -349,7 +373,9 @@ Continuity out: Both recover standing; knee dust and fatigue.
 
 ## P011 · The Last Landing
 
-[R2-P010 · drawing](../studies/R2-P010.svg)
+[R2-P010 · drawing](boards/R2-P010.svg)
+
+*PNG composition · 10:43 · Reveal scale in a 24 mm vertical master. Let the blade break the stair diagonal only on the level landing. Preserve the empty edge around the fighters.*
 
 Whipple had asked Duckhook to give the king something to worry about. The king had spoken of a knock at his door.
 
@@ -376,7 +402,9 @@ Continuity out: Neutral crest reset; weapons owned.
 
 ## P012 · Silent Night, No Peace
 
-[R2-P011 · drawing](../studies/R2-P011.svg)
+[R2-P011 · drawing](boards/R2-P011.svg)
+
+*PNG composition · 10:45 · Let a 90 mm double grip carry the middle panel. Breath fades in the pause. End on two upright bodies in equal light before either branch.*
 
 The crowd grew quiet enough to hear exhausted breathing. The cold had finally reached the spectators; the men in the court had been too occupied to notice it. Duckhook tightened his grip. Byars was still standing. There would be no comfortable approach to the last exchange.
 
@@ -399,7 +427,9 @@ Continuity out: Both upright but tired; exact neutral state for either P012 bran
 
 ## P013 · The Fourth Knock
 
-[R2-P012-W8 · drawing](../studies/R2-P012-W8.svg)
+[R2-P012-W8 · drawing](boards/R2-P012-W8.svg)
+
+*PNG composition · 10:46 · Mirror the entrance angle without repeating its scale. Hold both faces in the last frame. Reserve the lower margin for the branch line.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_8**
 
@@ -415,7 +445,7 @@ The fourth knock had gone unanswered.
 
 - R2-012W8A — wide — CREST_COURT: Byars advances with guard; Duckhook raises tired putter.
 - R2-012W8B — medium — CREST_COURT: Compact sword-to-putter contact, Duckhook recoils and loses grip.
-- R2-012W8C — medium-wide — CREST_COURT: Duckhook conscious seated, putter on flat stone beside him; Byars upright sword lowered.
+- R2-012W8C — medium-wide — CREST_COURT: Duckhook conscious seated, putter on flat stone beside him; Byars upright sword lowered. Keep the gap between his lowered blade and the loose putter in focus.
 
 Continuity in: Identical P011 neutral reset.
 
@@ -426,7 +456,9 @@ Continuity out: Selected winner upright, loser conscious; all prior wear persist
 
 ## P013 · The Door Opens
 
-[R2-P012-W12 · drawing](../studies/R2-P012-W12.svg)
+[R2-P012-W12 · drawing](boards/R2-P012-W12.svg)
+
+*PNG composition · 10:46 · Mirror the entrance angle without repeating its scale. Hold both faces in the last frame. Reserve the lower margin for the branch line.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_12**
 
@@ -444,7 +476,7 @@ Dr. Duckhook: “byars got duckhooked”
 
 - R2-012W12A — wide — CREST_COURT: Duckhook steps from identical neutral reset, Byars raises guard.
 - R2-012W12B — medium — CREST_COURT: Putter checks sword aside; Byars loses balance, settles to one knee, then releases his own sword beside him on flat stone as he settles; belt stays fixed.
-- R2-012W12C — medium-wide — CREST_COURT: Byars sits upright and nods, belt on, sword grounded. Duckhook points at him with one free index finger and laughs, bill open. Putter lowered in the other hand.
+- R2-012W12C — medium-wide — CREST_COURT: Byars sits upright and nods, belt on, sword grounded. Duckhook points at him with one free index finger and laughs, bill open. Putter lowered in the other hand. Read the friendly nod before the bill opens. Keep the pointing hand clear of the putter.
 
 Continuity in: Identical P011 neutral reset.
 
@@ -455,7 +487,9 @@ Continuity out: Duckhook lowers his hand before the result cut. Byars keeps his 
 
 ## P014 · Crown Result
 
-[R2-P013-W8 · drawing](../studies/R2-P013-W8.svg)
+[R2-P013-W8 · drawing](boards/R2-P013-W8.svg)
+
+*PNG composition · 10:50 · Start close on the defeated contender, widen to grounded equipment, then give the official result a separate matte panel. Preserve two decimals.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_8**
 
@@ -474,7 +508,7 @@ His Majesty’s Blood reaches the final.
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
-- R2-013W8A — wide — CREST_COURT: Winner takes a backward half-step, weapon lowered, gives conscious seated loser space; no public travel.
+- R2-013W8A — wide — CREST_COURT: Winner takes a backward half-step, weapon lowered, gives conscious seated loser space; no public travel. Duckhook straightens the same brim the sword nearly took.
 - R2-013W8B — detached medium — CREST_COURT: Defeated principal conscious and seated on crest with own gear retained; detached RECOVERY_BAY alternate only after approved escorted route and authority.
 - R2-013W8C — architecture medium-wide — RESULT_COURT: Reversible candidate stone/wood scoreboard at RESULT_COURT; public spectators only, certified two-decimal scores and winner; placement and technology held.
 
@@ -487,7 +521,9 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 ## P014 · Crown Result
 
-[R2-P013-W12 · drawing](../studies/R2-P013-W12.svg)
+[R2-P013-W12 · drawing](boards/R2-P013-W12.svg)
+
+*PNG composition · 10:50 · Start close on the defeated contender, widen to grounded equipment, then give the official result a separate matte panel. Preserve two decimals.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_12**
 
@@ -506,7 +542,7 @@ Dr. Duckhook reaches the final.
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
-- R2-013W12A — wide — CREST_COURT: Winner takes a backward half-step, weapon lowered, gives conscious seated loser space; no public travel.
+- R2-013W12A — wide — CREST_COURT: Winner takes a backward half-step, weapon lowered, gives conscious seated loser space; no public travel. Byars checks the belt by touch without looking down.
 - R2-013W12B — detached medium — CREST_COURT: Defeated principal conscious and seated on crest with own gear retained; detached RECOVERY_BAY alternate only after approved escorted route and authority.
 - R2-013W12C — architecture medium-wide — RESULT_COURT: Reversible candidate stone/wood scoreboard at RESULT_COURT; public spectators only, certified two-decimal scores and winner; placement and technology held.
 
@@ -522,6 +558,8 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 [LB-B · drawing](boards/LB-B.svg)
 
 *Nonprinting direction · Read both entries along the string. Put the punch line beneath the insert, then match the diagonal to the Grove standard.*
+
+*PNG composition · 14:55 · Cord crosses both entries at table height. A raking window reflection picks up the paper grain. Set the three common legs once under the paired title.*
 
 **Production hold · 14:55 · Tavern access, preceding Crown result and market recheck. Retrospective dialogue only. Do not infer when the prices were set or why they differ.**
 
@@ -539,11 +577,13 @@ Look glanced at the cord. “How far was that ball?”
 
 - LB-BA — 65 mm from table height in the common tavern. Follow the damp cord past Babb’s rolled cuff to the paper ledger. A cold window stripe catches the wet fibers.
 - LB-BB — 35 mm unobstructed side master. Look plants four hooves and pins the string with one finger. Babb keeps his end. Zeek, who went out to Hollingshead, tilts his shades down.
-- LB-BC — 85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heist entries. Show the shared legs once. Crop the price columns and keep bettor names out. Match the cord to the standard’s seam.
+- LB-BC — 85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heist entries. Show the shared legs once. Mark the two price cells with unequal ticks. Conceal identities and amounts. Match the cord to the standard’s seam.
 
 ## P016 · The Stolen Christmas Standard
 
-[R2-P014 · drawing](../studies/R2-P014.svg)
+[R2-P014 · drawing](boards/R2-P014.svg)
+
+*PNG composition · 15:20 · Use a deep 28 mm forest view with separate light between three heads. Lead toward the unclaimed cloth. Drop the title into the unlit canopy.*
 
 Hollingshead had finished 4–10 a year earlier. Pitts had endured a 1–13 season in 2023. Neither record would have made an especially convincing advertisement for a future semifinal.
 
@@ -571,7 +611,9 @@ Continuity out: Both ready and armed at outer court.
 
 ## P017 · The Margin
 
-[R2-P015 · drawing](../studies/R2-P015.svg)
+[R2-P015 · drawing](boards/R2-P015.svg)
+
+*PNG composition · 15:27 · Keep 397.17 and 6.10 in different rows. Let a low eye-line past the markers explain the angle. Keep the public line out of the history strip.*
 
 Hollingshead had 397.17 points on Pitts for the season. In November he had beaten him by 6.10.
 
@@ -602,7 +644,9 @@ Continuity out: Both approach terrace by own route.
 
 ## P018 · The First Clash
 
-[R2-P016 · drawing](../studies/R2-P016.svg)
+[R2-P016 · drawing](boards/R2-P016.svg)
+
+*PNG composition · 15:33 · A 35 mm side master shows the distance between the grips. Push the first shaft contact into the center frame. Keep tips outside the faces.*
 
 Pitts had arrived with a weapon fit for a warrior. Hollingshead had arrived with a weapon fit for a rather specific emergency. When the two met, the sound was considerably more dignified than the equipment.
 
@@ -625,7 +669,9 @@ Continuity out: Dust/damp splashes; neither disarmed.
 
 ## P019 · Close the Distance
 
-[R2-P017 · drawing](../studies/R2-P017.svg)
+[R2-P017 · drawing](boards/R2-P017.svg)
+
+*PNG composition · 15:36 · Compress the shoulder line from a 65 mm side angle. End on the planted foot rather than another frontal guard. Leave type on undisturbed earth.*
 
 Three heads gave Pitts plenty to look at. They did not change the fact that the work had to be done by one body. Hollingshead, finding himself on a knee, was beginning to appreciate the distinction.
 
@@ -648,7 +694,9 @@ Continuity out: Slob knee/hem mud, Pitts upright.
 
 ## P020 · The Return
 
-[R2-P018 · drawing](../studies/R2-P018.svg)
+[R2-P018 · drawing](boards/R2-P018.svg)
+
+*PNG composition · 15:38 · Start with soil pushed up around the palm. Track the rising shoulder to the scuff in the breastplate. Preserve that scuff through the verdict.*
 
 Hollingshead started 2–3 and won eight of his next nine. He knew how to get up. He planted one hand in the dirt and rose close enough to scratch the polish off Pitts’s armor.
 
@@ -671,7 +719,9 @@ Continuity out: Pitts plate/gauntlet scuffed, Slob mud persists.
 
 ## P021 · Three Against One
 
-[R2-P019 · drawing](../studies/R2-P019.svg)
+[R2-P019 · drawing](boards/R2-P019.svg)
+
+*PNG composition · 15:41 · Three reactions in one 45 mm view. Outer heads read the shaft and feet. Center head watches the opponent. Keep two hands and both legs visible.*
 
 Pitts had beaten The LLC by 0.37 and lost to Duckhook by 0.32 a week later. One head watched the plunger. One watched Hollingshead’s feet. The third kept an eye on the inch between them.
 
@@ -694,7 +744,9 @@ Continuity out: Both upright, Slob muddy bare knee/brief edge and Pitts scuff pe
 
 ## P022 · The Last Standard
 
-[R2-P020 · drawing](../studies/R2-P020.svg)
+[R2-P020 · drawing](boards/R2-P020.svg)
+
+*PNG composition · 15:49 · Reopen to a 24 mm clearing view. Show the gap to the fabric before closing the bind. Leave the untouched cloth in sharp silhouette.*
 
 Hollingshead had beaten the Red Leopards two weeks running. Now a strip of cloth hung just beyond his reach.
 
@@ -719,7 +771,9 @@ Continuity out: Mutual recoil, visible exhaustion; neutral marker untouched.
 
 ## P023 · The Weight of Winter
 
-[R2-P021 · drawing](../studies/R2-P021.svg)
+[R2-P021 · drawing](boards/R2-P021.svg)
+
+*PNG composition · 15:53 · Frame the silent standard above two exhausted profiles. Hold a narrow cool edge on each tool. Do not move the cloth to suggest a winner.*
 
 Pitts had scored 82.78 in Week 10. He hadn’t lost since. Across the clearing, Hollingshead shook the mud off his grip.
 
@@ -744,7 +798,9 @@ Continuity out: Identical neutral exhausted stance; no marker possession.
 
 ## P024 · The Points King
 
-[R2-P022-W3 · drawing](../studies/R2-P022-W3.svg)
+[R2-P022-W3 · drawing](boards/R2-P022-W3.svg)
+
+*PNG composition · 15:55 · Show both tools grounded before the free hand closes around the pole. Hold a clean gap between the pole and the losing silhouette.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_3**
 
@@ -759,7 +815,7 @@ The plunger had found another use.
 <details><summary>Nonprinting corrected shot contract</summary>
 
 - R2-022W3A — medium — STANDARD_CLEARING: Slob redirects trident shaft with plunger; guarded shoulder-to-armor contact, both on level center.
-- R2-022W3B — wide — STANDARD_CLEARING: Pitts settles seated conscious, trident safely rests; Slob recovers upright and rests plunger clear.
+- R2-022W3B — wide — STANDARD_CLEARING: Pitts settles seated conscious, trident safely rests; Slob recovers upright and rests plunger clear. Hollingshead shifts his weight off his palm. The plunger stays behind as he reaches.
 - R2-022W3C — medium-wide — STANDARD_CLEARING: Slob personally raises neutral standard; Pitts visible recovering at distance.
 
 Continuity in: Neutral P021, cumulative wear persists.
@@ -771,7 +827,9 @@ Continuity out: Selected branch; winner neutral marker, loser conscious.
 
 ## P024 · The Threefold Verdict
 
-[R2-P022-W6 · drawing](../studies/R2-P022-W6.svg)
+[R2-P022-W6 · drawing](boards/R2-P022-W6.svg)
+
+*PNG composition · 15:55 · Show both tools grounded before the free hand closes around the pole. Hold a clean gap between the pole and the losing silhouette.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_6**
 
@@ -786,7 +844,7 @@ The committee’s business was concluded.
 <details><summary>Nonprinting corrected shot contract</summary>
 
 - R2-022W6A — medium — STANDARD_CLEARING: Pitts checks plunger shaft with trident and closes with grounded shoulder contact.
-- R2-022W6B — wide — STANDARD_CLEARING: Slob settles seated conscious, plunger secure; Pitts rises on two feet and rests trident.
+- R2-022W6B — wide — STANDARD_CLEARING: Slob settles seated conscious, plunger secure; Pitts rises on two feet and rests trident. Three gazes converge on the pole only when the trident is down.
 - R2-022W6C — medium-wide — STANDARD_CLEARING: Pitts personally raises neutral standard with one humanoid body's hands; Slob recovering at distance.
 
 Continuity in: Neutral P021, cumulative wear persists.
@@ -798,7 +856,9 @@ Continuity out: Selected branch; winner neutral marker, loser conscious.
 
 ## P025 · Grove Result
 
-[R2-P023-W3 · drawing](../studies/R2-P023-W3.svg)
+[R2-P023-W3 · drawing](boards/R2-P023-W3.svg)
+
+*PNG composition · 16:02 · Ground-level recovery leads to the public result. Keep the tool and winner in separate planes. Leave scores unpopulated until certification.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_3**
 
@@ -817,7 +877,7 @@ Slob on my Dobb reaches the final.
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
-- R2-023W3A — wide — STANDARD_CLEARING: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance.
+- R2-023W3A — wide — STANDARD_CLEARING: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance. All three heads follow the same lifted cloth from below.
 - R2-023W3B — detached medium — STANDARD_CLEARING: Defeated principal conscious seated in clearing with same wear and own gear; detached RECOVERY_BAY alternate only after approved escorted route and authority.
 - R2-023W3C — architecture medium-wide — RESULT_GLADE: Reversible candidate Grove score board at RESULT_GLADE, placement and technology held; exact certified labels and two-decimal scores, protected spectators only; no contestants or new permanent construction.
 
@@ -830,7 +890,9 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 
 ## P025 · Grove Result
 
-[R2-P023-W6 · drawing](../studies/R2-P023-W6.svg)
+[R2-P023-W6 · drawing](boards/R2-P023-W6.svg)
+
+*PNG composition · 16:02 · Ground-level recovery leads to the public result. Keep the tool and winner in separate planes. Leave scores unpopulated until certification.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_6**
 
@@ -849,7 +911,7 @@ Three Dreaded Snake reaches the final.
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
-- R2-023W6A — wide — STANDARD_CLEARING: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance.
+- R2-023W6A — wide — STANDARD_CLEARING: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance. Hollingshead tips his chin until the cloth reflects in his shades.
 - R2-023W6B — detached medium — STANDARD_CLEARING: Defeated principal conscious seated in clearing with same wear and own gear; detached RECOVERY_BAY alternate only after approved escorted route and authority.
 - R2-023W6C — architecture medium-wide — RESULT_GLADE: Reversible candidate Grove score board at RESULT_GLADE, placement and technology held; exact certified labels and two-decimal scores, protected spectators only; no contestants or new permanent construction.
 
@@ -862,9 +924,11 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 
 ## P026 · The Christmas Silence
 
-[R2-P024 · drawing](../studies/R2-P024.svg)
+[R2-P024 · drawing](boards/R2-P024.svg)
 
 *Nonprinting direction · Keep the Beach voice in narration over the separate official record. The official score settles advancement. A spread still needs the margin. No payout implied.*
+
+*PNG composition · 16:15 · Gallery gestures and canopy reactions use distinct backgrounds. Cut to the official record. Set the Beach question as narration outside that record. No communications device.*
 
 In the gallery they argued about the putter. Under the trees they argued about the plunger.
 
@@ -880,34 +944,27 @@ Somebody at the Beach called out the winners. Wilson Look kept his pencil in the
 
 ## P027 · Ten Out, Two In
 
-[R2-P025 · drawing](../studies/R2-P025.svg)
+[R2-P025 · drawing](boards/R2-P025.svg)
 
-Five missed the invitation. Three came off the bracket last week. Two more names went down in ink.
+*PNG composition · 16:25 · Compose five, three and two as successive ink weights on one ledger surface. Keep ten full names legible with a separate last pair. No arrival claim.*
+
+Five missed the playoffs. Three came off the bracket last week. Two more names went down in ink.
 
 At Losers Beach you could get a towel, a chair and advice from every man who’d arrived before you. The towel was optional.
 
-*Copyfit: 48 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
+**Hold until both certified results.**
 
-[Editable previsualization](../visual-preflight/drawings/R2-P025.svg)
-
-<details><summary>Nonprinting corrected shot contract</summary>
-
-- R2-025A — graphic — detached editorial: Five original eliminated team labels from source standings/admission ledger; no figures.
-- R2-025B — graphic — detached editorial: Three quarterfinal loser labels added; no new monument.
-- R2-025C — graphic — detached editorial: Two certified semifinal loser names added, exact labels, no depiction of arrival.
-
-Continuity in: Both results certified; eight prior eliminations.
-
-Continuity out: Ten eliminated, two finalist names certified.
-
-</details>
-
+- R2-025A — Five original eliminated team labels from source standings/admission ledger; no figures.
+- R2-025B — Three quarterfinal loser labels added; no new monument.
+- R2-025C — Two certified semifinal loser names added, exact labels, no depiction of arrival.
 
 ## P028 · Till Supper
 
 [LB-C-W8-W3 · drawing](boards/LB-C-W8-W3.svg)
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
+
+*PNG composition · 16:30 · Match the opening angle in blue hour. Two chairs replace bare boards. Keep the eight returning figures in two depth planes. Hold the welcome below the hands.*
 
 **Production hold · 16:30 · BOTH certified losers only. Independent reception, security, lodge check-in, clothing change and terrace clearance for each. No claim of travel order.**
 
@@ -923,13 +980,15 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 - LB-C-W8-W3A — 50 mm after separate shore reception and check-in. White duck in bucket hat, orange bill low over the holly towel. Follow his sightline along the boards. Ball marker stays with him.
 - LB-C-W8-W3B — 40 mm after the other check-in. Pitts holds the rock parasol with one hand. Three distinct necks on one torso above emerald suncloth, two arms and two human-shaped legs.
-- LB-C-W8-W3C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. The other six watch Babb measure again. Cut on the two chair backs to the championship rails.
+- LB-C-W8-W3C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb measures again. The other five lean in. Cut on the two chair backs to the championship rails.
 
 ## P028 · Till Supper
 
 [LB-C-W8-W6 · drawing](boards/LB-C-W8-W6.svg)
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
+
+*PNG composition · 16:30 · Match the opening angle in blue hour. Two chairs replace bare boards. Keep the eight returning figures in two depth planes. Hold the welcome below the hands.*
 
 **Production hold · 16:30 · BOTH certified losers only. Independent reception, security, lodge check-in, clothing change and terrace clearance for each. No claim of travel order.**
 
@@ -945,13 +1004,15 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 - LB-C-W8-W6A — 50 mm after separate shore reception and check-in. White duck in bucket hat, orange bill low over the holly towel. Follow his sightline along the boards. Ball marker stays with him.
 - LB-C-W8-W6B — 40 mm after the other check-in. Hollingshead tips his shades above the handlebar. Open terry robe, split trunks and tiny gold plunger on the towel.
-- LB-C-W8-W6C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. The other six watch Babb measure again. Cut on the two chair backs to the championship rails.
+- LB-C-W8-W6C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb measures again. The other five lean in. Cut on the two chair backs to the championship rails.
 
 ## P028 · Till Supper
 
 [LB-C-W12-W3 · drawing](boards/LB-C-W12-W3.svg)
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
+
+*PNG composition · 16:30 · Match the opening angle in blue hour. Two chairs replace bare boards. Keep the eight returning figures in two depth planes. Hold the welcome below the hands.*
 
 **Production hold · 16:30 · BOTH certified losers only. Independent reception, security, lodge check-in, clothing change and terrace clearance for each. No claim of travel order.**
 
@@ -967,13 +1028,15 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 - LB-C-W12-W3A — 50 mm after separate shore reception and check-in. Byars in gold-edged black hood, eyes gold. Keep the belt in his custody, the burger towel on his own chair. Leave the second seat free.
 - LB-C-W12-W3B — 40 mm after the other check-in. Pitts holds the rock parasol with one hand. Three distinct necks on one torso above emerald suncloth, two arms and two human-shaped legs.
-- LB-C-W12-W3C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. The other six watch Babb measure again. Cut on the two chair backs to the championship rails.
+- LB-C-W12-W3C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb measures again. The other five lean in. Cut on the two chair backs to the championship rails.
 
 ## P028 · Till Supper
 
 [LB-C-W12-W6 · drawing](boards/LB-C-W12-W6.svg)
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
+
+*PNG composition · 16:30 · Match the opening angle in blue hour. Two chairs replace bare boards. Keep the eight returning figures in two depth planes. Hold the welcome below the hands.*
 
 **Production hold · 16:30 · BOTH certified losers only. Independent reception, security, lodge check-in, clothing change and terrace clearance for each. No claim of travel order.**
 
@@ -989,52 +1052,36 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 - LB-C-W12-W6A — 50 mm after separate shore reception and check-in. Byars in gold-edged black hood, eyes gold. Keep the belt in his custody, the burger towel on his own chair. Leave the second seat free.
 - LB-C-W12-W6B — 40 mm after the other check-in. Hollingshead tips his shades above the handlebar. Open terry robe, split trunks and tiny gold plunger on the towel.
-- LB-C-W12-W6C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. The other six watch Babb measure again. Cut on the two chair backs to the championship rails.
+- LB-C-W12-W6C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb measures again. The other five lean in. Cut on the two chair backs to the championship rails.
 
 ## P029 · The Final Two
 
-[R2-P026 · drawing](../studies/R2-P026.svg)
+[R2-P026 · drawing](boards/R2-P026.svg)
 
-There was no seed left to conquer, no other pairing to keep an eye on, and no convenient way to blame the bracket. Two names would occupy the championship line. Somewhere between their next lineup decisions lay an answer to the question the league had been asking since draft night.
+*PNG composition · 16:35 · Cut the paired chair backs into two narrow title rails. Let a single open championship line occupy the lower half. No trophy or champion.*
 
-*Copyfit: 56 total words including header/title; championship binding; 390px schematic proof complete, actual final raster held.*
+Two chairs scraped together on the terrace. On the championship line, the two names stood at opposite ends.
 
-[Editable previsualization](../visual-preflight/drawings/R2-P026.svg)
+For the first time since draft night, each man had only one lineup left to worry about besides his own.
 
-<details><summary>Nonprinting corrected shot contract</summary>
+**Hold until both certified results.**
 
-- R2-026A — graphic — detached editorial: Crown bracket rail closes at certified winner plaque.
-- R2-026B — graphic — detached editorial: Grove rail closes at certified winner plaque.
-- R2-026C — graphic — detached editorial: Both certified names and unfilled final winner field.
-
-Continuity in: P025 certified eliminations.
-
-Continuity out: Two names only, final undecided.
-
-</details>
-
+- R2-026A — Crown bracket rail closes at certified winner plaque.
+- R2-026B — Grove rail closes at certified winner plaque.
+- R2-026C — Both certified names and unfilled final winner field.
 
 ## P030 · One Last Field
 
-[R2-P027 · drawing](../studies/R2-P027.svg)
+[R2-P027 · drawing](boards/R2-P027.svg)
 
-The championship line had room for two names and only one result. No new champion had been announced; the gates on the final horizon still stood unclaimed. The island could offer both men an entrance.
+*PNG composition · 16:45 · Dissolve the rails into two empty gate shapes in fog. End on a single cold field of type with no third bracket, place name or human figure.*
 
-Getting their hands on the trophy was their own problem.
+At the last light of Christmas weekend, the mist took the steps first. Then the trees. For a little while you could still make out the two gates.
 
-*Copyfit: 51 total words including header/title; quiet final preview; 390px schematic proof complete, actual final raster held.*
+By dark, you had to know where to look.
 
-[Editable previsualization](../visual-preflight/drawings/R2-P027.svg)
+**Hold until both certified results.**
 
-<details><summary>Nonprinting corrected shot contract</summary>
-
-- R2-027A — wide abstract — detached editorial: Dark two-slot bracket silhouette, no physical arena claimed.
-- R2-027B — medium abstract — detached editorial: Two unoccupied gate shapes, no named arrival or trophy.
-- R2-027C — full-width end frame — detached editorial: Cold dark end frame, final title only. If approved, alternate candidate empty WEST_FINALIST_GATE/EAST_FINALIST_GATE/FOUNDING_TERRACES orientation; no principals.
-
-Continuity in: P026 certified finalist binding.
-
-Continuity out: Final remains undecided; no arrival claim.
-
-</details>
-
+- R2-027A — Editorial silhouettes of stone steps and forest dissolve into sea mist in separate fields. No shared geography.
+- R2-027B — Two empty graphic gate shapes briefly emerge in negative space. No literal Last Field or journey.
+- R2-027C — Cold dark end frame, final title only. If approved, alternate candidate empty WEST_FINALIST_GATE/EAST_FINALIST_GATE/FOUNDING_TERRACES orientation; no principals.

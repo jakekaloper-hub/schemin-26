@@ -14,11 +14,11 @@ for a in base['pages']:
  n=a['slot']
  slot=n+(n>=4)+(n>=14)+(n>=26)
  p={k:a[k] for k in ['id','title','exact_static_copy','shots','deterministic_data_fields','render_authorized','release_eligible']}
- p.update(slot=slot,source_slot=n,board='../studies/'+a['id']+'.svg',inherit_all_controls_from=a['id'])
+ p.update(slot=slot,source_slot=n,board='boards/'+a['id']+'.svg',inherit_all_controls_from=a['id'])
  pages.append(p)
  if n==3:
   add(4,'LB-A','Room for Two','10:05',[
-  'Wilson Look had eighteen bets in his book. The last line read BROCK PURDY UNDER 20.0. Out on the terrace, Babb was measuring the same gap between two bocce balls for the third time.',
+  'Wilson Look had eighteen bets in his book. The last line read', 'BROCK PURDY UNDER 20.0', 'Babb was measuring the same two bocce balls for the third time.',
   '“We’re short two chairs,” Whipple said.',
   'Jake counted again. Eight of them. Eight places.',
   '“Ben, we’ve got enough.”',
@@ -35,7 +35,7 @@ for a in base['pages']:
   '“Which time?”'],[
   '65 mm from table height in the common tavern. Follow the damp cord past Babb’s rolled cuff to the paper ledger. A cold window stripe catches the wet fibers.',
   '35 mm unobstructed side master. Look plants four hooves and pins the string with one finger. Babb keeps his end. Zeek, who went out to Hollingshead, tilts his shades down.',
-  '85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heist entries. Show the shared legs once. Crop the price columns and keep bettor names out. Match the cord to the standard’s seam.'],[cast[j] for j in (4,7,5)],'Tavern access, preceding Crown result and market recheck. Retrospective dialogue only. Do not infer when the prices were set or why they differ.')
+  '85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heist entries. Show the shared legs once. Mark the two price cells with unequal ticks. Conceal identities and amounts. Match the cord to the standard’s seam.'],[cast[j] for j in (4,7,5)],'Tavern access, preceding Crown result and market recheck. Retrospective dialogue only. Do not infer when the prices were set or why they differ.')
  if n==25:
   for c,g in itertools.product([8,12],[3,6]):
    l,r=20-c,9-g
@@ -46,10 +46,10 @@ for a in base['pages']:
    'Whipple slid the two chairs together. “Merry Christmas, boys.”'],[
    '50 mm after separate shore reception and check-in. '+{8:'Byars in gold-edged black hood, eyes gold. Keep the belt in his custody, the burger towel on his own chair. Leave the second seat free.',12:'White duck in bucket hat, orange bill low over the holly towel. Follow his sightline along the boards. Ball marker stays with him.'}[l],
    '40 mm after the other check-in. '+{3:'Hollingshead tips his shades above the handlebar. Open terry robe, split trunks and tiny gold plunger on the towel.',6:'Pitts holds the rock parasol with one hand. Three distinct necks on one torso above emerald suncloth, two arms and two human-shaped legs.'}[r],
-   '28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. The other six watch Babb measure again. Cut on the two chair backs to the championship rails.'],cast+[names[l],names[r]],'BOTH certified losers only. Independent reception, security, lodge check-in, clothing change and terrace clearance for each. No claim of travel order.')
+   '28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb measures again. The other five lean in. Cut on the two chair backs to the championship rails.'],cast+[names[l],names[r]],'BOTH certified losers only. Independent reception, security, lodge check-in, clothing change and terrace clearance for each. No claim of travel order.')
    pages[-1].update(winners=[c,g],arrivals=[l,r])
 for p in pages:
- if p['slot']==26:
+ if p["slot"]==26:
   p['exact_static_copy'][2:]=['In the gallery they argued about the putter. Under the trees they argued about the plunger.', 'Somebody at the Beach called out the winners. Wilson Look kept his pencil in the air.', '“By how many?”']
  if p['slot'] in (4,5,6,15,26,28):
   p['direction_note']={
@@ -59,6 +59,30 @@ for p in pages:
    15:'Read both entries along the string. Put the punch line beneath the insert, then match the diagonal to the Grove standard.',
    26:'Keep the Beach voice in narration over the separate official record. The official score settles advancement. A spread still needs the margin. No payout implied.',
    28:'Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.'}[p['slot']]
+import png_review
+png_review.apply(pages)
+overrides={
+ 27:['Five missed the playoffs. Three came off the bracket last week. Two more names went down in ink.', 'At Losers Beach you could get a towel, a chair and advice from every man who’d arrived before you. The towel was optional.'],
+ 29:['Two chairs scraped together on the terrace. On the championship line, the two names stood at opposite ends.', 'For the first time since draft night, each man had only one lineup left to worry about besides his own.'],
+ 30:['At the last light of Christmas weekend, the mist took the steps first. Then the trees. For a little while you could still make out the two gates.', 'By dark, you had to know where to look.']}
+for p in pages:
+ n=p['slot']
+ if n in overrides:p['exact_static_copy'][2:]=overrides[n]
+ extra={'R2-P007':(0,'In the protected gallery, a neighbor catches a leaning fan by the collar. Both lean forward on the next beat.'),
+ 'R2-P012-W8':(2,'Keep the gap between his lowered blade and the loose putter in focus.'),
+ 'R2-P012-W12':(2,'Read the friendly nod before the bill opens. Keep the pointing hand clear of the putter.'),
+ 'R2-P013-W8':(0,'Duckhook straightens the same brim the sword nearly took.'),
+ 'R2-P013-W12':(0,'Byars checks the belt by touch without looking down.'),
+ 'R2-P022-W3':(1,'Hollingshead shifts his weight off his palm. The plunger stays behind as he reaches.'),
+ 'R2-P022-W6':(1,'Three gazes converge on the pole only when the trident is down.'),
+ 'R2-P023-W3':(0,'All three heads follow the same lifted cloth from below.'),
+ 'R2-P023-W6':(0,'Hollingshead tips his chin until the cloth reflects in his shades.')}
+ if p['id'] in extra:
+  k,t=extra[p['id']]
+  p['shots'][k]['direction']+=' '+t
+ if n==30:
+  p['shots'][0]['direction']='Editorial silhouettes of stone steps and forest dissolve into sea mist in separate fields. No shared geography.'
+  p['shots'][1]['direction']='Two empty graphic gate shapes briefly emerge in negative space. No literal Last Field or journey.'
 paths={}
 for c,g in itertools.product([8,12],[3,6]):
  def take(p):
@@ -72,7 +96,7 @@ md=['''# The Island Narrows · Round 2 Playoffs
 
 Read in position order. Choose one treatment per position only after certification. All four paths remain open. Position numbers and immutable study IDs are production metadata, never printed. Each path has 88 shots. [Contract](contract.json) · [Tests](qa.json) · [Week 10 and season sources](../studies/SEASON.md) · [Costume register](../../../LOSERS_BEACH_WARDROBE_2026.json).
 
-The drawing IDs retain the original source numbering. P005–006 carry The Cross of Thirteen. P013 carries the Duckhook line only on his winning route. P014 and P025 require certified results. P026–030 require both. P028 additionally requires two individually cleared admissions. Dialogue and the island clock are fictional. No branch selection, render, release or merge.
+The drawing IDs retain the original source numbering. P005–006 carry The Cross of Thirteen. P013 carries the Duckhook line only on his winning route. P014 and P025 require certified results. P026–030 require both. P028 additionally requires two individually cleared admissions. Dialogue and the island clock are fictional. No branch selection, render, release or merge. [PNG grades and acceptance tests](PNG_REVIEW.md). The current position notes supersede older layout directions in the linked studies.
 
 |Position|Title|Editable board and condition|
 |---|---|---|''']
@@ -112,12 +136,17 @@ for p in pages:
  id=p['id']
  md.append(f"\n## P{p['slot']:03} · {p['title']}\n\n[{id} · drawing]({p['board']})\n")
  if 'direction_note' in p:md.append('*Nonprinting direction · '+p['direction_note']+'*\n')
- if p['slot']==26:
+ md.append('*PNG composition · '+p['time']+' · '+p['png_plan']['composition']+'*\n')
+ if p['slot'] in (26,27,29,30):
   md.append('\n\n'.join(p['exact_static_copy'][2:]))
   md.append('\n**Hold until both certified results.**\n')
   md.append('\n'.join('- '+q['beat_id']+' — '+q['direction'] for q in p['shots']))
  elif 'source_slot' in p:
   s=old.split('## '+id+' — ')[1].split('\n',1)[1].split('\n## ')[0]
+  for shot in p['shots']:
+   original=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
+   prior=next(q['direction'] for q in original['shots'] if q['beat_id']==shot['beat_id'])
+   s=s.replace(prior,shot['direction'])
   md.append(s.replace('(visual-preflight/','(../visual-preflight/'))
  else:
   md.append('**Production hold · '+p['time']+' · '+p['gate']+'**\n')

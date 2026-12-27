@@ -13,7 +13,11 @@ def actor(k,x,y,z=1,d=1,pose=0):
  if k in 'MRK':
   for i in [-72,-40,27,58]:
    path(f'M{i} -65l{(-1 if i<0 else 1)*9} 62h17l6 -67Z',c,ink,3)
+   if k=='K':
+    h=i+(-9 if i<0 else 9)
+    path(f'M{h-2} -14h20l9 15h-31Z',ink,slate,2)
   path('M-66 -88Q-104 -124 -111 -89M-78 -53Q-97 -115 -22 -106L60 -102Q103 -57 47 -41L-57 -39Z',c,ink,4)
+  if k=='R':path('M-68 -84Q-113 -157 -123 -123Q-103 -121 -79 -65Z',gold)
   if k!='K':
    if k=='M':
     box(-42,-104,82,59,'#8d8963');path('M12 -105L45 -45',ink,gold,6)
@@ -28,12 +32,22 @@ def actor(k,x,y,z=1,d=1,pose=0):
   for i in [-23,14]:path(f'M{i} -79l-6 76h23l-3 -76Z',c,ink,4)
  group('gesture',f'rotate({pose} 0 -65)')
  path('M-25 -42L-35 -134Q-6 -161 34 -131L29 -46Z',c,gold if k in 'BP' else ink,3)
+ if k=='E':
+  path('M-24 -104Q-73 -132 -36 -161L-45 -189M16 -120Q66 -146 34 -176','none',ice,6)
+  for z1 in range(5):dot(-40+z1*17,-135-(z1%2)*7,11,slate)
+ if k=='W':path('M-39 -66L-49 -119Q-44 -159 1 -148Q58 -153 43 -109L33 -65Z',c,ink,3)
  if k=='H':path('M-15 -141L-5 -64 19 -141Z','#26334b')
  if k=='Z':
   path('M-10 -140L0 -79 16 -142Z',red)
  if k=='K':path('M-42 -82L-54 -134Q-41 -165 18 -152L49 -139 37 -70Z',c,ink,5)
  path('M-25 -124L-36 -80 -14 -69M22 -123L46 -89 74 -97','none',c,17)
  dot(74,-97,8,tan if k in 'JCWLH' else c)
+ if k=='Z':
+  for u in range(3):path(f'M{74+u*3} -98l4 11 3 -4','none',bone,2)
+  for u in range(4):dot(-26+u*5,-122+u*15,5,ink)
+ if k=='K' and b==1:
+  path('M74 -97L77 -36 88 -31','none',c,13)
+  dot(88,-31,5,gold)
  group('face','translate(0 -165)')
  if k in 'BDHP':head(k,'still')
  else:
@@ -85,9 +99,9 @@ def scene(i):
    line(405,195,1005,235,gold,9)
   if i==1:
    actor('Z',101,277,1);actor('L',260,361,1.29);actor('K',702,365,1.35,-1)
-   box(328,235,307,16,'#80583c');line(353,235,584,235,gold,5)
+   box(328,235,307,16,'#80583c');line(353,235,584,235,gold,5);dot(531,235,8,ink);dot(355,235,7,tan)
   if i==2:
-   box(108,44,804,320,bone);txt(145,99,'THE LOOK BOOK HEIST',30,ink,True);txt(145,152,'THE LOOK BOOK HEIST',30,ink,True);line(140,172,874,172,gold,6)
+   box(108,44,804,320,bone);txt(145,99,'THE LOOK BOOK HEIST',30,ink,True);txt(145,152,'THE LOOK BOOK HEIST',30,ink,True);line(140,172,874,172,gold,6);txt(693,99,'PRICE A',24,ink);txt(693,152,'PRICE B',24,ink);line(816,89,867,89,red,5);line(816,141,849,141,red,5)
    txt(144,219,'Three Dreaded Snake +22.5',32,ink);txt(144,270,'Dr. Duckhook to win',32,ink);txt(144,323,'Duckhook / HMB   ·   Over 311.5',32,ink)
  else:
   if i<2:
@@ -96,7 +110,7 @@ def scene(i):
    for j,k in enumerate('JMCE LZ'.replace(' ','')):actor(k,[62,204,332,456,575,688][j],200,.77,1 if j<3 else -1,9)
    actor('K',881,225,.87,-1,12);actor('W',502,302,.89,-1,9)
    actor(pair[0],147,361,1.15);actor(pair[1],860,361,1.1,-1)
-   box(770,136,96,27,ink);line(770,163,866,163,gold,3);chair(390);chair(537);line(274,248,655,248,gold,4);dot(430,248,9,red)
+   box(770,136,96,27,ink);line(770,163,866,163,gold,3);chair(390);chair(537);line(529,133,430,248,gold,4);dot(430,248,9,red);dot(461,247,6,bone)
  box(0,374,1020,42,ink);txt(18,403,labels[i],22,ice)
  end()
  txt(1080,204+i*474,'ABC'[i]+'   /   '+p['shots'][i]['beat_id'],23,gold)
