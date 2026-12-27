@@ -1,0 +1,372 @@
+[
+  {
+    "id": "R2-P001",
+    "predecessor_git_blob": "aaa95b5e53f2e97990197a64273d09815d1d1dee",
+    "study_sha256": "12d218e43c6268503f970ff78f9ca20cdccd65b8159050da8f6ed67162a83ce7",
+    "beats": [
+      "R2-001A"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P002",
+    "predecessor_git_blob": "0a220d6f91abe3bdf0777ffecd799c186f731bd5",
+    "study_sha256": "b6d949ca8557b57dccee08fa91273d68e25aa4bdc0babb5e73bcd7dcc7a354a9",
+    "beats": [
+      "R2-002A",
+      "R2-002B",
+      "R2-002C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P003",
+    "predecessor_git_blob": "752f3ec86bccec9cff00f927d574d030273dfdea",
+    "study_sha256": "dee8eea437a09ea501ec92b29bbd20491c41ca5fe37cdc72cb0378ea88175973",
+    "beats": [
+      "R2-003A",
+      "R2-003B",
+      "R2-003C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P004",
+    "predecessor_git_blob": "74ad50e26e4662a77398f379388b2366d6a3b999",
+    "study_sha256": "bfbafb8243bad804830adde1bbdd65de45e3a8dce54c7d617a10d1963096b822",
+    "beats": [
+      "R2-004A",
+      "R2-004B",
+      "R2-004C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P005",
+    "predecessor_git_blob": "41defba5425c1a2c67c19fbbefddce56638575c7",
+    "study_sha256": "9e42630ff492f52da065b0d768527e3a1b53c74b3756c1829921b418e8e4acf5",
+    "beats": [
+      "R2-005A",
+      "R2-005B",
+      "R2-005C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P006",
+    "predecessor_git_blob": "989b6012af0a952a8d521b8cea94af98a19dd1a2",
+    "study_sha256": "68a69d5215f53c3ce44c2471e9934c97860bd2b8ed460559ccbbf8ceee1110de",
+    "beats": [
+      "R2-006A",
+      "R2-006B",
+      "R2-006C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P007",
+    "predecessor_git_blob": "e7fe4b5388f4cd0dc34ccafaa2bd6adf64e43338",
+    "study_sha256": "8c6e68ad52af757ab54fe0cc2eee9968dea55d73f561945a8c4fd08293a490c0",
+    "beats": [
+      "R2-007A",
+      "R2-007B",
+      "R2-007C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P008",
+    "predecessor_git_blob": "aa606d62aeae42cb76efd638694daf264bd1ae71",
+    "study_sha256": "4c6394734bbebe377cefffe7d261b77dc6aee89e435fa457b169c5c4071a80d3",
+    "beats": [
+      "R2-008A",
+      "R2-008B",
+      "R2-008C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P009",
+    "predecessor_git_blob": "321b641169dbb3207e9656dafc784ed3c08a5c61",
+    "study_sha256": "9c12431a20d7d290987fbb0755d28434a61bba9fb3c0e6cf1d6f81906f0c4b79",
+    "beats": [
+      "R2-009A",
+      "R2-009B",
+      "R2-009C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P010",
+    "predecessor_git_blob": "612d617081d663356ec27934afc61f74a93a57cc",
+    "study_sha256": "57c592216e0698f3a89745629534bce6e7d91d807fbb7f4686682bf58c6741fe",
+    "beats": [
+      "R2-010A",
+      "R2-010B",
+      "R2-010C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P011",
+    "predecessor_git_blob": "77284334020f5e3d93282a67277342f15cbec4cc",
+    "study_sha256": "50585ea706e27e70b5abfe1035749173c0cf0e69f853e7d49e9d4907ee7b2f1d",
+    "beats": [
+      "R2-011A",
+      "R2-011B",
+      "R2-011C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P012-W8",
+    "predecessor_git_blob": "050390010583311631de017ccb8ca005e1a57a62",
+    "study_sha256": "2371b7404c9e62d62996e58cdb6649df9f51c743fb0b61c2fcc5405673a927c5",
+    "beats": [
+      "R2-012W8A",
+      "R2-012W8B",
+      "R2-012W8C"
+    ],
+    "condition": "CERTIFIED_ESPN_W16_WINNER_8",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P012-W12",
+    "predecessor_git_blob": "7d6427c9bd526364201336619e8d5ed56c3adfd9",
+    "study_sha256": "ed85fa72239d4699b6e041ee441f59aed4baaa2056bb06ad277f6fcf52d2ce6e",
+    "beats": [
+      "R2-012W12A",
+      "R2-012W12B",
+      "R2-012W12C"
+    ],
+    "condition": "CERTIFIED_ESPN_W16_WINNER_12",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P013-W8",
+    "predecessor_git_blob": "cb9c655b1b06940438ab8b6db3a465ec8f2a4097",
+    "study_sha256": "602436f11ed56e975c3f0b8fd7ca749571ceb9e93d5d5bf097f4d20192edef7a",
+    "beats": [
+      "R2-013W8A",
+      "R2-013W8B",
+      "R2-013W8C"
+    ],
+    "condition": "CERTIFIED_ESPN_W16_WINNER_8",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P013-W12",
+    "predecessor_git_blob": "fadb2e079001af3f3e35a6f2a3cd12e7ac0abd60",
+    "study_sha256": "b58952302f7fc76b6c6e63b2ef64fb938db240c000a391bc114c0e05cfd536af",
+    "beats": [
+      "R2-013W12A",
+      "R2-013W12B",
+      "R2-013W12C"
+    ],
+    "condition": "CERTIFIED_ESPN_W16_WINNER_12",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P014",
+    "predecessor_git_blob": "4031a794dbeb8a9adbc66a308edfb518a104827a",
+    "study_sha256": "1587065a8dbfe3c953cd809011c91626394dc6fb92509e0d8fffb18179b3cefa",
+    "beats": [
+      "R2-014A",
+      "R2-014B",
+      "R2-014C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P015",
+    "predecessor_git_blob": "f21130d5ab21557bc36b0c846572d910c41fc60a",
+    "study_sha256": "2425b34937b36dad73d139fdf85d1c0feadfa4f8209daba31e9176bc6c84d2f6",
+    "beats": [
+      "R2-015A",
+      "R2-015B",
+      "R2-015C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P016",
+    "predecessor_git_blob": "2adfec98def2cbece20a307436cc3d662e237a76",
+    "study_sha256": "59899fc37ff7e0c735f1340ded3332b47da252aa35e5478e1d0ed020a3438c45",
+    "beats": [
+      "R2-016A",
+      "R2-016B",
+      "R2-016C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P017",
+    "predecessor_git_blob": "65dbfe4647bc2393fe374907a94bbf649131dd04",
+    "study_sha256": "02fda69a7a03c81c6de1ad99125486af1a3611a619114fa82a4640be5eaef2d8",
+    "beats": [
+      "R2-017A",
+      "R2-017B",
+      "R2-017C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P018",
+    "predecessor_git_blob": "bd4ec3f107eb7157fc7de5b225f6bf3f419733cd",
+    "study_sha256": "a17140d17033d13ecd29202e796d12fbfa4caf31780e2caaa7f420db5c73daad",
+    "beats": [
+      "R2-018A",
+      "R2-018B",
+      "R2-018C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P019",
+    "predecessor_git_blob": "727cfc1112b68f523beadd3dd29b92adc9307b8c",
+    "study_sha256": "ea5807f1ce9de20445bdcfd40b0eaccb6d2cf70fcf1456ce9aae6c323d741f3c",
+    "beats": [
+      "R2-019A",
+      "R2-019B",
+      "R2-019C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P020",
+    "predecessor_git_blob": "3283e742192aaae59e9d46bd0f30cb028d7b463b",
+    "study_sha256": "a8ba5b6f477607333e921343dfdfd7d9bd9c289e7acdcd7017b4cfbb3224ea35",
+    "beats": [
+      "R2-020A",
+      "R2-020B",
+      "R2-020C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P021",
+    "predecessor_git_blob": "df2e6ef55b37c42f831625a9976994645b87384f",
+    "study_sha256": "f8b51eabf1124438a76de10281cacc0c2ecaead00187c9f1ff95fc25bcf87433",
+    "beats": [
+      "R2-021A",
+      "R2-021B",
+      "R2-021C"
+    ],
+    "condition": null,
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P022-W3",
+    "predecessor_git_blob": "e80d6ee1cc77da2962ffe01a1dfe7092c6178e4f",
+    "study_sha256": "8787ac4ad112f33ce60454bd5a8c2614327aa577dc4767ae4094a6ef42bcd553",
+    "beats": [
+      "R2-022W3A",
+      "R2-022W3B",
+      "R2-022W3C"
+    ],
+    "condition": "CERTIFIED_ESPN_W16_WINNER_3",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P022-W6",
+    "predecessor_git_blob": "ebb569be61dbca99a26a1ac944691367624ffd21",
+    "study_sha256": "0afe895ec692e54b4ec1592f5b75c9541e31b05cd30c0dc783cd79ab999e9a53",
+    "beats": [
+      "R2-022W6A",
+      "R2-022W6B",
+      "R2-022W6C"
+    ],
+    "condition": "CERTIFIED_ESPN_W16_WINNER_6",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P023-W3",
+    "predecessor_git_blob": "9e445ef1170ce1b36dcd1fd35648613ef86fedbf",
+    "study_sha256": "19cdab81a5be3496bfe4f2b004580f499834dd69b7111f38e5d99092c0adc2ee",
+    "beats": [
+      "R2-023W3A",
+      "R2-023W3B",
+      "R2-023W3C"
+    ],
+    "condition": "CERTIFIED_ESPN_W16_WINNER_3",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P023-W6",
+    "predecessor_git_blob": "df54a11598d4ae413bd813eaafb30e0e8dbc6720",
+    "study_sha256": "249f313516ed460ed3340dd188f692a8513b35cd2a1ad8d8016ac159812507d4",
+    "beats": [
+      "R2-023W6A",
+      "R2-023W6B",
+      "R2-023W6C"
+    ],
+    "condition": "CERTIFIED_ESPN_W16_WINNER_6",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P024",
+    "predecessor_git_blob": "0cb788acb860d61db05ff559916d2f39fbf620fe",
+    "study_sha256": "3e72d83d16412d65b7322234dce32dc3ef27166f4581b437a4f94ea472d41002",
+    "beats": [
+      "R2-024A",
+      "R2-024B",
+      "R2-024C"
+    ],
+    "condition": "BOTH_SEMIFINALS_CERTIFIED",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P025",
+    "predecessor_git_blob": "9b7e4687475df17aea723ffb70c1c0c4ccbc9c5e",
+    "study_sha256": "1b30c8fc3aabd38e94ab29b122f293e5d277fa08431410300e57fcbe890b067b",
+    "beats": [
+      "R2-025A",
+      "R2-025B",
+      "R2-025C"
+    ],
+    "condition": "BOTH_SEMIFINALS_CERTIFIED",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P026",
+    "predecessor_git_blob": "360ff8feb32f60e1fcc754a2ee10388602e98827",
+    "study_sha256": "fe112c2888cdab7e1a227a21927a85d5edaf454c9558e99e7ab49b9d10ca22af",
+    "beats": [
+      "R2-026A",
+      "R2-026B",
+      "R2-026C"
+    ],
+    "condition": "BOTH_SEMIFINALS_CERTIFIED",
+    "render_authorized": false
+  },
+  {
+    "id": "R2-P027",
+    "predecessor_git_blob": "a2c26e7d90a4e7c731745ef1bbc6f9918decc270",
+    "study_sha256": "45a0e2ea6ec86c729a1d4511549b2cb88b5febb5862398155ee4f7b643d3e9c5",
+    "beats": [
+      "R2-027A",
+      "R2-027B",
+      "R2-027C"
+    ],
+    "condition": "BOTH_SEMIFINALS_CERTIFIED",
+    "render_authorized": false
+  }
+]

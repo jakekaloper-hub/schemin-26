@@ -1,0 +1,314 @@
+"""Editable development boards. Run from studies with Python 3."""
+import json,math,html,textwrap,random,hashlib,pathlib
+P=pathlib.Path
+D=json.load(open('../R2_APPROVED_27_FOLIO_CONTRACT.json'))
+S=json.load(open('../VENUE_CONTEST_GATES.json'))
+pins=json.load(open('predecessors.json'))
+ink='#101b25'; bone='#eee4cc'; gold='#e8bb70'; slate='#638095'; ice='#b8d5d6'
+def a(s):out.append(s)
+def group(n,t=''):a(f'<g data-layer="{n}" transform="{t}">')
+def end():a('</g>')
+def path(d,f='none',s='none',w=2):a(f'<path d="{d}" fill="{f}" stroke="{s}" stroke-width="{w}"/>')
+def line(x,y,X,Y,c,w=2):path(f'M{x} {y}L{X} {Y}','none',c,w)
+def box(x,y,w,h,c):a(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}"/>')
+def dot(x,y,r,c):a(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>')
+def txt(x,y,s,z=24,c=bone,ser=False):
+ if s:a(f'<text x="{x}" y="{y}" font-family="DejaVu {"Serif" if ser else "Sans"}" font-size="{z}" fill="{c}">{html.escape(str(s))}</text>')
+def wrap(y,s,z=21,c=bone):
+ for row in textwrap.wrap(s,39 if z>20 else 43):
+  txt(1060,y,row,z,c);y+=z+7
+ return y
+def flag(x,y):
+ line(x,y,x,y-212,gold,6);path(f'M{x} {y-210}q53 -17 101 5l-19 36 16 29q-44 -22 -98 -6Z','#8b3942',gold);dot(x,y-214,7,gold)
+def world(g,b,stage=0):
+ group('set')
+ box(0,0,1020,440,'#183338' if g else '#213043')
+ dot(760,80,105,'#2a4449' if g else '#304158')
+ if g:
+  for i in range(18):
+   x=i*62-10;path(f'M{x} 292l{r.randint(-30,30)} -300h{r.randint(9,27)}l12 300Z','#10292d')
+   path(f'M{x+8} 122l-72 -101m72 75l50 -60','none','#10292d',9)
+  for x in [84,924]:
+   path(f'M{x-34} 293L{x-10} 0h40l5 293Z','#102024');path(f'M{x} 48h{-1 if x>500 else 1}0v117l-21 21 -18 -21V48Z','#754149',gold)
+ else:
+  for x in range(-60,1050,150):
+   path(f'M{x} 256V0h150v256h-25V115q-50 -131 -100 0v141Z','#142334',slate)
+   box(x,213,150,30,'#3b5060')
+  if stage: path('M357 240V91L510 5 663 91V240H630V103L510 42 390 103V240Z','#293e53',gold)
+ for i in range(9):path(f'M0 {112+i*14}q250 -18 460 0t560 0','none','#bfd9d3',.4)
+ group('protected-gallery')
+ for x in list(range(6,240,24))+list(range(798,1020,24)):
+  y=223-r.randint(0,21);path(f'M{x-14} 250L{x} {y-13}l16 {263-y}Z',r.choice(['#435561','#182531','#3d4956','#60404a']));dot(x,y,7,ink)
+ for x in [0,770]:box(x,235,250,28,'#11232b');line(x,235,x+250,235,slate,4)
+ end()
+ box(0,264,1020,176,'#354a4b' if g else '#374756')
+ for x in range(-600,1800,190):line(510+(x-510)*.21,264,x,440,'#52656a')
+ for y in [270,287,317,369,435]:line(0,y,1020,y,'#52656a')
+ if b:
+  for k in range(7):
+   y=267+k*24;box(0,y,1020,9,'#192837');line(0,y,1020,y,slate)
+  path('M497 265L461 440H559L523 265Z',ink)
+ end()
+def tool(k,x,y,X,Y,sz=1):
+ group('prop-'+k,f'translate({x} {y}) rotate({math.degrees(math.atan2(Y-y,X-x))+90}) scale({sz})')
+ l=math.hypot(X-x,Y-y)/sz
+ line(0,23,0,-l,gold if k in 'SP' else ice,7)
+ if k=='B':
+  path(f'M-9 -16L0 {-l} 9 -16Z',ice,bone);line(-21,-16,21,-16,gold,7);dot(0,23,6,gold)
+ if k=='D':path(f'M-8 {-l}h35v13h-25l-10 -6Z',ink,bone,4)
+ if k=='S':path(f'M-7 {-l+23}Q-28 {-l+19} -26 {-l}h52q2 19 -19 23Z',gold,ink);line(-29,-l,29,-l,gold,6)
+ if k=='P':
+  for dx in [-19,0,19]:path(f'M0 {-l+36}L{dx} {-l+26}v-25','none',gold,5);path(f'M{dx-5} {-l+9}l5 -16 5 16Z','#87d5ac')
+ end()
+def head(k):
+ if k=='P':
+  for j in [-1,1,0]:
+   group('serpent',f'translate({j*33} {abs(j)*13}) rotate({j*16})')
+   path(f'M{-j*21} 57Q-10 40 0 12','none',ink,23);path(f'M{-j*21} 57Q-10 40 0 12','none','#407866',16)
+   path('M-19 -15L-2 -23L14 -9 24 1 18 15 3 12 -11 20 -17 7Z','#205347','#88b8a0');line(3,-6,13,-3,gold,4);line(6,6,22,7,ink,3);end()
+ elif k=='B':
+  path('M-36 35L-24 -16 -4 -33 18 -28 34 29 8 43Z',ink,slate,4);path('M-9 -4L1 -2M9 -2L18 -5','none','#ffcc56',4)
+ else:
+  path('M-21 -20H16L25 4 19 6 15 23H-9L-22 7Z','#c69775',ink)
+  if k=='D':
+   dot(0,2,24,'#eae8db');dot(13,6,3,ink)
+   path('M10 11Q30 16 45 12Q50 27 12 24Z','#e99948',ink)
+   path('M-31 0L-22 -24H18L25 -8 38 3 -15 6Z',bone,ink);line(-24,-6,25,-6,slate,4)
+  else:
+   for i in range(-20,22,9):dot(i,-17+abs(i)*.35,9,'#382f2c')
+   path('M-18 -5H24L20 5H0L-6 -2Z',ink)
+   path('M-1 10q-10 12 -12 1M-1 10q8 -5 14 1t11 -3','none','#43291c',4)
+ path('M27 8q15 -7 25 0t33 -4M41 16q23 5 36 -3','none','#abc8ca',1.2)
+def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
+ group(k+'-'+pose,f'translate({x} {y}) scale({sz*side} {sz})')
+ col={'B':'#384661','D':'#608c98','P':'#24584f','S':'#243963'}[k]
+ edge={'B':gold,'D':bone,'P':'#87bea3','S':'#dc545c'}[k]
+ skin='#c89371' if k=='S' else col
+ h={'sit':28,'release':76,'knee':76,'rise':77,'brace':108,'clash':112,'flag':139}.get(pose,130)
+ b=-h;u=b-86
+ if pose=='sit':lean=-28
+ if pose in ['knee','release']:lean=22
+ if pose=='rise':lean=40
+ feet=[(-59,-9),(62,-9)];knees=[(-17,b*.5),(52,b*.61)]
+ if pose in ['knee','rise','release']:knees=[(-13,-12),(66,-76)];feet=[(-84,-9),(75,-9)]
+ if pose=='sit':knees=[(61,-16),(56,-60)];feet=[(135,-9),(108,-9)]
+ if pose=='brace':feet=[(-85,-9),(81,-9)];knees=[(-29,-44),(71,-69)]
+ if pose in ('clash','press'):
+  feet=[(-77,-9),(32,-9)];knees=[(-30,-53),(39,-62)]
+ if pose=='step':feet=[(-36,-21),(49,-9)];knees=[(4,-57),(47,-80)]
+ path('M-108 1Q-22 -10 125 0Q2 11 -108 1',ink)
+ def limb(pts,c,w):
+  for t in range(2):
+   x1,y1=pts[t];x2,y2=pts[t+1]
+   line(x1,y1,x2,y2,ink,w+5);line(x1,y1,x2,y2,c,w);line(x1-3,y1,x2-3,y2,edge,2)
+  dot(*pts[1],w*.49,c)
+ for i,(knee,foot) in enumerate(zip(knees,feet)):
+  limb([(-12+24*i,b),knee,foot],skin,24-i*3)
+  X,Y=foot;path(f'M{X-14} {Y-18}h23l4 15 15 5v7h-43Z',ink,edge)
+ if k=='B':path(f'M{lean-28} {u-2}L-105 {b+18} -72 {b+12} -40 {b+27} 12 {b-15}Z','#1a2031',slate,3)
+ group('torso',f'translate(0 {b}) skewX({-math.degrees(math.atan(lean/86))})')
+ path('M-25 2L-44 -76 -23 -96 21 -97 42 -76 23 4Z',col,edge,3)
+ if k=='S':
+  path('M-28 -60H28L22 -4H-22Z',skin);path('M-28 -6H28L2 18Z',ink,'#d84250',5)
+  path('M-49 -64L-54 -97 -42 -88 -36 -111 -23 -87 30 -87 39 -108 41 -85 55 -98 47 -63Z',col,'#e95355',4)
+ if k in 'BP':
+  for j in range(3):path(f'M-27 {-63+17*j}l27 10 27 -10','none',edge,3)
+  box(-29,-20,58,15,ink)
+  if k=='B':box(-25,-23,50,22,gold);dot(0,-12,9,ink);dot(0,-12,5,gold)
+  else:
+   for j in [-1,1]:line(j*27,-15,j*37,20,gold,5)
+ if k=='D':path('M-19 -94L0 -64 19 -94M-29 -18H26','none',bone,5)
+ if wear: path('M-13 -66l-9 9m17 -6l-13 13m27 -9l-7 7','none',ice,2)
+ end()
+ group('head',f'translate({lean} {u-28}) rotate({-9 if k=="D" and wear else 0})');head(k);end()
+ drop=pose in ['sit','drop','flag','release']
+ hand=(lean+67,u+36)
+ tip=(hand[0]+45,hand[1]-122)
+ if pose in ['brace','step']:tip=(hand[0]+85,hand[1]-55)
+ if pose=='lower':hand=(lean+56,u+69);tip=(hand[0]+85,hand[1]+88)
+ if pose=='clash':hand=(lean-78,u+65);tip=(hand[0]-89,hand[1]-98)
+ if hit:
+  H,J=hit; hand=(lean+74,u+42) if pose!='press' else (lean-30,u+28);tip=(H,J)
+  if k in 'SP':
+   fac=45/max(1,math.hypot(H-hand[0],J-hand[1]))
+   tip=(H+(H-hand[0])*fac,J+(J-hand[1])*fac)
+ if pose=='release':hand=(92,-24)
+ if pose=='sit':hand=(58,-47)
+ if pose=='drop':hand=(66,-107)
+ if pose=='flag':hand=(76,-239);flag(76,-72)
+ other=(lean-56,u+82)
+ if pose in ['rise','sit']:other=(-68,-10)
+ if pose=='flag':other=(76,-185)
+ if pose in ['clash','press']:other=(lean+32,u+29)
+ if not drop:tool(k,*hand,*tip)
+ for i,(X,Y) in enumerate([other,hand]):
+  A=lean+(-27 if not i else 28);B=u+14
+  limb([(A,B),((A+X)/2+(-20 if not i else 2),(B+Y)/2+22),(X,Y)],skin if k=='S' else col,15)
+  dot(X,Y,11,ink);line(X-6,Y-4,X+5,Y-2,edge,3)
+ if wear and k=='D':path(f'M{lean+24} {u+22}l9 6 -6 7 12 4','none',bone,3)
+ if wear and k=='S':dot(*knees[0],8,'#735746')
+ end()
+def parked(k,x,side):
+ tool(k,x,396,x-side*137,396,.77)
+def prep(k,x):
+ group('detail-'+k,f'translate({x} 0)')
+ tool(k,-89,311,83,103,1.6)
+ if k=='B':box(-140,333,280,39,ink);box(-45,324,90,57,gold);dot(0,352,20,ink)
+ end()
+def grip(k,x,d):
+ group('grip-'+k,f'translate({x} 0) scale({d} 1)')
+ path('M-280 180L-131 182 -33 265 -68 377 -300 390Z','#263249' if k=='B' else '#57818c',ice,5)
+ for j in range(4):line(-223,220+j*40,-100,259+j*23,slate,7)
+ tool(k,-18,312,92,64,2.4)
+ for j in range(4):
+  group('finger',f'translate({j*-9} {226+j*26}) rotate(21)');box(-67,-14,97,24,ink);line(-61,-12,19,-12,ice,3);line(-35,-9,-45,4,slate,3);end()
+ path('M-185 44q50 -26 90 0t94 -4M-180 61q60 -30 101 5','none',ice,3)
+ end()
+def action(n,i,w):
+ g=n>=14;L,R='SP' if g else 'BD'
+ if n==11 and i==0:grip('B',270,1);grip('D',750,-1);return
+ if n==14 and i:figure('SP'[i-1],510,390,1 if i==1 else -1,'guard',10,1.19);return
+ if n in [13,23] and i==2:
+  box(196,69,628,232,ink)
+  for j in range(2):
+   txt(230,153+j*88,p['scoreproof']['labels'][j],30);line(712,154+j*88,792,154+j*88,gold,3)
+  return
+ if n in [20,21,22] and (n!=22 or i<2):flag(762,285)
+ if n in [13,23] or n in [12,22] and i>=(2 if n==12 else 1):
+  left=w in (3,8);wide=i!=1 or n in [12,22]
+  for k,side,win in [(L,1,left),(R,-1,not left)]:
+   if not wide and win:continue
+   x=(290 if side==1 else 730) if wide else 510
+   pose=('drop' if n==22 and i==1 else 'flag' if g and n==22 else 'drop' if g else 'lower') if win else 'sit'
+   if win and n==13:x-=side*52
+   if win and n==23:flag(x+side*114,375)
+   figure(k,x,375,side,pose,-6,.96 if wide else 1.17,wear=1)
+   if g or not win:parked(k,x,side)
+  return
+ key=f'{n}{i}'
+ if key=='121' and w==12:
+  figure('B',337,374,1,'release',24,1.05,wear=1);tool('B',430,351,284,379);path('M480 149Q548 251 431 341','none',gold,2);figure('D',678,374,-1,'guard',19,1.05,wear=1);return
+ if key=='121':
+  figure('B',341,370,1,'brace',22,1.08,(184,-161),1);figure('D',680,370,-1,'drop',-31,1.08,wear=1);tool('D',609,261,539.72,196.12);return
+ mode=('hit' if s['contact'] else 'open')
+ if key in ['60','71','90','111','171','202']:mode='clash'
+ if key in ['181','220']:mode='press'
+ scale= .85 if 'wide' in s['shot_scale'] else 1.07
+ sep=[219,186,253][i];lean=[14,4,-13][i];lean2=[7,22,-17][i]
+ lft,rgt=('step','guard') if i==0 else ('guard','brace') if i==1 else ('brace','guard')
+ if key in ['41','42','70','100','152','200']:lft=rgt='step';sep=263;lean=lean2=8
+ if key in ['50','160','120']:sep=171;lean=lean2=12;lft=rgt='guard'
+ if key=='120':lft,rgt=('step','guard') if w==8 else ('guard','step')
+ if key=='91':lft=rgt='knee';sep=180
+ if key in ['92','112','212','172','180','192','210']:lft=rgt='guard';lean=lean2=9
+ if key=='172':lft='knee'
+ if key=='180':lft='rise'
+ if key=='192':lft='brace';lean=17
+ if key=='151':
+  for x in [365,655]:line(x,320,x,378,gold,6);dot(x,320,10,bone)
+ if mode=='clash':sep=68*scale;lean=35 if n%2 else 24;lean2=59-lean;lft=rgt='clash'
+ if mode=='press':sep=68*scale;lean=25;lean2=34;lft=rgt='clash'
+ if mode=='hit':sep=167*scale;lean=19;lean2=23;lft=rgt='brace'
+ if key=='61':sep=128*scale;lft='clash';lean=-8
+ for k,side,pose,t in [(L,1,lft,lean),(R,-1,rgt,lean2)]:
+  x=510-side*sep
+  hit=None
+  if mode=='hit':hit=(sep/scale,-229+int(n%4)*12)
+  if key=='61':hit=None if side==1 else (225,-152)
+  if mode=='press':hit=(sep/scale,-254);pose='press'
+  if key=='220':t=35 if (w==3)==(side==1) else 24
+  figure(k,x,374,side,pose,t,scale,hit,n>=7 if not g else n>=18 or key=='172')
+def plaque(x,y,w,label):
+ box(x,y,w,56,ink);line(x,y,x+w,y,gold,2);txt(x+18,y+37,label,22)
+def graphic(n,i):
+ facts=p['manuscript_layout']['exact_static_fact_blocks']
+ if n==1:
+  for j,k in enumerate('BDSP'):figure(k,[119,362,656,897][j],378,1 if j%2==0 else -1,'guard',6,.83)
+ elif n==2 and i<2:
+  for j in range(2):plaque(72+j*470,320,415,facts[i*3+1+j])
+ elif n==3 and i:
+  prep('BS'[i-1],248);prep('DP'[i-1],762);line(510,0,510,440,ink,18)
+ elif n in [3,4,15]:
+  for j,f in enumerate(facts):plaque(44,70+81*j,932,f)
+ elif n==24 and i<2:
+  for j in range(7):
+   x=j*155+39;y=175+r.randint(-18,28)
+   path(f'M{x-90} 440L{x-55} {y+34}q45 -141 105 0l39 {410-y}Z',r.choice(['#263346','#394455','#414858']),slate,4)
+   dot(x,y,39,ink);path(f'M{x-45} {y+8}l82 20 -3 31 -84 -19Z','#76474a' if j%3==0 else '#647886')
+   path(f'M{x+37} {y}q37 -18 79 0','none',ice,3)
+  box(0,348,1020,92,ink);line(0,348,1020,348,gold,5)
+ elif n==24:
+  for x in [100,511]:
+   box(x,56,405,335,'#c0b391')
+   for j in range(9):line(x+28,104+30*j,x+372,104+30*j,'#716955')
+ elif n==25:
+  names=[['The Chili Cheesers','El Niño','The LLC','Mud Dogs','ObiWan Jacoby'],['Seven Deadly Chins','Red Leopards','D0nkey K0ng'],['','']][i]
+  for j,f in enumerate(names):plaque(201,218-len(names)*36+j*72,618,f)
+ elif n==27 and i==1:
+  for x in [172,590]:path(f'M{x} 367V133l127 -90 127 90v234Z',ink,slate,6)
+ elif n==27 and i==2:box(0,0,1020,440,ink);txt(287,235,p['title'],53,bone,True)
+ else:
+  for j in range(2):
+   x=75+530*j
+   if n==26 and i<2 and i!=j:continue
+   plaque(x,90,340,'');path(f'M{x+170} 146v80H510v86','none',gold,4)
+  if n!=26 or i==2:plaque(342,312,336,'')
+notes=[
+'Separate stone from woodland. The four silhouettes carry equal weight.',
+'Hold both open rails. Leave the championship unclaimed.',
+'Cut between separate rooms on matching metal edges.',
+'Move from the old ledger to opposed entries and parallel ascents.',
+'Save the first sound of metal for the middle frame.',
+'Follow the compressed sleeve into a visible tear and plate scuff.',
+'Restore both feet on the landing before the shoulder check.',
+'Read the crossing through the negative space between gloves.',
+'Keep the lens low until both knees leave the stone.',
+'Establish the crest before the bind. The belt stays fixed.',
+'Let the grips share one frame. End on equal breathing room.',
+'Cut from the same reset. Hold the release long enough to read.',
+'Allow space around the seated figure. Cut away to the board.',
+'Pick out gold against pine, then hold three separate eye lines.',
+'Give both lanes equal light and the same distance.',
+'Keep the shaft crossing below the prongs. Separate both hands on recoil.',
+'Watch the weight pass from a broad stance to one knee.',
+'Lead with the support hand, then follow the shoulder through.',
+'Three reactions share one center of gravity. Follow the muddy knee.',
+'Reestablish the clearing. Keep the neutral cloth out of both grips.',
+'Let the last vibration die with space between the tools.',
+'Hold both resting tools in view before the standard rises.',
+'Keep the loser in the clearing. Detach the board from the action.',
+'Match the cold breath between two separate protected galleries.',
+'Count five, then three, then two. Keep the last two names empty.',
+'Converge the rails only after both results are certified.',
+'Leave the gate shapes empty. End on a single title.']
+manifest=[]
+for p in D['pages']:
+ n=p['slot'];w=p.get('winner_team_id');name=p['id'];out=[]
+ a('<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1640" viewBox="0 0 1600 1640"><defs><clipPath id="frame"><rect width="1020" height="440"/></clipPath><clipPath id="half"><rect width="510" height="440"/></clipPath></defs>')
+ box(0,0,1600,1640,'#101921');txt(35,43,'PLAYOFF ISLAND     /     '+name+'     /     '+('CONDITIONAL STUDY' if p.get('condition') else 'DRAWING STUDY'),21,gold);txt(34,107,p['title'],46,bone,True)
+ txt(1060,46,'WEEK 16.2    /    PREPRODUCTION',19,ice);txt(1060,99,'FINAL ART HELD',23,gold)
+ for i,s in enumerate(p['shots']):
+  r=random.Random(s['beat_id']);y=150+470*i;g=14<=n<=23 or n in [2,3,24] and i==1
+  group(s['beat_id'],f'translate(24 {y})');a('<g clip-path="url(#frame)">')
+  if n==1:
+   world(True,False);a('<g clip-path="url(#half)">');world(False,True);end();box(505,0,10,440,ink)
+  elif n in [25,26,27] or n in [3,4,15] and not i or n in [2,24] and i==2:box(0,0,1020,440,'#21303b')
+  else:world(g,n==4 and i==2 or n in [7,10] and i==0,n>=10)
+  if n<4 or n in [4,15] and not i or n>=24:graphic(n,i)
+  else:action(n,i,w)
+  end();end()
+  txt(1060,y+30,s['beat_id']+'     /     '+('CONTACT · HELD' if s['contact'] else 'NO CONTACT'),21,gold)
+  wrap(y+75,s['shot_scale'].upper(),19,ice)
+  yy=wrap(y+141,s['direction'])
+  assert yy<y+425,(name,yy-y)
+  if s['contact']:assert set(s['feature_keys'])<=set(S['fixtures'][int(g)]['contact_features'])
+  wrap(y+398,' / '.join(s['feature_keys']).replace('_',' '),16,ice)
+  line(24,y+454,1576,y+454,'#425564')
+ if n==1:
+  a('<g transform="translate(0 493)">');txt(40,258,'Single tableau',38,gold,True);txt(40,328,'Four contenders. Two final berths. One winter weekend.',32);end()
+ txt(30,1605,notes[n-1],24,bone,True);a('</svg>')
+ raw=''.join(out)
+ if n==1:raw=raw.replace('1640','950',2).replace('y="1605"','y="905"').replace('height="1640"','height="950"')
+ raw=raw.encode();P(name+'.svg').write_bytes(raw)
+ manifest.append(dict(id=name,predecessor_git_blob=pins[name],study_sha256=hashlib.sha256(raw).hexdigest(),beats=[s['beat_id'] for s in p['shots']],condition=p.get('condition'),render_authorized=False))
+P('lineage.json').write_text(json.dumps(manifest,indent=2))
