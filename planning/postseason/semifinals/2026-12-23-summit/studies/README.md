@@ -1,8 +1,10 @@
 # The Island Narrows
+[Current Week 10 creative baseline and all four season runs](SEASON.md) · Updated December 27. The following earlier receipts are historical.
+
 [Cross of Thirteen revision and current proof scope](CROSS.md) supersedes the three affected studies and layout proof references below.
 ### Week 16.2 · Cinematic drawing review · 27 December 2026
 
-**Conditional design review. Final artwork held.** Each link opens an editable vector study with annotated shot framing. Read these beside the [approved manuscript](../R2_APPROVED_27_READER_MANUSCRIPTS.md) and [phone layouts](../visual-preflight/README.md). The wide staging panels isolate performance and movement for review. Keep the portrait reader geometry and original copy. All alternate finishes remain unselected.
+**Conditional design review. Final artwork held.** Each link opens an editable vector study with annotated shot framing. Read these beside the [approved manuscript](../R2_APPROVED_27_READER_MANUSCRIPTS.md) and [phone layouts](../visual-preflight/README.md). The wide staging panels isolate performance and movement for review. Keep the portrait geometry and use the latest reviewed copy. All alternate finishes remain unselected.
 
 - [R2-P001 · The Island Narrows](R2-P001.svg)
 - [R2-P002 · Four Remain](R2-P002.svg)
@@ -52,7 +54,7 @@ Three independent AI reviews plus integration covered the 12 disciplines below. 
 | Camera | Conditional | Crown uses independent approaches, landing and crest. Grove reestablishes the clearing at P020. Scale and axis are editorial proposals. Physical sight lines remain open. |
 | Pipeline | Pass for source | All 31 vector documents parsed. Bounds and pairwise text checks passed. Historical proof hashes for the corrected pages are reconciled in the source contract. |
 | Color | Conditional | Indigo stone, pine shadows, weathered brass, white hat and restrained red separate the silhouettes. Native contrast and grayscale proof remain open. |
-| Inklings editorial rhythm | Pass for source | One opening tableau, two linked duels and a silent close. Four routes preserve the 27 positions and 79 selected shots. No changed manuscript or additional beat. |
+| Inklings editorial rhythm | Pass for source | One opening tableau, two linked duels and a silent close. Four routes preserve the 27 positions and 79 selected shots. No additional beat. See SEASON.md for later copy revisions. |
 | Sound and motion | Conditional | P005 metal contact, P011 breath, P016 recoil and P024 gallery reaction carry implied sound. No audio or animation. |
 
 ## MEMO-W16-102

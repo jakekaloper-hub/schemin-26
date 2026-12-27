@@ -1,7 +1,7 @@
 # THE ISLAND NARROWS — complete literary manuscript and visual preflight handoff
-December 23, 2026 · 27 folios / 31 conditional treatments · RENDER HELD
+December 27, 2026 · 27 folios / 31 conditional treatments · RENDER HELD
 
-December 27 · The Cross of Thirteen revision covers P004, P005 and conditional P012-W12. P025 correction retained. All outcomes held. Source-only visual preflight corrected ambiguous contact, wardrobe, recovery routing and schematic layout; no result or location authority approved. All new action and dialogue original fictional dramatization. Deterministic certified data held. [Editable drawing index](visual-preflight/README.md) · [Preflight receipt](visual-preflight/R2_VISUAL_PREFLIGHT_RECEIPT.json).
+Current working revision · [Week 10 benchmark and season evidence](studies/SEASON.md). The Cross of Thirteen revision covers P004, P005 and conditional P012-W12. P025 correction retained. All outcomes held. Source-only visual preflight corrected ambiguous contact, wardrobe, recovery routing and schematic layout; no result or location authority approved. All new action and dialogue original fictional dramatization. Deterministic certified data held. [Editable drawing index](visual-preflight/README.md) · [Preflight receipt](visual-preflight/R2_VISUAL_PREFLIGHT_RECEIPT.json).
 
 ## R2-P001 — The Island Narrows
 Four contenders. Two final berths. One winter weekend.
@@ -24,9 +24,9 @@ Continuity out: Orientation; no outcome implied.
 </details>
 
 ## R2-P002 — Four Remain
-Christmas came to Playoff Island with four names still worth putting on the program. His Majesty’s Blood had earned an extra week to watch the others exhaust themselves. Dr. Duckhook had earned no such luxury, and now faced the owner who had ended his previous December.
+Five weeks in, Duckhook, Hollingshead and Pitts were all 2–3. The only man with a winning record had lost his first two. By Christmas, Byars had earned a week off and Duckhook had earned another shot at him.
 
-Across the island, the season’s leading scorer met a challenger who had made a respectable habit of surviving an unrespectable deficit. There were two empty places in the championship. Nobody had put a name on either.
+Across the island, Hollingshead brought seven straight wins into the grove. Pitts brought five. Only one streak could survive Christmas.
 
 **Typeset factual/title block**
 - CROWN STAIR
@@ -36,7 +36,7 @@ Across the island, the season’s leading scorer met a challenger who had made a
 - #2 Slob on my Dobb · 10–4
 - #3 Three Dreaded Snake · 8–6
 
-*Copyfit: 116 total words including header/title; opening drive; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 92 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P002.svg)
 
@@ -79,7 +79,7 @@ Continuity out: Four pristine characters ready independently.
 </details>
 
 ## R2-P004 — The Fourth Knock
-Last December, four tenths had kept Duckhook out of the final. This Christmas he arrived dragging a wooden cross. Across its arms hung the jersey of Byars’s quarterback, Brock Purdy.
+Four tenths last December. A faceful of cake in November. Brock Purdy scored 42.86 for Byars that night. Now his jersey hung on the cross Duckhook dragged in.
 
 “I’ve carried this son of a bitch long enough.”
 
@@ -90,7 +90,7 @@ Last December, four tenths had kept Duckhook out of the final. This Christmas he
 - 2025 SEMIFINAL · The Immortal 152.20 — Dr. Duckhook 151.80
 - 2026 WEEK 10 · His Majesty’s Blood 208.76 — Dr. Duckhook 127.67
 
-*Copyfit: 83 total words including header/title; historical overture; vector bounds passed, updated 390px and native raster held.*
+*Copyfit: 81 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P004.svg)
 
@@ -151,9 +151,9 @@ Continuity out: Byars plate scuff, Duckhook seam tear; both upright.
 </details>
 
 ## R2-P007 — Higher Ground
-The first landing had acquainted the two men with each other’s weapons. The next introduced them to each other’s weight. Somewhere above, the spectators discovered that the best seats on Crown Stair were also the coldest.
+A man in the gallery leaned across his neighbor to see the landing. His neighbor pulled him back by the collar. When the shoulders met, both men were leaning.
 
-*Copyfit: 41 total words including header/title; ascent and endurance; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 34 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P007.svg)
 
@@ -170,15 +170,15 @@ Continuity out: Hat askew, cape rumple, earlier scuffs persist.
 </details>
 
 ## R2-P008 — The Price of the Crown
-The November score told a rather extravagant story about the distance between them. Fourteen weeks told a narrower one: Byars had outscored Duckhook by just 53.67 across the regular season. The golfer had been closer than the champion’s last receipt suggested.
+Byars had beaten him by 81.09 in November. Over fourteen weeks the difference was only 53.67.
 
-Neither intended to settle the argument by consulting it.
+At Losers Beach, The Look Book had made Duckhook a six-point favorite. On the landing, Byars took his first step backward.
 
 **Typeset factual/title block**
 - His Majesty’s Blood · 2,200.29 regular-season points
 - Dr. Duckhook · 2,146.62 regular-season points
 
-*Copyfit: 71 total words including header/title; mid-fight historical analysis; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 58 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P008.svg)
 
@@ -195,11 +195,11 @@ Continuity out: Glove scuff joins existing damage.
 </details>
 
 ## R2-P009 — Four Tenths
-Last December, Duckhook had been left with 0.40 to think about for a year. This time he had a much simpler problem. He needed to get back on his feet.
+Byars had escaped the Mud Dogs by 0.12. Duckhook had spent a year thinking about 0.40.
 
-Across the landing, the king appeared to have reached precisely the same conclusion.
+For once they agreed on the margin. One knee apiece.
 
-*Copyfit: 48 total words including header/title; quiet physical consequence; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 31 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P009.svg)
 
@@ -216,13 +216,13 @@ Continuity out: Both recover standing; knee dust and fatigue.
 </details>
 
 ## R2-P010 — The Last Landing
-The championship belt still belonged to the man beneath the hood. A place in this December’s final, however, was on the other side of an argument he had yet to finish.
+Whipple had asked Duckhook to give the king something to worry about. The king had spoken of a knock at his door.
 
 His Majesty’s Blood: “You wanted my attention.”
 
 Dr. Duckhook: “I wanted your seat.”
 
-*Copyfit: 50 total words including header/title; status and dialogue; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 41 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P010.svg)
 
@@ -386,9 +386,9 @@ Continuity out: Both ready and armed at outer court.
 </details>
 
 ## R2-P015 — The Margin
-Pitts had won their 2024 meeting and beaten Hollingshead again in Week 11 of 2025. This November, the result went the other way.
+Hollingshead had 397.17 points on Pitts for the season. In November he had beaten him by 6.10.
 
-Their season totals made the favorite look untouchable. Their most recent meeting had separated them by six and a tenth. The grove required both men to cover the same ground.
+The Look Book gave Pitts 22½. Last time, Hollingshead had found an angle. Pitts bent down to see it first.
 
 **Typeset factual/title block**
 - 2024 WEEK 3 · Pitts 96.78 — Hollingshead 88.02
@@ -396,7 +396,7 @@ Their season totals made the favorite look untouchable. Their most recent meetin
 - 2026 WEEK 9 · Slob on my Dobb 165.66 — Three Dreaded Snake 159.56
 - REGULAR SEASON PF · 2,261.71 vs. 1,864.54 · Difference 397.17
 
-*Copyfit: 100 total words including header/title; rivalry history and data; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 84 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P015.svg)
 
@@ -451,9 +451,9 @@ Continuity out: Slob knee/hem mud, Pitts upright.
 </details>
 
 ## R2-P018 — The Return
-Hollingshead had not recovered from a four-win season by making a habit of staying down. His next appointment with the trident was made at considerably closer quarters. Pitts’s armor was the first piece of evidence.
+Hollingshead started 2–3 and won eight of his next nine. He knew how to get up. He planted one hand in the dirt and rose close enough to scratch the polish off Pitts’s armor.
 
-*Copyfit: 40 total words including header/title; counterattack; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 39 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P018.svg)
 
@@ -470,9 +470,9 @@ Continuity out: Pitts plate/gauntlet scuffed, Slob mud persists.
 </details>
 
 ## R2-P019 — Three Against One
-The difficulty of arguing with Pitts was that, even when one head appeared to be considering your point, two others looked unconvinced. Happily for Hollingshead, the committee still possessed only one pair of hands.
+Pitts had beaten The LLC by 0.37 and lost to Duckhook by 0.32 a week later. One head watched the plunger. One watched Hollingshead’s feet. The third kept an eye on the inch between them.
 
-*Copyfit: 40 total words including header/title; tactical character comedy; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 41 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P019.svg)
 
@@ -489,9 +489,11 @@ Continuity out: Both upright, Slob muddy bare knee/brief edge and Pitts scuff pe
 </details>
 
 ## R2-P020 — The Last Standard
-The standard waited in the clearing, indifferent to their November score. Six points and a tenth had been sufficient for Hollingshead on that occasion. Today neither man had earned the right to treat the space beside the flag as his own.
+Hollingshead had beaten the Red Leopards two weeks running. Now a strip of cloth hung just beyond his reach.
 
-*Copyfit: 47 total words including header/title; decisive approach; 390px schematic proof complete, actual final raster held.*
+Pitts had noticed him looking.
+
+*Copyfit: 30 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P020.svg)
 
@@ -508,9 +510,11 @@ Continuity out: Mutual recoil, visible exhaustion; neutral marker untouched.
 </details>
 
 ## R2-P021 — The Weight of Winter
-By now there was little ceremony left in either man’s appearance. Hollingshead’s finery had acquired the color of the terrace. Pitts’s expensive armor no longer looked particularly expensive. Both still had their weapons, and neither appeared willing to leave without an answer.
+Pitts had scored 82.78 in Week 10. He hadn’t lost since. Across the clearing, Hollingshead shook the mud off his grip.
 
-*Copyfit: 49 total words including header/title; quiet exhaustion; 390px schematic proof complete, actual final raster held.*
+For the first time in the grove the crowd could hear the cloth snapping over their heads.
+
+*Copyfit: 45 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P021.svg)
 
@@ -629,9 +633,11 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 </details>
 
 ## R2-P024 — The Christmas Silence
-The courts were finished with their business. In Crown Stair’s galleries, spectators still had something to say about the sword and the putter. In the grove, the standard would be spoken of long after the plunger had departed. The league’s official record had room for considerably fewer words.
+In the gallery they argued about the putter. Under the trees they argued about the plunger. At Losers Beach somebody wanted to know how much they’d won.
 
-*Copyfit: 54 total words including header/title; interlude; 390px schematic proof complete, actual final raster held.*
+The Look Book had a question of its own. By how many?
+
+*Copyfit: 45 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P024.svg)
 
@@ -648,11 +654,11 @@ Continuity out: Local public reaction, no beach arrivals inferred.
 </details>
 
 ## R2-P025 — Ten Out, Two In
-Five had missed the invitation. Three more had been removed from the quarterfinals. Christmas weekend had now added two names to the list. The championship campaign was over for ten owners. Only two could complain about a title lineup.
+Five missed the invitation. Three came off the bracket last week. Two more names went down in ink.
 
-There would be plenty of advice from the other ten.
+At Losers Beach you could get a towel, a chair and advice from every man who’d arrived before you. The towel was optional.
 
-*Copyfit: 56 total words including header/title; elimination ledger; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 48 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P025.svg)
 

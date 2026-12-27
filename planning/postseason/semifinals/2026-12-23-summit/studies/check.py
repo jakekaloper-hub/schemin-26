@@ -9,7 +9,7 @@ def check(f):
  assert len(b)==raw.count('<text ')
  errors=[]
  for i,(x,y,w,h) in enumerate(b):
-  if x<0 or y<0 or x+w>1594 or y+h>1636:errors.append([i,x,y,w])
+  if x<0 or y<0 or x+w>1594 or y+h>int(E.fromstring(raw).get('height'))-4:errors.append([i,x,y,w])
   for X,Y,W,H in b[i+1:]:
    if x<X+W and X<x+w and y<Y+H and Y<y+h:errors.append([i,x,y,X,Y])
  return dict(board=f.stem,boxes=len(b),errors=errors)

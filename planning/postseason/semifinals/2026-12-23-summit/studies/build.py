@@ -22,6 +22,8 @@ def flag(x,y):
  line(x,y,x,y-212,gold,6);path(f'M{x} {y-210}q53 -17 101 5l-19 36 16 29q-44 -22 -98 -6Z','#8b3942',gold);dot(x,y-214,7,gold)
 def world(g,b,stage=0):
  group('set')
+ phase=p['season_direction']['phase']
+ glow=['#c7d8d8','#eac494','#c6ad72','#9db3bf','#8591b4'][phase]
  box(0,0,1020,440,'#183338' if g else '#213043')
  dot(760,80,105,'#2a4449' if g else '#304158')
  if g:
@@ -35,13 +37,30 @@ def world(g,b,stage=0):
    path(f'M{x} 256V0h150v256h-25V115q-50 -131 -100 0v141Z','#142334',slate)
    box(x,213,150,30,'#3b5060')
   if stage: path('M357 240V91L510 5 663 91V240H630V103L510 42 390 103V240Z','#293e53',gold)
+ group('sky-and-mist')
+ a(f'<path d="M0 0H610L150 264H0Z" fill="{glow}" opacity=".10"/>')
+ for row in range(3+phase):
+  a(f'<path d="M0 {125+row*16}q280 -20 520 0t500 0" stroke="{glow}" opacity=".07" stroke-width="19" fill="none"/>')
+ end()
  for i in range(9):path(f'M0 {112+i*14}q250 -18 460 0t560 0','none','#bfd9d3',.4)
  group('protected-gallery')
  for x in list(range(6,240,24))+list(range(798,1020,24)):
   y=223-r.randint(0,21);path(f'M{x-14} 250L{x} {y-13}l16 {263-y}Z',r.choice(['#435561','#182531','#3d4956','#60404a']));dot(x,y,7,ink)
+ if n in (5,7,8,11,16,17,20,21,22,23):
+  group('witness-reaction')
+  for j in range(3):
+   x=50+j*56;dx=([4,19,13] if n not in [11,21] else [0,-5,0])[ord(s["beat_id"][-1])-65]
+   y=187-j%2*10
+   path(f'M{x-20} 235L{x+dx-11} {y}l21 0L{x+23} 235Z',['#854650','#516a78','#414758'][j])
+   dot(x+dx,y,12,ink);line(x+dx-9,y-8,x+dx+10,y-8,ice,4)
+   line(x+dx-10,y+10,x+dx+13,y+15,gold,4)
+   if n==7 and j==0:line(x,y+27,x+dx+48,y+5,'#854650',9)
+   if n in (5,16,22) and i==1:line(x+15,y+30,x+dx+22,y-9,ice,5)
+  end()
  for x in [0,770]:box(x,235,250,28,'#11232b');line(x,235,x+250,235,slate,4)
  end()
  box(0,264,1020,176,'#354a4b' if g else '#374756')
+ a(f'<path d="M0 264H490L720 440H0Z" fill="{glow}" opacity=".10"/>')
  for x in range(-600,1800,190):line(510+(x-510)*.21,264,x,440,'#52656a')
  for y in [270,287,317,369,435]:line(0,y,1020,y,'#52656a')
  if b:
@@ -104,6 +123,7 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  if pose in ('clash','press'):
   feet=[(-77,-9),(32,-9)];knees=[(-30,-53),(39,-62)]
  if pose=='step':feet=[(-36,-21),(49,-9)];knees=[(4,-57),(47,-80)]
+ a(f'<path d="M-60 -3L{side*148} 28l69 1L65 -3Z" fill="#081318" opacity=".45"/>')
  path('M-108 1Q-22 -10 125 0Q2 11 -108 1',ink)
  def limb(pts,c,w):
   for t in range(2):
@@ -273,6 +293,8 @@ def graphic(n,i):
   for x in [100,511]:
    box(x,56,405,335,'#c0b391')
    for j in range(9):line(x+28,104+30*j,x+372,104+30*j,'#716955')
+  line(658,67,658,373,'#825648',4)
+  txt(690,98,'MARGIN',22,ink)
  elif n==25:
   names=[['The Chili Cheesers','El Niño','The LLC','Mud Dogs','ObiWan Jacoby'],['Seven Deadly Chins','Red Leopards','D0nkey K0ng'],['','']][i]
   for j,f in enumerate(names):plaque(201,218-len(names)*36+j*72,618,f)
@@ -339,8 +361,16 @@ for p in D['pages']:
  if n==1:
   a('<g transform="translate(0 493)">');txt(40,258,'Single tableau',38,gold,True);txt(40,328,'Four contenders. Two final berths. One winter weekend.',32);end()
  txt(30,1605,notes[n-1],24,bone,True);a('</svg>')
+ info=p['season_direction']
+ base=950 if n==1 else 1640
+ out.pop()
+ box(0,base,1600,172,'#172731')
+ txt(35,base+40,info['fictional_island_time']+'    /    '+info['light']+'    /    Week 10 study '+str(info['week10_physical_page']),23,gold)
+ for row,ss in enumerate(textwrap.wrap(info['staging'],97)):txt(35,base+83+row*30,ss,23,bone)
+ a('</svg>')
  raw=''.join(out)
  if n==1:raw=raw.replace('1640','950',2).replace('y="1605"','y="905"').replace('height="1640"','height="950"')
+ raw=raw.replace(f'height="{base}" viewBox="0 0 1600 {base}"',f'height="{base+172}" viewBox="0 0 1600 {base+172}"')
  raw=raw.encode();P(name+'.svg').write_bytes(raw)
  manifest.append(dict(id=name,predecessor_git_blob=pins[name],study_sha256=hashlib.sha256(raw).hexdigest(),beats=[s['beat_id'] for s in p['shots']],condition=p.get('condition'),render_authorized=False))
 P('lineage.json').write_text(json.dumps(manifest,indent=2))

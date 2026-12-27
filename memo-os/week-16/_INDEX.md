@@ -1,9 +1,13 @@
 # Week 16 — Round 2 Playoffs issue index
-**Current checkpoint:** 2026-12-23 ET. **Authority:** binding [Memo OS index](../_INDEX.md), V5.5 and subordinate production gates. **Rendering HELD.**
+**Current checkpoint:** 2026-12-27. **Authority:** binding [Memo OS index](../_INDEX.md), V5.5 and subordinate production gates. **Rendering HELD.**
 
 Round 1 reader custody remains closed within its private archive scope; [Week 15 index](../week-15/_INDEX.md) and formal native/release holds remain historical and intact. This is a separate playoff issue, not an edit to Round 1.
 
-## Current source handoff
+## Current creative direction
+
+[Week 10 benchmark, all four season records and complete folio review](../../planning/postseason/semifinals/2026-12-23-summit/studies/SEASON.md) · [Current manuscript](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_READER_MANUSCRIPTS.md). The completed Week 10 reader controls issue craft. Weeks 4 and 6 are earlier technique references. Original proof receipts below describe their dated versions. Updated vector measurements supersede the old copy proofs for changed pages. Raster, venue, finality and release holds remain.
+
+## Historical source handoff
 - [Bullpen Christmas summit and orders](../../planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md)
 - [Fresh Flaim/ESPN Week 16 evidence](../../planning/postseason/semifinals/2026-12-23-summit/FLAIM_WEEK16_REFRESH.json)
 - [Venue/contest candidates and unresolved authority](../../planning/postseason/semifinals/2026-12-23-summit/VENUE_CONTEST_GATES.json)
@@ -27,7 +31,7 @@ The Fourth Knock and The Stolen Christmas Standard approved as creative directio
 - [Bounded visual preflight / 12-lens evidence receipt](../../planning/postseason/semifinals/2026-12-23-summit/visual-preflight/R2_VISUAL_PREFLIGHT_RECEIPT.json)
 - [390px schematic copy proof receipts](../../planning/postseason/semifinals/2026-12-23-summit/visual-preflight/phone_receipts.json)
 
-All manuscript text preserved. First-pass drawing defects corrected and all 31 schematic proofs measured at 390px. Actual native final visual QA and renderer mount are not performed; external authority, results and official draw remain held.
+At the original checkpoint all manuscript text was preserved. First-pass drawing defects corrected and all 31 schematic proofs measured at 390px. Actual native final visual QA and renderer mount are not performed; external authority, results and official draw remain held.
 
 ## Resumption
 Existing [task registry](../../governance/execution-control/TASK_REGISTRY_V1.json):
@@ -38,3 +42,4 @@ Existing [task registry](../../governance/execution-control/TASK_REGISTRY_V1.jso
 - MEMO-W16-105 not started/held: manual individual render approval, native visual QA, assembly and publication review.
 
 Working creative preferences: Crown Wrestling Ladder `OBST-01-06` @ `CAND-POST-CROWN-STAIR`, Midnight Flag Heist `OBST-05-04` @ `CAND-POST-GROVE`, not official draw results. Four semifinalists, two unresolved fixtures; no winner, no championship arrival, no public output, no merge. Christmas-week original combat-driven reader, dark Round 2 palette. No generation queue active.
+
