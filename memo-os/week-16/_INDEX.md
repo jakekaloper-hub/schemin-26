@@ -5,7 +5,9 @@ Round 1 reader custody remains closed within its private archive scope; [Week 15
 
 ## Current creative direction
 
-[Week 10 benchmark, all four season records and complete folio review](../../planning/postseason/semifinals/2026-12-23-summit/studies/SEASON.md) · [Current manuscript](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_READER_MANUSCRIPTS.md). The completed Week 10 reader controls issue craft. Weeks 4 and 6 are earlier technique references. Original proof receipts below describe their dated versions. Updated vector measurements supersede the old copy proofs for changed pages. Raster, venue, finality and release holds remain.
+**Resume [The Island Narrows · one 30-folio manuscript and drawing index](../../planning/postseason/semifinals/2026-12-23-summit/reader/README.md).** Its [contract](../../planning/postseason/semifinals/2026-12-23-summit/reader/contract.json) controls reading order. 37 treatments, 109 planned shots, four possible paths of 88 shots each. Positions 004, 015 and 028 include Losers Beach. Original study IDs are stable references only. No results selected. Rendering held.
+
+[Week 10 benchmark, all four season records and complete folio review](../../planning/postseason/semifinals/2026-12-23-summit/studies/SEASON.md) · [Inherited manuscript source](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_READER_MANUSCRIPTS.md). The completed Week 10 reader controls issue craft. Weeks 4 and 6 are earlier technique references. Original proof receipts below describe their dated versions. Updated vector measurements supersede the old copy proofs for changed pages. Raster, venue, finality and release holds remain.
 
 ## Historical source handoff
 - [Bullpen Christmas summit and orders](../../planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md)
@@ -16,7 +18,7 @@ Round 1 reader custody remains closed within its private archive scope; [Week 15
 - [12 specialty lens source advisory](../../planning/postseason/semifinals/2026-12-23-summit/R2_SOURCE_ADVISORY_AND_OPEN_GATES.json)
 - [Independent review reconciliation and structural QA](../../planning/postseason/semifinals/2026-12-23-summit/R2_SOURCE_QA_RECEIPT.json)
 
-## Commissioner-approved expanded source contract, rendering held
+## Inherited source assets · immutable drawing identifiers
 - [27-reader / 31-treatment / 91-shot source contract](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_FOLIO_CONTRACT.json)
 - [Revised literary manuscripts and unchanged choreography](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_READER_MANUSCRIPTS.md)
 - [Historical structural QA and ten fault-injection checks](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_QA_RECEIPT.json)

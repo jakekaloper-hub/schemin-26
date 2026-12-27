@@ -1,0 +1,113 @@
+from pathlib import Path as P
+import json,html,textwrap
+exec(P('../studies/build.py').read_text().split('D=json')[0])
+exec(P('../studies/build.py').read_text().split('pins=json')[1].split('\n',1)[1].split('def flag')[0])
+exec('def head'+P('../studies/build.py').read_text().split('def head')[1].split('def iflook')[0])
+red='#ac4c45';tan='#cc956a';dark='#182332'
+def chair(x):
+ path(f'M{x} 342l-14 -94h68l16 94M{x-10} 308h82',dark,gold,5)
+def actor(k,x,y,z=1,d=1,pose=0):
+ group(k,f'translate({x} {y}) scale({d*z} {z})')
+ path('M-74 3Q-14 -10 93 0Q10 15 -74 3',ink)
+ c=dict(J='#bcaa86',M='#314c79',C=red,E='#3c78a3',L=bone,Z='#75774b',W='#333c47',K='#282632',B=ink,D=bone,H='#a54f4c',P='#286758',R='#d6a153')[k]
+ if k in 'MRK':
+  for i in [-72,-40,27,58]:
+   path(f'M{i} -65l{(-1 if i<0 else 1)*9} 62h17l6 -67Z',c,ink,3)
+  path('M-66 -88Q-104 -124 -111 -89M-78 -53Q-97 -115 -22 -106L60 -102Q103 -57 47 -41L-57 -39Z',c,ink,4)
+  if k!='K':
+   if k=='M':
+    box(-42,-104,82,59,'#8d8963');path('M12 -105L45 -45',ink,gold,6)
+   dot(64,-88,35,c);dot(83,-77,16,tan);dot(96,-81,6,ink);dot(76,-94,4,bone)
+   path('M34 -102l15 41 8 -38Z',ink)
+   if k=='M':path('M16 -108h96l-21 -9 -10 -18h-35l-6 20Z','#968961',ink)
+   end();return
+  box(-55,-89,44,43,'#73432c');line(-55,-73,-11,-73,gold,3)
+  path('M41 -150L-81 -96 -14 -91 55 -118Z',red,gold,4)
+  group('upper','translate(39 -65)')
+ else:
+  for i in [-23,14]:path(f'M{i} -79l-6 76h23l-3 -76Z',c,ink,4)
+ group('gesture',f'rotate({pose} 0 -65)')
+ path('M-25 -42L-35 -134Q-6 -161 34 -131L29 -46Z',c,gold if k in 'BP' else ink,3)
+ if k=='H':path('M-15 -141L-5 -64 19 -141Z','#26334b')
+ if k=='Z':
+  path('M-10 -140L0 -79 16 -142Z',red)
+ if k=='K':path('M-42 -82L-54 -134Q-41 -165 18 -152L49 -139 37 -70Z',c,ink,5)
+ path('M-25 -124L-36 -80 -14 -69M22 -123L46 -89 74 -97','none',c,17)
+ dot(74,-97,8,tan if k in 'JCWLH' else c)
+ group('face','translate(0 -165)')
+ if k in 'BDHP':head(k,'still')
+ else:
+  dot(0,0,26,tan if k in 'JCWL' else red if k=='Z' else c)
+  if k in 'CWK':path('M-25 -3Q-22 36 9 31L25 7 -1 14Z',ink)
+  if k=='J':path('M-25 3L-28 -19 7 -30 28 -12 -10 -4Z',gold)
+  if k in 'ZK':
+   dot(-20,-20,10,c);dot(18,-20,10,c);dot(16,8,14,'#634538');dot(23,4,5,ink)
+   if k=='Z':
+    for i in range(5):dot(-17+i*4,-8+i*6,3,ink)
+  if k=='E':
+   for i in range(4):dot(i*15-25,-19-(i%2)*8,16,slate)
+   path('M-10 -21L0 -10 -8 -2 4 17','none',ice,4)
+  dot(12,-5,3,ice)
+  if k in 'LZE':box(-10,-11,35,11,{'L':ink,'Z':gold,'E':ice}[k])
+  if k=='C':path('M-49 -17L-24 -26 -18 -48 18 -46 25 -27 56 -19Z',gold)
+  if k=='K':path('M-26 -15L20 -23 50 -10 -26 -6Z',red,bone)
+ end();end()
+ if k=='K':end()
+ if k=='P':path('M74 -94V-256M-12 -245Q74 -326 160 -245Z','#52646a',gold,4)
+ if k in 'JWHD':
+  box(62,-95,28,63,bone);box(62,-55,28,6,red if k=='D' else gold)
+  if k=='W':dot(76,-76,10,slate);dot(72,-78,2,ink);dot(80,-78,2,ink)
+ if k=='B':box(55,-107,35,21,gold);dot(72,-97,8,ink)
+ if k=='E':path('M62 -20V-127Q84 -166 106 -127V-20Z','#456984',ice,4);line(64,-75,103,-96,ice,6)
+ end()
+def scene(i):
+ group('frame',f'translate(30 {164+i*474})')
+ box(0,0,1020,416,['#516b79','#473c38','#33455e'][b])
+ if b==1:
+  for x in range(0,1000,180):box(x,0,166,171,'#647281')
+  path('M0 210L1020 160V416H0Z','#372e2c')
+ else:
+  path('M0 176Q140 91 351 157T1020 112V379H0Z','#344951')
+  for x in range(0,1020,85):line(x,191,x+44,191,ice,2)
+  path('M0 260L1020 208V416H0Z','#24303a')
+  for x in range(0,1200,121):line(x,241,x-185,416,slate)
+ if b==0:
+  if i==0:
+   actor('M',146,353,1.18);actor('J',425,305,1.23,-1);actor('R',603,368,.88,-1);actor('C',872,323,1.14,-1);dot(302,353,9,bone);dot(821,341,16,red)
+  if i==1:
+   actor('E',138,320,1.28);actor('L',360,353,1.48);actor('Z',861,353,1.48,-1);line(470,209,752,209,gold,4)
+  if i==2:actor('W',181,348,1.46);actor('K',485,356,1.32,-1);line(696,352,937,352,gold,3)
+ elif b==1:
+  if i==0:
+   path('M0 65L324 108 423 199 303 230 0 165Z',bone);dot(425,195,42,tan)
+   path('M492 65L917 19 968 310 527 368Z','#bda57f',ink,9)
+   for j in range(6):line(528,97+j*40,908,55+j*40,ink,2)
+   line(405,195,1005,235,gold,9)
+  if i==1:
+   actor('Z',101,277,1);actor('L',260,361,1.29);actor('K',702,365,1.35,-1)
+   box(328,235,307,16,'#80583c');line(353,235,584,235,gold,5)
+  if i==2:
+   box(108,44,804,320,bone);txt(164,120,'THE LOOK BOOK',41,ink,True);line(164,150,864,150,ink,3)
+   txt(164,221,'Three Dreaded Snake     +22.5',37,ink);txt(164,292,'Slob on my Dobb             −22.5',37,ink)
+ else:
+  if i<2:
+   chair(557);chair(807);actor(pair[i],392 if not i else 703,350,1.15 if pair[i]=='P' else 1.6,1 if not i else -1,7 if not i else 0)
+  else:
+   for j,k in enumerate('JMCE LZ'.replace(' ','')):actor(k,[62,204,332,456,575,688][j],200,.77,1 if j<3 else -1,9)
+   actor('K',881,225,.87,-1,12);actor('W',502,302,.89,-1,9)
+   actor(pair[0],147,361,1.15);actor(pair[1],860,361,1.1,-1)
+   chair(334);chair(588);line(274,248,655,248,gold,4);dot(430,248,9,red)
+ box(0,374,1020,42,ink);txt(18,403,labels[i],22,ice)
+ end()
+ txt(1080,204+i*474,'ABC'[i]+'   /   '+p['shots'][i]['beat_id'],23,gold)
+ y=253+i*474
+ for t in textwrap.wrap(p['shots'][i]['direction'],37):txt(1080,y,t,22);y+=31
+for p in json.load(open('contract.json'))['pages']:
+ if not p['id'].startswith('LB'):continue
+ b='ABC'.index(p['id'][3]);pair=[{8:'B',12:'D',6:'P',3:'H'}[x] for x in p.get('arrivals',[])]
+ labels=[['Mud Dogs   /   ObiWan Jacoby + retriever   /   The Chili Cheesers','El Niño   /   The LLC   /   Red Leopards','Seven Deadly Chins   /   D0nkey K0ng   /   two chair widths'],['Babb   /   damp cord on paper','Zeek   /   Babb   /   Wilson Look','Posted spread only   /   no settlement'],p['cast'][-2:]+['Eight regulars   /   two arrivals   /   no finalists']][b]
+ out=['<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1640" viewBox="0 0 1600 1640">']
+ box(0,0,1600,1640,ink);txt(33,53,f"THE ISLAND NARROWS    /    {p['slot']:02}    /    {p['time']}    /    {p['id']}     •     STAGING STUDY     /     HELD",23,gold);txt(30,120,p['title'],49,bone,True)
+ for i in range(3):scene(i)
+ txt(35,1600,'LOSERS BEACH    /    EDITORIAL BLOCKING ONLY     •     ADMISSION, CAMERA AND NATIVE PROOF PENDING',22,ice)
+ a('</svg>');P(p['board']).write_text('\n'.join(out))

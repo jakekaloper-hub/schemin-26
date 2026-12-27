@@ -1,0 +1,109 @@
+from pathlib import Path as P
+import json,re,itertools,hashlib
+def save(f,d):P(f).write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n')
+src=P('../R2_APPROVED_27_FOLIO_CONTRACT.json')
+base=json.loads(src.read_text())
+old=P('../R2_APPROVED_27_READER_MANUSCRIPTS.md').read_text()
+cast=['Jake Kaloper','Bobby Mitchell','Brandon Pryor','Manning Welty','David Babb','Kevin Zeek','Ben Whipple','Wilson Look']
+names={8:'Byars',12:'Duckhook',3:'Hollingshead',6:'Pitts'}
+teams={8:'His Majesty’s Blood',12:'Dr. Duckhook',3:'Slob on my Dobb',6:'Three Dreaded Snake'}
+def add(slot,id,title,time,copy,shots,people,gate):
+ pages.append(dict(slot=slot,id=id,title=title,time=time,exact_static_copy=['ROUND 2 PLAYOFFS',title]+copy,shots=[dict(beat_id=id+k,direction=s,contact=False) for k,s in zip('ABC',shots)],cast=people,gate=gate,board='boards/'+id+'.svg',render_authorized=False,release_eligible=False))
+pages=[]
+for a in base['pages']:
+ n=a['slot']
+ slot=n+(n>=4)+(n>=14)+(n>=26)
+ p={k:a[k] for k in ['id','title','exact_static_copy','shots','deterministic_data_fields','render_authorized','release_eligible']}
+ p.update(slot=slot,source_slot=n,board='../studies/'+a['id']+'.svg',inherit_all_controls_from=a['id'])
+ pages.append(p)
+ if n==3:
+  add(4,'LB-A','Room for Two','10:05',[
+  'By midmorning the five regulars at Losers Beach had taught three quarterfinalists to play bocce. They’d made the mistake of letting Babb keep score.',
+  '“We’re short two chairs,” Whipple said.',
+  'Jake counted again. Eight of them. Eight places.',
+  '“Ben, we’ve got enough.”',
+  'Whipple shook the sand out of his towel. “Till supper.”'],[
+  '28 mm, knee height on the sheltered terrace. Mud Dogs noses the jack. Jake checks the retriever with a striped towel. Pryor guards the red ball with his foot. Keep both dogs separate.',
+  '50 mm across the same diagonal. Welty braces the cloud-striped board against the wind. Babb draws the cord taut. Zeek holds the far end in two claws, amber lenses just above the line.',
+  '40 mm profile. Whipple snaps his mask towel toward an empty strip of deck. Look shifts his four hooves clear. Two chair widths of bare boards lead the eye to the next page’s stone steps.'],cast,'Requires eight spectator admissions and terrace clearance. Fictional morning intercut.')
+ if n==13 and a['id'].endswith('W12'):
+  add(15,'LB-B','The Look Book','14:55',[
+  'Babb brought the measuring cord inside. He laid it across Wilson Look’s book.',
+  '“Pitts lost to Hollingshead by 6.10 last time. You’re giving him 22.5?”',
+  'Look held the cord down with one finger.',
+  '“You want to argue about the line, David, or the bocce?”',
+  '“Both.”'],[
+  '65 mm from table height in the common tavern. Follow the damp cord past Babb’s rolled cuff to the paper ledger. A cold window stripe catches the wet fibers.',
+  '35 mm unobstructed side master. Look plants four hooves and pins the string with one finger. Babb keeps his end. Zeek, who went out to Hollingshead, tilts his shades down.',
+  '85 mm overhead insert. Portable THE LOOK BOOK slip. Typeset only Three Dreaded Snake +22.5 beside Slob on my Dobb −22.5. Keep settlement blank. Match the cord to the standard’s seam.'],[cast[j] for j in (4,7,5)],'Tavern access, Dec 24 posted spread recheck and preceding Crown result. Week 9 margin 165.66 minus 159.56. No tickets, stakes or payout.')
+ if n==25:
+  for c,g in itertools.product([8,12],[3,6]):
+   l,r=20-c,9-g
+   first={8:'Byars stopped at the first chair. He tucked the belt under his arm to straighten the towel.',12:'Duckhook stopped at the first chair and read the slope of the deck all the way down to the water.'}[l]
+   second={3:'Hollingshead eased his shades down. “Who’s winning?”',6:'One of Pitts’s heads studied the jack. The other two turned to Babb. “Who’s winning?”'}[r]
+   add(28,f'LB-C-W{c}-W{g}','Till Supper','16:30',[
+   first,second,'Nobody answered. Eight heads went down over a piece of string.',
+   'Whipple slid the two chairs together. “Merry Christmas, boys.”'],[
+   '50 mm after separate shore reception and check-in. '+{8:'Byars in gold-edged black hood, eyes gold. Keep the belt in his custody, the burger towel on his own chair. Leave the second seat free.',12:'White duck in bucket hat, orange bill low over the holly towel. Follow his sightline along the boards. Ball marker stays with him.'}[l],
+   '40 mm after the other check-in. '+{3:'Hollingshead tips his shades above the handlebar. Open terry robe, split trunks and tiny gold plunger on the towel.',6:'Pitts holds the rock parasol with one hand. Three distinct necks on one torso above emerald suncloth, two arms and two human-shaped legs.'}[r],
+   '28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple closes the gap, Look bends from his gorilla torso. The other six follow the cord down. Cut on the two chair backs to the championship rails.'],cast+[names[l],names[r]],'BOTH certified losers only. Independent reception, security, lodge check-in, clothing change and terrace clearance for each. No claim of travel order.')
+   pages[-1].update(winners=[c,g],arrivals=[l,r])
+paths={}
+for c,g in itertools.product([8,12],[3,6]):
+ def take(p):
+  if 'winners' in p:return p['winners']==[c,g]
+  if '-W' in p['id']:return int(p['id'].split('-W')[1])==(c if p['slot']<15 else g)
+  return True
+ paths[f'W{c}-W{g}']=[p['id'] for p in pages if take(p)]
+save('contract.json',dict(edition='The Island Narrows',week=16,season=2026,reader_count=30,treatment_count=len(pages),parent_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),gate_states=base['gate_states'],selection=None,render_authorized=False,release_eligible=False,paths=paths,pages=pages))
+md=['''# The Island Narrows · Round 2 Playoffs
+**Week 16.2 · single 30-folio production manuscript and cinematic drawing index · 27 December 2026**
+
+Read in position order. Choose one treatment per position only after certification. All four paths remain open. Position numbers and immutable study IDs are production metadata, never printed. Each path has 88 shots. [Contract](contract.json) · [Tests](qa.json) · [Week 10 and season sources](../studies/SEASON.md) · [Costume register](../../../LOSERS_BEACH_WARDROBE_2026.json).
+
+The drawing IDs retain the original source numbering. P005–006 carry The Cross of Thirteen. P013 carries the Duckhook line only on his winning route. P014 and P025 require certified results. P026–030 require both. P028 additionally requires two individually cleared admissions. Dialogue and the island clock are fictional. No branch selection, render, release or merge.
+
+|Position|Title|Editable board and condition|
+|---|---|---|''']
+for p in pages:
+ id=p['id']
+ hint=''
+ if 'arrivals' in p:hint=' · arrivals '+ ' and '.join(names[i] for i in p['arrivals'])
+ elif '-W' in id:hint=' · if '+names[int(id.split('-W')[1])]+' advances'
+ md.append(f"|{p['slot']:02}|{p['title']}|[{id}]({p['board']}){hint}|")
+md.append('''
+## Direction across the issue
+
+The Inklings pass carries one joke through three cuts. A shortage of chairs becomes an argument over inches, then an act of hospitality. The Look Book gives the gallery’s later question about margin a reason. The eight have their own game to finish when the two arrive. No telecast, betting result or named bettor is implied.
+
+|Specialty|Production direction|
+|---|---|
+|Production design|Candidate dining terrace, common tavern, same terrace. Keep the two open spaces on the seaward side. No new premises.|
+|Environment|Cold sea fog thins over the boards at 10:05. Salt stays on the windward edge. By 16:30 the dunes disappear first.|
+|Morphology and effects|Keep Mitchell quadrupedal, Welty elemental and Zeek feline. Look has one gorilla upper body and four equine legs. Pitts has three heads, two arms and two legs.|
+|Costume and gear|Carry the same towel, shades and cooler across cuts. Sand in cuffs survives the tavern visit. Resort changes happen after check-in. No combat kit transfers.|
+|Character performance|Whipple spots the shortage before Jake. Look watches Babb’s fingers. Give the newcomers the last question.|
+|Action staging|Use the bocce cord as a sightline. Keep paws and hooves clear of the jack. No contact with an arena or participant.|
+|Pose and silhouette|Introduce the eight in groups of three, three and two. Give the two newcomers opposite edges in the last wide. The retriever is a companion.|
+|Camera|Low wide to hand detail to profile. Follow paper to cloth into the Grove. Reverse the morning view for the welcome.|
+|VFX and pipeline|Bake occlusion beneath feet and furniture. Preserve weave, wet grain, fur and feather edges. Hold native likeness and phone proof.|
+|Color finishing|Silver morning fill from the water. Warm reflected wood under the ledger at 14:55. Indigo shadows under the seats by 16:30. Avoid global glow.|
+|Editorial rhythm|Hold the pause before “Both.” Reprise the cord after Ten Out, Two In. Cut from the chairs to two bare championship rails.|
+|Sound and motion|Towel snap, pencil scratch, chair feet scraping boards. Convey each through the physical gesture. No audio track.|
+
+**Check-in continuity.** Shoreward reception, security and lodge check-in remain separate permissions. P028 cuts to the first encounter after both clearances. Ten eligible teams do not establish ten physical admissions. No transit time or travel route is asserted. Hold when evidence is absent. Refresh Flaim and EdgeOS before Fact Lock.
+
+**Reader copy.** Use the common ROUND 2 PLAYOFFS header. Keep type out of the hands, bill, cord and eyes. For P004 reserve the upper fog and lower boards, P015 the matte paper margin, P028 the negative space between the newcomers. The studies are schematic. Source ledger and drawing numbers inside the inherited material remain stable.
+''')
+for p in pages:
+ id=p['id']
+ md.append(f"\n## P{p['slot']:03} · {p['title']}\n\n[{id} · drawing]({p['board']})\n")
+ if 'source_slot' in p:
+  s=old.split('## '+id+' — ')[1].split('\n',1)[1].split('\n## ')[0]
+  md.append(s.replace('(visual-preflight/','(../visual-preflight/'))
+ else:
+  md.append('**Production hold · '+p['time']+' · '+p['gate']+'**\n')
+  md.append('\n\n'.join(p['exact_static_copy'][2:]))
+  md.append('\n![Blocking study]('+p['board']+')\n')
+  md.append('\n'.join('- '+q['beat_id']+' — '+q['direction'] for q in p['shots']))
+P('README.md').write_text('\n'.join(md))

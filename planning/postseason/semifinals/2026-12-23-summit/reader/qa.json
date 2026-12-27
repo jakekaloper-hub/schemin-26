@@ -1,0 +1,77 @@
+{
+  "paths": {
+    "W8-W3": {
+      "positions": 30,
+      "shots": 88,
+      "cast": 10,
+      "arrivals": [
+        "Duckhook",
+        "Pitts"
+      ],
+      "rejected_swaps": 5
+    },
+    "W8-W6": {
+      "positions": 30,
+      "shots": 88,
+      "cast": 10,
+      "arrivals": [
+        "Duckhook",
+        "Hollingshead"
+      ],
+      "rejected_swaps": 5
+    },
+    "W12-W3": {
+      "positions": 30,
+      "shots": 88,
+      "cast": 10,
+      "arrivals": [
+        "Byars",
+        "Pitts"
+      ],
+      "rejected_swaps": 5
+    },
+    "W12-W6": {
+      "positions": 30,
+      "shots": 88,
+      "cast": 10,
+      "arrivals": [
+        "Byars",
+        "Hollingshead"
+      ],
+      "rejected_swaps": 5
+    }
+  },
+  "boards": [
+    {
+      "board": "LB-A",
+      "boxes": 27,
+      "errors": []
+    },
+    {
+      "board": "LB-B",
+      "boxes": 28,
+      "errors": []
+    },
+    {
+      "board": "LB-C-W12-W3",
+      "boxes": 27,
+      "errors": []
+    },
+    {
+      "board": "LB-C-W12-W6",
+      "boxes": 27,
+      "errors": []
+    },
+    {
+      "board": "LB-C-W8-W3",
+      "boxes": 26,
+      "errors": []
+    },
+    {
+      "board": "LB-C-W8-W6",
+      "boxes": 26,
+      "errors": []
+    }
+  ],
+  "scope": "Source sequence, character layers, SVG text bounds only. Native art, final facts, location and render held."
+}
