@@ -26,7 +26,7 @@ for p in pages.values():
  assert not p['render_authorized'] and not p['release_eligible']
 def layers(p,i):
  frame=[n for n in E.parse(p['board']).getroot() if n.get('data-layer')=='frame'][i]
- return sorted(n.get('data-layer') for n in frame if n.get('data-layer'))
+ return sorted(n.get('data-layer') for n in frame if len(n.get('data-layer',''))==1)
 assert sorted(sum([layers(pages['LB-A'],i) for i in range(3)],[]))==sorted('JMRCELZWK')
 assert layers(pages['LB-B'],1)==sorted('ZLK')
 tests={}

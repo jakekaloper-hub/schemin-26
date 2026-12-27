@@ -1,0 +1,53 @@
+from pathlib import Path as P
+import re,json,hashlib,statistics as st
+def load(x):return json.loads(P(x+'.json').read_text())
+d=load('contract');m=load('rehearsal');measure=load('measures')
+notes=P('README.md').read_text()
+pages={p['id']:p for p in d['pages']}
+assert not any(d[k] for k in ['selection','render_authorized','release_eligible'])
+assert len(pages)==37 and set(pages)==set(m)==set(measure)
+for k,p in pages.items():
+ s=P('portrait/'+k+'.svg').read_text()
+ assert m[k]['source_sha256']==hashlib.sha256(P(p['board']).read_bytes()).hexdigest()
+ assert all(t in notes for t in p['exact_static_copy'][2:])
+ assert [v['beat_id'] for v in p['shots']]==re.findall('data-beat="(.*?)"',s)
+ assert s.count('<text ')==measure[k]
+ assert 'TBD' not in s and '888.88' not in s
+ for n in ['performance','continuity','light']:assert all(load(n)[k].values())
+for n in (13,14,24,25,28):
+ group=[x for x in m.values() if x['position']==n]
+ assert len({tuple(x['swatches']) for x in group})==1
+ assert len(set(x['time'] for x in group))==1
+for r in d['paths'].values():
+ assert len(r)==30 and sum(len(m[k]['frames']) for k in r)==88
+ assert len({m[k]['family'] for k in r})==5
+ assert ('byars got duckhooked' in str(pages[r[12]]['exact_static_copy']))==r[12].endswith('W12')
+ assert 'semifinal was over' in str(pages[r[23]]['exact_static_copy'])
+ assert 'two who’d lost' in str(pages[r[27]]['exact_static_copy'])
+assert '2018 FINAL · Kardiac Kids 160.69 — Christopher Columbus 153.26' in str(pages['R2-P004'])
+assert '2018 SEMIFINAL' not in notes
+assert 'HIST-POST-2018-FINAL-1' in P('../W16_CORRECTIVE_GATE.md').read_text()
+# Read the season table, exactly two decimal points per score.
+rows=[s for s in P('../studies/SEASON.md').read_text().splitlines() if re.match(r'^\| \d+ \| [WL] ',s)]
+def scores(team):
+ return [tuple(int(a.replace('.','')) for a in re.findall(r'\d+\.\d\d',r.split('|')[team+2])[:2]) for r in rows[:14]]
+h,dck,j,t=map(scores,range(4))
+def win(a):return [x>y for x,y in a]
+assert [sum(win(x)) for x in [h,dck,j,t]]==[10,9,10,8]
+assert [sum(win(x[:5])) for x in [h,dck,j,t]]==[3,2,2,2]
+assert sum(win(j[5:]))==8 and all(win(j[-6:])) and all(win(t[-4:]))
+assert [sum(p for p,q in x) for x in [h,dck,j,t]]==[220029,214662,226171,186454]
+assert [x-y for x,y in [h[5],h[9],j[8],t[5],t[6]]]==[12,8109,610,37,-32]
+assert t[9][0]==8278 and 226171-186454==39717 and 220029-214662==5367
+assert 15220-15180==40
+print('Pass • 37 studies, matched copy and beat order, four neutral paths, color/time parity and historical arithmetic')
+narrative=[9,8,8,9,9,9,8,8,8,8,9,9,9,8,9,8,8,8,8,9,8,8,8,9,8,8,8,9,8,9]
+physical=[8,7,7,6,7,7,6,7,6,6,7,7,7,7,6,7,7,7,6,6,6,7,7,7,7,6,7,6,7,7]
+optics=[7,6,6,7,8,7,6,7,8,7,7,7,8,6,8,7,6,7,7,7,8,7,7,8,6,6,6,8,6,7]
+results=[st.mean(z) for z in (narrative,physical,optics)]
+print(results,st.mean(results))
+table=['|Position|Composition|Story|Physical design|Camera and type|Mean|','|---|---|---:|---:|---:|---:|']
+for i,(a,b,c) in enumerate(zip(narrative,physical,optics),1):
+ k=next(v for v in m if m[v]['position']==i)
+ table.append(f"|{i:03}|{m[k]['family']}|{a}|{b}|{c}|{(a+b+c)/3:.2f}|")
+P('scores.md').write_text('# Summit regrade · preproduction only\n\nThree independent AI groups, four specialist disciplines each. Narrative covers performance, staging, sound and rhythm. Physical design covers morphology, costume, pose and set. Camera and type covers framing, environment, color and technical integration. Each group provides one conservative position score across alternatives, weighted equally. These are judgments of source readiness. No final image score. Nine is the target for each position. The older twelve-column grades in PNG_REVIEW.md use a different grouping and must not be compared as a direct change in mean.\n\n'+'\n'.join(table)+'\n\nMeans · '+', '.join(f'{z:.2f}' for z in results)+f'. Overall {st.mean(results):.2f}/10.\n')

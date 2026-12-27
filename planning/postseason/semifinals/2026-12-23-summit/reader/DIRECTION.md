@@ -1,0 +1,1038 @@
+# Director’s book · The Island Narrows
+One reader. Each study ID retains its original source number. Positions control order. [Review](SUMMIT.md) · [Reader](README.md) · [Light](lighting.md) · [Continuity](continuity.md) · [Inklings](ending.md).
+
+## R2-P001
+
+**P001 · The Island Narrows · 09:30 · Hero** · [Portrait](portrait/R2-P001.svg) · [Shots](boards/R2-P001.svg)
+
+**Acting** · Four individually locked silhouettes in separated Crown and Grove tableaux, equal scale and dignity.
+
+**Physical sound cue** · Breath vapor and mist suggest cold before any contact.
+
+**Silent intent** · Two separate contests will narrow four to two.
+
+**Page turn** · Read left to right from stone to cloth; no favored champion.
+
+**Lens sequence** · 35 mm single full-page tableau, eye-level silhouettes, equal subject scale across detached halves; keep masthead on quiet sky.
+
+**Key light** · 09:30 / detached cover impression: pearl winter sky, separate cool Crown stone key and shaded forest edge; no common skyline.
+
+**Bounce** · Warm reflected stone at left; dull leaf-green fill at right; no cross-light between impressions.
+
+**Surface** · Salt haze as thin depth strata; coarse hewn stone and forest bark, four distinct character silhouettes. No survey or mount claim.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Clean distinct silhouettes, no premature wear.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap.
+
+**Position and contact** · 001A split detached Crown/Grove compositions with four individually reference-bound silhouettes; never a four-person joint location. Neutral poses and equal weight; use separated negative space, no winner lift.
+
+**Witnesses** · If shown, remote separate anonymous protected galleries; no beach principals or physical sightline between venues.
+
+## R2-P002
+
+**P002 · Four Remain · 09:40 · Evidence** · [Portrait](portrait/R2-P002.svg) · [Shots](boards/R2-P002.svg)
+
+**Acting** · Use equal-weight reliefs and records, not imagined historical gestures.
+
+**Physical sound cue** · Quiet graphic rhythm, no crowd implied.
+
+**Silent intent** · The bracket is contingent despite the season narratives.
+
+**Page turn** · From contrasting early records to two unbeaten-run stakes.
+
+**Lens sequence** · 35 mm wide Crown relief → 35 mm independent Grove relief, same perspective scale → orthographic rail graphic, no winner emphasis.
+
+**Key light** · 09:40 / detached Crown relief and Grove relief: same pearl sky, low soft side key per separate view; unresolved bracket is graphic.
+
+**Bounce** · Muted ochre relief edges; forest relief cool moss bounce; bracket neutral paper.
+
+**Surface** · Weathered carved surface with restrained relief only; bracket sharp graphic, no erected plaque or implied journey.
+
+**Wardrobe** · No principal wardrobe; anonymous audience only if necessary.
+
+**Props** · Two candidate venue reliefs and neutral bracket rails/seed plaques only; no carried weapons, official trophy or final marks.
+
+**Position and contact** · 002A/B separate relief views with no implied contestant arrivals; 002C open rails; architecture is candidate, no physical joint anchor.
+
+**Witnesses** · No named audience or beach arrivals.
+
+## R2-P003
+
+**P003 · A Very Merry Eviction · 09:55 · Evidence** · [Portrait](portrait/R2-P003.svg) · [Shots](boards/R2-P003.svg)
+
+**Acting** · Separate preparations: cue sword/belt and putter, then plunger and trident; owner-specific grips.
+
+**Physical sound cue** · Metal set down and fabric drawn taut, implied not heard.
+
+**Silent intent** · Each survivor now has a different problem to solve.
+
+**Page turn** · Quarterfinal receipts give way to intact tools.
+
+**Lens sequence** · 65 mm ledger detail → 50 mm isolated Crown sword/belt and putter prep vignettes → 50 mm separate Grove plunger/trident details. Do not merge rooms.
+
+**Key light** · 09:55 / detached archival ledger + separate gear preparations: diffuse cool daylight, source-specific soft oblique key on each object.
+
+**Bounce** · Paper neutral reflected light; warm leather/stone in Crown inset, cool timber/leaf tint in Grove inset.
+
+**Surface** · Worn receipt paper and exact tools, isolated single-owner object materials; no shared chamber; no printed synthetic scores.
+
+**Wardrobe** · No physical cast in detached historical records; Crown and Grove preparation vignettes keep respective clean wardrobe and armor.
+
+**Props** · 003B isolated sword/belt and putter; 003C isolated plunger/trident. Preserve ownership; no driver, no mixed props, no shared locker.
+
+**Position and contact** · 003A source-only historical results not reenactment, then separate prop detail without assigning new rooms or hands erroneously. No score-based outcome staging.
+
+**Witnesses** · No spectator access to private preparation or simultaneous meeting.
+
+## LB-A
+
+**P004 · Room for Two · 10:05 · Environment** · [Portrait](portrait/LB-A.svg) · [Shots](boards/LB-A.svg)
+
+**Acting** · Whipple notices chair shortage; Jake counts; Babb measures; all eight and companion stay distinct.
+
+**Physical sound cue** · Towel snap, cord tightening, cold surf.
+
+**Silent intent** · Whipple anticipates two newcomers without naming them.
+
+**Page turn** · Hold on two empty chair widths before the red jersey cut.
+
+**Lens sequence** · 28 mm knee-height terrace master → 50 mm across same diagonal → 40 mm profile; no axis flip; cut white towel edge to jersey red. All 8 admissions required.
+
+**Key light** · 10:05 / sheltered Losers Beach terrace, silver sky from open sea side (screen left on master); roof shades background. Gate contingent.
+
+**Bounce** · Pale wet timber bounces softly from below, no artificial rim; open side light on both distinct dogs.
+
+**Surface** · Salt-damp deck, wool/striped towels, wind-creased board, damp measuring cord, red bocce ball; visible paws, four hooves; two empty chair widths.
+
+**Wardrobe** · ObiWan earth-tone linen wrap/board shorts, striped retriever towel; Mud Dogs reed fishing shirt/boonie hat and chain; Chili red western-yoke shirt/swim shorts/straw hat; El Niño storm-blue windbreaker/swim shorts and silver mirrored shades; LLC rolled-sleeve resort linen/tailored swim shorts and tortoiseshell shades; Red olive camp shirt with red leopard-print lining and amber shades; Chins sleeveless charcoal beach hoodie/broad swim silhouette; DK red/gold clipped cape towel above four-legged equine lower body and Arsenal visor. Preserve same eight identity references, body and fit: Mud four-legged blue/orange canine (no hands), retriever separate; Niño water/cloud/lightning humanoid, blue eyes, not flesh; Red red rosetted feline, amber eyes/claws; DK one gorilla torso on four hooves, not gorilla rider; Obi blond, Chins heavyset bearded, Chili rugged bearded, LLC human corporate.
+
+**Props** · Striped towel for retriever; Mud's swamp-green gear tote; Chili's pepper-patch cooler; Niño's cloud-striped boogie board; LLC company chair sling; Red claw-marked paddle cover; Chins hockey-mask chair towel; DK embroidered saddle cooler. One existing emblem per practical item; no owner preference asserted. Repeat base items; add plausible sand/dampness. A: jack, red ball, striped towel; B: measuring cord with Babb and Zeek each securing a distinct end; C: Chins mask-motif towel and DK saddle cooler with two actual empty chair spaces; do not show bookmaker settlement.
+
+**Position and contact** · AA knee-height master: Mud noses jack on four paws, Jake and retriever physically separate; Chili's foot guards ball. AB beach wind, Niño visibly braces board with actual fingers, Babb and Zeek taut cord, feline claws read. AC Chins snaps towel with visible grip/cloth inertia; DK steps on four hooves away from towel, actual two chairs vacant; cloth-edge match cut. No contact between people/animals.
+
+**Witnesses** · Eight verified initial spectators split 3 panels, 3/3/2 owners respectively plus separate dog. Same sheltered terrace; distinct faces and stable personal items. No unverified broadcast.
+
+## R2-P004
+
+**P005 · The Fourth Knock · 10:15 · Hero** · [Portrait](portrait/R2-P004.svg) · [Shots](boards/R2-P004.svg)
+
+**Acting** · Duckhook drags the PURDY 13 jersey cross; Byars answers without approaching until parked.
+
+**Physical sound cue** · Timber scrapes flat stone, then stops.
+
+**Silent intent** · The cross is his grudge, not a body or sacred object transferred.
+
+**Page turn** · Match chair/towel timber geometry to the cross; hold the parked prop.
+
+**Lens sequence** · 65 mm detached receipt details → 35 mm wide fixed opposite entrances, Byars left Duckhook right; hold camera for drag → 35 mm wide parked timber and distinct ascending lanes. Do not cross axis or confuse marker with opponent.
+
+**Key light** · 10:15 / lower processional court + parallel stairs: locked cool silver oblique morning key from camera-left side of established west/east master; detached receipt panel neutral.
+
+**Bounce** · Warm ochre stone bounce under faces, no fabricated lamp or cross cast-shadow at next level; soft gray sky fill.
+
+**Surface** · Rough timber drags on level dry-streaked stone; red PURDY 13 jersey hangs alone. Parked timber at east margin on removable stand; no new fixture cert.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Clean starting state; cross jersey not worn by any contestant.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Cross of Thirteen: one timber cross with red PURDY 13 jersey, verify name in both B and C; no damage or new weapon; remains parked.
+
+**Position and contact** · 004A three source receipts; B Byars enters left on level stone, Duckhook enters right dragging timber with one hand visibly gripping wood and other gripping low putter; camera sees PURDY 13 back. C cross parked at east margin below stair lanes; both ascend separately, no carry upstairs.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P005
+
+**P006 · The Opening Bell · 10:20 · Sequence** · [Portrait](portrait/R2-P005.svg) · [Shots](boards/R2-P005.svg)
+
+**Acting** · Duckhook glances back, catches the sword above the brim, then fully turns and recoils.
+
+**Physical sound cue** · Single dry metal strike, two boot scrapes.
+
+**Silent intent** · Old grievance costs attention, not ownership of the hat.
+
+**Page turn** · Crossed tools echo the earlier timber; let receipt line land on recoil.
+
+**Lens sequence** · 35 mm level wide, feet planted → 50 mm contact profile just above brim, match timber silhouette through angle not VFX → 65 mm tight medium recoil both still readable. Byars left / Duckhook right.
+
+**Key light** · 10:20 / mid-level court: same 10:15 exterior cool silver side key and skin/armor exposure; slight shadow shortening only, no new light.
+
+**Bounce** · Warm stone reflected under white brim; cloak absorbs it; open gray sky on putter steel.
+
+**Surface** · Steel and putter near hat, slight sleeve fold after recoil; no sparks, no jersey duplication; cross and stand remain off-camera below.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Intact hat and cloth at A, sleeve creased by C.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Make a visual echo of timber shape only. Jersey stays offscreen and below. No sparks, fictitious blade effects.
+
+**Position and contact** · 005A angled forward gaze from Duckhook back toward offscreen jersey, shoulders rotate without reversed body, both planted on mid-level court; B distinct wrists grip putter/sword meeting above bucket brim; C recoil separated, fully turned to Byars, no head contact.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P006
+
+**P007 · The Wrong Club, Again · 10:23 · Sequence** · [Portrait](portrait/R2-P006.svg) · [Shots](boards/R2-P006.svg)
+
+**Acting** · Duckhook turns sideways to show leverage; Byars recovers with a planted boot.
+
+**Physical sound cue** · Putter glance rings against armor; torn seam registers muted friction.
+
+**Silent intent** · The unusual weapon has changed the king’s expectations.
+
+**Page turn** · Land on the scuffed plate and seam, not another guard.
+
+**Lens sequence** · 40 mm medium-wide shoulder approach → 50 mm side medium glancing putter contact → 35 mm wide planted recovery, spatial reset on same axis.
+
+**Key light** · 10:23 / same mid-level court and axis; unchanged silver side key / contact direction, no sudden weather.
+
+**Bounce** · Ochre pave bounce, cool sky specular rim on real metal only.
+
+**Surface** · Growing plate scuff and sleeve seam tear; compact shoulder contact and putter against armor; tools clear of bodies, correct grips.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Carry sleeve crease; add seam tear at Duckhook sleeve and localized Byars armor plate scuff only after B.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. One contact at a time; no new blood, bent putter, sword damage or belt displacement.
+
+**Position and contact** · 006A shoulder-to-guard contact, both tools clear of body and contact plane; B controlled putter glance off armored side, exact source and hands visible; C wide Byars catches footing, Duckhook resets, both intact/conscious.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P007
+
+**P008 · Higher Ground · 10:30 · Sequence** · [Portrait](portrait/R2-P007.svg) · [Shots](boards/R2-P007.svg)
+
+**Acting** · Protected gallery spectators lean and check each other; combatants clash on level landing.
+
+**Physical sound cue** · Crowd cloth rustle contrasts with shoulder thud.
+
+**Silent intent** · The spectators share suspense but remain outside the contest.
+
+**Page turn** · Open to height and separate positions; close on askew hat and rumpled cape.
+
+**Lens sequence** · 35 mm wide link and protected-gallery foreground → 50 mm level-center shoulder clash, weapon separation → 35 mm wide reset, no fall or contact on stairs.
+
+**Key light** · 10:30 / physically separate forward ascent and upper landing: same world morning key; apparent screen azimuth may rotate only after new wide re-anchor.
+
+**Bounce** · Warmer upper paving / diffuse sky; balcony is protected, foreground spectator contact independent.
+
+**Surface** · Stone tread wear and safe parapet silhouette; gallery neighbor catches fan by collar without over-edge risk. Hat askew and rumpled cape persist.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Retain seam tear/plate scuff; introduce askew hat and rumpled cloak after B.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Trace tools through transit; no clenched spare/third grip or collision during elevation change.
+
+**Position and contact** · 007A independent forward transit with swords/tools lowered, no contact on stair edge; B both plant feet on level landing before shoulder-to-shoulder clash; C reset and separate, no fall or railing impact.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P008
+
+**P009 · The Price of the Crown · 10:34 · Evidence** · [Portrait](portrait/R2-P008.svg) · [Shots](boards/R2-P008.svg)
+
+**Acting** · Byars makes measured backward step; Duckhook checks his glove and earns space.
+
+**Physical sound cue** · Sole scrape and quiet breath instead of repeated metallic clash.
+
+**Silent intent** · The favorite line and historical margin predict nothing certain.
+
+**Page turn** · Cut from ledger differences to one physical retreat.
+
+**Lens sequence** · 35 mm separated advance → 50 mm medium crossed guard with both grips → 65 mm tight medium backward step and glove check; retain visible cause-and-effect.
+
+**Key light** · 10:34 / upper scoring landing: lock 10:30 key angle/exposure and axis from re-anchor, no winner-coded light.
+
+**Bounce** · Soft warm stone underfill; thin edge on steel/putter only, face and glove legible.
+
+**Surface** · Scuffed armor, torn sleeve, hat askew, glove wear; regular-season differential remains detached graphics on reserved negative space, not prop.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Hat askew, cape rumpled, seam tear, armor scuff retained; glove scuff visible in C.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Free hand checks glove; no unexplained transfer, break or disarm.
+
+**Position and contact** · 008A guard/advance after previous recoil; B crossed guard limbs and separate shafts read through negative space, feet support center of mass; C Byars steps back, Duckhook checks own glove without dropping putter.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P009
+
+**P010 · Four Tenths · 10:36 · Sequence** · [Portrait](portrait/R2-P009.svg) · [Shots](boards/R2-P009.svg)
+
+**Acting** · Both recover from opposing knees independently, neither claiming advantage.
+
+**Physical sound cue** · Two close thuds, ragged breath.
+
+**Silent intent** · Tiny historical margins now rhyme with a visually even stalemate.
+
+**Page turn** · Hold low on one knee apiece before rebuilding vertical silhouettes.
+
+**Lens sequence** · 35 mm side-wide contact → 50 mm low medium opposite knees, both tools readable → 35 mm wide both rise independently; same floor/axis.
+
+**Key light** · 10:36 / same landing: unchanged silver side key; close ground position changes apparent bounce, not time or weather.
+
+**Bounce** · Increased diffuse warm stone bounce at knee height; cool gray sky silhouettes boots.
+
+**Surface** · Dry stone knee dust and original tear/cape wear; no blood or new permanent damage; 0.40 strictly historical overlay.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Carry glove/scuff/cloth wear; add knee dust at B.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Grounded knees/boot soles and tool clearance, no broken weapon or hidden release.
+
+**Position and contact** · 009A lateral shoulder check, both tool shafts clear of knees; B opposite knees contact flat stone and are visible, separate from one another; C each rises independently before wide reset; no cloned figures.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P010
+
+**P011 · The Last Landing · 10:43 · Hero** · [Portrait](portrait/R2-P010.svg) · [Shots](boards/R2-P010.svg)
+
+**Acting** · Byars holds the low bind; Duckhook focuses on the seat, gaze past blade toward crest.
+
+**Physical sound cue** · Tight tool friction and sparse dialogue.
+
+**Silent intent** · Attention is not the same as advancement.
+
+**Page turn** · Forward approach to crest, then let the seat line close the page.
+
+**Lens sequence** · 35 mm forward approaches separately → 50 mm low medium bind on level crest, heads/grips/feet within frame → 35 mm wide release/reset. No contact in transit.
+
+**Key light** · 10:43 / crest forward approach through candidate gate: same 10:36 morning sky; re-establish wide; open sky raises fill slightly at crest.
+
+**Bounce** · Retain ochre stone underfill, colder sky on crest side; no gate lantern introduced.
+
+**Surface** · Tread wear and wind-exposed stone crest; keep scuffs, tear, askew brim and cape consistent. Gate form candidate only.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Knee dust and all prior wear retained; cloth damp from cold mist only.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Belt firmly fastened; no score claim or cross/stair replacement.
+
+**Position and contact** · 010A split approaches along approved-candidate gate path, no contact transit; B crest level with feet planted, lower angle two visible grips and bind, independent bodies; C release and reset, fatigue shared.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P011
+
+**P012 · Silent Night, No Peace · 10:45 · Environment** · [Portrait](portrait/R2-P011.svg) · [Shots](boards/R2-P011.svg)
+
+**Acting** · Two tired grips in one composition; separate bodies after mutual contact, neither drooping as loser.
+
+**Physical sound cue** · Visible breaths, audience quiet, one shoulder check.
+
+**Silent intent** · Both remain able to win on either branch.
+
+**Page turn** · Compress scale to grips, widen into neutral exhausted stance.
+
+**Lens sequence** · 65 mm single simultaneous two-grip composition (not fourth shot) → 50 mm medium side shoulder collision, clear tools → 35 mm wide planted distance, neutral stances.
+
+**Key light** · 10:45 / crest court: unchanged morning key despite Silent Night title; lower camera exposure only locally for steel/grip close detail.
+
+**Bounce** · Warm stone fill below hands with gray sky on cold breath, no added sparks/frost.
+
+**Surface** · Scuffed gloves, creased cloak, retained tear and dust; visible thin breath by both, no magical breath or new debris.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Scuffed gloves, creased cloak, torn sleeve, askew bucket hat, knee dust and breath persist.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Same final neutral stance feeds both branch alternatives; no defeated pose before branch gate.
+
+**Position and contact** · 011A one composed detail showing both real attached hands/gloves with own grip; no detached-floating hand; B one guarded mutual shoulder check, shafts away from faces; C distinct wide equal reset, both upright.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P012-W8
+
+**P013 · The Fourth Knock · 10:46 · Hero** · [Portrait](portrait/R2-P012-W8.svg) · [Shots](boards/R2-P012-W8.svg)
+
+**Acting** · Byars advances and lowers sword after Duckhook loses putter; duck remains conscious seated.
+
+**Physical sound cue** · Putter clack on flat stone, then silence.
+
+**Silent intent** · The king survives another challenge without being crowned anew.
+
+**Page turn** · Reprise cross/title as denial; hold space around seated loser.
+
+**Lens sequence** · 35 mm wide neutral start → 50 mm compact contact with putter released onto visible stone after recoil; 40 mm conscious seated Duckhook, both tool locations legible. Both branches identical camera height/axis/tonal range; activation after certified outcome only.
+
+**Key light** · 10:46 / same crest reset as previous page and alternate branch: exactly same morning silver key, fill, highlights and exposure.
+
+**Bounce** · Identical warm stone bounce; no spotlight/halo applied to certified winner.
+
+**Surface** · Same accumulated costume wear and safe floor; tool release is explicit, no clipping, no new weather/injury.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. All prior wear; Duckhook hat intact/askew, Byars belt fixed.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Putter ends beside Duckhook on level stone, sword lowered in Byars' hand, belt remains worn. Conditional only.
+
+**Position and contact** · 012W8A same neutral axis/reset as W12; B Byars advances, compact sword-to-putter contact, Duckhook releases grip visibly; C Duckhook conscious seated, hand open, Byars upright steps clear.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P012-W12
+
+**P013 · The Door Opens · 10:46 · Hero** · [Portrait](portrait/R2-P012-W12.svg) · [Shots](boards/R2-P012-W12.svg)
+
+**Acting** · Byars sits and nods; Duckhook points and laughs with free hand, putter lowered; belt intact.
+
+**Physical sound cue** · Warm short laugh, sword set on stone; no jeering.
+
+**Silent intent** · A narrow old loss has become a friendly reversal.
+
+**Page turn** · Pause on nod before exact lower-case line; no extra panel.
+
+**Lens sequence** · 35 mm wide neutral start → 50 mm putter checks sword aside, Byars lowers and releases own weapon; 40 mm seated Byars friendly nod and Duckhook open-bill laugh/one free pointing hand, belt fixed. Both branches identical camera height/axis/tonal range; activation after certified outcome only.
+
+**Key light** · 10:46 / same crest reset as previous page and alternate branch: exactly same morning silver key, fill, highlights and exposure.
+
+**Bounce** · Identical warm stone bounce; no spotlight/halo applied to certified winner.
+
+**Surface** · Same accumulated costume wear and safe floor; tool release is explicit, no clipping, no new weather/injury.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. All prior wear retained; no belt transfer; Duckhook green vest, bucket brim and bill identifiable.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Show one grounded sword beside Byars and one putter in Duckhook grip, belt fixed, no triumphant belt steal. Mockery fictional/conditional.
+
+**Position and contact** · 012W12A same neutral start; B putter redirects blade, Byars bends one knee then opens own grip/release sword onto stone; C Byars seated, alert nod, Duckhook laughs with open orange bill and points with free INDEX finger, putter lowered in opposite anatomically connected hand.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P013-W8
+
+**P014 · Crown Result · 10:50 · Evidence** · [Portrait](portrait/R2-P013-W8.svg) · [Shots](boards/R2-P013-W8.svg)
+
+**Acting** · Byars takes half-step back; Duckhook can recover his own putter and dignity.
+
+**Physical sound cue** · Held breath, weapon settled; detached score panel remains quiet.
+
+**Silent intent** · Advancement changes, ownership and personhood do not.
+
+**Page turn** · Cut from private consequence to verified two-decimal result.
+
+**Lens sequence** · 35 mm wide half-step gives space → 50 mm detached seated loser, retain gear → 35 mm architecture result board only, protected spectators; no approved recovery-route implication.
+
+**Key light** · 10:50 / crest aftermath and separate result court editorial view: inherited silver key; no new location entered by contestants.
+
+**Bounce** · Same warm stone fill on both principals; detached scoreboard gets neutral reflected daylight, no emissive tech implied.
+
+**Surface** · Wear/scuffs and own gear preserved; Duckhook straightens brim; conscious recovery on original level surface. Reversible result board held.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Prior scuffs/crease/knee dust unchanged; Duckhook seated, Byars belt intact.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Sword lowered, putter on flat stone beside its owner. Scoreboard reversible stone/wood candidate only, certified labels, no prefill.
+
+**Position and contact** · 013W8A half-step winner back to neutral distance; B conscious seated Duckhook and own gear remain visibly on crest; escorted recovery alternate strictly held. C separate result-court angle no principal.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## R2-P013-W12
+
+**P014 · Crown Result · 10:50 · Evidence** · [Portrait](portrait/R2-P013-W12.svg) · [Shots](boards/R2-P013-W12.svg)
+
+**Acting** · Duckhook lowers hand; Byars visibly retains belt and sword while recovering.
+
+**Physical sound cue** · Release of laughter into calm, cloth settling.
+
+**Silent intent** · The berth changes hands; the belt does not.
+
+**Page turn** · Keep belt in frame before detached scoreboard.
+
+**Lens sequence** · 35 mm wide half-step gives space → 50 mm detached seated loser, retain gear → 35 mm architecture result board only, protected spectators; no approved recovery-route implication.
+
+**Key light** · 10:50 / crest aftermath and separate result court editorial view: inherited silver key; no new location entered by contestants.
+
+**Bounce** · Same warm stone fill on both principals; detached scoreboard gets neutral reflected daylight, no emissive tech implied.
+
+**Surface** · Wear/scuffs and own gear preserved; Byars checks belt by touch; conscious recovery on original level surface. Reversible result board held.
+
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Prior wear, Byars hood intact/gold eyes/belt retained; Duckhook no new damage.
+
+**Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Own sword in Byars custody, own putter in Duckhook hand. Scoreboard and recovery route held until separately approved.
+
+**Position and contact** · 013W12A winner has putter lowered and pointing arm down, half-step away; B conscious Byars seated and blade beside him, no beach wardrobe/arrival yet; C separate public result-court view.
+
+**Witnesses** · Crown anonymous residents remain behind distinct FLANK_GALLERY/PUBLIC_ARCADE barriers (only RESULT_COURT for the board). Wool, scarves, hoods, localized owner colors, distinct silhouettes; no named beach resident or action-lane entry.
+
+## LB-B
+
+**P015 · The Look Book · 14:55 · Evidence** · [Portrait](portrait/LB-B.svg) · [Shots](boards/LB-B.svg)
+
+**Acting** · Look pins cord with one finger, Babb keeps other end, Zeek tilts shades; hold eye contact.
+
+**Physical sound cue** · Pencil or paper scrape, damp cord, pause before Which time.
+
+**Silent intent** · The same listed picks have different prices, with no asserted explanation.
+
+**Page turn** · Verified two price fields legible; match cord diagonal to standard seam.
+
+**Lens sequence** · 65 mm table-height cord-to-ledger → 35 mm unobstructed side master, 4 hooves in frame → 85 mm overhead slip, shared legs once, unequal price ticks only; cut diagonal cord to standard seam.
+
+**Key light** · 14:55 / common tavern editorial intercut after Crown result; cool window stripe from exterior, fixed across all three clips; warm reflected interior tone, not invented lamp.
+
+**Bounce** · Wood/paper warm diffuse bounce, wet cord silver specular; shadows retain readability, hooves shaded but distinct.
+
+**Surface** · Damp measuring cord, rolled cuff, paper ledger, static portable Look Book slip; no visible private identities or amounts; approved tavern gate.
+
+**Wardrobe** · Babb same rolled linen/tortoiseshell shades, Look clipped red/gold cape towel, visor, one black gorilla body/two arms on four equine legs/hooves; Zeek olive shirt/red lining/amber shades, claws and rosettes. Preserve damp cuffs from LB-A only.
+
+**Props** · Damp measuring cord carried into common tavern; Babb holds one end, Look pins taut cord with one attached finger, Zeek adjusts glasses with claws; paper ledger and two identical Heist entries with shared legs shown once. No bettor names, prices, cash, settlement, device, fresh lines or live feed.
+
+**Position and contact** · BA 65mm close table with cuff/cord, mark moisture/light; BB 35mm side master, four DK hooves grounded, fingertip contacts cord actual surface and Babb's other end traceable; Zeek identifies without posture distortion. BC 85mm overhead ledger cropped appropriately; match cord with later cloth seam, not route or physics.
+
+**Witnesses** · Exactly Babb/Look/Zeek, no new bartender/anonymous viewers needed; others offscreen, no beach finalist.
+
+## R2-P014
+
+**P016 · The Stolen Christmas Standard · 15:20 · Hero** · [Portrait](portrait/R2-P014.svg) · [Shots](boards/R2-P014.svg)
+
+**Acting** · Hollingshead tests plunger grip; Pitts gives three independent looks with one upright body.
+
+**Physical sound cue** · Cloth flutter in canopy, winter breath.
+
+**Silent intent** · Both past losing seasons have led to an equal start.
+
+**Page turn** · Deep forest opens to the unclaimed standard.
+
+**Lens sequence** · 35 mm wide outer court establish → 50 mm medium Slob tests plunger → 50 mm medium Pitts checks space, all three heads and hands readable, eyelines matched.
+
+**Key light** · 15:20 / Grove outer standard court: low cool western daylight filtered through canopy; use same global late-day direction throughout Grove, west/left Slob and east/right Pitts in master.
+
+**Bounce** · Muted green canopy fill, faint amber ground bounce on plunger and trident; red/navy readable without overpowering emerald.
+
+**Surface** · Damp bark, grass, cloth seam, separated canopy ring audience; three heads each read in silhouette, one torso; no night lighting.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Both initially pristine; exact garment silhouettes and separate three eye-lines.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Daggers remain sheathed; no neutral-marker possession.
+
+**Position and contact** · 014A opposing west/left Jordan and east/right Pitts, canopy and standards beyond, visible paired feet; B Jordan tests golden plunger with real grip; C Pitts three heads independently scan space and one torso carries upright trident.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P015
+
+**P017 · The Margin · 15:27 · Evidence** · [Portrait](portrait/R2-P015.svg) · [Shots](boards/R2-P015.svg)
+
+**Acting** · Pitts lowers eyeline to his own neutral marker; Hollingshead studies his own route.
+
+**Physical sound cue** · Boots on damp earth, restrained cloth motion.
+
+**Silent intent** · Regular-season advantage cannot decide the next contest.
+
+**Page turn** · Keep season and matchup differences distinct; angle becomes route not shortcut.
+
+**Lens sequence** · 65 mm detached ledger → 50 mm two equivalent marker medium views → 35 mm wide separate forward lanes, axis locked, no shortcuts.
+
+**Key light** · 15:27 / route marker sequence: same Grove canopy key; neutral historical ledger is detached, identical lane face illumination.
+
+**Bounce** · Equal soft moss and earthen bounce on both lanes; prevent visual preference/favorite spotlight.
+
+**Surface** · Textured generic marker material; no hidden marker or unapproved object placement. Receipts legible and historic.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Pristine until later contact; gear stable.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Markers equal; no foreshortened cheating, no marker held.
+
+**Position and contact** · 015A historic ledger detached, no obsolete character in reenactment; B equivalent neutral route markers and equal start/lighting; C advance through distinct lanes with tools secured and no physical contact.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P016
+
+**P018 · The First Clash · 15:33 · Sequence** · [Portrait](portrait/R2-P016.svg) · [Shots](boards/R2-P016.svg)
+
+**Acting** · Two planted profiles engage shaft to shaft; keep tool points outside faces.
+
+**Physical sound cue** · First dry shaft contact then recoil, damp hem flick.
+
+**Silent intent** · Both retain tools and options after first contact.
+
+**Page turn** · Master wide defines reach; consequence detail shows new wear.
+
+**Lens sequence** · 35 mm wide level terrace → 50 mm medium shaft-on-shaft meet, both hands visible → 65 mm tight medium recoil with retained tools. Reverse axis only on future establishing wide.
+
+**Key light** · 15:33 / sheltered marker terrace: same low afternoon sky direction; canopy occlusion softens key but retain spatial direction established in wide.
+
+**Bounce** · Damp warm leaf litter underfill; muted olive reflected color; controlled gold-metal specular.
+
+**Surface** · Planted boots, clear shaft lengths, modest dust/damp hem after recoil. Trident points clear; tactile material not animated sparks.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Pristine in A, dust and damp hem splashes after contact C.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. No dangerous prongs near head, no false third hand or strike sparks.
+
+**Position and contact** · 016A fully planted level terrace stance before contact; B plunger shaft meets trident shaft BELOW prongs, wrists and handle spacing clear; C both recoil along opposite vectors while retaining tools.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P017
+
+**P019 · Close the Distance · 15:36 · Sequence** · [Portrait](portrait/R2-P017.svg) · [Shots](boards/R2-P017.svg)
+
+**Acting** · Pitts closes with upper-arm/shoulder check; Hollingshead shows controlled knee drop and secure plunger.
+
+**Physical sound cue** · Single shoulder thud, knee presses wet soil.
+
+**Silent intent** · Pitts has made Hollingshead work, not ended the contest.
+
+**Page turn** · End on planted foot and muddy knee, not another frontal guard.
+
+**Lens sequence** · 50 mm medium already separated → 50 mm side medium shoulder/upper-arm contact, hand control → 65 mm close consequence low knee, Pitts resets in frame; same axis.
+
+**Key light** · 15:36 / same terrace, same key and shadow edge from 15:33; no new light over leaning figures.
+
+**Bounce** · Moss fill and damp ground bounce; mud near knees darker and less reflective, no unmotivated wet bloom.
+
+**Surface** · Slob knee/hem mud begins, plunger in hand; shoulder contact upper arm only, no head contact; trident stays outward.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Retain dust/damp splashes; add mud on Jordan knee/hem at C.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Show knee contact weight transfer and free hand independent of retained shaft, no trident face contact.
+
+**Position and contact** · 017A separate grips/stagger wide stance; B Pitts shoulder presses Jordan upper arm on level flat protected terrace, trident held outward; C Jordan plants one knee and holds plunger, Pitts backs away to reset.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P018
+
+**P020 · The Return · 15:38 · Sequence** · [Portrait](portrait/R2-P018.svg) · [Shots](boards/R2-P018.svg)
+
+**Acting** · Hollingshead plants free palm and rises; Pitts gives space and takes recovery step after plate scuff.
+
+**Physical sound cue** · Soil shifts, armor scrape, breath.
+
+**Silent intent** · Hollingshead’s season comeback becomes a physical return.
+
+**Page turn** · Low hand detail rises into marked armor; preserve scuff.
+
+**Lens sequence** · 50 mm ground-level rise → 50 mm side medium shaft crossing then separated shoulder-to-armor → 35 mm medium-wide recovery step and retained tools.
+
+**Key light** · 15:38 / terrace: late daylight direction and exposure matched to P017, local rise changes ground reflection only.
+
+**Bounce** · Warm earthen upfill on Slob palm/mud, cool sky rim along trident; Pitts armor scuff diffuse, not spark.
+
+**Surface** · Persistent muddy knee/hem, hand planted then upright, breastplate and gauntlet newly scuffed; correct two hands/body mass.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Jordan muddy knee/hem remains; add scuff to Pitts armor/gauntlet after contact.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. On ground in A, hand/arm/palm supports body and no tool collision; preserve scuff and mud.
+
+**Position and contact** · 018A low-angle Jordan presses free support palm on ground then rises, other hand holds plunger, Pitts waits clear. B shaft cross and controlled shoulder against armored torso with separated tools; C Pitts takes one recovery step, both grips retained.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P019
+
+**P021 · Three Against One · 15:41 · Hero** · [Portrait](portrait/R2-P019.svg) · [Shots](boards/R2-P019.svg)
+
+**Acting** · Pitts’s outer heads track grip and feet, center tracks opponent; one trident held by one body.
+
+**Physical sound cue** · Three distinct neck motions; shaft scrape and boot skid.
+
+**Silent intent** · Three perspectives are one coordinated competitor, not three fighters.
+
+**Page turn** · Use readable asymmetric eyelines before sideways redirection.
+
+**Lens sequence** · 50 mm frontal medium all three heads/one grip → 50 mm profile redirect on same established side → 35 mm wide sideways brace and separated reset.
+
+**Key light** · 15:41 / same terrace: stable key through canopy, modest cool sky contrast only, no extra head lights.
+
+**Bounce** · Consistent moss bounce traces distinct necks with physical occlusion; avoid luminous duplicate heads.
+
+**Surface** · One shared torso, two arms, legs, three separately articulated necks, armor scuff and Slob mud intact; silhouette exact trident.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Mud on Jordan knee/hem; Pitts breastplate/gauntlet scuff; all earlier dust.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. No cloned heads or extra arms; no swapped tools; neutral marker remains out of reach.
+
+**Position and contact** · 019A three distinguishable eyes/head orientations on one neck assembly/torso; B trident SHAFT redirects plunger shaft, Jordan's momentum carries sideways without point contact; C wide Jordan bends knee/feet planted and Pitts holds distance.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P020
+
+**P022 · The Last Standard · 15:49 · Sequence** · [Portrait](portrait/R2-P020.svg) · [Shots](boards/R2-P020.svg)
+
+**Acting** · Both complete distinct routes before contact; Hollingshead looks at cloth, Pitts notices.
+
+**Physical sound cue** · Wind in cloth, then one grounded check.
+
+**Silent intent** · The objective is visible but belongs to neither.
+
+**Page turn** · Reopen clearing wide with untouched marker; reclose on recoil.
+
+**Lens sequence** · 35 mm wide single-link move then level re-anchor (one shot) → 50 mm medium parry after arrival → 50 mm low medium shoulder-check and recoil, feet clear of marker.
+
+**Key light** · 15:49 / transition to standard clearing: lower afternoon key same global direction, opening canopy reveals more cool sky within re-anchored clearing master.
+
+**Bounce** · Slightly stronger slate sky fill, muted warm leaf-stone bounce; neutral standard not spotlighted.
+
+**Surface** · Single source forward link; damp leaf litter and level clearing, untouched seam/cloth, no new architecture; accumulated wear consistent.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Keep mud/scuff/dust through transit; no invented injury.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Marker visible beyond both figures, neither touches cloth or standard.
+
+**Position and contact** · 020A advance over single source link separately, tools at rest; re-anchor same level clearing before B parry; C checked shoulders/recoil, feet safely outside neutral marker. Do not fight on roots/lane/partition.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P021
+
+**P023 · The Weight of Winter · 15:53 · Environment** · [Portrait](portrait/R2-P021.svg) · [Shots](boards/R2-P021.svg)
+
+**Acting** · Hollingshead shakes grip mud; Pitts arrests three heads over one exhausted torso; reset neutral.
+
+**Physical sound cue** · Cloth snap and heavy breath now dominate.
+
+**Silent intent** · Both winning paths remain credible.
+
+**Page turn** · Make the spectator hush and exhaustion visible; end equidistant from cloth.
+
+**Lens sequence** · 35 mm wide replant and marker distance → 50 mm low medium short bind and stop → 40 mm tight wide both upright breathing, no defeated pose.
+
+**Key light** · 15:53 / clearing: stable pre-dusk cool sky and residual soft west side key; four-minute shift only, no dusk discontinuity.
+
+**Bounce** · Low muted amber ground bounce, gray sky on breath and metal, no decorative practical lights.
+
+**Surface** · Neutral untouched standard in background, intact shafts; existing mud/scuffs only. Distinct breath but no impossible fog.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Cold exhaustion, breathing, prior wear and damage retained; no sudden gore.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Both retain tools and marker remains neutral. Identical final neutral stance to both P022 branches.
+
+**Position and contact** · 021A wide separation/feet; B short shaft bind with two distinct grips, no disarm; C reset equally upright with trident/plunger and three heads clear.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P022-W3
+
+**P024 · The Points King · 15:55 · Hero** · [Portrait](portrait/R2-P022-W3.svg) · [Shots](boards/R2-P022-W3.svg)
+
+**Acting** · Hollingshead redirects with leverage, rises and alone raises marker; Pitts seated conscious, trident secure.
+
+**Physical sound cue** · Plunger shaft check, cloth lifts; no victory thunder.
+
+**Silent intent** · Points king claims this contest, not yet the title.
+
+**Page turn** · Low grounded pressure to upright cloth silhouette.
+
+**Lens sequence** · 50 mm medium shaft redirect then grounded shoulder contact → 35 mm wide conscious seated opponent and upright reach after tools down → 40 mm medium-wide selected winner raises standard, opponent recovers visible at distance.
+
+**Key light** · 15:55 / clearing: exactly same key/bounce intensity and orientation as prior reset and reciprocal winner branch, no celebratory re-light.
+
+**Bounce** · Fixed cool sky/leaf bounce; cloth softly backlit in both variants, not emissive.
+
+**Surface** · Retain mud/scuff and physical standard grip; Slob rests plunger before reach; Pitts remains conscious seated, trident rests. No prop clipping or extra hands. Certify outcome before activation.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Retain mud and armor scuff; Pitts seated conscious, Jordan upright.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Both tools rest on stone before cloth pickup. No simultaneous two-handed weapon and banner, no new crown. Conditional.
+
+**Position and contact** · 022W3A Jordan redirects trident shaft/controlled shoulder contact; B Pitts sits at distance with trident grounded and Jordan grounds his plunger; C Jordan only raises neutral cloth with anatomically attached hands, Pitts at distance.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P022-W6
+
+**P024 · The Threefold Verdict · 15:55 · Hero** · [Portrait](portrait/R2-P022-W6.svg) · [Shots](boards/R2-P022-W6.svg)
+
+**Acting** · Pitts anticipates the approach with three eyelines, one body checks; then personally raises marker.
+
+**Physical sound cue** · Shaft deflects, cloth lifts; three heads settle.
+
+**Silent intent** · The underdog has won this result; three heads share one victory.
+
+**Page turn** · From divided head attention to shared upward gaze as marker lifts.
+
+**Lens sequence** · 50 mm medium shaft redirect then grounded shoulder contact → 35 mm wide conscious seated opponent and upright reach after tools down → 40 mm medium-wide selected winner raises standard, opponent recovers visible at distance.
+
+**Key light** · 15:55 / clearing: exactly same key/bounce intensity and orientation as prior reset and reciprocal winner branch, no celebratory re-light.
+
+**Bounce** · Fixed cool sky/leaf bounce; cloth softly backlit in both variants, not emissive.
+
+**Surface** · Retain mud/scuff and physical standard grip; Pitts rests trident before heads converge and reach; Slob seated conscious, plunger secure. No prop clipping or extra hands. Certify outcome before activation.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Retain mud/scuff and prior damage; Jordan seated conscious, Pitts upright bipedal.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Both tools grounded before cloth lift, sheathed daggers untouched, no extra limbs. Conditional.
+
+**Position and contact** · 022W6A shaft redirection and grounded shoulder; B Jordan seated with plunger secure/resting; Pitts rises on two feet and sets trident down; C Pitts only raises marker with real hands, one torso/three distinct heads.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P023-W3
+
+**P025 · Grove Result · 16:02 · Evidence** · [Portrait](portrait/R2-P023-W3.svg) · [Shots](boards/R2-P023-W3.svg)
+
+**Acting** · Hollingshead remains beside marker with own tool; Pitts conscious and recovering, all heads readable.
+
+**Physical sound cue** · Wind eases; detached scoreboard is quiet.
+
+**Silent intent** · Historical comeback earns a finalist place, not a championship.
+
+**Page turn** · Cut cloth to exact result, no transfer of trident.
+
+**Lens sequence** · 35 mm wide winner/standard and loser distance → 50 mm detached seated recovery, gear visible → 35 mm architectural result board separate protected spectators, no contestants.
+
+**Key light** · 16:02 / clearing aftermath and separate result glade: same residual side key, very gradual cooler sky after 7 minutes; no special winner light.
+
+**Bounce** · Slate sky and leaf ground fill; score board neutral legibility, no glowing screen or new installed fixture.
+
+**Surface** · Raised flag and gear retained; All three Pitts heads track cloth below; loser conscious with wear. Detached recovery bay alternative held.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Prior wear unchanged, Pitts seated; Jordan victor retains costume.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Conditional result board exact certified source, no invented score or new permanent furniture.
+
+**Position and contact** · 023W3A winner beside neutral standard, retrieve plunger only after release/clear placement of cloth; B loser conscious in clearing, trident retained with him, escorted recovery alternate held; C public board only.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P023-W6
+
+**P025 · Grove Result · 16:02 · Evidence** · [Portrait](portrait/R2-P023-W6.svg) · [Shots](boards/R2-P023-W6.svg)
+
+**Acting** · Pitts holds marker with one body; Hollingshead retains plunger and lifts chin in recovery.
+
+**Physical sound cue** · One rustle of cloth, rest still.
+
+**Silent intent** · The former 1–13 campaign does not define the finalist.
+
+**Page turn** · Cut from three coordinated eyelines to exact certified result.
+
+**Lens sequence** · 35 mm wide winner/standard and loser distance → 50 mm detached seated recovery, gear visible → 35 mm architectural result board separate protected spectators, no contestants.
+
+**Key light** · 16:02 / clearing aftermath and separate result glade: same residual side key, very gradual cooler sky after 7 minutes; no special winner light.
+
+**Bounce** · Slate sky and leaf ground fill; score board neutral legibility, no glowing screen or new installed fixture.
+
+**Surface** · Raised flag and gear retained; cloth briefly reflects in Hollingshead shades; loser conscious with wear. Detached recovery bay alternative held.
+
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Prior wear unchanged, Jordan seated; Pitts victor stays single bipedal body.
+
+**Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Conditional same 2-decimal scoreboard template as W3; no source or custody assumption.
+
+**Position and contact** · 023W6A winner beside neutral standard, retrieve trident only once cloth released/secure; B loser conscious within clearing with own plunger; C public board separately, recovery alternate held.
+
+**Witnesses** · Grove anonymous residents remain behind STONE_SPECTATOR_PATH/CANOPY_RING boundaries (RESULT_GLADE for board). Separate Crown cohort; winter wraps, different gestures, no named beach resident or on-route camera assumption.
+
+## R2-P024
+
+**P026 · The Christmas Silence · 16:15 · Aftermath** · [Portrait](portrait/R2-P024.svg) · [Shots](boards/R2-P024.svg)
+
+**Acting** · Gallery disputants point toward separate courts; Look remains only in detached narration.
+
+**Physical sound cue** · Muted gallery murmur, pencil held above paper.
+
+**Silent intent** · The game and the spread are not the same result.
+
+**Page turn** · Victory names yield to the unanswered margin.
+
+**Lens sequence** · 35 mm wide anonymous Crown spectators → 35 mm wide separate Grove spectators → 65 mm neutral official ledger detail; never imply geographic adjacency.
+
+**Key light** · 16:15 / two detached gallery reactions under late diffuse indigo sky: separate Crown and Grove cuts, light orientation per each prior master; detached ledger neutral.
+
+**Bounce** · Stone soft neutral fill in Crown; moss-soft fill in Grove; no added fixtures or shared air.
+
+**Surface** · Cold stone and canopy railing textures only from accepted candidate features; crowd protected; no principals, no mounted trace.
+
+**Wardrobe** · Distinct anonymous protected audiences in practical layered wool/linen/leather, varied weathered hoods/scarves, nobody in principal costumes.
+
+**Props** · Civic detached institutional ledger only; no new permanent plate or cloth mounted; no broadcast devices.
+
+**Position and contact** · 024A Crown gallery, 024B separate Grove canopy ring, not side-by-side in physical location; 024C detached closed/held ledger; match cold breath with individually staged reactions; no championship outcome implied.
+
+**Witnesses** · Only anonymous audience in protected locality; no named eight regulars shown on terraces or standing across either principal lane.
+
+## R2-P025
+
+**P027 · Ten Out, Two In · 16:25 · Evidence** · [Portrait](portrait/R2-P025.svg) · [Shots](boards/R2-P025.svg)
+
+**Acting** · Let the accumulating ink and names carry the absence of ten bodies.
+
+**Physical sound cue** · Implied nib scratch; no crowd sound.
+
+**Silent intent** · Eliminated is a bracket status, not an arrival claim.
+
+**Page turn** · Five names, then three, then two; pause on the pair.
+
+**Lens sequence** · Orthographic graphic five original eliminations → three quarterfinal loser lines → two confirmed semifinal losers; type priority and protected margin.
+
+**Key light** · 16:25 / detached editorial ledger: no physical lighting event or depicted admission; indigo graphic field with neutral warm paper.
+
+**Bounce** · None spatial; restrained ivory/ochre type against dark slate.
+
+**Surface** · Paper/faint rule motifs only; exact five plus three plus two labels, no figures or unauthorized monument.
+
+**Wardrobe** · No cast; graphic labels only.
+
+**Props** · Five initial plus three quarterfinal eliminated labels, then two certified semifinal loser labels; not an arrival manifest or title trophy.
+
+**Position and contact** · 025A/B/C label progression; preserve five+three+conditional two and distinguish elimination from consolations/actual travel. Never draw ten people before subsequent admission.
+
+**Witnesses** · No figures, no named spectator travel; blank unresolved slots and certified data only.
+
+## LB-C-W8-W3
+
+**P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W8-W3.svg) · [Shots](boards/LB-C-W8-W3.svg)
+
+**Acting** · Duckhook studies the deck slope; Pitts divides three head eyelines; Whipple makes room.
+
+**Physical sound cue** · Chair feet scrape, surf, close book thump.
+
+**Silent intent** · The two newcomers are welcomed, not judged.
+
+**Page turn** · Return to the opening terrace angle; cut the chair backs to rails.
+
+**Lens sequence** · 50 mm first separately cleared arrival, retain sightline → 40 mm second independent arrival, no travel sequence implied → 28 mm reverse of morning master, both standing beside two empty seats, cut chair backs to rails. Keep both admissions gating.
+
+**Key light** · 16:30 / sheltered terrace after both independent certified check-ins: dusk cooling on the SAME open-sea side as LB-A, reverse camera screen direction from same world key; preserve shaded terrace.
+
+**Bounce** · Cool slate bounce off wet deck; small residual warm timber bounce (not invented flame/lamp), equal newcomers exposure.
+
+**Surface** · Wet boards, wind on towels; Duckhook: white brim, orange bill, holly towel, marker; Pitts: three distinct necks, one torso, held rock parasol and green suncloth. Exact registered attire, 8 existing plus 2 newcomers, two chairs, separate reception only.
+
+**Wardrobe** · ObiWan earth-tone linen wrap/board shorts, striped retriever towel; Mud Dogs reed fishing shirt/boonie hat and chain; Chili red western-yoke shirt/swim shorts/straw hat; El Niño storm-blue windbreaker/swim shorts and silver mirrored shades; LLC rolled-sleeve resort linen/tailored swim shorts and tortoiseshell shades; Red olive camp shirt with red leopard-print lining and amber shades; Chins sleeveless charcoal beach hoodie/broad swim silhouette; DK red/gold clipped cape towel above four-legged equine lower body and Arsenal visor. Preserve same eight identity references, body and fit: Mud four-legged blue/orange canine (no hands), retriever separate; Niño water/cloud/lightning humanoid, blue eyes, not flesh; Red red rosetted feline, amber eyes/claws; DK one gorilla torso on four hooves, not gorilla rider; Obi blond, Chins heavyset bearded, Chili rugged bearded, LLC human corporate. White bucket hat, relaxed golf-resort swimwear, holly-stitched putter towel, own floating ball marker; white duck anatomy and orange bill remain, no golf weapons inserted at beach. Dark emerald gold-trimmed waist suncloth, rock-patterned parasol; exactly three distinct serpent heads/necks on one bipedal torso, two humanoid arms/hands and two legs/feet, no coil.
+
+**Props** · Striped towel for retriever; Mud's swamp-green gear tote; Chili's pepper-patch cooler; Niño's cloud-striped boogie board; LLC company chair sling; Red claw-marked paddle cover; Chins hockey-mask chair towel; DK embroidered saddle cooler. One existing emblem per practical item; no owner preference asserted. Repeat base items; add plausible sand/dampness. Arrival A: own towel/marker remain with him. Arrival B: rock-patterned parasol anchored in a single hand, not floating. C: Whipple slides two chairs with hands contacting chair backs; Look closes ledger with attached palm; Babb and Zeek retain cord continuity. No arena weapons in beach frame, no substitution of belt.
+
+**Position and contact** · LB-C-W8-W3A 50mm after separate shore reception and check-in: Duckhook waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Pitts, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb repeats measuring action, no crowded hand clones. Cut two chair backs to abstract bracket rails.
+
+**Witnesses** · Exactly eight regular owner IDs plus ONLY Duckhook and Pitts after their defeats are certified AND admission/check-in separately established; other two finalists absent. If unresolved or route/arrival not approved, HOLD the LB-C image, use no inferred arrival. No direct broadcast or on-site arena access.
+
+## LB-C-W8-W6
+
+**P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W8-W6.svg) · [Shots](boards/LB-C-W8-W6.svg)
+
+**Acting** · Duckhook reads the slope; Hollingshead lowers shades over his mustache; Whipple slides seats.
+
+**Physical sound cue** · Chair scrape and surf, brief pause at the question.
+
+**Silent intent** · The losers are still capable of enjoying another contest.
+
+**Page turn** · Return to morning composition, with both formerly empty spaces filled.
+
+**Lens sequence** · 50 mm first separately cleared arrival, retain sightline → 40 mm second independent arrival, no travel sequence implied → 28 mm reverse of morning master, both standing beside two empty seats, cut chair backs to rails. Keep both admissions gating.
+
+**Key light** · 16:30 / sheltered terrace after both independent certified check-ins: dusk cooling on the SAME open-sea side as LB-A, reverse camera screen direction from same world key; preserve shaded terrace.
+
+**Bounce** · Cool slate bounce off wet deck; small residual warm timber bounce (not invented flame/lamp), equal newcomers exposure.
+
+**Surface** · Wet boards, wind on towels; Duckhook: white brim, orange bill, holly towel, marker; Hollingshead: handlebar and shades, open terry robe, split trunks, tiny plunger on towel. Exact registered attire, 8 existing plus 2 newcomers, two chairs, separate reception only.
+
+**Wardrobe** · ObiWan earth-tone linen wrap/board shorts, striped retriever towel; Mud Dogs reed fishing shirt/boonie hat and chain; Chili red western-yoke shirt/swim shorts/straw hat; El Niño storm-blue windbreaker/swim shorts and silver mirrored shades; LLC rolled-sleeve resort linen/tailored swim shorts and tortoiseshell shades; Red olive camp shirt with red leopard-print lining and amber shades; Chins sleeveless charcoal beach hoodie/broad swim silhouette; DK red/gold clipped cape towel above four-legged equine lower body and Arsenal visor. Preserve same eight identity references, body and fit: Mud four-legged blue/orange canine (no hands), retriever separate; Niño water/cloud/lightning humanoid, blue eyes, not flesh; Red red rosetted feline, amber eyes/claws; DK one gorilla torso on four hooves, not gorilla rider; Obi blond, Chins heavyset bearded, Chili rugged bearded, LLC human corporate. White bucket hat, relaxed golf-resort swimwear, holly-stitched putter towel, own floating ball marker; white duck anatomy and orange bill remain, no golf weapons inserted at beach. Retro split trunks/open terry robe over preferred swimwear, dark shades, towel with tiny gold plunger crest; unchanged heavyset human, handlebar no beard, wavy hair. Resort exception not combat-brief replacement.
+
+**Props** · Striped towel for retriever; Mud's swamp-green gear tote; Chili's pepper-patch cooler; Niño's cloud-striped boogie board; LLC company chair sling; Red claw-marked paddle cover; Chins hockey-mask chair towel; DK embroidered saddle cooler. One existing emblem per practical item; no owner preference asserted. Repeat base items; add plausible sand/dampness. Arrival A: own towel/marker remain with him. Arrival B: gold plunger crest towel and single free hand tips shades. C: Whipple slides two chairs with hands contacting chair backs; Look closes ledger with attached palm; Babb and Zeek retain cord continuity. No arena weapons in beach frame, no substitution of belt.
+
+**Position and contact** · LB-C-W8-W6A 50mm after separate shore reception and check-in: Duckhook waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Hollingshead, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb repeats measuring action, no crowded hand clones. Cut two chair backs to abstract bracket rails.
+
+**Witnesses** · Exactly eight regular owner IDs plus ONLY Duckhook and Hollingshead after their defeats are certified AND admission/check-in separately established; other two finalists absent. If unresolved or route/arrival not approved, HOLD the LB-C image, use no inferred arrival. No direct broadcast or on-site arena access.
+
+## LB-C-W12-W3
+
+**P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W12-W3.svg) · [Shots](boards/LB-C-W12-W3.svg)
+
+**Acting** · Byars secures the belt under one arm; Pitts divides eyelines; Whipple seats neither forcibly.
+
+**Physical sound cue** · Cloth settles, cover closes, two chairs scrape.
+
+**Silent intent** · Prestige survives defeat; company is freely offered.
+
+**Page turn** · The belt stays his while the two seats become communal.
+
+**Lens sequence** · 50 mm first separately cleared arrival, retain sightline → 40 mm second independent arrival, no travel sequence implied → 28 mm reverse of morning master, both standing beside two empty seats, cut chair backs to rails. Keep both admissions gating.
+
+**Key light** · 16:30 / sheltered terrace after both independent certified check-ins: dusk cooling on the SAME open-sea side as LB-A, reverse camera screen direction from same world key; preserve shaded terrace.
+
+**Bounce** · Cool slate bounce off wet deck; small residual warm timber bounce (not invented flame/lamp), equal newcomers exposure.
+
+**Surface** · Wet boards, wind on towels; Byars: gold-edged black hood and gold eyes, retained belt, burger towel; Pitts: three distinct necks, one torso, held rock parasol and green suncloth. Exact registered attire, 8 existing plus 2 newcomers, two chairs, separate reception only.
+
+**Wardrobe** · ObiWan earth-tone linen wrap/board shorts, striped retriever towel; Mud Dogs reed fishing shirt/boonie hat and chain; Chili red western-yoke shirt/swim shorts/straw hat; El Niño storm-blue windbreaker/swim shorts and silver mirrored shades; LLC rolled-sleeve resort linen/tailored swim shorts and tortoiseshell shades; Red olive camp shirt with red leopard-print lining and amber shades; Chins sleeveless charcoal beach hoodie/broad swim silhouette; DK red/gold clipped cape towel above four-legged equine lower body and Arsenal visor. Preserve same eight identity references, body and fit: Mud four-legged blue/orange canine (no hands), retriever separate; Niño water/cloud/lightning humanoid, blue eyes, not flesh; Red red rosetted feline, amber eyes/claws; DK one gorilla torso on four hooves, not gorilla rider; Obi blond, Chins heavyset bearded, Chili rugged bearded, LLC human corporate. Black hooded pool robe edged in trophy gold, eyes gold/face concealed; belt in his custody, burger-tray towel on his chair; no transfer to winner or borrowed prop. Dark emerald gold-trimmed waist suncloth, rock-patterned parasol; exactly three distinct serpent heads/necks on one bipedal torso, two humanoid arms/hands and two legs/feet, no coil.
+
+**Props** · Striped towel for retriever; Mud's swamp-green gear tote; Chili's pepper-patch cooler; Niño's cloud-striped boogie board; LLC company chair sling; Red claw-marked paddle cover; Chins hockey-mask chair towel; DK embroidered saddle cooler. One existing emblem per practical item; no owner preference asserted. Repeat base items; add plausible sand/dampness. Arrival A: belt secure and personal burger-tray towel on chair. Arrival B: rock-patterned parasol anchored in a single hand, not floating. C: Whipple slides two chairs with hands contacting chair backs; Look closes ledger with attached palm; Babb and Zeek retain cord continuity. No arena weapons in beach frame, no substitution of belt.
+
+**Position and contact** · LB-C-W12-W3A 50mm after separate shore reception and check-in: Byars waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Pitts, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb repeats measuring action, no crowded hand clones. Cut two chair backs to abstract bracket rails.
+
+**Witnesses** · Exactly eight regular owner IDs plus ONLY Byars and Pitts after their defeats are certified AND admission/check-in separately established; other two finalists absent. If unresolved or route/arrival not approved, HOLD the LB-C image, use no inferred arrival. No direct broadcast or on-site arena access.
+
+## LB-C-W12-W6
+
+**P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W12-W6.svg) · [Shots](boards/LB-C-W12-W6.svg)
+
+**Acting** · Byars straightens his towel without surrendering belt; Hollingshead lifts shades; Whipple welcomes.
+
+**Physical sound cue** · Terry cloth rustle, chair scrape, surf.
+
+**Silent intent** · Two disappointed competitors can join a game without replaying it.
+
+**Page turn** · Match chair backs to two open championship rails.
+
+**Lens sequence** · 50 mm first separately cleared arrival, retain sightline → 40 mm second independent arrival, no travel sequence implied → 28 mm reverse of morning master, both standing beside two empty seats, cut chair backs to rails. Keep both admissions gating.
+
+**Key light** · 16:30 / sheltered terrace after both independent certified check-ins: dusk cooling on the SAME open-sea side as LB-A, reverse camera screen direction from same world key; preserve shaded terrace.
+
+**Bounce** · Cool slate bounce off wet deck; small residual warm timber bounce (not invented flame/lamp), equal newcomers exposure.
+
+**Surface** · Wet boards, wind on towels; Byars: gold-edged black hood and gold eyes, retained belt, burger towel; Hollingshead: handlebar and shades, open terry robe, split trunks, tiny plunger on towel. Exact registered attire, 8 existing plus 2 newcomers, two chairs, separate reception only.
+
+**Wardrobe** · ObiWan earth-tone linen wrap/board shorts, striped retriever towel; Mud Dogs reed fishing shirt/boonie hat and chain; Chili red western-yoke shirt/swim shorts/straw hat; El Niño storm-blue windbreaker/swim shorts and silver mirrored shades; LLC rolled-sleeve resort linen/tailored swim shorts and tortoiseshell shades; Red olive camp shirt with red leopard-print lining and amber shades; Chins sleeveless charcoal beach hoodie/broad swim silhouette; DK red/gold clipped cape towel above four-legged equine lower body and Arsenal visor. Preserve same eight identity references, body and fit: Mud four-legged blue/orange canine (no hands), retriever separate; Niño water/cloud/lightning humanoid, blue eyes, not flesh; Red red rosetted feline, amber eyes/claws; DK one gorilla torso on four hooves, not gorilla rider; Obi blond, Chins heavyset bearded, Chili rugged bearded, LLC human corporate. Black hooded pool robe edged in trophy gold, eyes gold/face concealed; belt in his custody, burger-tray towel on his chair; no transfer to winner or borrowed prop. Retro split trunks/open terry robe over preferred swimwear, dark shades, towel with tiny gold plunger crest; unchanged heavyset human, handlebar no beard, wavy hair. Resort exception not combat-brief replacement.
+
+**Props** · Striped towel for retriever; Mud's swamp-green gear tote; Chili's pepper-patch cooler; Niño's cloud-striped boogie board; LLC company chair sling; Red claw-marked paddle cover; Chins hockey-mask chair towel; DK embroidered saddle cooler. One existing emblem per practical item; no owner preference asserted. Repeat base items; add plausible sand/dampness. Arrival A: belt secure and personal burger-tray towel on chair. Arrival B: gold plunger crest towel and single free hand tips shades. C: Whipple slides two chairs with hands contacting chair backs; Look closes ledger with attached palm; Babb and Zeek retain cord continuity. No arena weapons in beach frame, no substitution of belt.
+
+**Position and contact** · LB-C-W12-W6A 50mm after separate shore reception and check-in: Byars waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Hollingshead, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb repeats measuring action, no crowded hand clones. Cut two chair backs to abstract bracket rails.
+
+**Witnesses** · Exactly eight regular owner IDs plus ONLY Byars and Hollingshead after their defeats are certified AND admission/check-in separately established; other two finalists absent. If unresolved or route/arrival not approved, HOLD the LB-C image, use no inferred arrival. No direct broadcast or on-site arena access.
+
+## R2-P026
+
+**P029 · The Final Two · 16:35 · Evidence** · [Portrait](portrait/R2-P026.svg) · [Shots](boards/R2-P026.svg)
+
+**Acting** · Treat the two certified names as equal actors on parallel detached rails.
+
+**Physical sound cue** · Chair scrape carried as visual memory into still graphic.
+
+**Silent intent** · The last opponent is now the only remaining opponent.
+
+**Page turn** · The occupied chairs rhyme with the occupied name positions.
+
+**Lens sequence** · Orthographic Crown winner plaque → matching Grove winner plaque → unified two name rails; align to prior chair backs without implying geographic movement.
+
+**Key light** · 16:35 / detached certified final bracket graphic: no world lighting or physical venue reveal. Deep indigo after terrace.
+
+**Bounce** · Muted ivory type and bronze rail only; equal weights for both winners.
+
+**Surface** · Clean ledger/rail motif, two exact certified names, final winner field empty. No invented score or odds.
+
+**Wardrobe** · No principal or wardrobe; abstract glyphs only.
+
+**Props** · Candidate graphic championship rails, confirmed finalists only after certified outcomes, final winner field stays unfilled.
+
+**Position and contact** · 026A Crown rail closes with certified winner; B Grove rail closes; C convergence without name of championship winner, no physical venue arrival or shared trophy.
+
+**Witnesses** · No beach figures or inferred travel, neutral informational graphic.
+
+## R2-P027
+
+**P030 · One Last Field · 16:45 · Environment** · [Portrait](portrait/R2-P027.svg) · [Shots](boards/R2-P027.svg)
+
+**Acting** · No performer; two unoccupied gate symbols vanish at different rates in separate mist fields.
+
+**Physical sound cue** · Wind and cold hush conveyed by fog and fading edges.
+
+**Silent intent** · The final is possible, not already contested or won.
+
+**Page turn** · From legible rails to almost unreadable horizon; stop on the final title.
+
+**Lens sequence** · 35 mm editorial wide abstract separated silhouettes → 50 mm implied graphic gate shapes in open field → full-width dark end frame title only; alternate actual gates held.
+
+**Key light** · 16:45 / abstract detached stone and forest impression through dusk mist, separate fields; final dark end frame, no actual Last Field light or route.
+
+**Bounce** · Dim neutral cool sky haze and faint amber paper echo only, no fixture or named arrival.
+
+**Surface** · Separate stone silhouette/forest line, layered sea mist graphic negative space; no site detail beyond held scope, no trophy/subjects.
+
+**Wardrobe** · No cast or wardrobe.
+
+**Props** · Abstract two-slot gates/bracket, no trophy, new permanent architecture or champion.
+
+**Position and contact** · 027A dark silhouette separate from actual venue; B two empty gate shapes; C cold final title, no arrival. Real founding terrace/gate alternate stays explicitly held.
+
+**Witnesses** · No figures or audiences; no final winner inferred.

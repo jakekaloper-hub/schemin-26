@@ -42,6 +42,12 @@ def world(g,b,stage=0):
  for row in range(3+phase):
   a(f'<path d="M0 {125+row*16}q280 -20 520 0t500 0" stroke="{glow}" opacity=".07" stroke-width="19" fill="none"/>')
  end()
+ if g:
+  for side in (1,-1):
+   group('edge-bark',f'translate({0 if side==1 else 1020} 0) scale({side} 1)')
+   path('M0 0H44L22 160L15 257H0Z','#0e2023')
+   for j in range(5):path(f'M{8+j*6} 0l-8 89 3 26 -11 55','none','#3e5047',1.5)
+   end()
  for i in range(9):path(f'M0 {112+i*14}q250 -18 460 0t560 0','none','#bfd9d3',.4)
  group('protected-gallery')
  for x in list(range(6,240,24))+list(range(798,1020,24)):
@@ -61,8 +67,15 @@ def world(g,b,stage=0):
  end()
  box(0,264,1020,176,'#354a4b' if g else '#374756')
  a(f'<path d="M0 264H490L720 440H0Z" fill="{glow}" opacity=".10"/>')
- for x in range(-600,1800,190):line(510+(x-510)*.21,264,x,440,'#52656a')
- for y in [270,287,317,369,435]:line(0,y,1020,y,'#52656a')
+ if g:
+  for j in range(78):
+   x=r.randrange(0,1020);y=r.randrange(269,438)
+   path(f'M{x} {y}l8 -3 8 3 -9 2Z',r.choice(['#273939','#5a6046','#58654d','#897047']))
+  for j in range(5):
+   path(f'M0 {289+j*30}q54 -8 115 6t79 5M1020 {294+j*30}q-70 -13 -114 6','none','#26393b',4)
+ else:
+  for x in range(-600,1800,190):line(510+(x-510)*.21,264,x,440,'#52656a')
+  for y in [270,287,317,369,435]:line(0,y,1020,y,'#52656a')
  if b:
   for k in range(7):
    y=267+k*24;box(0,y,1020,9,'#192837');line(0,y,1020,y,slate)
@@ -82,8 +95,8 @@ def tool(k,x,y,X,Y,sz=1):
 def head(k,pose):
  if k=='P':
   for j in [-1,1,0]:
-   group('serpent',f'translate({j*33} {abs(j)*13}) rotate({(-27,0,11)[j+1]})')
-   path(f'M{-j*21} 57Q-10 40 0 12','none',ink,23);path(f'M{-j*21} 57Q-10 40 0 12','none','#407866',16)
+   group('serpent',f'translate({j*45} {abs(j)*23}) rotate({(-24,0,17)[j+1]})')
+   path(f'M{-j*33} 45Q-10 40 0 12','none',ink,23);path(f'M{-j*33} 45Q-10 40 0 12','none','#407866',16)
    path('M-19 -15L-2 -23L14 -9 24 1 18 15 3 12 -11 20 -17 7Z','#205347','#88b8a0');line(3,-6,13,-3,gold,4);line(6,6,22,7,ink,3);end()
  elif k=='B':
   path('M-36 35L-24 -16 -4 -33 18 -28 34 29 8 43Z',ink,slate,4);path('M-9 -4L1 -2M9 -2L18 -5','none','#ffcc56',4)
@@ -106,7 +119,7 @@ def iflook(k,pose):
  else:head(k,pose)
 def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  group(k+'-'+pose,f'translate({x} {y}) scale({sz*side} {sz})')
- col={'B':'#384661','D':'#608c98','P':'#24584f','S':'#243963'}[k]
+ col={'B':'#384661','D':'#2e694f','P':'#24584f','S':'#243963'}[k]
  edge={'B':gold,'D':bone,'P':'#87bea3','S':'#dc545c'}[k]
  skin='#c89371' if k=='S' else col
  nod=pose=='nod'
@@ -158,17 +171,21 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  if hit:
   H,J=hit; hand=(lean+74,u+42) if pose!='press' else (lean-30,u+28);tip=(H,J)
   if k in 'SP':
-   fac=45/max(1,math.hypot(H-hand[0],J-hand[1]))
+   fac=(63 if pose=='press' else 51)/max(1,math.hypot(H-hand[0],J-hand[1]))
    tip=(H+(H-hand[0])*fac,J+(J-hand[1])*fac)
  if pose=='release':hand=(92,-24)
  if pose=='sit':hand=(58,-47)
  if pose=='drop':hand=(66,-107)
- if pose=='flag':hand=(76,-239);flag(76,-72)
+ if pose=='flag':hand=(98,-239);flag(98,-72)
  other=(lean-56,u+82)
  if pose in ['rise','sit']:other=(-68,-10)
- if pose=='flag':other=(76,-185)
+ if pose=='flag':other=(98,-185)
  if pose in ['clash','press']:other=(lean+32,u+29)
- if pose=='carry':other=(-90,-135);hand=(64,-134);tip=(129,-34)
+ if pose=='sit' and n in (13,23) and s['beat_id'].endswith('B'):
+  if k=='D':hand=(lean+20,u-35)
+  elif k=='B':hand=(0,b-11)
+  elif k=='S':hand=(lean+16,u-32)
+ if pose=='carry':other=(-90,-120);hand=(64,-134);tip=(129,-34)
  if pose=='laugh':
   group('friendly-point');other=(-63,-119);hand=(132,-165);tip=(-100,-13)
   line(132,-165,170,-152,bone,8);dot(170,-152,4,bone);end()
@@ -194,7 +211,7 @@ def prep(k,x):
  end()
 def grip(k,x,d):
  group('grip-'+k,f'translate({x} 0) scale({d} 1)')
- path('M-280 180L-131 182 -33 265 -68 377 -300 390Z','#263249' if k=='B' else '#57818c',ice,5)
+ path('M-280 180L-131 182 -33 265 -68 377 -300 390Z','#263249' if k=='B' else '#2e694f',ice,5)
  for j in range(4):line(-223,220+j*40,-100,259+j*23,slate,7)
  tool(k,-18,312,92,64,2.4)
  for j in range(4):
@@ -207,8 +224,8 @@ def timber(x,y,angle,z):
  line(-10,-350,-10,-4,gold,2);line(-116,-272,116,-272,gold,2)
  path('M-74 -280L-23 -288Q0 -266 23 -288L74 -280 110 -227 69 -204 60 -222 60 -108 -60 -108 -60 -222 -69 -204 -110 -227Z','#a32c3e',bone,3)
  path('M-100 -238L-75 -223M100 -238L75 -223','none',bone,6)
- if angle==0:txt(-50,-235,'PURDY',28,'#ffffff')
- txt(-52,-143,'13',81,'#ffffff')
+ txt(-36,-251,'PURDY',20,'#ffffff') if angle else txt(-50,-235,'PURDY',28,'#ffffff')
+ txt(-35,-117,'13',55,'#ffffff') if angle else txt(-52,-143,'13',81,'#ffffff')
  end()
 def action(n,i,w):
  if n==7 and i in (0,1):
@@ -220,7 +237,7 @@ def action(n,i,w):
   box(26,228,202,10,'#573c34')
   end()
  if n==4 and i==1:
-  timber(951,376,-51,.94);figure('B',204,374,1,'lower',4,.97);figure('D',691,374,-1,'carry',20,.97);return
+  timber(928,376,-51,.94);figure('B',204,374,1,'lower',4,.97);figure('D',691,374,-1,'carry',20,.97);return
  if n==4 and i==2:
   box(824,385,168,15,ink);timber(908,386,0,.92)
  if n==12 and i==2 and w==12:
@@ -235,7 +252,7 @@ def action(n,i,w):
   for j in range(2):
    txt(230,153+j*88,p['scoreproof']['labels'][j],30);line(712,154+j*88,792,154+j*88,gold,3)
   return
- if n in [20,21,22] and (n!=22 or i<2):flag(762,285)
+ if n in [20,21,22] and (n!=22 or i<2):flag(831,316)
  if n in [13,23] or n in [12,22] and i>=(2 if n==12 else 1):
   left=w in (3,8);wide=i!=1 or n in [12,22]
   for k,side,win in [(L,1,left),(R,-1,not left)]:
@@ -243,7 +260,7 @@ def action(n,i,w):
    x=(290 if side==1 else 730) if wide else 510
    pose=('drop' if n==22 and i==1 else 'flag' if g and n==22 else 'drop' if g else 'lower') if win else 'sit'
    if win and n==13:x-=side*52
-   if win and n==23:flag(x+side*114,375)
+   if win and n==23:flag(x+side*(122 if side==1 else 200),375)
    figure(k,x,375,side,pose,-6,.96 if wide else 1.17,wear=1)
    if g or not win:parked(k,x,side)
   return
@@ -269,7 +286,7 @@ def action(n,i,w):
  if key=='151':
   for x in [365,655]:line(x,320,x,378,gold,6);dot(x,320,10,bone)
  if mode=='clash':sep=68*scale;lean=35 if n%2 else 24;lean2=59-lean;lft=rgt='clash'
- if mode=='press':sep=68*scale;lean=25;lean2=34;lft=rgt='clash'
+ if mode=='press':scale=.88;sep=68*scale;lean=25;lean2=34;lft=rgt='clash'
  if mode=='hit':sep=167*scale;lean=19;lean2=23;lft=rgt='brace'
  if key=='61':sep=128*scale;lft='clash';lean=-8
  for k,side,pose,t in [(L,1,lft,lean),(R,-1,rgt,lean2)]:
@@ -277,7 +294,7 @@ def action(n,i,w):
   hit=None
   if mode=='hit':hit=(sep/scale,-229+int(n%4)*12)
   if key=='61':hit=None if side==1 else (225,-152)
-  if mode=='press':hit=(sep/scale,-254);pose='press'
+  if mode=='press':hit=(sep/scale,-312);pose='press';scale=.88;sep=68*scale
   if key=='220':t=35 if (w==3)==(side==1) else 24
   if key=='50' and k=='D':pose='look'
   if key=='51':hit=(sep/scale+29,-302)
@@ -300,6 +317,15 @@ def graphic(n,i):
    path(f'M{x-90} 440L{x-55} {y+34}q45 -141 105 0l39 {410-y}Z',r.choice(['#263346','#394455','#414858']),slate,4)
    dot(x,y,39,ink);path(f'M{x-45} {y+8}l82 20 -3 31 -84 -19Z','#76474a' if j%3==0 else '#647886')
    path(f'M{x+37} {y}q37 -18 79 0','none',ice,3)
+  group('reaction')
+  if i==0:
+   path('M283 330L356 238 441 165M667 330L608 220 504 167','none',gold,21)
+   path('M424 154L463 173M491 184L516 149','none',bone,11)
+  else:
+   path('M247 335L326 239 376 205M662 327L595 239 552 210','none',ice,20)
+   for x in (387,550):
+    for j in range(4):line(x-16,201+j*6,x+13,202+j*6,gold,4)
+  end()
   box(0,348,1020,92,ink);line(0,348,1020,348,gold,5)
  elif n==24:
   for x in [100,511]:
@@ -370,8 +396,13 @@ for p in D['pages']:
  box(0,0,1600,1640,'#101921');txt(35,43,'PLAYOFF ISLAND     /     '+name+'     /     '+('CONDITIONAL STUDY' if p.get('condition') else 'DRAWING STUDY'),21,gold);txt(34,107,p['title'],46,bone,True)
  txt(1060,46,'WEEK 16.2    /    PREPRODUCTION',19,ice);txt(1060,99,'FINAL ART HELD',23,gold)
  for i,s in enumerate(p['shots']):
-  r=random.Random(s['beat_id']);y=150+470*i;g=14<=n<=23 or n in [2,3,24] and i==1
+  r=random.Random(s['beat_id']);y=150+470*i;g=14<=n<=23 or n in [2,24] and i==1 or n==3 and i==2
   group(s['beat_id'],f'translate(24 {y})');a('<g clip-path="url(#frame)">')
+  # Selective optical push on single-focus beats. All unheld weapons stay visible in release masters.
+  zoom={(5,1):(1.32,510,32),(6,0):(1.52,510,78),(7,1):(1.24,445,65),(8,1):(1.28,510,70),(9,1):(1.25,510,85),(10,0):(1,510,0),(11,1):(1.46,510,80),(13,1):(1.10,510,120),(16,1):(1.24,510,50),(17,1):(1.49,510,85),(18,1):(1.24,510,10),(19,1):(1.32,510,55),(20,2):(1.45,510,75),(21,1):(1.21,510,39),(22,0):(1.25,510,10),(23,1):(1.10,510,120)}
+  if (n,i) in zoom:
+   z,cx,cy=zoom[n,i]
+   group('framing',f'translate({cx*(1-z)} {-cy*(z-1)}) scale({z})')
   if n==1:
    world(True,False);a('<g clip-path="url(#half)">');world(False,True);end();box(505,0,10,440,ink)
   elif n in [25,26,27] or n in [3,4,15] and not i or n in [2,24] and i==2:box(0,0,1020,440,'#21303b')
@@ -382,8 +413,18 @@ for p in D['pages']:
    edgeX=70+((n*47+i*77)%320)
    a(f'<path d="M{edgeX} 0h142l351 440H{edgeX+114}Z" fill="{sky}" opacity=".07"/>')
    end()
+  if n==3 and i:
+   # Opaque split behind prep keeps both rooms geographically separate.
+   box(0,0,1020,440,'#192e2e' if g else '#22334a')
+   for x in (0,515):
+    box(x+31,28,439,378,'#233838' if g else '#31445b')
+    for j in range(7):
+     if g:line(x+58+j*65,28,x+58+j*65,403,'#192c2a',5)
+     else:line(x+31,52+j*54,x+469,52+j*54,'#203046',4)
+    line(x+34,400,x+467,400,gold,3)
   if n<4 or n in [4,15] and not i or n>=24:graphic(n,i)
   else:action(n,i,w)
+  if (n,i) in zoom:end()
   end();end()
   txt(1060,y+30,s['beat_id']+'     /     '+('CONTACT · HELD' if s['contact'] else 'NO CONTACT'),21,gold)
   wrap(y+75,s['shot_scale'].upper(),19,ice)

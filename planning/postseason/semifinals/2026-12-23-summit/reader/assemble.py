@@ -42,7 +42,7 @@ for a in base['pages']:
    first={8:'Byars stopped at the first chair. He tucked the belt under his arm to straighten the towel.',12:'Duckhook stopped at the first chair and read the slope of the deck all the way down to the water.'}[l]
    second={3:'Hollingshead eased his shades down. “Who’s winning?”',6:'One of Pitts’s heads studied the jack. The other two turned to Babb. “Who’s winning?”'}[r]
    add(28,f'LB-C-W{c}-W{g}','Till Supper','16:30',[
-   first,second,'Look closed the book. “Ask me something easy.”',
+   'The two who’d lost found Whipple waiting.',first,second,'Look closed the book. “Ask me something easy.”',
    'Whipple slid the two chairs together. “Merry Christmas, boys.”'],[
    '50 mm after separate shore reception and check-in. '+{8:'Byars in gold-edged black hood, eyes gold. Keep the belt in his custody, the burger towel on his own chair. Leave the second seat free.',12:'White duck in bucket hat, orange bill low over the holly towel. Follow his sightline along the boards. Ball marker stays with him.'}[l],
    '40 mm after the other check-in. '+{3:'Hollingshead tips his shades above the handlebar. Open terry robe, split trunks and tiny gold plunger on the towel.',6:'Pitts holds the rock parasol with one hand. Three distinct necks on one torso above emerald suncloth, two arms and two human-shaped legs.'}[r],
@@ -80,6 +80,10 @@ for p in pages:
  if p['id'] in extra:
   k,t=extra[p['id']]
   p['shots'][k]['direction']+=' '+t
+ if n==16:
+  p['exact_static_copy'][2:4]=['A year ago Hollingshead finished 4–10. In 2023 Pitts went 1–13.', 'Now the league’s leading scorer stood under the Christmas standard with a golden plunger. Across the clearing, three heads tilted at once.']
+ if n==24:
+  p['exact_static_copy'][2:]=(['The semifinal was over before Hollingshead touched the cloth. He laid the plunger down. Then the highest scorer in the league put both hands on the pole.', 'This time Pitts had to look up.'] if p['id'].endswith('W3') else ['The semifinal was over. So was the argument about those 397.17 points. Pitts put down the trident and raised the standard.', 'For once, all three heads were looking in the same direction.'])
  if n==30:
   p['shots'][0]['direction']='Editorial silhouettes of stone steps and forest dissolve into sea mist in separate fields. No shared geography.'
   p['shots'][1]['direction']='Two empty graphic gate shapes briefly emerge in negative space. No literal Last Field or journey.'
@@ -92,6 +96,8 @@ for c,g in itertools.product([8,12],[3,6]):
  paths[f'W{c}-W{g}']=[p['id'] for p in pages if take(p)]
 save('contract.json',dict(edition='The Island Narrows',week=16,season=2026,reader_count=30,treatment_count=len(pages),parent_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),gate_states=base['gate_states'],selection=None,render_authorized=False,release_eligible=False,paths=paths,pages=pages))
 md=['''# The Island Narrows · Round 2 Playoffs
+[Advanced summit and 30-position review](SUMMIT.md) · [All 37 rehearsal sheets](DIRECTION.md) · [Silhouette test](isolation.svg)
+
 **Week 16.2 · single 30-folio production manuscript and cinematic drawing index · 27 December 2026**
 
 Read in position order. Choose one treatment per position only after certification. All four paths remain open. Position numbers and immutable study IDs are production metadata, never printed. Each path has 88 shots. [Contract](contract.json) · [Tests](qa.json) · [Week 10 and season sources](../studies/SEASON.md) · [Costume register](../../../LOSERS_BEACH_WARDROBE_2026.json).
@@ -136,13 +142,23 @@ for p in pages:
  id=p['id']
  md.append(f"\n## P{p['slot']:03} · {p['title']}\n\n[{id} · drawing]({p['board']})\n")
  if 'direction_note' in p:md.append('*Nonprinting direction · '+p['direction_note']+'*\n')
+ md.append(f"[Portrait study](portrait/{id}.svg) · [Performance and continuity](DIRECTION.md#{id.lower()})\n")
  md.append('*PNG composition · '+p['time']+' · '+p['png_plan']['composition']+'*\n')
- if p['slot'] in (26,27,29,30):
+ if p['slot']==24:
+  md.append('**Hold until certified Grove result.**\n')
+  md.append('\n\n'.join(p['exact_static_copy'][2:]))
+  md.append('\n'+ '\n'.join('- '+q['beat_id']+' — '+q['direction'] for q in p['shots']))
+ elif p['slot'] in (26,27,29,30):
   md.append('\n\n'.join(p['exact_static_copy'][2:]))
   md.append('\n**Hold until both certified results.**\n')
   md.append('\n'.join('- '+q['beat_id']+' — '+q['direction'] for q in p['shots']))
  elif 'source_slot' in p:
   s=old.split('## '+id+' — ')[1].split('\n',1)[1].split('\n## ')[0]
+  if p['slot']==16:
+   old16=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
+   for i in (2,3):s=s.replace(old16['exact_static_copy'][i],p['exact_static_copy'][i])
+   s=re.sub(r'\*Copyfit:.*?\*', '*Revised Grove copy measured in the current portrait study. Native proof held.*',s)
+   s=re.sub(r'\[Editable previsualization\].*', '',s)
   for shot in p['shots']:
    original=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
    prior=next(q['direction'] for q in original['shots'] if q['beat_id']==shot['beat_id'])

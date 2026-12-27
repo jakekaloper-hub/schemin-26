@@ -1,8 +1,8 @@
 from pathlib import Path as P
 import json,html,textwrap
-exec(P('../studies/build.py').read_text().split('D=json')[0])
-exec(P('../studies/build.py').read_text().split('pins=json')[1].split('\n',1)[1].split('def flag')[0])
-exec('def head'+P('../studies/build.py').read_text().split('def head')[1].split('def iflook')[0])
+exec(P('study_pass.py').read_text().split('D=json')[0])
+exec(P('study_pass.py').read_text().split('pins=json')[1].split('\n',1)[1].split('def flag')[0])
+exec('def head'+P('study_pass.py').read_text().split('def head')[1].split('def iflook')[0])
 red='#ac4c45';tan='#cc956a';dark='#182332'
 def chair(x):
  path(f'M{x} 342l-14 -94h68l16 94M{x-10} 308h82',dark,gold,5)
@@ -35,6 +35,8 @@ def actor(k,x,y,z=1,d=1,pose=0):
  if k=='E':
   path('M-24 -104Q-73 -132 -36 -161L-45 -189M16 -120Q66 -146 34 -176','none',ice,6)
   for z1 in range(5):dot(-40+z1*17,-135-(z1%2)*7,11,slate)
+ if k=='L':
+  path('M-35 -120L-62 -70 -70 -26H-33L-26 -74Z','#693e31',gold,3);line(-58,-55,-40,-55,gold,4);line(-50,-63,-50,-48,gold,4)
  if k=='W':path('M-39 -66L-49 -119Q-44 -159 1 -148Q58 -153 43 -109L33 -65Z',c,ink,3)
  if k=='H':path('M-15 -141L-5 -64 19 -141Z','#26334b')
  if k=='Z':
@@ -58,6 +60,7 @@ def actor(k,x,y,z=1,d=1,pose=0):
    dot(-20,-20,10,c);dot(18,-20,10,c);dot(16,8,14,'#634538');dot(23,4,5,ink)
    if k=='Z':
     for i in range(5):dot(-17+i*4,-8+i*6,3,ink)
+  if k=='Z':path('M-22 -8L-30 -34 -7 -21 22 -37 23 -9Z',red,ink,2)
   if k=='E':
    for i in range(4):dot(i*15-25,-19-(i%2)*8,16,slate)
    path('M-10 -21L0 -10 -8 -2 4 17','none',ice,4)
@@ -67,7 +70,8 @@ def actor(k,x,y,z=1,d=1,pose=0):
   if k=='K':path('M-26 -15L20 -23 50 -10 -26 -6Z',red,bone)
  end();end()
  if k=='K':end()
- if k=='P':path('M74 -94V-256M-12 -245Q74 -326 160 -245Z','#52646a',gold,4)
+ if k=='P' and z==1.0:path('M74 -94V-150M33 -149Q74 -164 117 -149Z','#52646a',gold,4)
+ if k=='P' and z!=1.0:path('M74 -94V-256M-12 -245Q74 -326 160 -245Z','#52646a',gold,4)
  if k in 'JWHD':
   box(62,-95,28,63,bone);box(62,-55,28,6,red if k=='D' else gold)
   if k=='W':dot(76,-76,10,slate);dot(72,-78,2,ink);dot(80,-78,2,ink)
@@ -108,9 +112,15 @@ def scene(i):
    chair(557);chair(807);actor(pair[i],392 if not i else 703,350,1.15 if pair[i]=='P' else 1.6,1 if not i else -1,7 if not i else 0)
   else:
    for j,k in enumerate('JMCE LZ'.replace(' ','')):actor(k,[62,204,332,456,575,688][j],200,.77,1 if j<3 else -1,9)
-   actor('K',881,225,.87,-1,12);actor('W',502,302,.89,-1,9)
-   actor(pair[0],147,361,1.15);actor(pair[1],860,361,1.1,-1)
-   box(770,136,96,27,ink);line(770,163,866,163,gold,3);chair(390);chair(537);line(529,133,430,248,gold,4);dot(430,248,9,red);dot(461,247,6,bone)
+   actor('K',869,201,.74,-1,12);actor('W',489,308,.84,-1,0)
+   actor(pair[0],147,361,1.15);actor(pair[1],792,361,1.0,-1)
+   box(711,79,88,20,ink);line(711,99,799,99,gold,3);chair(396);chair(511)
+   group('welcome')
+   path('M465 211L442 232 411 248M521 211L539 230 552 248','none','#333c47',14)
+   for x in (411,552):dot(x,248,7,tan)
+   box(399,252,46,28,bone);box(522,252,46,28,bone)
+   line(399,274,445,274,gold,3);line(522,274,568,274,gold,3)
+   end();line(516,133,430,248,gold,4);dot(430,248,9,red);dot(461,247,6,bone)
  box(0,374,1020,42,ink);txt(18,403,labels[i],22,ice)
  end()
  txt(1080,204+i*474,'ABC'[i]+'   /   '+p['shots'][i]['beat_id'],23,gold)
