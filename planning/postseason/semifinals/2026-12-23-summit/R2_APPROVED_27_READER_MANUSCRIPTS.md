@@ -1,7 +1,7 @@
 # THE ISLAND NARROWS — complete literary manuscript and visual preflight handoff
 December 23, 2026 · 27 folios / 31 conditional treatments · RENDER HELD
 
-Exact reader-facing copy preserved from literary recovery. Source-only visual preflight corrected ambiguous contact, wardrobe, recovery routing and schematic layout; no result or location authority approved. All new action and dialogue original fictional dramatization. Deterministic certified data held. [Editable drawing index](visual-preflight/README.md) · [Preflight receipt](visual-preflight/R2_VISUAL_PREFLIGHT_RECEIPT.json).
+December 27 correction to P004, P012-W12 and P025. All outcomes held. Source-only visual preflight corrected ambiguous contact, wardrobe, recovery routing and schematic layout; no result or location authority approved. All new action and dialogue original fictional dramatization. Deterministic certified data held. [Editable drawing index](visual-preflight/README.md) · [Preflight receipt](visual-preflight/R2_VISUAL_PREFLIGHT_RECEIPT.json).
 
 ## R2-P001 — The Island Narrows
 Four contenders. Two final berths. One winter weekend.
@@ -79,16 +79,16 @@ Continuity out: Four pristine characters ready independently.
 </details>
 
 ## R2-P004 — The Fourth Knock
-The names on the ledger had changed. The ending had been painfully familiar. In 2018, Byars sent Wilson home by 7.43. Last December’s semifinal came down to four tenths. Their November meeting this season had been considerably less polite.
+In the 2018 championship, Kardiac Kids edged Christopher Columbus by 7.43. Last December’s semifinal came down to four tenths. Their November meeting this season had been considerably less polite.
 
 Duckhook had spent enough of his life reading greens to understand the value of a fraction. Crown Stair presented him with a decidedly different lie.
 
 **Typeset factual/title block**
-- 2018 SEMIFINAL · Kardiac Kids 160.69 — Christopher Columbus 153.26
+- 2018 FINAL · Kardiac Kids 160.69 — Christopher Columbus 153.26
 - 2025 SEMIFINAL · The Immortal 152.20 — Dr. Duckhook 151.80
 - 2026 WEEK 10 · His Majesty’s Blood 208.76 — Dr. Duckhook 127.67
 
-*Copyfit: 102 total words including header/title; historical overture; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 92 total words including header/title; historical overture; 390px schematic proof complete, actual final raster held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P004.svg)
 
@@ -281,11 +281,11 @@ Continuity out: Selected winner upright, loser conscious; all prior wear persist
 ## R2-P012-W12 — The Door Opens
 **HELD — CERTIFIED_ESPN_W16_WINNER_12**
 
-The sword came to rest on the stone. For once, the man who had been watching from above found himself looking up from the court. Duckhook had taken the long route to the door that November and two earlier semifinals had kept shut.
+The sword came to rest on the stone. For once, the man who had been watching from above found himself looking up from the court. Duckhook had taken the long route to the door that last December and November had kept shut.
 
 This time it opened.
 
-*Copyfit: 53 total words including header/title; certified finish; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 52 total words including header/title; certified finish; 390px schematic proof complete, actual final raster held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P012-W12.svg)
 
@@ -644,11 +644,11 @@ Continuity out: Local public reaction, no beach arrivals inferred.
 </details>
 
 ## R2-P025 — Ten Out, Two In
-Five had missed the invitation. Three more had been removed from the quarterfinals. Christmas weekend had now added two names to the list. The season was over for ten owners; the right to complain about next week’s lineup belonged exclusively to the remaining two.
+Five had missed the invitation. Three more had been removed from the quarterfinals. Christmas weekend had now added two names to the list. The championship campaign was over for ten owners. Only two could complain about a title lineup.
 
 There would be plenty of advice from the other ten.
 
-*Copyfit: 61 total words including header/title; elimination ledger; 390px schematic proof complete, actual final raster held.*
+*Copyfit: 56 total words including header/title; elimination ledger; 390px schematic proof complete, actual final raster held.*
 
 [Editable previsualization](visual-preflight/drawings/R2-P025.svg)
 

@@ -1,0 +1,401 @@
+{
+  "copyfit": {
+    "R2-P004": {
+      "words": 92,
+      "budget": 120,
+      "lines": 9,
+      "available": 10,
+      "phone": [
+        390,
+        693
+      ],
+      "text_boxes": 20,
+      "overflow": 0,
+      "text_overlaps": 0,
+      "svg_sha256": "30a900d20440a223e3802650cdf73ddc288d18d52632ed736659152d133ae319",
+      "proof_sha256": "a9d3f6412353679ed2870858273ccd2188eec6b0a2e3fcdcabb8e347c338902b"
+    },
+    "R2-P012-W12": {
+      "words": 52,
+      "budget": 65,
+      "lines": 7,
+      "available": 7,
+      "phone": [
+        390,
+        693
+      ],
+      "text_boxes": 12,
+      "overflow": 0,
+      "text_overlaps": 0,
+      "svg_sha256": "e446021c372f1d46ae358dc67be7e85f751abf0c9b0da8119dde5fdc1a1c4121",
+      "proof_sha256": "b8c7ab7e9157077cfe95480ccba7f55e0d4e16215715d5a161cc3a867455c05b"
+    },
+    "R2-P025": {
+      "words": 56,
+      "budget": 75,
+      "lines": 8,
+      "available": 9,
+      "phone": [
+        390,
+        693
+      ],
+      "text_boxes": 13,
+      "overflow": 0,
+      "text_overlaps": 0,
+      "svg_sha256": "a85405218f428c788da92cf92770e79ee2b3cd421fe5ae0fdeadeea87cd235a9",
+      "proof_sha256": "7cc9e4d35356d6a868eab7d2f08e4802b19cc7c4d0971d6f7c124a96570b2be5"
+    }
+  },
+  "source_tests": {
+    "status": "PASS_SOURCE_CONTRACT_ONLY",
+    "positive": {
+      "errors": [],
+      "paths": [
+        {
+          "crown": 8,
+          "grove": 3,
+          "folios": 27,
+          "shots": 79,
+          "hypothetical": true,
+          "ids": [
+            "R2-P001",
+            "R2-P002",
+            "R2-P003",
+            "R2-P004",
+            "R2-P005",
+            "R2-P006",
+            "R2-P007",
+            "R2-P008",
+            "R2-P009",
+            "R2-P010",
+            "R2-P011",
+            "R2-P012-W8",
+            "R2-P013-W8",
+            "R2-P014",
+            "R2-P015",
+            "R2-P016",
+            "R2-P017",
+            "R2-P018",
+            "R2-P019",
+            "R2-P020",
+            "R2-P021",
+            "R2-P022-W3",
+            "R2-P023-W3",
+            "R2-P024",
+            "R2-P025",
+            "R2-P026",
+            "R2-P027"
+          ]
+        },
+        {
+          "crown": 8,
+          "grove": 6,
+          "folios": 27,
+          "shots": 79,
+          "hypothetical": true,
+          "ids": [
+            "R2-P001",
+            "R2-P002",
+            "R2-P003",
+            "R2-P004",
+            "R2-P005",
+            "R2-P006",
+            "R2-P007",
+            "R2-P008",
+            "R2-P009",
+            "R2-P010",
+            "R2-P011",
+            "R2-P012-W8",
+            "R2-P013-W8",
+            "R2-P014",
+            "R2-P015",
+            "R2-P016",
+            "R2-P017",
+            "R2-P018",
+            "R2-P019",
+            "R2-P020",
+            "R2-P021",
+            "R2-P022-W6",
+            "R2-P023-W6",
+            "R2-P024",
+            "R2-P025",
+            "R2-P026",
+            "R2-P027"
+          ]
+        },
+        {
+          "crown": 12,
+          "grove": 3,
+          "folios": 27,
+          "shots": 79,
+          "hypothetical": true,
+          "ids": [
+            "R2-P001",
+            "R2-P002",
+            "R2-P003",
+            "R2-P004",
+            "R2-P005",
+            "R2-P006",
+            "R2-P007",
+            "R2-P008",
+            "R2-P009",
+            "R2-P010",
+            "R2-P011",
+            "R2-P012-W12",
+            "R2-P013-W12",
+            "R2-P014",
+            "R2-P015",
+            "R2-P016",
+            "R2-P017",
+            "R2-P018",
+            "R2-P019",
+            "R2-P020",
+            "R2-P021",
+            "R2-P022-W3",
+            "R2-P023-W3",
+            "R2-P024",
+            "R2-P025",
+            "R2-P026",
+            "R2-P027"
+          ]
+        },
+        {
+          "crown": 12,
+          "grove": 6,
+          "folios": 27,
+          "shots": 79,
+          "hypothetical": true,
+          "ids": [
+            "R2-P001",
+            "R2-P002",
+            "R2-P003",
+            "R2-P004",
+            "R2-P005",
+            "R2-P006",
+            "R2-P007",
+            "R2-P008",
+            "R2-P009",
+            "R2-P010",
+            "R2-P011",
+            "R2-P012-W12",
+            "R2-P013-W12",
+            "R2-P014",
+            "R2-P015",
+            "R2-P016",
+            "R2-P017",
+            "R2-P018",
+            "R2-P019",
+            "R2-P020",
+            "R2-P021",
+            "R2-P022-W6",
+            "R2-P023-W6",
+            "R2-P024",
+            "R2-P025",
+            "R2-P026",
+            "R2-P027"
+          ]
+        }
+      ]
+    },
+    "negative": [
+      {
+        "name": "duplicate slot",
+        "rejected": true,
+        "errors": [
+          "reader order",
+          "R2-P002 shots",
+          "branch path 8/3",
+          "branch path 8/6",
+          "branch path 12/3",
+          "branch path 12/6"
+        ]
+      },
+      {
+        "name": "wrong PNG dimensions",
+        "rejected": true,
+        "errors": [
+          "R2-P001 format"
+        ]
+      },
+      {
+        "name": "stair combat",
+        "rejected": true,
+        "errors": [
+          "R2-005B illegal contact"
+        ]
+      },
+      {
+        "name": "Pitts reference mutation",
+        "rejected": true,
+        "errors": [
+          "R2-P014 ref hash REGISTERED_PRIMARY:CHAR-PHILLIP-PITTS"
+        ]
+      },
+      {
+        "name": "branch mismatch",
+        "rejected": true,
+        "errors": [
+          "R2-P013-W8 branch",
+          "branch path 8/3",
+          "branch path 8/6",
+          "branch path 12/3",
+          "branch path 12/6"
+        ]
+      },
+      {
+        "name": "fabricated score",
+        "rejected": true,
+        "errors": [
+          "R2-P013-W8 scores"
+        ]
+      },
+      {
+        "name": "early render authorization",
+        "rejected": true,
+        "errors": [
+          "R2-P001 render gate"
+        ]
+      },
+      {
+        "name": "wrong location feature",
+        "rejected": true,
+        "errors": [
+          "R2-016B invalid feature"
+        ]
+      },
+      {
+        "name": "provider label drift",
+        "rejected": true,
+        "errors": [
+          "R2-P023-W3 official label"
+        ]
+      },
+      {
+        "name": "premature closure",
+        "rejected": true,
+        "errors": [
+          "R2-P027 closure finality"
+        ]
+      }
+    ]
+  },
+  "unchanged_shots": 91,
+  "conditional_contact_register": {
+    "R2-005B": [
+      "medium",
+      [
+        "MID_LEVEL_COURT"
+      ]
+    ],
+    "R2-006A": [
+      "medium-wide",
+      [
+        "MID_LEVEL_COURT"
+      ]
+    ],
+    "R2-006B": [
+      "side medium",
+      [
+        "MID_LEVEL_COURT"
+      ]
+    ],
+    "R2-007B": [
+      "medium",
+      [
+        "UPPER_SCORING_LANDING"
+      ]
+    ],
+    "R2-008B": [
+      "medium",
+      [
+        "UPPER_SCORING_LANDING"
+      ]
+    ],
+    "R2-009A": [
+      "side-wide",
+      [
+        "UPPER_SCORING_LANDING"
+      ]
+    ],
+    "R2-010B": [
+      "low medium",
+      [
+        "CREST_COURT"
+      ]
+    ],
+    "R2-011B": [
+      "medium side",
+      [
+        "CREST_COURT"
+      ]
+    ],
+    "R2-012W8B": [
+      "medium",
+      [
+        "CREST_COURT"
+      ]
+    ],
+    "R2-012W12B": [
+      "medium",
+      [
+        "CREST_COURT"
+      ]
+    ],
+    "R2-016B": [
+      "medium",
+      [
+        "SHELTERED_MARKER_TERRACE"
+      ]
+    ],
+    "R2-017B": [
+      "side medium",
+      [
+        "SHELTERED_MARKER_TERRACE"
+      ]
+    ],
+    "R2-018B": [
+      "side medium",
+      [
+        "SHELTERED_MARKER_TERRACE"
+      ]
+    ],
+    "R2-019B": [
+      "profile medium",
+      [
+        "SHELTERED_MARKER_TERRACE"
+      ]
+    ],
+    "R2-020B": [
+      "medium",
+      [
+        "STANDARD_CLEARING"
+      ]
+    ],
+    "R2-020C": [
+      "low medium",
+      [
+        "STANDARD_CLEARING"
+      ]
+    ],
+    "R2-021B": [
+      "low medium",
+      [
+        "STANDARD_CLEARING"
+      ]
+    ],
+    "R2-022W3A": [
+      "medium",
+      [
+        "STANDARD_CLEARING"
+      ]
+    ],
+    "R2-022W6A": [
+      "medium",
+      [
+        "STANDARD_CLEARING"
+      ]
+    ]
+  },
+  "render_authorized": false,
+  "release_eligible": false
+}
