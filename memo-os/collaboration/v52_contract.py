@@ -36,8 +36,32 @@ def correction(affected, locked):
     affected = set(affected)
     return {"reopen": affected, "preserve": set(locked) - affected}
 
-def release_allowed(artifacts):
-    return all(item["state"] == "PASSED" and item.get("qa") == "PASS" for item in artifacts)
+def release_allowed(artifacts, expected_ids=None):
+    """Reference gate: require an independently supplied authoritative inventory.
+
+    The caller must bind expected_ids to the accepted edition manifest, never
+    derive it from the submitted artifacts. Missing authority fails closed.
+    """
+    if not isinstance(expected_ids, (list, tuple, set, frozenset)) or not expected_ids:
+        return False
+    if any(not isinstance(x, str) or not x.strip() for x in expected_ids):
+        return False
+    expected = set(expected_ids)
+    if len(expected) != len(expected_ids):
+        return False
+    if not isinstance(artifacts, (list, tuple)) or len(artifacts) != len(expected):
+        return False
+    seen = set()
+    for item in artifacts:
+        if not isinstance(item, dict):
+            return False
+        page_id = item.get("page_id")
+        if not isinstance(page_id, str) or page_id not in expected or page_id in seen:
+            return False
+        if item.get("state") != "PASSED" or item.get("qa") != "PASS":
+            return False
+        seen.add(page_id)
+    return seen == expected
 
 def route(defect):
     return {"QA_FAILURE": "responsible_checkpoint", "CHARACTER_FAILURE": "Character / Art",
