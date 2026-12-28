@@ -24,7 +24,9 @@ The same bocce cord measures a ball, connects two differently priced Heists and 
 
 P017 contrasts a 22½ allowance with a 69.44 deficit. P018–021 make the difference physical. Allen drives, Tucker gets Hollingshead up from one knee and McMillan closes the distance. Their 83.14 exceeded the whole opposing lineup by 13.84 at the snapshot. McConkey’s 10.20 earns Pitts an active counter. His side gained 1.10 since the 8:31 read. Give him slack in the cloth and leave the last inch open.
 
-## Production decision
+## Earlier production decision
+
+[The subsequent phone review](scores.md) supersedes the grades and schematic counts below.
 
 All 30 positions carry specific nonprinting Sunday direction. P005–009, P015 and P017–021 also have revised reader copy. P014 and P025 remain certificate-only. P026 brings the pencil back. Neither the two seats on P028 nor the final rails on P029–030 can be assigned from this snapshot. Recheck league corrections and the house ledger before Fact Lock.
 

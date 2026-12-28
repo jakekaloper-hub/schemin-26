@@ -6,7 +6,7 @@ Three independent AI review groups applied four disciplines each and then rechec
 The first six columns of marks measure page construction. The next six measure how much evidence the boards provide for a successful render. Each is an equal-weight mean. 1 means absent, 5 a schematic, 8 a strong executable plan and 10 a demonstrated match. Alternate paths share a conservative position score. On pages without characters the anatomy marks concern respecting exclusions.
 
 ## Direct Week 10 PNG references
-Eight 1080 × 1920 images and one 992 × 1586 cover reference. 05–07 are the named cinematic reattempts, not a final edition certification. 18 is Why the Board Moved. 28 is Official Standings. 33 is The Crossing Narrows. 34 is The Weather Is Coming Home. Book means Pittsy’s Book Closed Again. Cover means The Ceiling Breaks. Only technique transfers. Keep the postseason header, no visible folio numbers, the single cover image and multiple shots elsewhere.
+Seven 1080 × 1920 images, a 741 × 1281 montage and a 992 × 1586 cover reference. 05–07 are the named cinematic reattempts, not a final edition certification. 18 is Why the Board Moved. 28 is Official Standings. 33 is The Crossing Narrows. 34 is The Weather Is Coming Home. Book means Pittsy’s Book Closed Again. Cover means The Ceiling Breaks. Only technique transfers. Keep the postseason header, no visible folio numbers, the single cover image and multiple shots elsewhere.
 
 ## Independent marks out of ten
 
@@ -60,9 +60,9 @@ Eight 1080 × 1920 images and one 992 × 1586 cover reference. 05–07 are the n
 |009|10:34|18|Score difference in a quiet inset. Hold a 65 mm over-guard view until Byars gives ground. Keep his belt and both heels visible in the recovery.|
 |010|10:36|34|Drop to knee height. Carry the 0.40 history in type only. Let stone grit press through the cloth at the weight-bearing knee.|
 |011|10:43|05|Reveal scale in a 24 mm vertical master. Let the blade break the stair diagonal only on the level landing. Preserve the empty edge around the fighters.|
-|012|10:45|Book|Let a 90 mm double grip carry the middle panel. Breath fades in the pause. End on two upright bodies in equal light before either branch.|
+|012|10:45|Book|Let a 90 mm double grip open the page. Breath fades in the pause. End on two upright bodies in equal light before either branch.|
 |013|10:46|07|Mirror the entrance angle without repeating its scale. Hold both faces in the last frame. Reserve the lower margin for the branch line.|
-|014|10:50|18|Start close on the defeated contender, widen to grounded equipment, then give the official result a separate matte panel. Preserve two decimals.|
+|014|10:50|18|Establish both contenders, move closer to the defeated contender and grounded equipment, then give the official result a separate matte panel. Preserve two decimals.|
 |015|14:55|Book|Cord crosses both entries at table height. A raking window reflection picks up the paper grain. Set the three common legs once under the paired title.|
 |016|15:20|33|Use a deep 28 mm forest view with separate light between three heads. Lead toward the unclaimed cloth. Drop the title into the unlit canopy.|
 |017|15:27|28|Keep 397.17 and 6.10 in different rows. Let a low eye-line past the markers explain the angle. Keep the public line out of the history strip.|

@@ -118,9 +118,13 @@ def tool(k,x,y,X,Y,sz=1):
 def head(k,pose):
  if k=='P':
   for j in [-1,1,0]:
-   group('serpent',f'translate({j*45} {abs(j)*23}) rotate({(-12,1,13)[j+1]})')
-   path(f'M{-j*35} {34 if j else 54}Q-10 27 0 12','none',ink,23);path(f'M{-j*35} {34 if j else 54}Q-10 27 0 12','none','#407866',16)
-   path('M-19 -15L-2 -23L14 -9 24 1 18 15 3 12 -11 20 -17 7Z','#205347','#88b8a0');line(3,-6,13,-3,gold,4);line(6,6,22,7,ink,3);dot(9,-4,1.5,ink);path('M-13 -5L-7 1 -11 9M-6 23l6 3 5 -3','none','#8aac94',1.5);end()
+   # Keep neck roots fixed even as the three eye lines change.
+   pitch={'scan':(-46,-43,-40),'track':(-31,0,38),'watch':(-24,-19,-16),'pole':(4,8,13)}.get(pose,(-12,1,13))[j+1]
+   drop=({-1:6,0:-23,1:9} if pose=='track' else {-1:1,0:-23,1:1} if pose=='scan' else {-1:23,0:0,1:23})[j]
+   group('serpent',f'translate({j*45} {drop})')
+   path(f'M{-j*35} {56-drop}Q-10 27 0 12','none',ink,23);path(f'M{-j*35} {56-drop}Q-10 27 0 12','none','#407866',16)
+   group('gaze-'+str(j),f'rotate({pitch} 0 12)')
+   path('M-19 -15L-2 -23L14 -9 24 1 18 15 3 12 -11 20 -17 7Z','#205347','#88b8a0');line(3,-6,13,-3,gold,4);line(6,6,22,7,ink,3);dot(9,-4,1.5,ink);path('M-13 -5L-7 1 -11 9M-6 23l6 3 5 -3','none','#8aac94',1.5);end();end()
  elif k=='B':
   path('M-36 35L-24 -16 -4 -33 18 -28 34 29 8 43Z',ink,slate,4);path('M-26 21L-14 -9 3 -22 21 -12M-23 24L1 38 20 29','none',slate,2);path('M-9 -4L1 -2M9 -2L18 -5','none','#ffcc56',4)
  else:
@@ -151,7 +155,12 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  b=-h;u=b-86
  if pose=='sit':lean=-28
  if pose in ['knee','release']:lean=22
- if pose=='rise':lean=40
+ if pose=='rise':lean=12
+ beat=s['beat_id'][-1]
+ if pose=='sit' and n==23 and k=='P':gaze='watch'
+ elif k=='P' and n==19:gaze='track'
+ elif k=='P' and n==22 and beat=='B' and pose=='drop':gaze='pole'
+ else:gaze='nod' if nod else pose
  feet=[(-59,-9),(62,-9)];knees=[(-17,b*.5),(52,b*.61)]
  if pose in ['knee','rise','release']:knees=[(-13,-12),(66,-76)];feet=[(-84,-9),(75,-9)]
  if pose=='sit':knees=[(61,-16),(56,-60)];feet=[(135,-9),(108,-9)]
@@ -167,7 +176,13 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   dot(*pts[1],w*.39,c)
   X,Y=pts[1];path(f'M{X-6} {Y-2}q3 6 11 4','none',ink,1.6)
  for i,(knee,foot) in enumerate(zip(knees,feet)):
-  limb([(-12+24*i,b),knee,foot],skin,24-i*3)
+  limb([(-12+24*i,b),knee,foot],skin,(30 if k=='S' else 24)-i*3)
+  if pose in ('clash','press','brace','knee','rise') and (i or pose in ('knee','rise')):
+   group('weight-contact')
+   x0,y0=knee
+   path(f'M{x0-10} {y0-8}q10 7 17 -1m-13 4q5 4 12 0','none',ink,2)
+   line(foot[0]-16,0,foot[0]+32,0,'#090f15',4)
+   end()
   X,Y=foot;path(f'M{X-14} {Y-18}h23l4 15 15 5v7h-43Z',ink,edge)
  if k=='B':path(f'M{lean-28} {u-2}L-105 {b+18} -72 {b+12} -40 {b+27} 12 {b-15}Z','#1a2031',slate,3)
  group('torso',f'translate(0 {b}) skewX({-math.degrees(math.atan(lean/86))})')
@@ -182,50 +197,103 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   else:
    for j in [-1,1]:
     line(j*27,-15,j*37,20,gold,5);line(j*20,-8,j*37,-13,gold,4);dot(j*26,-20,4,gold)
- if k=='D':path('M-19 -94L0 -64 19 -94M-29 -18H26','none',bone,5)
- if wear: path('M-13 -66l-9 9m17 -6l-13 13m27 -9l-7 7','none',ice,2)
+ if k=='D':
+  path('M-19 -94L0 -64 19 -94M-29 -18H26','none',bone,5)
+  path('M-24 -91L0 -57 24 -91M-28 -23H26','none',gold,2)
+ if wear and k in 'BP': path('M-13 -66l-9 9m17 -6l-13 13m27 -9l-7 7','none',ice,2)
  end()
- group('head',f'translate({lean} {u-28}) rotate({-9 if k=="D" and wear else 0})');iflook(k,'nod' if nod else pose);end()
+ # Lead with the shoulder. Retract the face, keeping the neck rooted at the collar.
+ head_x=lean
+ if pose in ('clash','press'):
+  head_x=lean-({'D':15,'B':6,'P':49,'S':17}[k])
+  path(f'M{head_x-10} {u-12}L{lean-12} {u+4}H{lean+12}L{head_x+9} {u-12}Z',bone if k=='D' else skin,ink,2)
+ if n==14 and k=='P' and beat=='C':gaze='scan'
+ angle=26 if n==8 and beat=='C' and k=='D' else -32 if n==10 and beat=='C' and k=='D' else -14 if n==10 and beat=='B' and k=='D' else -21 if n==20 and beat=='B' and k=='S' else 0
+ group('head',f'translate({head_x} {u-28}) rotate({angle or (-14 if k=="S" and n==23 and pose=="sit" else -9 if k=="D" and wear and n!=13 else 0)})');iflook(k,gaze);end()
  drop=pose in ['sit','drop','flag','release']
  hand=(lean+67,u+36)
  tip=(hand[0]+45,hand[1]-122)
  if pose in ['brace','step']:tip=(hand[0]+85,hand[1]-55)
  if pose=='lower':hand=(lean+56,u+69);tip=(hand[0]+85,hand[1]+88)
- if pose=='clash':hand=(lean-78,u+65);tip=(hand[0]-89,hand[1]-98)
+ if pose=='clash':hand=(lean-72,u+65);tip=(hand[0]-(88 if k=='P' else 64),hand[1]-107)
  if hit:
   H,J=hit; hand=(lean+74,u+42) if pose!='press' else (lean-30,u+28);tip=(H,J)
   if k in 'SP':
    fac=(63 if pose=='press' else 51)/max(1,math.hypot(H-hand[0],J-hand[1]))
    tip=(H+(H-hand[0])*fac,J+(J-hand[1])*fac)
+ if n==21 and k=='S' and beat=='A':
+  hand=(lean+56,u+74);tip=(hand[0]+101,hand[1]-43)
+  group('falling-earth')
+  for dx,dy,rad in [(0,18,4),(8,26,6),(13,42,4),(20,59,3),(23,72,2)]:dot(hand[0]+dx,hand[1]+dy,rad,'#bf9465')
+  end()
+ if n==19 and k=='P' and beat=='A':hand=(lean+92,u+58);tip=(hand[0]+47,hand[1]-118)
  if pose=='release':hand=(92,-24)
  if pose=='sit':hand=(58,-47)
  if pose=='drop':hand=(66,-107)
  if pose=='flag':hand=(98,-239);flag(98,-72)
  other=(lean-56,u+82)
- if pose in ['rise','sit']:other=(-68,-10)
+ if pose in ['rise','sit']:other=((-27,-10) if pose=='rise' else (-68,-10))
  if pose=='flag':other=(98,-185)
  if pose in ['clash','press']:other=(lean+32,u+29)
- if pose=='sit' and n in (13,23) and s['beat_id'].endswith('B'):
-  if k=='D':hand=(lean+20,u-35)
+ if n==6 and beat in 'BC':
+  if k=='B':
+   other=(lean+44,u+92)
+   group('plate-scuff')
+   path(f'M{lean+28} {u+27}l12 8m-16 -3l10 8m-16 -3l8 7','none',ice,3)
+   end()
+  else:other=(lean-62,u+92)
+ if pose=='sit' and n==13:
+  if k=='D':hand=(lean+32,u-26)
   elif k=='B':hand=(0,b-11)
-  elif k=='S':hand=(lean+16,u-32)
- if pose=='carry':other=(-47,-154);hand=(64,-134);tip=(129,-34)
+
+ if n==8 and k=='D' and beat=='C':other=(lean+22,u+42)
+ if pose=='carry':other=(-117,-85);hand=(64,-134);tip=(129,-34)
  if pose=='laugh':
   group('friendly-point');other=(-63,-119);hand=(132,-165);tip=(-100,-13)
   line(132,-165,170,-152,bone,8);dot(170,-152,4,bone);end()
+ if n==8 and k=='D' and beat=='C':hand=(lean+81,u+32);tip=(lean+123,u-69)
  if pose=='laugh':tool(k,*other,*tip)
  elif not drop:tool(k,*hand,*tip)
  for i,(X,Y) in enumerate([other,hand]):
-  A=lean+(-27 if not i else 28);B=u+14
-  limb([(A,B),((A+X)/2+(-20 if not i else 2),(B+Y)/2+22),(X,Y)],skin if k=='S' else col,15)
+  # For recoil the shaft hand is behind the torso. Keep its shoulder ipsilateral.
+  rear=(i==0) != (pose in ('clash','press'))
+  A=lean+(-27 if rear else 28);B=u+14
+  ex=(A+X)/2+(-18 if rear else 8);ey=(B+Y)/2+22
+  if n==6 and beat in 'BC' and not i and k=='B':ex,ey=lean-22,u+74
+  if not i and pose=='carry':ex,ey=-61,-114
+  if not i and pose=='rise':ex,ey=-24,-79
+  if not i and pose=='sit':ex,ey=-76,-60
+  if i and pose=='sit' and n==13:ex,ey=32,-72
+  if pose=='flag' and not i:ex,ey=32,-168
+  if pose=='laugh' and i:ex,ey=77,-188
+  if k=='D':
+   path(f'M{A} {B}L{ex} {ey} {X} {Y}','none',ink,22)
+   segment((A,B),(ex,ey),bone,slate,20)
+   segment((ex,ey),(X,Y),bone,slate,17,True)
+   group('shirt-cuff',f'translate({X} {Y}) rotate({math.degrees(math.atan2(Y-ey,X-ex))-90})')
+   box(-9,-20,18,11,bone);line(-9,-18,9,-18,slate,2);dot(5,-14,1.8,ink)
+   end()
+   if (wear or n==6 and beat=='B') and i:
+    group('torn-seam')
+    path(f'M{ex-10} {ey-7}l14 4 -7 6 16 9 -5 -11 7 -3 -13 -7Z',ink,slate,2.5)
+    path(f'M{ex-7} {ey+3}l-4 7 6 -2 -2 6','none',bone,2)
+    end()
+  else:limb([(A,B),(ex,ey),(X,Y)],skin if k=='S' else col,24 if k=='S' else 19)
   grasp=(i and not drop and pose!='laugh') or (not i and pose=='laugh')
   kind='grip' if pose=='carry' and not i else 'plant' if pose in ['rise','sit'] and not i else 'grip' if grasp or pose=='flag' else 'point' if pose=='laugh' else 'open'
   palm(X,Y,kind,{'B':slate,'P':'#629982','D':bone,'S':skin}[k],(math.degrees(math.atan2(tip[1]-Y,tip[0]-X))+90 if grasp else -45 if kind=='open' and i else 0))
- if wear and k=='D':path(f'M{lean+24} {u+22}l9 6 -6 7 12 4','none',bone,3)
- if wear and k=='S':dot(*knees[0],8,'#735746')
+ if n==6 and beat in 'BC' and k=='B':
+  group('bright-metal')
+  path(f'M{lean+8} {u+35}l15 8m-20 0l14 7m-16 0l9 6','none','#e2f6ff',4)
+  end()
+ if wear and k=='S':
+  group('mud-left-knee')
+  for dx,dy,radius in [(0,1,7),(-5,-4,3),(8,-9,2),(4,8,3),(-6,-14,2)]:
+   dot(knees[0][0]+dx,knees[0][1]+dy,radius,'#735746')
+  end()
  end()
 def parked(k,x,side):
- tool(k,x,396,x-side*137,396,.77)
+ tool(k,x,383,x-side*137,383,.77)
 def prep(k,x):
  group('detail-'+k,f'translate({x} 0)')
  segment((-230,214),(-89,311),slate,ice,53)
@@ -247,22 +315,28 @@ def timber(x,y,angle,z):
  group('cross-of-thirteen',f'translate({x} {y}) rotate({angle}) scale({z})')
  box(-15,-355,30,355,'#895537');box(-121,-279,242,32,'#a97546')
  line(-10,-350,-10,-4,gold,2);line(-116,-272,116,-272,gold,2)
- path('M-74 -280L-23 -288Q0 -266 23 -288L74 -280 110 -227 69 -204 60 -222 60 -108 -60 -108 -60 -222 -69 -204 -110 -227Z','#a32c3e',bone,3)
+ path('M-74 -280L-23 -288Q0 -266 23 -288L74 -280 110 -227 69 -204 60 -222 60 -154 -60 -154 -60 -222 -69 -204 -110 -227Z','#a32c3e',bone,3)
  path('M-100 -238L-75 -223M100 -238L75 -223','none',bone,6)
- txt(-36,-251,'PURDY',20,'#ffffff') if angle else txt(-50,-235,'PURDY',28,'#ffffff')
- txt(-35,-117,'13',55,'#ffffff') if angle else txt(-52,-143,'13',81,'#ffffff')
+ txt(-35,-259,'PURDY',18,'#ffffff') if angle else txt(-50,-235,'PURDY',28,'#ffffff')
+ txt(-31,-177,'13',49,'#ffffff') if angle else txt(-52,-164,'13',76,'#ffffff')
  end()
 def action(n,i,w):
  if n==7 and i in (0,1):
   group('gallery-collar')
   for x in (90,166):
    line(x,241,x+(18 if i or x==166 else 0),184,ink,33)
-   dot(x+(18 if i or x==166 else 0),163,19,'#8a7166')
-  line(99,203,166,194,slate,13);dot(167,194,9,gold)
+   group('gallery-gaze',f'translate({x+(24 if i else 18 if x==166 else 0)} 163) rotate({16 if i else -7})')
+   path('M-17 -13Q5 -28 18 -9L24 3 17 4 12 17H-6L-19 5Z','#a88369',ink,2)
+   path('M-21 4L-23 -12Q-6 -30 19 -14L17 -7 -7 -7 -10 3Z',ink)
+   line(8,-3,16,-2,ink,3)
+   end()
+  segment((99,203),(125,210),slate,ice,15)
+  segment((125,210),(163,194),slate,ice,13,True)
+  palm(163,194,'grip' if not i else 'open',gold,-25)
   box(26,228,202,10,'#573c34')
   end()
  if n==4 and i==1:
-  timber(928,376,-51,.94);figure('B',204,374,1,'lower',4,.97);figure('D',691,374,-1,'carry',20,.97);return
+  timber(895,376,-10,.94);figure('B',204,374,1,'lower',4,.97);figure('D',765,374,-1,'carry',10,.97);return
  if n==4 and i==2:
   box(824,385,168,15,ink);timber(908,386,0,.92)
  if n==12 and i==2 and w==12:
@@ -277,7 +351,7 @@ def action(n,i,w):
   for j in range(2):
    txt(230,153+j*88,p['scoreproof']['labels'][j],30);line(712,154+j*88,792,154+j*88,gold,3)
   return
- if n in [20,21,22] and (n!=22 or i<2):flag(831,316)
+ if n in [20,21,22] and (n!=22 or i<2):flag(510 if n==22 and i==1 else 767 if n==20 and i==2 else 899,316)
  if n in [13,23] or n in [12,22] and i>=(2 if n==12 else 1):
   left=w in (3,8);wide=i!=1 or n in [12,22]
   for k,side,win in [(L,1,left),(R,-1,not left)]:
@@ -285,7 +359,7 @@ def action(n,i,w):
    x=(290 if side==1 else 730) if wide else 510
    pose=('drop' if n==22 and i==1 else 'flag' if g and n==22 else 'drop' if g else 'lower') if win else 'sit'
    if win and n==13:x-=side*52
-   if win and n==23:flag(x+side*(122 if side==1 else 200),375)
+   if win and n==23:pose='flag'
    figure(k,x,375,side,pose,-6,.96 if wide else 1.17,wear=1)
    if g or not win:parked(k,x,side)
   return
@@ -309,10 +383,11 @@ def action(n,i,w):
  if key=='180':lft='rise'
  if key=='192':lft='brace';lean=17
  if key=='151':
-  for x in [365,655]:line(x,320,x,378,gold,6);dot(x,320,10,bone)
+  for x in [457,563]:line(x,312,x,378,gold,6);dot(x,312,10,bone);line(x-16,378,x+16,378,gold,5)
  if mode=='clash':sep=68*scale;lean=35 if n%2 else 24;lean2=59-lean;lft=rgt='clash'
  if mode=='press':scale=.88;sep=68*scale;lean=25;lean2=34;lft=rgt='clash'
  if mode=='hit':sep=167*scale;lean=19;lean2=23;lft=rgt='brace'
+ if key=='51':sep=118*scale;lean=17;lean2=22;lft=rgt='guard'
  if key=='61':sep=128*scale;lft='clash';lean=-8
  for k,side,pose,t in [(L,1,lft,lean),(R,-1,rgt,lean2)]:
   x=510-side*sep
@@ -322,8 +397,9 @@ def action(n,i,w):
   if mode=='press':hit=(sep/scale,-312);pose='press';scale=.88;sep=68*scale
   if key=='220':t=35 if (w==3)==(side==1) else 24
   if key=='50' and k=='D':pose='look'
-  if key=='51':hit=(sep/scale+29,-302)
-  figure(k,x,374,side,pose,t,scale,hit,n>=7 if not g else n>=18 or key=='172')
+  if key=='51':hit=(sep/scale+18+(76 if k=='B' else -76),-306 if k=='B' else -321)
+  wear=n>=7 or key=='62' if not g else (n>=18 or key=='172' if k=='S' else n>=19 or key=='182')
+  figure(k,x,374,side,pose,t,scale,hit,wear)
 def plaque(x,y,w,label):
  box(x,y,w,56,ink);line(x,y,x+w,y,gold,2);txt(x+18,y+37,label,22)
 def graphic(n,i):
@@ -344,10 +420,12 @@ def graphic(n,i):
    path(f'M{x+37} {y}q37 -18 79 0','none',ice,3)
   group('reaction')
   if i==0:
-   path('M283 330L356 238 441 165M667 330L608 220 504 167','none',gold,21)
+   for shoulder,elbow,wrist in [((283,330),(356,238),(441,165)),((667,330),(608,220),(504,167))]:
+    segment(shoulder,elbow,gold,ink,32);segment(elbow,wrist,gold,ink,26,True)
    palm(441,165,'open',bone,-127);palm(504,167,'open',bone,132)
   else:
-   path('M247 335L326 239 376 205M662 327L595 239 552 210','none',ice,20)
+   for shoulder,elbow,wrist in [((247,335),(326,239),(387,208)),((662,327),(595,239),(550,208))]:
+    segment(shoulder,elbow,ice,slate,30);segment(elbow,wrist,ice,slate,24,True)
    for x in (387,550):palm(x,208,'grip',gold,24 if x<500 else -24)
   end()
   box(0,348,1020,92,ink);line(0,348,1020,348,gold,5)
@@ -424,7 +502,7 @@ for p in D['pages']:
   r=random.Random(s['beat_id']);y=150+470*i;g=14<=n<=23 or n in [2,24] and i==1 or n==3 and i==2
   group(s['beat_id'],f'translate(24 {y})');a('<g clip-path="url(#frame)">')
   # Selective optical push on single-focus beats. All unheld weapons stay visible in release masters.
-  zoom={(5,1):(1.32,510,32),(6,0):(1.52,510,78),(7,1):(1.24,445,65),(8,1):(1.28,510,70),(9,1):(1.25,510,85),(10,0):(1,510,0),(11,1):(1.46,510,80),(13,1):(1.10,510,120),(16,1):(1.24,510,50),(17,1):(1.49,510,85),(18,1):(1.24,510,10),(19,1):(1.32,510,55),(20,2):(1.45,510,75),(21,1):(1.21,510,39),(22,0):(1.25,510,10),(23,1):(1.10,510,120)}
+  zoom={(5,1):(1.32,510,32),(6,0):(1.52,510,78),(7,1):(1.24,445,65),(8,1):(1.28,510,70),(9,1):(1.10,510,98),(10,0):(1,510,0),(11,1):(1.46,510,80),(13,1):(1.0,510,120),(16,1):(1.24,510,50),(17,1):(1.49,510,85),(18,1):(1.24,510,10),(19,1):(1.32,510,55),(20,2):(1.31,510,80),(21,1):(1.21,510,39),(22,0):(1.25,510,10),(23,1):(1.0,510,120)}
   if (n,i) in zoom:
    z,cx,cy=zoom[n,i]
    group('framing',f'translate({cx*(1-z)} {-cy*(z-1)}) scale({z})')

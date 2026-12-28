@@ -1,5 +1,7 @@
 # The Island Narrows · Round 2 Playoffs
-[Sunday cut and grade](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
+[Current 30-position review](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+
+[Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
 [Advanced summit and 30-position review](SUMMIT.md) · [All 37 rehearsal sheets](DIRECTION.md) · [Silhouette test](isolation.svg)
 
@@ -456,7 +458,7 @@ Continuity out: Neutral crest reset; weapons owned.
 
 [Portrait study](portrait/R2-P011.svg) · [Performance and continuity](DIRECTION.md#r2-p011)
 
-*PNG composition · 10:45 · Let a 90 mm double grip carry the middle panel. Breath fades in the pause. End on two upright bodies in equal light before either branch.*
+*PNG composition · 10:45 · Let a 90 mm double grip open the page. Breath fades in the pause. End on two upright bodies in equal light before either branch.*
 
 The crowd grew quiet enough to hear exhausted breathing. The cold had finally reached the spectators; the men in the court had been too occupied to notice it. Duckhook tightened his grip. Byars was still standing. There would be no comfortable approach to the last exchange.
 
@@ -553,7 +555,7 @@ Continuity out: Duckhook lowers his hand before the result cut. Byars keeps his 
 
 [Portrait study](portrait/R2-P013-W8.svg) · [Performance and continuity](DIRECTION.md#r2-p013-w8)
 
-*PNG composition · 10:50 · Start close on the defeated contender, widen to grounded equipment, then give the official result a separate matte panel. Preserve two decimals.*
+*PNG composition · 10:50 · Establish both contenders, move closer to the defeated contender and grounded equipment, then give the official result a separate matte panel. Preserve two decimals.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_8**
 
@@ -591,7 +593,7 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 [Portrait study](portrait/R2-P013-W12.svg) · [Performance and continuity](DIRECTION.md#r2-p013-w12)
 
-*PNG composition · 10:50 · Start close on the defeated contender, widen to grounded equipment, then give the official result a separate matte panel. Preserve two decimals.*
+*PNG composition · 10:50 · Establish both contenders, move closer to the defeated contender and grounded equipment, then give the official result a separate matte panel. Preserve two decimals.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_12**
 

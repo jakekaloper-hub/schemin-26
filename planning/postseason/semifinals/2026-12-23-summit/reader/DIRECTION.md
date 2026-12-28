@@ -11,9 +11,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Breath vapor and mist suggest cold before any contact.
 
-**Silent intent** · Two separate contests will narrow four to two.
+**Silent intent** · Four silhouettes keep equal scale in two separate pairs.
 
-**Page turn** · Read left to right from stone to cloth; no favored champion.
+**Page turn** · Cut the break between courts to the bracket fork.
 
 **Lens sequence** · 35 mm single full-page tableau, eye-level silhouettes, equal subject scale across detached halves; keep masthead on quiet sky.
 
@@ -41,9 +41,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Quiet graphic rhythm, no crowd implied.
 
-**Silent intent** · The bracket is contingent despite the season narratives.
+**Silent intent** · Two courts feed one unfilled bracket.
 
-**Page turn** · From contrasting early records to two unbeaten-run stakes.
+**Page turn** · Hold on the empty fork before the prior round receipts.
 
 **Lens sequence** · 35 mm wide Crown relief → 35 mm independent Grove relief, same perspective scale → orthographic rail graphic, no winner emphasis.
 
@@ -71,9 +71,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Metal set down and fabric drawn taut, implied not heard.
 
-**Silent intent** · Each survivor now has a different problem to solve.
+**Silent intent** · Intact tools belong to four survivors.
 
-**Page turn** · Quarterfinal receipts give way to intact tools.
+**Page turn** · End on the putter diagonal and pick up the pencil at the Beach.
 
 **Lens sequence** · 65 mm ledger detail → 50 mm isolated Crown sword/belt and putter prep vignettes → 50 mm separate Grove plunger/trident details. Do not merge rooms.
 
@@ -97,13 +97,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · After UNDER 20.0, stop the pencil. Cut to Whipple counting seats before any mark can read as settlement.
 
-**Acting** · Whipple notices chair shortage; Jake counts; Babb measures; all eight and companion stay distinct.
+**Acting** · Whipple spots the gap first. Jake counts eight. Mud Dogs noses the jack while Jake checks the retriever and Pryor guards the red ball. Welty braces, Zeek and Babb stretch the cord, Look clears the deck on four hooves.
 
-**Physical sound cue** · Towel snap, cord tightening, cold surf.
+**Physical sound cue** · Stop the pencil above the Purdy line. Let Whipple’s towel snap answer Jake.
 
-**Silent intent** · Whipple anticipates two newcomers without naming them.
+**Silent intent** · Eight places leave two people expected.
 
-**Page turn** · Hold on two empty chair widths before the red jersey cut.
+**Page turn** · Hang on the two bare widths and match the towel edge to jersey red.
 
 **Lens sequence** · 28 mm knee-height terrace master → 50 mm across same diagonal → 40 mm profile; no axis flip; cut white towel edge to jersey red. All 8 admissions required.
 
@@ -127,13 +127,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Match the upright 1 on the jersey to the ticket rule. Purdy’s 42.86 then and 2.84 now explain the weight. Only the empty jersey hangs.
 
-**Acting** · Duckhook drags the PURDY 13 jersey cross; Byars answers without approaching until parked.
+**Acting** · Duckhook parks timber and empty PURDY 13 jersey off the route. His carrying shoulder stays high under Byars’s gaze.
 
-**Physical sound cue** · Timber scrapes flat stone, then stops.
+**Physical sound cue** · Timber stops scraping. Give the answer to Byars in the quiet.
 
-**Silent intent** · The cross is his grudge, not a body or sacred object transferred.
+**Silent intent** · The weight stays in the shoulder after the timber lands.
 
-**Page turn** · Match chair/towel timber geometry to the cross; hold the parked prop.
+**Page turn** · Leave the jersey parked and follow only the backward gaze.
 
 **Lens sequence** · 65 mm detached receipt details → 35 mm wide fixed opposite entrances, Byars left Duckhook right; hold camera for drag → 35 mm wide parked timber and distinct ascending lanes. Do not cross axis or confuse marker with opponent.
 
@@ -161,9 +161,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Single dry metal strike, two boot scrapes.
 
-**Silent intent** · Old grievance costs attention, not ownership of the hat.
+**Silent intent** · The delayed turn nearly costs the brim.
 
-**Page turn** · Crossed tools echo the earlier timber; let receipt line land on recoil.
+**Page turn** · Carry the crease into the next clash.
 
 **Lens sequence** · 35 mm level wide, feet planted → 50 mm contact profile just above brim, match timber silhouette through angle not VFX → 65 mm tight medium recoil both still readable. Byars left / Duckhook right.
 
@@ -191,9 +191,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Putter glance rings against armor; torn seam registers muted friction.
 
-**Silent intent** · The unusual weapon has changed the king’s expectations.
+**Silent intent** · The boot stops the slide before the guard recovers.
 
-**Page turn** · Land on the scuffed plate and seam, not another guard.
+**Page turn** · Carry the plate mark and torn seam into the gallery wide.
 
 **Lens sequence** · 40 mm medium-wide shoulder approach → 50 mm side medium glancing putter contact → 35 mm wide planted recovery, spatial reset on same axis.
 
@@ -221,9 +221,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Crowd cloth rustle contrasts with shoulder thud.
 
-**Silent intent** · The spectators share suspense but remain outside the contest.
+**Silent intent** · Two protected neighbors lean with the checker.
 
-**Page turn** · Open to height and separate positions; close on askew hat and rumpled cape.
+**Page turn** · End on the skewed brim before opening a stair of space.
 
 **Lens sequence** · 35 mm wide link and protected-gallery foreground → 50 mm level-center shoulder clash, weapon separation → 35 mm wide reset, no fall or contact on stairs.
 
@@ -251,9 +251,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Sole scrape and quiet breath instead of repeated metallic clash.
 
-**Silent intent** · The favorite line and historical margin predict nothing certain.
+**Silent intent** · Byars gives a step while Duckhook interrupts his glove check.
 
-**Page turn** · Cut from ledger differences to one physical retreat.
+**Page turn** · Cut from the retreating boot to opposing knees.
 
 **Lens sequence** · 35 mm separated advance → 50 mm medium crossed guard with both grips → 65 mm tight medium backward step and glove check; retain visible cause-and-effect.
 
@@ -281,9 +281,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Two close thuds, ragged breath.
 
-**Silent intent** · Tiny historical margins now rhyme with a visually even stalemate.
+**Silent intent** · Each takes one knee and rises under his own power.
 
-**Page turn** · Hold low on one knee apiece before rebuilding vertical silhouettes.
+**Page turn** · Use the gap between knees to separate the climbs.
 
 **Lens sequence** · 35 mm side-wide contact → 50 mm low medium opposite knees, both tools readable → 35 mm wide both rise independently; same floor/axis.
 
@@ -311,9 +311,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Tight tool friction and sparse dialogue.
 
-**Silent intent** · Attention is not the same as advancement.
+**Silent intent** · Duckhook looks past the low bind to the seat.
 
-**Page turn** · Forward approach to crest, then let the seat line close the page.
+**Page turn** · Lose the seat and fill the frame with tired grips.
 
 **Lens sequence** · 35 mm forward approaches separately → 50 mm low medium bind on level crest, heads/grips/feet within frame → 35 mm wide release/reset. No contact in transit.
 
@@ -341,9 +341,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Visible breaths, audience quiet, one shoulder check.
 
-**Silent intent** · Both remain able to win on either branch.
+**Silent intent** · Both break contact still upright.
 
-**Page turn** · Compress scale to grips, widen into neutral exhausted stance.
+**Page turn** · Use the identical open interval before either last exchange.
 
 **Lens sequence** · 65 mm single simultaneous two-grip composition (not fourth shot) → 50 mm medium side shoulder collision, clear tools → 35 mm wide planted distance, neutral stances.
 
@@ -371,9 +371,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Putter clack on flat stone, then silence.
 
-**Silent intent** · The king survives another challenge without being crowned anew.
+**Silent intent** · The loose putter stops short of the lowered blade.
 
-**Page turn** · Reprise cross/title as denial; hold space around seated loser.
+**Page turn** · Leave room for the seated duck to straighten the brim.
 
 **Lens sequence** · 35 mm wide neutral start → 50 mm compact contact with putter released onto visible stone after recoil; 40 mm conscious seated Duckhook, both tool locations legible. Both branches identical camera height/axis/tonal range; activation after certified outcome only.
 
@@ -397,13 +397,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Let the nod precede the laugh. Point at Byars, never at the jersey.
 
-**Acting** · Byars sits and nods; Duckhook points and laughs with free hand, putter lowered; belt intact.
+**Acting** · Byars releases his sword on one knee, sits and nods, belt intact. Duckhook holds the bill closed briefly, then points with one free index and laughs, putter low in the other hand.
 
-**Physical sound cue** · Warm short laugh, sword set on stone; no jeering.
+**Physical sound cue** · Sword settles first. Allow four tenths before the warm laugh and lowercase line.
 
-**Silent intent** · A narrow old loss has become a friendly reversal.
+**Silent intent** · The nod licenses the laugh.
 
-**Page turn** · Pause on nod before exact lower-case line; no extra panel.
+**Page turn** · Drop the pointing hand before Byars checks the belt.
 
 **Lens sequence** · 35 mm wide neutral start → 50 mm putter checks sword aside, Byars lowers and releases own weapon; 40 mm seated Byars friendly nod and Duckhook open-bill laugh/one free pointing hand, belt fixed. Both branches identical camera height/axis/tonal range; activation after certified outcome only.
 
@@ -427,13 +427,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.
 
-**Acting** · Byars takes half-step back; Duckhook can recover his own putter and dignity.
+**Acting** · Byars gives half a step. Seated Duckhook straightens the same brim, putter still beside him.
 
-**Physical sound cue** · Held breath, weapon settled; detached score panel remains quiet.
+**Physical sound cue** · Brim fabric flexes. Keep the detached result quiet.
 
-**Silent intent** · Advancement changes, ownership and personhood do not.
+**Silent intent** · The near miss returns in the straightened brim.
 
-**Page turn** · Cut from private consequence to verified two-decimal result.
+**Page turn** · Detach the result from the crest before cutting to the tavern.
 
 **Lens sequence** · 35 mm wide half-step gives space → 50 mm detached seated loser, retain gear → 35 mm architecture result board only, protected spectators; no approved recovery-route implication.
 
@@ -457,13 +457,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.
 
-**Acting** · Duckhook lowers hand; Byars visibly retains belt and sword while recovering.
+**Acting** · Duckhook lowers his hand and steps back. Byars touches the belt, eyes up. His sword stays on the stone beside him.
 
-**Physical sound cue** · Release of laughter into calm, cloth settling.
+**Physical sound cue** · Laughter ebbs as cloth settles.
 
-**Silent intent** · The berth changes hands; the belt does not.
+**Silent intent** · A hand finds the belt without a downward glance.
 
-**Page turn** · Keep belt in frame before detached scoreboard.
+**Page turn** · Hold the belt through the cut to the separate certified result.
 
 **Lens sequence** · 35 mm wide half-step gives space → 50 mm detached seated loser, retain gear → 35 mm architecture result board only, protected spectators; no approved recovery-route implication.
 
@@ -487,13 +487,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · At 20:40 CT the projected total had fallen from 325.26 to 310.37, only 1.13 below 311½. Actual combined score 260.26. Both favorites covering and Purdy under could erase last week’s loss on either side of the total. No settlement marks.
 
-**Acting** · Look pins cord with one finger, Babb keeps other end, Zeek tilts shades; hold eye contact.
+**Acting** · Look pins the cord with one finger, pencil hovering in the other hand. Four hooves planted. Zeek tips shades down. Babb’s cuff betrays the tremor. Keep both Heist prices distinct.
 
-**Physical sound cue** · Paper scrape, taut cord, a pause before Look turns the joke back on Babb.
+**Physical sound cue** · Damp string rubs paper. Hold a beat before “That’s your end.” No pencil scratch.
 
-**Silent intent** · Four struggling tickets. The house could recover. The pencil never touches paper.
+**Silent intent** · Only Babb’s end trembles. Four tickets remain open.
 
-**Page turn** · Verified two price fields legible; match cord diagonal to standard seam.
+**Page turn** · Pause over the pencil and match the line to the standard seam.
 
 **Lens sequence** · 65 mm table-height cord-to-ledger → 35 mm unobstructed side master, 4 hooves in frame → 85 mm overhead slip, shared legs once, unequal price ticks only; cut diagonal cord to standard seam.
 
@@ -517,13 +517,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Start wide on the contested cloth. Hold Pitts upright against the weight of three scorers.
 
-**Acting** · Hollingshead tests plunger grip; Pitts gives three independent looks with one upright body.
+**Acting** · Hollingshead tests the grip. Three heads tilt together above one upright body before their attention divides.
 
-**Physical sound cue** · Cloth flutter in canopy, winter breath.
+**Physical sound cue** · Winter breath beneath wind in the canopy.
 
-**Silent intent** · Both past losing seasons have led to an equal start.
+**Silent intent** · Three heads tilt together over one planted body.
 
-**Page turn** · Deep forest opens to the unclaimed standard.
+**Page turn** · Separate those gazes as the two routes open.
 
 **Lens sequence** · 35 mm wide outer court establish → 50 mm medium Slob tests plunger → 50 mm medium Pitts checks space, all three heads and hands readable, eyelines matched.
 
@@ -551,9 +551,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Boots on damp earth, restrained cloth motion.
 
-**Silent intent** · Regular-season advantage cannot decide the next contest.
+**Silent intent** · Pitts studies his angle despite the deficit.
 
-**Page turn** · Keep season and matchup differences distinct; angle becomes route not shortcut.
+**Page turn** · Cut the sightline to the first shaft crossing.
 
 **Lens sequence** · 65 mm detached ledger → 50 mm two equivalent marker medium views → 35 mm wide separate forward lanes, axis locked, no shortcuts.
 
@@ -581,9 +581,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · First dry shaft contact then recoil, damp hem flick.
 
-**Silent intent** · Both retain tools and options after first contact.
+**Silent intent** · A planted brace takes the first impact.
 
-**Page turn** · Master wide defines reach; consequence detail shows new wear.
+**Page turn** · Go from long reach to shoulder range.
 
 **Lens sequence** · 35 mm wide level terrace → 50 mm medium shaft-on-shaft meet, both hands visible → 65 mm tight medium recoil with retained tools. Reverse axis only on future establishing wide.
 
@@ -611,9 +611,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Single shoulder thud, knee presses wet soil.
 
-**Silent intent** · Pitts has made Hollingshead work, not ended the contest.
+**Silent intent** · One knee sinks while the tool stays secure.
 
-**Page turn** · End on planted foot and muddy knee, not another frontal guard.
+**Page turn** · Follow the free hand down to the soil.
 
 **Lens sequence** · 50 mm medium already separated → 50 mm side medium shoulder/upper-arm contact, hand control → 65 mm close consequence low knee, Pitts resets in frame; same axis.
 
@@ -641,9 +641,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Soil shifts, armor scrape, breath.
 
-**Silent intent** · Hollingshead’s season comeback becomes a physical return.
+**Silent intent** · The weight leaves the palm before the plate is marked.
 
-**Page turn** · Low hand detail rises into marked armor; preserve scuff.
+**Page turn** · Let the scratch redirect the center gaze into the gap.
 
 **Lens sequence** · 50 mm ground-level rise → 50 mm side medium shaft crossing then separated shoulder-to-armor → 35 mm medium-wide recovery step and retained tools.
 
@@ -667,13 +667,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · McMillan’s 22.70 completes the trio. Let Pitts see the third threat before he can shift his weight.
 
-**Acting** · Pitts’s outer heads track grip and feet, center tracks opponent; one trident held by one body.
+**Acting** · Pitts tracks plunger and feet with the outer heads, the gap with the center. Keep both hands on the same trident.
 
-**Physical sound cue** · Three distinct neck motions; shaft scrape and boot skid.
+**Physical sound cue** · One boot skid under a single shaft scrape.
 
-**Silent intent** · Three perspectives are one coordinated competitor, not three fighters.
+**Silent intent** · Two outer heads track tool and feet. The middle watches space.
 
-**Page turn** · Use readable asymmetric eyelines before sideways redirection.
+**Page turn** · Cut from the inch between them to the cloth beyond reach.
 
 **Lens sequence** · 50 mm frontal medium all three heads/one grip → 50 mm profile redirect on same established side → 35 mm wide sideways brace and separated reset.
 
@@ -701,9 +701,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Wind in cloth, then one grounded check.
 
-**Silent intent** · The objective is visible but belongs to neither.
+**Silent intent** · Pitts catches Hollingshead looking past him.
 
-**Page turn** · Reopen clearing wide with untouched marker; reclose on recoil.
+**Page turn** · Hold air between hand and cloth before the snap.
 
 **Lens sequence** · 35 mm wide single-link move then level re-anchor (one shot) → 50 mm medium parry after arrival → 50 mm low medium shoulder-check and recoil, feet clear of marker.
 
@@ -731,9 +731,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Cloth snap and heavy breath now dominate.
 
-**Silent intent** · Both winning paths remain credible.
+**Silent intent** · Both bodies reset before either has touched the standard.
 
-**Page turn** · Make the spectator hush and exhaustion visible; end equidistant from cloth.
+**Page turn** · Preserve the same stance and distance in both resolutions.
 
 **Lens sequence** · 35 mm wide replant and marker distance → 50 mm low medium short bind and stop → 40 mm tight wide both upright breathing, no defeated pose.
 
@@ -757,13 +757,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · The 83.14 trio is pressure, never the deciding play by itself. Hollingshead must recover his footing before the claim.
 
-**Acting** · Hollingshead redirects with leverage, rises and alone raises marker; Pitts seated conscious, trident secure.
+**Acting** · Hollingshead redirects the shaft and recovers. Pitts sits conscious, trident resting. Only after the contest does Hollingshead park the plunger and take the pole with both hands.
 
-**Physical sound cue** · Plunger shaft check, cloth lifts; no victory thunder.
+**Physical sound cue** · A tool settles. Leave a pause before cloth moves.
 
-**Silent intent** · Points king claims this contest, not yet the title.
+**Silent intent** · Pitts sits before the plunger is laid aside and the cloth rises.
 
-**Page turn** · Low grounded pressure to upright cloth silhouette.
+**Page turn** · Match the raised cloth to three upward looks.
 
 **Lens sequence** · 50 mm medium shaft redirect then grounded shoulder contact → 35 mm wide conscious seated opponent and upright reach after tools down → 40 mm medium-wide selected winner raises standard, opponent recovers visible at distance.
 
@@ -787,13 +787,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · The 83.14 trio is pressure, never the deciding play by itself. Let Pitts win the last inch, with the deficit remembered.
 
-**Acting** · Pitts anticipates the approach with three eyelines, one body checks; then personally raises marker.
+**Acting** · Pitts checks with one shoulder. Hollingshead settles conscious beside his plunger. After the contest Pitts grounds the trident and lifts the pole with his own two hands.
 
-**Physical sound cue** · Shaft deflects, cloth lifts; three heads settle.
+**Physical sound cue** · Let the trident settle before the cloth lifts.
 
-**Silent intent** · The underdog has won this result; three heads share one victory.
+**Silent intent** · The trident rests before three gazes converge and one body lifts.
 
-**Page turn** · From divided head attention to shared upward gaze as marker lifts.
+**Page turn** · Follow the cloth into the reflection in dark glasses.
 
 **Lens sequence** · 50 mm medium shaft redirect then grounded shoulder contact → 35 mm wide conscious seated opponent and upright reach after tools down → 40 mm medium-wide selected winner raises standard, opponent recovers visible at distance.
 
@@ -817,13 +817,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.
 
-**Acting** · Hollingshead remains beside marker with own tool; Pitts conscious and recovering, all heads readable.
+**Acting** · Hollingshead stays at the raised standard, plunger resting clear. Pitts looks up with all three heads from the recovery position.
 
-**Physical sound cue** · Wind eases; detached scoreboard is quiet.
+**Physical sound cue** · Wind eases before the detached result.
 
-**Silent intent** · Historical comeback earns a finalist place, not a championship.
+**Silent intent** · Three heads look up at one already raised standard.
 
-**Page turn** · Cut cloth to exact result, no transfer of trident.
+**Page turn** · Leave the resting tools behind for a separate result panel.
 
 **Lens sequence** · 35 mm wide winner/standard and loser distance → 50 mm detached seated recovery, gear visible → 35 mm architectural result board separate protected spectators, no contestants.
 
@@ -851,9 +851,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · One rustle of cloth, rest still.
 
-**Silent intent** · The former 1–13 campaign does not define the finalist.
+**Silent intent** · The tilted chin catches cloth in the lenses.
 
-**Page turn** · Cut from three coordinated eyelines to exact certified result.
+**Page turn** · Hold the reflection before the separate result panel.
 
 **Lens sequence** · 35 mm wide winner/standard and loser distance → 50 mm detached seated recovery, gear visible → 35 mm architectural result board separate protected spectators, no contestants.
 
@@ -877,13 +877,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Return to Look’s hovering pencil. Give the pause to Babb. The spread, total and straight winner are three different questions.
 
-**Acting** · Gallery disputants point toward separate courts; Look remains only in detached narration.
+**Acting** · Keep Crown and Grove galleries separate. Look’s hovering pencil and two fingers belong to Beach narration only. Keep the ledger detached.
 
-**Physical sound cue** · Muted gallery murmur, pencil held above paper.
+**Physical sound cue** · Give Babb the sigh between the question and the reply. No pencil scratch.
 
-**Silent intent** · The game and the spread are not the same result.
+**Silent intent** · Two galleries react independently. The ledger supplies no answer.
 
-**Page turn** · Victory names yield to the unanswered margin.
+**Page turn** · Let the spoken two-finger reply lead to the last pair of names.
 
 **Lens sequence** · 35 mm wide anonymous Crown spectators → 35 mm wide separate Grove spectators → 65 mm neutral official ledger detail; never imply geographic adjacency.
 
@@ -911,9 +911,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Implied nib scratch; no crowd sound.
 
-**Silent intent** · Eliminated is a bracket status, not an arrival claim.
+**Silent intent** · The last two lines complete a record of ten.
 
-**Page turn** · Five names, then three, then two; pause on the pair.
+**Page turn** · Cut the two lines to two standing people only after separate admissions.
 
 **Lens sequence** · Orthographic graphic five original eliminations → three quarterfinal loser lines → two confirmed semifinal losers; type priority and protected margin.
 
@@ -937,13 +937,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Pitts leaves the 22½ unchallenged.
 
-**Acting** · Duckhook studies the deck slope; Pitts divides three head eyelines; Whipple makes room.
+**Acting** · Duckhook reads the deck slope, pointing hand down, marker retained. One of Pitts’s heads watches the jack, two face Babb. One hand steadies the parasol. Look shuts the book, Babb lets the cord go slack and Whipple slides the chairs together. Five lean in. Both newcomers stand.
 
-**Physical sound cue** · Chair feet scrape, surf, close book thump.
+**Physical sound cue** · Cover closes, string falls quiet, two chairs scrape. Leave the last words to Whipple.
 
-**Silent intent** · The two newcomers are welcomed, not judged.
+**Silent intent** · The pair reads the deck and jack before the cord falls slack.
 
-**Page turn** · Return to the opening terrace angle; cut the chair backs to rails.
+**Page turn** · Cut the two chair backs to opposite name rails.
 
 **Lens sequence** · 50 mm first separately cleared arrival, retain sightline → 40 mm second independent arrival, no travel sequence implied → 28 mm reverse of morning master, both standing beside two empty seats, cut chair backs to rails. Keep both admissions gating.
 
@@ -967,13 +967,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Hollingshead tips the shades up. No victory gesture.
 
-**Acting** · Duckhook reads the slope; Hollingshead tips his shades up above the handlebar; Whipple slides seats.
+**Acting** · Duckhook reads the deck slope, pointing hand down, marker retained. Hollingshead tips shades up above the handlebar. The tiny gold plunger stays on the towel. Look shuts the book, Babb lets the cord go slack and Whipple slides the chairs together. Five lean in. Both newcomers stand.
 
-**Physical sound cue** · Chair scrape and surf, brief pause at the question.
+**Physical sound cue** · Cover closes, string falls quiet, two chairs scrape. Leave the last words to Whipple.
 
-**Silent intent** · The losers are still capable of enjoying another contest.
+**Silent intent** · Slope and lifted shades lead to a shared question.
 
-**Page turn** · Return to morning composition, with both formerly empty spaces filled.
+**Page turn** · Hold the chair scrape into the two distant names.
 
 **Lens sequence** · 50 mm first separately cleared arrival, retain sightline → 40 mm second independent arrival, no travel sequence implied → 28 mm reverse of morning master, both standing beside two empty seats, cut chair backs to rails. Keep both admissions gating.
 
@@ -997,13 +997,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Pitts leaves the 22½ unchallenged.
 
-**Acting** · Byars secures the belt under one arm; Pitts divides eyelines; Whipple seats neither forcibly.
+**Acting** · Byars tucks the belt under one arm to smooth the burger towel on his own chair. One of Pitts’s heads watches the jack, two face Babb. One hand steadies the parasol. Look shuts the book, Babb lets the cord go slack and Whipple slides the chairs together. Five lean in. Both newcomers stand.
 
-**Physical sound cue** · Cloth settles, cover closes, two chairs scrape.
+**Physical sound cue** · Cover closes, string falls quiet, two chairs scrape. Leave the last words to Whipple.
 
-**Silent intent** · Prestige survives defeat; company is freely offered.
+**Silent intent** · A secured belt and three curious heads face the game.
 
-**Page turn** · The belt stays his while the two seats become communal.
+**Page turn** · Match chair backs to rails while both arrivals stand.
 
 **Lens sequence** · 50 mm first separately cleared arrival, retain sightline → 40 mm second independent arrival, no travel sequence implied → 28 mm reverse of morning master, both standing beside two empty seats, cut chair backs to rails. Keep both admissions gating.
 
@@ -1027,13 +1027,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Hollingshead tips the shades up. No victory gesture.
 
-**Acting** · Byars straightens his towel without surrendering belt; Hollingshead lifts shades; Whipple welcomes.
+**Acting** · Byars tucks the belt under one arm to smooth the burger towel on his own chair. Hollingshead tips shades up above the handlebar. The tiny gold plunger stays on the towel. Look shuts the book, Babb lets the cord go slack and Whipple slides the chairs together. Five lean in. Both newcomers stand.
 
-**Physical sound cue** · Terry cloth rustle, chair scrape, surf.
+**Physical sound cue** · Cover closes, string falls quiet, two chairs scrape. Leave the last words to Whipple.
 
-**Silent intent** · Two disappointed competitors can join a game without replaying it.
+**Silent intent** · One hand smooths a towel as another lifts shades.
 
-**Page turn** · Match chair backs to two open championship rails.
+**Page turn** · Reverse the morning gap and cut the close chairs to distant names.
 
 **Lens sequence** · 50 mm first separately cleared arrival, retain sightline → 40 mm second independent arrival, no travel sequence implied → 28 mm reverse of morning master, both standing beside two empty seats, cut chair backs to rails. Keep both admissions gating.
 
@@ -1057,13 +1057,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Let the finalist spaces carry equal light. No inferred seeding from Allen or the Purdy line.
 
-**Acting** · Treat the two certified names as equal actors on parallel detached rails.
+**Acting** · Keep the two certified names equally weighted at opposite ends of the line. The two arrivals remained standing.
 
-**Physical sound cue** · Chair scrape carried as visual memory into still graphic.
+**Physical sound cue** · A last remembered scrape against a still graphic.
 
-**Silent intent** · The last opponent is now the only remaining opponent.
+**Silent intent** · The two names stand apart after two chairs came together.
 
-**Page turn** · The occupied chairs rhyme with the occupied name positions.
+**Page turn** · Leave the center empty and carry the two ends into gate outlines.
 
 **Lens sequence** · Orthographic Crown winner plaque → matching Grove winner plaque → unified two name rails; align to prior chair backs without implying geographic movement.
 
@@ -1091,9 +1091,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical sound cue** · Wind and cold hush conveyed by fog and fading edges.
 
-**Silent intent** · The final is possible, not already contested or won.
+**Silent intent** · Steps fade before trees and two gates linger empty.
 
-**Page turn** · From legible rails to almost unreadable horizon; stop on the final title.
+**Page turn** · Let the last edges disappear before the title settles.
 
 **Lens sequence** · 35 mm editorial wide abstract separated silhouettes → 50 mm implied graphic gate shapes in open field → full-width dark end frame title only; alternate actual gates held.
 

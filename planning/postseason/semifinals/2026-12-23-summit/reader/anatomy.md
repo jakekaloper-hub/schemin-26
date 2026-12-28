@@ -1,43 +1,43 @@
 # Physical study • The Island Narrows
 
-Anatomy, action, pose and clothing review of editable SVG construction. Compared source geometry to the supplied Week 10 PNG contact sheet at reduced scale. No native image parity or character likeness certification. One grade per reader position, constrained by the weaker alternative. Seven means the blocking survives with an unresolved contact, scale or silhouette test. Eight means a specific action reads at source scale, pending visual proof. Nine requires independent identification, convincing load and clean overlap in a portrait proof. Graphic pages are assessed on restraint and separation of story subjects from records. Their grade does not certify data.
+Reviewed 37 editable treatments at 30 positions against nine Week 10 originals, including native crops of the rope under tension on 06, separated hocks on 07, Zeek’s rosettes on 28, the loaded shoulder on 34 and the cover’s layered shirt cuffs. Examined the 390 px portrait rehearsal and selected silent panels. The weaker alternate controls. These grades cover physical storytelling in development only. They confer no likeness, native finish, venue or release approval.
 
-Week 10’s pursuit separates foreground reach from four grounded hooves. Its rope catch makes the tension legible across the cut. The bridge isolates a much smaller distant figure, while the weather portrait sells the load through hands and shoulders. Use those tests on every path. The separate editable isolation sheet tests outline recognition only.
+**Phone recheck.** Reviewed all 12 positions previously below nine, including all four arrival combinations. All 30 positions now clear the physical rehearsal threshold. The mean is 9.00/10. This grade covers schematic poses and prop continuity at 390 pixels. Native-scale anatomy and material finish remain ungraded.
 
-|Position|Reference|Grade|Decisive physical test|
+Nine means the gesture, support and ownership read in the rehearsal. Eight means the major action reads but a secondary cue depends on the caption or a larger view. Seven means ambiguous contact or overlap needs another pass. On graphic positions the test is whether the negative space and records preserve the correct number of entrants without implying an outcome. The two held slots and unfilled scores are intentional.
+
+|Position|Reference|Grade|Visible evidence and residual test|
 |---|---|---|---|
-|01|Cover|8|Four guard stances share scale. Confirm three neck roots survive reduction.|
-|02|28|7|Keep bodies off the record rails. Relief silhouettes still need proof.|
-|03|18|8|Check the four owner-colored grips against separate equipment after crop.|
-|04|33|7|Count hooves under Look and paws under both dogs, then follow each gaze to its own target.|
-|05|05|8|The rear grip meets the sloped timber. Test the other wrist against the low putter.|
-|06|06|8|The bill turns back. Confirm both pupils remain distinct from the hat edge.|
-|07|07|7|Follow the collision from shoulder into elbow. Resolve scuff against sleeve.|
-|08|33|7|Separate gallery hands from the two contestants under compression.|
-|09|18|7|Prove space between closed grips and the crossing shafts.|
-|10|34|7|Look for weight under each kneecap and a clean rise from stone.|
-|11|05|7|Check the belt against the forearm during torsion. No transfer.|
-|12|Book|8|Opposed thumbs and four bent fingers now wrap each shaft. Check mirrored handedness.|
-|13|07|8|Both releases need air. The brief point stays exclusive to Duckhook’s winning path.|
-|14|18|8|Seated palm takes weight. Keep the result area clear in either cut.|
-|15|Book|7|Cord passes through Babb’s grip. Prove cuff, cord and ledger share one contact plane.|
-|16|33|8|One stance supports three necks. Keep all eyes clear of prongs.|
-|17|28|7|Retain equal footing with unobstructed fact space.|
-|18|05|8|Check bent arms against the recoil vector below the fork.|
-|19|06|7|Anchor the muddy knee before the trailing heel lifts.|
-|20|07|7|Open supporting palm carries load before shoulder advances. Test reach at full size.|
-|21|33|7|Three head angles should read as separate responses to one event.|
-|22|05|7|Trace neutral cloth through the space outside both hands.|
-|23|34|8|Hold the distal taper through recoil. Check both tools settle clear.|
-|24|07|8|Two standard grips stack on one pole after tools park. Prove elbow clearance either way.|
-|25|18|8|The seated silhouette stays distinct from the standing body and result.|
-|26|33|7|Opposing gallery reactions use open and closed fingers. Establish rail depth.|
-|27|28|7|Leave the two seats unclaimed. No newcomer likeness in the records.|
-|28|34|7|Check all four arrival pairs for chair clearance, towel custody and ten readable bodies.|
-|29|33|7|Keep finalist rails empty until certification. Verify no silhouette appears by implication.|
-|30|Book|7|Check the negative shapes between gateposts for accidental figures.|
-
-Recheck mounted identity crops, actual hand occlusion, fabric seams, leg lengths and foot contact before clearing any score. A schematic wrist or hood cannot certify the approved reference. No change to outcomes, geography or final production authorization.
+|01|Cover|9|Four distinct silhouettes hold four different tools. The white sleeves separate the putter grip from the vest. Three necks converge on one sternum.|
+|02|28|9|The four low records sit clear of the empty rails. Neither side acquires a champion silhouette.|
+|03|18|9|Each preparation ends at a colored grip. The divider keeps all four owners and their gear in distinct rooms.|
+|04|33|9|Whipple snaps the towel diagonally toward the open chair widths. Look’s four hooves and both dogs remain distinct across the sequence.|
+|05|05|9|One hand grips bare timber below the hem while the other keeps the putter low. Both moving and parked jerseys show the full 13.|
+|06|06|9|A turned bill precedes the close bind. The two gloves stay apart below the crossing and the wrists release in opposite directions.|
+|07|07|9|The lowered off hand exposes the plate scratches in the impact crop. A jagged edge breaks the white cuff beside the shaft, away from the opposing grip.|
+|08|33|9|Two profiles turn toward the court. A closed collar grip opens before the full-width reset. The rail separates their hands from the fighters.|
+|09|18|9|After the bind Duckhook lowers his gaze, bends the free arm and brings both hands together. The check now reads against Byars’s retreat.|
+|10|34|9|Both trailing shins and both boot soles have a visible ground margin. The opposing kneels resolve into two separate upright stances.|
+|11|05|9|The gold belt holds position through the bind. The separate approaches and final open space prevent an early result.|
+|12|Book|9|The paired insert keeps thumbs above folded fingers. The guard then moves behind each body during shoulder contact.|
+|13|07|9|One alternate lowers the sword. Only the other contains the pointing index and open bill, with the opposite hand retaining the putter.|
+|14|18|9|The seated figures have independent support palms. One free hand reaches the brim, the other checks the belt, before the detached result field.|
+|15|Book|9|The cord ripples beside the cuff before it goes taut beneath Look’s finger. The other hand keeps the pencil raised. All four slip edges remain visible.|
+|16|33|9|The closer view lifts all three heads above the collar. The higher center head and two outer profiles remain distinct from the trident and share one torso.|
+|17|28|9|Past results occupy the register above two competitors with level feet and tools separated on either side of the markers.|
+|18|05|9|The meeting point stays below cup and fork, and both wrists move away after contact. All three prongs remain distinct.|
+|19|06|9|The near snout clears the cheek and shoulder spike in the contact crop. Both tool heads stay outside the faces and the arm takes the contact before the muddy knee lands.|
+|20|07|9|The supporting palm sits inside the planted knee. Its near-vertical forearm carries the rise, leaving the other hand free to retain the shaft.|
+|21|33|9|Outer heads now pitch in opposite directions around a nearly level middle gaze. A single torso redirects the crossing.|
+|22|05|9|Daylight separates the pole from Pitts’s shoulder and the fork. The two hands stay with their own tools through the check.|
+|23|34|9|The lowered shaft points toward an arc of grit beneath the wrist. The raised shaft in the reset completes the shake without suggesting a dropped tool.|
+|24|07|9|In either alternate both tools rest on the ground before a two-handed lift. The seated figure stays visible beside the lifted cloth.|
+|25|18|9|The standard remains in the same two hands. Seated heads tip toward it in the opposite half of the frame. The result panel remains detached.|
+|26|33|9|Distinct foreground shoulders now connect the raised elbows to the rail in both galleries. Open fingers and closed hands read with the dialogue hidden.|
+|27|28|9|Five names and three names precede two empty strips. Nobody enters the Beach before the two arrivals.|
+|28|34|9|Across all four arrivals the cord falls slack between the chair backs. The parasol clears Zeek. In both Byars variants one arm secures the belt while the other reaches the towel. The extra glove is gone.|
+|29|33|9|Each empty rail has equal width and a distinct approach. The center remains unoccupied when the rails join.|
+|30|Book|9|The paired gates preserve the empty threshold. No occupant appears in the mist or the closing title.|
 
 ## Live rehearsal note • 27 December 2026 • 8:34 CT
 

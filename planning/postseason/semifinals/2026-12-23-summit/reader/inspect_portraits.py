@@ -21,8 +21,13 @@ def inspect(p):
   imgs=[]
   for mode in [0,1]:
    if mode:f.write_text(re.sub('<text .*?</text>','',s,flags=re.S))
-   data=subprocess.check_output(['inkscape',str(f),'-w','210','--export-type=png','-o','-'],stderr=subprocess.DEVNULL)
-   imgs.append(Image.open(BytesIO(data)).convert('RGB'))
+   data=subprocess.check_output(['inkscape',str(f),'-w','390','--export-type=png','-o','-'],stderr=subprocess.DEVNULL)
+   diag=Image.open(BytesIO(data)).convert('RGB')
+   dest=P('/tmp/phone9')
+   dest.mkdir(exist_ok=True)
+   diag.save(dest/(id+('-silent' if mode else '')+'.png'))
+   diag.thumbnail((210,374),Image.Resampling.LANCZOS)
+   imgs.append(diag)
   return (id,imgs,errors,len(r))
 with concurrent.futures.ThreadPoolExecutor(6) as ex:res=list(ex.map(inspect,d['pages']))
 print(sum(x[3] for x in res),[(a,c) for a,b,c,e in res if c])
