@@ -18,6 +18,29 @@ def wrap(y,s,z=21,c=bone):
  for row in textwrap.wrap(s,39 if z>20 else 43):
   txt(1060,y,row,z,c);y+=z+7
  return y
+def segment(start,stop,c,e,w,distal=False):
+ x,y=start;X,Y=stop
+ group('distal' if distal else 'proximal',f'translate({x} {y}) rotate({math.degrees(math.atan2(y-Y,x-X))+90}) scale({w/20} {max(1,math.hypot(X-x,Y-y))/60})')
+ if distal:
+  path('M-9 0Q-8 -9 3 -8Q17 -5 11 24L6 53Q8 66 0 65Q-7 65 -6 57L-11 23Z',c,ink,2)
+  path('M-7 4Q-9 15 -3 31L-3 48M7 7L5 20','none',e,1.5)
+ else:
+  path('M-11 4Q-8 -16 8 -9Q17 -3 12 28L8 59Q4 69 -8 60L-14 24Z',c,ink,2)
+  path('M-9 3Q-12 25 -4 39L-5 53M7 0Q10 16 6 22','none',e,1.6)
+ end()
+def palm(x,y,kind,c,angle=0):
+ group('hand-'+kind,f'translate({x} {y}) rotate({angle})')
+ if kind=='plant':
+  path('M-9 -8Q-4 -12 5 -7L10 1L19 6L16 9H-19L-16 4L-9 1Z',c,ink,1.8)
+  for t in [-12,-5,2,9]:line(t,4,t-3,9,ink,1.4)
+ elif kind=='open':
+  path('M-8 -9L4 -9L11 1L18 6Q18 11 8 7L8 18L2 23L-7 18L-10 3Z',c,ink,2)
+  for t in [-3,2]:line(t,6,t+1,19,ink,1.4)
+ else:
+  path('M-11 -6L-4 -12L8 -10Q15 -8 10 7L4 12L-9 8Z',c,ink,2)
+  for t in [-6,-1,4]:path(f'M0 {t}q5 -1 11 1','none',ink,1.6)
+  path('M-8 -4Q-8 -12 3 -9L6 -1Q3 4 -1 -1L-5 1',c,ink,1.8)
+ end()
 def flag(x,y):
  line(x,y,x,y-212,gold,6);path(f'M{x} {y-210}q53 -17 101 5l-19 36 16 29q-44 -22 -98 -6Z','#8b3942',gold);dot(x,y-214,7,gold)
 def world(g,b,stage=0):
@@ -95,22 +118,22 @@ def tool(k,x,y,X,Y,sz=1):
 def head(k,pose):
  if k=='P':
   for j in [-1,1,0]:
-   group('serpent',f'translate({j*45} {abs(j)*23}) rotate({(-24,0,17)[j+1]})')
-   path(f'M{-j*33} 45Q-10 40 0 12','none',ink,23);path(f'M{-j*33} 45Q-10 40 0 12','none','#407866',16)
-   path('M-19 -15L-2 -23L14 -9 24 1 18 15 3 12 -11 20 -17 7Z','#205347','#88b8a0');line(3,-6,13,-3,gold,4);line(6,6,22,7,ink,3);end()
+   group('serpent',f'translate({j*45} {abs(j)*23}) rotate({(-12,1,13)[j+1]})')
+   path(f'M{-j*35} {34 if j else 54}Q-10 27 0 12','none',ink,23);path(f'M{-j*35} {34 if j else 54}Q-10 27 0 12','none','#407866',16)
+   path('M-19 -15L-2 -23L14 -9 24 1 18 15 3 12 -11 20 -17 7Z','#205347','#88b8a0');line(3,-6,13,-3,gold,4);line(6,6,22,7,ink,3);dot(9,-4,1.5,ink);path('M-13 -5L-7 1 -11 9M-6 23l6 3 5 -3','none','#8aac94',1.5);end()
  elif k=='B':
-  path('M-36 35L-24 -16 -4 -33 18 -28 34 29 8 43Z',ink,slate,4);path('M-9 -4L1 -2M9 -2L18 -5','none','#ffcc56',4)
+  path('M-36 35L-24 -16 -4 -33 18 -28 34 29 8 43Z',ink,slate,4);path('M-26 21L-14 -9 3 -22 21 -12M-23 24L1 38 20 29','none',slate,2);path('M-9 -4L1 -2M9 -2L18 -5','none','#ffcc56',4)
  else:
   path('M-21 -20H16L25 4 19 6 15 23H-9L-22 7Z','#c69775',ink)
   if k=='D':
-   dot(0,2,24,'#eae8db');dot(13,6,3,ink)
+   dot(0,2,24,'#eae8db');dot(13,6,3,ink);path('M-20 3q-5 7 8 15l-1 -5 9 6M11 3l6 1','none',slate,1.8)
    path('M10 11Q30 16 45 12Q50 27 12 24Z','#e99948',ink)
    if pose=='laugh':
     group('laugh');path('M8 12L46 10 20 32 8 22Z',ink);path('M7 20L33 33Q15 39 7 20Z','#f39736');path('M7 8q6 -8 12 -1','none',ink,3);end()
    path('M-31 0L-22 -24H18L25 -8 38 3 -15 6Z',bone,ink);line(-24,-6,25,-6,slate,4)
   else:
    for i in range(-20,22,9):dot(i,-17+abs(i)*.35,9,'#382f2c')
-   path('M-18 -5H24L20 5H0L-6 -2Z',ink)
+   path('M-18 -5H24L20 5H0L-6 -2Z',ink);line(6,-3,2,1,slate,2);dot(-16,3,5,'#a36a51')
    path('M-1 10q-10 12 -12 1M-1 10q8 -5 14 1t11 -3','none','#43291c',4)
  path('M27 8q15 -7 25 0t33 -4M41 16q23 5 36 -3','none','#abc8ca',1.2)
 def iflook(k,pose):
@@ -119,7 +142,7 @@ def iflook(k,pose):
  else:head(k,pose)
 def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  group(k+'-'+pose,f'translate({x} {y}) scale({sz*side} {sz})')
- col={'B':'#384661','D':'#2e694f','P':'#24584f','S':'#243963'}[k]
+ col={'B':'#1b2330','D':'#2e694f','P':'#24584f','S':'#243963'}[k]
  edge={'B':gold,'D':bone,'P':'#87bea3','S':'#dc545c'}[k]
  skin='#c89371' if k=='S' else col
  nod=pose=='nod'
@@ -139,10 +162,10 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  a(f'<path d="M-60 -3L{side*148} 28l69 1L65 -3Z" fill="#081318" opacity=".45"/>')
  path('M-108 1Q-22 -10 125 0Q2 11 -108 1',ink)
  def limb(pts,c,w):
-  for t in range(2):
-   x1,y1=pts[t];x2,y2=pts[t+1]
-   line(x1,y1,x2,y2,ink,w+5);line(x1,y1,x2,y2,c,w);line(x1-3,y1,x2-3,y2,edge,2)
-  dot(*pts[1],w*.49,c)
+  segment(*pts[:2],c,edge,w)
+  segment(*pts[1:],c,edge,w*.91,True)
+  dot(*pts[1],w*.39,c)
+  X,Y=pts[1];path(f'M{X-6} {Y-2}q3 6 11 4','none',ink,1.6)
  for i,(knee,foot) in enumerate(zip(knees,feet)):
   limb([(-12+24*i,b),knee,foot],skin,24-i*3)
   X,Y=foot;path(f'M{X-14} {Y-18}h23l4 15 15 5v7h-43Z',ink,edge)
@@ -150,14 +173,15 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  group('torso',f'translate(0 {b}) skewX({-math.degrees(math.atan(lean/86))})')
  path('M-25 2L-44 -76 -23 -96 21 -97 42 -76 23 4Z',col,edge,3)
  if k=='S':
-  path('M-28 -60H28L22 -4H-22Z',skin);path('M-28 -6H28L2 18Z',ink,'#d84250',5)
+  path('M-32 -64H32Q53 -8 23 -3H-23Q-50 -16 -32 -64Z',skin,ink,2);path('M-28 -6H28L2 18Z',ink,'#d84250',5)
   path('M-49 -64L-54 -97 -42 -88 -36 -111 -23 -87 30 -87 39 -108 41 -85 55 -98 47 -63Z',col,'#e95355',4)
  if k in 'BP':
   for j in range(3):path(f'M-27 {-63+17*j}l27 10 27 -10','none',edge,3)
   box(-29,-20,58,15,ink)
   if k=='B':box(-25,-23,50,22,gold);dot(0,-12,9,ink);dot(0,-12,5,gold)
   else:
-   for j in [-1,1]:line(j*27,-15,j*37,20,gold,5)
+   for j in [-1,1]:
+    line(j*27,-15,j*37,20,gold,5);line(j*20,-8,j*37,-13,gold,4);dot(j*26,-20,4,gold)
  if k=='D':path('M-19 -94L0 -64 19 -94M-29 -18H26','none',bone,5)
  if wear: path('M-13 -66l-9 9m17 -6l-13 13m27 -9l-7 7','none',ice,2)
  end()
@@ -185,7 +209,7 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   if k=='D':hand=(lean+20,u-35)
   elif k=='B':hand=(0,b-11)
   elif k=='S':hand=(lean+16,u-32)
- if pose=='carry':other=(-90,-120);hand=(64,-134);tip=(129,-34)
+ if pose=='carry':other=(-47,-154);hand=(64,-134);tip=(129,-34)
  if pose=='laugh':
   group('friendly-point');other=(-63,-119);hand=(132,-165);tip=(-100,-13)
   line(132,-165,170,-152,bone,8);dot(170,-152,4,bone);end()
@@ -194,11 +218,9 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  for i,(X,Y) in enumerate([other,hand]):
   A=lean+(-27 if not i else 28);B=u+14
   limb([(A,B),((A+X)/2+(-20 if not i else 2),(B+Y)/2+22),(X,Y)],skin if k=='S' else col,15)
-  dot(X,Y,11,ink)
-  for offset in [-6,-1,4]:line(X-6,Y+offset,X+5,Y+offset+1,edge,2)
-  if pose=='rise' and not i:
-   line(X-13,Y+6,X+11,Y+6,edge,4)
-   for t in range(4):dot(X-15+t*8,Y+10,2,'#907c55')
+  grasp=(i and not drop and pose!='laugh') or (not i and pose=='laugh')
+  kind='grip' if pose=='carry' and not i else 'plant' if pose in ['rise','sit'] and not i else 'grip' if grasp or pose=='flag' else 'point' if pose=='laugh' else 'open'
+  palm(X,Y,kind,{'B':slate,'P':'#629982','D':bone,'S':skin}[k],(math.degrees(math.atan2(tip[1]-Y,tip[0]-X))+90 if grasp else -45 if kind=='open' and i else 0))
  if wear and k=='D':path(f'M{lean+24} {u+22}l9 6 -6 7 12 4','none',bone,3)
  if wear and k=='S':dot(*knees[0],8,'#735746')
  end()
@@ -206,7 +228,9 @@ def parked(k,x,side):
  tool(k,x,396,x-side*137,396,.77)
 def prep(k,x):
  group('detail-'+k,f'translate({x} 0)')
+ segment((-230,214),(-89,311),slate,ice,53)
  tool(k,-89,311,83,103,1.6)
+ group('settle','translate(-89 311) scale(2.5)');palm(0,0,'grip',dict(B=slate,D=bone,S='#bd8362',P='#538772')[k],40);end()
  if k=='B':box(-140,333,280,39,ink);box(-45,324,90,57,gold);dot(0,352,20,ink)
  end()
 def grip(k,x,d):
@@ -215,7 +239,8 @@ def grip(k,x,d):
  for j in range(4):line(-223,220+j*40,-100,259+j*23,slate,7)
  tool(k,-18,312,92,64,2.4)
  for j in range(4):
-  group('finger',f'translate({j*-9} {226+j*26}) rotate(21)');box(-67,-14,97,24,ink);line(-61,-12,19,-12,ice,3);line(-35,-9,-45,4,slate,3);end()
+  group('finger',f'translate({j*-9} {226+j*26}) rotate(21)');path('M-67 -14Q-21 -19 27 -12Q44 -1 26 10L-62 12Z',slate if k=='B' else bone,ink,3);line(-61,-12,19,-12,ice,3);line(-35,-9,-45,4,ink,3);end()
+ path('M-133 236Q-143 194 -82 183L-21 205Q-9 228 -36 232L-80 222L-97 245',slate if k=='B' else bone,ink,4)
  path('M-185 44q50 -26 90 0t94 -4M-180 61q60 -30 101 5','none',ice,3)
  end()
 def timber(x,y,angle,z):
@@ -320,11 +345,10 @@ def graphic(n,i):
   group('reaction')
   if i==0:
    path('M283 330L356 238 441 165M667 330L608 220 504 167','none',gold,21)
-   path('M424 154L463 173M491 184L516 149','none',bone,11)
+   palm(441,165,'open',bone,-127);palm(504,167,'open',bone,132)
   else:
    path('M247 335L326 239 376 205M662 327L595 239 552 210','none',ice,20)
-   for x in (387,550):
-    for j in range(4):line(x-16,201+j*6,x+13,202+j*6,gold,4)
+   for x in (387,550):palm(x,208,'grip',gold,24 if x<500 else -24)
   end()
   box(0,348,1020,92,ink);line(0,348,1020,348,gold,5)
  elif n==24:
@@ -391,7 +415,8 @@ for p in D['pages']:
  p['shots']=page['shots']
  p['season_direction']['week10_physical_page']=page['png_plan']['reference']
  p['season_direction']['staging']=page['png_plan']['composition']
- pins[name]=hashlib.sha1(b'blob '+str(len(blob:=P('../studies/'+name+'.svg').read_bytes())).encode()+b'\0'+blob).hexdigest()
+ if P('../studies/'+name+'.svg').exists():pins[name]=hashlib.sha1(b'blob '+str(len(blob:=P('../studies/'+name+'.svg').read_bytes())).encode()+b'\0'+blob).hexdigest()
+ else:pins[name]=next(q['predecessor_git_blob'] for q in json.load(open('lineage.json')) if q['id']==name)
  a('<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1640" viewBox="0 0 1600 1640"><defs><clipPath id="frame"><rect width="1020" height="440"/></clipPath><clipPath id="half"><rect width="510" height="440"/></clipPath></defs>')
  box(0,0,1600,1640,'#101921');txt(35,43,'PLAYOFF ISLAND     /     '+name+'     /     '+('CONDITIONAL STUDY' if p.get('condition') else 'DRAWING STUDY'),21,gold);txt(34,107,p['title'],46,bone,True)
  txt(1060,46,'WEEK 16.2    /    PREPRODUCTION',19,ice);txt(1060,99,'FINAL ART HELD',23,gold)
@@ -449,3 +474,4 @@ for p in D['pages']:
  raw=raw.encode();P('boards/'+name+'.svg').write_bytes(raw)
  manifest.append(dict(id=name,predecessor_git_blob=pins[name],study_sha256=hashlib.sha256(raw).hexdigest(),beats=[s['beat_id'] for s in p['shots']],condition=p.get('condition'),render_authorized=False))
 P('lineage.json').write_text(json.dumps(manifest,indent=2))
+

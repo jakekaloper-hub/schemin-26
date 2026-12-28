@@ -41,13 +41,24 @@ assert [x-y for x,y in [h[5],h[9],j[8],t[5],t[6]]]==[12,8109,610,37,-32]
 assert t[9][0]==8278 and 226171-186454==39717 and 220029-214662==5367
 assert 15220-15180==40
 print('Pass • 37 studies, matched copy and beat order, four neutral paths, color/time parity and historical arithmetic')
-narrative=[9,8,8,9,9,9,8,8,8,8,9,9,9,8,9,8,8,8,8,9,8,8,8,9,8,8,8,9,8,9]
-physical=[8,7,7,6,7,7,6,7,6,6,7,7,7,7,6,7,7,7,6,6,6,7,7,7,7,6,7,6,7,7]
-optics=[7,6,6,7,8,7,6,7,8,7,7,7,8,6,8,7,6,7,7,7,8,7,7,8,6,6,6,8,6,7]
+def grades(file):
+ rows=re.findall(r'^\|(\d+)\|[^|]+\|(\d+)\|',P(file+'.md').read_text(),re.M)
+ assert [int(x) for x,y in rows]==list(range(1,31))
+ return [int(y) for x,y in rows]
+narrative=grades('ink')
+physical=grades('anatomy')
+optics=[int(z) for line in P('environment.md').read_text().splitlines() if re.match(r'^\| \d+–',line) for z in line.split('|')[2].split(',')]
+assert len(optics)==30
+for k,p in pages.items():
+ assert p['sunday'] in notes and p['sunday'] in P('DIRECTION.md').read_text()
+ import xml.etree.ElementTree as ET
+ beats=[g for g in ET.parse('portrait/'+k+'.svg').iter() if g.get('data-beat')]
+ assert len(beats)==len(p['shots'])
+ assert all(any(g.get('data-layer','').startswith('environment-') for g in b.iter()) for b in beats)
 results=[st.mean(z) for z in (narrative,physical,optics)]
 print(results,st.mean(results))
-table=['|Position|Composition|Story|Physical design|Camera and type|Mean|','|---|---|---:|---:|---:|---:|']
+table=['|Position|Composition|Story|Physical design|Environment and camera|Mean|','|---|---|---:|---:|---:|---:|']
 for i,(a,b,c) in enumerate(zip(narrative,physical,optics),1):
  k=next(v for v in m if m[v]['position']==i)
  table.append(f"|{i:03}|{m[k]['family']}|{a}|{b}|{c}|{(a+b+c)/3:.2f}|")
-P('scores.md').write_text('# Summit regrade · preproduction only\n\nThree independent AI groups, four specialist disciplines each. Narrative covers performance, staging, sound and rhythm. Physical design covers morphology, costume, pose and set. Camera and type covers framing, environment, color and technical integration. Each group provides one conservative position score across alternatives, weighted equally. These are judgments of source readiness. No final image score. Nine is the target for each position. The older twelve-column grades in PNG_REVIEW.md use a different grouping and must not be compared as a direct change in mean.\n\n'+'\n'.join(table)+'\n\nMeans · '+', '.join(f'{z:.2f}' for z in results)+f'. Overall {st.mean(results):.2f}/10.\n')
+P('scores.md').write_text('# Summit regrade · preproduction only\n\nThree parallel AI reviews covering twelve disciplines. The reference was a reduced contact sheet of nine Week 10 PNGs. Narrative covers performance, staging, sound and rhythm. Physical design covers morphology, costume, pose and set. Environment and camera covers framing, environment, color and atmosphere. Each group provides one conservative position score across alternatives, weighted equally. These are judgments of source readiness. No final image score. Nine is the target for each position. The older twelve-column grades in PNG_REVIEW.md use a different grouping and must not be compared as a direct change in mean.\n\n'+'\n'.join(table)+'\n\nMeans · '+', '.join(f'{z:.2f}' for z in results)+f'. Overall {st.mean(results):.2f}/10.\n')

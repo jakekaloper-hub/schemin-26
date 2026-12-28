@@ -1,4 +1,5 @@
 """Portrait schematic preflight. No final images or result selection."""
+import environment
 import json,re,subprocess,html,hashlib,concurrent.futures
 import xml.etree.ElementTree as E
 from pathlib import Path as P
@@ -46,8 +47,10 @@ def place(i,x,y,w,h):
   for xx in range(0,1080,180):
    raw+=f'<path d="M{xx} 450V121Q{xx+90} -83 {xx+180} 121V450" stroke="#223543" stroke-width="23" fill="none"/><path d="M{xx} 1250l27 -488 18 -44 16 532Z" fill="#142d2b"/>'
   raw+='<path d="M0 752L1080 552" stroke="#bd955a" stroke-width="4"/>'+''.join(E.tostring(q,encoding='unicode') for q in actors)
+  raw=environment.apply(id,p,raw,i)
   out.append(f'<svg data-beat="R2-001A" x="0" y="{y}" width="{w}" height="{h}" viewBox="0 0 1080 1270">{raw}</svg>')
   zones.append([i,x,y,w,h]);return
+ raw=environment.apply(id,p,raw,i)
  hh=370 if id.startswith('LB') else 440
  out.append(f'<svg data-beat="{p["shots"][i]["beat_id"]}" x="{x}" y="{y}" width="{w}" height="{h}" viewBox="0 0 1020 {hh}" overflow="hidden" preserveAspectRatio="xMidYMid meet">'+raw+'</svg>')
  zones.append([i,x,y,w,h])
@@ -130,7 +133,7 @@ for id,p in pages.items():
  P('portrait/'+id+'.svg').write_text('\n'.join(out))
  metrics[id]=dict(family=family,position=n,time=p['time'],frames=zones,reserved_rows=reserve,swatches=pal,source_sha256=hashlib.sha256(raw.encode()).hexdigest())
  deck += ['## '+id,'',f"**P{n:03} · {p['title']} · {p['time']} · {family}** · [Portrait](portrait/{id}.svg) · [Shots]({p['board']})",'']
- for title,val in [('Acting',v['perform']),('Physical sound cue',v['sound']),('Silent intent',v['silent']),('Page turn',v['turn']),('Lens sequence',l['lens']),('Key light',l['key']),('Bounce',l['bounce']),('Surface',l['texture']),('Wardrobe',c['wardrobe']),('Props',c['props']),('Position and contact',c['blocking']),('Witnesses',c['spectators'])]:
+ for title,val in [('Sunday rehearsal',p['sunday']),('Acting',v['perform']),('Physical sound cue',v['sound']),('Silent intent',v['silent']),('Page turn',v['turn']),('Lens sequence',l['lens']),('Key light',l['key']),('Bounce',l['bounce']),('Surface',l['texture']),('Wardrobe',c['wardrobe']),('Props',c['props']),('Position and contact',c['blocking']),('Witnesses',c['spectators'])]:
   deck+=['**'+title+'** · '+val,'']
 P('DIRECTION.md').write_text('\n'.join(deck))
 P('rehearsal.json').write_text(json.dumps(metrics,indent=2))

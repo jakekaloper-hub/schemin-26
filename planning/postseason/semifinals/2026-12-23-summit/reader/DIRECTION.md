@@ -5,6 +5,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P001 · The Island Narrows · 09:30 · Hero** · [Portrait](portrait/R2-P001.svg) · [Shots](boards/R2-P001.svg)
 
+**Sunday rehearsal** · Keep four faces equally legible. Give the two trailers, Byars and Pitts, the direct gaze.
+
 **Acting** · Four individually locked silhouettes in separated Crown and Grove tableaux, equal scale and dignity.
 
 **Physical sound cue** · Breath vapor and mist suggest cold before any contact.
@@ -32,6 +34,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P002
 
 **P002 · Four Remain · 09:40 · Evidence** · [Portrait](portrait/R2-P002.svg) · [Shots](boards/R2-P002.svg)
+
+**Sunday rehearsal** · Separate the historical seeds from the Sunday amounts. Do not reorder the four portraits by live rank.
 
 **Acting** · Use equal-weight reliefs and records, not imagined historical gestures.
 
@@ -61,6 +65,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P003 · A Very Merry Eviction · 09:55 · Evidence** · [Portrait](portrait/R2-P003.svg) · [Shots](boards/R2-P003.svg)
 
+**Sunday rehearsal** · Carry the sound of wood on stone across the cut to Look’s pencil. Let the red cloth stay offscreen.
+
 **Acting** · Separate preparations: cue sword/belt and putter, then plunger and trident; owner-specific grips.
 
 **Physical sound cue** · Metal set down and fabric drawn taut, implied not heard.
@@ -88,6 +94,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## LB-A
 
 **P004 · Room for Two · 10:05 · Environment** · [Portrait](portrait/LB-A.svg) · [Shots](boards/LB-A.svg)
+
+**Sunday rehearsal** · After UNDER 20.0, stop the pencil. Cut to Whipple counting seats before any mark can read as settlement.
 
 **Acting** · Whipple notices chair shortage; Jake counts; Babb measures; all eight and companion stay distinct.
 
@@ -117,6 +125,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P005 · The Fourth Knock · 10:15 · Hero** · [Portrait](portrait/R2-P004.svg) · [Shots](boards/R2-P004.svg)
 
+**Sunday rehearsal** · Match the upright 1 on the jersey to the ticket rule. Purdy’s 42.86 then and 2.84 now explain the weight. Only the empty jersey hangs.
+
 **Acting** · Duckhook drags the PURDY 13 jersey cross; Byars answers without approaching until parked.
 
 **Physical sound cue** · Timber scrapes flat stone, then stops.
@@ -144,6 +154,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P005
 
 **P006 · The Opening Bell · 10:20 · Sequence** · [Portrait](portrait/R2-P005.svg) · [Shots](boards/R2-P005.svg)
+
+**Sunday rehearsal** · Use the backward glance as a mistake. Byars still has Smith-Njigba’s 28.30 behind the swing. The blade has consequences.
 
 **Acting** · Duckhook glances back, catches the sword above the brim, then fully turns and recoils.
 
@@ -173,6 +185,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P007 · The Wrong Club, Again · 10:23 · Sequence** · [Portrait](portrait/R2-P006.svg) · [Shots](boards/R2-P006.svg)
 
+**Sunday rehearsal** · Richardson’s 19.42 against 2.84 gives the putter credibility. Catch the blade on the shaft, then let the wrists give.
+
 **Acting** · Duckhook turns sideways to show leverage; Byars recovers with a planted boot.
 
 **Physical sound cue** · Putter glance rings against armor; torn seam registers muted friction.
@@ -200,6 +214,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P007
 
 **P008 · Higher Ground · 10:30 · Sequence** · [Portrait](portrait/R2-P007.svg) · [Shots](boards/R2-P007.svg)
+
+**Sunday rehearsal** · Hold the shoulder contact. Smith-Njigba and Hubbard combine for 49.70. Give Byars enough purchase to move both bodies.
 
 **Acting** · Protected gallery spectators lean and check each other; combatants clash on level landing.
 
@@ -229,6 +245,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P009 · The Price of the Crown · 10:34 · Evidence** · [Portrait](portrait/R2-P008.svg) · [Shots](boards/R2-P008.svg)
 
+**Sunday rehearsal** · Cut from Shakir’s 24.30 to Duckhook’s planted foot. Let the retreat occupy one stair only.
+
 **Acting** · Byars makes measured backward step; Duckhook checks his glove and earns space.
 
 **Physical sound cue** · Sole scrape and quiet breath instead of repeated metallic clash.
@@ -256,6 +274,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P009
 
 **P010 · Four Tenths · 10:36 · Sequence** · [Portrait](portrait/R2-P009.svg) · [Shots](boards/R2-P009.svg)
+
+**Sunday rehearsal** · Match knee heights. The older 0.12 and 0.40 belong here. Save the new fraction for Look’s book.
 
 **Acting** · Both recover from opposing knees independently, neither claiming advantage.
 
@@ -285,6 +305,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P011 · The Last Landing · 10:43 · Hero** · [Portrait](portrait/R2-P010.svg) · [Shots](boards/R2-P010.svg)
 
+**Sunday rehearsal** · With Golden 16.50 and Olave 16.90 almost level, build pressure in two near-equal efforts. No extra hit.
+
 **Acting** · Byars holds the low bind; Duckhook focuses on the seat, gaze past blade toward crest.
 
 **Physical sound cue** · Tight tool friction and sparse dialogue.
@@ -312,6 +334,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P011
 
 **P012 · Silent Night, No Peace · 10:45 · Environment** · [Portrait](portrait/R2-P011.svg) · [Shots](boards/R2-P011.svg)
+
+**Sunday rehearsal** · At 12:37 the lead was 16.82. At 20:34 it was 30.58. Widen the interval between breaths and leave the bell alone.
 
 **Acting** · Two tired grips in one composition; separate bodies after mutual contact, neither drooping as loser.
 
@@ -341,6 +365,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P013 · The Fourth Knock · 10:46 · Hero** · [Portrait](portrait/R2-P012-W8.svg) · [Shots](boards/R2-P012-W8.svg)
 
+**Sunday rehearsal** · Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Byars clears the frame without looking down at Thirteen.
+
 **Acting** · Byars advances and lowers sword after Duckhook loses putter; duck remains conscious seated.
 
 **Physical sound cue** · Putter clack on flat stone, then silence.
@@ -368,6 +394,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P012-W12
 
 **P013 · The Door Opens · 10:46 · Hero** · [Portrait](portrait/R2-P012-W12.svg) · [Shots](boards/R2-P012-W12.svg)
+
+**Sunday rehearsal** · Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Let the nod precede the laugh. Point at Byars, never at the jersey.
 
 **Acting** · Byars sits and nods; Duckhook points and laughs with free hand, putter lowered; belt intact.
 
@@ -397,6 +425,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P014 · Crown Result · 10:50 · Evidence** · [Portrait](portrait/R2-P013-W8.svg) · [Shots](boards/R2-P013-W8.svg)
 
+**Sunday rehearsal** · Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.
+
 **Acting** · Byars takes half-step back; Duckhook can recover his own putter and dignity.
 
 **Physical sound cue** · Held breath, weapon settled; detached score panel remains quiet.
@@ -424,6 +454,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P013-W12
 
 **P014 · Crown Result · 10:50 · Evidence** · [Portrait](portrait/R2-P013-W12.svg) · [Shots](boards/R2-P013-W12.svg)
+
+**Sunday rehearsal** · Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.
 
 **Acting** · Duckhook lowers hand; Byars visibly retains belt and sword while recovering.
 
@@ -453,6 +485,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P015 · The Look Book · 14:55 · Evidence** · [Portrait](portrait/LB-B.svg) · [Shots](boards/LB-B.svg)
 
+**Sunday rehearsal** · Hold the cord over both Heists. The 311.05 projection sits 0.45 below 311½. Do not underline a winning side.
+
 **Acting** · Look pins cord with one finger, Babb keeps other end, Zeek tilts shades; hold eye contact.
 
 **Physical sound cue** · Pencil or paper scrape, damp cord, pause before Which time.
@@ -480,6 +514,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P014
 
 **P016 · The Stolen Christmas Standard · 15:20 · Hero** · [Portrait](portrait/R2-P014.svg) · [Shots](boards/R2-P014.svg)
+
+**Sunday rehearsal** · Start wide on the contested cloth. Hold Pitts upright against the weight of three scorers.
 
 **Acting** · Hollingshead tests plunger grip; Pitts gives three independent looks with one upright body.
 
@@ -509,6 +545,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P017 · The Margin · 15:27 · Evidence** · [Portrait](portrait/R2-P015.svg) · [Shots](boards/R2-P015.svg)
 
+**Sunday rehearsal** · Frame the 22½ allowance beside the Sunday gap of 69.44. The season margin is a separate historical measure.
+
 **Acting** · Pitts lowers eyeline to his own neutral marker; Hollingshead studies his own route.
 
 **Physical sound cue** · Boots on damp earth, restrained cloth motion.
@@ -536,6 +574,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P016
 
 **P018 · The First Clash · 15:33 · Sequence** · [Portrait](portrait/R2-P016.svg) · [Shots](boards/R2-P016.svg)
+
+**Sunday rehearsal** · Allen’s 34.54 supplies the long first drive. Keep Hollingshead’s feet visible through the contact.
 
 **Acting** · Two planted profiles engage shaft to shaft; keep tool points outside faces.
 
@@ -565,6 +605,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P019 · Close the Distance · 15:36 · Sequence** · [Portrait](portrait/R2-P017.svg) · [Shots](boards/R2-P017.svg)
 
+**Sunday rehearsal** · McConkey’s 10.20 gives Pitts a credible answer. Keep his three sightlines on one human base.
+
 **Acting** · Pitts closes with upper-arm/shoulder check; Hollingshead shows controlled knee drop and secure plunger.
 
 **Physical sound cue** · Single shoulder thud, knee presses wet soil.
@@ -592,6 +634,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P018
 
 **P020 · The Return · 15:38 · Sequence** · [Portrait](portrait/R2-P018.svg) · [Shots](boards/R2-P018.svg)
+
+**Sunday rehearsal** · Tucker’s 25.90 supplies the upward push. Show the support hand leaving the earth only after the hips rise.
 
 **Acting** · Hollingshead plants free palm and rises; Pitts gives space and takes recovery step after plate scuff.
 
@@ -621,6 +665,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P021 · Three Against One · 15:41 · Hero** · [Portrait](portrait/R2-P019.svg) · [Shots](boards/R2-P019.svg)
 
+**Sunday rehearsal** · McMillan’s 22.70 completes the trio. Let Pitts see the third threat before he can shift his weight.
+
 **Acting** · Pitts’s outer heads track grip and feet, center tracks opponent; one trident held by one body.
 
 **Physical sound cue** · Three distinct neck motions; shaft scrape and boot skid.
@@ -648,6 +694,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P020
 
 **P022 · The Last Standard · 15:49 · Sequence** · [Portrait](portrait/R2-P020.svg) · [Shots](boards/R2-P020.svg)
+
+**Sunday rehearsal** · Pitts gained 1.10 between the 20:31 and 20:34 reads. Let him take up slack. Do not attribute the gain to a specific play.
 
 **Acting** · Both complete distinct routes before contact; Hollingshead looks at cloth, Pitts notices.
 
@@ -677,6 +725,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P023 · The Weight of Winter · 15:53 · Environment** · [Portrait](portrait/R2-P021.svg) · [Shots](boards/R2-P021.svg)
 
+**Sunday rehearsal** · Contrast the prior 82.78 with 69.30 in progress. Leave the standard audible and the outcome unseen.
+
 **Acting** · Hollingshead shakes grip mud; Pitts arrests three heads over one exhausted torso; reset neutral.
 
 **Physical sound cue** · Cloth snap and heavy breath now dominate.
@@ -704,6 +754,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P022-W3
 
 **P024 · The Points King · 15:55 · Hero** · [Portrait](portrait/R2-P022-W3.svg) · [Shots](boards/R2-P022-W3.svg)
+
+**Sunday rehearsal** · The 83.14 trio is pressure, never the deciding play by itself. Hollingshead must recover his footing before the claim.
 
 **Acting** · Hollingshead redirects with leverage, rises and alone raises marker; Pitts seated conscious, trident secure.
 
@@ -733,6 +785,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P024 · The Threefold Verdict · 15:55 · Hero** · [Portrait](portrait/R2-P022-W6.svg) · [Shots](boards/R2-P022-W6.svg)
 
+**Sunday rehearsal** · The 83.14 trio is pressure, never the deciding play by itself. Let Pitts win the last inch, with the deficit remembered.
+
 **Acting** · Pitts anticipates the approach with three eyelines, one body checks; then personally raises marker.
 
 **Physical sound cue** · Shaft deflects, cloth lifts; three heads settle.
@@ -760,6 +814,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P023-W3
 
 **P025 · Grove Result · 16:02 · Evidence** · [Portrait](portrait/R2-P023-W3.svg) · [Shots](boards/R2-P023-W3.svg)
+
+**Sunday rehearsal** · Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.
 
 **Acting** · Hollingshead remains beside marker with own tool; Pitts conscious and recovering, all heads readable.
 
@@ -789,6 +845,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P025 · Grove Result · 16:02 · Evidence** · [Portrait](portrait/R2-P023-W6.svg) · [Shots](boards/R2-P023-W6.svg)
 
+**Sunday rehearsal** · Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.
+
 **Acting** · Pitts holds marker with one body; Hollingshead retains plunger and lifts chin in recovery.
 
 **Physical sound cue** · One rustle of cloth, rest still.
@@ -816,6 +874,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P024
 
 **P026 · The Christmas Silence · 16:15 · Aftermath** · [Portrait](portrait/R2-P024.svg) · [Shots](boards/R2-P024.svg)
+
+**Sunday rehearsal** · Return to Look’s hovering pencil. The spread, total and straight winner are three different questions.
 
 **Acting** · Gallery disputants point toward separate courts; Look remains only in detached narration.
 
@@ -845,6 +905,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P027 · Ten Out, Two In · 16:25 · Evidence** · [Portrait](portrait/R2-P025.svg) · [Shots](boards/R2-P025.svg)
 
+**Sunday rehearsal** · Keep the bracket unfilled. Two paths per matchup remain until both are certified.
+
 **Acting** · Let the accumulating ink and names carry the absence of ten bodies.
 
 **Physical sound cue** · Implied nib scratch; no crowd sound.
@@ -872,6 +934,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## LB-C-W8-W3
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W8-W3.svg) · [Shots](boards/LB-C-W8-W3.svg)
+
+**Sunday rehearsal** · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Pitts leaves the 22½ unchallenged.
 
 **Acting** · Duckhook studies the deck slope; Pitts divides three head eyelines; Whipple makes room.
 
@@ -901,7 +965,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W8-W6.svg) · [Shots](boards/LB-C-W8-W6.svg)
 
-**Acting** · Duckhook reads the slope; Hollingshead lowers shades over his mustache; Whipple slides seats.
+**Sunday rehearsal** · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Hollingshead tips the shades up. No victory gesture.
+
+**Acting** · Duckhook reads the slope; Hollingshead tips his shades up above the handlebar; Whipple slides seats.
 
 **Physical sound cue** · Chair scrape and surf, brief pause at the question.
 
@@ -928,6 +994,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## LB-C-W12-W3
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W12-W3.svg) · [Shots](boards/LB-C-W12-W3.svg)
+
+**Sunday rehearsal** · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Pitts leaves the 22½ unchallenged.
 
 **Acting** · Byars secures the belt under one arm; Pitts divides eyelines; Whipple seats neither forcibly.
 
@@ -957,6 +1025,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W12-W6.svg) · [Shots](boards/LB-C-W12-W6.svg)
 
+**Sunday rehearsal** · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Hollingshead tips the shades up. No victory gesture.
+
 **Acting** · Byars straightens his towel without surrendering belt; Hollingshead lifts shades; Whipple welcomes.
 
 **Physical sound cue** · Terry cloth rustle, chair scrape, surf.
@@ -985,6 +1055,8 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P029 · The Final Two · 16:35 · Evidence** · [Portrait](portrait/R2-P026.svg) · [Shots](boards/R2-P026.svg)
 
+**Sunday rehearsal** · Let the finalist spaces carry equal light. No inferred seeding from Allen or the Purdy line.
+
 **Acting** · Treat the two certified names as equal actors on parallel detached rails.
 
 **Physical sound cue** · Chair scrape carried as visual memory into still graphic.
@@ -1012,6 +1084,8 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P027
 
 **P030 · One Last Field · 16:45 · Environment** · [Portrait](portrait/R2-P027.svg) · [Shots](boards/R2-P027.svg)
+
+**Sunday rehearsal** · End on the empty field. Leave the last sound to cloth, with no payout or score call.
 
 **Acting** · No performer; two unoccupied gate symbols vanish at different rates in separate mist fields.
 

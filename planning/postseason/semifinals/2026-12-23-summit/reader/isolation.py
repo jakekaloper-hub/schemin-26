@@ -16,3 +16,4 @@ for i,k in enumerate('JMCELZWK'):
  s.append(f'<g transform="translate({191+350*(i%4)} {633+300*(i//4)})">{find("LB-A",k)}</g>')
 s.append('</svg>')
 P('isolation.svg').write_text(''.join(s))
+

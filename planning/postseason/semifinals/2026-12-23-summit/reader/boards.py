@@ -12,7 +12,13 @@ def actor(k,x,y,z=1,d=1,pose=0):
  c=dict(J='#bcaa86',M='#314c79',C=red,E='#3c78a3',L=bone,Z='#75774b',W='#333c47',K='#282632',B=ink,D=bone,H='#a54f4c',P='#286758',R='#d6a153')[k]
  if k in 'MRK':
   for i in [-72,-40,27,58]:
-   path(f'M{i} -65l{(-1 if i<0 else 1)*9} 62h17l6 -67Z',c,ink,3)
+   h=i+(-9 if i<0 else 9)
+   joint=(i-10 if i<0 else i+13,-29)
+   segment((i+6,-65),joint,c,slate,20)
+   segment(joint,(h+8,-6),c,slate,13,True)
+   if k!='K':
+    path(f'M{h} -10q18 -5 24 7l-4 4h-21Z',c,ink,2)
+    for j in (11,16):line(h+j,-5,h+j+2,0,ink,1)
    if k=='K':
     h=i+(-9 if i<0 else 9)
     path(f'M{h-2} -14h20l9 15h-31Z',ink,slate,2)
@@ -29,9 +35,16 @@ def actor(k,x,y,z=1,d=1,pose=0):
   path('M41 -150L-81 -96 -14 -91 55 -118Z',red,gold,4)
   group('upper','translate(39 -65)')
  else:
-  for i in [-23,14]:path(f'M{i} -79l-6 76h23l-3 -76Z',c,ink,4)
+  for j in [-1,1]:
+   joint=(j*21+4,-36)
+   segment((j*13,-69),joint,c,slate,25)
+   segment(joint,(j*25,-7),c,slate,21,True)
+   path(f'M{j*25-9} -10h15l15 8v4h-30Z',ink,slate,2)
  group('gesture',f'rotate({pose} 0 -65)')
  path('M-25 -42L-35 -134Q-6 -161 34 -131L29 -46Z',c,gold if k in 'BP' else ink,3)
+ if k=='P':path('M-30 -73H30L40 -30L5 -40 -39 -33Z','#104333',gold,3)
+ if k=='C':path('M-29 -128L-16 -120 0 -124 15 -119 30 -130','none',gold,3)
+ if k=='J':path('M-22 -134L24 -79M25 -135L0 -109','none',bone,4)
  if k=='E':
   path('M-24 -104Q-73 -132 -36 -161L-45 -189M16 -120Q66 -146 34 -176','none',ice,6)
   for z1 in range(5):dot(-40+z1*17,-135-(z1%2)*7,11,slate)
@@ -42,8 +55,14 @@ def actor(k,x,y,z=1,d=1,pose=0):
  if k=='Z':
   path('M-10 -140L0 -79 16 -142Z',red)
  if k=='K':path('M-42 -82L-54 -134Q-41 -165 18 -152L49 -139 37 -70Z',c,ink,5)
- path('M-25 -124L-36 -80 -14 -69M22 -123L46 -89 74 -97','none',c,17)
- dot(74,-97,8,tan if k in 'JCWLH' else c)
+ skin=tan if k in 'JCWLH' else c
+ w=31 if k=='K' else 25 if k=='W' else 19
+ for j,(shoulder,elbow,wrist) in enumerate([((-25,-124),(-36,-80),(-14,-69)),((22,-123),(46,-89),(74,-97))]):
+  if b==2 and k=='W':continue
+  segment(shoulder,elbow,c,slate,w)
+  segment(elbow,wrist,c,slate,w*.85,True)
+  if k=='Z' and j:dot(*wrist,8,red)
+  else:palm(*wrist,'grip' if j or k=='L' else 'open',skin,5 if j else -45)
  if k=='Z':
   for u in range(3):path(f'M{74+u*3} -98l4 11 3 -4','none',bone,2)
   for u in range(4):dot(-26+u*5,-122+u*15,5,ink)
@@ -67,13 +86,21 @@ def actor(k,x,y,z=1,d=1,pose=0):
   dot(12,-5,3,ice)
   if k in 'LZE':box(-10,-11,35,11,{'L':ink,'Z':gold,'E':ice}[k])
   if k=='C':path('M-49 -17L-24 -26 -18 -48 18 -46 25 -27 56 -19Z',gold)
+  if k=='K':
+   path('M-20 -5Q-9 -15 10 -10L26 -6L18 2L6 -2L-10 2Z',ink)
+   path('M-8 7Q8 -3 26 5Q39 15 22 21H0Z','#735849',ink,2)
+   dot(6,-4,2,gold);dot(19,-4,2,gold);dot(18,8,2,ink);dot(25,8,2,ink);line(8,15,26,15,ink,2)
   if k=='K':path('M-26 -15L20 -23 50 -10 -26 -6Z',red,bone)
  end();end()
  if k=='K':end()
- if k=='P' and z==1.0:path('M74 -94V-150M33 -149Q74 -164 117 -149Z','#52646a',gold,4)
+ if k=='P' and z==1.0:path('M74 -94V-219M28 -218Q74 -248 126 -218Z','#52646a',gold,4)
  if k=='P' and z!=1.0:path('M74 -94V-256M-12 -245Q74 -326 160 -245Z','#52646a',gold,4)
- if k in 'JWHD':
+ if k in 'JHD' or k=='W' and b!=2:
   box(62,-95,28,63,bone);box(62,-55,28,6,red if k=='D' else gold)
+  palm(74,-98,'grip',tan if k!='D' else bone)
+  if k=='D':
+   path('M74 -58l-9 -11 11 4 8 -6 -4 12Z','#235f39');dot(76,-58,3,red);dot(-15,-68,4,gold)
+  if k=='H':path('M76 -83v20m-7 0q7 -12 14 0Z',gold,gold,2)
   if k=='W':dot(76,-76,10,slate);dot(72,-78,2,ink);dot(80,-78,2,ink)
  if k=='B':box(55,-107,35,21,gold);dot(72,-97,8,ink)
  if k=='E':path('M62 -20V-127Q84 -166 106 -127V-20Z','#456984',ice,4);line(64,-75,103,-96,ice,6)
@@ -97,10 +124,10 @@ def scene(i):
   if i==2:actor('W',181,348,1.46);actor('K',485,356,1.32,-1);line(696,352,937,352,gold,3)
  elif b==1:
   if i==0:
-   path('M0 65L324 108 423 199 303 230 0 165Z',bone);dot(425,195,42,tan)
+   path('M0 65L324 108 423 199 303 230 0 165Z',bone);group('cord-hand','translate(425 195) rotate(94) scale(4)');palm(0,0,'grip',tan);end()
    path('M492 65L917 19 968 310 527 368Z','#bda57f',ink,9)
    for j in range(6):line(528,97+j*40,908,55+j*40,ink,2)
-   line(405,195,1005,235,gold,9)
+   line(452,197,1005,235,gold,9)
   if i==1:
    actor('Z',101,277,1);actor('L',260,361,1.29);actor('K',702,365,1.35,-1)
    box(328,235,307,16,'#80583c');line(353,235,584,235,gold,5);dot(531,235,8,ink);dot(355,235,7,tan)
@@ -117,7 +144,7 @@ def scene(i):
    box(711,79,88,20,ink);line(711,99,799,99,gold,3);chair(396);chair(511)
    group('welcome')
    path('M465 211L442 232 411 248M521 211L539 230 552 248','none','#333c47',14)
-   for x in (411,552):dot(x,248,7,tan)
+   for x in (411,552):palm(x,248,'grip',tan,0)
    box(399,252,46,28,bone);box(522,252,46,28,bone)
    line(399,274,445,274,gold,3);line(522,274,568,274,gold,3)
    end();line(516,133,430,248,gold,4);dot(430,248,9,red);dot(461,247,6,bone)
@@ -135,3 +162,4 @@ for p in json.load(open('contract.json'))['pages']:
  for i in range(3):scene(i)
  txt(35,1600,'LOSERS BEACH    /    EDITORIAL BLOCKING ONLY     •     ADMISSION, CAMERA AND NATIVE PROOF PENDING',22,ice)
  a('</svg>');P(p['board']).write_text('\n'.join(out))
+

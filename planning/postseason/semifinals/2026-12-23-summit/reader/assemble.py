@@ -87,6 +87,8 @@ for p in pages:
  if n==30:
   p['shots'][0]['direction']='Editorial silhouettes of stone steps and forest dissolve into sea mist in separate fields. No shared geography.'
   p['shots'][1]['direction']='Two empty graphic gate shapes briefly emerge in negative space. No literal Last Field or journey.'
+import sunday
+sunday.apply(pages)
 paths={}
 for c,g in itertools.product([8,12],[3,6]):
  def take(p):
@@ -96,6 +98,8 @@ for c,g in itertools.product([8,12],[3,6]):
  paths[f'W{c}-W{g}']=[p['id'] for p in pages if take(p)]
 save('contract.json',dict(edition='The Island Narrows',week=16,season=2026,reader_count=30,treatment_count=len(pages),parent_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),gate_states=base['gate_states'],selection=None,render_authorized=False,release_eligible=False,paths=paths,pages=pages))
 md=['''# The Island Narrows · Round 2 Playoffs
+[Sunday cut and grade](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
+
 [Advanced summit and 30-position review](SUMMIT.md) · [All 37 rehearsal sheets](DIRECTION.md) · [Silhouette test](isolation.svg)
 
 **Week 16.2 · single 30-folio production manuscript and cinematic drawing index · 27 December 2026**
@@ -141,6 +145,7 @@ The Inklings pass carries one joke through three cuts. A shortage of chairs beco
 for p in pages:
  id=p['id']
  md.append(f"\n## P{p['slot']:03} · {p['title']}\n\n[{id} · drawing]({p['board']})\n")
+ md.append('*Sunday rehearsal · nonprinting · '+p['sunday']+'*\n')
  if 'direction_note' in p:md.append('*Nonprinting direction · '+p['direction_note']+'*\n')
  md.append(f"[Portrait study](portrait/{id}.svg) · [Performance and continuity](DIRECTION.md#{id.lower()})\n")
  md.append('*PNG composition · '+p['time']+' · '+p['png_plan']['composition']+'*\n')
@@ -154,10 +159,10 @@ for p in pages:
   md.append('\n'.join('- '+q['beat_id']+' — '+q['direction'] for q in p['shots']))
  elif 'source_slot' in p:
   s=old.split('## '+id+' — ')[1].split('\n',1)[1].split('\n## ')[0]
-  if p['slot']==16:
+  if p['slot'] in (5,6,7,8,9,16,17,18,19,20,21):
    old16=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
-   for i in (2,3):s=s.replace(old16['exact_static_copy'][i],p['exact_static_copy'][i])
-   s=re.sub(r'\*Copyfit:.*?\*', '*Revised Grove copy measured in the current portrait study. Native proof held.*',s)
+   for i in range(2,len(p['exact_static_copy'])):s=s.replace(old16['exact_static_copy'][i],p['exact_static_copy'][i])
+   s=re.sub(r'\*Copyfit:.*?\*', '*Revised copy measured in the current portrait study. Native proof held.*',s)
    s=re.sub(r'\[Editable previsualization\].*', '',s)
   for shot in p['shots']:
    original=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
