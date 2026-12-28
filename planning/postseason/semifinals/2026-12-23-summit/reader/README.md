@@ -83,13 +83,13 @@ The Inklings pass carries one joke through three cuts. A shortage of chairs beco
 
 *Sunday rehearsal · nonprinting · Keep four faces equally legible. Give the two trailers, Byars and Pitts, the direct gaze.*
 
-*[Entertainment direction](ENTERTAINMENT.md#p001) · Ask readers who they can bear to hear from. P029 returns the question to the ten and P030 lets them argue.*
+*[Entertainment direction](ENTERTAINMENT.md#p001) · Give the winner the group chat. On P029 the other ten get a vote on whose voice they can stand. P030 lets them argue.*
 
 [Portrait study](portrait/R2-P001.svg) · [Performance and continuity](DIRECTION.md#r2-p001)
 
 *PNG composition · 09:30 · One 35 mm tableau. Separate cold carved stone and green cloth through mist. Set the masthead in open sky. Keep all four silhouettes equally weighted.*
 
-Four men left. Who do you want to hear from all offseason?
+Four men left. Two get a shot at the title. One gets the group chat until September.
 
 **Typeset factual/title block**
 - PRO SCHEMIN ’26
@@ -123,7 +123,7 @@ Continuity out: Orientation; no outcome implied.
 
 At 2–3, Duckhook, Hollingshead and Pitts could’ve booked a group rate at the Beach. Byars went from 0–2 to a bye.
 
-Seven straight for Hollingshead. Five for Pitts. Somebody was going home on a one-game skid.
+Seven straight for Hollingshead. Five for Pitts. One of them checks in tonight.
 
 **Typeset factual/title block**
 - CROWN STAIR
@@ -156,15 +156,15 @@ Continuity out: Four seeded contenders known.
 
 *Sunday rehearsal · nonprinting · Carry the sound of wood on stone across the cut to Look’s pencil. Let the red cloth stay offscreen.*
 
-*[Entertainment direction](ENTERTAINMENT.md#p003) · Make the house move the moment the joke lands. Carry the tip of the unused sword to the point of Look’s pencil.*
+*[Entertainment direction](ENTERTAINMENT.md#p003) · Let the scoreboard identify Look’s team before the last sentence. Turn the page on the house under his arm. Reveal the ledger at the Beach.*
 
 [Portrait study](portrait/R2-P003.svg) · [Performance and continuity](DIRECTION.md#r2-p003)
 
 *PNG composition · 09:55 · Quarterfinals occupy the lead panel. Match the edge of the receipts to separate equipment details. Do not suggest a shared room.*
 
-Duckhook sent the Chins to the Beach. Hollingshead sent the Red Leopards. Pitts beat D0nkey K0ng. The house relocated.
+Duckhook sent the Chins to the Beach. Hollingshead sent the Red Leopards. Byars had the week off.
 
-Byars had spent the round without lifting a sword. The golfer intended to make up for that.
+Pitts evicted Wilson Look. Look took the house with him, tucked under one arm.
 
 **Typeset factual/title block**
 - Dr. Duckhook 179.70 — Seven Deadly Chins 128.76
@@ -1476,7 +1476,7 @@ By supper the argument was down to one question. Which of these two could they s
 
 *Sunday rehearsal · nonprinting · End on the empty field. Leave the last sound to cloth, with no payout or score call.*
 
-*[Entertainment direction](ENTERTAINMENT.md#p030) · Bring the question from the cover back as sound implied by the fading image. No third gate, no answer, no route.*
+*[Entertainment direction](ENTERTAINMENT.md#p030) · Let the ten argue over who gets the group chat until September as the image fades. No third gate, no answer, no route.*
 
 [Portrait study](portrait/R2-P027.svg) · [Performance and continuity](DIRECTION.md#r2-p027)
 

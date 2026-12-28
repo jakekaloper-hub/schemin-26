@@ -5,15 +5,15 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P001 · The Island Narrows · 09:30 · Hero** · [Portrait](portrait/R2-P001.svg) · [Shots](boards/R2-P001.svg)
 
-**Reader beat** · Ask readers who they can bear to hear from. P029 returns the question to the ten and P030 lets them argue.
+**Reader beat** · Give the winner the group chat. On P029 the other ten get a vote on whose voice they can stand. P030 lets them argue.
 
-**Physical business** · Catch a single curl of breath under Duckhook’s brim. Across the diagonal give Pitts three separate plumes above one chest.
+**Physical business** · Duckhook gets his bill open first. Byars raises a single finger for quiet. Pitts keeps one head on the cup and two on Hollingshead.
 
-**Set detail** · Align a chip in the stone with a notch of daylight through the firs across the editorial split. Keep the horizons independent.
+**Set detail** · Lower the arch highlights behind the blade and club. A thin wedge of brighter mist separates three heads from the firs.
 
 **Sunday rehearsal** · Keep four faces equally legible. Give the two trailers, Byars and Pitts, the direct gaze.
 
-**Acting** · Four individually locked silhouettes in separated Crown and Grove tableaux, equal scale and dignity.
+**Acting** · A raised finger meets an open bill across the gap. One of Pitts’s heads studies the plunger. Keep four bodies in two equal pairs.
 
 **Physical sound cue** · Breath vapor and mist suggest cold before any contact.
 
@@ -45,7 +45,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Physical business** · Let the three matching starts read like an accidental group booking. The fourth owner gets the only idle blade on the next turn.
 
-**Set detail** · Two blank rails on the bracket. Reflect the thin double stripe of Whipple’s folded towel in their edges as a visual rhyme.
+**Set detail** · Only the three early 2–3 records get the two narrow towel stripes above their seeds. Keep them off the number one seed. Never mark the vacant title rails.
 
 **Sunday rehearsal** · Separate the historical seeds from the Sunday amounts. Do not reorder the four portraits by live rank.
 
@@ -77,9 +77,9 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P003 · A Very Merry Eviction · 09:55 · Evidence** · [Portrait](portrait/R2-P003.svg) · [Shots](boards/R2-P003.svg)
 
-**Reader beat** · Make the house move the moment the joke lands. Carry the tip of the unused sword to the point of Look’s pencil.
+**Reader beat** · Let the scoreboard identify Look’s team before the last sentence. Turn the page on the house under his arm. Reveal the ledger at the Beach.
 
-**Physical business** · Byars draws a thumb along a spotless sword guard. Match the motion to Duckhook worrying a worn patch on the putter grip.
+**Physical business** · Byars brushes the clean guard with a loose thumb. A fray curls off Duckhook’s grip. Turn the cup rim toward the lens and keep Pitts’s fingers on the wrapped shaft.
 
 **Set detail** · Match three crimped receipt corners to three used grips. Give the idle sword wrap the only unbroken edge of light.
 
@@ -91,7 +91,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Silent intent** · Intact tools belong to four survivors.
 
-**Page turn** · End on the putter diagonal and pick up the pencil at the Beach.
+**Page turn** · Echo the trident shaft with the pencil on the next page. Let the house line finish first.
 
 **Lens sequence** · 65 mm ledger detail → 50 mm isolated Crown sword/belt and putter prep vignettes → 50 mm separate Grove plunger/trident details. Do not merge rooms.
 
@@ -1445,11 +1445,11 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P030 · One Last Field · 16:45 · Environment** · [Portrait](portrait/R2-P027.svg) · [Shots](boards/R2-P027.svg)
 
-**Reader beat** · Bring the question from the cover back as sound implied by the fading image. No third gate, no answer, no route.
+**Reader beat** · Let the ten argue over who gets the group chat until September as the image fades. No third gate, no answer, no route.
 
 **Physical business** · A last gust clears one pale step in the Crown field. Let mist cover it again while the separate Grove silhouette holds.
 
-**Set detail** · Let the chip in the stone and the notch of forest light from the cover disappear in that order before the gates fade.
+**Set detail** · Lose the stone into the mist first. Let the pale light behind the firs linger a beat longer before the gates fade.
 
 **Sunday rehearsal** · End on the empty field. Leave the last sound to cloth, with no payout or score call.
 

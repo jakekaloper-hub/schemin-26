@@ -1,10 +1,10 @@
 # The Island Narrows · entertainment summit
 
-**8.88 → 9.35 / 10 · 26 of 30 at nine in every review.** Rendering held.
+**9.35 → 9.37 / 10 · 30 of 30 at nine in every review.** Rendering held.
 
 [Issue manuscript](README.md) · [Twelve advisory lenses and six screen references](reference-room.md) · [Shot direction](DIRECTION.md) · [Unselected pitches](summit-pitches.json) · [Independent judgments](summit-reviews.json)
 
-The cover asks whom you want to hear from all offseason. Twenty-eight pages later the ten owners have changed the question to whom they can stand to hear from. The last thing you hear is the argument. The island disappears before anyone wins it.
+The cover gives one man the group chat until September. At supper the other ten debate which finalist they can stand to hear from. The last thing you hear is the argument. The island disappears before anyone wins it.
 
 ## Five audience tests
 
@@ -20,60 +20,78 @@ The cover asks whom you want to hear from all offseason. Twenty-eight pages late
 
 Three parallel AI reviews, each covering four advisory domains, read all thirty positions and their variations. One judgment per perspective per position. Each perspective has equal weight. The same reviewers revisited their own notes. There was no blind audience screening. The technical grades remain a [separate earlier checkpoint](REGRADE.md).
 
-P001 and P003 retain deliberately restrained staging. P002 and P019 received two corrections after scoring. The two streaks are separate and the cup stays high while the knee drops. The scores below retain the reservations. Tiny prop beats, especially the paper curl, are still vulnerable at phone width. The words “One head checked” protect that laugh. Keep a cold read by an eliminated owner as the strongest test of the opening.
+## Opening corrections
+
+- **P001** · Duckhook opens his bill. Byars wants quiet. Hold the sword clear of the dimmed arch and give the three heads separate sightlines.
+- **P002** · The three plates marked with towel stripes share the 2–3 start. The untouched top seed gets the idle sword on the next page. The booking joke ends before the chair count begins.
+- **P003** · Four grips tell the bye story. Look’s eviction follows the score receipts and the last grip so the ledger reveal falls on the turn.
+- **P019** · Keep the cup high. The rim tilts as Hollingshead drops, which the copy now allows.
+
+After scoring, the cover mist received a gradual falloff behind Pitts and the closing direction was aligned with the September line. The original reviewer notes and grades remain intact.
+
+## Live rehearsal · December 27, 9:57 PM Central
+
+[Refresh evidence](opening-refresh.json) · ESPN 1417621 via Flaim. Both matchups are undecided. Preserve the earlier P015 and P017 time cues.
+
+|Matchup|Live|Projected|
+|---|---|---|
+|Dr. Duckhook vs His Majesty’s Blood|145.42–124.84|174.59–142.50|
+|Slob on my Dobb vs Three Dreaded Snake|142.74–76.60|158.82–86.29|
+
+The Crown total is 270.26. The 317.10 projection uses unrounded team values. It sits 5.60 over 311.5. The live score needs another 41.25 to cross the line by one hundredth. EdgeOS was recalculated against 18 recorded entries from the 12:37 PM Central ledger. All 36 non-push scenarios reconcile. This does not establish new wagers or settlement.
 
 The directions below govern acting and props. Only selected details are drawn in the rehearsal boards. The original 109 shots and four 88-shot paths are unchanged. All outcomes, admissions, final rendering, release, archive and merges remain held. No new scoring or wager settlement is implied.
 
 |Position|Story|Physical|Set|Mean|
 |---|---:|---:|---:|---:|
-|Before|8.99|8.76|8.89|8.88|
-|Revised|9.45|9.30|9.29|9.35|
-|[P001](#p001)|9.30|8.90|9.20|9.13|
-|[P002](#p002)|9.20|8.90|9.00|9.03|
-|[P003](#p003)|9.20|8.90|9.00|9.03|
-|[P004](#p004)|9.70|9.60|9.60|9.63|
-|[P005](#p005)|9.50|9.70|9.60|9.60|
+|Before|9.45|9.30|9.29|9.35|
+|Revised|9.48|9.33|9.31|9.37|
+|[P001](#p001)|9.60|9.30|9.20|9.37|
+|[P002](#p002)|9.40|9.10|9.30|9.27|
+|[P003](#p003)|9.50|9.30|9.30|9.37|
+|[P004](#p004)|9.70|9.50|9.60|9.60|
+|[P005](#p005)|9.50|9.70|9.50|9.57|
 |[P006](#p006)|9.60|9.20|9.30|9.37|
 |[P007](#p007)|9.40|9.30|9.20|9.30|
-|[P008](#p008)|9.30|9.50|9.50|9.43|
+|[P008](#p008)|9.30|9.40|9.50|9.40|
 |[P009](#p009)|9.40|9.20|9.10|9.23|
 |[P010](#p010)|9.30|9.20|9.20|9.23|
 |[P011](#p011)|9.50|9.30|9.40|9.40|
 |[P012](#p012)|9.60|9.40|9.50|9.50|
 |[P013](#p013)|9.40|9.50|9.50|9.47|
 |[P014](#p014)|9.20|9.30|9.10|9.20|
-|[P015](#p015)|9.50|9.70|9.20|9.47|
+|[P015](#p015)|9.50|9.60|9.20|9.43|
 |[P016](#p016)|9.70|9.40|9.40|9.50|
 |[P017](#p017)|9.80|9.50|9.10|9.47|
 |[P018](#p018)|9.60|9.30|9.30|9.40|
-|[P019](#p019)|9.30|9.30|8.90|9.17|
+|[P019](#p019)|9.40|9.30|9.20|9.30|
 |[P020](#p020)|9.40|9.30|9.20|9.30|
 |[P021](#p021)|9.20|9.50|9.30|9.33|
-|[P022](#p022)|9.40|9.40|9.50|9.43|
+|[P022](#p022)|9.40|9.40|9.30|9.37|
 |[P023](#p023)|9.50|9.10|9.30|9.30|
 |[P024](#p024)|9.50|9.50|9.40|9.47|
 |[P025](#p025)|9.20|9.00|9.10|9.10|
-|[P026](#p026)|9.40|9.10|9.10|9.20|
+|[P026](#p026)|9.40|9.20|9.10|9.23|
 |[P027](#p027)|9.60|9.00|9.20|9.27|
-|[P028](#p028)|9.70|9.70|9.70|9.70|
-|[P029](#p029)|9.70|9.10|9.40|9.40|
-|[P030](#p030)|9.50|9.20|9.50|9.40|
+|[P028](#p028)|9.70|9.60|9.60|9.63|
+|[P029](#p029)|9.70|9.20|9.40|9.43|
+|[P030](#p030)|9.50|9.30|9.40|9.40|
 
 ## P001
 
 [The Island Narrows (R2-P001)](portrait/R2-P001.svg)
 
-**Story** · Ask readers who they can bear to hear from. P029 returns the question to the ten and P030 lets them argue.
+**Story** · Give the winner the group chat. On P029 the other ten get a vote on whose voice they can stand. P030 lets them argue.
 
-*Review* · The cover now lets every owner play immediately. The question gets funnier after the supper argument.
+*Review* · Four, two, one. The group chat makes September a threat every eliminated owner understands, and sets up the last argument.
 
-**Physical** · Catch a single curl of breath under Duckhook’s brim. Across the diagonal give Pitts three separate plumes above one chest.
+**Physical** · Duckhook gets his bill open first. Byars raises a single finger for quiet. Pitts keeps one head on the cup and two on Hollingshead.
 
-*Review* · Three breaths over one chest reward a second look. The offseason question carries more mischief than the formal stance.
+*Review* · Duckhook’s open bill faces a raised finger at Byars’s hood. The group chat feud starts before the title fight.
 
-**Set** · Align a chip in the stone with a notch of daylight through the firs across the editorial split. Keep the horizons independent.
+**Set** · Lower the arch highlights behind the blade and club. A thin wedge of brighter mist separates three heads from the firs.
 
-*Review* · The offseason question gives every reader an immediate rooting interest. Three plumes make Pitts recognizable.
+*Review* · The group chat stakes give September bite. Pitts’s heads separate clearly, though the green mist has a hard rectangular edge.
 
 ## P002
 
@@ -81,33 +99,31 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Story** · Let the imagined group discount hang over three identical starts. Name all three owners before the bracket.
 
-*Review* · The group rate is immediate and the bye fits one breath. “Twelve straight” is less precise than two separate winning streaks.
+*Review* · A group rate becomes a real check-in for one streak holder. The short bye line sets up Byars’ idle afternoon.
 
 **Physical** · Let the three matching starts read like an accidental group booking. The fourth owner gets the only idle blade on the next turn.
 
-*Review* · The group booking gives Whipple’s towel stripes a purpose. Adding two separate streaks into twelve straight could imply a single run.
+*Review* · Double stripes pick out seeds four, two and three. The bare top seed escapes the group booking. Check-in pays off the setup.
 
-**Set** · Two blank rails on the bracket. Reflect the thin double stripe of Whipple’s folded towel in their edges as a visual rhyme.
+**Set** · Only the three early 2–3 records get the two narrow towel stripes above their seeds. Keep them off the number one seed. Never mark the vacant title rails.
 
-*Review* · The group rate and Byars’s bye read briskly. Seven and five already tell the streak story without summing them.
-
-**After review** · The two streaks now end in the one-game skid joke.
+*Review* · Three striped seed plaques make the group-rate joke visible. The check-in punchline pays it off below a clear bracket.
 
 ## P003
 
 [A Very Merry Eviction (R2-P003)](portrait/R2-P003.svg)
 
-**Story** · Make the house move the moment the joke lands. Carry the tip of the unused sword to the point of Look’s pencil.
+**Story** · Let the scoreboard identify Look’s team before the last sentence. Turn the page on the house under his arm. Reveal the ledger at the Beach.
 
-*Review* · “The house relocated” is a dry little obituary for Look’s run. The sword-to-pencil cut gives it a second meaning.
+*Review* · Byars rests while Pitts evicts the house. Tucking it under one arm sells the visual pun just ahead of Look’s ledger.
 
-**Physical** · Byars draws a thumb along a spotless sword guard. Match the motion to Duckhook worrying a worn patch on the putter grip.
+**Physical** · Byars brushes the clean guard with a loose thumb. A fray curls off Duckhook’s grip. Turn the cup rim toward the lens and keep Pitts’s fingers on the wrapped shaft.
 
-*Review* · The matching thumbs tell the bye story. Relocated lands a little formally for a house that just got evicted.
+*Review* · A bright clean sword, curled grip thread, open cup and bound fork shaft distinguish four owners. Look packs the house in one arm.
 
 **Set** · Match three crimped receipt corners to three used grips. Give the idle sword wrap the only unbroken edge of light.
 
-*Review* · The relocated house sets up Look. Byars’s unused sword gets a clean contrast with Duckhook’s putter.
+*Review* · Look carrying the house leads directly to his book. Belt and glove separate cleanly, and the putter shows wear.
 
 ## P004
 
@@ -115,15 +131,15 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Story** · Keep Babb measuring while Jake counts. Let Whipple alone look past them toward the two empty chair widths.
 
-*Review* · Jake counts what is there. Whipple counts who is coming. The towel lands the joke without explaining it.
+*Review* · The carried house opens into eighteen bets. Whipple alone knows eight chairs will be two short by supper.
 
 **Physical** · Look lifts one front hoof out of the sand spray. His other three stay planted. A few grains catch the rear fetlock.
 
-*Review* · Look saves one hoof and gets sand on another. Whipple quietly marks two spaces while everyone else miscounts the future.
+*Review* · Sand already marks the two empty spaces. Look’s planned hoof dodge is a bonus. Whipple’s supper prediction carries the scene.
 
 **Set** · Whipple’s towel snap scatters a narrow fan of pale sand across the two clear chair widths. Save this floor pattern for supper.
 
-*Review* · Counting chairs against Babb’s repeated measurements lets Whipple own the last two words.
+*Review* · The towel scatters sand across reserved spaces while Babb measures again. Whipple alone is counting ahead.
 
 ## P005
 
@@ -135,11 +151,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · A gust lifts the empty jersey sleeve toward Byars. Let it drop before he answers, leaving his gold plate facing the vacant cuff.
 
-*Review* · An empty sleeve reaching for Byars gives his actual line room to hurt. Keep the pause after 2.84.
+*Review* · The empty thirteen hangs in Byars’s sightline. Let the sleeve drop before his answer to preserve the silence.
 
 **Set** · Let the timber grain show through the loose neck of Thirteen. Byars can see straight through the empty jersey.
 
-*Review* · The empty sleeve dropping before Byars answers makes the numbers personal.
+*Review* · Thirteen remains legible in the last crop. The empty jersey earns Byars’s answer even if the timber grain disappears.
 
 ## P006
 
@@ -151,11 +167,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · A single bead jumps off Duckhook’s brim at the bind. His eyes follow it down before he offers to keep the receipt.
 
-*Review* · The near miss justifies the private Christmas greeting. The bead risks pulling attention off Duckhook’s eyes before his comeback.
+*Review* · The brim sits barely below the bind. The greeting works because the duck turned his head at precisely the wrong time.
 
 **Set** · Catch the crease in the white brim as a thin dark slash. Echo its angle in the club’s shadow.
 
-*Review* · The Christmas exchange turns a near hit into a private insult. The creased brim survives the joke.
+*Review* · The Merry Christmas exchange lands after the close bind. The white brim keeps the joke in view.
 
 ## P007
 
@@ -167,7 +183,7 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Stretch the orange flower across the crease of the shirt on the low turn. Preserve the earlier seam wear.
 
-*Review* · An inch under the elbow pays off the inch above the brim. The cut through the light makes the return legible.
+*Review* · An inch under the elbow answers the inch above the brim. The putter reaches the open flank cleanly.
 
 **Set** · Hold a sliver of reflected stair light under the armored elbow. The low strike cuts that sliver in half.
 
@@ -183,11 +199,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · The rescuer keeps a fistful of collar. On the second lean he actually gets farther forward than the man he caught.
 
-*Review* · The rescuer overtaking his neighbor turns anonymous spectators into a pair worth recognizing again.
+*Review* · The collar catch makes an anonymous pair memorable. Keep the rescuer’s second lean readable in the smaller gallery view.
 
 **Set** · Leave two palm prints in the condensation on the gallery rail when one spectator grabs the other’s collar.
 
-*Review* · The rescuer leaning farther makes the gallery an active comedy duo.
+*Review* · The collar close-up prepares a second laugh when the rescuer leans out farther.
 
 ## P009
 
@@ -199,11 +215,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Byars’s retreating toe stops at his own heel print. Duckhook briefly sights down the shaft to measure the concession.
 
-*Review* · One boot answers a season of arithmetic. Duckhook measuring with his club gives the comeback a golfer’s eye.
+*Review* · A boot length is a wonderfully petty reply to six points. Make the wet heel print legible at final scale.
 
 **Set** · Reveal one dry sole-shaped patch on damp stone as the king yields a boot length. Keep the score inset clear.
 
-*Review* · One boot of ground answers the November taunt more sharply than the season totals.
+*Review* · The tiny boot mark needs the caption, but one boot of ground answers the November taunt.
 
 ## P010
 
@@ -215,11 +231,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Catch the first puff of stone dust already falling through the second one. Both men glance at the other knee.
 
-*Review* · Two men watching each other’s knees makes the margins personal. Keep the dust stagger clearer than the single chip.
+*Review* · Opposite knees echo the two tiny margins. The pause before the second landing matters more than the grit.
 
 **Set** · A pale chip of grit jumps on first impact. Find it at rest between the knees after the second.
 
-*Review* · Two close margins become two knee impacts. Their exchanged looks carry the hurt.
+*Review* · Two close margins become paired knees in one frame. The staggered impacts live in the copy.
 
 ## P011
 
@@ -231,11 +247,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Byars inclines his hood for a private answer. Duckhook looks right past him into the empty space at the crest.
 
-*Review* · The hood moves in. Duckhook looks past it. A private insult becomes readable even without the seat line.
+*Review* · The contested space beneath the arch gives the seat line a target. Play the reply past the hood.
 
 **Set** · Frame the apex of the empty arch over the contested space between both shoulders when Duckhook asks for the seat.
 
-*Review* · Looking past the king to the seat makes Whipple’s request pay twice.
+*Review* · The empty crest between them gives Duckhook’s request for the seat a target.
 
 ## P012
 
@@ -247,7 +263,7 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Stand one short fiber off the glove. No tear or dropped equipment.
 
-*Review* · Two rail prints identify the returning rescuer. The unsounded shout makes room for an absurdly loud glove.
+*Review* · The same collar pair returns behind the grip close-up. A single leather squeak now owns the whole court.
 
 **Set** · Return to the two pale palm prints on the rail. Watch the rescuer’s mouth instead of his hand.
 
@@ -259,15 +275,15 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Story** · If Byars wins, hold on Duckhook hearing the putter settle. If Duckhook wins, let the nod make the laugh permissible.
 
-*Review* · Byars shutting the door completes the metaphor. Duckhook’s four tenths and the nod turn the alternative into a personal callback.
+*Review* · Byars closes the door on December. In the opposite ending, his nod buys Duckhook precisely four tenths of composure.
 
 **Physical** · W8 let Duckhook’s fingers close once on the missing grip. W12 let the bill corners twitch at Byars’s nod before the point and laugh.
 
-*Review* · W8 fingers close on nothing. W12 the nod gives the laugh permission. Both endings reveal character through restraint.
+*Review* · Empty fingers in one branch and a pointing finger in the other make the fourth knock personal. Keep the nod first.
 
 **Set** · Let the grounded putter or fallen sword lose its last reflected strip of sky on contact. Hold on the faces.
 
-*Review* · The missing grip stings in one branch. The nod earns the four-tenths laugh in the other.
+*Review* · The fallen putter closes another December. The other branch earns its pointing laugh through the nod.
 
 ## P014
 
@@ -279,11 +295,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · W8 align the brim with the grounded putter. W12 let Byars polish a thumbprint off his plate while keeping his eyes up.
 
-*Review* · Leveling a brim or erasing a thumbprint gives either loser one manageable task and preserves dignity.
+*Review* · Both close-ups give the loser a private recovery. Brim and plate each offer something he can still set right.
 
 **Set** · In the defeated close-up, align the straightened brim or the edge of the belt plate with the upper rule of the score panel.
 
-*Review* · Both defeated men reclaim a little dignity by fixing one familiar thing.
+*Review* · The seated close-ups reserve space for two different losses, the brim and the belt.
 
 ## P015
 
@@ -295,11 +311,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Pin the cord under Look’s finger. Keep his half dead still while a water bead dances on Babb’s half.
 
-*Review* · The pinned cord lets readers catch Babb first. One trembling bead sells it. Table ripples repeat the clue.
+*Review* · A trembling cord identifies the nervous end before Look speaks. The ledger limits the distraction from the open slips.
 
 **Set** · Give the tavern table a shallow ring of spilled water. Ripples at Babb’s end betray the shaking before Look answers.
 
-*Review* · Babb’s trembling cord gives away the punchline just early enough. Both projection times stay legible.
+*Review* · Babb’s shaking hand gives away the punchline early. The two projection times remain legible under the tickets.
 
 ## P016
 
@@ -311,11 +327,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Sweep the cup’s reflection across three pairs of eyes in sequence. Hollingshead watches the last pair squint over his shades.
 
-*Review* · Three successive squints make the joke work. Hollingshead waiting for the last reaction gives his opponent the final beat.
+*Review* · Three separated heads make three squints plausible. Hold the reflected glare just long enough for Hollingshead to enjoy himself.
 
 **Set** · Bounce the glint from the raised cup into three separate pairs of squinting eyes. Keep the canopy dark behind them.
 
-*Review* · Three separate squints let the plunger taunt run one beat longer.
+*Review* · The paired portraits turn a raised cup and three squints into a legitimate opening taunt.
 
 ## P017
 
@@ -327,7 +343,7 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Angle the nearest head toward the exposed blank corner. The other two keep their eyes on the route. The map stays on its stand.
 
-*Review* · One head checked gives the spectator a clean win. Let the sideways glance reach the reader before the sentence.
+*Review* · Only one head taking the heckler seriously rewards close reading. Favor the exposed map corner over extra crowd movement.
 
 **Set** · Curl the bottom edge of one map just enough to expose the blank reverse under the heckler’s line. Keep both endpoints visible.
 
@@ -343,7 +359,7 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · The plunger cup holds the highlight. Stop on the lip as the gallery answers. Keep both strikers deadly serious.
 
-*Review* · Clasped hands in the shaft gap let one tiny Amen interrupt two deadly serious opponents.
+*Review* · The tiny Amen answers a church bell made by a plunger. Both combatants staying serious sells the absurdity.
 
 **Set** · At the little Amen, isolate one pair of clasped hands just above the gallery rail in the gap between shafts.
 
@@ -355,17 +371,15 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Story** · Match the golden cup held high to the same cup at the taunt. Now Hollingshead has to kneel beneath it.
 
-*Review* · The glint staying high while Hollingshead sinks makes the boast from the opening look wonderfully premature.
+*Review* · The cup stays high while its owner goes down. The shorter contrast hands the kneeling pose cleanly to Tucker’s page.
 
 **Physical** · Keep the cup high through the knee drop. The glint stays high even as the face sinks.
 
-*Review* · The highlight stays up while its owner sinks. The reader can see the reversal without hunting for a droplet.
+*Review* · The cup changes angle but stays above Hollingshead’s head through the check and kneel. High describes the visible reversal accurately.
 
 **Set** · Press a fir sprig flat under Pitts’s planted boot. Hold its bright tip at frame edge for the recovery cut.
 
-*Review* · The high cup and low knee make a good reversal. The cup rim visibly tilts despite the perfectly level claim.
-
-**After review** · Both manuscript and direction now say high. The rim can tilt.
+*Review* · The cup stays high as Hollingshead drops. Its changing tilt now fits the line and reverses the earlier boast.
 
 ## P020
 
@@ -377,11 +391,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Four finger furrows and a thumb crescent in the mud. Match them to the mud between the fingers of the rising hand.
 
-*Review* · Tucker’s points cannot lift that knee. The muddy hand and plate scratch show exactly who did the work.
+*Review* · The supporting hand fills the opening frame. Tucker’s points cannot lift that knee. Mud and the scratch record the cost.
 
 **Set** · Leave a palm-shaped hollow beside the bent sprig. Let one loose needle cling to Hollingshead’s muddy hand.
 
-*Review* · Tucker’s inability to get him upright makes the stat personal. The chest scratch remains small.
+*Review* · Tucker cannot get him upright. The planted palm makes the joke physical even with a tiny chest scratch.
 
 ## P021
 
@@ -393,11 +407,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Let the outer heads chase the feint in opposite directions. The middle head stays absolutely still as both hands drive the shaft through.
 
-*Review* · Two heads distract while one stays still. The running joke about three heads finally becomes a tactical threat.
+*Review* · Two tracking heads disguise the third’s stillness. The two-handed shaft redirect turns the running joke into a credible threat.
 
 **Set** · Break a vertical stripe of canopy light into three distinct catchlights. Let the center one disappear as the trident crosses the gap.
 
-*Review* · Two moving heads distract from the motionless threat. Readers can catch the feint on a second pass.
+*Review* · Two glances distract from the stationary middle head. The trident explains the feint.
 
 ## P022
 
@@ -409,11 +423,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Show red cloth moving in Hollingshead’s lenses. Pitts’s lead boot starts forward before Hollingshead’s chin finishes rising.
 
-*Review* · The earlier glare turns against Hollingshead. Pitts’s advancing boot lets the reader see the trap a moment early.
+*Review* · The lens reflection reverses the earlier glare. The advancing boot should beat the chin lift by one clear instant.
 
 **Set** · Slip a red reflection across the top of Hollingshead’s shades before his chin rises. Keep the flag itself distant.
 
-*Review* · The red reflection turns Hollingshead’s opening glare against him before Pitts steps in.
+*Review* · The distant red flag reads clearly. Its faint reflection still needs the line about the shades.
 
 ## P023
 
@@ -425,11 +439,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · At reset, a last clump drops from Hollingshead’s knuckles. Freeze every other silhouette except the full belly of the flag.
 
-*Review* · The last falling mud gives way to the breathing flag. The eerie pause works if both bodies truly settle.
+*Review* · Grit leaving the grip gives way to a flag still breathing. Keep the final stances equally exhausted.
 
 **Set** · Let the last clump of mud settle in the foreground. Only the loose hem remains in motion above the exhausted pair.
 
-*Review* · The flag breathing for both contenders earns a quiet beat before the verdict.
+*Review* · The cloth remains high after both arms drop. The last line earns its pause.
 
 ## P024
 
@@ -437,11 +451,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Story** · If Hollingshead wins, let three chins answer his earlier boast. If Pitts wins, let a moment of unanimity replace a speech. Control and signal precede the lift.
 
-*Review* · Both finishes earn a different answer to the three-head taunt. The lifted chins and sudden unanimity survive the formal ruling.
+*Review* · Both branches earn the glance up. Hollingshead gains three reluctant admirers or Pitts finally gets three heads to agree.
 
 **Physical** · W3 leave a muddy palm mark on the rising pole. W6 have three chins track the same climbing hand after the signal.
 
-*Review* · The same three chins repay the opening boast in one branch and the map disagreement in the other.
+*Review* · Three chins reward the boast or the disagreement over the map. Both routes separate control from the ceremonial lift.
 
 **Set** · On the arbiter’s signal, keep the exposed marker and both grounded tools readable below the lift. No added socket or hardware.
 
@@ -457,11 +471,11 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · W3 frame the drying knee below the steady cloth. W6 catch one small red square in each lens as Hollingshead lifts his chin.
 
-*Review* · The reflected flag pays off particularly well. Drying mud carries less surprise but makes the comeback tangible.
+*Review* · The red reflection gives the seated man a strong viewpoint. The drying knee needs enough light to carry the quieter branch.
 
 **Set** · Trail the raised cloth’s shadow over the abandoned tools. Preserve the dry knee detail or the reflection in both lenses.
 
-*Review* · Dry mud or reflected red cloth gives the comeback record a physical payoff.
+*Review* · The seated opponent gets the close-up in each branch. The drying mud and reflected cloth rely on copy.
 
 ## P026
 
@@ -473,7 +487,7 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · An anonymous clap stops an inch short in the Crown gallery. Cut to the same gap between two untouched ledger columns.
 
-*Review* · The untouched page and split columns give Look his answer while keeping him physically at the Beach.
+*Review* · The stopped clap and empty columns answer the Beach dialogue without importing the bettors into the gallery.
 
 **Set** · Pair the narrow gaps on the gallery cut. Keep the Beach off the official score graphic.
 
@@ -489,7 +503,7 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Physical** · Eight matte entries. Two last reflections on fresh ink only when certified. Do not imply different admissions times.
 
-*Review* · The ink now turns into two towel stripes. The flex advice lands just before the newcomers have to hear it.
+*Review* · The two blank lines anticipate a pair of towels. Free flex advice sounds like exactly the hospitality these men would offer.
 
 **Set** · Let the two new ink lines catch a pair of parallel glints. Cut to the stripes on the newcomers’ towels.
 
@@ -501,15 +515,15 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Story** · Whipple beats both newcomers to their excuses. All ten get the same welcome. Nobody asks what the score was.
 
-*Review* · The measuring cord goes slack at exactly the right moment. Whipple’s welcome rescues all four losing pairs from having to explain.
+*Review* · All four pairs begin with a private habit and end in Whipple’s public welcome. The cord going slack leaves room for kindness.
 
 **Physical** · Duckhook reads the slope past the chair, bill low. Pitts assigns one head to the jack and two to Babb. / Duckhook reads the slope past the chair, bill low. Hollingshead tips his shades up to inspect the disputed distance. / Byars smooths the burger towel, belt under his arm. Pitts assigns one head to the jack and two to Babb. / Byars smooths the burger towel, belt under his arm. Hollingshead tips his shades up to inspect the disputed distance.
 
-*Review* · Two chair tracks through morning sand reveal Whipple saved those spaces. Each pairing finds a different way to avoid discussing defeat.
+*Review* · All four pairings find a way to avoid the score. Whipple’s two chairs and Babb’s slack cord pay off the morning.
 
 **Set** · Slide both chairs through the sand from Whipple’s morning towel snap. Two clean tracks reveal how long he saved those spaces.
 
-*Review* · The chair tracks repay the morning gag. All four arrivals get a personal gesture before the same warm welcome.
+*Review* · Four arrival pairs get individual props before the shared welcome. The chairs read more clearly than their tracks.
 
 ## P029
 
@@ -517,28 +531,28 @@ The directions below govern acting and props. Only selected details are drawn in
 
 **Story** · Let the ten have the last argument. Hold on the two names long enough to choose a side. Never give an answer.
 
-*Review* · The supper question changes who readers want to win into who they could actually tolerate. Leave it unanswered.
+*Review* · The cover predicted one voice until September. Ten owners now debate which one they could stand, without settling it for the reader.
 
 **Physical** · Match the closing gap between chair backs to the gap between the two finalist rails. Stop both rails short of the vacant winner field.
 
-*Review* · Chair tracks turning into bracket rails keep the eliminated ten involved. The cover question now belongs to them.
+*Review* · Chair backs become two rails. Ten men deciding whose voice they can endure brings the group chat threat home.
 
 **Set** · Match the two chair tracks into the ends of the title rails, leaving the open championship line untouched.
 
-*Review* · The chairs come together as the names separate. September turns the cover question into a league argument.
+*Review* · The chairs close as the finalist rails separate. September now pays off the group chat line.
 
 ## P030
 
 [One Last Field (R2-P027)](portrait/R2-P027.svg)
 
-**Story** · Bring the question from the cover back as sound implied by the fading image. No third gate, no answer, no route.
+**Story** · Let the ten argue over who gets the group chat until September as the image fades. No third gate, no answer, no route.
 
-*Review* · The returning mist erases the last step while the argument continues. The eliminated owners outlast the picture.
+*Review* · Hearing the argument after the mist wipes out both gates returns the last word to the Beach. Stop there.
 
 **Physical** · A last gust clears one pale step in the Crown field. Let mist cover it again while the separate Grove silhouette holds.
 
-*Review* · The gust gives the steps a last reprieve. The Beach argument outlives the view and answers the cover.
+*Review* · The empty gates outlast the visible landscape. The Beach argument outlasts both, making a silent image unexpectedly loud.
 
-**Set** · Let the chip in the stone and the notch of forest light from the cover disappear in that order before the gates fade.
+**Set** · Lose the stone into the mist first. Let the pale light behind the firs linger a beat longer before the gates fade.
 
-*Review* · The gates fade before the argument ends. The last line gives the Beach the final word.
+*Review* · The argument outlasts both gates. The spoken callback survives without the tiny stone chip from the earlier cover plan.

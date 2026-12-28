@@ -46,6 +46,7 @@ def panel(n,i,frame,w,h,raw,cp,font):
     name,pts=team.rsplit(' ',1)
     color=gold if l==0 else ivory
     data+=label(68,y+l*48,name,39,color)+label(1012-font('DejaVu Sans',39).getlength(pts),y+l*48,pts,39,color)
+   data+=f'<path d="M1022 {y-34}h34l-34 34Z" fill="#3f5a66"/>'
    if j<2:data+=f'<path d="M68 {y+68}h944" stroke="#445b69" stroke-width="2"/>'
   return raw+data+'</g>',f'0 0 {w} {h}'
  if i==0 and n in (5,17):
@@ -97,8 +98,9 @@ def panel(n,i,frame,w,h,raw,cp,font):
    raw+=f'<path d="M{x-61} 348 Q{x-36} {y-49} {x} {y-13} L{x+33} 348Z" fill="#334051" stroke="#8097a2" stroke-width="3"/>'
  if n==2 and i<2:
   for j,seed in enumerate(((1,4),(2,3))[i]):
-   for yy in (295,304):raw+=f'<path d="M{85+j*470} {yy}h388" stroke="#ccb989" stroke-width="3"/>'
-   raw+=label(225+j*470,366,'#'+str(seed),46,ivory)
+   if seed!=1:
+    raw+=f'<g data-layer="group-rate"><path d="M{85+j*470} 287h388m-388 13h388" stroke="#d9b57b" stroke-width="7"/></g>'
+   raw+=label(218+j*470,374,'#'+str(seed),64,ivory)
  if n==26 and i==2:
   raw+='<path d="M114 72H487V147H114ZM525 72H902V147H525Z" fill="#c0b391"/>'
   raw+=label(151,126,'TOTAL',44,'#202d39')+label(566,126,'MARGIN',44,'#202d39')

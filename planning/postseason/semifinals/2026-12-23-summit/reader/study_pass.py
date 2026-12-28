@@ -131,7 +131,7 @@ def head(k,pose):
  if k=='P':
   for j in [-1,1,0]:
    # Keep neck roots fixed even as the three eye lines change.
-   pitch={'heckle':(8,14,52),'scan':(-46,-43,-40),'track':(-31,0,38),'watch':(-24,-19,-16),'pole':(4,8,13)}.get(pose,(-12,1,13))[j+1]
+   pitch={'opener':(-8,2,-34),'heckle':(8,14,52),'scan':(-46,-43,-40),'track':(-31,0,38),'watch':(-24,-19,-16),'pole':(4,8,13)}.get(pose,(-12,1,13))[j+1]
    drop=({-1:6,0:-23,1:9} if pose=='track' else {-1:1,0:-23,1:1} if pose in ('scan','heckle') else {-1:23,0:0,1:23})[j]
    group('serpent',f'translate({j*45} {drop})')
    path(f'M{-j*35} {56-drop}Q-10 27 0 12','none',ink,23);path(f'M{-j*35} {56-drop}Q-10 27 0 12','none','#407866',16)
@@ -144,6 +144,11 @@ def head(k,pose):
   if k=='D':
    dot(0,2,24,'#eae8db');dot(13,6,3,ink);path('M-20 3q-5 7 8 15l-1 -5 9 6M11 3l6 1','none',slate,1.8)
    path('M10 11Q30 16 45 12Q50 27 12 24Z','#e99948',ink)
+   if pose=='opener':
+    group('first-word')
+    path('M10 14L48 12Q48 16 35 19L16 27L11 24Z',ink)
+    path('M11 24L41 18Q36 34 8 29Z','#ef922d',ink)
+    end()
    if pose=='laugh':
     group('laugh');path('M8 12L46 10 20 32 8 22Z',ink);path('M7 20L33 33Q15 39 7 20Z','#f39736');path('M7 8q6 -8 12 -1','none',ink,3);end()
    path('M-31 0L-22 -24H18L25 -8 38 3 -15 6Z',bone,ink);line(-24,-6,25,-6,slate,4)
@@ -233,6 +238,7 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  if pose in ('clash','press'):
   head_x=lean-({'D':15,'B':6,'P':49,'S':17}[k])
   path(f'M{head_x-10} {u-12}L{lean-12} {u+4}H{lean+12}L{head_x+9} {u-12}Z',bone if k=='D' else skin,ink,2)
+ if n==1 and k in 'DP':gaze='opener'
  if n==14 and k=='P' and beat=='C':gaze='scan'
  if n==15 and k=='P' and beat=='B':gaze='heckle'
  angle=26 if n==8 and beat=='C' and k=='D' else -32 if n==10 and beat=='C' and k=='D' else -14 if n==10 and beat=='B' and k=='D' else -21 if n==20 and beat=='B' and k=='S' else 0
@@ -286,6 +292,7 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   reach=32/math.hypot(dx,dy)
   other=hand
   hand=(hand[0]+dx*reach,hand[1]+dy*reach)
+ if n==1 and k=='B':other=(lean+3,u-6)
  if pose=='laugh':tool(k,*other,*tip)
  elif not drop:tool(k,*(other if second_grip else hand),*tip)
  for i,(X,Y) in enumerate([other,hand]):
@@ -294,6 +301,7 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   A=lean+(-27 if rear else 28);B=u+14
   ex=(A+X)/2+(-18 if rear else 8);ey=(B+Y)/2+22
   if n==6 and beat in 'BC' and not i and k=='B':ex,ey=lean-70,u+57
+  if n==1 and not i and k=='B':ex,ey=lean-37,u+52
   if not i and pose=='carry':ex,ey=-61,-114
   if not i and pose=='rise':ex,ey=-24,-79
   if not i and pose=='sit':ex,ey=-76,-60
@@ -316,6 +324,10 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   grasp=second_grip or (i and not drop and pose!='laugh') or (not i and pose=='laugh')
   kind='grip' if pose=='carry' and not i else 'plant' if pose in ['rise','sit'] and not i else 'grip' if grasp or pose=='flag' else 'point' if pose=='laugh' else 'open'
   palm(X,Y,kind,{'B':slate,'P':'#629982','D':bone,'S':skin}[k],(math.degrees(math.atan2(tip[1]-Y,tip[0]-X))+90 if grasp else -45 if kind=='open' and i else 0))
+ if n==1 and k=='B':
+  group('quiet')
+  path(f'M{lean-5} {u-9}v-16q4 -6 8 0v17Z',slate,ice,1.8)
+  end()
  if n==6 and beat in 'BC' and k=='B':
   group('bright-metal')
   path(f'M{lean+8} {u+35}l15 8m-20 0l14 7m-16 0l9 6','none','#e2f6ff',4)
@@ -341,7 +353,25 @@ def prep(k,x):
  end()
  tool(k,-89,311,83,103,1.6)
  group('settle','translate(-89 311) scale(2.5)');palm(0,0,'grip',dict(B=slate,D=bone,S='#bd8362',P='#538772')[k],dict(B=32,D=46,S=57,P=22)[k]);end()
- if k=='B':box(-140,333,280,39,ink);dot(0,352,38,gold);dot(0,352,28,'#85502b');dot(0,352,21,gold)
+ if k=='B':
+  group('idle-guard')
+  path('M-102 297Q-92 271 -64 272L-62 284L-88 306Z',slate,ice,3)
+  line(-39,248,62,125,bone,4)
+  box(-140,357,280,39,ink);dot(22,371,31,gold);dot(22,371,22,'#85502b');dot(22,371,15,gold)
+  end()
+ elif k=='D':
+  group('worn-wrap')
+  path('M-72 282l19 16 19 -26 -18 -15Z','#24333d',slate,3)
+  path('M-63 277l13 9m-5 -19l12 9q31 -2 26 26','none',bone,5)
+  end()
+ elif k=='P':
+  group('shaft-wrap')
+  for z in range(3):line(-78+z*10,278-z*12,-57+z*10,295-z*12,gold,6)
+  end()
+ elif k=='S':
+  group('cup-rim')
+  path('M47 75q50 -17 72 50Q74 119 47 75Z',ink,gold,6)
+  end()
  end()
 def grip(k,x,d):
  group('grip-'+k,f'translate({x} 0) scale({d} 1)')
@@ -624,7 +654,7 @@ for p in D['pages']:
   wrap(y+398,' / '.join(s['feature_keys']).replace('_',' '),16,ice)
   line(24,y+454,1576,y+454,'#425564')
  if n==1:
-  a('<g transform="translate(0 493)">');txt(40,258,'Single tableau',38,gold,True);txt(40,328,'Four contenders. Two final berths. One winter weekend.',32);end()
+  a('<g transform="translate(0 493)">');txt(40,258,'Single tableau',38,gold,True);txt(40,328,page['exact_static_copy'][3],26);end()
  txt(30,1605,notes[n-1],24,bone,True);a('</svg>')
  info=p['season_direction']
  base=950 if n==1 else 1640

@@ -101,6 +101,8 @@ for id,p in pages.items():
  head=[block(cp[0],'DejaVu Sans',32,50,gold),block(cp[1],'Playfair Display',68 if n!=1 else 89,87 if n!=1 else 112,fg)]
  if n==30:head=head[:1]
  body=[block(t,'Merriweather',44,58,gold if (t.startswith(('“','20','#','BROCK','FINAL','REGULAR')) or ' · ' in t) else fg) for t in cp[2:]]
+ if n==2:
+  body[1]=(re.split(r' (?=One of them)',cp[3]),'Merriweather',42,58,fg)
  if n==9:
   body[-2:]=[([t.split(' · ')[0],t.split(' · ')[1]],'DejaVu Sans',40,53,gold) for t in cp[-2:]]
  if n==15:
@@ -114,7 +116,7 @@ for id,p in pages.items():
  top=55
  for a in head:top=textblock(a,top)+8
  rect(68,top,944,2,gold);top+=18
- free=1852-top-height(body)-reserve*56
+ free=1852-top-height(body)-reserve*56-(30 if n==2 else 0)
  assert free>590,(id,free)
  def copy(items):
   global top
@@ -130,7 +132,7 @@ for id,p in pages.items():
  else:
   # Always preserve A, B, C read order. Wide masters keep the entire action.
   first=n in (2,3,5,11,12,16,17,21,23,26,30)
-  if n in (2,3,5,17):copy(body[:1]);body=body[1:]
+  if n in (2,5,17):copy(body[:1]);body=body[1:]
   if n==2:
    # Both arenas and their unresolved rails precede the complete source entries.
    first=False
@@ -144,7 +146,7 @@ for id,p in pages.items():
    else:
     pics([0],a);pics([1],b);copy(body[:1]);pics([2],free-a-b);copy(body[1:])
   elif n==3:
-   pics([0],376);copy(body);pics([1],(free-376)//2);pics([2],free-376-(free-376)//2)
+   copy(body[:1]);pics([0],376);pics([1],(free-376)//2);pics([2],free-376-(free-376)//2);copy(body[1:])
   elif n in (5,17):
    # Receipts lead. Keep the full master next and use the lower return for the closing image.
    h=412 if n==5 else 462
@@ -180,6 +182,7 @@ for id,p in pages.items():
    copy(body[:cut]);pics([1,2] if first else [2],free-a);copy(body[cut:])
  for j in range(reserve):
   rect(68,top+22,944,2,pal[2]);top+=56
+ if n==2:top+=30
  assert top==1852
  out.append('</svg>')
  P('portrait/'+id+'.svg').write_text('\n'.join(out))

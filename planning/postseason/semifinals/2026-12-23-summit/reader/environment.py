@@ -37,7 +37,8 @@ def apply(id,p,raw,i):
   base+=path('M0 1170L1080 1132V1270H0Z',deep,.29)
   for j in range(6):
    x=j*180
-   top+=path(f'M{x+12} 375V121q78 -167 156 0q-78 -150 -151 3v231Z',silver,.39)
+   top+=path(f'M{x+12} 375V121q78 -167 156 0q-78 -150 -151 3v231Z',silver,.12 if j in (2,3) else .27)
+   if j==4:base+=focus('pine',830,825,376,248,'#9dcfb3',.32,0,1270,1080)
    base+=path(f'M{x+12} 1100l19 -291 4 74 -17 217Z','#91b9a4',.28)
   for x in (235,845):
    for y in (549,1199):
