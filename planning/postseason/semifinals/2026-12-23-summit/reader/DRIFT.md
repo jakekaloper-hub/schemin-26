@@ -1,5 +1,7 @@
 # The Island Narrows • Week 16.2 corrective review
 
+[Current Week 16.2 authorization](AUTHORITY.md) supersedes earlier editorial holds for the two fictional challenges only.
+
 **Rehearsal passes. Rendering held.** This review supersedes conflicting clothing and placement instructions in earlier notes. One 30-position package. No route selected. No official draw inferred.
 
 [Manuscript](README.md) · [Shot findings before correction](drift-visual.md) · [Inklings review](ink-drift.md) · [Venue ruling](venue-recheck.md) · [Source image receipts](week15-sources.json) · [Rehearsal scores](scores.md)

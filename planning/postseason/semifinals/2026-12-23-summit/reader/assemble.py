@@ -94,6 +94,14 @@ night.apply(pages)
 for p in pages:
  if p['id']=='R2-P012-W8':
   p['exact_static_copy']=[line.replace('spent chasing the same man','spent chasing Purdy') for line in p['exact_static_copy']]
+authority=json.loads(P("editorial-authorization.json").read_text())
+assert authority["scope"]=="FICTION_ONLY" and authority["edition"]=="Week 16.2"
+assert authority["official_draw_selected"] is None and authority["active_location_id"] is None
+assert not any(authority[k] for k in ("event_admission","render_authorized","release_eligible"))
+for page in pages:
+ for a in authority["assignments"]:
+  if a['positions'][0]<=page['slot']<=a['positions'][1]:
+   page['editorial_only']={'challenge_id':a['challenge_id'],'candidate_venue':a['venue'],'scope':'FICTION_ONLY'}
 paths={}
 for c,g in itertools.product([8,12],[3,6]):
  def take(p):
@@ -101,9 +109,9 @@ for c,g in itertools.product([8,12],[3,6]):
   if '-W' in p['id']:return int(p['id'].split('-W')[1])==(c if p['slot']<15 else g)
   return True
  paths[f'W{c}-W{g}']=[p['id'] for p in pages if take(p)]
-save('contract.json',dict(edition='The Island Narrows',week=16,season=2026,reader_count=30,treatment_count=len(pages),parent_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),gate_states=base['gate_states'],selection=None,render_authorized=False,release_eligible=False,paths=paths,pages=pages))
+save('contract.json',dict(edition='The Island Narrows',week=16,season=2026,reader_count=30,treatment_count=len(pages),parent_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),gate_states={**base['gate_states'],'challenge_shortlist_review':'COMMISSIONER_APPROVED_WEEK_16_2_FICTION_ONLY','editorial_venue_context':'DRAFT_CONTEXT_ONLY'},selection=None,render_authorized=False,release_eligible=False,paths=paths,pages=pages))
 md=['''# The Island Narrows · Round 2 Playoffs
-[Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 

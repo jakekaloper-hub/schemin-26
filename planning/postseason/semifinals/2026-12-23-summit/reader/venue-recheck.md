@@ -1,5 +1,7 @@
 # Week 16.2 · Venue decision • December 27, 2026
 
+[Current Week 16.2 authorization](AUTHORITY.md) supersedes earlier editorial holds for the two fictional challenges only.
+
 **Keep Crown Stair and Grove of Standards.** [Founder F04](../../../FOUNDER_CHAMPIONSHIP_ISLAND_DECISIONS_2026-11-18.md) establishes permanent semifinal grounds. [F12](../../../FOUNDER_INTERVIEW_II_DECISION_REGISTER_2026_11_19.md) separately determines the challenge. The Fourth Knock and The Stolen Christmas Standard remain story titles. Neither requires calling the action an official draw. The current manuscript can continue through rehearsal without choosing a challenge.
 
 |Scope|Decision|

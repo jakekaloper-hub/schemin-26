@@ -8,7 +8,7 @@
   "gate_states": {
     "fresh_flaim_bracket": "PASS_WINNERS_BRACKET_PAIRINGS_NO_FINALS",
     "candidate_venue_source_binding": "PASS_SOURCE_ONLY",
-    "challenge_shortlist_review": "PASS_EDITORIAL_RECOMMENDATION_ONLY",
+    "challenge_shortlist_review": "COMMISSIONER_APPROVED_WEEK_16_2_FICTION_ONLY",
     "active_loc_authority": "HELD",
     "neutral_route_and_physical_compatibility": "HELD",
     "official_fixture_id": "UNAVAILABLE_FROM_FLAIM",
@@ -18,7 +18,8 @@
     "clue_and_weapon_compatibility": "HELD",
     "provider_finality": "UNDECIDED",
     "native_renderer": "HELD",
-    "rendering": "HELD"
+    "rendering": "HELD",
+    "editorial_venue_context": "DRAFT_CONTEXT_ONLY"
   },
   "selection": null,
   "render_authorized": false,
@@ -552,7 +553,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Image A. Play the first line under the load. Let the timber land before Byars answers. His line concerns the quarterback. No concession. Only the empty PURDY 13 jersey is on the cross."
+      "sunday": "Image A. Play the first line under the load. Let the timber land before Byars answers. His line concerns the quarterback. No concession. Only the empty PURDY 13 jersey is on the cross.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P005",
@@ -642,7 +648,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Image A. Byars answers the boast with his sword. Catch it above the hat, hold one breath, then let the Christmas exchange land."
+      "sunday": "Image A. Byars answers the boast with his sword. Catch it above the hat, hold one breath, then let the Christmas exchange land.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P006",
@@ -730,7 +741,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Richardson’s 19.42 against 2.84 gives the putter credibility. Catch the blade on the shaft, then let the wrists give."
+      "sunday": "Richardson’s 19.42 against 2.84 gives the putter credibility. Catch the blade on the shaft, then let the wrists give.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P007",
@@ -824,7 +840,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Hold the shoulder contact. Smith-Njigba and Hubbard combine for 49.70. Give Byars enough purchase to move both bodies."
+      "sunday": "Hold the shoulder contact. Smith-Njigba and Hubbard combine for 49.70. Give Byars enough purchase to move both bodies.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P008",
@@ -914,7 +935,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Cut from Shakir’s 24.30 to Duckhook’s planted foot. Let the retreat occupy one stair only."
+      "sunday": "Cut from Shakir’s 24.30 to Duckhook’s planted foot. Let the retreat occupy one stair only.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P009",
@@ -1002,7 +1028,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Match knee heights. The older 0.12 and 0.40 belong here. Save the new fraction for Look’s book."
+      "sunday": "Match knee heights. The older 0.12 and 0.40 belong here. Save the new fraction for Look’s book.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P010",
@@ -1098,7 +1129,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "With Golden 16.50 and Olave 16.90 almost level, build pressure in two near-equal efforts. No extra hit."
+      "sunday": "With Golden 16.50 and Olave 16.90 almost level, build pressure in two near-equal efforts. No extra hit.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P011",
@@ -1185,7 +1221,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "At 12:37 the lead was 16.82. At 20:34 it was 30.58. Widen the interval between breaths and leave the bell alone."
+      "sunday": "At 12:37 the lead was 16.82. At 20:34 it was 30.58. Widen the interval between breaths and leave the bell alone.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P012-W8",
@@ -1273,7 +1314,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Byars clears the frame without looking down at Thirteen."
+      "sunday": "Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Byars clears the frame without looking down at Thirteen.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P012-W12",
@@ -1362,7 +1408,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Let the nod precede the laugh. Point at Byars, never at the jersey."
+      "sunday": "Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Let the nod precede the laugh. Point at Byars, never at the jersey.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P013-W8",
@@ -1463,7 +1514,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel."
+      "sunday": "Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P013-W12",
@@ -1564,7 +1620,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel."
+      "sunday": "Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.",
+      "editorial_only": {
+        "challenge_id": "OBST-01-06",
+        "candidate_venue": "CAND-POST-CROWN-STAIR",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "slot": 15,
@@ -1707,7 +1768,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Start wide on the contested cloth. Hold Pitts upright against the weight of three scorers."
+      "sunday": "Start wide on the contested cloth. Hold Pitts upright against the weight of three scorers.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P015",
@@ -1799,7 +1865,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Frame the 22½ allowance beside the Sunday gap of 69.44. The season margin is a separate historical measure."
+      "sunday": "Frame the 22½ allowance beside the Sunday gap of 69.44. The season margin is a separate historical measure.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P016",
@@ -1886,7 +1957,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Allen’s 34.54 supplies the long first drive. Keep Hollingshead’s feet visible through the contact."
+      "sunday": "Allen’s 34.54 supplies the long first drive. Keep Hollingshead’s feet visible through the contact.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P017",
@@ -1973,7 +2049,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "McConkey’s 10.20 gives Pitts a credible answer. Keep his three sightlines on one human base."
+      "sunday": "McConkey’s 10.20 gives Pitts a credible answer. Keep his three sightlines on one human base.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P018",
@@ -2060,7 +2141,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Tucker’s 25.90 supplies the upward push. Show the support hand leaving the earth only after the hips rise."
+      "sunday": "Tucker’s 25.90 supplies the upward push. Show the support hand leaving the earth only after the hips rise.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P019",
@@ -2147,7 +2233,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "McMillan’s 22.70 completes the trio. Let Pitts see the third threat before he can shift his weight."
+      "sunday": "McMillan’s 22.70 completes the trio. Let Pitts see the third threat before he can shift his weight.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P020",
@@ -2242,7 +2333,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Pitts gained 1.10 between the 20:31 and 20:34 reads. Let him take up slack. Do not attribute the gain to a specific play."
+      "sunday": "Pitts gained 1.10 between the 20:31 and 20:34 reads. Let him take up slack. Do not attribute the gain to a specific play.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P021",
@@ -2330,7 +2426,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Contrast the prior 82.78 with 69.30 in progress. Leave the standard audible and the outcome unseen."
+      "sunday": "Contrast the prior 82.78 with 69.30 in progress. Leave the standard audible and the outcome unseen.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P022-W3",
@@ -2418,7 +2519,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "The 83.14 trio is pressure, never the deciding play by itself. Hollingshead must recover his footing before the claim."
+      "sunday": "The 83.14 trio is pressure, never the deciding play by itself. Hollingshead must recover his footing before the claim.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P022-W6",
@@ -2506,7 +2612,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "The 83.14 trio is pressure, never the deciding play by itself. Let Pitts win the last inch, with the deficit remembered."
+      "sunday": "The 83.14 trio is pressure, never the deciding play by itself. Let Pitts win the last inch, with the deficit remembered.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P023-W3",
@@ -2607,7 +2718,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty."
+      "sunday": "Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P023-W6",
@@ -2708,7 +2824,12 @@
         "proof_width": 390,
         "status": "HELD"
       },
-      "sunday": "Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty."
+      "sunday": "Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.",
+      "editorial_only": {
+        "challenge_id": "OBST-05-04",
+        "candidate_venue": "CAND-POST-GROVE",
+        "scope": "FICTION_ONLY"
+      }
     },
     {
       "id": "R2-P024",

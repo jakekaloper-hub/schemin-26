@@ -1,5 +1,5 @@
 # The Island Narrows · Round 2 Playoffs
-[Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 

@@ -1,5 +1,7 @@
 # The Island Narrows • Week 16.2 production review
 
+[Current Week 16.2 authorization](AUTHORITY.md) supersedes earlier editorial holds for the two fictional challenges only.
+
 [Latest audit and live update](DRIFT.md) · [Venue decision](venue-recheck.md)
 
 27 December 2026 • 9:03 pm Central snapshot, unchanged at 9:06 pm. One issue. No result selected. Rendering, publication, archive and merges held.

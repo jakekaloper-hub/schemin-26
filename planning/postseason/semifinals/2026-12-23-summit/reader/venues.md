@@ -1,5 +1,7 @@
 # Venue and contest clearance • Week 16.2
 
+[Current Week 16.2 authorization](AUTHORITY.md) supersedes earlier editorial holds for the two fictional challenges only.
+
 **MEMO-W16-102 remains open.** Both semifinal settings support editorial rehearsal. No active location, official challenge, traversable route, physical camera site, equipment use or real event result is authorized here. MEMO-W16-103 has a surface and composition check only. Production and release remain held.
 
 ## Evidence and precedence
