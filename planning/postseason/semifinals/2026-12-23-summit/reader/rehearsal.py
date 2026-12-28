@@ -178,6 +178,8 @@ for id,p in pages.items():
  P('portrait/'+id+'.svg').write_text('\n'.join(out))
  metrics[id]=dict(family=family,position=n,time=p['time'],frames=zones,reserved_rows=reserve,swatches=pal,source_sha256=hashlib.sha256(raw.encode()).hexdigest())
  deck += ['## '+id,'',f"**P{n:03} · {p['title']} · {p['time']} · {family}** · [Portrait](portrait/{id}.svg) · [Shots]({p['board']})",'']
+ if 'editorial_only' in p:
+  deck+=['**Combat rehearsal**','']+['- '+q['beat_id']+' — '+q['combat_direction'] for q in p['shots']]+['']
  for title,val in [('Sunday rehearsal',p['sunday']),('Acting',v['perform']),('Physical sound cue',v['sound']),('Silent intent',v['silent']),('Page turn',v['turn']),('Lens sequence',l['lens']),('Key light',l['key']),('Bounce',l['bounce']),('Surface',l['texture']),('Wardrobe',c['wardrobe']),('Props',c['props']),('Position and contact',c['blocking']),('Witnesses',c['spectators'])]:
   deck+=['**'+title+'** · '+val,'']
 P('DIRECTION.md').write_text('\n'.join(deck))

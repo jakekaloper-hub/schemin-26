@@ -125,6 +125,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P005 · The Fourth Knock · 10:15 · Hero** · [Portrait](portrait/R2-P004.svg) · [Shots](boards/R2-P004.svg)
 
+**Combat rehearsal**
+
+- R2-004A — End the receipts on November’s margin. Let the scrape of timber enter before Duckhook does.
+- R2-004B — Keep the chest plate and empty sleeves in the same plane. The timber catches, then the jersey swings free.
+- R2-004C — Make both stair lanes equally long in frame. Leave Thirteen behind when the first boots lift.
+
 **Sunday rehearsal** · Image A. Play the first line under the load. Let the timber land before Byars answers. His line concerns the quarterback. No concession. Only the empty PURDY 13 jersey is on the cross.
 
 **Acting** · Duckhook parks timber and empty PURDY 13 jersey off the route. His carrying shoulder stays high under Byars’s gaze.
@@ -154,6 +160,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P005
 
 **P006 · The Opening Bell · 10:20 · Sequence** · [Portrait](portrait/R2-P005.svg) · [Shots](boards/R2-P005.svg)
+
+**Combat rehearsal**
+
+- R2-005A — Start level with both soles on the first court. Duckhook turns his bill before his shoulders follow.
+- R2-005B — Hold the crossed silhouettes through one metallic note. Keep the white brim uncut beneath the bind.
+- R2-005C — Let the shaft quiver in Duckhook’s gloves. Byars waits for it to stop before delivering his Christmas greeting.
 
 **Sunday rehearsal** · Image A. Byars answers the boast with his sword. Catch it above the hat, hold one breath, then let the Christmas exchange land.
 
@@ -185,6 +197,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P007 · The Wrong Club, Again · 10:23 · Sequence** · [Portrait](portrait/R2-P006.svg) · [Shots](boards/R2-P006.svg)
 
+**Combat rehearsal**
+
+- R2-006A — Match the previous grip. The diagonal belt turns toward camera as Byars crowds the guard.
+- R2-006B — Follow the putter face into the armored flank. A dull knock replaces the bright ring above the brim.
+- R2-006C — Stay low until the sliding boot bites. Carry the scuff and split floral seam into the next ascent.
+
 **Sunday rehearsal** · Richardson’s 19.42 against 2.84 gives the putter credibility. Catch the blade on the shaft, then let the wrists give.
 
 **Acting** · Duckhook turns sideways to show leverage; Byars recovers with a planted boot.
@@ -214,6 +232,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P007
 
 **P008 · Higher Ground · 10:30 · Sequence** · [Portrait](portrait/R2-P007.svg) · [Shots](boards/R2-P007.svg)
+
+**Combat rehearsal**
+
+- R2-007A — Keep each approach separate. A neighbor catches a spectator by the collar before the next check.
+- R2-007B — Reestablish the level landing under both pairs of boots before the shoulders meet. Keep the bent knees visible.
+- R2-007C — The cape swings past Byars’ stopped hip. Duckhook leaves the tilted brim alone and watches the sword.
 
 **Sunday rehearsal** · Hold the shoulder contact. Smith-Njigba and Hubbard combine for 49.70. Give Byars enough purchase to move both bodies.
 
@@ -245,6 +269,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P009 · The Price of the Crown · 10:34 · Evidence** · [Portrait](portrait/R2-P008.svg) · [Shots](boards/R2-P008.svg)
 
+**Combat rehearsal**
+
+- R2-008A — Hold the landing’s nearest joint in the foreground. Track Duckhook’s advance against that fixed line.
+- R2-008B — Byars meets the shaft early. Duckhook slides his lower glove up the grip and lets the pressure turn him.
+- R2-008C — Register Byars yielding one boot length against the joint. Cut to the abrasion on the glove that shifted.
+
 **Sunday rehearsal** · Cut from Shakir’s 24.30 to Duckhook’s planted foot. Let the retreat occupy one stair only.
 
 **Acting** · Byars makes measured backward step; Duckhook checks his glove and earns space.
@@ -274,6 +304,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P009
 
 **P010 · Four Tenths · 10:36 · Sequence** · [Portrait](portrait/R2-P009.svg) · [Shots](boards/R2-P009.svg)
+
+**Combat rehearsal**
+
+- R2-009A — The scuffed glove closes again. Keep both tool heads outside the narrowing space between shoulders.
+- R2-009B — Hold the two opposite knees in one profile. Let two impacts land just far enough apart to count.
+- R2-009C — Match knee dust to the landing. Their breath comes at different intervals as each finds his feet.
 
 **Sunday rehearsal** · Match knee heights. The older 0.12 and 0.40 belong here. Save the new fraction for Look’s book.
 
@@ -305,6 +341,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P011 · The Last Landing · 10:43 · Hero** · [Portrait](portrait/R2-P010.svg) · [Shots](boards/R2-P010.svg)
 
+**Combat rehearsal**
+
+- R2-010A — Carry those uneven breaths up separate lanes. Reveal the flat crest and its boundary before either guard rises.
+- R2-010B — Frame both soles inside the crest boundary. The crossed tools stop moving while the elbows keep trembling.
+- R2-010C — Let the gap reopen between the tools. Duckhook looks past the blade to the eyes beneath the hood.
+
 **Sunday rehearsal** · With Golden 16.50 and Olave 16.90 almost level, build pressure in two near-equal efforts. No extra hit.
 
 **Acting** · Byars holds the low bind; Duckhook focuses on the seat, gaze past blade toward crest.
@@ -334,6 +376,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P011
 
 **P012 · Silent Night, No Peace · 10:45 · Environment** · [Portrait](portrait/R2-P011.svg) · [Shots](boards/R2-P011.svg)
+
+**Combat rehearsal**
+
+- R2-011A — Keep both grips sharp. A bead of meltwater runs into the split seam as the gallery goes quiet.
+- R2-011B — The shoulders meet once. Follow the recoil wide enough to see empty space open between the weapons.
+- R2-011C — Keep the crest boundary and both planted boots visible. Carry this exact neutral frame into either ending.
 
 **Sunday rehearsal** · At 12:37 the lead was 16.82. At 20:34 it was 30.58. Widen the interval between breaths and leave the bell alone.
 
@@ -365,6 +413,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P013 · The Fourth Knock · 10:46 · Hero** · [Portrait](portrait/R2-P012-W8.svg) · [Shots](boards/R2-P012-W8.svg)
 
+**Combat rehearsal**
+
+- R2-012W8A — Repeat the crest framing. Byars moves first across the vacant center while the putter rises a beat late.
+- R2-012W8B — Hold both wrists through the check. Duckhook’s scuffed glove opens and the shaft slips clear.
+- R2-012W8C — Show Byars holding the crest inside the boundary before Duckhook looks up. Leave the grounded putter within reach.
+
 **Sunday rehearsal** · Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Byars clears the frame without looking down at Thirteen.
 
 **Acting** · Byars advances and lowers sword after Duckhook loses putter; duck remains conscious seated.
@@ -394,6 +448,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P012-W12
 
 **P013 · The Door Opens · 10:46 · Hero** · [Portrait](portrait/R2-P012-W12.svg) · [Shots](boards/R2-P012-W12.svg)
+
+**Combat rehearsal**
+
+- R2-012W12A — Repeat the crest framing. Duckhook takes the vacant center first. The brim stays tilted as Byars raises steel.
+- R2-012W12B — Keep Duckhook’s footing and the boundary visible through Byars’ kneel. Let the sword go only after his knee settles.
+- R2-012W12C — Confirm Duckhook inside the crest boundary. Wait for Byars’ nod, then give Duckhook four tenths before he points.
 
 **Sunday rehearsal** · Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Let the nod precede the laugh. Point at Byars, never at the jersey.
 
@@ -425,6 +485,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P014 · Crown Result · 10:50 · Evidence** · [Portrait](portrait/R2-P013-W8.svg) · [Shots](boards/R2-P013-W8.svg)
 
+**Combat rehearsal**
+
+- R2-013W8A — Keep the sword low as Byars steps away. Duckhook reaches for the crooked brim.
+- R2-013W8B — Stay at seated eye height as the brim comes level. Leave the putter within reach.
+- R2-013W8C — Carry the straightened brim’s horizontal line into the score rule. Show certified figures before the gallery reacts.
+
 **Sunday rehearsal** · Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.
 
 **Acting** · Byars gives half a step. Seated Duckhook straightens the same brim, putter still beside him.
@@ -454,6 +520,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P013-W12
 
 **P014 · Crown Result · 10:50 · Evidence** · [Portrait](portrait/R2-P013-W12.svg) · [Shots](boards/R2-P013-W12.svg)
+
+**Combat rehearsal**
+
+- R2-013W12A — Drop the pointing hand before Duckhook steps away. Keep the diagonal strap visible.
+- R2-013W12B — Byars finds the high plate by touch. Hold his other palm against stone, eyes lifted toward Duckhook.
+- R2-013W12C — Match the plate’s warm edge to the score rule. Let the certified numbers end the exchange without another joke.
 
 **Sunday rehearsal** · Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.
 
@@ -515,6 +587,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P016 · The Stolen Christmas Standard · 15:20 · Hero** · [Portrait](portrait/R2-P014.svg) · [Shots](boards/R2-P014.svg)
 
+**Combat rehearsal**
+
+- R2-014A — Open Midnight Flag Heist in late daylight. Divide the clearing with the unclaimed marker, Hollingshead left and Pitts right.
+- R2-014B — Catch one blade of winter light inside the golden cup. Hollingshead turns it until the reflection disappears.
+- R2-014C — Keep pale canopy between the three necks. Align the long center tine with the split in the trail.
+
 **Sunday rehearsal** · Start wide on the contested cloth. Hold Pitts upright against the weight of three scorers.
 
 **Acting** · Hollingshead tests the grip. Three heads tilt together above one upright body before their attention divides.
@@ -545,7 +623,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P017 · The Margin · 15:27 · Evidence** · [Portrait](portrait/R2-P015.svg) · [Shots](boards/R2-P015.svg)
 
-**Sunday rehearsal** · Frame the 22½ allowance beside the Sunday gap of 69.44. The season margin is a separate historical measure.
+**Combat rehearsal**
+
+- R2-015A — Carry the fork’s three uprights into the ledger columns. Leave a full line of air beneath the November margin.
+- R2-015B — Match the printed bend on identical maps to the same bend beyond each marker. Both men see the objective.
+- R2-015C — Sight along both lanes toward the same clearing. Hold the plunger and fork apart across the cut.
+
+**Sunday rehearsal** · Give both contenders identical maps. Keep the 22½ line separate from the full-season margin and the live deficit.
 
 **Acting** · Pitts lowers eyeline to his own neutral marker; Hollingshead studies his own route.
 
@@ -574,6 +658,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P016
 
 **P018 · The First Clash · 15:33 · Sequence** · [Portrait](portrait/R2-P016.svg) · [Shots](boards/R2-P016.svg)
+
+**Combat rehearsal**
+
+- R2-016A — Let both heels settle on prepared ground before either shaft enters the empty strip between them.
+- R2-016B — Frame the first bind against a pale opening in the trees. Leave daylight between the outer tine and Hollingshead.
+- R2-016C — Catch the first dirty drops on the hems. Each shaft springs back toward the shoulder that sent it.
 
 **Sunday rehearsal** · Allen’s 34.54 supplies the long first drive. Keep Hollingshead’s feet visible through the contact.
 
@@ -605,6 +695,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P019 · Close the Distance · 15:36 · Sequence** · [Portrait](portrait/R2-P017.svg) · [Shots](boards/R2-P017.svg)
 
+**Combat rehearsal**
+
+- R2-017A — Pick up the recoil on the same axis. Hollingshead widens his stance, leaving a shoulder’s width inside his guard.
+- R2-017B — Pitts spends that space in one step. Hold the trident outside the shoulder silhouettes throughout contact.
+- R2-017C — Follow the knee to earth. A ridge of wet grit rises where the free palm will land.
+
 **Sunday rehearsal** · McConkey’s 10.20 gives Pitts a credible answer. Keep his three sightlines on one human base.
 
 **Acting** · Pitts closes with upper-arm/shoulder check; Hollingshead shows controlled knee drop and secure plunger.
@@ -634,6 +730,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P018
 
 **P020 · The Return · 15:38 · Sequence** · [Portrait](portrait/R2-P018.svg) · [Shots](boards/R2-P018.svg)
+
+**Combat rehearsal**
+
+- R2-018A — Begin on that ridge collapsing under Hollingshead’s palm. The gold shaft stays in his other hand.
+- R2-018B — The shafts part first. Carry the rising shoulder through the opening until the gold-edged plate catches it.
+- R2-018C — Pitts yields one boot length of the approach. Catch the fresh scuff in the light as his weight settles.
 
 **Sunday rehearsal** · Tucker’s 25.90 supplies the upward push. Show the support hand leaving the earth only after the hips rise.
 
@@ -665,6 +767,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P021 · Three Against One · 15:41 · Hero** · [Portrait](portrait/R2-P019.svg) · [Shots](boards/R2-P019.svg)
 
+**Combat rehearsal**
+
+- R2-019A — Outer heads track cup and boots. Center gaze settles in the gap. The scuffed plate turns beneath all three.
+- R2-019B — Keep the crossing shafts against open ground. Hollingshead’s forward step carries him sideways across the approach.
+- R2-019C — His bent knee catches the drift. Leave a strip of empty terrace between them before the clearing cut.
+
 **Sunday rehearsal** · McMillan’s 22.70 completes the trio. Let Pitts see the third threat before he can shift his weight.
 
 **Acting** · Pitts tracks plunger and feet with the outer heads, the gap with the center. Keep both hands on the same trident.
@@ -694,6 +802,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P020
 
 **P022 · The Last Standard · 15:49 · Sequence** · [Portrait](portrait/R2-P020.svg) · [Shots](boards/R2-P020.svg)
+
+**Combat rehearsal**
+
+- R2-020A — Follow the separate entries into the clearing. Hold the standard beyond them until both sets of boots clear transit.
+- R2-020B — The parry closes the short approach. Keep the marker visible between elbows so the lost route reads immediately.
+- R2-020C — Catch the shoulder recoil in one wide frame. The marker reappears between two empty stretches of earth.
 
 **Sunday rehearsal** · Pitts gained 1.10 between the 20:31 and 20:34 reads. Let him take up slack. Do not attribute the gain to a specific play.
 
@@ -725,6 +839,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P023 · The Weight of Winter · 15:53 · Environment** · [Portrait](portrait/R2-P021.svg) · [Shots](boards/R2-P021.svg)
 
+**Combat rehearsal**
+
+- R2-021A — Match the spacing after the check. Wet grit falls from Hollingshead’s grip into the open lane.
+- R2-021B — Keep a cold rim on both recoiling shafts. Stop their movement before cutting to the breath.
+- R2-021C — From the arbiter’s side, hold an unobstructed view of the marker. The cloth snaps above both profiles.
+
 **Sunday rehearsal** · Contrast the prior 82.78 with 69.30 in progress. Leave the standard audible and the outcome unseen.
 
 **Acting** · Hollingshead shakes grip mud; Pitts arrests three heads over one exhausted torso; reset neutral.
@@ -755,9 +875,15 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P024 · The Points King · 15:55 · Hero** · [Portrait](portrait/R2-P022-W3.svg) · [Shots](boards/R2-P022-W3.svg)
 
+**Combat rehearsal**
+
+- R2-022W3A — Stay on the arbiter’s axis. Hollingshead turns the fork aside and fills the lane with his shoulder.
+- R2-022W3B — Rest both tools. Hold the arbiter’s view of Hollingshead controlling the marker before he reaches.
+- R2-022W3C — Let both hands close around the pole. Keep the muddy knee and the grounded cup visible beneath the lift.
+
 **Sunday rehearsal** · The 83.14 trio is pressure, never the deciding play by itself. Hollingshead must recover his footing before the claim.
 
-**Acting** · Hollingshead redirects the shaft and recovers. Pitts sits conscious, trident resting. Only after the contest does Hollingshead park the plunger and take the pole with both hands.
+**Acting** · Hollingshead redirects the shaft and recovers. Pitts sits conscious, trident resting. Hollingshead grounds the plunger at the marker. The arbiter confirms control before the two-handed lift.
 
 **Physical sound cue** · A tool settles. Leave a pause before cloth moves.
 
@@ -785,9 +911,15 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P024 · The Threefold Verdict · 15:55 · Hero** · [Portrait](portrait/R2-P022-W6.svg) · [Shots](boards/R2-P022-W6.svg)
 
+**Combat rehearsal**
+
+- R2-022W6A — Stay on the arbiter’s axis. Pitts turns the cup wide and steps into the lane behind the check.
+- R2-022W6B — Rest both tools. The arbiter confirms Pitts at the marker before the three heads turn together.
+- R2-022W6C — Trace two hands up one pole from two planted boots. Keep the seated man clear of the cloth.
+
 **Sunday rehearsal** · The 83.14 trio is pressure, never the deciding play by itself. Let Pitts win the last inch, with the deficit remembered.
 
-**Acting** · Pitts checks with one shoulder. Hollingshead settles conscious beside his plunger. After the contest Pitts grounds the trident and lifts the pole with his own two hands.
+**Acting** · Pitts checks with one shoulder. Hollingshead settles conscious beside his plunger. Pitts grounds the trident. Wait for control to be confirmed before his two-handed lift.
 
 **Physical sound cue** · Let the trident settle before the cloth lifts.
 
@@ -814,6 +946,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P023-W3
 
 **P025 · Grove Result · 16:02 · Evidence** · [Portrait](portrait/R2-P023-W3.svg) · [Shots](boards/R2-P023-W3.svg)
+
+**Combat rehearsal**
+
+- R2-023W3A — Keep the plunger down during the two-handed hold. Follow the three lifted chins to the cloth.
+- R2-023W3B — From Pitts’s seated height, hold the old scuff below the chain. Keep the fork within sight.
+- R2-023W3C — Match the level shaft on the ground to the result rule. Insert certified figures only in this detached view.
 
 **Sunday rehearsal** · Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.
 
@@ -844,6 +982,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P023-W6
 
 **P025 · Grove Result · 16:02 · Evidence** · [Portrait](portrait/R2-P023-W6.svg) · [Shots](boards/R2-P023-W6.svg)
+
+**Combat rehearsal**
+
+- R2-023W6A — Keep the trident down during the two-handed hold. Catch the first reflection of moving cloth across Hollingshead’s shades.
+- R2-023W6B — Keep the handlebar clear as the chin drops. Let the muddy knee and gold cup share the foreground.
+- R2-023W6C — Cut from the level rim of the cup to the result rule. Hold the figures for certification.
 
 **Sunday rehearsal** · Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.
 

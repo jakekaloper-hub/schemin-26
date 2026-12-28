@@ -337,6 +337,21 @@ def timber(x,y,angle,z):
  txt(-31,-177,'13',49,'#ffffff') if angle else txt(-52,-164,'13',76,'#ffffff')
  end()
 def action(n,i,w):
+ # Court seams establish distance. No contact or equipment in transit.
+ if (n==10 and i>0) or (n==11 and i>0) or n==12 or (n==13 and i==0):
+  group('crest-boundary')
+  path('M205 337H815L924 405H96Z','none','#b29969',4)
+  for x in (175,510,845):line(x,399,x,411,gold,4)
+  end()
+ if n==8:
+  group('boot-reference')
+  line(572,334,596,410,'#bbb197',3)
+  for x in (582,628):line(x,386,x+4,398,gold,3)
+  end()
+ if n==22 and i==1:
+  group('marker-control')
+  path('M405 312H615L652 398H368Z','none','#c7ac71',4)
+  end()
  if n==7 and i in (0,1):
   group('gallery-collar')
   for x in (90,166):
@@ -374,6 +389,7 @@ def action(n,i,w):
    if not wide and win:continue
    x=(290 if side==1 else 730) if wide else 510
    pose=('drop' if n==22 and i==1 else 'flag' if g and n==22 else 'drop' if g else 'lower') if win else 'sit'
+   if win and n==22:x=510-side*(88 if i==1 else 94)
    if win and n==13:x-=side*52
    if win and n==23:pose='flag'
    figure(k,x,375,side,pose,-6,.96 if wide else 1.17,wear=1)
@@ -399,7 +415,13 @@ def action(n,i,w):
  if key=='180':lft='rise'
  if key=='192':lft='brace';lean=17
  if key=='151':
-  for x in [457,563]:line(x,312,x,378,gold,6);dot(x,312,10,bone);line(x-16,378,x+16,378,gold,5)
+  for x in [457,563]:
+   group('equal-map',f'translate({x} 300)')
+   line(0,12,0,78,gold,6);line(-16,78,16,78,gold,5)
+   path('M-37 -33L-12 -38 12 -33 37 -38V16L12 21 -12 16 -37 21Z',bone,ink,3)
+   line(-12,-38,-12,16,'#ae986d',2);line(12,-33,12,21,'#ae986d',2)
+   path('M-28 9L-11 -8 2 0 21 -21','none','#364f45',5)
+   dot(21,-21,6,'#a4372b');end()
  if mode=='clash':sep=68*scale;lean=35 if n%2 else 24;lean2=59-lean;lft=rgt='clash'
  if mode=='press':scale=.88;sep=68*scale;lean=25;lean2=34;lft=rgt='clash'
  if mode=='hit':sep=167*scale;lean=19;lean2=23;lft=rgt='brace'

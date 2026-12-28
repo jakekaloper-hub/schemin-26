@@ -1,5 +1,5 @@
 # The Island Narrows · Round 2 Playoffs
-[Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Combat rehearsal](COMBAT.md) · [Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
@@ -226,6 +226,14 @@ Whipple shook the sand out of his towel. “Till supper.”
 
 [Portrait study](portrait/R2-P004.svg) · [Performance and continuity](DIRECTION.md#r2-p004)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-004A — End the receipts on November’s margin. Let the scrape of timber enter before Duckhook does.
+- R2-004B — Keep the chest plate and empty sleeves in the same plane. The timber catches, then the jersey swings free.
+- R2-004C — Make both stair lanes equally long in frame. Leave Thirteen behind when the first boots lift.
+
+</details>
+
 *PNG composition · 10:15 · Receipts in three matte lines above the hero approach. Keep a hand wrapped around the timber and a free lane for the club. Red fabric must read against silver stone.*
 
 Purdy put up 41.10 against Duckhook last December. In November he gave Byars 42.86. This Sunday, 2.84.
@@ -266,9 +274,17 @@ Continuity out: The jersey stays below on a freestanding support. Both approach 
 
 [Portrait study](portrait/R2-P005.svg) · [Performance and continuity](DIRECTION.md#r2-p005)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-005A — Start level with both soles on the first court. Duckhook turns his bill before his shoulders follow.
+- R2-005B — Hold the crossed silhouettes through one metallic note. Keep the white brim uncut beneath the bind.
+- R2-005C — Let the shaft quiver in Duckhook’s gloves. Byars waits for it to stop before delivering his Christmas greeting.
+
+</details>
+
 *PNG composition · 10:20 · Cut from the backward glance to a level 50 mm bind, then the bill. Keep the hat brim clear of the type and show the crease after recoil.*
 
-“Byars’ savior has forsaken him,” Duckhook told the gallery. He looked back at Thirteen. Steel rang an inch above his brim.
+“Byars’ savior has forsaken him,” Duckhook told the gallery. He looked back at Thirteen. The first knock rang an inch above his brim.
 
 His Majesty’s Blood: “Merry Christmas.”
 
@@ -299,11 +315,19 @@ Continuity out: Both upright, sleeve creased. Duckhook now watches Byars.
 
 [Portrait study](portrait/R2-P006.svg) · [Performance and continuity](DIRECTION.md#r2-p006)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-006A — Match the previous grip. The diagonal belt turns toward camera as Byars crowds the guard.
+- R2-006B — Follow the putter face into the armored flank. A dull knock replaces the bright ring above the brim.
+- R2-006C — Stay low until the sliding boot bites. Carry the scuff and split floral seam into the next ascent.
+
+</details>
+
 *PNG composition · 10:23 · Frame the sidestep from the outside hip at 40 mm. Follow the club through open air and land on the new foot position. Leave the caption on still stone.*
 
-Anthony Richardson Sr. had given Duckhook 19.42. Purdy had given Byars 2.84. For once it was Byars who had to reconsider the club.
+Anthony Richardson Sr. gave Duckhook 19.42. Purdy gave Byars 2.84. Byars turned his shoulder to shut the door.
 
-A putter had never been required to make quite so much noise.
+The second knock landed low against the king’s armored ribs.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -330,9 +354,17 @@ Continuity out: Byars plate scuff, Duckhook seam tear; both upright.
 
 [Portrait study](portrait/R2-P007.svg) · [Performance and continuity](DIRECTION.md#r2-p007)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-007A — Keep each approach separate. A neighbor catches a spectator by the collar before the next check.
+- R2-007B — Reestablish the level landing under both pairs of boots before the shoulders meet. Keep the bent knees visible.
+- R2-007C — The cape swings past Byars’ stopped hip. Duckhook leaves the tilted brim alone and watches the sword.
+
+</details>
+
 *PNG composition · 10:30 · High gallery view. Catch the collar pull behind the rail before contact, both spectators leaning at contact. Keep the clash on level ground. Let the crooked hat carry the exit.*
 
-Jaxon Smith-Njigba and Chuba Hubbard had put up 49.70 between them. Byars drove a shoulder into Duckhook. Two men in the gallery leaned with him.
+Jaxon Smith-Njigba and Chuba Hubbard gave Byars 49.70 between them. He drove Duckhook back. A man in the gallery caught his neighbor by the collar. They both leaned in again.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -359,11 +391,19 @@ Continuity out: Hat askew, cape rumple, earlier scuffs persist.
 
 [Portrait study](portrait/R2-P008.svg) · [Performance and continuity](DIRECTION.md#r2-p008)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-008A — Hold the landing’s nearest joint in the foreground. Track Duckhook’s advance against that fixed line.
+- R2-008B — Byars meets the shaft early. Duckhook slides his lower glove up the grip and lets the pressure turn him.
+- R2-008C — Register Byars yielding one boot length against the joint. Cut to the abrasion on the glove that shifted.
+
+</details>
+
 *PNG composition · 10:34 · Score difference in a quiet inset. Hold a 65 mm over-guard view until Byars gives ground. Keep his belt and both heels visible in the recovery.*
 
 Byars had beaten him by 81.09 in November. Over fourteen weeks the difference was only 53.67.
 
-Khalil Shakir gave Duckhook 24.30. The Look Book had asked him for six. Byars gave him one stair.
+Khalil Shakir gave Duckhook 24.30. The Look Book had asked for six. Byars gave him the length of one boot.
 
 **Typeset factual/title block**
 - His Majesty’s Blood · 2,200.29 regular-season points
@@ -394,15 +434,23 @@ Continuity out: Glove scuff joins existing damage.
 
 [Portrait study](portrait/R2-P009.svg) · [Performance and continuity](DIRECTION.md#r2-p009)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-009A — The scuffed glove closes again. Keep both tool heads outside the narrowing space between shoulders.
+- R2-009B — Hold the two opposite knees in one profile. Let two impacts land just far enough apart to count.
+- R2-009C — Match knee dust to the landing. Their breath comes at different intervals as each finds his feet.
+
+</details>
+
 *PNG composition · 10:36 · Drop to knee height. Carry the 0.40 history in type only. Let stone grit press through the cloth at the weight-bearing knee.*
 
 Byars had escaped the Mud Dogs by 0.12. Duckhook had spent a year thinking about 0.40.
 
-For once they agreed on the margin. One knee apiece.
+One knee hit the stone. Then the other man’s did.
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P009.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -425,17 +473,25 @@ Continuity out: Both recover standing; knee dust and fatigue.
 
 [Portrait study](portrait/R2-P010.svg) · [Performance and continuity](DIRECTION.md#r2-p010)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-010A — Carry those uneven breaths up separate lanes. Reveal the flat crest and its boundary before either guard rises.
+- R2-010B — Frame both soles inside the crest boundary. The crossed tools stop moving while the elbows keep trembling.
+- R2-010C — Let the gap reopen between the tools. Duckhook looks past the blade to the eyes beneath the hood.
+
+</details>
+
 *PNG composition · 10:43 · Reveal scale in a 24 mm vertical master. Let the blade break the stair diagonal only on the level landing. Preserve the empty edge around the fighters.*
 
-Whipple had asked Duckhook to give the king something to worry about. The king had spoken of a knock at his door.
+Whipple had asked Duckhook to give the king something to worry about. At the third knock, the king leaned close enough to speak quietly.
 
 His Majesty’s Blood: “You wanted my attention.”
 
 Dr. Duckhook: “I wanted your seat.”
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P010.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -458,13 +514,21 @@ Continuity out: Neutral crest reset; weapons owned.
 
 [Portrait study](portrait/R2-P011.svg) · [Performance and continuity](DIRECTION.md#r2-p011)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-011A — Keep both grips sharp. A bead of meltwater runs into the split seam as the gallery goes quiet.
+- R2-011B — The shoulders meet once. Follow the recoil wide enough to see empty space open between the weapons.
+- R2-011C — Keep the crest boundary and both planted boots visible. Carry this exact neutral frame into either ending.
+
+</details>
+
 *PNG composition · 10:45 · Let a 90 mm double grip open the page. Breath fades in the pause. End on two upright bodies in equal light before either branch.*
 
-The crowd grew quiet enough to hear exhausted breathing. The cold had finally reached the spectators; the men in the court had been too occupied to notice it. Duckhook tightened his grip. Byars was still standing. There would be no comfortable approach to the last exchange.
+Someone in the gallery drew breath to shout. Duckhook heard the breath. The shout never came. He shifted his glove on the grip. Across the crest, Byars heard the leather squeak.
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P011.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -485,15 +549,25 @@ Continuity out: Both upright but tired; exact neutral state for either P012 bran
 
 *Sunday rehearsal · nonprinting · Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Byars clears the frame without looking down at Thirteen.*
 
+*Nonprinting direction · Byars controls the crest boundary. Keep the putter with Duckhook. No response to the fourth knock.*
+
 [Portrait study](portrait/R2-P012-W8.svg) · [Performance and continuity](DIRECTION.md#r2-p012-w8)
+
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-012W8A — Repeat the crest framing. Byars moves first across the vacant center while the putter rises a beat late.
+- R2-012W8B — Hold both wrists through the check. Duckhook’s scuffed glove opens and the shaft slips clear.
+- R2-012W8C — Show Byars holding the crest inside the boundary before Duckhook looks up. Leave the grounded putter within reach.
+
+</details>
 
 *PNG composition · 10:46 · Mirror the entrance angle without repeating its scale. Hold both faces in the last frame. Reserve the lower margin for the branch line.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_8**
 
-The putter came to rest on the stone. Duckhook had survived the ascent, the sword and the indignity of a second December in a row spent chasing Purdy. The king still had one contest left to win.
+Byars held the crest. The putter slipped from Duckhook’s glove and came to rest beside him. A second December spent chasing Purdy ended on the stone.
 
-The fourth knock had gone unanswered.
+The king had heard the fourth knock. He left the door shut.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -520,11 +594,19 @@ Continuity out: Selected winner upright, loser conscious; all prior wear persist
 
 [Portrait study](portrait/R2-P012-W12.svg) · [Performance and continuity](DIRECTION.md#r2-p012-w12)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-012W12A — Repeat the crest framing. Duckhook takes the vacant center first. The brim stays tilted as Byars raises steel.
+- R2-012W12B — Keep Duckhook’s footing and the boundary visible through Byars’ kneel. Let the sword go only after his knee settles.
+- R2-012W12C — Confirm Duckhook inside the crest boundary. Wait for Byars’ nod, then give Duckhook four tenths before he points.
+
+</details>
+
 *PNG composition · 10:46 · Mirror the entrance angle without repeating its scale. Hold both faces in the last frame. Reserve the lower margin for the branch line.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_12**
 
-The sword settled on the stone. Byars looked up and gave him a little nod. Duckhook tried to keep a straight face. He lasted about four tenths of a second.
+At the fourth knock the sword went wide. Byars settled on one knee, let go and gave Duckhook a little nod. Duckhook kept a straight face for four tenths of a second.
 
 Pointing at Byars, he broke into a laugh.
 
@@ -555,11 +637,19 @@ Continuity out: Duckhook lowers his hand before the result cut. Byars keeps his 
 
 [Portrait study](portrait/R2-P013-W8.svg) · [Performance and continuity](DIRECTION.md#r2-p013-w8)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-013W8A — Keep the sword low as Byars steps away. Duckhook reaches for the crooked brim.
+- R2-013W8B — Stay at seated eye height as the brim comes level. Leave the putter within reach.
+- R2-013W8C — Carry the straightened brim’s horizontal line into the score rule. Show certified figures before the gallery reacts.
+
+</details>
+
 *PNG composition · 10:50 · Establish both contenders, move closer to the defeated contender and grounded equipment, then give the official result a separate matte panel. Preserve two decimals.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_8**
 
-His Majesty’s Blood had earned his way into another championship matchup. Duckhook’s putter would leave the court with its owner, along with the unpleasant knowledge that a respectable season earns no exemption from December.
+Byars stepped back to give him room. Duckhook sat on the stone and straightened his hat. He’d finally got something level.
 
 His Majesty’s Blood reaches the final.
 
@@ -568,9 +658,9 @@ His Majesty’s Blood reaches the final.
 
 **Final score data:** exact certified provider labels and scores; no placeholder printed.
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P013-W8.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -593,11 +683,19 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 [Portrait study](portrait/R2-P013-W12.svg) · [Performance and continuity](DIRECTION.md#r2-p013-w12)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-013W12A — Drop the pointing hand before Duckhook steps away. Keep the diagonal strap visible.
+- R2-013W12B — Byars finds the high plate by touch. Hold his other palm against stone, eyes lifted toward Duckhook.
+- R2-013W12C — Match the plate’s warm edge to the score rule. Let the certified numbers end the exchange without another joke.
+
+</details>
+
 *PNG composition · 10:50 · Establish both contenders, move closer to the defeated contender and grounded equipment, then give the official result a separate matte panel. Preserve two decimals.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_12**
 
-The belt remained with its owner. The berth did not. For Duckhook, the difference between this December and the previous one could finally be expressed without a decimal.
+Byars put a hand to the gold plate on his chest. The belt was still his. The berth belonged to Duckhook.
 
 Dr. Duckhook reaches the final.
 
@@ -606,9 +704,9 @@ Dr. Duckhook reaches the final.
 
 **Final score data:** exact certified provider labels and scores; no placeholder printed.
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P013-W12.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -629,7 +727,7 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 *Sunday rehearsal · nonprinting · At 9:03 PM CT Cam Little had 12.00, up ten since 8:34. Actual total 270.26. Projection 319.99, back above 311½. All four parlays still trailed. Babb’s end shakes. No house settlement.*
 
-*Nonprinting direction · Read both entries along the string. Show four open slips. Hold 311½ still as the forecast crosses back above it. Hold on the pencil before cutting to the Grove seam.*
+*Nonprinting direction · Earlier at the tavern. The figures beneath the slips are a timestamped projection replay.*
 
 [Portrait study](portrait/LB-B.svg) · [Performance and continuity](DIRECTION.md#lb-b)
 
@@ -637,7 +735,7 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 **Production hold · 14:55 · Tavern access, preceding Crown result and market recheck. Retrospective dialogue only. Do not infer when the prices were set or why they differ.**
 
-Four parlays. All four trailing. Two Heists, same picks, different prices.
+Earlier at the tavern. Four parlays, all four trailing. Two Heists, same picks, different prices.
 
 “Parlay graveyard,” Zeek said.
 
@@ -663,11 +761,19 @@ Crown 311½ · 8:40 PM CT 310.37 → 9:03 PM CT 319.99 · Projections
 
 [Portrait study](portrait/R2-P014.svg) · [Performance and continuity](DIRECTION.md#r2-p014)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-014A — Open Midnight Flag Heist in late daylight. Divide the clearing with the unclaimed marker, Hollingshead left and Pitts right.
+- R2-014B — Catch one blade of winter light inside the golden cup. Hollingshead turns it until the reflection disappears.
+- R2-014C — Keep pale canopy between the three necks. Align the long center tine with the split in the trail.
+
+</details>
+
 *PNG composition · 15:20 · Use a deep 28 mm forest view with separate light between three heads. Lead toward the unclaimed cloth. Drop the title into the unlit canopy.*
 
 A year ago Hollingshead finished 4–10. In 2023 Pitts went 1–13.
 
-Now the league’s leading scorer stood under the Christmas standard with a golden plunger. Across the clearing, three heads tilted at once.
+The league’s leading scorer turned his golden plunger until the glint went out. Across the clearing, three heads tilted at once.
 
 **Typeset factual/title block**
 - 2015–2025 · 1 of 11 regular-season points leaders won the championship.
@@ -693,15 +799,23 @@ Continuity out: Both ready and armed at outer court.
 
 [R2-P015 · drawing](boards/R2-P015.svg)
 
-*Sunday rehearsal · nonprinting · Frame the 22½ allowance beside the Sunday gap of 69.44. The season margin is a separate historical measure.*
+*Sunday rehearsal · nonprinting · Give both contenders identical maps. Keep the 22½ line separate from the full-season margin and the live deficit.*
 
 [Portrait study](portrait/R2-P015.svg) · [Performance and continuity](DIRECTION.md#r2-p015)
+
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-015A — Carry the fork’s three uprights into the ledger columns. Leave a full line of air beneath the November margin.
+- R2-015B — Match the printed bend on identical maps to the same bend beyond each marker. Both men see the objective.
+- R2-015C — Sight along both lanes toward the same clearing. Hold the plunger and fork apart across the cut.
+
+</details>
 
 *PNG composition · 15:27 · Keep 397.17 and 6.10 in different rows. Let a low eye-line past the markers explain the angle. Keep the public line out of the history strip.*
 
 Hollingshead had 397.17 points on Pitts for the season. In November he had beaten him by 6.10.
 
-The Look Book gave Pitts 22½. At 8:34 p.m. Central he trailed by 69.44. He bent to study the angle anyway.
+At 9:31 p.m. Central, Pitts trailed by 66.34. The Look Book gave him 22½. Neither map showed the gap inside Hollingshead’s guard.
 
 **Typeset factual/title block**
 - 2024 WEEK 3 · Pitts 96.78 — Hollingshead 88.02
@@ -734,9 +848,17 @@ Continuity out: Both approach terrace by own route.
 
 [Portrait study](portrait/R2-P016.svg) · [Performance and continuity](DIRECTION.md#r2-p016)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-016A — Let both heels settle on prepared ground before either shaft enters the empty strip between them.
+- R2-016B — Frame the first bind against a pale opening in the trees. Leave daylight between the outer tine and Hollingshead.
+- R2-016C — Catch the first dirty drops on the hems. Each shaft springs back toward the shoulder that sent it.
+
+</details>
+
 *PNG composition · 15:33 · A 35 mm side master shows the distance between the grips. Push the first shaft contact into the center frame. Keep tips outside the faces.*
 
-Josh Allen had put 34.54 behind a golden plunger. Pitts braced the trident. The sound was considerably more dignified than the equipment.
+Josh Allen had put 34.54 behind a golden plunger. When the shafts met, it rang like a church bell. Nobody in the grove laughed.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -763,9 +885,17 @@ Continuity out: Dust/damp splashes; neither disarmed.
 
 [Portrait study](portrait/R2-P017.svg) · [Performance and continuity](DIRECTION.md#r2-p017)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-017A — Pick up the recoil on the same axis. Hollingshead widens his stance, leaving a shoulder’s width inside his guard.
+- R2-017B — Pitts spends that space in one step. Hold the trident outside the shoulder silhouettes throughout contact.
+- R2-017C — Follow the knee to earth. A ridge of wet grit rises where the free palm will land.
+
+</details>
+
 *PNG composition · 15:36 · Compress the shoulder line from a 65 mm side angle. End on the planted foot rather than another frontal guard. Leave type on undisturbed earth.*
 
-Ladd McConkey had given Pitts 10.20. Pitts spent the little room it bought him getting Hollingshead down on one knee.
+Ladd McConkey gave Pitts 10.20. Hollingshead gave him a shoulder’s width. Pitts stepped into it. The golden cup stayed up. Hollingshead went down on one knee.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -792,9 +922,17 @@ Continuity out: Slob knee/hem mud, Pitts upright.
 
 [Portrait study](portrait/R2-P018.svg) · [Performance and continuity](DIRECTION.md#r2-p018)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-018A — Begin on that ridge collapsing under Hollingshead’s palm. The gold shaft stays in his other hand.
+- R2-018B — The shafts part first. Carry the rising shoulder through the opening until the gold-edged plate catches it.
+- R2-018C — Pitts yields one boot length of the approach. Catch the fresh scuff in the light as his weight settles.
+
+</details>
+
 *PNG composition · 15:38 · Start with soil pushed up around the palm. Track the rising shoulder to the scuff in the breastplate. Preserve that scuff through the verdict.*
 
-Sean Tucker gave Hollingshead 25.90. The ground gave him a handhold. He came up close enough to scratch the polish off Pitts’s armor.
+Sean Tucker gave Hollingshead 25.90. Hollingshead dug his free hand into the wet ground and came up shoulder first. A bright scratch opened in the gold on Pitts’s chest.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -821,9 +959,17 @@ Continuity out: Pitts plate/gauntlet scuffed, Slob mud persists.
 
 [Portrait study](portrait/R2-P019.svg) · [Performance and continuity](DIRECTION.md#r2-p019)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-019A — Outer heads track cup and boots. Center gaze settles in the gap. The scuffed plate turns beneath all three.
+- R2-019B — Keep the crossing shafts against open ground. Hollingshead’s forward step carries him sideways across the approach.
+- R2-019C — His bent knee catches the drift. Leave a strip of empty terrace between them before the clearing cut.
+
+</details>
+
 *PNG composition · 15:41 · Three reactions in one 45 mm view. Outer heads read the shaft and feet. Center head watches the gap between plunger and feet. Keep two hands and both legs visible.*
 
-Tetairoa McMillan made it 83.14 between him, Allen and Tucker. Pitts had three heads and one pair of hands. One watched the plunger. One watched the feet. One watched the inch between them.
+Tetairoa McMillan, Allen and Tucker had given Hollingshead 83.14. One head watched the cup. One watched his boots. The middle one watched the gap. That was where the shaft went.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -850,15 +996,23 @@ Continuity out: Both upright, Slob muddy bare knee/brief edge and Pitts scuff pe
 
 [Portrait study](portrait/R2-P020.svg) · [Performance and continuity](DIRECTION.md#r2-p020)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-020A — Follow the separate entries into the clearing. Hold the standard beyond them until both sets of boots clear transit.
+- R2-020B — The parry closes the short approach. Keep the marker visible between elbows so the lost route reads immediately.
+- R2-020C — Catch the shoulder recoil in one wide frame. The marker reappears between two empty stretches of earth.
+
+</details>
+
 *PNG composition · 15:49 · Reopen to a 24 mm clearing view. Show the gap to the fabric before closing the bind. Leave the untouched cloth in sharp silhouette.*
 
-Hollingshead had beaten the Red Leopards two weeks running. Now a strip of cloth hung just beyond his reach.
+Hollingshead had beaten the Red Leopards two weeks running. Now the Christmas standard hung a hand’s breadth away. He looked up.
 
-Pitts had noticed him looking.
+Pitts had been waiting for him to look up.
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P020.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -881,15 +1035,23 @@ Continuity out: Mutual recoil, visible exhaustion; neutral marker untouched.
 
 [Portrait study](portrait/R2-P021.svg) · [Performance and continuity](DIRECTION.md#r2-p021)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-021A — Match the spacing after the check. Wet grit falls from Hollingshead’s grip into the open lane.
+- R2-021B — Keep a cold rim on both recoiling shafts. Stop their movement before cutting to the breath.
+- R2-021C — From the arbiter’s side, hold an unobstructed view of the marker. The cloth snaps above both profiles.
+
+</details>
+
 *PNG composition · 15:53 · Frame the silent standard above two exhausted profiles. Hold a narrow cool edge on each tool. Do not move the cloth to suggest a winner.*
 
-Pitts had scored 82.78 in Week 10. He hadn’t lost since. Across the clearing, Hollingshead shook the mud off his grip.
+Pitts had scored 82.78 in Week 10. He hadn’t lost since. Hollingshead shook the mud from his grip. They met once more and sprang apart.
 
-For the first time in the grove the crowd could hear the cloth snapping over their heads.
+For a moment the only thing in the grove with any breath left was the flag.
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P021.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -912,13 +1074,21 @@ Continuity out: Identical neutral exhausted stance; no marker possession.
 
 [Portrait study](portrait/R2-P022-W3.svg) · [Performance and continuity](DIRECTION.md#r2-p022-w3)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-022W3A — Stay on the arbiter’s axis. Hollingshead turns the fork aside and fills the lane with his shoulder.
+- R2-022W3B — Rest both tools. Hold the arbiter’s view of Hollingshead controlling the marker before he reaches.
+- R2-022W3C — Let both hands close around the pole. Keep the muddy knee and the grounded cup visible beneath the lift.
+
+</details>
+
 *PNG composition · 15:55 · Show both tools grounded before the free hand closes around the pole. Hold a clean gap between the pole and the losing silhouette.*
 
 **Hold until certified Grove result.**
 
-The semifinal was over before Hollingshead touched the cloth. He laid the plunger down. Then the highest scorer in the league put both hands on the pole.
+Hollingshead turned the fork aside and held the marker. He laid down the plunger. The arbiter gave the sign. The semifinal was over before he touched the cloth.
 
-This time Pitts had to look up.
+As the pole rose, three chins lifted with it.
 
 - R2-022W3A — Slob redirects trident shaft with plunger; guarded shoulder-to-armor contact, both on level center.
 - R2-022W3B — Pitts settles seated conscious, trident safely rests; Slob recovers upright and rests plunger clear. Hollingshead shifts his weight off his palm. The plunger stays behind as he reaches.
@@ -932,13 +1102,21 @@ This time Pitts had to look up.
 
 [Portrait study](portrait/R2-P022-W6.svg) · [Performance and continuity](DIRECTION.md#r2-p022-w6)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-022W6A — Stay on the arbiter’s axis. Pitts turns the cup wide and steps into the lane behind the check.
+- R2-022W6B — Rest both tools. The arbiter confirms Pitts at the marker before the three heads turn together.
+- R2-022W6C — Trace two hands up one pole from two planted boots. Keep the seated man clear of the cloth.
+
+</details>
+
 *PNG composition · 15:55 · Show both tools grounded before the free hand closes around the pole. Hold a clean gap between the pole and the losing silhouette.*
 
 **Hold until certified Grove result.**
 
-The semifinal was over. So was the argument about those 397.17 points. Pitts put down the trident and raised the standard.
+Pitts let the cup go wide and stepped into the lane it left him. He held the marker. Both weapons lay in the dirt when the arbiter signaled. The semifinal was over.
 
-For once, all three heads were looking in the same direction.
+Two hands raised the standard. All three heads followed it.
 
 - R2-022W6A — Pitts checks plunger shaft with trident and closes with grounded shoulder contact.
 - R2-022W6B — Slob settles seated conscious, plunger secure; Pitts rises on two feet and rests trident. Three gazes converge on the pole only when the trident is down.
@@ -952,11 +1130,19 @@ For once, all three heads were looking in the same direction.
 
 [Portrait study](portrait/R2-P023-W3.svg) · [Performance and continuity](DIRECTION.md#r2-p023-w3)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-023W3A — Keep the plunger down during the two-handed hold. Follow the three lifted chins to the cloth.
+- R2-023W3B — From Pitts’s seated height, hold the old scuff below the chain. Keep the fork within sight.
+- R2-023W3C — Match the level shaft on the ground to the result rule. Insert certified figures only in this detached view.
+
+</details>
+
 *PNG composition · 16:02 · Ground-level recovery leads to the public result. Keep the tool and winner in separate planes. Leave scores unpopulated until certification.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_3**
 
-A year after finishing 4–10, Hollingshead had reached the championship matchup. His scoring record would remain in the ledger, where it belonged. There was still another result to add before he could claim anything more.
+Last December, Hollingshead finished 4–10. This December, he stood with both hands on the pole while the mud dried on one knee.
 
 Slob on my Dobb reaches the final.
 
@@ -965,13 +1151,13 @@ Slob on my Dobb reaches the final.
 
 **Final score data:** exact certified provider labels and scores; no placeholder printed.
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P023-W3.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
-- R2-023W3A — wide — STANDARD_CLEARING: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance. All three heads follow the same lifted cloth from below.
+- R2-023W3A — wide — STANDARD_CLEARING: Winner steadies the standard with both hands. Both tools remain down. Keep the seated opponent visible.
 - R2-023W3B — detached medium — STANDARD_CLEARING: Defeated principal conscious seated in clearing with same wear and own gear; detached RECOVERY_BAY alternate only after approved escorted route and authority.
 - R2-023W3C — architecture medium-wide — RESULT_GLADE: Reversible candidate Grove score board at RESULT_GLADE, placement and technology held; exact certified labels and two-decimal scores, protected spectators only; no contestants or new permanent construction.
 
@@ -990,11 +1176,19 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 
 [Portrait study](portrait/R2-P023-W6.svg) · [Performance and continuity](DIRECTION.md#r2-p023-w6)
 
+<details><summary>Combat rehearsal · nonprinting</summary>
+
+- R2-023W6A — Keep the trident down during the two-handed hold. Catch the first reflection of moving cloth across Hollingshead’s shades.
+- R2-023W6B — Keep the handlebar clear as the chin drops. Let the muddy knee and gold cup share the foreground.
+- R2-023W6C — Cut from the level rim of the cup to the result rule. Hold the figures for certification.
+
+</details>
+
 *PNG composition · 16:02 · Ground-level recovery leads to the public result. Keep the tool and winner in separate planes. Leave scores unpopulated until certification.*
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_6**
 
-The man who once finished 1–13 had earned another week on Playoff Island. Pitts had never needed the season’s largest total to arrive here. He needed the one that the scoreboard now recorded.
+Hollingshead tipped his chin. In each dark lens Pitts could see a little square of moving cloth. The man who once went 1–13 had another week on the island.
 
 Three Dreaded Snake reaches the final.
 
@@ -1003,13 +1197,13 @@ Three Dreaded Snake reaches the final.
 
 **Final score data:** exact certified provider labels and scores; no placeholder printed.
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P023-W6.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
-- R2-023W6A — wide — STANDARD_CLEARING: Winner remains beside neutral standard, retrieves own weapon when appropriate; loser conscious at distance. Hollingshead tips his chin until the cloth reflects in his shades.
+- R2-023W6A — wide — STANDARD_CLEARING: Winner steadies the standard with both hands. Both tools remain down. Keep the seated opponent visible.
 - R2-023W6B — detached medium — STANDARD_CLEARING: Defeated principal conscious seated in clearing with same wear and own gear; detached RECOVERY_BAY alternate only after approved escorted route and authority.
 - R2-023W6C — architecture medium-wide — RESULT_GLADE: Reversible candidate Grove score board at RESULT_GLADE, placement and technology held; exact certified labels and two-decimal scores, protected spectators only; no contestants or new permanent construction.
 
