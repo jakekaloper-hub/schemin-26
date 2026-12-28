@@ -125,7 +125,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P005 · The Fourth Knock · 10:15 · Hero** · [Portrait](portrait/R2-P004.svg) · [Shots](boards/R2-P004.svg)
 
-**Sunday rehearsal** · Match the upright 1 on the jersey to the ticket rule. Purdy’s 42.86 then and 2.84 now explain the weight. Only the empty jersey hangs.
+**Sunday rehearsal** · Image A. Play the first line under the load. Let the timber land before Byars answers. His line concerns the quarterback. No concession. Only the empty PURDY 13 jersey is on the cross.
 
 **Acting** · Duckhook parks timber and empty PURDY 13 jersey off the route. His carrying shoulder stays high under Byars’s gaze.
 
@@ -155,7 +155,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P006 · The Opening Bell · 10:20 · Sequence** · [Portrait](portrait/R2-P005.svg) · [Shots](boards/R2-P005.svg)
 
-**Sunday rehearsal** · Use the backward glance as a mistake. Byars still has Smith-Njigba’s 28.30 behind the swing. The blade has consequences.
+**Sunday rehearsal** · Image A. Byars answers the boast with his sword. Catch it above the hat, hold one breath, then let the Christmas exchange land.
 
 **Acting** · Duckhook glances back, catches the sword above the brim, then fully turns and recoils.
 
@@ -485,7 +485,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P015 · The Look Book · 14:55 · Evidence** · [Portrait](portrait/LB-B.svg) · [Shots](boards/LB-B.svg)
 
-**Sunday rehearsal** · At 20:40 CT the projected total had fallen from 325.26 to 310.37, only 1.13 below 311½. Actual combined score 260.26. Both favorites covering and Purdy under could erase last week’s loss on either side of the total. No settlement marks.
+**Sunday rehearsal** · At 9:03 PM CT Cam Little had 12.00, up ten since 8:34. Actual total 270.26. Projection 319.99, back above 311½. All four parlays still trailed. Babb’s end shakes. No house settlement.
 
 **Acting** · Look pins the cord with one finger, pencil hovering in the other hand. Four hooves planted. Zeek tips shades down. Babb’s cuff betrays the tremor. Keep both Heist prices distinct.
 

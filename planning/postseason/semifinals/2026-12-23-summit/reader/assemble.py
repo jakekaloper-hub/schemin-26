@@ -89,6 +89,8 @@ for p in pages:
   p['shots'][1]['direction']='Two empty graphic gate shapes briefly emerge in negative space. No literal Last Field or journey.'
 import sunday
 sunday.apply(pages)
+import night
+night.apply(pages)
 paths={}
 for c,g in itertools.product([8,12],[3,6]):
  def take(p):
@@ -98,7 +100,7 @@ for c,g in itertools.product([8,12],[3,6]):
  paths[f'W{c}-W{g}']=[p['id'] for p in pages if take(p)]
 save('contract.json',dict(edition='The Island Narrows',week=16,season=2026,reader_count=30,treatment_count=len(pages),parent_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),gate_states=base['gate_states'],selection=None,render_authorized=False,release_eligible=False,paths=paths,pages=pages))
 md=['''# The Island Narrows · Round 2 Playoffs
-[Current 30-position review](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
@@ -164,8 +166,9 @@ for p in pages:
   if p['slot'] in (5,6,7,8,9,16,17,18,19,20,21):
    old16=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
    for i in range(2,len(p['exact_static_copy'])):s=s.replace(old16['exact_static_copy'][i],p['exact_static_copy'][i])
-   s=re.sub(r'\*Copyfit:.*?\*', '*Revised copy measured in the current portrait study. Native proof held.*',s)
+   s=re.sub(r'\*Copyfit:.*?\*', '*Revised copy measured in the current portrait study. Final artwork proof held.*',s)
    s=re.sub(r'\[Editable previsualization\].*', '',s)
+  s=re.sub(r'\*Copyfit:.*?\*', '*Editable type measured. Final artwork proof held.*',s)
   for shot in p['shots']:
    original=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
    prior=next(q['direction'] for q in original['shots'] if q['beat_id']==shot['beat_id'])

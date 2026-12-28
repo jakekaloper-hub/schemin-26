@@ -25,6 +25,16 @@ def block(t,face,size,step,c):
    rows.append(line);line=''
   line=(line+' '+word).strip()
  rows.append(line)
+ # Balance the last pair without changing copy, point size or shot geometry.
+ if len(rows)>1 and (len(rows[-1].split())==1 or f.getlength(rows[-1])<340):
+  words=' '.join(rows[-2:]).split()
+  options=[]
+  for j in range(1,len(words)):
+   a,b=' '.join(words[:j]),' '.join(words[j:])
+   x,y=f.getlength(a),f.getlength(b)
+   if max(x,y)<=925 and not b.startswith(('·','—')) and not a.endswith(('·','—')):
+    options.append((abs(x-y)+(1000 if len(words)-j==1 else 0),a,b))
+  if options:rows[-2:]=min(options)[1:]
  assert all(x and f.getlength(x)<=932 for x in rows)
  return (rows,face,size,step,c)
 def rect(x,y,w,h,c):out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}"/>')
@@ -90,7 +100,11 @@ for id,p in pages.items():
  cp=p['exact_static_copy']
  head=[block(cp[0],'DejaVu Sans',32,50,gold),block(cp[1],'Playfair Display',68 if n!=1 else 89,87 if n!=1 else 112,fg)]
  body=[block(t,'Merriweather',44,58,gold if (t.startswith(('“','20','#','BROCK','FINAL','REGULAR')) or ' · ' in t) else fg) for t in cp[2:]]
- if n==15:body[-1]=([cp[-1].split(' · ')[0]+' · '+cp[-1].split(' · ')[1],cp[-1].split(' · ')[2]],'DejaVu Sans',42,54,gold)
+ if n==15:
+  line,trend,kind=cp[-1].split(' · ')
+  body[-1]=([line+' · '+kind,trend],'DejaVu Sans',40,54,gold)
+  assert all(font('DejaVu Sans',40).getlength(t)<=944 for t in body[-1][0])
+
  if n in (3,5,17):body=body[:{3:2,5:3,17:2}[n]]
  reserve={14:2,25:2,27:2,29:2}.get(n,0)
  def height(items):return sum(len(a[0])*a[3]+8 for a in items)

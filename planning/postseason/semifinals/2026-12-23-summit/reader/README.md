@@ -1,5 +1,5 @@
 # The Island Narrows · Round 2 Playoffs
-[Current 30-position review](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
@@ -92,7 +92,7 @@ Four contenders. Two final berths. One winter weekend.
 **Typeset factual/title block**
 - PRO SCHEMIN ’26
 
-*Copyfit: 17 total words including header/title; cover; 390px schematic proof complete, actual final raster held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P001.svg)
 
@@ -129,7 +129,7 @@ Across the island, Hollingshead brought seven straight wins into the grove. Pitt
 - #2 Slob on my Dobb · 10–4
 - #3 Three Dreaded Snake · 8–6
 
-*Copyfit: 92 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P002.svg)
 
@@ -165,7 +165,7 @@ Byars had spent the round without lifting a sword. The golfer intended to make u
 - Slob on my Dobb 188.04 — Red Leopards 148.40
 - Three Dreaded Snake 139.34 — D0nkey K0ng 104.54
 
-*Copyfit: 82 total words including header/title; quarterfinal receipts and transition; 390px schematic proof complete, actual final raster held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P003.svg)
 
@@ -220,26 +220,26 @@ Whipple shook the sand out of his towel. “Till supper.”
 
 [R2-P004 · drawing](boards/R2-P004.svg)
 
-*Sunday rehearsal · nonprinting · Match the upright 1 on the jersey to the ticket rule. Purdy’s 42.86 then and 2.84 now explain the weight. Only the empty jersey hangs.*
+*Sunday rehearsal · nonprinting · Image A. Play the first line under the load. Let the timber land before Byars answers. His line concerns the quarterback. No concession. Only the empty PURDY 13 jersey is on the cross.*
 
-*Nonprinting direction · From 20.0 on the previous page to 42.86 in the November recollection to 13 on the jersey. Keep the camera still until the jersey clears the timber. Only the jersey hangs there.*
+*Nonprinting direction · The 2025 semifinal was decided by 0.40. Purdy started for The Immortal. Keep that history separate from the Week 10 cake and the current 2.84.*
 
 [Portrait study](portrait/R2-P004.svg) · [Performance and continuity](DIRECTION.md#r2-p004)
 
 *PNG composition · 10:15 · Receipts in three matte lines above the hero approach. Keep a hand wrapped around the timber and a free lane for the club. Red fabric must read against silver stone.*
 
-Four tenths last December. Cake in November. That night Brock Purdy put up 42.86 for Byars. This Sunday, 2.84. The cross hadn’t gotten any lighter.
+Purdy put up 41.10 against Duckhook last December. In November he gave Byars 42.86. This Sunday, 2.84.
 
-“I’ve carried this son of a bitch long enough.”
+“Purdy crucified me last year,” Duckhook said. “So this year he crucified himself.”
 
-“Then put him down,” said Byars.
+Byars studied the jersey. “My savior killed me.”
 
 **Typeset factual/title block**
 - 2018 FINAL · Kardiac Kids 160.69 — Christopher Columbus 153.26
 - 2025 SEMIFINAL · The Immortal 152.20 — Dr. Duckhook 151.80
 - 2026 WEEK 10 · His Majesty’s Blood 208.76 — Dr. Duckhook 127.67
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -260,7 +260,7 @@ Continuity out: The jersey stays below on a freestanding support. Both approach 
 
 [R2-P005 · drawing](boards/R2-P005.svg)
 
-*Sunday rehearsal · nonprinting · Use the backward glance as a mistake. Byars still has Smith-Njigba’s 28.30 behind the swing. The blade has consequences.*
+*Sunday rehearsal · nonprinting · Image A. Byars answers the boast with his sword. Catch it above the hat, hold one breath, then let the Christmas exchange land.*
 
 *Nonprinting direction · The glance back costs him the first move. Hold the blade an inch above the brim. Let “Keep the receipt” land on the recoil. No wager graphic over the fight.*
 
@@ -268,13 +268,13 @@ Continuity out: The jersey stays below on a freestanding support. Both approach 
 
 *PNG composition · 10:20 · Cut from the backward glance to a level 50 mm bind, then the bill. Keep the hat brim clear of the type and show the crease after recoil.*
 
-Thirteen stayed at the foot of the stairs. Duckhook looked back. The putter caught Byars’s sword an inch above the white brim.
+“Byars’ savior has forsaken him,” Duckhook told the gallery. He looked back at Thirteen. Steel rang an inch above his brim.
 
 His Majesty’s Blood: “Merry Christmas.”
 
 Dr. Duckhook: “Keep the receipt.”
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -305,7 +305,7 @@ Anthony Richardson Sr. had given Duckhook 19.42. Purdy had given Byars 2.84. For
 
 A putter had never been required to make quite so much noise.
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -334,7 +334,7 @@ Continuity out: Byars plate scuff, Duckhook seam tear; both upright.
 
 Jaxon Smith-Njigba and Chuba Hubbard had put up 49.70 between them. Byars drove a shoulder into Duckhook. Two men in the gallery leaned with him.
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -369,7 +369,7 @@ Khalil Shakir gave Duckhook 24.30. The Look Book had asked him for six. Byars ga
 - His Majesty’s Blood · 2,200.29 regular-season points
 - Dr. Duckhook · 2,146.62 regular-season points
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -400,7 +400,7 @@ Byars had escaped the Mud Dogs by 0.12. Duckhook had spent a year thinking about
 
 For once they agreed on the margin. One knee apiece.
 
-*Copyfit: 31 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P009.svg)
 
@@ -433,7 +433,7 @@ His Majesty’s Blood: “You wanted my attention.”
 
 Dr. Duckhook: “I wanted your seat.”
 
-*Copyfit: 41 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P010.svg)
 
@@ -462,7 +462,7 @@ Continuity out: Neutral crest reset; weapons owned.
 
 The crowd grew quiet enough to hear exhausted breathing. The cold had finally reached the spectators; the men in the court had been too occupied to notice it. Duckhook tightened his grip. Byars was still standing. There would be no comfortable approach to the last exchange.
 
-*Copyfit: 53 total words including header/title; silent-night rhythm; 390px schematic proof complete, actual final raster held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P011.svg)
 
@@ -495,7 +495,7 @@ The putter came to rest on the stone. Duckhook had survived the ascent, the swor
 
 The fourth knock had gone unanswered.
 
-*Copyfit: 51 total words including header/title; certified finish; 390px schematic proof complete, actual final raster held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P012-W8.svg)
 
@@ -530,7 +530,7 @@ Pointing at Byars, he broke into a laugh.
 
 Dr. Duckhook: “byars got duckhooked”
 
-*Copyfit: 49 total words including header/title; certified finish; vector bounds passed, updated 390px and native raster held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P012-W12.svg)
 
@@ -568,7 +568,7 @@ His Majesty’s Blood reaches the final.
 
 **Final score data:** exact certified provider labels and scores; no placeholder printed.
 
-*Copyfit: 46 total words including header/title; aftermath and deterministic scoreboard; 390px schematic proof complete, actual final raster held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P013-W8.svg)
 
@@ -606,7 +606,7 @@ Dr. Duckhook reaches the final.
 
 **Final score data:** exact certified provider labels and scores; no placeholder printed.
 
-*Copyfit: 39 total words including header/title; aftermath and deterministic scoreboard; 390px schematic proof complete, actual final raster held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P013-W12.svg)
 
@@ -627,7 +627,7 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 [LB-B · drawing](boards/LB-B.svg)
 
-*Sunday rehearsal · nonprinting · At 20:40 CT the projected total had fallen from 325.26 to 310.37, only 1.13 below 311½. Actual combined score 260.26. Both favorites covering and Purdy under could erase last week’s loss on either side of the total. No settlement marks.*
+*Sunday rehearsal · nonprinting · At 9:03 PM CT Cam Little had 12.00, up ten since 8:34. Actual total 270.26. Projection 319.99, back above 311½. All four parlays still trailed. Babb’s end shakes. No house settlement.*
 
 *Nonprinting direction · Read both entries along the string. Show four open slips. The line stays fixed as the forecast falls. Hold on the pencil before cutting to the Grove seam.*
 
@@ -647,7 +647,7 @@ Four parlays. All four trailing. Two Heists, same picks, different prices.
 
 “That’s your end,” Look said.
 
-8:40 PM CT · Crown projected 310.37 · Line 311½
+Crown 311½ · 8:40 PM CT 310.37 → 9:03 PM CT 319.99 · Projections
 
 ![Blocking study](boards/LB-B.svg)
 
@@ -672,7 +672,7 @@ Now the league’s leading scorer stood under the Christmas standard with a gold
 **Typeset factual/title block**
 - 2015–2025 · 1 of 11 regular-season points leaders won the championship.
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -709,7 +709,7 @@ The Look Book gave Pitts 22½. At 8:34 p.m. Central he trailed by 69.44. He bent
 - 2026 WEEK 9 · Slob on my Dobb 165.66 — Three Dreaded Snake 159.56
 - REGULAR SEASON PF · 2,261.71 vs. 1,864.54 · Difference 397.17
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -738,7 +738,7 @@ Continuity out: Both approach terrace by own route.
 
 Josh Allen had put 34.54 behind a golden plunger. Pitts braced the trident. The sound was considerably more dignified than the equipment.
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -767,7 +767,7 @@ Continuity out: Dust/damp splashes; neither disarmed.
 
 Ladd McConkey had given Pitts 10.20. Pitts spent the little room it bought him getting Hollingshead down on one knee.
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -796,7 +796,7 @@ Continuity out: Slob knee/hem mud, Pitts upright.
 
 Sean Tucker gave Hollingshead 25.90. The ground gave him a handhold. He came up close enough to scratch the polish off Pitts’s armor.
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -825,7 +825,7 @@ Continuity out: Pitts plate/gauntlet scuffed, Slob mud persists.
 
 Tetairoa McMillan made it 83.14 between him, Allen and Tucker. Pitts had three heads and one pair of hands. One watched the plunger. One watched the feet. One watched the inch between them.
 
-*Revised copy measured in the current portrait study. Native proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
 
 
@@ -856,7 +856,7 @@ Hollingshead had beaten the Red Leopards two weeks running. Now a strip of cloth
 
 Pitts had noticed him looking.
 
-*Copyfit: 30 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P020.svg)
 
@@ -887,7 +887,7 @@ Pitts had scored 82.78 in Week 10. He hadn’t lost since. Across the clearing, 
 
 For the first time in the grove the crowd could hear the cloth snapping over their heads.
 
-*Copyfit: 45 total words including header/title. Vector bounds checked. Updated phone raster and native proof held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P021.svg)
 
@@ -965,7 +965,7 @@ Slob on my Dobb reaches the final.
 
 **Final score data:** exact certified provider labels and scores; no placeholder printed.
 
-*Copyfit: 48 total words including header/title; aftermath and deterministic scoreboard; 390px schematic proof complete, actual final raster held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P023-W3.svg)
 
@@ -1003,7 +1003,7 @@ Three Dreaded Snake reaches the final.
 
 **Final score data:** exact certified provider labels and scores; no placeholder printed.
 
-*Copyfit: 45 total words including header/title; aftermath and deterministic scoreboard; 390px schematic proof complete, actual final raster held.*
+*Editable type measured. Final artwork proof held.*
 
 [Editable previsualization](../visual-preflight/drawings/R2-P023-W6.svg)
 

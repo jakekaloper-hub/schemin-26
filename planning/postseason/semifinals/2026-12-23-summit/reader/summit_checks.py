@@ -66,7 +66,7 @@ P('scores.md').write_text('# Summit regrade · preproduction only\n\nThree paral
 for seq in d['paths'].values():
  a,b,c,e=[pages[seq[i-1]]['exact_static_copy'] for i in (4,15,26,28)]
  assert 'house lost' in a[2] and 'BROCK PURDY UNDER 20.0' in a
- assert 'Parlay graveyard' in str(b) and '310.37' in b[-1] and '311½' in b[-1]
+ assert 'Parlay graveyard' in str(b) and '310.37' in b[-1] and '311½' in b[-1] and '319.99' in b[-1]
  assert 'By how many?' in str(c) and 'cord go slack' in str(e)
  assert 'Merry Christmas, boys.' in e[-1] and 'shades down' not in str(e)
 assert 'four-open-parlays' in P('boards/LB-B.svg').read_text()

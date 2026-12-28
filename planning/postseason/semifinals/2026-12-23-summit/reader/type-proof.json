@@ -1,0 +1,319 @@
+{
+  "scope": "Native SVG typesetting. Unselected result fields and finished artwork excluded.",
+  "fonts": {
+    "DejaVu Sans": {
+      "file": "DejaVuSans.ttf",
+      "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e"
+    },
+    "DejaVu Serif": {
+      "file": "DejaVuSerif.ttf",
+      "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7"
+    },
+    "Playfair Display": {
+      "file": "PlayfairDisplay_400Regular.ttf",
+      "sha256": "861f838d481d28cbbd4793e45dc02f01d04c81e06ed98ab2779ca152ace9f27b"
+    },
+    "Merriweather": {
+      "file": "Merriweather_400Regular.ttf",
+      "sha256": "f1541057f1765ffa5ee7eb873f01bec1dd2238c85a8b1602c462fd8eda92b6df"
+    }
+  },
+  "treatments": [
+    {
+      "id": "R2-P001",
+      "position": 1,
+      "lines": 5,
+      "edge_clearance": 67.76,
+      "issues": [],
+      "sha256": "1d6b9eac0372165919a0489ccc9681a27dff9f1d11f339f81c51cfa59275e6e8"
+    },
+    {
+      "id": "R2-P002",
+      "position": 2,
+      "lines": 21,
+      "edge_clearance": 67.69,
+      "issues": [],
+      "sha256": "ccdb3c711890cbf2f88c7c58755dc4afd1553ebb9833a54a11b669a3de3eae21"
+    },
+    {
+      "id": "R2-P003",
+      "position": 3,
+      "lines": 17,
+      "edge_clearance": 67.52,
+      "issues": [],
+      "sha256": "0e3b286e3ea5c0177a6db51ddec1014755980f7902fcca2f2aa6c5f52aad45a8"
+    },
+    {
+      "id": "LB-A",
+      "position": 4,
+      "lines": 13,
+      "edge_clearance": 67.14,
+      "issues": [],
+      "sha256": "4c91e66d74e6c033fa953feec028c7c73d6bf8e181f289024ebf40722cf996ac"
+    },
+    {
+      "id": "R2-P004",
+      "position": 5,
+      "lines": 21,
+      "edge_clearance": 69.14,
+      "issues": [],
+      "sha256": "33d9d19e79dcdcec07641c00ee0bb984ff33f8df7cf6d4a78265d2affd3d123f"
+    },
+    {
+      "id": "R2-P005",
+      "position": 6,
+      "lines": 8,
+      "edge_clearance": 68.95,
+      "issues": [],
+      "sha256": "3fb772946f38de309531b77bf7b847546f7fe9b3685825e8fd07cd92f810b49d"
+    },
+    {
+      "id": "R2-P006",
+      "position": 7,
+      "lines": 8,
+      "edge_clearance": 67.69,
+      "issues": [],
+      "sha256": "321675d17d21160cc118c200fbe64c17b3233ffe9fb8c143f28a2d8a9b2eaa02"
+    },
+    {
+      "id": "R2-P007",
+      "position": 8,
+      "lines": 6,
+      "edge_clearance": 67.38,
+      "issues": [],
+      "sha256": "f33f371fd12ea415fc399d6b3db2d46b2cbd2ba7e139dbed41714a27601ef0a1"
+    },
+    {
+      "id": "R2-P008",
+      "position": 9,
+      "lines": 12,
+      "edge_clearance": 69.47,
+      "issues": [],
+      "sha256": "c9046a62e1050b0b1c165c30678faac092626d3f95b81d2b3a62f2c83d3dccb9"
+    },
+    {
+      "id": "R2-P009",
+      "position": 10,
+      "lines": 7,
+      "edge_clearance": 68.15,
+      "issues": [],
+      "sha256": "31bc45e74d1974811608ee3b6a743ed9dc5adc82dfa40e25719a50850cd3f511"
+    },
+    {
+      "id": "R2-P010",
+      "position": 11,
+      "lines": 8,
+      "edge_clearance": 67.14,
+      "issues": [],
+      "sha256": "84bede004dc499cf855cc01f4b347e8fef4f13de1fd2959c5f1c7226556bc9e8"
+    },
+    {
+      "id": "R2-P011",
+      "position": 12,
+      "lines": 9,
+      "edge_clearance": 68.95,
+      "issues": [],
+      "sha256": "7422f941a36e2e402443d8bd3c4e9801147e8a6e40710a04ff7e78849b186aa8"
+    },
+    {
+      "id": "R2-P012-W8",
+      "position": 13,
+      "lines": 9,
+      "edge_clearance": 68.95,
+      "issues": [],
+      "sha256": "6faa484e2598577fc4bc3a87d2a9380d32df54492e23a843dd429211ccfc99c7"
+    },
+    {
+      "id": "R2-P012-W12",
+      "position": 13,
+      "lines": 8,
+      "edge_clearance": 68.9,
+      "issues": [],
+      "sha256": "9c6a4c259f3d03a18300027ee827d6aa43397b5a05aa415a0d01e22ffc98ffad"
+    },
+    {
+      "id": "R2-P013-W8",
+      "position": 14,
+      "lines": 12,
+      "edge_clearance": 67.76,
+      "issues": [],
+      "sha256": "e8c4d3d12057c906e8c6f08535444da69aecaa18c75ce833e75a4f98412dee4e"
+    },
+    {
+      "id": "R2-P013-W12",
+      "position": 14,
+      "lines": 11,
+      "edge_clearance": 67.87,
+      "issues": [],
+      "sha256": "fbe33778124c66e3194c142219a937f9b653371235a3a27a687fc78fb40cc688"
+    },
+    {
+      "id": "LB-B",
+      "position": 15,
+      "lines": 19,
+      "edge_clearance": 68.15,
+      "issues": [],
+      "sha256": "6064d82f784d664a3c81fa3a0a2cd96ee42f44311d90ef191ac01dee048e3344"
+    },
+    {
+      "id": "R2-P014",
+      "position": 16,
+      "lines": 11,
+      "edge_clearance": 67.69,
+      "issues": [],
+      "sha256": "dd2b861b2757370087555fb997b2e64bc39e0f69ec0422b36c3a6047ee5f78c9"
+    },
+    {
+      "id": "R2-P015",
+      "position": 17,
+      "lines": 17,
+      "edge_clearance": 68.79,
+      "issues": [],
+      "sha256": "2ed53024c5d4fce01c51c718536e4dbb2a0e15a6606f7fb691bf5f34049a4b2a"
+    },
+    {
+      "id": "R2-P016",
+      "position": 18,
+      "lines": 6,
+      "edge_clearance": 67.38,
+      "issues": [],
+      "sha256": "ab88f44aef59029be9a22541f39ccdc537c4106e2d4d195e802a5fce10043cef"
+    },
+    {
+      "id": "R2-P017",
+      "position": 19,
+      "lines": 5,
+      "edge_clearance": 69.74,
+      "issues": [],
+      "sha256": "cd95ff15869868aa223e9a78f2274f0aca83e6707f728b6f8fc879e66b230cf8"
+    },
+    {
+      "id": "R2-P018",
+      "position": 20,
+      "lines": 6,
+      "edge_clearance": 68.79,
+      "issues": [],
+      "sha256": "cb728cfba55d9078da3fabdd44604406a07ee7acdc8778abb6ef5e943f139885"
+    },
+    {
+      "id": "R2-P019",
+      "position": 21,
+      "lines": 7,
+      "edge_clearance": 67.76,
+      "issues": [],
+      "sha256": "7191e0bb7116b8edbd91f9ee0081b6cff95e33f68207062d3456f8ee4f1ada71"
+    },
+    {
+      "id": "R2-P020",
+      "position": 22,
+      "lines": 6,
+      "edge_clearance": 68.79,
+      "issues": [],
+      "sha256": "c6feacc27146b316d5663b4a58db22d77c5f2a0f09c82e87e052883cfa1127a0"
+    },
+    {
+      "id": "R2-P021",
+      "position": 23,
+      "lines": 8,
+      "edge_clearance": 68.9,
+      "issues": [],
+      "sha256": "1da9ec9e4f2215a0c9cbf1911ef703ab466df497d71b3edef3dca1861c0cb0bd"
+    },
+    {
+      "id": "R2-P022-W3",
+      "position": 24,
+      "lines": 7,
+      "edge_clearance": 68.79,
+      "issues": [],
+      "sha256": "8df18e03c237e5c926139b190a388a796653d5e3402dd11cd69bf19d54d3b4fd"
+    },
+    {
+      "id": "R2-P022-W6",
+      "position": 24,
+      "lines": 8,
+      "edge_clearance": 68.79,
+      "issues": [],
+      "sha256": "48015c466ed434fbc5205c21f8a5339631b62375cc36d33fdd5c0a435a00a722"
+    },
+    {
+      "id": "R2-P023-W3",
+      "position": 25,
+      "lines": 12,
+      "edge_clearance": 67.69,
+      "issues": [],
+      "sha256": "93de25a871f35d780782d79a9ecdbf60450dd0286f6fb3afddd8649bfea69344"
+    },
+    {
+      "id": "R2-P023-W6",
+      "position": 25,
+      "lines": 11,
+      "edge_clearance": 68.79,
+      "issues": [],
+      "sha256": "a39136b797cfb670d0911f05c9740fb954e3fa0716f9da08a1f6fa8afd0db225"
+    },
+    {
+      "id": "R2-P024",
+      "position": 26,
+      "lines": 9,
+      "edge_clearance": 68.79,
+      "issues": [],
+      "sha256": "7b379b7219dcfba7bbb1e5d8b265168b9a2f6f78eb9af2fef403b73bd168d151"
+    },
+    {
+      "id": "R2-P025",
+      "position": 27,
+      "lines": 16,
+      "edge_clearance": 67.69,
+      "issues": [],
+      "sha256": "6613bd72c1c68ab0012391531b305dc147165b06964f0fc8e9fd8b0e259c7cdf"
+    },
+    {
+      "id": "LB-C-W8-W3",
+      "position": 28,
+      "lines": 13,
+      "edge_clearance": 67.14,
+      "issues": [],
+      "sha256": "ac60f3d228b8a4f71065bc98c97e39fc268f5537d1d09f30181a602eae9204df"
+    },
+    {
+      "id": "LB-C-W8-W6",
+      "position": 28,
+      "lines": 12,
+      "edge_clearance": 67.14,
+      "issues": [],
+      "sha256": "8f07529b17002e1d4f1a9caecf9c6346e173c977f8da50b72cb8a0c7a896502f"
+    },
+    {
+      "id": "LB-C-W12-W3",
+      "position": 28,
+      "lines": 13,
+      "edge_clearance": 67.14,
+      "issues": [],
+      "sha256": "67cd2099851d183422ebb06c9fc2f8f3b72bddb0b7bda83a6f44b4c8b1c81075"
+    },
+    {
+      "id": "LB-C-W12-W6",
+      "position": 28,
+      "lines": 12,
+      "edge_clearance": 67.14,
+      "issues": [],
+      "sha256": "32310fd3b3af1be25bd396d0c80abe2f7a38720ed3675a571a8486af953b65fc"
+    },
+    {
+      "id": "R2-P026",
+      "position": 29,
+      "lines": 8,
+      "edge_clearance": 68.95,
+      "issues": [],
+      "sha256": "98f36ab166642be79fc12194125e0cf204621dbdfa00e1e1445ef8ae15e7837e"
+    },
+    {
+      "id": "R2-P027",
+      "position": 30,
+      "lines": 8,
+      "edge_clearance": 67.69,
+      "issues": [],
+      "sha256": "7cfa5ebfa075eb7eb05d6228bb9a939037a3ea9978de3232f253df4db50572a6"
+    }
+  ]
+}
