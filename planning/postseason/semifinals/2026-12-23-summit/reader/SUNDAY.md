@@ -31,3 +31,13 @@ All 30 positions carry specific nonprinting Sunday direction. P005–009, P015 a
 Three parallel review groups covered the twelve production disciplines. [Story](ink.md) 8.53, [physical design](anatomy.md) 7.40 and [environment and camera](environment.md) 8.60 yield **8.18/10** with equal weighting. Nine Week 10 PNGs were reviewed on a reduced comparison sheet. The 9/10 target remains open. Test the putter and sword overlap, Pitts’s neck roots, Look’s four ground contacts and the ten-person Beach reverse at phone scale. The linked October references are for comparison only. Native likeness, venue release, certified endings, final typography and rendering remain held.
 
 [Structural checks](qa.json) cover four routes of 30 positions and 88 shots each, 20 invalid substitutions, 37 studies and 109 distinct shot treatments. Portrait text bounds passed on 363 schematic text elements. No finished PNG was produced.
+
+## The Look Book · 8:40 p.m. Central insert
+
+The earlier 8:34 read stays intact. At the later Flaim check, Dr. Duckhook and His Majesty’s Blood were still at 145.42 and 114.84. Their unrounded projections summed to 310.37203747. Slob on my Dobb led Three Dreaded Snake 138.74 to 69.60. Both contests remained undecided.
+
+The four parlay slips represent the Slob and Blood double, the two Heists and The Serpent’s Revenge. The first needed a Blood win. Both Heists needed Pitts within 22½ and the Crown over, in addition to Duckhook winning. The Revenge needed Pitts outright and Duckhook covering. Each had at least one leg behind. Keep the tickets clean. “Parlay graveyard” is Zeek’s fictional jab.
+
+The 18-ticket exposure check puts the house ahead of its prior loss on either side of 311½ if both favorites cover and Purdy stays under. This excludes pushes, voids and corrections. Wilson can still sweat the number while Babb’s hand gives away who is pulling on the cord. Leave bettor details and money off the page.
+
+Four positions carry the scene. The losing week opens P004. The four slips and the forecast meet on P015. Addition and subtraction give P026 its pause. On all four P028 reverses Babb finally gives the cord slack and Whipple gets the last word. The house recovery remains conditional throughout.

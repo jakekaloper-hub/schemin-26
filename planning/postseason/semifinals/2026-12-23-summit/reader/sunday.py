@@ -23,7 +23,7 @@ With Golden 16.50 and Olave 16.90 almost level, build pressure in two near-equal
 At 12:37 the lead was 16.82. At 20:34 it was 30.58. Widen the interval between breaths and leave the bell alone.
 Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door.
 Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.
-Hold the cord over both Heists. The 311.05 projection sits 0.45 below 311½. Do not underline a winning side.
+At 20:40 CT the projected total had fallen from 325.26 to 310.37, only 1.13 below 311½. Actual combined score 260.26. Both favorites covering and Purdy under could erase last week’s loss on either side of the total. No settlement marks.
 Start wide on the contested cloth. Hold Pitts upright against the weight of three scorers.
 Frame the 22½ allowance beside the Sunday gap of 69.44. The season margin is a separate historical measure.
 Allen’s 34.54 supplies the long first drive. Keep Hollingshead’s feet visible through the contact.
@@ -34,9 +34,9 @@ Pitts gained 1.10 between the 20:31 and 20:34 reads. Let him take up slack. Do n
 Contrast the prior 82.78 with 69.30 in progress. Leave the standard audible and the outcome unseen.
 The 83.14 trio is pressure, never the deciding play by itself.
 Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.
-Return to Look’s hovering pencil. The spread, total and straight winner are three different questions.
+Return to Look’s hovering pencil. Give the pause to Babb. The spread, total and straight winner are three different questions.
 Keep the bracket unfilled. Two paths per matchup remain until both are certified.
-Seat only the two certified arrivals. The eight original spectators react to the people before the slips.
+Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips.
 Let the finalist spaces carry equal light. No inferred seeding from Allen or the Purdy line.
 End on the empty field. Leave the last sound to cloth, with no payout or score call."""
  notes=notes.splitlines()
@@ -47,7 +47,7 @@ End on the empty field. Leave the last sound to cloth, with no payout or score c
  7:{2:'Anthony Richardson Sr. had given Duckhook 19.42. Purdy had given Byars 2.84. For once it was Byars who had to reconsider the club.'},
  8:{2:'Jaxon Smith-Njigba and Chuba Hubbard had put up 49.70 between them. Byars drove a shoulder into Duckhook. Two men in the gallery leaned with him.'},
  9:{3:'Khalil Shakir gave Duckhook 24.30. The Look Book had asked him for six. Byars gave him one stair.'},
- 15:{2:'Babb ran his bocce cord down the page. THE LOOK BOOK HEIST appeared twice.',3:'Pitts +22½. Duckhook to win. Crown over 311½.',4:'“Same picks. Two prices?”',5:'“How far was that ball?” Look asked.',6:'“Which time?”'},
+ 15:{2:'Four parlays. All four trailing. Two Heists, same picks, different prices.',3:'“Parlay graveyard,” Zeek said.',4:'“Both favorites cover, Purdy stays under, you could get last week back.”',5:'“Then why’s your hand shaking?” Babb asked.',6:'“That’s your end,” Look said.'},
  17:{3:'The Look Book gave Pitts 22½. At 8:34 p.m. Central he trailed by 69.44. He bent to study the angle anyway.'},
  18:{2:'Josh Allen had put 34.54 behind a golden plunger. Pitts braced the trident. The sound was considerably more dignified than the equipment.'},
  19:{2:'Ladd McConkey had given Pitts 10.20. Pitts spent the little room it bought him getting Hollingshead down on one knee.'},
@@ -57,7 +57,7 @@ End on the empty field. Leave the last sound to cloth, with no payout or score c
   k=p['slot']
   p['sunday']=notes[k-1]
   for i,line in edits.get(k,{}).items():p['exact_static_copy'][i]=line
-  if k==15:p['exact_static_copy'].append('8:34 PM CT · Crown projection 311.05')
+  if k==15:p['exact_static_copy'].append('8:40 PM CT · Crown projected 310.37 · Line 311½')
   if k in (13,24):
    p['sunday']+=' '+{(13,True):'Let the nod precede the laugh. Point at Byars, never at the jersey.',(13,False):'Byars clears the frame without looking down at Thirteen.',(24,True):'Hollingshead must recover his footing before the claim.',(24,False):'Let Pitts win the last inch, with the deficit remembered.'}[k,p['id'].endswith('W12' if k==13 else 'W3')]
   if k==28:p['sunday']+=' '+('Byars looks past the Purdy slip.' if 8 in p['arrivals'] else 'Duckhook keeps his pointing hand down.')+' '+('Pitts leaves the 22½ unchallenged.' if 6 in p['arrivals'] else 'Hollingshead tips the shades up. No victory gesture.')

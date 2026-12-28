@@ -59,6 +59,8 @@ def actor(k,x,y,z=1,d=1,pose=0):
  w=31 if k=='K' else 25 if k=='W' else 19
  for j,(shoulder,elbow,wrist) in enumerate([((-25,-124),(-36,-80),(-14,-69)),((22,-123),(46,-89),(74,-97))]):
   if b==2 and k=='W':continue
+  if k=='K' and b==1:
+   elbow,wrist=(((48,-78),(82,-43)) if j else ((-48,-83),(-24,-54)))
   segment(shoulder,elbow,c,slate,w)
   segment(elbow,wrist,c,slate,w*.85,True)
   if k=='Z' and j:dot(*wrist,8,red)
@@ -67,8 +69,9 @@ def actor(k,x,y,z=1,d=1,pose=0):
   for u in range(3):path(f'M{74+u*3} -98l4 11 3 -4','none',bone,2)
   for u in range(4):dot(-26+u*5,-122+u*15,5,ink)
  if k=='K' and b==1:
-  path('M74 -97L77 -36 88 -31','none',c,13)
-  dot(88,-31,5,gold)
+  path('M82 -43L87 -31','none',c,7)
+  line(-38,-77,-7,-35,gold,4)
+  path('M-9 -34l5 5 -1 -8Z',bone)
  group('face','translate(0 -165)')
  if k in 'BDHP':head(k,'still')
  else:
@@ -125,12 +128,19 @@ def scene(i):
  elif b==1:
   if i==0:
    path('M0 65L324 108 423 199 303 230 0 165Z',bone);group('cord-hand','translate(425 195) rotate(94) scale(4)');palm(0,0,'grip',tan);end()
-   path('M492 65L917 19 968 310 527 368Z','#bda57f',ink,9)
+   group('four-open-parlays')
+   for j in range(4):
+    x=478+j*103
+    box(x,18,93,91,bone)
+    line(x+10,32,x+77,32,slate,3)
+    dot(x+16,45,5,ink);dot(x+16,45,3,bone)
+   end()
+   path('M492 83L917 57 968 310 527 368Z','#bda57f',ink,9)
    for j in range(6):line(528,97+j*40,908,55+j*40,ink,2)
    line(452,197,1005,235,gold,9)
   if i==1:
    actor('Z',101,277,1);actor('L',260,361,1.29);actor('K',702,365,1.35,-1)
-   box(328,235,307,16,'#80583c');line(353,235,584,235,gold,5);dot(531,235,8,ink);dot(355,235,7,tan)
+   box(328,235,307,16,'#80583c');line(353,235,584,235,gold,5);dot(532,235,6,ink);dot(355,235,7,tan)
   if i==2:
    box(108,44,804,320,bone);txt(145,99,'THE LOOK BOOK HEIST',30,ink,True);txt(145,152,'THE LOOK BOOK HEIST',30,ink,True);line(140,172,874,172,gold,6);txt(693,99,'PRICE A',24,ink);txt(693,152,'PRICE B',24,ink);line(816,89,867,89,red,5);line(816,141,849,141,red,5)
    txt(144,219,'Three Dreaded Snake +22.5',32,ink);txt(144,270,'Dr. Duckhook to win',32,ink);txt(144,323,'Duckhook / HMB   ·   Over 311.5',32,ink)
@@ -147,7 +157,7 @@ def scene(i):
    for x in (411,552):palm(x,248,'grip',tan,0)
    box(399,252,46,28,bone);box(522,252,46,28,bone)
    line(399,274,445,274,gold,3);line(522,274,568,274,gold,3)
-   end();line(516,133,430,248,gold,4);dot(430,248,9,red);dot(461,247,6,bone)
+   end();path("M516 133Q496 245 430 248","none",gold,4);dot(430,248,9,red);dot(461,247,6,bone)
  box(0,374,1020,42,ink);txt(18,403,labels[i],22,ice)
  end()
  txt(1080,204+i*474,'ABC'[i]+'   /   '+p['shots'][i]['beat_id'],23,gold)
@@ -156,7 +166,7 @@ def scene(i):
 for p in json.load(open('contract.json'))['pages']:
  if not p['id'].startswith('LB'):continue
  b='ABC'.index(p['id'][3]);pair=[{8:'B',12:'D',6:'P',3:'H'}[x] for x in p.get('arrivals',[])]
- labels=[['Mud Dogs   /   ObiWan Jacoby + retriever   /   The Chili Cheesers','El Niño   /   The LLC   /   Red Leopards','Seven Deadly Chins   /   D0nkey K0ng   /   two chair widths'],['Babb   /   damp cord on paper','Zeek   /   Babb   /   Wilson Look','Two entries   /   identical legs   /   no settlement'],p['cast'][-2:]+['Eight regulars   /   two arrivals   /   no finalists']][b]
+ labels=[['Mud Dogs   /   ObiWan Jacoby + retriever   /   The Chili Cheesers','El Niño   /   The LLC   /   Red Leopards','Seven Deadly Chins   /   D0nkey K0ng   /   two chair widths'],['Babb   /   four open parlays   /   damp cord','Zeek   /   Babb   /   Wilson Look','Two Heists   /   identical legs   /   no settlement'],p['cast'][-2:]+['Eight regulars   /   two arrivals   /   no finalists']][b]
  out=['<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1640" viewBox="0 0 1600 1640">']
  box(0,0,1600,1640,ink);txt(33,53,f"THE ISLAND NARROWS    /    {p['slot']:02}    /    {p['time']}    /    {p['id']}     •     STAGING STUDY     /     HELD",23,gold);txt(30,120,p['title'],49,bone,True)
  for i in range(3):scene(i)

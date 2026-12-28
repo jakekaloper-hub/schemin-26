@@ -62,3 +62,11 @@ for i,(a,b,c) in enumerate(zip(narrative,physical,optics),1):
  k=next(v for v in m if m[v]['position']==i)
  table.append(f"|{i:03}|{m[k]['family']}|{a}|{b}|{c}|{(a+b+c)/3:.2f}|")
 P('scores.md').write_text('# Summit regrade · preproduction only\n\nThree parallel AI reviews covering twelve disciplines. The reference was a reduced contact sheet of nine Week 10 PNGs. Narrative covers performance, staging, sound and rhythm. Physical design covers morphology, costume, pose and set. Environment and camera covers framing, environment, color and atmosphere. Each group provides one conservative position score across alternatives, weighted equally. These are judgments of source readiness. No final image score. Nine is the target for each position. The older twelve-column grades in PNG_REVIEW.md use a different grouping and must not be compared as a direct change in mean.\n\n'+'\n'.join(table)+'\n\nMeans · '+', '.join(f'{z:.2f}' for z in results)+f'. Overall {st.mean(results):.2f}/10.\n')
+for seq in d['paths'].values():
+ a,b,c,e=[pages[seq[i-1]]['exact_static_copy'] for i in (4,15,26,28)]
+ assert 'house lost' in a[2] and 'BROCK PURDY UNDER 20.0' in a
+ assert 'Parlay graveyard' in str(b) and '310.37' in b[-1] and '311½' in b[-1]
+ assert 'By how many?' in str(c) and 'cord go slack' in str(e)
+ assert 'Merry Christmas, boys.' in e[-1] and 'shades down' not in str(e)
+assert 'four-open-parlays' in P('boards/LB-B.svg').read_text()
+print('Beach continuity passed across all four routes')

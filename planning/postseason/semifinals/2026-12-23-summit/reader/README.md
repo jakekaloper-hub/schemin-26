@@ -67,7 +67,7 @@ The Inklings pass carries one joke through three cuts. A shortage of chairs beco
 |Camera|Low wide to hand detail to profile. Follow paper to cloth into the Grove. Reverse the morning view for the welcome.|
 |VFX and pipeline|Bake occlusion beneath feet and furniture. Preserve weave, wet grain, fur and feather edges. Hold native likeness and phone proof.|
 |Color finishing|Silver morning fill from the water. Warm reflected wood under the ledger at 14:55. Indigo shadows under the seats by 16:30. Avoid global glow.|
-|Editorial rhythm|Hold the pause before “Which time?” Reprise the cord after Ten Out, Two In. Cut from the chairs to two bare championship rails.|
+|Editorial rhythm|Hold the pause before “That’s your end.” Reprise the cord after Ten Out, Two In. Cut from the chairs to two bare championship rails.|
 |Sound and motion|Towel snap, pencil scratch, chair feet scraping boards. Convey each through the physical gesture. No audio track.|
 
 **Check-in continuity.** Shoreward reception, security and lodge check-in remain separate permissions. P028 cuts to the first encounter after both clearances. Ten eligible teams do not establish ten physical admissions. No transit time or travel route is asserted. Hold when evidence is absent. Refresh Flaim and EdgeOS before Fact Lock.
@@ -194,15 +194,15 @@ Continuity out: Four pristine characters ready independently.
 
 **Production hold · 10:05 · Requires eight spectator admissions and terrace clearance. Fictional morning intercut.**
 
-Wilson Look had eighteen bets in his book. The last line read
+Last week the house lost. Wilson Look opened a fresh page. Eighteen bets. The last one read
 
 BROCK PURDY UNDER 20.0
 
-Babb was measuring the same two bocce balls for the third time.
+Babb measured the same two balls a third time.
 
 “We’re short two chairs,” Whipple said.
 
-Jake counted again. Eight of them. Eight places.
+Jake counted. Eight men. Eight chairs.
 
 “Ben, we’ve got enough.”
 
@@ -625,9 +625,9 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 [LB-B · drawing](boards/LB-B.svg)
 
-*Sunday rehearsal · nonprinting · Hold the cord over both Heists. The 311.05 projection sits 0.45 below 311½. Do not underline a winning side.*
+*Sunday rehearsal · nonprinting · At 20:40 CT the projected total had fallen from 325.26 to 310.37, only 1.13 below 311½. Actual combined score 260.26. Both favorites covering and Purdy under could erase last week’s loss on either side of the total. No settlement marks.*
 
-*Nonprinting direction · Read both entries along the string. Put the punch line beneath the insert, then match the diagonal to the Grove standard.*
+*Nonprinting direction · Read both entries along the string. Show four open slips. The line stays fixed as the forecast falls. Hold on the pencil before cutting to the Grove seam.*
 
 [Portrait study](portrait/LB-B.svg) · [Performance and continuity](DIRECTION.md#lb-b)
 
@@ -635,23 +635,23 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 **Production hold · 14:55 · Tavern access, preceding Crown result and market recheck. Retrospective dialogue only. Do not infer when the prices were set or why they differ.**
 
-Babb ran his bocce cord down the page. THE LOOK BOOK HEIST appeared twice.
+Four parlays. All four trailing. Two Heists, same picks, different prices.
 
-Pitts +22½. Duckhook to win. Crown over 311½.
+“Parlay graveyard,” Zeek said.
 
-“Same picks. Two prices?”
+“Both favorites cover, Purdy stays under, you could get last week back.”
 
-“How far was that ball?” Look asked.
+“Then why’s your hand shaking?” Babb asked.
 
-“Which time?”
+“That’s your end,” Look said.
 
-8:34 PM CT · Crown projection 311.05
+8:40 PM CT · Crown projected 310.37 · Line 311½
 
 ![Blocking study](boards/LB-B.svg)
 
-- LB-BA — 65 mm from table height in the common tavern. Follow the damp cord past Babb’s rolled cuff to the paper ledger. A cold window stripe catches the wet fibers.
-- LB-BB — 35 mm unobstructed side master. Look plants four hooves and pins the string with one finger. Babb keeps his end. Zeek, who went out to Hollingshead, tilts his shades down.
-- LB-BC — 85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heist entries. Show the shared legs once. Mark the two price cells with unequal ticks. Conceal identities and amounts. Match the cord to the standard’s seam.
+- LB-BA — 65 mm from table height in the common tavern. Follow the damp cord past Babb’s cuff to four open parlay slips fanned beneath the ledger. A cold window stripe catches the wet fibers.
+- LB-BB — 35 mm unobstructed side master. Look plants four hooves and pins the string with one finger. Pencil in the other hand, tip clear. Babb keeps his end. Zeek, who went out to Hollingshead, tilts his shades down.
+- LB-BC — 85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heists. Set the 20:40 CT projection in editorial type outside the ledger. Show the shared legs once. Mark the two price cells with unequal ticks. Conceal identities and amounts. Match the cord to the standard’s seam.
 
 ## P016 · The Stolen Christmas Standard
 
@@ -1022,19 +1022,19 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 
 [R2-P024 · drawing](boards/R2-P024.svg)
 
-*Sunday rehearsal · nonprinting · Return to Look’s hovering pencil. The spread, total and straight winner are three different questions.*
+*Sunday rehearsal · nonprinting · Return to Look’s hovering pencil. Give the pause to Babb. The spread, total and straight winner are three different questions.*
 
-*Nonprinting direction · Keep the Beach voice in narration over the separate official record. The official score settles advancement. A spread still needs the margin. No payout implied.*
+*Nonprinting direction · Keep the Beach voice in narration over the separate official record. The official score settles advancement. Together means the total. Apart means the margin. No payout implied.*
 
 [Portrait study](portrait/R2-P024.svg) · [Performance and continuity](DIRECTION.md#r2-p024)
 
 *PNG composition · 16:15 · Gallery gestures and canopy reactions use distinct backgrounds. Cut to the official record. Set the Beach question as narration outside that record. No communications device.*
 
-In the gallery they argued about the putter. Under the trees they argued about the plunger.
-
-Somebody at the Beach called out the winners. Wilson Look kept his pencil in the air.
+Somebody called the winners down to the Beach. Look kept his pencil in the air.
 
 “By how many?”
+
+Babb sighed. “You want the difference or the total?” Look held up two fingers.
 
 **Hold until both certified results.**
 
@@ -1066,7 +1066,7 @@ At Losers Beach you could get a towel, a chair and advice from every man who’d
 
 [LB-C-W8-W3 · drawing](boards/LB-C-W8-W3.svg)
 
-*Sunday rehearsal · nonprinting · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Pitts leaves the 22½ unchallenged.*
+*Sunday rehearsal · nonprinting · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Pitts leaves the 22½ unchallenged.*
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
 
@@ -1082,7 +1082,7 @@ Duckhook stopped at the first chair and read the slope of the deck all the way d
 
 One of Pitts’s heads studied the jack. The other two turned to Babb. “Who’s winning?”
 
-Look closed the book. “Ask me something easy.”
+Look shut the book. “Depends who’s measuring.” Babb let the cord go slack.
 
 Whipple slid the two chairs together. “Merry Christmas, boys.”
 
@@ -1090,13 +1090,13 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 - LB-C-W8-W3A — 50 mm after separate shore reception and check-in. White duck in bucket hat, orange bill low over the holly towel. Follow his sightline along the boards. Ball marker stays with him.
 - LB-C-W8-W3B — 40 mm after the other check-in. Pitts holds the rock parasol with one hand. Three distinct necks on one torso above emerald suncloth, two arms and two human-shaped legs.
-- LB-C-W8-W3C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb measures again. The other five lean in. Cut on the two chair backs to the championship rails.
+- LB-C-W8-W3C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb lets the cord fall slack beside the jack. The other five lean in. Cut on the two chair backs to the championship rails.
 
 ## P028 · Till Supper
 
 [LB-C-W8-W6 · drawing](boards/LB-C-W8-W6.svg)
 
-*Sunday rehearsal · nonprinting · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Hollingshead tips the shades up. No victory gesture.*
+*Sunday rehearsal · nonprinting · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Hollingshead tips the shades up. No victory gesture.*
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
 
@@ -1110,9 +1110,9 @@ The two who’d lost found Whipple waiting.
 
 Duckhook stopped at the first chair and read the slope of the deck all the way down to the water.
 
-Hollingshead eased his shades down. “Who’s winning?”
+Hollingshead tipped his shades up. “Who’s winning?”
 
-Look closed the book. “Ask me something easy.”
+Look shut the book. “Depends who’s measuring.” Babb let the cord go slack.
 
 Whipple slid the two chairs together. “Merry Christmas, boys.”
 
@@ -1120,13 +1120,13 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 - LB-C-W8-W6A — 50 mm after separate shore reception and check-in. White duck in bucket hat, orange bill low over the holly towel. Follow his sightline along the boards. Ball marker stays with him.
 - LB-C-W8-W6B — 40 mm after the other check-in. Hollingshead tips his shades above the handlebar. Open terry robe, split trunks and tiny gold plunger on the towel.
-- LB-C-W8-W6C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb measures again. The other five lean in. Cut on the two chair backs to the championship rails.
+- LB-C-W8-W6C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb lets the cord fall slack beside the jack. The other five lean in. Cut on the two chair backs to the championship rails.
 
 ## P028 · Till Supper
 
 [LB-C-W12-W3 · drawing](boards/LB-C-W12-W3.svg)
 
-*Sunday rehearsal · nonprinting · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Pitts leaves the 22½ unchallenged.*
+*Sunday rehearsal · nonprinting · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Pitts leaves the 22½ unchallenged.*
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
 
@@ -1142,7 +1142,7 @@ Byars stopped at the first chair. He tucked the belt under his arm to straighten
 
 One of Pitts’s heads studied the jack. The other two turned to Babb. “Who’s winning?”
 
-Look closed the book. “Ask me something easy.”
+Look shut the book. “Depends who’s measuring.” Babb let the cord go slack.
 
 Whipple slid the two chairs together. “Merry Christmas, boys.”
 
@@ -1150,13 +1150,13 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 - LB-C-W12-W3A — 50 mm after separate shore reception and check-in. Byars in gold-edged black hood, eyes gold. Keep the belt in his custody, the burger towel on his own chair. Leave the second seat free.
 - LB-C-W12-W3B — 40 mm after the other check-in. Pitts holds the rock parasol with one hand. Three distinct necks on one torso above emerald suncloth, two arms and two human-shaped legs.
-- LB-C-W12-W3C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb measures again. The other five lean in. Cut on the two chair backs to the championship rails.
+- LB-C-W12-W3C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb lets the cord fall slack beside the jack. The other five lean in. Cut on the two chair backs to the championship rails.
 
 ## P028 · Till Supper
 
 [LB-C-W12-W6 · drawing](boards/LB-C-W12-W6.svg)
 
-*Sunday rehearsal · nonprinting · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Hollingshead tips the shades up. No victory gesture.*
+*Sunday rehearsal · nonprinting · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Hollingshead tips the shades up. No victory gesture.*
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
 
@@ -1170,9 +1170,9 @@ The two who’d lost found Whipple waiting.
 
 Byars stopped at the first chair. He tucked the belt under his arm to straighten the towel.
 
-Hollingshead eased his shades down. “Who’s winning?”
+Hollingshead tipped his shades up. “Who’s winning?”
 
-Look closed the book. “Ask me something easy.”
+Look shut the book. “Depends who’s measuring.” Babb let the cord go slack.
 
 Whipple slid the two chairs together. “Merry Christmas, boys.”
 
@@ -1180,7 +1180,7 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 - LB-C-W12-W6A — 50 mm after separate shore reception and check-in. Byars in gold-edged black hood, eyes gold. Keep the belt in his custody, the burger towel on his own chair. Leave the second seat free.
 - LB-C-W12-W6B — 40 mm after the other check-in. Hollingshead tips his shades above the handlebar. Open terry robe, split trunks and tiny gold plunger on the towel.
-- LB-C-W12-W6C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb measures again. The other five lean in. Cut on the two chair backs to the championship rails.
+- LB-C-W12-W6C — 28 mm reverse of the morning. Both newcomers remain standing at the two seats. Whipple slides the chairs in. Look shuts the ledger under one palm. Babb lets the cord fall slack beside the jack. The other five lean in. Cut on the two chair backs to the championship rails.
 
 ## P029 · The Final Two
 

@@ -485,13 +485,13 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P015 · The Look Book · 14:55 · Evidence** · [Portrait](portrait/LB-B.svg) · [Shots](boards/LB-B.svg)
 
-**Sunday rehearsal** · Hold the cord over both Heists. The 311.05 projection sits 0.45 below 311½. Do not underline a winning side.
+**Sunday rehearsal** · At 20:40 CT the projected total had fallen from 325.26 to 310.37, only 1.13 below 311½. Actual combined score 260.26. Both favorites covering and Purdy under could erase last week’s loss on either side of the total. No settlement marks.
 
 **Acting** · Look pins cord with one finger, Babb keeps other end, Zeek tilts shades; hold eye contact.
 
-**Physical sound cue** · Pencil or paper scrape, damp cord, pause before Which time.
+**Physical sound cue** · Paper scrape, taut cord, a pause before Look turns the joke back on Babb.
 
-**Silent intent** · The same listed picks have different prices, with no asserted explanation.
+**Silent intent** · Four struggling tickets. The house could recover. The pencil never touches paper.
 
 **Page turn** · Verified two price fields legible; match cord diagonal to standard seam.
 
@@ -505,7 +505,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Wardrobe** · Babb same rolled linen/tortoiseshell shades, Look clipped red/gold cape towel, visor, one black gorilla body/two arms on four equine legs/hooves; Zeek olive shirt/red lining/amber shades, claws and rosettes. Preserve damp cuffs from LB-A only.
 
-**Props** · Damp measuring cord carried into common tavern; Babb holds one end, Look pins taut cord with one attached finger, Zeek adjusts glasses with claws; paper ledger and two identical Heist entries with shared legs shown once. No bettor names, prices, cash, settlement, device, fresh lines or live feed.
+**Props** · Damp measuring cord carried into common tavern; Babb holds one end, Look pins taut cord with one attached finger, Zeek adjusts glasses with claws; four open parlay slips, raised pencil and two differently priced Heists with shared legs shown once. No bettor names, prices, cash, settlement, device, fresh lines or live feed.
 
 **Position and contact** · BA 65mm close table with cuff/cord, mark moisture/light; BB 35mm side master, four DK hooves grounded, fingertip contacts cord actual surface and Babb's other end traceable; Zeek identifies without posture distortion. BC 85mm overhead ledger cropped appropriately; match cord with later cloth seam, not route or physics.
 
@@ -875,7 +875,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P026 · The Christmas Silence · 16:15 · Aftermath** · [Portrait](portrait/R2-P024.svg) · [Shots](boards/R2-P024.svg)
 
-**Sunday rehearsal** · Return to Look’s hovering pencil. The spread, total and straight winner are three different questions.
+**Sunday rehearsal** · Return to Look’s hovering pencil. Give the pause to Babb. The spread, total and straight winner are three different questions.
 
 **Acting** · Gallery disputants point toward separate courts; Look remains only in detached narration.
 
@@ -935,7 +935,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W8-W3.svg) · [Shots](boards/LB-C-W8-W3.svg)
 
-**Sunday rehearsal** · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Pitts leaves the 22½ unchallenged.
+**Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Pitts leaves the 22½ unchallenged.
 
 **Acting** · Duckhook studies the deck slope; Pitts divides three head eyelines; Whipple makes room.
 
@@ -957,7 +957,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Props** · Striped towel for retriever; Mud's swamp-green gear tote; Chili's pepper-patch cooler; Niño's cloud-striped boogie board; LLC company chair sling; Red claw-marked paddle cover; Chins hockey-mask chair towel; DK embroidered saddle cooler. One existing emblem per practical item; no owner preference asserted. Repeat base items; add plausible sand/dampness. Arrival A: own towel/marker remain with him. Arrival B: rock-patterned parasol anchored in a single hand, not floating. C: Whipple slides two chairs with hands contacting chair backs; Look closes ledger with attached palm; Babb and Zeek retain cord continuity. No arena weapons in beach frame, no substitution of belt.
 
-**Position and contact** · LB-C-W8-W3A 50mm after separate shore reception and check-in: Duckhook waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Pitts, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb repeats measuring action, no crowded hand clones. Cut two chair backs to abstract bracket rails.
+**Position and contact** · LB-C-W8-W3A 50mm after separate shore reception and check-in: Duckhook waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Pitts, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb releases tension on the measuring cord, no crowded hand clones. Cut two chair backs to abstract bracket rails.
 
 **Witnesses** · Exactly eight regular owner IDs plus ONLY Duckhook and Pitts after their defeats are certified AND admission/check-in separately established; other two finalists absent. If unresolved or route/arrival not approved, HOLD the LB-C image, use no inferred arrival. No direct broadcast or on-site arena access.
 
@@ -965,7 +965,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W8-W6.svg) · [Shots](boards/LB-C-W8-W6.svg)
 
-**Sunday rehearsal** · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Hollingshead tips the shades up. No victory gesture.
+**Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Hollingshead tips the shades up. No victory gesture.
 
 **Acting** · Duckhook reads the slope; Hollingshead tips his shades up above the handlebar; Whipple slides seats.
 
@@ -987,7 +987,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Props** · Striped towel for retriever; Mud's swamp-green gear tote; Chili's pepper-patch cooler; Niño's cloud-striped boogie board; LLC company chair sling; Red claw-marked paddle cover; Chins hockey-mask chair towel; DK embroidered saddle cooler. One existing emblem per practical item; no owner preference asserted. Repeat base items; add plausible sand/dampness. Arrival A: own towel/marker remain with him. Arrival B: gold plunger crest towel and single free hand tips shades. C: Whipple slides two chairs with hands contacting chair backs; Look closes ledger with attached palm; Babb and Zeek retain cord continuity. No arena weapons in beach frame, no substitution of belt.
 
-**Position and contact** · LB-C-W8-W6A 50mm after separate shore reception and check-in: Duckhook waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Hollingshead, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb repeats measuring action, no crowded hand clones. Cut two chair backs to abstract bracket rails.
+**Position and contact** · LB-C-W8-W6A 50mm after separate shore reception and check-in: Duckhook waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Hollingshead, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb releases tension on the measuring cord, no crowded hand clones. Cut two chair backs to abstract bracket rails.
 
 **Witnesses** · Exactly eight regular owner IDs plus ONLY Duckhook and Hollingshead after their defeats are certified AND admission/check-in separately established; other two finalists absent. If unresolved or route/arrival not approved, HOLD the LB-C image, use no inferred arrival. No direct broadcast or on-site arena access.
 
@@ -995,7 +995,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W12-W3.svg) · [Shots](boards/LB-C-W12-W3.svg)
 
-**Sunday rehearsal** · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Pitts leaves the 22½ unchallenged.
+**Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Pitts leaves the 22½ unchallenged.
 
 **Acting** · Byars secures the belt under one arm; Pitts divides eyelines; Whipple seats neither forcibly.
 
@@ -1017,7 +1017,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Props** · Striped towel for retriever; Mud's swamp-green gear tote; Chili's pepper-patch cooler; Niño's cloud-striped boogie board; LLC company chair sling; Red claw-marked paddle cover; Chins hockey-mask chair towel; DK embroidered saddle cooler. One existing emblem per practical item; no owner preference asserted. Repeat base items; add plausible sand/dampness. Arrival A: belt secure and personal burger-tray towel on chair. Arrival B: rock-patterned parasol anchored in a single hand, not floating. C: Whipple slides two chairs with hands contacting chair backs; Look closes ledger with attached palm; Babb and Zeek retain cord continuity. No arena weapons in beach frame, no substitution of belt.
 
-**Position and contact** · LB-C-W12-W3A 50mm after separate shore reception and check-in: Byars waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Pitts, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb repeats measuring action, no crowded hand clones. Cut two chair backs to abstract bracket rails.
+**Position and contact** · LB-C-W12-W3A 50mm after separate shore reception and check-in: Byars waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Pitts, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb releases tension on the measuring cord, no crowded hand clones. Cut two chair backs to abstract bracket rails.
 
 **Witnesses** · Exactly eight regular owner IDs plus ONLY Byars and Pitts after their defeats are certified AND admission/check-in separately established; other two finalists absent. If unresolved or route/arrival not approved, HOLD the LB-C image, use no inferred arrival. No direct broadcast or on-site arena access.
 
@@ -1025,7 +1025,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W12-W6.svg) · [Shots](boards/LB-C-W12-W6.svg)
 
-**Sunday rehearsal** · Seat only the two certified arrivals. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Hollingshead tips the shades up. No victory gesture.
+**Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Hollingshead tips the shades up. No victory gesture.
 
 **Acting** · Byars straightens his towel without surrendering belt; Hollingshead lifts shades; Whipple welcomes.
 
@@ -1047,7 +1047,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Props** · Striped towel for retriever; Mud's swamp-green gear tote; Chili's pepper-patch cooler; Niño's cloud-striped boogie board; LLC company chair sling; Red claw-marked paddle cover; Chins hockey-mask chair towel; DK embroidered saddle cooler. One existing emblem per practical item; no owner preference asserted. Repeat base items; add plausible sand/dampness. Arrival A: belt secure and personal burger-tray towel on chair. Arrival B: gold plunger crest towel and single free hand tips shades. C: Whipple slides two chairs with hands contacting chair backs; Look closes ledger with attached palm; Babb and Zeek retain cord continuity. No arena weapons in beach frame, no substitution of belt.
 
-**Position and contact** · LB-C-W12-W6A 50mm after separate shore reception and check-in: Byars waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Hollingshead, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb repeats measuring action, no crowded hand clones. Cut two chair backs to abstract bracket rails.
+**Position and contact** · LB-C-W12-W6A 50mm after separate shore reception and check-in: Byars waits beside assigned seat, no transfer of venue route implied. B 40mm after separately verified check-in: Hollingshead, identifiable full anatomy, appropriate personal item. C 28mm reverse morning terrace, both newcomers stand with feet visible at two distinct chairs; eight regulars visible, DK four hooves grounded and Mud four paws, Jake separate retriever; Babb releases tension on the measuring cord, no crowded hand clones. Cut two chair backs to abstract bracket rails.
 
 **Witnesses** · Exactly eight regular owner IDs plus ONLY Byars and Hollingshead after their defeats are certified AND admission/check-in separately established; other two finalists absent. If unresolved or route/arrival not approved, HOLD the LB-C image, use no inferred arrival. No direct broadcast or on-site arena access.
 
