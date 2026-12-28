@@ -171,7 +171,7 @@ def scene(i):
   if i==0:
    actor('M',146,353,1.18);actor('J',425,305,1.23,-1);actor('R',603,368,.88,-1);actor('C',872,323,1.14,-1);dot(302,353,9,bone);dot(821,341,16,red)
   if i==1:
-   actor('E',138,320,1.28);actor('L',360,353,1.48);actor('Z',861,353,1.48,-1);line(470,209,752,209,gold,4)
+   actor('E',138,320,1.28);actor('L',360,353,1.48);actor('Z',861,353,1.48,-1);line(470,209,752,209,gold,7)
   if i==2:actor('W',181,348,1.46);actor('K',485,356,1.32,-1);path("M676 322V346H781V322M796 322V346H901V322","none",gold,5)
  elif b==1:
   if i==0:
@@ -190,10 +190,10 @@ def scene(i):
    path('M401 137q27 -18 51 0M392 125q36 -24 68 0M422 255q29 17 49 -8','none',ice,4)
    end()
   if i==1:
-   actor('Z',101,277,1);actor('L',260,361,1.29);actor('K',702,365,1.35,-1)
+   actor('Z',101,277,1);actor('L',260,361,1.29);actor('K',702,358,1.28,-1)
    box(328,235,307,16,'#80583c');line(353,235,584,235,gold,5);dot(532,235,6,ink);dot(355,235,7,tan)
   if i==2:
-   box(108,44,804,320,bone);txt(145,99,'THE LOOK BOOK HEIST',30,ink,True);txt(145,152,'THE LOOK BOOK HEIST',30,ink,True);line(140,172,874,172,gold,6);txt(693,99,'PRICE A',24,ink);txt(693,152,'PRICE B',24,ink);line(816,89,867,89,red,5);line(816,141,849,141,red,5)
+   box(108,44,804,320,bone);txt(145,99,'THE LOOK BOOK HEIST',30,ink,True);txt(145,152,'THE LOOK BOOK HEIST',30,ink,True);line(140,172,874,172,gold,6);line(725,89,867,89,red,7);line(725,141,834,141,red,7)
    txt(144,219,'Three Dreaded Snake +22.5',32,ink);txt(144,270,'Dr. Duckhook to win',32,ink);txt(144,323,'Duckhook / HMB   ·   Over 311.5',32,ink)
  else:
   if i<2:
@@ -205,11 +205,11 @@ def scene(i):
     end()
    actor(pair[i],(427 if pair[i]=='B' else 392) if not i else 703,350,1.15 if pair[i]=='P' else 1.6,1 if not i else -1,7 if not i else 0)
   else:
-   for j,k in enumerate('JMCE LZ'.replace(' ','')):actor(k,[62,204,332,456,575,688][j],200,.77,1 if j<3 else -1,9)
+   for j,k in enumerate('JMCE LZ'.replace(' ','')):actor(k,[62,204,332,456,575,688][j],200,.77,1 if j<3 else -1,[9,0,-6,12,3,-9][j])
    box(739,121,74,14,ink);line(739,135,813,135,gold,3)
-   actor('K',869,201,.74,-1,12);actor('W',489,308,.84,-1,0)
+   actor('K',915,170,.66,-1,12);actor('W',489,308,.84,-1,0)
    actor(pair[0],147,361,1.15);actor(pair[1],855 if pair[1]=='P' else 792,361,1.0,-1)
-   chair(396);chair(511);actor('R',284,348,.62,-1)
+   chair(396);chair(511);actor('R',316,348,.62,-1)
    if pair[0]=='B':
     group('tray-towel')
     path('M385 248H433V278H390Z',bone,ink,2)

@@ -1,5 +1,5 @@
 # Director’s book · The Island Narrows
-One reader. Each study ID retains its original source number. Positions control order. [Review](SUMMIT.md) · [Reader](README.md) · [Light](lighting.md) · [Continuity](continuity.md) · [Inklings](ending.md).
+One reader. Each study ID retains its original source number. Positions control order. [Review](REGRADE.md) · [Reader](README.md) · [Light](light.json) · [Continuity](continuity.json) · [Inklings](ink.md).
 
 ## R2-P001
 
@@ -275,7 +275,7 @@ One reader. Each study ID retains its original source number. Positions control 
 - R2-008B — Byars meets the shaft early. Duckhook slides his lower glove up the grip and lets the pressure turn him.
 - R2-008C — Register Byars yielding one boot length against the joint. Cut to the abrasion on the glove that shifted.
 
-**Sunday rehearsal** · Cut from Shakir’s 24.30 to Duckhook’s planted foot. Let the retreat occupy one stair only.
+**Sunday rehearsal** · Cut from Shakir’s 24.30 to Duckhook’s planted foot. Measure the retreat against the flat landing seam. No contact on steps.
 
 **Acting** · Byars makes measured backward step; Duckhook checks his glove and earns space.
 
@@ -452,7 +452,7 @@ One reader. Each study ID retains its original source number. Positions control 
 **Combat rehearsal**
 
 - R2-012W12A — Repeat the crest framing. Duckhook takes the vacant center first. The brim stays tilted as Byars raises steel.
-- R2-012W12B — Keep Duckhook’s footing and the boundary visible through Byars’ kneel. Let the sword go only after his knee settles.
+- R2-012W12B — Byars kneels inside the frame. Duckhook slides his other glove onto the putter as the sword settles.
 - R2-012W12C — Confirm Duckhook inside the crest boundary. Wait for Byars’ nod, then give Duckhook four tenths before he points.
 
 **Sunday rehearsal** · Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Let the nod precede the laugh. Point at Byars, never at the jersey.
@@ -806,7 +806,7 @@ One reader. Each study ID retains its original source number. Positions control 
 **Combat rehearsal**
 
 - R2-020A — Follow the separate entries into the clearing. Hold the standard beyond them until both sets of boots clear transit.
-- R2-020B — The parry closes the short approach. Keep the marker visible between elbows so the lost route reads immediately.
+- R2-020B — The parry closes the short approach. Keep the cloth beyond the right shoulder and the blocked route visible below it.
 - R2-020C — Catch the shoulder recoil in one wide frame. The marker reappears between two empty stretches of earth.
 
 **Sunday rehearsal** · Pitts gained 1.10 between the 20:31 and 20:34 reads. Let him take up slack. Do not attribute the gain to a specific play.
@@ -991,7 +991,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Sunday rehearsal** · Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.
 
-**Acting** · Pitts holds marker with one body; Hollingshead retains plunger and lifts chin in recovery.
+**Acting** · Pitts holds marker with one body; the plunger rests within reach while Hollingshead lifts his chin.
 
 **Physical sound cue** · One rustle of cloth, rest still.
 

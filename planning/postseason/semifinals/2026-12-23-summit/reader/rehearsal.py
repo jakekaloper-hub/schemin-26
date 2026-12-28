@@ -77,7 +77,7 @@ def textblock(a,y):
   out.append(f'<text x="68" y="{y+size}" font-family="{face}" font-size="{size}" fill="{c}">{html.escape(t)}</text>')
   y+=step
  return y
-deck=['# Director’s book · The Island Narrows','One reader. Each study ID retains its original source number. Positions control order. [Review](SUMMIT.md) · [Reader](README.md) · [Light](lighting.md) · [Continuity](continuity.md) · [Inklings](ending.md).','']
+deck=['# Director’s book · The Island Narrows','One reader. Each study ID retains its original source number. Positions control order. [Review](REGRADE.md) · [Reader](README.md) · [Light](light.json) · [Continuity](continuity.json) · [Inklings](ink.md).','']
 for id,p in pages.items():
  n=p['slot'];family=next(k for k in fam if n in fam[k])
  l=light[id];c=ct[id];v=perf[id];pal=l['palette']
@@ -99,7 +99,10 @@ for id,p in pages.items():
  gold='#f0c784';fg='#f8f3e6'
  cp=p['exact_static_copy']
  head=[block(cp[0],'DejaVu Sans',32,50,gold),block(cp[1],'Playfair Display',68 if n!=1 else 89,87 if n!=1 else 112,fg)]
+ if n==30:head=head[:1]
  body=[block(t,'Merriweather',44,58,gold if (t.startswith(('“','20','#','BROCK','FINAL','REGULAR')) or ' · ' in t) else fg) for t in cp[2:]]
+ if n==9:
+  body[-2:]=[([t.split(' · ')[0],t.split(' · ')[1]],'DejaVu Sans',40,53,gold) for t in cp[-2:]]
  if n==15:
   line,trend,kind=cp[-1].split(' · ')
   body[-1]=([line+' · '+kind,trend],'DejaVu Sans',40,54,gold)
@@ -134,16 +137,17 @@ for id,p in pages.items():
   if n in (11,12,13,21,23,24,30):
    sizes=[.39,.27,.34] if n in (11,12,16,21,23) else [.265,.285,.45]
    if n==30:sizes=[.33,.44,.23]
+   if n==24:sizes=[.32,.30,.38]
    a,b=[int(free*t) for t in sizes[:2]]
    pics([0],a);pics([1],b);copy(body[:1]);pics([2],free-a-b);copy(body[1:])
   elif n==3:
-   pics([0],380);copy(body);pics([1],(free-380)//2);pics([2],free-380-(free-380)//2)
+   pics([0],376);copy(body);pics([1],(free-376)//2);pics([2],free-376-(free-376)//2)
   elif n in (5,17):
    # Receipts lead. Keep the full master next and use the lower return for the closing image.
-   h=460 if n==5 else 510
+   h=412 if n==5 else 462
    pics([0],h)
    if n==5:
-    pics([1],free-h-290);copy(body[:1]);pics([2],290);copy(body[1:])
+    pics([1],free-h-330);copy(body[:1]);pics([2],330);copy(body[1:])
    else:
     pics([1],(free-h)//2);copy(body);pics([2],free-h-(free-h)//2)
   elif n in (9,14,25):

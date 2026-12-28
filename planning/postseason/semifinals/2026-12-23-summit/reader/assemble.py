@@ -113,11 +113,11 @@ for c,g in itertools.product([8,12],[3,6]):
  paths[f'W{c}-W{g}']=[p['id'] for p in pages if take(p)]
 save('contract.json',dict(edition='The Island Narrows',week=16,season=2026,reader_count=30,treatment_count=len(pages),parent_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),gate_states={**base['gate_states'],'challenge_shortlist_review':'COMMISSIONER_APPROVED_WEEK_16_2_FICTION_ONLY','editorial_venue_context':'DRAFT_CONTEXT_ONLY'},selection=None,render_authorized=False,release_eligible=False,paths=paths,pages=pages))
 md=['''# The Island Narrows · Round 2 Playoffs
-[Combat rehearsal](COMBAT.md) · [Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Independent regrade](REGRADE.md) · [Combat rehearsal](COMBAT.md) · [Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
-[Advanced summit and 30-position review](SUMMIT.md) · [All 37 rehearsal sheets](DIRECTION.md) · [Silhouette test](isolation.svg)
+[All 37 rehearsal sheets](DIRECTION.md) · [Silhouette test](isolation.svg)
 
 **Week 16.2 · single 30-folio production manuscript and cinematic drawing index · 27 December 2026**
 
@@ -178,7 +178,7 @@ for p in pages:
   md.append('\n'.join('- '+q['beat_id']+' — '+q['direction'] for q in p['shots']))
  elif 'source_slot' in p:
   s=old.split('## '+id+' — ')[1].split('\n',1)[1].split('\n## ')[0]
-  if 'editorial_only' in p:
+  if 'editorial_only' in p or p['slot'] in (2,3):
    old16=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
    for i in range(2,len(p['exact_static_copy'])):s=s.replace(old16['exact_static_copy'][i],p['exact_static_copy'][i])
    s=re.sub(r'\*Copyfit:.*?\*', '*Revised copy measured in the current portrait study. Final artwork proof held.*',s)

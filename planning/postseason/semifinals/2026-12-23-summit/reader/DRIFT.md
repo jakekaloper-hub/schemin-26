@@ -1,3 +1,5 @@
+> Historical checkpoint. [Current independent review and outstanding holds](REGRADE.md)
+
 # The Island Narrows • Week 16.2 corrective review
 
 [Current Week 16.2 authorization](AUTHORITY.md) supersedes earlier editorial holds for the two fictional challenges only.

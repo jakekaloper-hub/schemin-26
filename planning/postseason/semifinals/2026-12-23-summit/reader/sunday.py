@@ -17,7 +17,7 @@ Match the upright 1 on the jersey to the ticket rule. Purdy’s 42.86 then and 2
 Use the backward glance as a mistake. Byars still has Smith-Njigba’s 28.30 behind the swing. The blade has consequences.
 Richardson’s 19.42 against 2.84 gives the putter credibility. Catch the blade on the shaft, then let the wrists give.
 Hold the shoulder contact. Smith-Njigba and Hubbard combine for 49.70. Give Byars enough purchase to move both bodies.
-Cut from Shakir’s 24.30 to Duckhook’s planted foot. Let the retreat occupy one stair only.
+Cut from Shakir’s 24.30 to Duckhook’s planted foot. Measure the retreat against the flat landing seam. No contact on steps.
 Match knee heights. The older 0.12 and 0.40 belong here. Save the new fraction for Look’s book.
 With Golden 16.50 and Olave 16.90 almost level, build pressure in two near-equal efforts. No extra hit.
 At 12:37 the lead was 16.82. At 20:34 it was 30.58. Widen the interval between breaths and leave the bell alone.

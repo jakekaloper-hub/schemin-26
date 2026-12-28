@@ -1,9 +1,9 @@
 # The Island Narrows · Round 2 Playoffs
-[Combat rehearsal](COMBAT.md) · [Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Independent regrade](REGRADE.md) · [Combat rehearsal](COMBAT.md) · [Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
-[Advanced summit and 30-position review](SUMMIT.md) · [All 37 rehearsal sheets](DIRECTION.md) · [Silhouette test](isolation.svg)
+[All 37 rehearsal sheets](DIRECTION.md) · [Silhouette test](isolation.svg)
 
 **Week 16.2 · single 30-folio production manuscript and cinematic drawing index · 27 December 2026**
 
@@ -117,7 +117,7 @@ Continuity out: Orientation; no outcome implied.
 
 *PNG composition · 09:40 · Let the two reliefs occupy the upper half. Set the seeds on parallel rails below. Preserve full names and equal space for both contenders.*
 
-Five weeks in, Duckhook, Hollingshead and Pitts were all 2–3. The only man with a winning record had lost his first two. By Christmas, Byars had earned a week off and Duckhook had earned another shot at him.
+Five weeks in, Duckhook, Hollingshead and Pitts were all 2–3. Byars had lost his first two and won the next three. By Christmas he’d earned a bye. Duckhook had earned another shot at him.
 
 Across the island, Hollingshead brought seven straight wins into the grove. Pitts brought five. Only one streak could survive Christmas.
 
@@ -129,9 +129,9 @@ Across the island, Hollingshead brought seven straight wins into the grove. Pitt
 - #2 Slob on my Dobb · 10–4
 - #3 Three Dreaded Snake · 8–6
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P002.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -156,7 +156,7 @@ Continuity out: Four seeded contenders known.
 
 *PNG composition · 09:55 · Quarterfinals occupy the lead panel. Match the edge of the receipts to separate equipment details. Do not suggest a shared room.*
 
-The quarterfinals had already dealt with three rather different ideas of invincibility. Duckhook sent the Chins home, Hollingshead disposed of the Red Leopards, and Pitts brought an abrupt end to D0nkey K0ng’s campaign.
+Duckhook sent the Chins to the Beach. Hollingshead sent the Red Leopards. Pitts sent D0nkey K0ng, who took the betting business with him.
 
 Byars had spent the round without lifting a sword. The golfer intended to make up for that.
 
@@ -165,9 +165,9 @@ Byars had spent the round without lifting a sword. The golfer intended to make u
 - Slob on my Dobb 188.04 — Red Leopards 148.40
 - Three Dreaded Snake 139.34 — D0nkey K0ng 104.54
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P003.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -236,7 +236,7 @@ Whipple shook the sand out of his towel. “Till supper.”
 
 *PNG composition · 10:15 · Receipts in three matte lines above the hero approach. Keep a hand wrapped around the timber and a free lane for the club. Red fabric must read against silver stone.*
 
-Purdy put up 41.10 against Duckhook last December. In November he gave Byars 42.86. This Sunday, 2.84.
+A title once turned on 7.43. Last December, 0.40 sent Duckhook home. Purdy put up 41.10 that day, 42.86 for Byars in November and 2.84 this Sunday.
 
 “Purdy crucified me last year,” Duckhook said. “So this year he crucified himself.”
 
@@ -325,7 +325,7 @@ Continuity out: Both upright, sleeve creased. Duckhook now watches Byars.
 
 *PNG composition · 10:23 · Frame the sidestep from the outside hip at 40 mm. Follow the club through open air and land on the new foot position. Leave the caption on still stone.*
 
-Anthony Richardson Sr. gave Duckhook 19.42. Purdy gave Byars 2.84. Byars turned his shoulder to shut the door.
+Anthony Richardson Sr. put up 19.42 for Duckhook. Byars turned his shoulder to shut the door. He’d left the bottom half open.
 
 The second knock landed low against the king’s armored ribs.
 
@@ -387,7 +387,7 @@ Continuity out: Hat askew, cape rumple, earlier scuffs persist.
 
 [R2-P008 · drawing](boards/R2-P008.svg)
 
-*Sunday rehearsal · nonprinting · Cut from Shakir’s 24.30 to Duckhook’s planted foot. Let the retreat occupy one stair only.*
+*Sunday rehearsal · nonprinting · Cut from Shakir’s 24.30 to Duckhook’s planted foot. Measure the retreat against the flat landing seam. No contact on steps.*
 
 [Portrait study](portrait/R2-P008.svg) · [Performance and continuity](DIRECTION.md#r2-p008)
 
@@ -403,7 +403,7 @@ Continuity out: Hat askew, cape rumple, earlier scuffs persist.
 
 Byars had beaten him by 81.09 in November. Over fourteen weeks the difference was only 53.67.
 
-Khalil Shakir gave Duckhook 24.30. The Look Book had asked for six. Byars gave him the length of one boot.
+Khalil Shakir gave Duckhook 24.30. Duckhook was laying six at The Look Book. Byars gave him the length of one boot.
 
 **Typeset factual/title block**
 - His Majesty’s Blood · 2,200.29 regular-season points
@@ -597,7 +597,7 @@ Continuity out: Selected winner upright, loser conscious; all prior wear persist
 <details><summary>Combat rehearsal · nonprinting</summary>
 
 - R2-012W12A — Repeat the crest framing. Duckhook takes the vacant center first. The brim stays tilted as Byars raises steel.
-- R2-012W12B — Keep Duckhook’s footing and the boundary visible through Byars’ kneel. Let the sword go only after his knee settles.
+- R2-012W12B — Byars kneels inside the frame. Duckhook slides his other glove onto the putter as the sword settles.
 - R2-012W12C — Confirm Duckhook inside the crest boundary. Wait for Byars’ nod, then give Duckhook four tenths before he points.
 
 </details>
@@ -773,7 +773,7 @@ Crown 311½ · 8:40 PM CT 310.37 → 9:03 PM CT 319.99 · Projections
 
 A year ago Hollingshead finished 4–10. In 2023 Pitts went 1–13.
 
-The league’s leading scorer turned his golden plunger until the glint went out. Across the clearing, three heads tilted at once.
+Hollingshead tipped the golden plunger into the light. Three heads squinted. “All three of y’all see that?”
 
 **Typeset factual/title block**
 - 2015–2025 · 1 of 11 regular-season points leaders won the championship.
@@ -813,9 +813,9 @@ Continuity out: Both ready and armed at outer court.
 
 *PNG composition · 15:27 · Keep 397.17 and 6.10 in different rows. Let a low eye-line past the markers explain the angle. Keep the public line out of the history strip.*
 
-Hollingshead had 397.17 points on Pitts for the season. In November he had beaten him by 6.10.
+In November, Hollingshead beat Pitts by 6.10. At 9:31 p.m. Central, Pitts trailed by 66.34.
 
-At 9:31 p.m. Central, Pitts trailed by 66.34. The Look Book gave him 22½. Neither map showed the gap inside Hollingshead’s guard.
+“The book gave you twenty-two and a half,” somebody called. “See if the rest are on the back of that map.”
 
 **Typeset factual/title block**
 - 2024 WEEK 3 · Pitts 96.78 — Hollingshead 88.02
@@ -858,7 +858,7 @@ Continuity out: Both approach terrace by own route.
 
 *PNG composition · 15:33 · A 35 mm side master shows the distance between the grips. Push the first shaft contact into the center frame. Keep tips outside the faces.*
 
-Josh Allen had put 34.54 behind a golden plunger. When the shafts met, it rang like a church bell. Nobody in the grove laughed.
+Josh Allen had put 34.54 behind a golden plunger. When the shafts met, it rang like a church bell. From the gallery came a very small “Amen.”
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -932,7 +932,7 @@ Continuity out: Slob knee/hem mud, Pitts upright.
 
 *PNG composition · 15:38 · Start with soil pushed up around the palm. Track the rising shoulder to the scuff in the breastplate. Preserve that scuff through the verdict.*
 
-Sean Tucker gave Hollingshead 25.90. Hollingshead dug his free hand into the wet ground and came up shoulder first. A bright scratch opened in the gold on Pitts’s chest.
+The hand that had celebrated Sean Tucker’s 25.90 came up full of mud. Hollingshead drove his shoulder in. A bright scratch opened in the gold on Pitts’s chest.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -969,7 +969,7 @@ Continuity out: Pitts plate/gauntlet scuffed, Slob mud persists.
 
 *PNG composition · 15:41 · Three reactions in one 45 mm view. Outer heads read the shaft and feet. Center head watches the gap between plunger and feet. Keep two hands and both legs visible.*
 
-Tetairoa McMillan, Allen and Tucker had given Hollingshead 83.14. One head watched the cup. One watched his boots. The middle one watched the gap. That was where the shaft went.
+Tetairoa McMillan, Allen and Tucker had given Hollingshead 83.14. One head watched the cup. One watched his boots. The middle one watched the gap. That was where the trident shaft went.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -999,14 +999,14 @@ Continuity out: Both upright, Slob muddy bare knee/brief edge and Pitts scuff pe
 <details><summary>Combat rehearsal · nonprinting</summary>
 
 - R2-020A — Follow the separate entries into the clearing. Hold the standard beyond them until both sets of boots clear transit.
-- R2-020B — The parry closes the short approach. Keep the marker visible between elbows so the lost route reads immediately.
+- R2-020B — The parry closes the short approach. Keep the cloth beyond the right shoulder and the blocked route visible below it.
 - R2-020C — Catch the shoulder recoil in one wide frame. The marker reappears between two empty stretches of earth.
 
 </details>
 
 *PNG composition · 15:49 · Reopen to a 24 mm clearing view. Show the gap to the fabric before closing the bind. Leave the untouched cloth in sharp silhouette.*
 
-Hollingshead had beaten the Red Leopards two weeks running. Now the Christmas standard hung a hand’s breadth away. He looked up.
+The Christmas standard snapped above his shades. Hollingshead looked up.
 
 Pitts had been waiting for him to look up.
 
@@ -1188,7 +1188,7 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_6**
 
-Hollingshead tipped his chin. In each dark lens Pitts could see a little square of moving cloth. The man who once went 1–13 had another week on the island.
+Hollingshead tipped his chin. A square of cloth moved in each dark lens. The man who once went 1–13 had another week on the island.
 
 Three Dreaded Snake reaches the final.
 
@@ -1226,7 +1226,7 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 
 *PNG composition · 16:15 · Gallery gestures and canopy reactions use distinct backgrounds. Cut to the official record. Set the Beach question as narration outside that record. No communications device.*
 
-Word of both scores reached the Beach. Look kept his pencil in the air.
+The Beach got the names first. Look kept his pencil in the air.
 
 “By how many?”
 
@@ -1390,7 +1390,7 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 Two chairs scraped together on the terrace. On the championship line, the two names stood at opposite ends.
 
-For the first time since draft night, each man had only one lineup left to worry about besides his own.
+By supper the argument was down to one question. Which of these two could they stand to hear from until September?
 
 **Hold until both certified results.**
 
