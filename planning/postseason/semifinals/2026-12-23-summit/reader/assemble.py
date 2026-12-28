@@ -20,7 +20,7 @@ for a in base['pages']:
   add(4,'LB-A','Room for Two','10:05',[
   'Last week the house lost. Wilson Look opened a fresh page. Eighteen bets. The last one read', 'BROCK PURDY UNDER 20.0', 'Babb measured the same two balls a third time.',
   '“We’re short two chairs,” Whipple said.',
-  'Jake counted. Eight men. Eight chairs.',
+  'Jake counted. Eight regulars. Eight chairs.',
   '“Ben, we’ve got enough.”',
   'Whipple shook the sand out of his towel. “Till supper.”'],[
   '28 mm, knee height on the sheltered terrace. Mud Dogs noses the jack. Jake checks the retriever with a striped towel. Pryor guards the red ball with his foot. Keep both dogs separate.',
@@ -35,7 +35,7 @@ for a in base['pages']:
   '“Which time?”'],[
   '65 mm from table height in the common tavern. Follow the damp cord past Babb’s cuff to four open parlay slips fanned beneath the ledger. A cold window stripe catches the wet fibers.',
   '35 mm unobstructed side master. Look plants four hooves and pins the string with one finger. Pencil in the other hand, tip clear. Babb keeps his end. Zeek, who went out to Hollingshead, tilts his shades down.',
-  '85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heists. Set the 20:40 CT projection in editorial type outside the ledger. Show the shared legs once. Mark the two price cells with unequal ticks. Conceal identities and amounts. Match the cord to the standard’s seam.'],[cast[j] for j in (4,7,5)],'Tavern access, preceding Crown result and market recheck. Retrospective dialogue only. Do not infer when the prices were set or why they differ.')
+  '85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heists. Set both 20:40 and 21:03 CT projections in editorial type outside the ledger. Show the shared legs once. Mark the two price cells with unequal ticks. Conceal identities and amounts. Match the cord to the standard’s seam.'],[cast[j] for j in (4,7,5)],'Tavern access, preceding Crown result and market recheck. Retrospective dialogue only. Do not infer when the prices were set or why they differ.')
  if n==25:
   for c,g in itertools.product([8,12],[3,6]):
    l,r=20-c,9-g
@@ -50,13 +50,13 @@ for a in base['pages']:
    pages[-1].update(winners=[c,g],arrivals=[l,r])
 for p in pages:
  if p["slot"]==26:
-  p['exact_static_copy'][2:]=['Somebody called the winners down to the Beach. Look kept his pencil in the air.', '“By how many?”', 'Babb sighed. “You want the difference or the total?” Look held up two fingers.']
+  p['exact_static_copy'][2:]=['Word of both scores reached the Beach. Look kept his pencil in the air.', '“By how many?”', 'Babb sighed. “You want the difference or the total?” Look held up two fingers.']
  if p['slot'] in (4,5,6,15,26,28):
   p['direction_note']={
    4:'The final entry means last in listing order. Use the threshold as a page turn. No bettor identity or bet-placement time.',
    5:'From 20.0 on the previous page to 42.86 in the November recollection to 13 on the jersey. Keep the camera still until the jersey clears the timber. Only the jersey hangs there.',
    6:'The glance back costs him the first move. Hold the blade an inch above the brim. Let “Keep the receipt” land on the recoil. No wager graphic over the fight.',
-   15:'Read both entries along the string. Show four open slips. The line stays fixed as the forecast falls. Hold on the pencil before cutting to the Grove seam.',
+   15:'Read both entries along the string. Show four open slips. Hold 311½ still as the forecast crosses back above it. Hold on the pencil before cutting to the Grove seam.',
    26:'Keep the Beach voice in narration over the separate official record. The official score settles advancement. Together means the total. Apart means the margin. No payout implied.',
    28:'Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.'}[p['slot']]
 import png_review
@@ -91,6 +91,9 @@ import sunday
 sunday.apply(pages)
 import night
 night.apply(pages)
+for p in pages:
+ if p['id']=='R2-P012-W8':
+  p['exact_static_copy']=[line.replace('spent chasing the same man','spent chasing Purdy') for line in p['exact_static_copy']]
 paths={}
 for c,g in itertools.product([8,12],[3,6]):
  def take(p):
@@ -100,7 +103,7 @@ for c,g in itertools.product([8,12],[3,6]):
  paths[f'W{c}-W{g}']=[p['id'] for p in pages if take(p)]
 save('contract.json',dict(edition='The Island Narrows',week=16,season=2026,reader_count=30,treatment_count=len(pages),parent_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),gate_states=base['gate_states'],selection=None,render_authorized=False,release_eligible=False,paths=paths,pages=pages))
 md=['''# The Island Narrows · Round 2 Playoffs
-[Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
@@ -163,7 +166,7 @@ for p in pages:
   md.append('\n'.join('- '+q['beat_id']+' — '+q['direction'] for q in p['shots']))
  elif 'source_slot' in p:
   s=old.split('## '+id+' — ')[1].split('\n',1)[1].split('\n## ')[0]
-  if p['slot'] in (5,6,7,8,9,16,17,18,19,20,21):
+  if p['slot'] in (5,6,7,8,9,13,16,17,18,19,20,21):
    old16=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
    for i in range(2,len(p['exact_static_copy'])):s=s.replace(old16['exact_static_copy'][i],p['exact_static_copy'][i])
    s=re.sub(r'\*Copyfit:.*?\*', '*Revised copy measured in the current portrait study. Final artwork proof held.*',s)

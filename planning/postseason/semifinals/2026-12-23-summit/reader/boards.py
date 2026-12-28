@@ -151,7 +151,7 @@ def actor(k,x,y,z=1,d=1,pose=0):
   if k=='W':dot(76,-76,10,slate);dot(72,-78,2,ink);dot(80,-78,2,ink);end()
  if k=='B':
   group('belt-in-custody','translate(-4 -12) scale(-1 1) rotate(-12 18 -85)' if pose==7 else 'rotate(-12 18 -85)')
-  box(2,-93,42,17,gold);dot(13,-85,7,ink);dot(13,-85,4,gold)
+  box(2,-93,42,17,gold);dot(13,-85,13,ink);dot(13,-85,10,gold)
   end()
  if k=='E':path('M62 -20V-127Q84 -166 106 -127V-20Z','#456984',ice,4);line(64,-75,103,-96,ice,6)
  if k!='K':end()
@@ -209,7 +209,7 @@ def scene(i):
    box(739,121,74,14,ink);line(739,135,813,135,gold,3)
    actor('K',869,201,.74,-1,12);actor('W',489,308,.84,-1,0)
    actor(pair[0],147,361,1.15);actor(pair[1],855 if pair[1]=='P' else 792,361,1.0,-1)
-   chair(396);chair(511)
+   chair(396);chair(511);actor('R',284,348,.62,-1)
    if pair[0]=='B':
     group('tray-towel')
     path('M385 248H433V278H390Z',bone,ink,2)

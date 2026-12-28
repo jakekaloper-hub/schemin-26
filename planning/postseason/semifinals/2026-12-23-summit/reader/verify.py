@@ -30,7 +30,7 @@ def layers(p,i):
 assert sorted(sum([layers(pages['LB-A'],i) for i in range(3)],[]))==sorted('JMRCELZWK')
 assert layers(pages['LB-B'],1)==sorted('ZLK')
 tests={}
-def test(seq,c,g):
+def test(seq,c,g,omit_retriever=False):
  a=[pages[k] for k in seq]
  assert [p['slot'] for p in a]==list(range(1,31))
  assert sum(len(p['shots']) for p in a)==88
@@ -40,13 +40,18 @@ def test(seq,c,g):
  p=a[27]
  assert p['winners']==[c,g] and p['arrivals']==[{8:12,12:8}[c],{3:6,6:3}[g]]
  l,r=[{8:'B',12:'D',3:'H',6:'P'}[i] for i in p['arrivals']]
- assert layers(p,0)==[l] and layers(p,1)==[r] and layers(p,2)==sorted('JMCELZWK'+l+r)
+ group=layers(p,2)
+ if omit_retriever:group.remove('R')
+ assert layers(p,0)==[l] and layers(p,1)==[r] and group==sorted('JMRCELZWK'+l+r)
  assert len(set(p['cast']))==10
  assert a[-1]['id']=='R2-P027'
 assert len(d['paths'])==4
 for key,seq in d['paths'].items():
  c,g=map(int,re.findall(r'\d+',key))
  test(seq,c,g)
+ try:test(seq,c,g,True)
+ except AssertionError:pass
+ else:raise AssertionError('lost retriever accepted')
  clocks=[pages[k]["time"] for k in seq]
  assert clocks==sorted(set(clocks)) and all(pages[k]["png_plan"]["status"]=="HELD" for k in seq)
  for i in [12,13,23,24,27]:
@@ -55,7 +60,7 @@ for key,seq in d['paths'].items():
   try:test(bad,c,g)
   except AssertionError:continue
   raise ValueError('mismatched path accepted')
- tests[key]=dict(positions=30,shots=88,cast=10,arrivals=pages[seq[27]]['cast'][-2:],rejected_swaps=5)
+ tests[key]=dict(positions=30,shots=88,cast=10,companion_retriever=1,missing_retriever_rejected=True,arrivals=pages[seq[27]]['cast'][-2:],rejected_swaps=5)
 P('qa.json').write_text(json.dumps(dict(paths=tests,boards=checks,scope='Source sequence, character layers, SVG text bounds only. Native art, final facts, location and render held.'),indent=2))
 print(tests)
 from PIL import ImageFont

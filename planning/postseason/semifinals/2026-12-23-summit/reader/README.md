@@ -1,5 +1,5 @@
 # The Island Narrows · Round 2 Playoffs
-[Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Previous rehearsal grades](scores.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
@@ -204,7 +204,7 @@ Babb measured the same two balls a third time.
 
 “We’re short two chairs,” Whipple said.
 
-Jake counted. Eight men. Eight chairs.
+Jake counted. Eight regulars. Eight chairs.
 
 “Ben, we’ve got enough.”
 
@@ -491,13 +491,13 @@ Continuity out: Both upright but tired; exact neutral state for either P012 bran
 
 **HELD — CERTIFIED_ESPN_W16_WINNER_8**
 
-The putter came to rest on the stone. Duckhook had survived the ascent, the sword and the indignity of a second December in a row spent chasing the same man. The king still had one contest left to win.
+The putter came to rest on the stone. Duckhook had survived the ascent, the sword and the indignity of a second December in a row spent chasing Purdy. The king still had one contest left to win.
 
 The fourth knock had gone unanswered.
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P012-W8.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -530,9 +530,9 @@ Pointing at Byars, he broke into a laugh.
 
 Dr. Duckhook: “byars got duckhooked”
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P012-W12.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -629,7 +629,7 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 *Sunday rehearsal · nonprinting · At 9:03 PM CT Cam Little had 12.00, up ten since 8:34. Actual total 270.26. Projection 319.99, back above 311½. All four parlays still trailed. Babb’s end shakes. No house settlement.*
 
-*Nonprinting direction · Read both entries along the string. Show four open slips. The line stays fixed as the forecast falls. Hold on the pencil before cutting to the Grove seam.*
+*Nonprinting direction · Read both entries along the string. Show four open slips. Hold 311½ still as the forecast crosses back above it. Hold on the pencil before cutting to the Grove seam.*
 
 [Portrait study](portrait/LB-B.svg) · [Performance and continuity](DIRECTION.md#lb-b)
 
@@ -653,7 +653,7 @@ Crown 311½ · 8:40 PM CT 310.37 → 9:03 PM CT 319.99 · Projections
 
 - LB-BA — 65 mm from table height in the common tavern. Follow the damp cord past Babb’s cuff to four open parlay slips fanned beneath the ledger. A cold window stripe catches the wet fibers.
 - LB-BB — 35 mm unobstructed side master. Look plants four hooves and pins the string with one finger. Pencil in the other hand, tip clear. Babb keeps his end. Zeek, who went out to Hollingshead, tilts his shades down.
-- LB-BC — 85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heists. Set the 20:40 CT projection in editorial type outside the ledger. Show the shared legs once. Mark the two price cells with unequal ticks. Conceal identities and amounts. Match the cord to the standard’s seam.
+- LB-BC — 85 mm overhead insert. Portable THE LOOK BOOK slip. Align both Heists. Set both 20:40 and 21:03 CT projections in editorial type outside the ledger. Show the shared legs once. Mark the two price cells with unequal ticks. Conceal identities and amounts. Match the cord to the standard’s seam.
 
 ## P016 · The Stolen Christmas Standard
 
@@ -821,7 +821,7 @@ Continuity out: Pitts plate/gauntlet scuffed, Slob mud persists.
 
 [Portrait study](portrait/R2-P019.svg) · [Performance and continuity](DIRECTION.md#r2-p019)
 
-*PNG composition · 15:41 · Three reactions in one 45 mm view. Outer heads read the shaft and feet. Center head watches the opponent. Keep two hands and both legs visible.*
+*PNG composition · 15:41 · Three reactions in one 45 mm view. Outer heads read the shaft and feet. Center head watches the gap between plunger and feet. Keep two hands and both legs visible.*
 
 Tetairoa McMillan made it 83.14 between him, Allen and Tucker. Pitts had three heads and one pair of hands. One watched the plunger. One watched the feet. One watched the inch between them.
 
@@ -1032,7 +1032,7 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 
 *PNG composition · 16:15 · Gallery gestures and canopy reactions use distinct backgrounds. Cut to the official record. Set the Beach question as narration outside that record. No communications device.*
 
-Somebody called the winners down to the Beach. Look kept his pencil in the air.
+Word of both scores reached the Beach. Look kept his pencil in the air.
 
 “By how many?”
 

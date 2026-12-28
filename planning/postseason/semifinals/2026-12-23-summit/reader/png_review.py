@@ -34,7 +34,7 @@ Book | Cord crosses both entries at table height. A raking window reflection pic
 05 | A 35 mm side master shows the distance between the grips. Push the first shaft contact into the center frame. Keep tips outside the faces.
 06 | Compress the shoulder line from a 65 mm side angle. End on the planted foot rather than another frontal guard. Leave type on undisturbed earth.
 07 | Start with soil pushed up around the palm. Track the rising shoulder to the scuff in the breastplate. Preserve that scuff through the verdict.
-33 | Three reactions in one 45 mm view. Outer heads read the shaft and feet. Center head watches the opponent. Keep two hands and both legs visible.
+33 | Three reactions in one 45 mm view. Outer heads read the shaft and feet. Center head watches the gap between plunger and feet. Keep two hands and both legs visible.
 05 | Reopen to a 24 mm clearing view. Show the gap to the fabric before closing the bind. Leave the untouched cloth in sharp silhouette.
 34 | Frame the silent standard above two exhausted profiles. Hold a narrow cool edge on each tool. Do not move the cloth to suggest a winner.
 07 | Show both tools grounded before the free hand closes around the pole. Hold a clean gap between the pole and the losing silhouette.

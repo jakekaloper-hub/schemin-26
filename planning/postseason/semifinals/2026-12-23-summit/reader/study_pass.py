@@ -111,9 +111,11 @@ def tool(k,x,y,X,Y,sz=1):
  if k=='B':
   path(f'M-9 -16L0 {-l} 9 -16Z',ice,bone);line(-21,-16,21,-16,gold,7);dot(0,23,6,gold)
  if k=='D':path(f'M-8 {-l}h35v13h-25l-10 -6Z',ink,bone,4)
- if k=='S':path(f'M-7 {-l+23}Q-28 {-l+19} -26 {-l}h52q2 19 -19 23Z',gold,ink);line(-29,-l,29,-l,gold,6)
+ if k=='S':path(f'M-7 {-l+23}Q-28 {-l+19} -26 {-l}h52q2 19 -19 23Z',gold,ink);line(-29,-l,29,-l,gold,6);line(-20,-l,20,-l,ink,3);dot(0,-l+14,5,'#aa2c32')
  if k=='P':
-  for dx in [-19,0,19]:path(f'M0 {-l+36}L{dx} {-l+26}v-25','none',gold,5);path(f'M{dx-5} {-l+9}l5 -16 5 16Z','#87d5ac')
+  for dx in [-19,0,19]:
+   ext=10 if dx==0 else 0
+   path(f'M0 {-l+36}L{dx} {-l+26}v{-25-ext}','none',gold,5);path(f'M{dx-5} {-l+9-ext}l5 -16 5 16Z','#87d5ac')
  end()
 def head(k,pose):
  if k=='P':
@@ -136,6 +138,8 @@ def head(k,pose):
     group('laugh');path('M8 12L46 10 20 32 8 22Z',ink);path('M7 20L33 33Q15 39 7 20Z','#f39736');path('M7 8q6 -8 12 -1','none',ink,3);end()
    path('M-31 0L-22 -24H18L25 -8 38 3 -15 6Z',bone,ink);line(-24,-6,25,-6,slate,4)
   else:
+   path('M-12 -19Q-37 -18 -27 4Q-40 14 -29 26L-35 42Q-13 39 -17 9M13 -19Q31 -14 25 6L33 22 23 30 15 2','#442f26',ink,2)
+   path('M-20 -12q-10 9 -3 19t-4 22','none','#987152',3)
    for i in range(-20,22,9):dot(i,-17+abs(i)*.35,9,'#382f2c')
    path('M-18 -5H24L20 5H0L-6 -2Z',ink);line(6,-3,2,1,slate,2);dot(-16,3,5,'#a36a51')
    path('M-1 10q-10 12 -12 1M-1 10q8 -5 14 1t11 -3','none','#43291c',4)
@@ -146,8 +150,8 @@ def iflook(k,pose):
  else:head(k,pose)
 def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  group(k+'-'+pose,f'translate({x} {y}) scale({sz*side} {sz})')
- col={'B':'#1b2330','D':'#2e694f','P':'#24584f','S':'#243963'}[k]
- edge={'B':gold,'D':bone,'P':'#87bea3','S':'#dc545c'}[k]
+ col={'B':'#1b2330','D':'#242731','P':'#252624','S':'#243963'}[k]
+ edge={'B':gold,'D':bone,'P':'#b89251','S':'#dc545c'}[k]
  skin='#c89371' if k=='S' else col
  nod=pose=='nod'
  if nod:pose='sit'
@@ -176,7 +180,7 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   dot(*pts[1],w*.39,c)
   X,Y=pts[1];path(f'M{X-6} {Y-2}q3 6 11 4','none',ink,1.6)
  for i,(knee,foot) in enumerate(zip(knees,feet)):
-  limb([(-12+24*i,b),knee,foot],skin,(30 if k=='S' else 24)-i*3)
+  limb([(-12+24*i,b),knee,foot],'#a3947e' if k=='D' else skin,(30 if k=='S' else 24)-i*3)
   if pose in ('clash','press','brace','knee','rise') and (i or pose in ('knee','rise')):
    group('weight-contact')
    x0,y0=knee
@@ -189,15 +193,27 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
  path('M-25 2L-44 -76 -23 -96 21 -97 42 -76 23 4Z',col,edge,3)
  if k=='S':
   path('M-32 -64H32Q53 -8 23 -3H-23Q-50 -16 -32 -64Z',skin,ink,2);path('M-28 -6H28L2 18Z',ink,'#d84250',5)
-  path('M-49 -64L-54 -97 -42 -88 -36 -111 -23 -87 30 -87 39 -108 41 -85 55 -98 47 -63Z',col,'#e95355',4)
+  path('M-49 -64L-54 -97 -42 -88 -36 -111 -23 -87 30 -87 39 -108 41 -85 55 -98 47 -63Z',col,gold,3)
+  path('M-29 -79L29 -32M28 -79L-29 -32','none','#452f29',11)
+  dot(-10,-63,11,'#9c2d36');dot(-10,-63,7,'#183556')
  if k in 'BP':
   for j in range(3):path(f'M-27 {-63+17*j}l27 10 27 -10','none',edge,3)
   box(-29,-20,58,15,ink)
-  if k=='B':box(-25,-23,50,22,gold);dot(0,-12,9,ink);dot(0,-12,5,gold)
+  if k=='B':
+   group('championship-plate')
+   line(-27,-87,27,-24,'#61402a',20);dot(0,-57,23,gold);dot(0,-57,19,'#825626');dot(0,-57,14,gold);end()
   else:
+   group('bronze-chain')
+   for j in range(-4,5):dot(j*7,-41-abs(j)*4,4,gold)
+   dot(0,-34,6,'#bc8a48');end()
    for j in [-1,1]:
     line(j*27,-15,j*37,20,gold,5);line(j*20,-8,j*37,-13,gold,4);dot(j*26,-20,4,gold)
  if k=='D':
+  group('island-floral')
+  for fx,fy in [(-26,-68),(22,-53),(-12,-34),(10,-16),(7,-63)]:
+   for dx,dy in [(4,0),(-4,0),(0,4),(0,-4)]:dot(fx+dx,fy+dy,3,'#dd8136')
+   dot(fx,fy,2,gold)
+  end()
   path('M-19 -94L0 -64 19 -94M-29 -18H26','none',bone,5)
   path('M-24 -91L0 -57 24 -91M-28 -23H26','none',gold,2)
  if wear and k in 'BP': path('M-13 -66l-9 9m17 -6l-13 13m27 -9l-7 7','none',ice,2)
@@ -244,7 +260,7 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   else:other=(lean-62,u+92)
  if pose=='sit' and n==13:
   if k=='D':hand=(lean+32,u-26)
-  elif k=='B':hand=(0,b-11)
+  elif k=='B':hand=(int(lean*.66),b-57)
 
  if n==8 and k=='D' and beat=='C':other=(lean+22,u+42)
  if pose=='carry':other=(-117,-85);hand=(64,-134);tip=(129,-34)
@@ -268,8 +284,8 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   if pose=='laugh' and i:ex,ey=77,-188
   if k=='D':
    path(f'M{A} {B}L{ex} {ey} {X} {Y}','none',ink,22)
-   segment((A,B),(ex,ey),bone,slate,20)
-   segment((ex,ey),(X,Y),bone,slate,17,True)
+   segment((A,B),(ex,ey),'#242731',slate,20);dot((A+ex)/2,(B+ey)/2,4,'#dd8136')
+   segment((ex,ey),(X,Y),bone if i else '#303338',slate,17,True)
    group('shirt-cuff',f'translate({X} {Y}) rotate({math.degrees(math.atan2(Y-ey,X-ex))-90})')
    box(-9,-20,18,11,bone);line(-9,-18,9,-18,slate,2);dot(5,-14,1.8,ink)
    end()
@@ -303,7 +319,7 @@ def prep(k,x):
  end()
 def grip(k,x,d):
  group('grip-'+k,f'translate({x} 0) scale({d} 1)')
- path('M-280 180L-131 182 -33 265 -68 377 -300 390Z','#263249' if k=='B' else '#2e694f',ice,5)
+ path('M-280 180L-131 182 -33 265 -68 377 -300 390Z','#263249' if k=='B' else '#252a32',ice,5)
  for j in range(4):line(-223,220+j*40,-100,259+j*23,slate,7)
  tool(k,-18,312,92,64,2.4)
  for j in range(4):

@@ -23,7 +23,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Salt haze as thin depth strata; coarse hewn stone and forest bark, four distinct character silhouettes. No survey or mount claim.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Clean distinct silhouettes, no premature wear.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Clean distinct silhouettes, no premature wear.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap.
 
@@ -143,7 +143,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Rough timber drags on level dry-streaked stone; red PURDY 13 jersey hangs alone. Parked timber at east margin on removable stand; no new fixture cert.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Clean starting state; cross jersey not worn by any contestant.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Clean starting state; cross jersey not worn by any contestant.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Cross of Thirteen: one timber cross with red PURDY 13 jersey, verify name in both B and C; no damage or new weapon; remains parked.
 
@@ -173,7 +173,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Steel and putter near hat, slight sleeve fold after recoil; no sparks, no jersey duplication; cross and stand remain off-camera below.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Intact hat and cloth at A, sleeve creased by C.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Intact hat and cloth at A, sleeve creased by C.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Make a visual echo of timber shape only. Jersey stays offscreen and below. No sparks, fictitious blade effects.
 
@@ -203,7 +203,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Growing plate scuff and sleeve seam tear; compact shoulder contact and putter against armor; tools clear of bodies, correct grips.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Carry sleeve crease; add seam tear at Duckhook sleeve and localized Byars armor plate scuff only after B.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Carry sleeve crease; add seam tear at Duckhook sleeve and localized Byars armor plate scuff only after B.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. One contact at a time; no new blood, bent putter, sword damage or belt displacement.
 
@@ -233,7 +233,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Stone tread wear and safe parapet silhouette; gallery neighbor catches fan by collar without over-edge risk. Hat askew and rumpled cape persist.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Retain seam tear/plate scuff; introduce askew hat and rumpled cloak after B.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Retain seam tear/plate scuff; introduce askew hat and rumpled cloak after B.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Trace tools through transit; no clenched spare/third grip or collision during elevation change.
 
@@ -263,7 +263,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Scuffed armor, torn sleeve, hat askew, glove wear; regular-season differential remains detached graphics on reserved negative space, not prop.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Hat askew, cape rumpled, seam tear, armor scuff retained; glove scuff visible in C.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Hat askew, cape rumpled, seam tear, armor scuff retained; glove scuff visible in C.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Free hand checks glove; no unexplained transfer, break or disarm.
 
@@ -293,7 +293,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Dry stone knee dust and original tear/cape wear; no blood or new permanent damage; 0.40 strictly historical overlay.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Carry glove/scuff/cloth wear; add knee dust at B.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Carry glove/scuff/cloth wear; add knee dust at B.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Grounded knees/boot soles and tool clearance, no broken weapon or hidden release.
 
@@ -323,7 +323,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Tread wear and wind-exposed stone crest; keep scuffs, tear, askew brim and cape consistent. Gate form candidate only.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Knee dust and all prior wear retained; cloth damp from cold mist only.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Knee dust and all prior wear retained; cloth damp from cold mist only.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Belt firmly fastened; no score claim or cross/stair replacement.
 
@@ -353,7 +353,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Scuffed gloves, creased cloak, retained tear and dust; visible thin breath by both, no magical breath or new debris.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Scuffed gloves, creased cloak, torn sleeve, askew bucket hat, knee dust and breath persist.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Scuffed gloves, creased cloak, torn sleeve, askew bucket hat, knee dust and breath persist.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Same final neutral stance feeds both branch alternatives; no defeated pose before branch gate.
 
@@ -383,7 +383,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Same accumulated costume wear and safe floor; tool release is explicit, no clipping, no new weather/injury.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. All prior wear; Duckhook hat intact/askew, Byars belt fixed.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. All prior wear; Duckhook hat intact/askew, Byars belt fixed.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Putter ends beside Duckhook on level stone, sword lowered in Byars' hand, belt remains worn. Conditional only.
 
@@ -413,7 +413,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Same accumulated costume wear and safe floor; tool release is explicit, no clipping, no new weather/injury.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. All prior wear retained; no belt transfer; Duckhook green vest, bucket brim and bill identifiable.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. All prior wear retained; no belt transfer; Duckhook dark floral shirt, bucket brim and bill identifiable.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Show one grounded sword beside Byars and one putter in Duckhook grip, belt fixed, no triumphant belt steal. Mockery fictional/conditional.
 
@@ -443,7 +443,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Wear/scuffs and own gear preserved; Duckhook straightens brim; conscious recovery on original level surface. Reversible result board held.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Prior scuffs/crease/knee dust unchanged; Duckhook seated, Byars belt intact.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Prior scuffs/crease/knee dust unchanged; Duckhook seated, Byars belt intact.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Sword lowered, putter on flat stone beside its owner. Scoreboard reversible stone/wood candidate only, certified labels, no prefill.
 
@@ -473,7 +473,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Wear/scuffs and own gear preserved; Byars checks belt by touch; conscious recovery on original level surface. Reversible result board held.
 
-**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened throughout. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, approved golf attire/green vest; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Prior wear, Byars hood intact/gold eyes/belt retained; Duckhook no new damage.
+**Wardrobe** · Byars: concealed hooded face, gold eyes, black armor/cloak, championship belt fastened diagonally with round gold plate high on chest. Duckhook: white anthropomorphic duck, orange bill, white bucket hat, dark orange-floral golf shirt, taupe trousers, single dark forearm guard, white gloves; no blue substitute, driver arm or human face. Private approved reference must be mounted and exact cuts matched. Prior wear, Byars hood intact/gold eyes/belt retained; Duckhook no new damage.
 
 **Props** · Byars alone owns established sword and belt; Duckhook alone owns Odyssey TRTL putter. Match actual head, shaft and hilt shapes to references; every visible grip belongs to an anatomically attached hand; no extra weapon. Own sword in Byars custody, own putter in Duckhook hand. Scoreboard and recovery route held until separately approved.
 
@@ -533,7 +533,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Damp bark, grass, cloth seam, separated canopy ring audience; three heads each read in silhouette, one torso; no night lighting.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Both initially pristine; exact garment silhouettes and separate three eye-lines.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Both initially pristine; exact garment silhouettes and separate three eye-lines.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Daggers remain sheathed; no neutral-marker possession.
 
@@ -563,7 +563,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Textured generic marker material; no hidden marker or unapproved object placement. Receipts legible and historic.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Pristine until later contact; gear stable.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Pristine until later contact; gear stable.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Markers equal; no foreshortened cheating, no marker held.
 
@@ -593,7 +593,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Planted boots, clear shaft lengths, modest dust/damp hem after recoil. Trident points clear; tactile material not animated sparks.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Pristine in A, dust and damp hem splashes after contact C.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Pristine in A, dust and damp hem splashes after contact C.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. No dangerous prongs near head, no false third hand or strike sparks.
 
@@ -623,7 +623,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Slob knee/hem mud begins, plunger in hand; shoulder contact upper arm only, no head contact; trident stays outward.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Retain dust/damp splashes; add mud on Jordan knee/hem at C.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Retain dust/damp splashes; add mud on Jordan knee/hem at C.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Show knee contact weight transfer and free hand independent of retained shaft, no trident face contact.
 
@@ -653,7 +653,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Persistent muddy knee/hem, hand planted then upright, breastplate and gauntlet newly scuffed; correct two hands/body mass.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Jordan muddy knee/hem remains; add scuff to Pitts armor/gauntlet after contact.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Jordan muddy knee/hem remains; add scuff to Pitts armor/gauntlet after contact.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. On ground in A, hand/arm/palm supports body and no tool collision; preserve scuff and mud.
 
@@ -683,7 +683,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · One shared torso, two arms, legs, three separately articulated necks, armor scuff and Slob mud intact; silhouette exact trident.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Mud on Jordan knee/hem; Pitts breastplate/gauntlet scuff; all earlier dust.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Mud on Jordan knee/hem; Pitts breastplate/gauntlet scuff; all earlier dust.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. No cloned heads or extra arms; no swapped tools; neutral marker remains out of reach.
 
@@ -713,7 +713,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Single source forward link; damp leaf litter and level clearing, untouched seam/cloth, no new architecture; accumulated wear consistent.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Keep mud/scuff/dust through transit; no invented injury.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Keep mud/scuff/dust through transit; no invented injury.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Marker visible beyond both figures, neither touches cloth or standard.
 
@@ -743,7 +743,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Neutral untouched standard in background, intact shafts; existing mud/scuffs only. Distinct breath but no impossible fog.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Cold exhaustion, breathing, prior wear and damage retained; no sudden gore.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Cold exhaustion, breathing, prior wear and damage retained; no sudden gore.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Both retain tools and marker remains neutral. Identical final neutral stance to both P022 branches.
 
@@ -773,7 +773,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Retain mud/scuff and physical standard grip; Slob rests plunger before reach; Pitts remains conscious seated, trident rests. No prop clipping or extra hands. Certify outcome before activation.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Retain mud and armor scuff; Pitts seated conscious, Jordan upright.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Retain mud and armor scuff; Pitts seated conscious, Jordan upright.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Both tools rest on stone before cloth pickup. No simultaneous two-handed weapon and banner, no new crown. Conditional.
 
@@ -803,7 +803,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Retain mud/scuff and physical standard grip; Pitts rests trident before heads converge and reach; Slob seated conscious, plunger secure. No prop clipping or extra hands. Certify outcome before activation.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Retain mud/scuff and prior damage; Jordan seated conscious, Pitts upright bipedal.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Retain mud/scuff and prior damage; Jordan seated conscious, Pitts upright bipedal.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Both tools grounded before cloth lift, sheathed daggers untouched, no extra limbs. Conditional.
 
@@ -833,7 +833,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Raised flag and gear retained; All three Pitts heads track cloth below; loser conscious with wear. Detached recovery bay alternative held.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Prior wear unchanged, Pitts seated; Jordan victor retains costume.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Prior wear unchanged, Pitts seated; Jordan victor retains costume.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Conditional result board exact certified source, no invented score or new permanent furniture.
 
@@ -863,7 +863,7 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **Surface** · Raised flag and gear retained; cloth briefly reflects in Hollingshead shades; loser conscious with wear. Detached recovery bay alternative held.
 
-**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, approved playoff armor; never coils or separate bodies. Prior wear unchanged, Jordan seated; Pitts victor stays single bipedal body.
+**Wardrobe** · Hollingshead: heavyset human, wavy hair, curled handlebar without beard, sunglasses, Ole Miss red/navy, spiked pads, exact opaque gladiator athletic brief, bare legs, practical footwear; no shorts/trousers, horns or UGA. Pitts: one bipedal reptilian humanoid, exactly 3 distinct serpent heads/necks, 1 torso, 2 arms/hands, 2 legs/feet, overlapping black and old-gold armor and chain; never coils or separate bodies. Prior wear unchanged, Jordan seated; Pitts victor stays single bipedal body.
 
 **Props** · Hollingshead alone owns gold royal plunger; Pitts alone owns trident, daggers sheathed. Trident head/prongs and plunger cup accurately separated, contact shaft-to-shaft below points; no point-to-body or tool swap. Conditional same 2-decimal scoreboard template as W3; no source or custody assumption.
 

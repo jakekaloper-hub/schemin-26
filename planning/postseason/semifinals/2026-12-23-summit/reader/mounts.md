@@ -54,7 +54,7 @@ Use the scoped [Hollingshead handlebar](../../../../../canon/characters/assets/C
 
 **Austin Byars** · [Manifest](../../../../../canon/characters/CHAR-AUSTIN-BYARS/REFERENCE_MANIFEST.yaml) · [Lineup crop](../../../../../canon/characters/assets/lineups/2026-10-18-crops/CHAR-AUSTIN-BYARS.png)
 
-Concealed face, black hood, retain belt. Week 16 specifies gold eyes over October red. Check-in robe.
+Concealed face, black hood, retain round gold plate high on diagonal belt. Week 16 specifies gold eyes over October red. Check-in robe.
 
 ![Austin Byars • comparison only](../../../../../canon/characters/assets/CHAR-AUSTIN-BYARS/primary/COMMISSIONER_2026-10-12.jpeg)
 
@@ -64,7 +64,7 @@ Git blob `aa7e51ab08a31e6595c9c19d5eab67fb107d8dda`
 
 **Zach Wilson** · [Manifest](../../../../../canon/characters/CHAR-ZACH-WILSON/REFERENCE_MANIFEST.yaml) · [Lineup crop](../../../../../canon/characters/assets/lineups/2026-10-18-crops/CHAR-ZACH-WILSON.png)
 
-White duck, orange bill, white bucket hat, green vest. Grip the Odyssey TRTL putter without a fused club. Resort towel at check-in.
+White duck, orange bill, white bucket hat, orange floral print on dark shirt, taupe trousers, single dark forearm guard. Grip the Odyssey TRTL putter without a fused club. Resort towel at check-in.
 
 ![Zach Wilson • comparison only](../../../../../canon/characters/assets/CHAR-ZACH-WILSON/primary/COMMISSIONER_2026-10-12.png)
 
@@ -74,7 +74,7 @@ Git blob `182c2c6530ea52e06cd9aab0aebb44fab16398d2`
 
 **Jordan Hollingshead** · [Manifest](../../../../../canon/characters/CHAR-JORDAN-HOLLINGSHEAD/REFERENCE_MANIFEST.yaml) · [Lineup crop](../../../../../canon/characters/assets/lineups/2026-10-18-crops/CHAR-JORDAN-HOLLINGSHEAD.png)
 
-Heavyset human, wavy hair, curled handlebar without beard, shades, pads, opaque gladiator brief. Trunks only at beach.
+Heavyset human, shoulder-length waves, crossed straps with red and navy roundel, curled handlebar without beard, shades, pads, opaque gladiator brief. Trunks only at beach.
 
 ![Jordan Hollingshead • comparison only](../../../../../canon/characters/assets/CHAR-JORDAN-HOLLINGSHEAD/primary/COMMISSIONER_2026-10-12.png)
 
@@ -84,7 +84,7 @@ Git blob `362961d4fb6f5bd5878778854b12a5b5bec1104b`
 
 **Phillip Pitts** · [Manifest](../../../../../canon/characters/CHAR-PHILLIP-PITTS/REFERENCE_MANIFEST.yaml) · [Lineup crop](../../../../../canon/characters/assets/lineups/2026-10-18-crops/CHAR-PHILLIP-PITTS.png)
 
-One biped, three heads and necks, two arms. Trident, daggers sheathed. Suncloth and parasol at beach.
+One biped, three heads and necks, two arms. Gold chain and overlapping bronze-edged armor. Long center tine on trident, daggers sheathed. Suncloth and parasol at beach.
 
 ![Phillip Pitts • comparison only](../../../../../canon/characters/assets/CHAR-PHILLIP-PITTS/primary/COMMISSIONER_2026-10-12.jpeg)
 
