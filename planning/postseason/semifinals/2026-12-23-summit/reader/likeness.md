@@ -1,10 +1,27 @@
 # Likeness review • 30 positions, 37 treatments
 
-**HOLD for final likeness.** Every October 18 comparative crop matched its declared SHA-256. I inspected reduced views of the twelve crops and three Round 1 PNGs. The latter have fresh digest receipts. No renderer received these files. The 390 px gesture scores in [anatomy](anatomy.md) cannot establish facial fidelity or grant a render pass.
+**12 of 12 established looks carried forward.** The commissioner confirms the Week 14 foundation and Week 15 Playoff Island appearances govern Week 16.2. Preserve the approved bodies, species, faces and gear. Apply the current wardrobe to the same characters when their roles change. No redesign or renewed owner approval is requested.
 
-At production revision 844e16ec the original JPEG paths for Byars and Pitts matched the manifest. Ten other paths returned 404 at that revision. This finding is local to that snapshot. At d8f04df all twelve [October comparison files](primary-receipts.json) were retrieved and verified against their Git blobs. Only Byars and Pitts match the original identity SHA-256. The other ten originals remain unverified. Comparison art alone cannot authorize a final frame. [Paths, hashes and revisions](likeness.json).
+The [opening parade](../../../opening-night/PARADE_ART_REFERENCES.md) establishes the seven playoff overlays. [Week 15 reference custody](../../../quarterfinals/W15_2_ACTIVE_REFERENCE_CUSTODY_QA_2026-12-20.json) records seven repository checks and four private checks across eleven references for that production. Some are gear or body details for the same character. [Approved body and equipment decisions](../../../quarterfinals/W15_2_MEMO_W15_208_APPROVED_BODY_REFERENCES_AND_GEAR_2026-12-18.json) carry forward within their scope.
 
-Before release, check the attached original hash or exact registered native handoff, apply approved postseason corrections, then have a second reviewer inspect the actual frame. Keep the older bipedal Look excluded. Verify the selected Zach Wilson subject in private before use. No bracket result is selected.
+|Character|Appearance basis|On the Beach|
+|---|---|---|
+|JAKE KALOPER|Established spectator appearance|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|KEVIN ZEEK|[Playoff appearance](../../../../../canon/characters/CHAR-KEVIN-ZEEK/PLAYOFF_ISLAND_2026.json)|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|JORDAN HOLLINGSHEAD|[Playoff appearance](../../../../../canon/characters/CHAR-JORDAN-HOLLINGSHEAD/PLAYOFF_ISLAND_2026.json)|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|DAVID BABB|Established spectator appearance|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|WILSON LOOK|[Playoff appearance](../../../../../canon/characters/CHAR-WILSON-LOOK/PLAYOFF_ISLAND_2026.json)|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|PHILLIP PITTS|[Playoff appearance](../../../../../canon/characters/CHAR-PHILLIP-PITTS/PLAYOFF_ISLAND_2026.json)|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|BRANDON PRYOR|Established spectator appearance|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|AUSTIN BYARS|[Playoff appearance](../../../../../canon/characters/CHAR-AUSTIN-BYARS/PLAYOFF_ISLAND_2026.json)|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|MANNING WELTY|Established spectator appearance|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|BOBBY MITCHELL|Established spectator appearance|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|BEN WHIPPLE|[Playoff appearance](../../../../../canon/characters/CHAR-BEN-WHIPPLE/PLAYOFF_ISLAND_2026.json)|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+|ZACH WILSON|[Playoff appearance](../../../../../canon/characters/CHAR-ZACH-WILSON/PLAYOFF_ISLAND_2026.json)|[Beach wardrobe](../../../LOSERS_BEACH_WARDROBE_2026.json)|
+
+**At the rendering gate** attach the applicable approved references. Check actual frames against the established looks, including the four-legged Look, upright Pitts and Hollingshead’s handlebar. Keep private sources private. No rendering or result selection here.
+
+**Historical file audit only.** [October comparison art](primary-receipts.json) and [file receipts](likeness.json) measure specific files. Different crops, posters and original images normally have different hashes. These comparisons do not measure how many characters have approved designs.
 
 [Visual authority](https://github.com/jakekaloper-hub/schemin-26/blob/d06cd614357ab0e1c62aa07fe9234689050c2f35/canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json) · [Approved lineup](https://github.com/jakekaloper-hub/schemin-26/blob/d06cd614357ab0e1c62aa07fe9234689050c2f35/canon/characters/APPROVED_LINEUP_2026_10_18.json) · [Native binding](https://github.com/jakekaloper-hub/schemin-26/blob/d06cd614357ab0e1c62aa07fe9234689050c2f35/canon/characters/NATIVE_RENDER_REFERENCE_BINDING_V1.json)
 

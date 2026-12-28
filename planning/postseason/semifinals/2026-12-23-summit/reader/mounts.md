@@ -1,6 +1,6 @@
 # Character references • Week 16.2
 
-Repository comparison sheet at `844e16ecfb661fe4e724637c353e2756784d8ee4`. All 12 October 12 paths and Git blob identifiers verified against the assets tree. Images resolve in the repository checkout. Historical comparisons are subject to the [approved lineup](../../../../../canon/characters/APPROVED_LINEUP_2026_10_18.json), postseason corrections and [Week 16 wardrobe and contact notes](continuity.json). [Renderer authority](../../../../../canon/characters/VISUAL_REFERENCE_AUTHORITY_V1.json) remains separate. [Twelve comparison files verified, two original identity matches](primary-receipts.json) at d8f04df. Final likeness, native attachment and rendering remain held.
+Use the [established postseason appearances](likeness.md) for all twelve characters and [shot continuity](continuity.json) for wardrobe changes. The October links below are historical comparisons only. Apply the approved Week 15 overrides before checking any future frame. Rendering remains held.
 
 ## Shot index
 
