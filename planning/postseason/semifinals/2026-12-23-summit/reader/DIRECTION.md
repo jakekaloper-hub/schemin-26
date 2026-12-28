@@ -5,6 +5,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P001 · The Island Narrows · 09:30 · Hero** · [Portrait](portrait/R2-P001.svg) · [Shots](boards/R2-P001.svg)
 
+**Reader beat** · Ask readers who they can bear to hear from. P029 returns the question to the ten and P030 lets them argue.
+
+**Physical business** · Catch a single curl of breath under Duckhook’s brim. Across the diagonal give Pitts three separate plumes above one chest.
+
+**Set detail** · Align a chip in the stone with a notch of daylight through the firs across the editorial split. Keep the horizons independent.
+
 **Sunday rehearsal** · Keep four faces equally legible. Give the two trailers, Byars and Pitts, the direct gaze.
 
 **Acting** · Four individually locked silhouettes in separated Crown and Grove tableaux, equal scale and dignity.
@@ -34,6 +40,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P002
 
 **P002 · Four Remain · 09:40 · Evidence** · [Portrait](portrait/R2-P002.svg) · [Shots](boards/R2-P002.svg)
+
+**Reader beat** · Let the imagined group discount hang over three identical starts. Name all three owners before the bracket.
+
+**Physical business** · Let the three matching starts read like an accidental group booking. The fourth owner gets the only idle blade on the next turn.
+
+**Set detail** · Two blank rails on the bracket. Reflect the thin double stripe of Whipple’s folded towel in their edges as a visual rhyme.
 
 **Sunday rehearsal** · Separate the historical seeds from the Sunday amounts. Do not reorder the four portraits by live rank.
 
@@ -65,6 +77,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P003 · A Very Merry Eviction · 09:55 · Evidence** · [Portrait](portrait/R2-P003.svg) · [Shots](boards/R2-P003.svg)
 
+**Reader beat** · Make the house move the moment the joke lands. Carry the tip of the unused sword to the point of Look’s pencil.
+
+**Physical business** · Byars draws a thumb along a spotless sword guard. Match the motion to Duckhook worrying a worn patch on the putter grip.
+
+**Set detail** · Match three crimped receipt corners to three used grips. Give the idle sword wrap the only unbroken edge of light.
+
 **Sunday rehearsal** · Carry the sound of wood on stone across the cut to Look’s pencil. Let the red cloth stay offscreen.
 
 **Acting** · Separate preparations: cue sword/belt and putter, then plunger and trident; owner-specific grips.
@@ -95,6 +113,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P004 · Room for Two · 10:05 · Environment** · [Portrait](portrait/LB-A.svg) · [Shots](boards/LB-A.svg)
 
+**Reader beat** · Keep Babb measuring while Jake counts. Let Whipple alone look past them toward the two empty chair widths.
+
+**Physical business** · Look lifts one front hoof out of the sand spray. His other three stay planted. A few grains catch the rear fetlock.
+
+**Set detail** · Whipple’s towel snap scatters a narrow fan of pale sand across the two clear chair widths. Save this floor pattern for supper.
+
 **Sunday rehearsal** · After UNDER 20.0, stop the pencil. Cut to Whipple counting seats before any mark can read as settlement.
 
 **Acting** · Whipple spots the gap first. Jake counts eight. Mud Dogs noses the jack while Jake checks the retriever and Pryor guards the red ball. Welty braces, Zeek and Babb stretch the cord, Look clears the deck on four hooves.
@@ -124,6 +148,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P004
 
 **P005 · The Fourth Knock · 10:15 · Hero** · [Portrait](portrait/R2-P004.svg) · [Shots](boards/R2-P004.svg)
+
+**Reader beat** · Break after 2.84. The reader needs time to do Byars’ arithmetic before he studies the empty sleeves.
+
+**Physical business** · A gust lifts the empty jersey sleeve toward Byars. Let it drop before he answers, leaving his gold plate facing the vacant cuff.
+
+**Set detail** · Let the timber grain show through the loose neck of Thirteen. Byars can see straight through the empty jersey.
 
 **Combat rehearsal**
 
@@ -161,6 +191,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P006 · The Opening Bell · 10:20 · Sequence** · [Portrait](portrait/R2-P005.svg) · [Shots](boards/R2-P005.svg)
 
+**Reader beat** · Duckhook delivers the taunt to the gallery. Byars delivers Merry Christmas to Duckhook alone, close enough to hear him swallow.
+
+**Physical business** · A single bead jumps off Duckhook’s brim at the bind. His eyes follow it down before he offers to keep the receipt.
+
+**Set detail** · Catch the crease in the white brim as a thin dark slash. Echo its angle in the club’s shadow.
+
 **Combat rehearsal**
 
 - R2-005A — Start level with both soles on the first court. Duckhook turns his bill before his shoulders follow.
@@ -196,6 +232,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P006
 
 **P007 · The Wrong Club, Again · 10:23 · Sequence** · [Portrait](portrait/R2-P006.svg) · [Shots](boards/R2-P006.svg)
+
+**Reader beat** · Let the tall king cover the high line. The payoff comes through the strip of light he forgot below his elbow.
+
+**Physical business** · Stretch the orange flower across the crease of the shirt on the low turn. Preserve the earlier seam wear.
+
+**Set detail** · Hold a sliver of reflected stair light under the armored elbow. The low strike cuts that sliver in half.
 
 **Combat rehearsal**
 
@@ -233,6 +275,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P008 · Higher Ground · 10:30 · Sequence** · [Portrait](portrait/R2-P007.svg) · [Shots](boards/R2-P007.svg)
 
+**Reader beat** · The man holding the collar leans farther than the one he saved. Empty space over the rail sells it.
+
+**Physical business** · The rescuer keeps a fistful of collar. On the second lean he actually gets farther forward than the man he caught.
+
+**Set detail** · Leave two palm prints in the condensation on the gallery rail when one spectator grabs the other’s collar.
+
 **Combat rehearsal**
 
 - R2-007A — Keep each approach separate. A neighbor catches a spectator by the collar before the next check.
@@ -268,6 +316,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P008
 
 **P009 · The Price of the Crown · 10:34 · Evidence** · [Portrait](portrait/R2-P008.svg) · [Shots](boards/R2-P008.svg)
+
+**Reader beat** · Make Duckhook say what every league reader is thinking about the November blowout. Then give Byars a one-boot reply.
+
+**Physical business** · Byars’s retreating toe stops at his own heel print. Duckhook briefly sights down the shaft to measure the concession.
+
+**Set detail** · Reveal one dry sole-shaped patch on damp stone as the king yields a boot length. Keep the score inset clear.
 
 **Combat rehearsal**
 
@@ -305,6 +359,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P010 · Four Tenths · 10:36 · Sequence** · [Portrait](portrait/R2-P009.svg) · [Shots](boards/R2-P009.svg)
 
+**Reader beat** · Beat the knee impacts like the last two digits of a score. Make the Mud Dogs comparison linger without a third statistic.
+
+**Physical business** · Catch the first puff of stone dust already falling through the second one. Both men glance at the other knee.
+
+**Set detail** · A pale chip of grit jumps on first impact. Find it at rest between the knees after the second.
+
 **Combat rehearsal**
 
 - R2-009A — The scuffed glove closes again. Keep both tool heads outside the narrowing space between shoulders.
@@ -340,6 +400,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P010
 
 **P011 · The Last Landing · 10:43 · Hero** · [Portrait](portrait/R2-P010.svg) · [Shots](boards/R2-P010.svg)
+
+**Reader beat** · Whipple’s old request becomes a private joke at the king’s expense. Hang on the hood just long enough to register attention.
+
+**Physical business** · Byars inclines his hood for a private answer. Duckhook looks right past him into the empty space at the crest.
+
+**Set detail** · Frame the apex of the empty arch over the contested space between both shoulders when Duckhook asks for the seat.
 
 **Combat rehearsal**
 
@@ -377,6 +443,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P012 · Silent Night, No Peace · 10:45 · Environment** · [Portrait](portrait/R2-P011.svg) · [Shots](boards/R2-P011.svg)
 
+**Reader beat** · The collar rescuer draws breath to shout. Cut his line short with the sound of leather.
+
+**Physical business** · Stand one short fiber off the glove. No tear or dropped equipment.
+
+**Set detail** · Return to the two pale palm prints on the rail. Watch the rescuer’s mouth instead of his hand.
+
 **Combat rehearsal**
 
 - R2-011A — Keep both grips sharp. A bead of meltwater runs into the split seam as the gallery goes quiet.
@@ -412,6 +484,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P012-W8
 
 **P013 · The Fourth Knock · 10:46 · Hero** · [Portrait](portrait/R2-P012-W8.svg) · [Shots](boards/R2-P012-W8.svg)
+
+**Reader beat** · If Byars wins, hold on Duckhook hearing the putter settle. If Duckhook wins, let the nod make the laugh permissible.
+
+**Physical business** · W8 let Duckhook’s fingers close once on the missing grip. W12 let the bill corners twitch at Byars’s nod before the point and laugh.
+
+**Set detail** · Let the grounded putter or fallen sword lose its last reflected strip of sky on contact. Hold on the faces.
 
 **Combat rehearsal**
 
@@ -449,6 +527,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P013 · The Door Opens · 10:46 · Hero** · [Portrait](portrait/R2-P012-W12.svg) · [Shots](boards/R2-P012-W12.svg)
 
+**Reader beat** · If Byars wins, hold on Duckhook hearing the putter settle. If Duckhook wins, let the nod make the laugh permissible.
+
+**Physical business** · W8 let Duckhook’s fingers close once on the missing grip. W12 let the bill corners twitch at Byars’s nod before the point and laugh.
+
+**Set detail** · Let the grounded putter or fallen sword lose its last reflected strip of sky on contact. Hold on the faces.
+
 **Combat rehearsal**
 
 - R2-012W12A — Repeat the crest framing. Duckhook takes the vacant center first. The brim stays tilted as Byars raises steel.
@@ -484,6 +568,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P013-W8
 
 **P014 · Crown Result · 10:50 · Evidence** · [Portrait](portrait/R2-P013-W8.svg) · [Shots](boards/R2-P013-W8.svg)
+
+**Reader beat** · Stay with the defeated man. The urge to straighten a brim or check a belt is more personal than an extra celebration.
+
+**Physical business** · W8 align the brim with the grounded putter. W12 let Byars polish a thumbprint off his plate while keeping his eyes up.
+
+**Set detail** · In the defeated close-up, align the straightened brim or the edge of the belt plate with the upper rule of the score panel.
 
 **Combat rehearsal**
 
@@ -521,6 +611,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P014 · Crown Result · 10:50 · Evidence** · [Portrait](portrait/R2-P013-W12.svg) · [Shots](boards/R2-P013-W12.svg)
 
+**Reader beat** · Stay with the defeated man. The urge to straighten a brim or check a belt is more personal than an extra celebration.
+
+**Physical business** · W8 align the brim with the grounded putter. W12 let Byars polish a thumbprint off his plate while keeping his eyes up.
+
+**Set detail** · In the defeated close-up, align the straightened brim or the edge of the belt plate with the upper rule of the score panel.
+
 **Combat rehearsal**
 
 - R2-013W12A — Drop the pointing hand before Duckhook steps away. Keep the diagonal strap visible.
@@ -557,6 +653,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P015 · The Look Book · 14:55 · Evidence** · [Portrait](portrait/LB-B.svg) · [Shots](boards/LB-B.svg)
 
+**Reader beat** · Let the reader spot the tremor on Babb’s side first. Four open tickets remain legible as a group. The two Heists stay together.
+
+**Physical business** · Pin the cord under Look’s finger. Keep his half dead still while a water bead dances on Babb’s half.
+
+**Set detail** · Give the tavern table a shallow ring of spilled water. Ripples at Babb’s end betray the shaking before Look answers.
+
 **Sunday rehearsal** · At 9:03 PM CT Cam Little had 12.00, up ten since 8:34. Actual total 270.26. Projection 319.99, back above 311½. All four parlays still trailed. Babb’s end shakes. No house settlement.
 
 **Acting** · Look pins the cord with one finger, pencil hovering in the other hand. Four hooves planted. Zeek tips shades down. Babb’s cuff betrays the tremor. Keep both Heist prices distinct.
@@ -586,6 +688,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P014
 
 **P016 · The Stolen Christmas Standard · 15:20 · Hero** · [Portrait](portrait/R2-P014.svg) · [Shots](boards/R2-P014.svg)
+
+**Reader beat** · Hold the gold glare across the three squints. Let only Hollingshead think the line was funny.
+
+**Physical business** · Sweep the cup’s reflection across three pairs of eyes in sequence. Hollingshead watches the last pair squint over his shades.
+
+**Set detail** · Bounce the glint from the raised cup into three separate pairs of squinting eyes. Keep the canopy dark behind them.
 
 **Combat rehearsal**
 
@@ -623,6 +731,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P017 · The Margin · 15:27 · Evidence** · [Portrait](portrait/R2-P015.svg) · [Shots](boards/R2-P015.svg)
 
+**Reader beat** · The center head ignores the heckler. One outside head steals a look, and the last line confirms the betrayal.
+
+**Physical business** · Angle the nearest head toward the exposed blank corner. The other two keep their eyes on the route. The map stays on its stand.
+
+**Set detail** · Curl the bottom edge of one map just enough to expose the blank reverse under the heckler’s line. Keep both endpoints visible.
+
 **Combat rehearsal**
 
 - R2-015A — Carry the fork’s three uprights into the ledger columns. Leave a full line of air beneath the November margin.
@@ -658,6 +772,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P016
 
 **P018 · The First Clash · 15:33 · Sequence** · [Portrait](portrait/R2-P016.svg) · [Shots](boards/R2-P016.svg)
+
+**Reader beat** · Set the tiny Amen where a noisy caption would usually go. Return straight to serious faces.
+
+**Physical business** · The plunger cup holds the highlight. Stop on the lip as the gallery answers. Keep both strikers deadly serious.
+
+**Set detail** · At the little Amen, isolate one pair of clasped hands just above the gallery rail in the gap between shafts.
 
 **Combat rehearsal**
 
@@ -695,6 +815,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P019 · Close the Distance · 15:36 · Sequence** · [Portrait](portrait/R2-P017.svg) · [Shots](boards/R2-P017.svg)
 
+**Reader beat** · Match the golden cup held high to the same cup at the taunt. Now Hollingshead has to kneel beneath it.
+
+**Physical business** · Keep the cup high through the knee drop. The glint stays high even as the face sinks.
+
+**Set detail** · Press a fir sprig flat under Pitts’s planted boot. Hold its bright tip at frame edge for the recovery cut.
+
 **Combat rehearsal**
 
 - R2-017A — Pick up the recoil on the same axis. Hollingshead widens his stance, leaving a shoulder’s width inside his guard.
@@ -730,6 +856,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P018
 
 **P020 · The Return · 15:38 · Sequence** · [Portrait](portrait/R2-P018.svg) · [Shots](boards/R2-P018.svg)
+
+**Reader beat** · Cut from the point total to the cost of standing up. Let the scratch land last.
+
+**Physical business** · Four finger furrows and a thumb crescent in the mud. Match them to the mud between the fingers of the rising hand.
+
+**Set detail** · Leave a palm-shaped hollow beside the bent sprig. Let one loose needle cling to Hollingshead’s muddy hand.
 
 **Combat rehearsal**
 
@@ -767,6 +899,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P021 · Three Against One · 15:41 · Hero** · [Portrait](portrait/R2-P019.svg) · [Shots](boards/R2-P019.svg)
 
+**Reader beat** · Give the middle head the last beat. Use the two outer glances to misdirect the reader before the shaft fills the gap.
+
+**Physical business** · Let the outer heads chase the feint in opposite directions. The middle head stays absolutely still as both hands drive the shaft through.
+
+**Set detail** · Break a vertical stripe of canopy light into three distinct catchlights. Let the center one disappear as the trident crosses the gap.
+
 **Combat rehearsal**
 
 - R2-019A — Outer heads track cup and boots. Center gaze settles in the gap. The scuffed plate turns beneath all three.
@@ -802,6 +940,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P020
 
 **P022 · The Last Standard · 15:49 · Sequence** · [Portrait](portrait/R2-P020.svg) · [Shots](boards/R2-P020.svg)
+
+**Reader beat** · Repeat the earlier squint in reverse. Hollingshead looks into the light while all three heads stay low.
+
+**Physical business** · Show red cloth moving in Hollingshead’s lenses. Pitts’s lead boot starts forward before Hollingshead’s chin finishes rising.
+
+**Set detail** · Slip a red reflection across the top of Hollingshead’s shades before his chin rises. Keep the flag itself distant.
 
 **Combat rehearsal**
 
@@ -839,6 +983,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P023 · The Weight of Winter · 15:53 · Environment** · [Portrait](portrait/R2-P021.svg) · [Shots](boards/R2-P021.svg)
 
+**Reader beat** · Let the cloth move while the arms stay down. The flag is the last thing in the grove still willing to talk.
+
+**Physical business** · At reset, a last clump drops from Hollingshead’s knuckles. Freeze every other silhouette except the full belly of the flag.
+
+**Set detail** · Let the last clump of mud settle in the foreground. Only the loose hem remains in motion above the exhausted pair.
+
 **Combat rehearsal**
 
 - R2-021A — Match the spacing after the check. Wet grit falls from Hollingshead’s grip into the open lane.
@@ -874,6 +1024,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P022-W3
 
 **P024 · The Points King · 15:55 · Hero** · [Portrait](portrait/R2-P022-W3.svg) · [Shots](boards/R2-P022-W3.svg)
+
+**Reader beat** · If Hollingshead wins, let three chins answer his earlier boast. If Pitts wins, let a moment of unanimity replace a speech. Control and signal precede the lift.
+
+**Physical business** · W3 leave a muddy palm mark on the rising pole. W6 have three chins track the same climbing hand after the signal.
+
+**Set detail** · On the arbiter’s signal, keep the exposed marker and both grounded tools readable below the lift. No added socket or hardware.
 
 **Combat rehearsal**
 
@@ -911,6 +1067,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P024 · The Threefold Verdict · 15:55 · Hero** · [Portrait](portrait/R2-P022-W6.svg) · [Shots](boards/R2-P022-W6.svg)
 
+**Reader beat** · If Hollingshead wins, let three chins answer his earlier boast. If Pitts wins, let a moment of unanimity replace a speech. Control and signal precede the lift.
+
+**Physical business** · W3 leave a muddy palm mark on the rising pole. W6 have three chins track the same climbing hand after the signal.
+
+**Set detail** · On the arbiter’s signal, keep the exposed marker and both grounded tools readable below the lift. No added socket or hardware.
+
 **Combat rehearsal**
 
 - R2-022W6A — Stay on the arbiter’s axis. Pitts turns the cup wide and steps into the lane behind the check.
@@ -946,6 +1108,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P023-W3
 
 **P025 · Grove Result · 16:02 · Evidence** · [Portrait](portrait/R2-P023-W3.svg) · [Shots](boards/R2-P023-W3.svg)
+
+**Reader beat** · Answer the opening records through the loser’s viewpoint. Hold on the raised chins or reflected cloth before placing the winner’s name.
+
+**Physical business** · W3 frame the drying knee below the steady cloth. W6 catch one small red square in each lens as Hollingshead lifts his chin.
+
+**Set detail** · Trail the raised cloth’s shadow over the abandoned tools. Preserve the dry knee detail or the reflection in both lenses.
 
 **Combat rehearsal**
 
@@ -983,6 +1151,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P025 · Grove Result · 16:02 · Evidence** · [Portrait](portrait/R2-P023-W6.svg) · [Shots](boards/R2-P023-W6.svg)
 
+**Reader beat** · Answer the opening records through the loser’s viewpoint. Hold on the raised chins or reflected cloth before placing the winner’s name.
+
+**Physical business** · W3 frame the drying knee below the steady cloth. W6 catch one small red square in each lens as Hollingshead lifts his chin.
+
+**Set detail** · Trail the raised cloth’s shadow over the abandoned tools. Preserve the dry knee detail or the reflection in both lenses.
+
 **Combat rehearsal**
 
 - R2-023W6A — Keep the trident down during the two-handed hold. Catch the first reflection of moving cloth across Hollingshead’s shades.
@@ -1019,6 +1193,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P026 · The Christmas Silence · 16:15 · Aftermath** · [Portrait](portrait/R2-P024.svg) · [Shots](boards/R2-P024.svg)
 
+**Reader beat** · Locate the voices at the Beach in the first line. Let the two columns answer Look’s two fingers. No face or bettor appears on the record.
+
+**Physical business** · An anonymous clap stops an inch short in the Crown gallery. Cut to the same gap between two untouched ledger columns.
+
+**Set detail** · Pair the narrow gaps on the gallery cut. Keep the Beach off the official score graphic.
+
 **Sunday rehearsal** · Return to Look’s hovering pencil. Give the pause to Babb. The spread, total and straight winner are three different questions.
 
 **Acting** · Keep Crown and Grove galleries separate. Look’s hovering pencil and two fingers belong to Beach narration only. Keep the ledger detached.
@@ -1048,6 +1228,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P025
 
 **P027 · Ten Out, Two In · 16:25 · Evidence** · [Portrait](portrait/R2-P025.svg) · [Shots](boards/R2-P025.svg)
+
+**Reader beat** · Make a quick rule about complimentary lineup advice. Stop before the reader expects an explanation.
+
+**Physical business** · Eight matte entries. Two last reflections on fresh ink only when certified. Do not imply different admissions times.
+
+**Set detail** · Let the two new ink lines catch a pair of parallel glints. Cut to the stripes on the newcomers’ towels.
 
 **Sunday rehearsal** · Keep the bracket unfilled. Two paths per matchup remain until both are certified.
 
@@ -1079,6 +1265,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W8-W3.svg) · [Shots](boards/LB-C-W8-W3.svg)
 
+**Reader beat** · Whipple beats both newcomers to their excuses. All ten get the same welcome. Nobody asks what the score was.
+
+**Physical business** · Duckhook reads the slope past the chair, bill low. Pitts assigns one head to the jack and two to Babb.
+
+**Set detail** · Slide both chairs through the sand from Whipple’s morning towel snap. Two clean tracks reveal how long he saved those spaces.
+
 **Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Pitts leaves the 22½ unchallenged.
 
 **Acting** · Duckhook reads the deck slope, pointing hand down, marker retained. One of Pitts’s heads watches the jack, two face Babb. One hand steadies the parasol. Look shuts the book, Babb lets the cord go slack and Whipple slides the chairs together. Five lean in. Both newcomers stand.
@@ -1108,6 +1300,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## LB-C-W8-W6
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W8-W6.svg) · [Shots](boards/LB-C-W8-W6.svg)
+
+**Reader beat** · Whipple beats both newcomers to their excuses. All ten get the same welcome. Nobody asks what the score was.
+
+**Physical business** · Duckhook reads the slope past the chair, bill low. Hollingshead tips his shades up to inspect the disputed distance.
+
+**Set detail** · Slide both chairs through the sand from Whipple’s morning towel snap. Two clean tracks reveal how long he saved those spaces.
 
 **Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Hollingshead tips the shades up. No victory gesture.
 
@@ -1139,6 +1337,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W12-W3.svg) · [Shots](boards/LB-C-W12-W3.svg)
 
+**Reader beat** · Whipple beats both newcomers to their excuses. All ten get the same welcome. Nobody asks what the score was.
+
+**Physical business** · Byars smooths the burger towel, belt under his arm. Pitts assigns one head to the jack and two to Babb.
+
+**Set detail** · Slide both chairs through the sand from Whipple’s morning towel snap. Two clean tracks reveal how long he saved those spaces.
+
 **Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Pitts leaves the 22½ unchallenged.
 
 **Acting** · Byars tucks the belt under one arm to smooth the burger towel on his own chair. One of Pitts’s heads watches the jack, two face Babb. One hand steadies the parasol. Look shuts the book, Babb lets the cord go slack and Whipple slides the chairs together. Five lean in. Both newcomers stand.
@@ -1168,6 +1372,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## LB-C-W12-W6
 
 **P028 · Till Supper · 16:30 · Aftermath** · [Portrait](portrait/LB-C-W12-W6.svg) · [Shots](boards/LB-C-W12-W6.svg)
+
+**Reader beat** · Whipple beats both newcomers to their excuses. All ten get the same welcome. Nobody asks what the score was.
+
+**Physical business** · Byars smooths the burger towel, belt under his arm. Hollingshead tips his shades up to inspect the disputed distance.
+
+**Set detail** · Slide both chairs through the sand from Whipple’s morning towel snap. Two clean tracks reveal how long he saved those spaces.
 
 **Sunday rehearsal** · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Hollingshead tips the shades up. No victory gesture.
 
@@ -1199,6 +1409,12 @@ One reader. Each study ID retains its original source number. Positions control 
 
 **P029 · The Final Two · 16:35 · Evidence** · [Portrait](portrait/R2-P026.svg) · [Shots](boards/R2-P026.svg)
 
+**Reader beat** · Let the ten have the last argument. Hold on the two names long enough to choose a side. Never give an answer.
+
+**Physical business** · Match the closing gap between chair backs to the gap between the two finalist rails. Stop both rails short of the vacant winner field.
+
+**Set detail** · Match the two chair tracks into the ends of the title rails, leaving the open championship line untouched.
+
 **Sunday rehearsal** · Let the finalist spaces carry equal light. No inferred seeding from Allen or the Purdy line.
 
 **Acting** · Keep the two certified names equally weighted at opposite ends of the line. The two arrivals remained standing.
@@ -1228,6 +1444,12 @@ One reader. Each study ID retains its original source number. Positions control 
 ## R2-P027
 
 **P030 · One Last Field · 16:45 · Environment** · [Portrait](portrait/R2-P027.svg) · [Shots](boards/R2-P027.svg)
+
+**Reader beat** · Bring the question from the cover back as sound implied by the fading image. No third gate, no answer, no route.
+
+**Physical business** · A last gust clears one pale step in the Crown field. Let mist cover it again while the separate Grove silhouette holds.
+
+**Set detail** · Let the chip in the stone and the notch of forest light from the cover disappear in that order before the gates fade.
 
 **Sunday rehearsal** · End on the empty field. Leave the last sound to cloth, with no payout or score call.
 

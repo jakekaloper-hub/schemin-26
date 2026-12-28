@@ -99,6 +99,16 @@ def world(g,b,stage=0):
  else:
   for x in range(-600,1800,190):line(510+(x-510)*.21,264,x,440,'#52656a')
   for y in [270,287,317,369,435]:line(0,y,1020,y,'#52656a')
+ if 4<=n<=13 and not g or 14<=n<=23 and g:
+  group('winter-trim')
+  for x in (38,935):
+   if g:
+    path(f'M{x} 34q19 20 43 0l-12 18 -12 -6 -17 6Z','#b9b7a0')
+   else:
+    path(f'M{x} 76q30 29 65 0','none','#35564c',13)
+    for dx in (17,33,49):dot(x+dx,89,4,'#af4940')
+   line(x+31,93,x+31,102,gold,2)
+  end()
  if b:
   for k in range(7):
    y=267+k*24;box(0,y,1020,9,'#192837');line(0,y,1020,y,slate)
@@ -121,8 +131,8 @@ def head(k,pose):
  if k=='P':
   for j in [-1,1,0]:
    # Keep neck roots fixed even as the three eye lines change.
-   pitch={'scan':(-46,-43,-40),'track':(-31,0,38),'watch':(-24,-19,-16),'pole':(4,8,13)}.get(pose,(-12,1,13))[j+1]
-   drop=({-1:6,0:-23,1:9} if pose=='track' else {-1:1,0:-23,1:1} if pose=='scan' else {-1:23,0:0,1:23})[j]
+   pitch={'heckle':(8,14,52),'scan':(-46,-43,-40),'track':(-31,0,38),'watch':(-24,-19,-16),'pole':(4,8,13)}.get(pose,(-12,1,13))[j+1]
+   drop=({-1:6,0:-23,1:9} if pose=='track' else {-1:1,0:-23,1:1} if pose in ('scan','heckle') else {-1:23,0:0,1:23})[j]
    group('serpent',f'translate({j*45} {drop})')
    path(f'M{-j*35} {56-drop}Q-10 27 0 12','none',ink,23);path(f'M{-j*35} {56-drop}Q-10 27 0 12','none','#407866',16)
    group('gaze-'+str(j),f'rotate({pitch} 0 12)')
@@ -224,7 +234,7 @@ def figure(k,x,y,side,pose,lean=0,sz=1,hit=None,wear=0):
   head_x=lean-({'D':15,'B':6,'P':49,'S':17}[k])
   path(f'M{head_x-10} {u-12}L{lean-12} {u+4}H{lean+12}L{head_x+9} {u-12}Z',bone if k=='D' else skin,ink,2)
  if n==14 and k=='P' and beat=='C':gaze='scan'
- if n==15 and k=='P' and beat=='B':gaze='pole'
+ if n==15 and k=='P' and beat=='B':gaze='heckle'
  angle=26 if n==8 and beat=='C' and k=='D' else -32 if n==10 and beat=='C' and k=='D' else -14 if n==10 and beat=='B' and k=='D' else -21 if n==20 and beat=='B' and k=='S' else 0
  group('head',f'translate({head_x} {u-28}) rotate({angle or (-14 if k=="S" and n==23 and pose=="sit" else -9 if k=="D" and wear and n!=13 else 0)})');iflook(k,gaze);end()
  drop=pose in ['sit','drop','flag','release']
@@ -359,8 +369,15 @@ def action(n,i,w):
   path('M205 337H815L924 405H96Z','none','#b29969',4)
   for x in (175,510,845):line(x,399,x,411,gold,4)
   end()
+ if n==16 and i==0:
+  group('quiet-amen')
+  line(45,231,84,197,slate,15);line(116,231,92,197,slate,15)
+  path('M75 203L85 171L89 170L99 203Z',bone,ink,2)
+  line(88,173,88,200,slate,2)
+  end()
  if n==8:
   group('boot-reference')
+  path('M562 370l32 -4 38 14 -4 8 -53 -4Z','#797765')
   line(572,334,596,410,'#bbb197',3)
   for x in (582,628):line(x,386,x+4,398,gold,3)
   end()
@@ -368,7 +385,7 @@ def action(n,i,w):
   group('marker-control','translate(311 0)' if i==0 else 'translate(0 0)')
   path('M405 312H615L652 398H368Z','none','#c7ac71',4)
   end()
- if n==7 and i in (0,1):
+ if (n==7 and i in (0,1)) or (n==11 and i==2):
   group('gallery-collar')
   for x in (90,166):
    line(x,241,x+(18 if i or x==166 else 0),184,ink,33)
@@ -379,8 +396,11 @@ def action(n,i,w):
    end()
   segment((99,203),(125,210),slate,ice,15)
   segment((125,210),(163,194),slate,ice,13,True)
-  palm(163,194,'grip' if not i else 'open',gold,-25)
+  palm(163,194,'grip',gold,-25)
   box(26,228,202,10,'#573c34')
+  for x in (68,146):
+   for j in range(4):line(x+j*4,229,x+j*4,234,ice,2)
+  if n==11:dot(123,170,4,ink)
   end()
  if n==4 and i==1:
   timber(895,376,-10,.94);figure('B',204,374,1,'lower',4,.97);figure('D',765,374,-1,'carry',10,.97);return
@@ -437,7 +457,12 @@ def action(n,i,w):
    path('M-37 -33L-12 -38 12 -33 37 -38V16L12 21 -12 16 -37 21Z',bone,ink,3)
    line(-12,-38,-12,16,'#ae986d',2);line(12,-33,12,21,'#ae986d',2)
    path('M-28 9L-11 -8 2 0 21 -21','none','#364f45',5)
-   dot(21,-21,6,'#a4372b');end()
+   dot(21,-21,6,'#a4372b')
+   if x==563:
+    group('blank-reverse')
+    path('M5 19L37 -12Q49 22 5 19Z',ice,ink,2)
+    end()
+   end()
  if mode=='clash':sep=68*scale;lean=35 if n%2 else 24;lean2=59-lean;lft=rgt='clash'
  if mode=='press':scale=.88;sep=68*scale;lean=25;lean2=34;lft=rgt='clash'
  if mode=='hit':sep=167*scale;lean=19;lean2=23;lft=rgt='brace'

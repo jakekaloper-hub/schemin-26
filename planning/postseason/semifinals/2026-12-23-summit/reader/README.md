@@ -1,5 +1,5 @@
 # The Island Narrows · Round 2 Playoffs
-[Independent regrade](REGRADE.md) · [Combat rehearsal](COMBAT.md) · [Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Entertainment summit](ENTERTAINMENT.md) · [Technical checkpoint](REGRADE.md) · [Combat rehearsal](COMBAT.md) · [Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
@@ -83,18 +83,20 @@ The Inklings pass carries one joke through three cuts. A shortage of chairs beco
 
 *Sunday rehearsal · nonprinting · Keep four faces equally legible. Give the two trailers, Byars and Pitts, the direct gaze.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p001) · Ask readers who they can bear to hear from. P029 returns the question to the ten and P030 lets them argue.*
+
 [Portrait study](portrait/R2-P001.svg) · [Performance and continuity](DIRECTION.md#r2-p001)
 
 *PNG composition · 09:30 · One 35 mm tableau. Separate cold carved stone and green cloth through mist. Set the masthead in open sky. Keep all four silhouettes equally weighted.*
 
-Four contenders. Two final berths. One winter weekend.
+Four men left. Who do you want to hear from all offseason?
 
 **Typeset factual/title block**
 - PRO SCHEMIN ’26
 
-*Editable type measured. Final artwork proof held.*
+*Revised copy measured in the current portrait study. Final artwork proof held.*
 
-[Editable previsualization](../visual-preflight/drawings/R2-P001.svg)
+
 
 <details><summary>Nonprinting corrected shot contract</summary>
 
@@ -113,13 +115,15 @@ Continuity out: Orientation; no outcome implied.
 
 *Sunday rehearsal · nonprinting · Separate the historical seeds from the Sunday amounts. Do not reorder the four portraits by live rank.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p002) · Let the imagined group discount hang over three identical starts. Name all three owners before the bracket.*
+
 [Portrait study](portrait/R2-P002.svg) · [Performance and continuity](DIRECTION.md#r2-p002)
 
 *PNG composition · 09:40 · Let the two reliefs occupy the upper half. Set the seeds on parallel rails below. Preserve full names and equal space for both contenders.*
 
-Five weeks in, Duckhook, Hollingshead and Pitts were all 2–3. Byars had lost his first two and won the next three. By Christmas he’d earned a bye. Duckhook had earned another shot at him.
+At 2–3, Duckhook, Hollingshead and Pitts could’ve booked a group rate at the Beach. Byars went from 0–2 to a bye.
 
-Across the island, Hollingshead brought seven straight wins into the grove. Pitts brought five. Only one streak could survive Christmas.
+Seven straight for Hollingshead. Five for Pitts. Somebody was going home on a one-game skid.
 
 **Typeset factual/title block**
 - CROWN STAIR
@@ -152,11 +156,13 @@ Continuity out: Four seeded contenders known.
 
 *Sunday rehearsal · nonprinting · Carry the sound of wood on stone across the cut to Look’s pencil. Let the red cloth stay offscreen.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p003) · Make the house move the moment the joke lands. Carry the tip of the unused sword to the point of Look’s pencil.*
+
 [Portrait study](portrait/R2-P003.svg) · [Performance and continuity](DIRECTION.md#r2-p003)
 
 *PNG composition · 09:55 · Quarterfinals occupy the lead panel. Match the edge of the receipts to separate equipment details. Do not suggest a shared room.*
 
-Duckhook sent the Chins to the Beach. Hollingshead sent the Red Leopards. Pitts sent D0nkey K0ng, who took the betting business with him.
+Duckhook sent the Chins to the Beach. Hollingshead sent the Red Leopards. Pitts beat D0nkey K0ng. The house relocated.
 
 Byars had spent the round without lifting a sword. The golfer intended to make up for that.
 
@@ -187,6 +193,8 @@ Continuity out: Four pristine characters ready independently.
 [LB-A · drawing](boards/LB-A.svg)
 
 *Sunday rehearsal · nonprinting · After UNDER 20.0, stop the pencil. Cut to Whipple counting seats before any mark can read as settlement.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p004) · Keep Babb measuring while Jake counts. Let Whipple alone look past them toward the two empty chair widths.*
 
 *Nonprinting direction · The final entry means last in listing order. Use the threshold as a page turn. No bettor identity or bet-placement time.*
 
@@ -221,6 +229,8 @@ Whipple shook the sand out of his towel. “Till supper.”
 [R2-P004 · drawing](boards/R2-P004.svg)
 
 *Sunday rehearsal · nonprinting · Image A. Play the first line under the load. Let the timber land before Byars answers. His line concerns the quarterback. No concession. Only the empty PURDY 13 jersey is on the cross.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p005) · Break after 2.84. The reader needs time to do Byars’ arithmetic before he studies the empty sleeves.*
 
 *Nonprinting direction · The 2025 semifinal was decided by 0.40. Purdy started for The Immortal. Keep that history separate from the Week 10 cake and the current 2.84.*
 
@@ -270,6 +280,8 @@ Continuity out: The jersey stays below on a freestanding support. Both approach 
 
 *Sunday rehearsal · nonprinting · Image A. Byars answers the boast with his sword. Catch it above the hat, hold one breath, then let the Christmas exchange land.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p006) · Duckhook delivers the taunt to the gallery. Byars delivers Merry Christmas to Duckhook alone, close enough to hear him swallow.*
+
 *Nonprinting direction · The glance back costs him the first move. Hold the blade an inch above the brim. Let “Keep the receipt” land on the recoil. No wager graphic over the fight.*
 
 [Portrait study](portrait/R2-P005.svg) · [Performance and continuity](DIRECTION.md#r2-p005)
@@ -313,6 +325,8 @@ Continuity out: Both upright, sleeve creased. Duckhook now watches Byars.
 
 *Sunday rehearsal · nonprinting · Richardson’s 19.42 against 2.84 gives the putter credibility. Catch the blade on the shaft, then let the wrists give.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p007) · Let the tall king cover the high line. The payoff comes through the strip of light he forgot below his elbow.*
+
 [Portrait study](portrait/R2-P006.svg) · [Performance and continuity](DIRECTION.md#r2-p006)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -325,7 +339,7 @@ Continuity out: Both upright, sleeve creased. Duckhook now watches Byars.
 
 *PNG composition · 10:23 · Frame the sidestep from the outside hip at 40 mm. Follow the club through open air and land on the new foot position. Leave the caption on still stone.*
 
-Anthony Richardson Sr. put up 19.42 for Duckhook. Byars turned his shoulder to shut the door. He’d left the bottom half open.
+Duckhook got 19.42 from Anthony Richardson Sr. All he needed from Byars was an inch. He found it under the king’s elbow.
 
 The second knock landed low against the king’s armored ribs.
 
@@ -352,6 +366,8 @@ Continuity out: Byars plate scuff, Duckhook seam tear; both upright.
 
 *Sunday rehearsal · nonprinting · Hold the shoulder contact. Smith-Njigba and Hubbard combine for 49.70. Give Byars enough purchase to move both bodies.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p008) · The man holding the collar leans farther than the one he saved. Empty space over the rail sells it.*
+
 [Portrait study](portrait/R2-P007.svg) · [Performance and continuity](DIRECTION.md#r2-p007)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -364,7 +380,7 @@ Continuity out: Byars plate scuff, Duckhook seam tear; both upright.
 
 *PNG composition · 10:30 · High gallery view. Catch the collar pull behind the rail before contact, both spectators leaning at contact. Keep the clash on level ground. Let the crooked hat carry the exit.*
 
-Jaxon Smith-Njigba and Chuba Hubbard gave Byars 49.70 between them. He drove Duckhook back. A man in the gallery caught his neighbor by the collar. They both leaned in again.
+Jaxon Smith-Njigba and Chuba Hubbard gave Byars 49.70. He drove Duckhook back. A man in the gallery caught his neighbor by the collar. On the next lean the rescuer was out in front.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -389,6 +405,8 @@ Continuity out: Hat askew, cape rumple, earlier scuffs persist.
 
 *Sunday rehearsal · nonprinting · Cut from Shakir’s 24.30 to Duckhook’s planted foot. Measure the retreat against the flat landing seam. No contact on steps.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p009) · Make Duckhook say what every league reader is thinking about the November blowout. Then give Byars a one-boot reply.*
+
 [Portrait study](portrait/R2-P008.svg) · [Performance and continuity](DIRECTION.md#r2-p008)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -401,7 +419,7 @@ Continuity out: Hat askew, cape rumple, earlier scuffs persist.
 
 *PNG composition · 10:34 · Score difference in a quiet inset. Hold a 65 mm over-guard view until Byars gives ground. Keep his belt and both heels visible in the recovery.*
 
-Byars had beaten him by 81.09 in November. Over fourteen weeks the difference was only 53.67.
+Byars beat him by 81.09 in November. Over fourteen weeks the difference was 53.67. “You’ve been living off that one Sunday,” Duckhook said.
 
 Khalil Shakir gave Duckhook 24.30. Duckhook was laying six at The Look Book. Byars gave him the length of one boot.
 
@@ -431,6 +449,8 @@ Continuity out: Glove scuff joins existing damage.
 [R2-P009 · drawing](boards/R2-P009.svg)
 
 *Sunday rehearsal · nonprinting · Match knee heights. The older 0.12 and 0.40 belong here. Save the new fraction for Look’s book.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p010) · Beat the knee impacts like the last two digits of a score. Make the Mud Dogs comparison linger without a third statistic.*
 
 [Portrait study](portrait/R2-P009.svg) · [Performance and continuity](DIRECTION.md#r2-p009)
 
@@ -470,6 +490,8 @@ Continuity out: Both recover standing; knee dust and fatigue.
 [R2-P010 · drawing](boards/R2-P010.svg)
 
 *Sunday rehearsal · nonprinting · With Golden 16.50 and Olave 16.90 almost level, build pressure in two near-equal efforts. No extra hit.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p011) · Whipple’s old request becomes a private joke at the king’s expense. Hang on the hood just long enough to register attention.*
 
 [Portrait study](portrait/R2-P010.svg) · [Performance and continuity](DIRECTION.md#r2-p010)
 
@@ -512,6 +534,8 @@ Continuity out: Neutral crest reset; weapons owned.
 
 *Sunday rehearsal · nonprinting · At 12:37 the lead was 16.82. At 20:34 it was 30.58. Widen the interval between breaths and leave the bell alone.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p012) · The collar rescuer draws breath to shout. Cut his line short with the sound of leather.*
+
 [Portrait study](portrait/R2-P011.svg) · [Performance and continuity](DIRECTION.md#r2-p011)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -524,7 +548,7 @@ Continuity out: Neutral crest reset; weapons owned.
 
 *PNG composition · 10:45 · Let a 90 mm double grip open the page. Breath fades in the pause. End on two upright bodies in equal light before either branch.*
 
-Someone in the gallery drew breath to shout. Duckhook heard the breath. The shout never came. He shifted his glove on the grip. Across the crest, Byars heard the leather squeak.
+The man with a fistful of collar opened his mouth. Duckhook adjusted his grip. The leather squeaked. Everybody heard it.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -548,6 +572,8 @@ Continuity out: Both upright but tired; exact neutral state for either P012 bran
 [R2-P012-W8 · drawing](boards/R2-P012-W8.svg)
 
 *Sunday rehearsal · nonprinting · Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Byars clears the frame without looking down at Thirteen.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p013) · If Byars wins, hold on Duckhook hearing the putter settle. If Duckhook wins, let the nod make the laugh permissible.*
 
 *Nonprinting direction · Byars controls the crest boundary. Keep the putter with Duckhook. No response to the fourth knock.*
 
@@ -592,6 +618,8 @@ Continuity out: Selected winner upright, loser conscious; all prior wear persist
 
 *Sunday rehearsal · nonprinting · Keep the jersey below the stairs. The quarterback gap cannot decide who opens the door. Let the nod precede the laugh. Point at Byars, never at the jersey.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p013) · If Byars wins, hold on Duckhook hearing the putter settle. If Duckhook wins, let the nod make the laugh permissible.*
+
 [Portrait study](portrait/R2-P012-W12.svg) · [Performance and continuity](DIRECTION.md#r2-p012-w12)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -634,6 +662,8 @@ Continuity out: Duckhook lowers his hand before the result cut. Byars keeps his 
 [R2-P013-W8 · drawing](boards/R2-P013-W8.svg)
 
 *Sunday rehearsal · nonprinting · Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p014) · Stay with the defeated man. The urge to straighten a brim or check a belt is more personal than an extra celebration.*
 
 [Portrait study](portrait/R2-P013-W8.svg) · [Performance and continuity](DIRECTION.md#r2-p013-w8)
 
@@ -681,6 +711,8 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 *Sunday rehearsal · nonprinting · Reserve the certified Crown figures. Do not promote 145.42 or 114.84 to the result panel.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p014) · Stay with the defeated man. The urge to straighten a brim or check a belt is more personal than an extra celebration.*
+
 [Portrait study](portrait/R2-P013-W12.svg) · [Performance and continuity](DIRECTION.md#r2-p013-w12)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -727,6 +759,8 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 *Sunday rehearsal · nonprinting · At 9:03 PM CT Cam Little had 12.00, up ten since 8:34. Actual total 270.26. Projection 319.99, back above 311½. All four parlays still trailed. Babb’s end shakes. No house settlement.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p015) · Let the reader spot the tremor on Babb’s side first. Four open tickets remain legible as a group. The two Heists stay together.*
+
 *Nonprinting direction · Earlier at the tavern. The figures beneath the slips are a timestamped projection replay.*
 
 [Portrait study](portrait/LB-B.svg) · [Performance and continuity](DIRECTION.md#lb-b)
@@ -735,7 +769,7 @@ Continuity out: Crown result certified; transition editorial to Grove, no actual
 
 **Production hold · 14:55 · Tavern access, preceding Crown result and market recheck. Retrospective dialogue only. Do not infer when the prices were set or why they differ.**
 
-Earlier at the tavern. Four parlays, all four trailing. Two Heists, same picks, different prices.
+Earlier at the tavern. Four parlays trailing. Two Heists. Same picks, different prices.
 
 “Parlay graveyard,” Zeek said.
 
@@ -758,6 +792,8 @@ Crown 311½ · 8:40 PM CT 310.37 → 9:03 PM CT 319.99 · Projections
 [R2-P014 · drawing](boards/R2-P014.svg)
 
 *Sunday rehearsal · nonprinting · Start wide on the contested cloth. Hold Pitts upright against the weight of three scorers.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p016) · Hold the gold glare across the three squints. Let only Hollingshead think the line was funny.*
 
 [Portrait study](portrait/R2-P014.svg) · [Performance and continuity](DIRECTION.md#r2-p014)
 
@@ -801,6 +837,8 @@ Continuity out: Both ready and armed at outer court.
 
 *Sunday rehearsal · nonprinting · Give both contenders identical maps. Keep the 22½ line separate from the full-season margin and the live deficit.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p017) · The center head ignores the heckler. One outside head steals a look, and the last line confirms the betrayal.*
+
 [Portrait study](portrait/R2-P015.svg) · [Performance and continuity](DIRECTION.md#r2-p015)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -815,7 +853,7 @@ Continuity out: Both ready and armed at outer court.
 
 In November, Hollingshead beat Pitts by 6.10. At 9:31 p.m. Central, Pitts trailed by 66.34.
 
-“The book gave you twenty-two and a half,” somebody called. “See if the rest are on the back of that map.”
+“The book gave you twenty-two and a half,” somebody called. “See if the rest are on the back of that map.” One head checked.
 
 **Typeset factual/title block**
 - 2024 WEEK 3 · Pitts 96.78 — Hollingshead 88.02
@@ -845,6 +883,8 @@ Continuity out: Both approach terrace by own route.
 [R2-P016 · drawing](boards/R2-P016.svg)
 
 *Sunday rehearsal · nonprinting · Allen’s 34.54 supplies the long first drive. Keep Hollingshead’s feet visible through the contact.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p018) · Set the tiny Amen where a noisy caption would usually go. Return straight to serious faces.*
 
 [Portrait study](portrait/R2-P016.svg) · [Performance and continuity](DIRECTION.md#r2-p016)
 
@@ -883,6 +923,8 @@ Continuity out: Dust/damp splashes; neither disarmed.
 
 *Sunday rehearsal · nonprinting · McConkey’s 10.20 gives Pitts a credible answer. Keep his three sightlines on one human base.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p019) · Match the golden cup held high to the same cup at the taunt. Now Hollingshead has to kneel beneath it.*
+
 [Portrait study](portrait/R2-P017.svg) · [Performance and continuity](DIRECTION.md#r2-p017)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -895,7 +937,7 @@ Continuity out: Dust/damp splashes; neither disarmed.
 
 *PNG composition · 15:36 · Compress the shoulder line from a 65 mm side angle. End on the planted foot rather than another frontal guard. Leave type on undisturbed earth.*
 
-Ladd McConkey gave Pitts 10.20. Hollingshead gave him a shoulder’s width. Pitts stepped into it. The golden cup stayed up. Hollingshead went down on one knee.
+Ladd McConkey gave Pitts 10.20. Hollingshead gave him a shoulder’s width. Pitts took it. The golden cup stayed high. The man under it went down on one knee.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -920,6 +962,8 @@ Continuity out: Slob knee/hem mud, Pitts upright.
 
 *Sunday rehearsal · nonprinting · Tucker’s 25.90 supplies the upward push. Show the support hand leaving the earth only after the hips rise.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p020) · Cut from the point total to the cost of standing up. Let the scratch land last.*
+
 [Portrait study](portrait/R2-P018.svg) · [Performance and continuity](DIRECTION.md#r2-p018)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -932,7 +976,7 @@ Continuity out: Slob knee/hem mud, Pitts upright.
 
 *PNG composition · 15:38 · Start with soil pushed up around the palm. Track the rising shoulder to the scuff in the breastplate. Preserve that scuff through the verdict.*
 
-The hand that had celebrated Sean Tucker’s 25.90 came up full of mud. Hollingshead drove his shoulder in. A bright scratch opened in the gold on Pitts’s chest.
+Sean Tucker could get him 25.90. He couldn’t get him off that knee. Hollingshead dug into the mud and came up shoulder first. A bright scratch opened in the gold on Pitts’s chest.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -957,6 +1001,8 @@ Continuity out: Pitts plate/gauntlet scuffed, Slob mud persists.
 
 *Sunday rehearsal · nonprinting · McMillan’s 22.70 completes the trio. Let Pitts see the third threat before he can shift his weight.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p021) · Give the middle head the last beat. Use the two outer glances to misdirect the reader before the shaft fills the gap.*
+
 [Portrait study](portrait/R2-P019.svg) · [Performance and continuity](DIRECTION.md#r2-p019)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -969,7 +1015,7 @@ Continuity out: Pitts plate/gauntlet scuffed, Slob mud persists.
 
 *PNG composition · 15:41 · Three reactions in one 45 mm view. Outer heads read the shaft and feet. Center head watches the gap between plunger and feet. Keep two hands and both legs visible.*
 
-Tetairoa McMillan, Allen and Tucker had given Hollingshead 83.14. One head watched the cup. One watched his boots. The middle one watched the gap. That was where the trident shaft went.
+Allen, McMillan and Tucker had given Hollingshead 83.14. One head watched the cup. One watched his boots. The one he should’ve worried about hadn’t moved.
 
 *Revised copy measured in the current portrait study. Final artwork proof held.*
 
@@ -994,6 +1040,8 @@ Continuity out: Both upright, Slob muddy bare knee/brief edge and Pitts scuff pe
 
 *Sunday rehearsal · nonprinting · Pitts gained 1.10 between the 20:31 and 20:34 reads. Let him take up slack. Do not attribute the gain to a specific play.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p022) · Repeat the earlier squint in reverse. Hollingshead looks into the light while all three heads stay low.*
+
 [Portrait study](portrait/R2-P020.svg) · [Performance and continuity](DIRECTION.md#r2-p020)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -1006,7 +1054,7 @@ Continuity out: Both upright, Slob muddy bare knee/brief edge and Pitts scuff pe
 
 *PNG composition · 15:49 · Reopen to a 24 mm clearing view. Show the gap to the fabric before closing the bind. Leave the untouched cloth in sharp silhouette.*
 
-The Christmas standard snapped above his shades. Hollingshead looked up.
+A square of red slid across Hollingshead’s shades. He looked up.
 
 Pitts had been waiting for him to look up.
 
@@ -1032,6 +1080,8 @@ Continuity out: Mutual recoil, visible exhaustion; neutral marker untouched.
 [R2-P021 · drawing](boards/R2-P021.svg)
 
 *Sunday rehearsal · nonprinting · Contrast the prior 82.78 with 69.30 in progress. Leave the standard audible and the outcome unseen.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p023) · Let the cloth move while the arms stay down. The flag is the last thing in the grove still willing to talk.*
 
 [Portrait study](portrait/R2-P021.svg) · [Performance and continuity](DIRECTION.md#r2-p021)
 
@@ -1072,6 +1122,8 @@ Continuity out: Identical neutral exhausted stance; no marker possession.
 
 *Sunday rehearsal · nonprinting · The 83.14 trio is pressure, never the deciding play by itself. Hollingshead must recover his footing before the claim.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p024) · If Hollingshead wins, let three chins answer his earlier boast. If Pitts wins, let a moment of unanimity replace a speech. Control and signal precede the lift.*
+
 [Portrait study](portrait/R2-P022-W3.svg) · [Performance and continuity](DIRECTION.md#r2-p022-w3)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -1086,9 +1138,9 @@ Continuity out: Identical neutral exhausted stance; no marker possession.
 
 **Hold until certified Grove result.**
 
-Hollingshead turned the fork aside and held the marker. He laid down the plunger. The arbiter gave the sign. The semifinal was over before he touched the cloth.
+Hollingshead turned the fork aside and held the marker. Both tools settled in the mud. The arbiter signaled. The semifinal was over. Hollingshead raised the flag.
 
-As the pole rose, three chins lifted with it.
+For once, all three heads looked up to him.
 
 - R2-022W3A — Slob redirects trident shaft with plunger; guarded shoulder-to-armor contact, both on level center.
 - R2-022W3B — Pitts settles seated conscious, trident safely rests; Slob recovers upright and rests plunger clear. Hollingshead shifts his weight off his palm. The plunger stays behind as he reaches.
@@ -1099,6 +1151,8 @@ As the pole rose, three chins lifted with it.
 [R2-P022-W6 · drawing](boards/R2-P022-W6.svg)
 
 *Sunday rehearsal · nonprinting · The 83.14 trio is pressure, never the deciding play by itself. Let Pitts win the last inch, with the deficit remembered.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p024) · If Hollingshead wins, let three chins answer his earlier boast. If Pitts wins, let a moment of unanimity replace a speech. Control and signal precede the lift.*
 
 [Portrait study](portrait/R2-P022-W6.svg) · [Performance and continuity](DIRECTION.md#r2-p022-w6)
 
@@ -1114,9 +1168,9 @@ As the pole rose, three chins lifted with it.
 
 **Hold until certified Grove result.**
 
-Pitts let the cup go wide and stepped into the lane it left him. He held the marker. Both weapons lay in the dirt when the arbiter signaled. The semifinal was over.
+Pitts slipped past the cup and held the marker. Both tools lay still. At the arbiter’s signal the semifinal was over.
 
-Two hands raised the standard. All three heads followed it.
+For once all three heads agreed. Up went the standard.
 
 - R2-022W6A — Pitts checks plunger shaft with trident and closes with grounded shoulder contact.
 - R2-022W6B — Slob settles seated conscious, plunger secure; Pitts rises on two feet and rests trident. Three gazes converge on the pole only when the trident is down.
@@ -1127,6 +1181,8 @@ Two hands raised the standard. All three heads followed it.
 [R2-P023-W3 · drawing](boards/R2-P023-W3.svg)
 
 *Sunday rehearsal · nonprinting · Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p025) · Answer the opening records through the loser’s viewpoint. Hold on the raised chins or reflected cloth before placing the winner’s name.*
 
 [Portrait study](portrait/R2-P023-W3.svg) · [Performance and continuity](DIRECTION.md#r2-p023-w3)
 
@@ -1174,6 +1230,8 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 
 *Sunday rehearsal · nonprinting · Block the 138.74 and 69.30 snapshot from both result variants. Hold the result fields empty.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p025) · Answer the opening records through the loser’s viewpoint. Hold on the raised chins or reflected cloth before placing the winner’s name.*
+
 [Portrait study](portrait/R2-P023-W6.svg) · [Performance and continuity](DIRECTION.md#r2-p023-w6)
 
 <details><summary>Combat rehearsal · nonprinting</summary>
@@ -1220,13 +1278,15 @@ Continuity out: Both matchups certified only when provider confirms; no admissio
 
 *Sunday rehearsal · nonprinting · Return to Look’s hovering pencil. Give the pause to Babb. The spread, total and straight winner are three different questions.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p026) · Locate the voices at the Beach in the first line. Let the two columns answer Look’s two fingers. No face or bettor appears on the record.*
+
 *Nonprinting direction · Keep the Beach voice in narration over the separate official record. The official score settles advancement. Together means the total. Apart means the margin. No payout implied.*
 
 [Portrait study](portrait/R2-P024.svg) · [Performance and continuity](DIRECTION.md#r2-p024)
 
 *PNG composition · 16:15 · Gallery gestures and canopy reactions use distinct backgrounds. Cut to the official record. Set the Beach question as narration outside that record. No communications device.*
 
-The Beach got the names first. Look kept his pencil in the air.
+Back at the Beach, Look heard the names. His pencil never touched the page.
 
 “By how many?”
 
@@ -1244,13 +1304,15 @@ Babb sighed. “You want the difference or the total?” Look held up two finger
 
 *Sunday rehearsal · nonprinting · Keep the bracket unfilled. Two paths per matchup remain until both are certified.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p027) · Make a quick rule about complimentary lineup advice. Stop before the reader expects an explanation.*
+
 [Portrait study](portrait/R2-P025.svg) · [Performance and continuity](DIRECTION.md#r2-p025)
 
 *PNG composition · 16:25 · Compose five, three and two as successive ink weights on one ledger surface. Keep ten full names legible with a separate last pair. No arrival claim.*
 
 Five missed the playoffs. Three came off the bracket last week. Two more names went down in ink.
 
-At Losers Beach you could get a towel, a chair and advice from every man who’d arrived before you. The towel was optional.
+At Losers Beach the towel was optional. The first three opinions about your flex were complimentary.
 
 **Hold until both certified results.**
 
@@ -1263,6 +1325,8 @@ At Losers Beach you could get a towel, a chair and advice from every man who’d
 [LB-C-W8-W3 · drawing](boards/LB-C-W8-W3.svg)
 
 *Sunday rehearsal · nonprinting · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Pitts leaves the 22½ unchallenged.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p028) · Whipple beats both newcomers to their excuses. All ten get the same welcome. Nobody asks what the score was.*
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
 
@@ -1294,6 +1358,8 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 *Sunday rehearsal · nonprinting · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Duckhook keeps his pointing hand down. Hollingshead tips the shades up. No victory gesture.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p028) · Whipple beats both newcomers to their excuses. All ten get the same welcome. Nobody asks what the score was.*
+
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
 
 [Portrait study](portrait/LB-C-W8-W6.svg) · [Performance and continuity](DIRECTION.md#lb-c-w8-w6)
@@ -1323,6 +1389,8 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 [LB-C-W12-W3 · drawing](boards/LB-C-W12-W3.svg)
 
 *Sunday rehearsal · nonprinting · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Pitts leaves the 22½ unchallenged.*
+
+*[Entertainment direction](ENTERTAINMENT.md#p028) · Whipple beats both newcomers to their excuses. All ten get the same welcome. Nobody asks what the score was.*
 
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
 
@@ -1354,6 +1422,8 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 *Sunday rehearsal · nonprinting · Welcome only the two certified arrivals. Let the cord soften as the book shuts. The eight original spectators react to the people before the slips. Byars looks past the Purdy slip. Hollingshead tips the shades up. No victory gesture.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p028) · Whipple beats both newcomers to their excuses. All ten get the same welcome. Nobody asks what the score was.*
+
 *Nonprinting direction · Look closes the cover, not the market. Keep the last word with Whipple. No requirement that either arrival lost a wager.*
 
 [Portrait study](portrait/LB-C-W12-W6.svg) · [Performance and continuity](DIRECTION.md#lb-c-w12-w6)
@@ -1384,6 +1454,8 @@ Whipple slid the two chairs together. “Merry Christmas, boys.”
 
 *Sunday rehearsal · nonprinting · Let the finalist spaces carry equal light. No inferred seeding from Allen or the Purdy line.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p029) · Let the ten have the last argument. Hold on the two names long enough to choose a side. Never give an answer.*
+
 [Portrait study](portrait/R2-P026.svg) · [Performance and continuity](DIRECTION.md#r2-p026)
 
 *PNG composition · 16:35 · Cut the paired chair backs into two narrow title rails. Let a single open championship line occupy the lower half. No trophy or champion.*
@@ -1404,13 +1476,15 @@ By supper the argument was down to one question. Which of these two could they s
 
 *Sunday rehearsal · nonprinting · End on the empty field. Leave the last sound to cloth, with no payout or score call.*
 
+*[Entertainment direction](ENTERTAINMENT.md#p030) · Bring the question from the cover back as sound implied by the fading image. No third gate, no answer, no route.*
+
 [Portrait study](portrait/R2-P027.svg) · [Performance and continuity](DIRECTION.md#r2-p027)
 
 *PNG composition · 16:45 · Dissolve the rails into two empty gate shapes in fog. End on a single cold field of type with no third bracket, place name or human figure.*
 
-At the last light of Christmas weekend, the mist took the steps first. Then the trees. For a little while you could still make out the two gates.
+At last light the mist took the steps, then the trees. For a minute you could still see both gates.
 
-By dark, you had to know where to look.
+You could hear the argument from the Beach long after that.
 
 **Hold until both certified results.**
 

@@ -104,6 +104,8 @@ for page in pages:
    page['editorial_only']={'challenge_id':a['challenge_id'],'candidate_venue':a['venue'],'scope':'FICTION_ONLY'}
 import combat
 combat.apply(pages)
+import entertainment
+entertainment.apply(pages)
 paths={}
 for c,g in itertools.product([8,12],[3,6]):
  def take(p):
@@ -113,7 +115,7 @@ for c,g in itertools.product([8,12],[3,6]):
  paths[f'W{c}-W{g}']=[p['id'] for p in pages if take(p)]
 save('contract.json',dict(edition='The Island Narrows',week=16,season=2026,reader_count=30,treatment_count=len(pages),parent_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),gate_states={**base['gate_states'],'challenge_shortlist_review':'COMMISSIONER_APPROVED_WEEK_16_2_FICTION_ONLY','editorial_venue_context':'DRAFT_CONTEXT_ONLY'},selection=None,render_authorized=False,release_eligible=False,paths=paths,pages=pages))
 md=['''# The Island Narrows · Round 2 Playoffs
-[Independent regrade](REGRADE.md) · [Combat rehearsal](COMBAT.md) · [Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
+[Entertainment summit](ENTERTAINMENT.md) · [Technical checkpoint](REGRADE.md) · [Combat rehearsal](COMBAT.md) · [Current fictional challenge decisions](AUTHORITY.md) · [Week 15 drift audit](DRIFT.md) · [Current gate review](GATES.md) · [Lettered studies](wall.svg) · [Silent studies](silent.svg)
 
 [Sunday scoring checkpoint](SUNDAY.md) · [Reference mounts](mounts.md) · [Inklings](ink.md) · [Anatomy](anatomy.md) · [Environment](environment.md)
 
@@ -163,6 +165,7 @@ for p in pages:
  id=p['id']
  md.append(f"\n## P{p['slot']:03} · {p['title']}\n\n[{id} · drawing]({p['board']})\n")
  md.append('*Sunday rehearsal · nonprinting · '+p['sunday']+'*\n')
+ md.append(f"*[Entertainment direction](ENTERTAINMENT.md#p{p['slot']:03}) · {p['entertainment']['story']}*\n")
  if 'direction_note' in p:md.append('*Nonprinting direction · '+p['direction_note']+'*\n')
  md.append(f"[Portrait study](portrait/{id}.svg) · [Performance and continuity](DIRECTION.md#{id.lower()})\n")
  if 'editorial_only' in p:
@@ -178,7 +181,7 @@ for p in pages:
   md.append('\n'.join('- '+q['beat_id']+' — '+q['direction'] for q in p['shots']))
  elif 'source_slot' in p:
   s=old.split('## '+id+' — ')[1].split('\n',1)[1].split('\n## ')[0]
-  if 'editorial_only' in p or p['slot'] in (2,3):
+  if 'editorial_only' in p or p['slot'] in (1,2,3):
    old16=next(x for x in json.loads(src.read_text())['pages'] if x['id']==id)
    for i in range(2,len(p['exact_static_copy'])):s=s.replace(old16['exact_static_copy'][i],p['exact_static_copy'][i])
    s=re.sub(r'\*Copyfit:.*?\*', '*Revised copy measured in the current portrait study. Final artwork proof held.*',s)

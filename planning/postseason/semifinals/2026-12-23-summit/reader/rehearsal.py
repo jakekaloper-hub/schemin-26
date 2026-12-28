@@ -139,7 +139,10 @@ for id,p in pages.items():
    if n==30:sizes=[.33,.44,.23]
    if n==24:sizes=[.32,.30,.38]
    a,b=[int(free*t) for t in sizes[:2]]
-   pics([0],a);pics([1],b);copy(body[:1]);pics([2],free-a-b);copy(body[1:])
+   if n==30:
+    pics([0],a);copy(body[:1]);pics([1],b);copy(body[1:]);pics([2],free-a-b)
+   else:
+    pics([0],a);pics([1],b);copy(body[:1]);pics([2],free-a-b);copy(body[1:])
   elif n==3:
    pics([0],376);copy(body);pics([1],(free-376)//2);pics([2],free-376-(free-376)//2)
   elif n in (5,17):
@@ -182,6 +185,8 @@ for id,p in pages.items():
  P('portrait/'+id+'.svg').write_text('\n'.join(out))
  metrics[id]=dict(family=family,position=n,time=p['time'],frames=zones,reserved_rows=reserve,swatches=pal,source_sha256=hashlib.sha256(raw.encode()).hexdigest())
  deck += ['## '+id,'',f"**P{n:03} · {p['title']} · {p['time']} · {family}** · [Portrait](portrait/{id}.svg) · [Shots]({p['board']})",'']
+ for tag,cue in p['entertainment'].items():
+  deck+=['**'+{'story':'Reader beat','business':'Physical business','set':'Set detail'}[tag]+'** · '+cue,'']
  if 'editorial_only' in p:
   deck+=['**Combat rehearsal**','']+['- '+q['beat_id']+' — '+q['combat_direction'] for q in p['shots']]+['']
  for title,val in [('Sunday rehearsal',p['sunday']),('Acting',v['perform']),('Physical sound cue',v['sound']),('Silent intent',v['silent']),('Page turn',v['turn']),('Lens sequence',l['lens']),('Key light',l['key']),('Bounce',l['bounce']),('Surface',l['texture']),('Wardrobe',c['wardrobe']),('Props',c['props']),('Position and contact',c['blocking']),('Witnesses',c['spectators'])]:

@@ -167,6 +167,20 @@ def scene(i):
   for x in range(0,1020,85):line(x,191,x+44,191,ice,2)
   path('M0 260L1020 208V416H0Z','#24303a')
   for x in range(0,1200,121):line(x,241,x-185,416,slate)
+ if b in (0,2):
+  group('salt-and-sand')
+  for j in range(42):
+   xx=(675 if b==0 else 354)+(j*59)%240
+   yy=312+(j*17)%57
+   if b==2 and i==2 and any(abs(xx-x)<10 for x in [395,465,511,581]):continue
+   dot(xx,yy,1+j%3,'#caa576')
+  if b==2 and i==2:
+   group('chair-tracks')
+   for x in [395,465,511,581]:
+    shift=-31 if x<490 else 31
+    line(x+shift,365,x,342,ink,11);line(x+shift,369,x,346,gold,2)
+   end()
+  end()
  if b==0:
   if i==0:
    actor('M',146,353,1.18);actor('J',425,305,1.23,-1);actor('R',603,368,.88,-1);actor('C',872,323,1.14,-1);dot(302,353,9,bone);dot(821,341,16,red)
@@ -185,13 +199,18 @@ def scene(i):
    end()
    path('M492 83L917 57 968 310 527 368Z','#bda57f',ink,9)
    for j in range(6):line(528,97+j*40,908,55+j*40,ink,2)
+   group('spill')
+   for x,y,z in [(296,287,64),(296,287,40),(296,287,19)]:
+    path(f'M{x-z} {y}q{z} -18 {z*2} 0q-{z} 18 -{z*2} 0','none','#b2cdd0',3)
+   end()
    group('cord-vibration')
    path('M452 197Q489 167 520 200T591 202L1005 235','none',gold,8)
+   dot(477,181,8,ice);dot(476,178,3,bone)
    path('M401 137q27 -18 51 0M392 125q36 -24 68 0M422 255q29 17 49 -8','none',ice,4)
    end()
   if i==1:
    actor('Z',101,277,1);actor('L',260,361,1.29);actor('K',702,358,1.28,-1)
-   box(328,235,307,16,'#80583c');line(353,235,584,235,gold,5);dot(532,235,6,ink);dot(355,235,7,tan)
+   box(328,235,307,16,'#80583c');path('M353 235q14 -18 28 0t28 0L532 235H584','none',gold,5);dot(532,235,6,ink);dot(355,235,7,tan)
   if i==2:
    box(108,44,804,320,bone);txt(145,99,'THE LOOK BOOK HEIST',30,ink,True);txt(145,152,'THE LOOK BOOK HEIST',30,ink,True);line(140,172,874,172,gold,6);line(725,89,867,89,red,7);line(725,141,834,141,red,7)
    txt(144,219,'Three Dreaded Snake +22.5',32,ink);txt(144,270,'Dr. Duckhook to win',32,ink);txt(144,323,'Duckhook / HMB   ·   Over 311.5',32,ink)
