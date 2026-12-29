@@ -30,6 +30,13 @@ def evaluate_assignment(task_id: str, handoff: dict, registry: dict | None = Non
         return {"status": "BLOCKED", "reason": "UNKNOWN_ASSIGNMENT"}
     if task["status"] in {"COMPLETE", "SUPERSEDED", "CANCELLED", "BLOCKED", "WAITING_EXTERNAL", "DEFERRED"}:
         return {"status": "BLOCKED", "reason": "INVALID_STATE"}
+    # A retired dependency is not an accepted replacement. The canonical
+    # registry must be explicitly rebound to an independently accepted successor
+    # by ECS before this SCK gate may consume its evidence. The generic registry
+    # helper treats SUPERSEDED as terminal, not as evidence of replacement.
+    if any(index.get(dep, {}).get("status") == "SUPERSEDED"
+           for dep in task.get("dependencies", [])):
+        return {"status": "BLOCKED", "reason": "MISSING_DEPENDENCY"}
     if task.get("blocked_by") or not ec.dependency_complete(task, index):
         return {"status": "BLOCKED", "reason": "MISSING_DEPENDENCY"}
     if not isinstance(handoff, dict):
