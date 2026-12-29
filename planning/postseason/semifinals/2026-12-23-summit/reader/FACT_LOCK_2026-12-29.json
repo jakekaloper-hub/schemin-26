@@ -1,0 +1,136 @@
+{
+  "task_id": "MEMO-W16-104",
+  "date": "2026-12-29",
+  "source_revision": "b3bbf08c59352204e3ff84169481cc5b3bba3aa2",
+  "status": "PASS",
+  "source": "Flaim ESPN football 2026 Week 16 WINNERS_BRACKET and Week 17 bracket. No tiebreak or official Island draw inferred.",
+  "fixtures": [
+    {
+      "home": [
+        8,
+        "His Majesty’s Blood",
+        "146.94"
+      ],
+      "away": [
+        12,
+        "Dr. Duckhook",
+        "172.32"
+      ],
+      "winner": "AWAY",
+      "total": "319.26",
+      "margin": "25.38"
+    },
+    {
+      "home": [
+        3,
+        "Slob on my Dobb",
+        "154.74"
+      ],
+      "away": [
+        6,
+        "Three Dreaded Snake",
+        "77.80"
+      ],
+      "winner": "HOME",
+      "total": "232.54",
+      "margin": "76.94"
+    }
+  ],
+  "selection": "W12-W3",
+  "sequence": [
+    "R2-P001",
+    "R2-P002",
+    "R2-P003",
+    "LB-A",
+    "R2-P004",
+    "R2-P005",
+    "R2-P006",
+    "R2-P007",
+    "R2-P008",
+    "R2-P009",
+    "R2-P010",
+    "R2-P011",
+    "R2-P012-W12",
+    "R2-P013-W12",
+    "LB-B",
+    "R2-P014",
+    "R2-P015",
+    "R2-P016",
+    "R2-P017",
+    "R2-P018",
+    "R2-P019",
+    "R2-P020",
+    "R2-P021",
+    "R2-P022-W3",
+    "R2-P023-W3",
+    "R2-P024",
+    "R2-P025",
+    "LB-C-W12-W3",
+    "R2-P026",
+    "R2-P027"
+  ],
+  "shots": 88,
+  "semifinal_losers": [
+    8,
+    6
+  ],
+  "championship": {
+    "home": 3,
+    "away": 12,
+    "winner": null
+  },
+  "reviewer": "Independent delegated AI review, Umpire and Inklings functions",
+  "checks": [
+    {
+      "check": "Two provider-decided winners bracket matchups",
+      "result": "PASS",
+      "home_away_scores_winner": [
+        [
+          8,
+          12,
+          "146.94",
+          "172.32",
+          12
+        ],
+        [
+          3,
+          6,
+          "154.74",
+          "77.80",
+          3
+        ]
+      ],
+      "verified_starters": 40
+    },
+    {
+      "check": "Paired treatments, deterministic values, finalists",
+      "result": "PASS",
+      "selection": "W12-W3",
+      "positions": [
+        13,
+        14,
+        24,
+        25
+      ],
+      "championship_home_away": [
+        3,
+        12
+      ],
+      "championship_winner": "UNDECIDED"
+    }
+  ],
+  "verification": "40 starters reconciled. Frozen contract retained. 30 selected positions and 327 editable text lines passed source checks. No image grade or signed release.",
+  "fiction_only": {
+    "P004": "Eight established regulars on the terrace",
+    "P015": "Babb, Look and Zeek in the tavern replay",
+    "P028": "Byars and Pitts with eight regulars",
+    "P029": "Chair callback and two finalists",
+    "authority": "Commissioner, December 29, 2026. Existing December 27 fictional challenges retained."
+  },
+  "official_draw_selected": null,
+  "active_location_id": null,
+  "travel_authorized": false,
+  "event_admission": false,
+  "render_authorized": false,
+  "release_eligible": false
+}

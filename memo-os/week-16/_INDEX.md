@@ -1,13 +1,13 @@
 # Week 16 — Round 2 Playoffs issue index
-**Current checkpoint:** 2026-12-27. **Authority:** binding [Memo OS index](../_INDEX.md), V5.5 and subordinate production gates. **Rendering HELD.**
+**Current checkpoint:** 2026-12-29. [Verified result overlay](../../planning/postseason/semifinals/2026-12-23-summit/reader/FACT_LOCK_2026-12-29.json) selects W12-W3. The original rehearsal files remain unchanged. **Authority:** binding [Memo OS index](../_INDEX.md), V5.5 and subordinate production gates. **Rendering HELD.**
 
 Round 1 reader custody remains closed within its private archive scope; [Week 15 index](../week-15/_INDEX.md) and formal native/release holds remain historical and intact. This is a separate playoff issue, not an edit to Round 1.
 
 ## Current creative direction
 
-**Resume [The Island Narrows · one 30-folio manuscript and drawing index](../../planning/postseason/semifinals/2026-12-23-summit/reader/README.md).** Its [contract](../../planning/postseason/semifinals/2026-12-23-summit/reader/contract.json) controls reading order. 37 treatments, 109 planned shots, four possible paths of 88 shots each. Positions 004, 015 and 028 include Losers Beach. Original study IDs are stable references only. No results selected. Rendering held.
+**Resume [The Island Narrows · one 30-folio manuscript and drawing index](../../planning/postseason/semifinals/2026-12-23-summit/reader/README.md).** Its [contract](../../planning/postseason/semifinals/2026-12-23-summit/reader/contract.json) controls reading order. 37 treatments, 109 planned shots, four possible paths of 88 shots each. Positions 004, 015 and 028 include Losers Beach. Original study IDs are stable references only. Use the verified result overlay for the selected 30 positions. Rendering held.
 
-[Week 10 benchmark, all four season records and complete folio review](../../planning/postseason/semifinals/2026-12-23-summit/studies/SEASON.md) · [Inherited manuscript source](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_READER_MANUSCRIPTS.md). The completed Week 10 reader controls issue craft. Weeks 4 and 6 are earlier technique references. Original proof receipts below describe their dated versions. Updated vector measurements supersede the old copy proofs for changed pages. Raster, venue, finality and release holds remain.
+[Week 10 benchmark, all four season records and complete folio review](../../planning/postseason/semifinals/2026-12-23-summit/studies/SEASON.md) · [Inherited manuscript source](../../planning/postseason/semifinals/2026-12-23-summit/R2_APPROVED_27_READER_MANUSCRIPTS.md). The completed Week 10 reader controls issue craft. Weeks 4 and 6 are earlier technique references. Original proof receipts below describe their dated versions. Updated vector measurements supersede the old copy proofs for changed pages. Finality verified. Raster, official venue and release holds remain.
 
 ## Historical source handoff
 - [Bullpen Christmas summit and orders](../../planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md)

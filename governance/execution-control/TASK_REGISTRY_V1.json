@@ -2161,10 +2161,16 @@
           "ref": "planning/postseason/semifinals/2026-12-23-summit/VENUE_CONTEST_GATES.json",
           "status": "OBSERVED",
           "note": "Candidate venue source bindings and eight shortlist entries reviewed; preferences not drawn, active LOC IDs null; exact fixture IDs and signers absent."
+        },
+        {
+          "type": "editorial_scope",
+          "ref": "planning/postseason/semifinals/2026-12-23-summit/reader/FACT_LOCK_2026-12-29.json",
+          "status": "OBSERVED",
+          "note": "Three Beach intercuts and the chair callback cleared as fiction only. No official admission, site activation or retroactive draw."
         }
       ],
       "source_authority": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
-      "next_action": "Obtain independently verified authorities; if scoped editorial exception chosen record separately without pretending official F12 draw. No rendering.",
+      "next_action": "Retain the scoped fictional direction. Only external official fixture, authority and access evidence can close physical requirements. Never recreate pre-result receipts.",
       "aliases": [
         "round 2 venue and contest gates"
       ],
@@ -2208,7 +2214,7 @@
         }
       ],
       "source_authority": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
-      "next_action": "Perform after authorized venue/contest disposition, no image generation without independent separate authorization.",
+      "next_action": "Preserve the 30-position source rehearsal and staged P001 reference manifest. Formal completion awaits 102, native attachment and visual checks. No rendering.",
       "aliases": [
         "round 2 source drawing preflight"
       ],
@@ -2227,10 +2233,10 @@
       "owner": "the_scout",
       "reviewer": "the_umpire",
       "priority": "P0",
-      "status": "WAITING_EXTERNAL",
+      "status": "COMPLETE",
       "created_at": "2026-12-23",
       "started_at": "2026-12-23",
-      "completed_at": null,
+      "completed_at": "2026-12-29",
       "dependencies": [
         "MEMO-W16-101"
       ],
@@ -2249,10 +2255,16 @@
           "ref": "planning/postseason/semifinals/2026-12-23-summit/FLAIM_WEEK16_REFRESH.json",
           "status": "OBSERVED",
           "note": "Both UNDECIDED; 4 hypothetical branch combinations preserve 23 reader positions."
+        },
+        {
+          "type": "provider_finality_and_reader_selection",
+          "ref": "planning/postseason/semifinals/2026-12-23-summit/reader/FACT_LOCK_2026-12-29.json",
+          "status": "PASS",
+          "note": "Both provider-decided semifinals and the Week 17 pairing verified. W12-W3 selects 30 positions and 88 shots."
         }
       ],
       "source_authority": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
-      "next_action": "Refresh after final NFL inputs settle; no winner guess or score on a conditional folio.",
+      "next_action": "Keep finality evidence. Reopen only for provider correction. Rendering remains held.",
       "aliases": [
         "round 2 final score lock"
       ],
@@ -2784,6 +2796,42 @@
       "to": "NOT_STARTED",
       "source": "planning/postseason/semifinals/2026-12-23-summit/R2_BULLPEN_SUMMIT_CLOSURE.md",
       "note": "HELD explicitly by Commissioner. No image generation/release until separately authorized and preceding gates close."
+    },
+    {
+      "task_id": "MEMO-W16-104",
+      "at": "2026-12-29",
+      "event": "FINAL_SCORE_LOCK",
+      "from": "WAITING_EXTERNAL",
+      "to": "READY",
+      "source": "planning/postseason/semifinals/2026-12-23-summit/reader/FACT_LOCK_2026-12-29.json",
+      "note": "ESPN final results available. Dependency 101 complete."
+    },
+    {
+      "task_id": "MEMO-W16-104",
+      "at": "2026-12-29",
+      "event": "FINAL_SCORE_LOCK",
+      "from": "READY",
+      "to": "IN_PROGRESS",
+      "source": "planning/postseason/semifinals/2026-12-23-summit/reader/FACT_LOCK_2026-12-29.json",
+      "note": "Reconcile both fixtures and all starters."
+    },
+    {
+      "task_id": "MEMO-W16-104",
+      "at": "2026-12-29",
+      "event": "FINAL_SCORE_LOCK",
+      "from": "IN_PROGRESS",
+      "to": "VERIFYING",
+      "source": "planning/postseason/semifinals/2026-12-23-summit/reader/FACT_LOCK_2026-12-29.json",
+      "note": "Check score fields, winner pairs, finalists and reader sequence."
+    },
+    {
+      "task_id": "MEMO-W16-104",
+      "at": "2026-12-29",
+      "event": "FINAL_SCORE_LOCK",
+      "from": "VERIFYING",
+      "to": "COMPLETE",
+      "source": "planning/postseason/semifinals/2026-12-23-summit/reader/FACT_LOCK_2026-12-29.json",
+      "note": "Independent AI cross-check passed all three task criteria. Production remains held."
     }
   ]
 }
