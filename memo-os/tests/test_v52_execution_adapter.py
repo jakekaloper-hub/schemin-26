@@ -36,6 +36,22 @@ class IntegratedCollaborationTests(unittest.TestCase):
         self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-002", handoff("OTHER"))["reason"], "CONTRACT_VIOLATION")
     def test_incomplete_dependencies_blocked(self):
         self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-003", handoff("CHAR-PORT-003"))["reason"], "MISSING_DEPENDENCY")
+    def test_superseded_dependency_requires_authoritative_rebinding(self):
+        registry = adapter.ec.load_registry()
+        index = {t["task_id"]: t for t in registry["tasks"]}
+        original = index["CHAR-PORT-001"]
+        original["status"] = "SUPERSEDED"
+        # The legacy scheduler calls this terminal. The SCK gate must not
+        # treat retirement, even with historical PASS evidence, as acceptance.
+        self.assertTrue(adapter.ec.dependency_complete(index["CHAR-PORT-002"], index))
+        self.assertEqual(adapter.evaluate_assignment(
+            "CHAR-PORT-002", handoff(), registry)["reason"], "MISSING_DEPENDENCY")
+        # A replacement with a claimed supersedes relation does not rebind
+        # the original dependency. ECS must explicitly reconcile that edge.
+        index["REPO-ARCH-V2-005"]["supersedes"].append("CHAR-PORT-001")
+        self.assertEqual(adapter.evaluate_assignment(
+            "CHAR-PORT-002", handoff(), registry)["reason"], "MISSING_DEPENDENCY")
+
     def test_complete_task_not_rescheduled(self):
         self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-001", handoff("CHAR-PORT-001"))["reason"], "INVALID_STATE")
     def test_unknown_task_blocked(self):
