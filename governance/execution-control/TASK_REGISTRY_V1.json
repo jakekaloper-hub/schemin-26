@@ -939,6 +939,59 @@
       ],
       "supersedes": [],
       "superseded_by": null
+    },
+    {
+      "task_id": "ECS-DATA-STEWARD-1417621-20261125",
+      "title": "Week 12 final evidence — existing independent Data Release Steward assignment",
+      "project": "Schemin '26",
+      "program": "Weekly Memo OS V5.2-RC",
+      "roadmap": "P0 trusted Steward receiver and gate runner",
+      "phase": "Truth Plane / Canonical Snapshot",
+      "milestone": "Independent final-evidence acceptance",
+      "workstream": "ECS / League Data Platform",
+      "owner": "DATA_RELEASE_STEWARD",
+      "reviewer": "Executive Control / ECS",
+      "priority": "P0",
+      "status": "BLOCKED",
+      "created_at": "2026-11-25",
+      "started_at": null,
+      "completed_at": null,
+      "dependencies": [],
+      "blocked_by": [
+        "ECS_FINAL_EVIDENCE_VERSION_BINDING",
+        "AUTHENTICATED_INDEPENDENT_STEWARD_RECEIVER",
+        "PERSISTENT_SIGNED_ACK_RECEIPT",
+        "RAW_PROVENANCE_AND_DURABLE_CUSTODY"
+      ],
+      "blocks": [],
+      "acceptance_criteria": [
+        "ECS validates and registers existing assignment identity, preserving original envelope and version lineage",
+        "ECS explicitly binds final evidence version and trace/work key, with independently rehashed artifact and approved snapshot provenance",
+        "Authenticated independent Steward records required ACK lifecycle and signed VALIDATED receipt; persist and consume receipt under replay protection",
+        "Independent semantic, freshness and stat-correction acceptance; only designated gates may promote canonical snapshot and Fact Lock"
+      ],
+      "evidence": [
+        {
+          "type": "original_handoff",
+          "ref": "memo-os/week-9/WEEK_12_SCK_STEWARD_HANDOFF_2026-11-25.json",
+          "status": "PENDING",
+          "note": "Original ASSIGNED envelope retained; no authenticated receipt."
+        },
+        {
+          "type": "producer_candidate",
+          "ref": "memo-os/week-12/W12_FINAL_EVIDENCE_BINDING_CANDIDATE_2026-12-30.json",
+          "status": "PENDING",
+          "note": "Proposed final-evidence v2, not activated; owner/ECS review required."
+        }
+      ],
+      "source_authority": "memo-os/week-9/WEEK_12_SCK_STEWARD_HANDOFF_2026-11-25.json",
+      "next_action": "ECS independently review this draft registry row and final-evidence candidate, reconcile merge order with PR #344 and Issue #268; keep blocked until authenticated service and receipt path exist. No dispatch or lock implied.",
+      "aliases": [
+        "Week 12 Steward acceptance",
+        "W12 final evidence binding"
+      ],
+      "supersedes": [],
+      "superseded_by": null
     }
   ],
   "history": []
