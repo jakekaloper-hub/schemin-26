@@ -9,7 +9,8 @@ spec.loader.exec_module(v)
 
 def valid():
     p = {k: "present" for k in v.REQUIRED}
-    p["ack_state"] = "VALIDATED"
+    p.update(status="VALIDATED", ack_state="VALIDATED", artifact_version=1,
+             trace_id="TRACE-TEST", work_key="test/artifact/v1")
     return p
 
 class CollaborationAcceptance(unittest.TestCase):
@@ -33,7 +34,7 @@ class CollaborationAcceptance(unittest.TestCase):
     def test_COLLAB_007(self):
         self.assertFalse(v.escalation_needed("ROUTINE_DEFECT"))
     def test_COLLAB_008(self):
-        p = valid(); p["ack_state"] = "HANDOFF_READY"
+        p = valid(); p.update(status="HANDOFF_READY", ack_state="HANDOFF_READY")
         self.assertFalse(v.accept(p))
     def test_COLLAB_009(self):
         self.assertFalse(v.release_allowed([{"page_id": "P01", "state": "SUPERSEDED", "qa": "PASS"}], ["P01"]))
@@ -47,6 +48,30 @@ class CollaborationAcceptance(unittest.TestCase):
         self.assertFalse(v.ready(["BLOCKED"]))
     def test_valid_handoff(self):
         self.assertTrue(v.accept(valid()))
+    def test_typed_ack_envelope_shape(self):
+        for state in v.ACK_STATES:
+            p = valid(); p.update(status=state, ack_state=state)
+            self.assertEqual(v.handoff(p), "VALID")
+        for field, value, reason in (
+            ("status", "ASSIGNED", "INVALID_STATE"),
+            ("status", "UNKNOWN", "INVALID_STATE"),
+            ("ack_state", [], "INVALID_STATE"),
+            ("to", None, "CONTRACT_VIOLATION"),
+            ("trace_id", "", "CONTRACT_VIOLATION"),
+            ("work_key", None, "CONTRACT_VIOLATION"),
+            ("artifact_version", True, "WRONG_ARTIFACT_VERSION"),
+            ("artifact_version", 0, "WRONG_ARTIFACT_VERSION"),
+        ):
+            with self.subTest(field=field, value=value):
+                p = valid(); p[field] = value
+                self.assertEqual(v.handoff(p), reason)
+                self.assertFalse(v.accept(p))
+        for field in ("trace_id", "work_key"):
+            p = valid(); p.pop(field)
+            self.assertEqual(v.handoff(p), "CONTRACT_VIOLATION")
+        for value in (None, [], "bad", 7, True):
+            self.assertEqual(v.handoff(value), "CONTRACT_VIOLATION")
+
     def test_unverified_release(self):
         self.assertFalse(v.release_allowed([{"page_id": "P01", "state": "PASSED", "qa": "FAIL"}], ["P01"]))
 
