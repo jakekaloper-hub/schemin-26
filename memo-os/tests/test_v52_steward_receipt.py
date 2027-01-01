@@ -58,6 +58,7 @@ def handoff():
         artifact_version=1,
         artifact_sha256=hashlib.sha256(b'{"test":"facts"}').hexdigest(),
         source_snapshot="source:sha256:test-fixture",
+        status="VALIDATED",
         ack_state="VALIDATED",
     )
     return h
