@@ -10,7 +10,8 @@ spec.loader.exec_module(adapter)
 
 def handoff(task_id="CHAR-PORT-002"):
     p = {key: "present" for key in adapter.contract.REQUIRED}
-    p.update(assignment_id=task_id, ack_state="VALIDATED")
+    p.update(assignment_id=task_id, status="VALIDATED", ack_state="VALIDATED",
+             artifact_version=1, trace_id="TRACE-TEST", work_key="test/artifact/v1")
     return p
 
 class IntegratedCollaborationTests(unittest.TestCase):
@@ -22,8 +23,12 @@ class IntegratedCollaborationTests(unittest.TestCase):
         h = handoff(); h.pop("source_snapshot")
         self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-002", h)["reason"], "MISSING_PROVENANCE")
     def test_unacknowledged_blocked(self):
-        h = handoff(); h["ack_state"] = "HANDOFF_READY"
+        h = handoff(); h.update(status="HANDOFF_READY", ack_state="HANDOFF_READY")
         self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-002", h)["reason"], "ACK_MISSING")
+    def test_inconsistent_ack_blocks_before_receipt_verification(self):
+        h = handoff(); h["status"] = "ASSIGNED"
+        self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-002", h),
+                         {"status": "BLOCKED", "reason": "INVALID_STATE"})
     def test_private_mercer_blocked(self):
         h = handoff(); h["mercer_derived"] = True
         self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-002", h)["reason"], "MERCER_FIREWALL_VIOLATION")
