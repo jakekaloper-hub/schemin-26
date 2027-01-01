@@ -174,7 +174,7 @@ class StewardReceiptTests(unittest.TestCase):
     def test_without_ack_state_not_ready_even_with_signature(self):
         h = handoff()
         h["steward_receipt"] = signed(h, self.path)
-        h["ack_state"] = "HANDOFF_READY"
+        h.update(status="HANDOFF_READY", ack_state="HANDOFF_READY")
         self.assertEqual(adapter.evaluate_assignment("CHAR-PORT-002", h)["reason"], "ACK_MISSING")
 
 
