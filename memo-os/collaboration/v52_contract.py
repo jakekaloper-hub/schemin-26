@@ -13,17 +13,37 @@ REQUIRED = {"run_id", "assignment_id", "from", "to", "artifact", "artifact_versi
 "qa_already_performed", "prohibited_inferences", "dependencies",
 "next_required_action", "next_gate"}
 
+ACK_STATES = frozenset({"ASSIGNED", "ACKNOWLEDGED", "RUNNING", "HANDOFF_READY",
+                        "RECEIVED", "VALIDATED"})
+
 def handoff(payload):
+    if not isinstance(payload, dict):
+        return "CONTRACT_VIOLATION"
+    if payload.get("mercer_derived"):
+        return "MERCER_FIREWALL_VIOLATION"
     if not REQUIRED.issubset(payload) or not payload.get("source_authority") or not payload.get("source_snapshot"):
         return "MISSING_PROVENANCE"
     if payload.get("stale"):
         return "STALE_INPUT"
-    if payload.get("mercer_derived"):
-        return "MERCER_FIREWALL_VIOLATION"
     if payload.get("benchmark_only") and payload.get("blank_canvas"):
         return "BENCHMARK_LEAKAGE"
     if payload.get("missing_context"):
         return "CONTRACT_VIOLATION"
+    # Envelope status is the ACK stage, not the separate workflow-node state.
+    # This is shape/coherence validation only: no authenticated transition
+    # history or receipt is inferred from caller-supplied fields.
+    status, ack = payload.get("status"), payload.get("ack_state")
+    if (not isinstance(status, str) or not isinstance(ack, str)
+            or status not in ACK_STATES or ack not in ACK_STATES or status != ack):
+        return "INVALID_STATE"
+    for key in ("run_id", "assignment_id", "from", "to", "artifact",
+                "trace_id", "work_key"):
+        value = payload.get(key)
+        if not isinstance(value, str) or not value.strip():
+            return "CONTRACT_VIOLATION"
+    version = payload.get("artifact_version")
+    if type(version) is not int or version < 1:
+        return "WRONG_ARTIFACT_VERSION"
     return "VALID"
 
 def ready(dependencies):
